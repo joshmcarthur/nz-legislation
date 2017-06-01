@@ -9,15 +9,13 @@ assent: "2005-04-20"
 
 # Crimes Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/41-crimes-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/41/en/2011-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/41-crimes-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/41-crimes-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/41/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 August 2011
+**Version as at:** 1 June 2017
 
 **Assent:** 20 April 2005
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -38,6 +36,13 @@ The Parliament of New Zealand enacts as follows:
 (2) So much of Schedule [1](#DLM346423) as relates to the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) or the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) comes into force on a date appointed by the Governor-General by Order in Council.
 
 (3) The rest of this Act comes into force on the 30th day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 6 and 8 brought into force, on 14 June 2006, by the [Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121).
+- Section 2(2): The provisions of Schedule 1 of this Act that relate to the Extradition Act 1999 and the Mutual Assistance in Criminal Matters Act 1992: brought into force, on 1 June 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/68-crimes-amendment-act-2005-commencement-order-2017.md#DLM7192305) of the Crimes Amendment Act 2005 Commencement Order 2017 (LI 2017/68).
+
+</details>
 
 <a id="DLM346160"></a>
 
@@ -65,8 +70,6 @@ The Parliament of New Zealand enacts as follows:
 >   - (ii) an object held or manipulated by another person; or
 > - (b) connection between the mouth or tongue of one person and a part of another person's genitalia or anus; or
 > - (c) the continuation of connection of a kind described in paragraph (a) or paragraph (b)
-
-.
 
 (2) Section [2](../1961/43-crimes-act-1961.md#DLM327394) of the principal Act is amended by inserting, after subsection (1), the following subsections:
 
@@ -580,13 +583,11 @@ Repeal section [10(2)(a)](../2000/38-bail-act-2000.md#DLM68907) and substitute:
 
 > - (a) section 128B (sexual violation):
 
-.
-
 <a id="DLM346426"></a>
 
 ###### [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
 
-Omit from Part [1](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369881) of the Schedule the items relating to sections [128 to 142](../1961/43-crimes-act-1961.md#DLM329051) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
+Omit from [Part 1](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369881) of the Schedule the items relating to sections [128 to 142](../1961/43-crimes-act-1961.md#DLM329051) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
 
 > |  |  |
 > | --- | --- |
@@ -611,7 +612,7 @@ Omit from Part [1](../1995/55-criminal-investigations-blood-samples-act-1995.md#
 > | Attempted exploitative sexual connection with person with significant impairment | 138(2) |
 > | Exploitative indecent act with person with significant impairment | 138(4) |
 
-Omit from Part [1](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369881) of the Schedule the items relating to sections [208](../1961/43-crimes-act-1961.md#DLM329771) and [209](../1961/43-crimes-act-1961.md#DLM329775) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
+Omit from [Part 1](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369881) of the Schedule the items relating to sections [208](../1961/43-crimes-act-1961.md#DLM329771) and [209](../1961/43-crimes-act-1961.md#DLM329775) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) and substitute:
 
 > |  |  |
 > | --- | --- |
@@ -941,18 +942,22 @@ Sections 3 to 5.
 
 So much of the Schedule as relates to the principal Act.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Crimes Amendment Act 2005. It incorporates all the amendments to the Crimes Amendment Act 2005 as at 17 August 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+[Crimes Amendment Act 2005 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/68-crimes-amendment-act-2005-commencement-order-2017.md#DLM7192300) (LI 2017/68)
 
 Adoption Amendment Act 2011 (2011 No 60): [section 8](../2011/60-adoption-amendment-act-2011.md#DLM3314956)
 
 Crimes Amendment Act (No 2) 2008 (2008 No 37): [section 18(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378665)
+
+[Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121)
