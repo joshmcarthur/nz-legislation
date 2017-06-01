@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2017
+**Version as at:** 1 June 2017
 
 **Assent:** 17 November 1994
 
@@ -7544,7 +7544,7 @@ In this Part, unless the context otherwise requires,—
 (5) No person may take waste or other matter on board a ship or an aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter within any of those waters unless the dumping is authorised by—
 
 - (a) a resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-- (b) a marine consent granted under [section 87F](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6643746) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+- (b) a marine consent granted under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 - (c) a permit granted under [section 262](#DLM337385).
 
 (6) This section does not—
@@ -7555,6 +7555,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 261: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 261(5)(b): amended on 1 June 2017, by [section 286(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132791) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -14754,6 +14755,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 286](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132791)
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
