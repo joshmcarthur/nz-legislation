@@ -1,5 +1,5 @@
 ---
-title: "Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002"
+title: "Accident Compensation (Review Costs and Appeals) Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/81"
 number: "SR 2002/81"
 made: "2002-03-25"
@@ -8,11 +8,13 @@ gazetted: "2002-03-28"
 
 <a id="DLM117425"></a>
 
-# Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002
+# Accident Compensation (Review Costs and Appeals) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/81/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/81/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 June 2017
+
+**Former title:** Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002
 
 Silvia Cartwright, Governor-General
 
@@ -28,6 +30,12 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 1 June 2017, by [regulation 4(1)(a)](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213808) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017 (LI 2017/72).
+
+</details>
+
 Pursuant to [section 328](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103494) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
@@ -36,7 +44,13 @@ Pursuant to [section 328](../../../act/public/2001/49-injury-prevention-rehabili
 
 #### 1 Title
 
-These regulations are the Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002.
+These regulations are the Accident Compensation (Review Costs and Appeals) Regulations 2002.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 1 June 2017, by [regulation 4(2)](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213808) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017 (LI 2017/72).
+
+</details>
 
 <a id="DLM117430"></a>
 
@@ -50,7 +64,7 @@ These regulations come into force on 1 April 2002.
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
+**Act** means the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **appeal** means an appeal under [section 149](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101842) of the Act
 
@@ -87,6 +101,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **Act**: amended, on 1 June 2017, by [regulation 5](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213809) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017 (LI 2017/72).
 - Regulation 3 **registered specialist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 3 **scope of practice**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -199,7 +214,7 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: substituted, on 1 October 2010, by [regulation 4](../2010/330-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM3236712) of the Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2010 (SR 2010/330).
+- Schedule 1: replaced, on 1 June 2017, by [regulation 6](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213811) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017 (LI 2017/72).
 
 </details>
 
@@ -209,24 +224,24 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 
 | **Item** |  | **Maximum award**<br>**($)** | **Rate**<br>**($)** |
 | --- | --- | --- | --- |
-| Applicant's or another person's representation (footnote: Awards for items under this heading may be made in respect of 1 representative only.)— |  |  |  |
-| - (a) preparation and lodging of application for review under section 135 |  | 116.94 |  |
-| - (b) participation in a case conference on behalf of applicant or another person before review hearing |  | 58.47 |  |
-| - (c) other preparation of case for review |  | 350.83 |  |
-| - (d) appearance at hearing on behalf of applicant or another person— |  | 350.83 |  |
-|  | - (i) 1st hour of hearing (or part thereof) |  | 175.41 |
-|  | - (ii) 2nd hour of hearing |  | 29.23 per 15 minutes |
-|  | - (iii) later hours of hearing |  | 14.62 per 15 minutes |
-| All relevant and reasonably necessary reports for applicant or another person by any registered specialists (footnote: As defined by regulation 3.) |  | 935.54 |  |
+| Applicant's or another person's representation (awards for items in this category may be made in respect of 1 representative only)— |  |  |  |
+| - (a) preparation and lodging of application for review under [section 135](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101823) |  | 136.35 |  |
+| - (b) participation in a case conference on behalf of applicant or another person before review hearing |  | 68.18 |  |
+| - (c) other preparation of case for review |  | 409.07 |  |
+| - (d) appearance at hearing on behalf of applicant or another person— |  | 409.07 |  |
+|  | - (i) first hour of hearing (or part thereof) |  | 204.53 |
+|  | - (ii) second hour of hearing |  | 34.08 per 15 minutes |
+|  | - (iii) later hours of hearing |  | 17.05 per 15 minutes |
+| All relevant and reasonably necessary reports for applicant or another person by any registered specialists (as defined by [regulation 3](#DLM117431)) |  | 1,090.84 |  |
 | All relevant and reasonably necessary reports prepared for applicant or another person by a person with a recognised qualification to express a competent view on a matter in issue (for example, a person undertaking an occupational assessment, an architect, or a general medical practitioner)— |  |  |  |
-| - (a) if only 1 report is provided |  | 467.77 |  |
-| - (b) if 2 or more reports are provided |  | 701.65 |  |
+| - (a) if only 1 report is provided |  | 545.42 |  |
+| - (b) if 2 or more reports are provided |  | 818.12 |  |
 | at the following rates: |  |  |  |
-| - (a) 1st hour (or part thereof) of preparation |  |  | 175.41 |
-| - (b) 2nd hour of preparation |  |  | 43.85 per 15 minutes |
-| - (c) 3rd hour of preparation |  |  | 29.23 per 15 minutes |
-| Other expenses reasonably incurred by applicant or another person, or on behalf of an applicant or other person, associated with a hearing (for example, transport to a hearing or time off work for an applicant, another person, representative, or a witness or support person such as whanau support; disbursements such as photocopying, childcare, or telephone charges)— |  | 584.71 |  |
-|  | for transport within this category | 153.33 | 0.29 per kilometre for private transport |
+| - (a) first hour (or part thereof) of preparation |  |  | 204.53 |
+| - (b) second hour of preparation |  |  | 51.13 per 15 minutes |
+| - (c) third hour of preparation |  |  | 34.08 per 15 minutes |
+| Other expenses reasonably incurred by applicant or another person, or on behalf of an applicant or other person, associated with a hearing (for example, transport to a hearing or time off work for an applicant, another person, a representative, or a witness or support person such as whānau support; disbursements such as photocopying, childcare, or telephone charges)— |  | 681.77 |  |
+|  | for transport within this category | 178.78 | 0.29 per kilometre for private transport |
 
 <a id="DLM117460"></a>
 
@@ -238,12 +253,12 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 | --- | --- | --- |
 | In the District Court<br>**at Wellington** |  |  |
 |  |  | No / |
-|  | **Under** | the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) |
+|  | **Under** | the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) |
 |  | **In the matter** | of an appeal against either a review decision under [section 145](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101837) *or* [146](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101838) or a decision as to an award of costs and expenses under [section 148](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101840) |
 |  | **By** | \[*full name*\] of \[*address*\] <br>Appellant |
 | **Notice of appeal to District Court** |  |  |
-| *[Section 151](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101845), Injury Prevention, Rehabilitation, and Compensation Act 2001* |  |  |
-| **Take notice** that the appellant appeals against a decision made under section \[either [section 145](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101837) *or* [146](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101838) *or* [148](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101840)\] of the Injury Prevention, Rehabilitation, and Compensation Act 2001 on an application for review. |  |  |
+| *[Section 151](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101845), Accident Compensation Act 2001* |  |  |
+| **Take notice** that the appellant appeals against a decision made under section \[either [section 145](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101837) *or* [146](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101838) *or* [148](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101840)\] of the Accident Compensation Act 2001 on an application for review. |  |  |
 | **Part 1—Decision appealed against** |  |  |
 | The review was heard at \[*location*\] on \[*day/month/year*\] by \[*reviewer*\]. |  |  |
 | \[The review decision under [section 145](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101837) *or* [146](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101838) *or* the decision as to an award of costs and expenses under [section 148](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101840)\] was given by the reviewer on \[*day/month/year*\]. |  |  |
@@ -262,6 +277,12 @@ If a notice of appeal is sent to or filed in the specified registry, a Judge may
 | Appellant's address for service: |  |  |
 | Appellant's telephone number: |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 June 2017, by [regulation 7](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213812) of the Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017 (LI 2017/72).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -272,7 +293,7 @@ Date of notification in *Gazette*: 28 March 2002.
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Accident Compensation (Review Costs and Appeals) Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -284,10 +305,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017](../2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md#DLM7213800) (LI 2017/72)
+
 [Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2014](../2014/162-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM5995405) (LI 2014/162)
-
-[Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2010](../2010/330-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM3236705) (SR 2010/330)
-
-[Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2008](../2008/303-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md#DLM1596100) (SR 2008/303)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
