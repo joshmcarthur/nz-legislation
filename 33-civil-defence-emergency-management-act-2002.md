@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 2 June 2017
 
 **Assent:** 17 October 2002
 
@@ -2999,10 +2999,6 @@ Any Civil Defence Emergency Management Group established under [section 12(1)(b)
 
 #### 7 Repeals
 
-(1) [Clauses 4](#DLM7054281), [5](#DLM7054282), and [6](#DLM7054283) are repealed on 1 June 2017.
-
-(2) This clause is repealed on 2 June 2017.
-
 2017-06-01
 
 [Civil Defence Emergency Management Act 2002](#DLM149788)
@@ -3014,6 +3010,14 @@ Repeal of clauses 4, 5, and 6
 [Civil Defence Emergency Management Act 2002](#DLM149788)
 
 Repeal of clause 7
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: repealed, on 2 June 2017, by Schedule 1AA [clause 7(2)](#DLM7054284).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM151443"></a>
 
@@ -3299,6 +3303,6 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 
 Local Government Act 2002 (2002 No 84): [section 262](84-local-government-act-2002.md#DLM174088)
 
-Civil Defence Emergency Management Act 2002 (2002 No 33): Schedule 1AA [clause 7(1)](#DLM7054284)
+Civil Defence Emergency Management Act 2002 (2002 No 33): Schedule 1AA [clause 7](#DLM7054284)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
