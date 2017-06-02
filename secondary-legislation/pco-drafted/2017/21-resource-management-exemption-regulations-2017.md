@@ -10,7 +10,9 @@ gazetted: "2017-02-23"
 
 # Resource Management (Exemption) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/21/en/2017-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/21/en/2017-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 June 2017
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 20th day of February 2017
 
 Present:<br>The Right Hon Bill English presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [section 360(1)(h)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991 on the advice and with the consent of the Executive Council.
 
@@ -86,10 +94,17 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 The discharge of brodifacoum is exempt from [section 15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Act if—
 
 - (a) the discharge is for the purpose of killing vertebrate pests; and
-- (b) the discharge is into or onto—
-  - (i) land protected by predator-proof fencing; or
+- (b) the discharge is into or onto any of the following land, or into any water or air above, on, or in that land:
+  - (i) land protected by predator-proof fencing:
   - (ii) an island of New Zealand other than the North Island or South Island; and
 - (c) the operator complies with the conditions in [Schedule 2](#DLM7104015).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(b): amended, on 2 June 2017, by [regulation 4(1)](111-resource-management-exemption-regulations-2017-amendment-regulations-2017.md#DLM7265508) of the Resource Management (Exemption) Regulations 2017 Amendment Regulations 2017 (LI 2017/111).
+- Regulation 5(b)(i): amended, on 2 June 2017, by [regulation 4(2)](111-resource-management-exemption-regulations-2017-amendment-regulations-2017.md#DLM7265508) of the Resource Management (Exemption) Regulations 2017 Amendment Regulations 2017 (LI 2017/111).
+
+</details>
 
 <a id="DLM7104061"></a>
 
@@ -179,32 +194,24 @@ The operator must give written notice to the relevant regional council with the 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7104070"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations grant exemptions from [section 15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991 (the **Act**), which restricts the discharge of contaminants into the environment. The regulations come into force on 1 April 2017.
-
-The main exemptions are for 3 vertebrate toxic agents (**VTAs**): brodifacoum, rotenone, and sodium fluoroacetate. The discharge of a VTA is exempt from [section 15](../../../act/public/1991/69-resource-management-act-1991.md#DLM231978) of the Act as long as—
-
-- the discharge is for the purpose of killing vertebrate pests or introduced fish; and
-- other specified conditions are satisfied.
-
-The discharge of pre-feed and repellent used in association with a VTA is also exempt as long as specified conditions are satisfied.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 1 August 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact statement can be found at—
-
-- http://www.mfe.govt.nz/more/biodiversity/streamlining-regulatory-regime-pest-control
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 February 2017.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Resource Management (Exemption) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Resource Management (Exemption) Regulations 2017 Amendment Regulations 2017](111-resource-management-exemption-regulations-2017-amendment-regulations-2017.md#DLM7265500) (LI 2017/111)
