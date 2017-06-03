@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 3 June 2017
 
 **Assent:** 13 August 1996
 
@@ -43,20 +43,20 @@ An Act—
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): section 314(1)(e) brought into force for all purposes, on 11 July 2002, by the [Fisheries Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md#DLM130973) (SR 2002/167).
-- Section 1(2): sections 17, 20–24, 42, 43, 50, 59–61, 66, 67, 68, 72, 74, 76, 80–89, 91–93, 94, 96–98, 102–108, 110–113, 124, 127–130, 132–138, 139, 140, 141–152, 153–166, 168–173, 191, 192, 193–198, 199–217, 219–222, 229–239, 241, 244, 245, 247–254, 256–260, 314(1)(d), (f), (g), (j)–(n), (q), (r), (t)–(v), (y)–(zd), (zf)–(zj), (zl), (zn), (2), (4), 319–321,323, 325, 326, 328, 331(1)–(3), 336, 339, 344, 345, 347, 348–352, 357, 359, Schedules 5, 6, and 7, and Parts 4–6 and 8 of Schedule 12 brought into force, on 1 October 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
-- Section 1(2): section 337 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
-- Section 1(2): section 343 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
-- Section 1(2): section 342 brought into force, on 1 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
-- Section 1(2): sections 77 and 77A brought into force, on 1 August 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
-- Section 1(2): sections 18, 19, 75, 75A, 75B, 113A, Part 6A, sections 299A, 362, and Schedules 1A and 11 brought into force on 1 May 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
-- Section 1(2): section 67B, Part 12, sections 228, 314(1)(w), 341, and Schedule 4 brought into force, on 1 October 2000, by the [Fisheries Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/182-fisheries-act-commencement-order-2000.md#DLM7921) (SR 2000/182).
-- Section 1(2): section 314(1)(zo) and (3) brought into force, on 1 December 1999, by the [Fisheries Act 1996 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md#DLM302381) (SR 1999/380).
-- Section 1(2): sections 312 and 313 brought into force, on 1 October 1998, by the [Fisheries Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/251-fisheries-act-commencement-order-1998.md#DLM258036) (SR 1998/251).
-- Section 1(2): sections 30–41, 44–49, 51–55, Part 7, sections 283–293, 356, 363, 364, and Part 9 of Schedule 12 brought into force, on 1 October 1997, by the [Fisheries Act Commencement Order (No 2) 1997](../../../secondary-legislation/pco-drafted/1997/171-fisheries-act-commencement-order-no-2-1997.md#DLM238091) (SR 1997/171).
-- Section 1(2): section 369 and Part 4 of Schedule 9 brought into force, on 1 April 1997, by the [Fisheries Act Commencement Order 1997](../../../secondary-legislation/pco-drafted/1997/40-fisheries-act-commencement-order-1997.md#DLM228400) (SR 1997/40).
-- Section 1(2): Parts 1, 2, 3, and 9, sections 187–190, Part 14, sections 276–282, 294–311, 314(1)(h), (i), (o), (p), (s), (ze), (zk), (zm), 316–318, 322, 324, 327, 329, 330, 334, 335, 353, 360, 361, 365–368, 370, Schedules 1, 2, and 3, Parts 1–3 of Schedule 9, Schedule 10, and Parts 1–3 and 7 of Schedule 12 brought into force, on 1 October 1996, by the [Fisheries Act Commencement Order (No 2) 1996](../../../secondary-legislation/pco-drafted/1996/255-fisheries-act-commencement-order-no-2-1996.md#DLM224022) (SR 1996/255).
-- Section 1(2): sections 354 and 355 brought into force, on 23 August 1996, by the [Fisheries Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/235-fisheries-act-commencement-order-1996.md#DLM223364) (SR 1996/235).
+- Section 1(2): section 314(1)(e) brought into force for all purposes, on 11 July 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md#DLM130978) of the Fisheries Act Commencement Order 2002 (SR 2002/167).
+- Section 1(2): sections 17, 20–24, 42, 43, 50, 59–61, 66, 67, 68, 72, 74, 76, 80–89, 91–93, 94, 96–98, 102–108, 110–113, 124, 127–130, 132–138, 139, 140, 141–152, 153–166, 168–173, 191, 192, 193–198, 199–217, 219–222, 229–239, 241, 244, 245, 247–254, 256–260, 314(1)(d), (f), (g), (j)–(n), (q), (r), (t)–(v), (y)–(zd), (zf)–(zj), (zl), (zn), (2), (4), 319–321,323, 325, 326, 328, 331(1)–(3), 336, 339, 344, 345, 347, 348–352, 357, 359, Schedules 5, 6, and 7, and Parts 4–6 and 8 of Schedule 12 brought into force, on 1 October 2001, by [clause 2(4)](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) of the Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 1(2): section 337 brought into force, on 30 September 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) of the Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 1(2): section 343 brought into force, on 30 September 2001, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23111) of the Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 1(2): section 342 brought into force, on 1 September 2001, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23111) of the Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 1(2): sections 77 and 77A brought into force, on 1 August 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) of the Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Section 1(2): sections 18, 19, 75, 75A, 75B, 113A, Part 6A, sections 299A, 362, and Schedules 1A and 11 brought into force on 1 May 2001, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23111) of the Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 1(2): section 67B, Part 12, sections 228, 314(1)(w), 341, and Schedule 4 brought into force, on 1 October 2000, by [clause 2](../../../secondary-legislation/pco-drafted/2000/182-fisheries-act-commencement-order-2000.md#DLM7926) of the Fisheries Act Commencement Order 2000 (SR 2000/182).
+- Section 1(2): section 314(1)(zo) and (3) brought into force, on 1 December 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md#DLM302386) of the Fisheries Act 1996 Commencement Order 1999 (SR 1999/380).
+- Section 1(2): sections 312 and 313 brought into force, on 1 October 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/251-fisheries-act-commencement-order-1998.md#DLM258041) of the Fisheries Act Commencement Order 1998 (SR 1998/251).
+- Section 1(2): sections 30–41, 44–49, 51–55, Part 7, sections 283–293, 356, 363, 364, and Part 9 of Schedule 12 brought into force, on 1 October 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/171-fisheries-act-commencement-order-no-2-1997.md#DLM238096) of the Fisheries Act Commencement Order (No 2) 1997 (SR 1997/171).
+- Section 1(2): section 369 and Part 4 of Schedule 9 brought into force, on 1 April 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/40-fisheries-act-commencement-order-1997.md#DLM228405) of the Fisheries Act Commencement Order 1997 (SR 1997/40).
+- Section 1(2): Parts 1, 2, 3, and 9, sections 187–190, Part 14, sections 276–282, 294–311, 314(1)(h), (i), (o), (p), (s), (ze), (zk), (zm), 316–318, 322, 324, 327, 329, 330, 334, 335, 353, 360, 361, 365–368, 370, Schedules 1, 2, and 3, Parts 1–3 of Schedule 9, Schedule 10, and Parts 1–3 and 7 of Schedule 12 brought into force, on 1 October 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/255-fisheries-act-commencement-order-no-2-1996.md#DLM224027) of the Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
+- Section 1(2): sections 354 and 355 brought into force, on 23 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/235-fisheries-act-commencement-order-1996.md#DLM223369) of the Fisheries Act Commencement Order 1996 (SR 1996/235).
 - Section 1(2A): inserted, on 9 September 1999, by [section 1(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39253) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 </details>
@@ -117,7 +117,7 @@ An Act—
 
 **chief executive** means, subject to [section 296C](#DLM399512) and any other enactment, the chief executive for the time being of the Ministry, which chief executive has, with the authority of the Prime Minister, assumed responsibility for this Act
 
-**coastal marine area** and **coastal permit** have the meanings given to those terms by section 2(1) of the Resource Management Act 1991
+**coastal marine area** and **coastal permit** have the meanings given to those terms by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **commercial fisher**—
 
@@ -285,7 +285,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **harvested species** means any fish, aquatic life, or seaweed that may for the time being be taken with lawful authority
 
-**hazardous substance** has the same meaning as it has in section 2(1) of the Hazardous Substances and New Organisms Act 1996
+**hazardous substance** has the same meaning as it has in [section 2(1)](30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996
 
 **high seas** means the waters outside the national fisheries jurisdiction of any country
 
@@ -377,7 +377,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - (b) a person who is ordinarily resident in New Zealand; or
 - (c) a body corporate established by or under New Zealand law
 
-**New Zealand ship** has the same meaning as in section 2(1) of the Ship Registration Act 1992
+**New Zealand ship** has the same meaning as in [section 2(1)](../1992/89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
 **Northland scallop** means any scallop found in the Northland scallop fishery
 
@@ -520,7 +520,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **specified functions, duties, or powers**, in relation to an approved service delivery organisation, has the meaning given to it by [section 296A](#DLM399503)
 
-**sports fish** has the same meaning as in section 2(1) of the Conservation Act 1987
+**sports fish** has the same meaning as in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
 **standards and specifications** means standards and specifications issued under [section 296O](#DLM399544)
 
@@ -938,7 +938,7 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 #### 12 Consultation
 
-(1) Before doing anything under any of [sections 11(1), 11(4)](#DLM395397), [11A(1)](#DLM395502), [13(1), 13(4), 13(7)](#DLM395507) , [14(1), 14(3), 14(6)](#DLM395514) , [14B(1)](#DLM395520), [15(1), and 15(2)](#DLM395524) or recommending the making of an Order in Council under [section 13(9)](#DLM395507) or [section 14(8)](#DLM395514) or [section 14A(1)](#DLM395518), the Minister shall—
+(1) Before doing anything under any of [sections 11(1), 11(4)](#DLM395397), [11A(1)](#DLM395502), [13(1), 13(4), 13(7)](#DLM395507) , [14(1), 14(3), 14(6)](#DLM395514), [14B(1)](#DLM395520), [15(1), and 15(2)](#DLM395524) or recommending the making of an Order in Council under [section 13(9)](#DLM395507) or [section 14(8)](#DLM395514) or [section 14A(1)](#DLM395518), the Minister shall—
 
 - (a) consult with such persons or organisations as the Minister considers are representative of those classes of persons having an interest in the stock or the effects of fishing on the aquatic environment in the area concerned, including Maori, environmental, commercial, and recreational interests; and
 - (b) provide for the input and participation of tangata whenua having—
@@ -1448,7 +1448,7 @@ where—
 
 (1) If the total allowable commercial catch for any stock has been increased under [section 20](#DLM395549) and any person (in this section called an **eligible person**) holds preferential allocation rights for that stock, the chief executive shall deduct from every person owning quota for that stock as at the date the increase takes effect the number of quota shares calculated in accordance with the following formula:
 
-![Mathematical formula](88-fisheries-act-1996/act_nzl_pub.1996_088_bdy_pt.iv_sg.213_s.23_ss.1_eqn.223_gph.224_v1.jpg)
+a × {1 − \[b ÷ (b + c)\]} = d
 
 where—
 
@@ -1483,7 +1483,7 @@ where—
 
 (4) The amount of an eligible person's preferential allocation right must be reduced in accordance with the following formula:
 
-![Mathematical formula](88-fisheries-act-1996/fisheriess23g2.jpg)
+(a ÷ b) × c = d
 
 where—
 
@@ -2762,7 +2762,7 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 - (b) the individuals with control of the relevant overseas person collectively have business experience and acumen relevant to that overseas investment:
 - (c) the relevant overseas person has demonstrated financial commitment to the overseas investment:
 - (d) all the individuals with control of the relevant overseas person are of good character:
-- (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1441529) or [16](../2009/51-immigration-act-2009.md#DLM1441529) of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
+- (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1441529) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
 - (f) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register:
 - (g) the granting of consent is in the national interest, as determined by the relevant Ministers under [section 57H](#DLM396316).
 
@@ -3533,6 +3533,12 @@ The explanatory note of an Order in Council made under [section 74(7)](#DLM39651
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+2020-01-01
+
+[Fisheries (Schedule 8) Order 2018](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72472)
+
+This order is deemed revoked at the end of 2019 unless confirmed prior to that date. Confirmed with drafter to interpret “the end of 2019” as “the end of 31 December 2019”, see also s 47C(3)(d) of the Legislation Act 2012 (KB 23/08/18)
 
 <details><summary>Amendment history</summary>
 
@@ -4400,7 +4406,7 @@ the person shall on the expiration of that period be deemed to have admitted the
 - (f) seaweed of the class Rhodophyceae while it is unattached and cast ashore; or
 - (g) samples of fish, aquatic life, or seaweed under the authority of [sections 304](../2014/32-food-act-2014.md#DLM2996434) and [312](../2014/32-food-act-2014.md#DLM2996442) of the Food Act 2014 by a food safety officer as defined in that Act or by a person assisting such an officer; or
 - (h) samples of fish, aquatic life, or seaweed under the authority of section 6 of the Meat Act 1981 by an inspector as defined in that Act or by a person assisting such an inspector; or
-- (ha) samples of fish, aquatic life, or seaweed under the authority of Part 7 of the Animal Products Act 1999 by an animal product officer or official assessor as defined in that Act, or by a person assisting such an officer or assessor; or
+- (ha) samples of fish, aquatic life, or seaweed under the authority of [Part 7](../1999/93-animal-products-act-1999.md#DLM35200) of the Animal Products Act 1999 by an animal product officer or official assessor as defined in that Act, or by a person assisting such an officer or assessor; or
 - (i) fish, aquatic life, or seaweed under the authority of a foreign fishing vessel licence issued under [section 83](#DLM396597); or
 - (j) fish, aquatic life, or seaweed in accordance with a freshwater fish farming licence issued under the [Freshwater Fish Farming Regulations 1983](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755) or a marine farming permit or spat catching permit issued or granted under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or this Act.
 
@@ -7387,7 +7393,7 @@ The object of [sections 175 to 185](#DLM397959) is to make, in relation to areas
 - (a) as a source of food; or
 - (b) for spiritual or cultural reasons,—
 
-better provision for the recognition of rangatiratanga and of the right secured in relation to fisheries by [Article II](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356011) of the Treaty of Waitangi.
+better provision for the recognition of rangatiratanga and of the right secured in relation to fisheries by Article II of the Treaty of Waitangi.
 
 1983 No 14 [s 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1989 No 159 s 74
 
@@ -7651,6 +7657,12 @@ because of the colour, race, or ethnic or national origins of that person or of 
   - (i) the person is an individual other than a commercial fisher; and
   - (ii) the person satisfies the court that the fish, aquatic life, or seaweed was taken otherwise than for the purpose of sale:
 - (b) is liable to the penalty specified in [section 252(5)](#DLM398820) in every other case.
+
+2020-06-29
+
+[Fisheries (Marsden Bank and Mair Bank Temporary Closure) Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/97-fisheries-marsden-bank-and-mair-bank-temporary-closure-notice-2018.md)
+
+Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 years after it comes into force \[29 June 2018\] (unless sooner revoked).
 
 <details><summary>Amendment history</summary>
 
@@ -8727,7 +8739,7 @@ In this subpart, unless the context otherwise requires,—
 
 (2) If the holder of the permit wishes to undertake aquaculture activities authorised by the permit, the holder must provide to each affected quota owner compensation for the loss of value of the owner's affected quota as determined by an arbitrator appointed in accordance with [section 186ZO](#DLM4075835).
 
-(3) In subsection (2), **quota owner** means a person who is a registered quota owner as at 5 pm on the date on which the relevant reservation is notified in the *Gazette* under [section 186H(2)(a)](#DLM398360).
+(3) In subsection (2), **quota owner** means a person who is a registered quota owner as at 5 pm on the date on which the relevant reservation is notified in the *Gazette* under [section 186H(2)(a)](#DLM398301).
 
 <details><summary>Amendment history</summary>
 
@@ -12996,7 +13008,7 @@ For the purpose of this Act, the chief executive may from time to time, by notic
 - (a) any provision of this Act that contains or provides for measures to ensure sustainability (including sustainability measures, conditions on permits, special permits, or licences for the purpose of ensuring sustainability, and the varying of any total allowable commercial catch as a direct consequence of a variation in the corresponding total allowable catch); or
 - (b) any provision of this Act that contains or provides for measures relating to the introduction of a stock to the quota management system (including the setting of the total allowable commercial catch and transitional provisions for bringing under this Act any species or classes of fish, aquatic life, or seaweed that were, immediately before the commencement of [Part 4](#DLM395527), subject to [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983); or
 - (ba) any provision of this Act providing or having the effect that catch history ceases to be the basis for quota allocation for any stock or species; or
-- (c) any of [sections 11](#DLM395397), [13](#DLM395507), [14](#DLM395514), [15](#DLM395524), [16](#DLM395525), [19](#DLM395540), [22](#DLM395553), [23](#DLM395556), [25](#DLM395567), [26](#DLM395578), [29A](#DLM395591), [45](#DLM395977), [47](#DLM395984), [52](#DLM396034), [53](#DLM396055), [54](#DLM396060), [56](#DLM396068) to [58B](#DLM396332), [67](#DLM396382), [67A](#DLM396396), [81](#DLM396590), [82](#DLM396595), [147](#DLM397678), [148](#DLM397680), [163](#DLM397925), [289](#DLM399387), [319](#DLM399980), [320](#DLM399982), [321](#DLM399983), [329](#DLM399992), [338](#DLM400418), [339](#DLM400419), [340](#DLM400421), [347A](#DLM400462), [352](#DLM400486), [362](#DLM400718), [367](#DLM400738), [368](#DLM400739), [369](#DLM400746), [369A](#DLM400748), [369B](#DLM400750), [369C](#DLM400752), [369D](#DLM400754), [369E](#DLM400756), [369F](#DLM400758), and [369T](#DLM400798); or
+- (c) any of [sections 11](#DLM395397), [13](#DLM395507), [14](#DLM395514), [15](#DLM395524), [16](#DLM395525), [19](#DLM395540), [22](#DLM395553), [23](#DLM395556), [25](#DLM395567), [26](#DLM395578), [29A](#DLM395591), [45](#DLM395977), [47](#DLM395984), [52](#DLM396034), [53](#DLM396055), [54](#DLM396060), [56 to 58B](#DLM396068), [67](#DLM396382), [67A](#DLM396396), [81](#DLM396590), [82](#DLM396595), [147](#DLM397678), [148](#DLM397680), [163](#DLM397925), [289](#DLM399387), [319](#DLM399980), [320](#DLM399982), [321](#DLM399983), [329](#DLM399992), [338](#DLM400418), [339](#DLM400419), [340](#DLM400421), [347A](#DLM400462), [352](#DLM400486), [362](#DLM400718), [367](#DLM400738), [368](#DLM400739), [369](#DLM400746), [369A](#DLM400748), [369B](#DLM400750), [369C](#DLM400752), [369D](#DLM400754), [369E](#DLM400756), [369F](#DLM400758), and [369T](#DLM400798); or
 - (d) any provision of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) that is amended or enacted by this Act—
 
 shall be regarded as making the Crown liable to pay compensation or damages to any person.
@@ -13102,9 +13114,9 @@ after consulting with such persons or organisations as the Minister considers ar
 
 (1) The following provisions of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) are hereby repealed:
 
-- (a) [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (the interpretation section):
-- (b) [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section 3 of the Fisheries Amendment Act 1986) (which provides that the Act binds the Crown):
-- (c) [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (which relates to the application of the Act to the exclusive economic zone):
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d)–(zo) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)*.
 
 (2) The following enactments are hereby consequentially repealed:
@@ -13146,7 +13158,9 @@ after consulting with such persons or organisations as the Minister considers ar
 
 <details><summary>Amendment history</summary>
 
-- Section 314(1)(a), (b), (c): not yet in force.
+- Section 314(1)(a): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 314(1)(b): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 314(1)(c): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 314(1)(x): repealed (without coming into force), on 1 January 2005, by [section 19(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
 - Section 314(4): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
 
@@ -13441,15 +13455,13 @@ A provision of any regulation made under this Act, or of any notice made under [
 
 #### 338 Transitional fishing year for packhorse rock lobster
 
-(1) Notwithstanding [section 2](#DLM394199), for the purpose of this Act and the Fisheries (Catch Against Quota) Regulations 1993, the period of 18 months commencing on 1 April next following the commencement of this section is hereby deemed to be a fishing year in relation to packhorse rock lobster (*Jasus verreauxi*).
-
-(2) Notwithstanding [section 2](#DLM394199), for the purposes of this Act and the Fisheries (Catch Against Quota) Regulations 1993, the fishing year for packhorse rock lobster (*Jasus verreauxi*) shall, after the expiration of the fishing year defined by subsection (1), be a period of 12 months commencing on 1 October in every year.
-
 <details><summary>Amendment history</summary>
 
-- Section 338: not yet in force.
+- Section 338: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM400419"></a>
 
@@ -18716,6 +18728,8 @@ see section 1(2)–(4)
 
 (5) *Amendment(s) incorporated in the principal Act(s)*.
 
+<a id="LMS11349"></a>
+
 ## Part 2 Repeals, consequential amendments, and transitional provisions
 
 <a id="DLM3206812"></a>
@@ -18761,6 +18775,8 @@ see section 2
 (1) This Act comes into force on 1 October 2004, except for sections 37(3) and 59.
 
 (2) Sections 37(3) and 59 come into force on the day on which this Act receives the Royal assent.
+
+<a id="LMS11350"></a>
 
 ## Part 1 Amendments to principal Act
 
@@ -18823,7 +18839,11 @@ This Act is the [Overseas Investment Act 2005](../2005/82-overseas-investment-ac
 
 </details>
 
+<a id="LMS11352"></a>
+
 ## Part 2 Consent and conditions regime
+
+<a id="LMS11351"></a>
 
 ### Subpart 7 Transitional provisions and amendments to other enactments
 
@@ -18929,9 +18949,13 @@ Any recognition of a person as a notified user under section 104(2) of the princ
 
 see section 2
 
+<a id="LMS11353"></a>
+
 #### 1 Title
 
 This Act is the [Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794400).
+
+<a id="LMS11354"></a>
 
 #### 2 Commencement
 
@@ -18939,13 +18963,19 @@ This Act is the [Fisheries (Foreign Charter Vessels and Other Matters) Amendment
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS11356"></a>
+
 #### 3 Principal Act
 
 This Act amends the Fisheries Act 1996 (the **principal Act**).
 
+<a id="LMS11359"></a>
+
 ## Part 1 Registration of fishing vessels
 
 ### Amendments taking effect on 1 May 2016
+
+<a id="LMS11358"></a>
 
 #### 9 Saving and transitional provisions
 
@@ -18968,6 +18998,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 12](../2016/104-statutes-amendment-act-2016.md#DLM6623803)
 
