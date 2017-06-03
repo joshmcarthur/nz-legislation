@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 3 June 2017
 
 **Assent:** 3 December 1985
 
@@ -4544,8 +4544,8 @@ but does not include money deposited in any account that is—
 
 - (d) a Home Layby Account within the meaning of the Post Office Act 1959; or
 - (e) a Home Ownership Account within the meaning of the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md); or
-- (f) a Farm Ownership Account within the meaning of the [Farm Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md); or
-- (g) a Fishing Vessel Ownership Account within the meaning of the [Fishing Vessel Ownership Savings Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md)
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
 
 **bank** means—
 
@@ -4607,6 +4607,8 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1) **amount payable** paragraph (f): repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 43(1) **amount payable** paragraph (g): repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 43(1) **bank** paragraph (a): repealed (with effect on 1 July 1994), on 14 September 1994, by [section 6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 43(1) **bank** paragraph (b): repealed (with effect on 1 July 1994), on 14 September 1994, by [section 6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 43(1) **bank** paragraph (c): repealed (with effect on 1 July 1994), on 14 September 1994, by [section 6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
@@ -7481,6 +7483,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 345–371](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832898)
 
