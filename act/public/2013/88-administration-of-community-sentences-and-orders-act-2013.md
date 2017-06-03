@@ -9,11 +9,19 @@ assent: "2013-10-22"
 
 # Administration of Community Sentences and Orders Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/88-administration-of-community-sentences-and-orders-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/88-administration-of-community-sentences-and-orders-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/88-administration-of-community-sentences-and-orders-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/88/en/2013-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/88-administration-of-community-sentences-and-orders-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/88-administration-of-community-sentences-and-orders-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/88-administration-of-community-sentences-and-orders-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/88/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 22 October 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Corrections and the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -274,8 +282,6 @@ The following section is inserted after [section 20](../2002/9-sentencing-act-20
 
 > - (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable and not later than 72 hours after the sentence is imposed unless the start date of the sentence has been deferred under section 20A(2)(b), in which case the offender must report not later than 72 hours after that date:
 
-.
-
 <a id="DLM4088232"></a>
 
 #### 18 New section 54AA inserted
@@ -298,8 +304,6 @@ The following section is inserted after [section 54](../2002/9-sentencing-act-20
 [Section 54F(1)](../2002/9-sentencing-act-2002.md#DLM136036) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable and not later than 72 hours after the sentence is imposed unless the start date of the sentence has been deferred under section 20A(2)(b), in which case the offender must report not later than 72 hours after that date:
-
-.
 
 <a id="DLM4088235"></a>
 
@@ -377,8 +381,6 @@ The following section is inserted after [section 54K](../2002/9-sentencing-act-2
 > - (b) the offender must report in person to a probation officer in the probation area in which the offender resides—
 >   - (i) as soon as practicable and not later than 24 hours after the sentence is imposed unless the 24 hours elapses on a weekend or a public holiday, in which case the offender must report on the next working day; or
 >   - (ii) not later than 24 hours after the start date of the sentence if the sentence has been deferred under section 20A(2)(b) unless the 24 hours elapses on a weekend or a public holiday, in which case the offender must report on the next working day:
-
-.
 
 (2) [Section 69E(1)](../2002/9-sentencing-act-2002.md#DLM136072) is amended by adding the following paragraph:
 
@@ -489,8 +491,6 @@ The following section is inserted after [section 69J](../2002/9-sentencing-act-2
 (1) [Section 80C(2)](../2002/9-sentencing-act-2002.md#DLM136403) is amended by inserting the following paragraph after paragraph (d):
 
 > - (da) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain within the area defined by the probation officer; and
-
-.
 
 (2) [Section 80C](../2002/9-sentencing-act-2002.md#DLM136403) is amended by inserting the following subsection after subsection (5):
 
@@ -722,9 +722,7 @@ refer to section 2(2): section 43 so far as it relates to section 80ZGD only
 
 #### 45 Imposition of conditions on release of offender sentenced to imprisonment for short term
 
-(1) [Section 93](../2002/9-sentencing-act-2002.md#DLM136469) is amended by repealing subsection (2A) and substituting the following subsection:
-
-> (2A) The court may specify that any standard conditions or special conditions expire on the date that is a specified period of up to 12 months but no less than 6 months after the sentence expiry date.
+(1) *\[Repealed\]*
 
 (2) [Section 93](../2002/9-sentencing-act-2002.md#DLM136469) is amended by inserting the following subsection after subsection (2A):
 
@@ -735,6 +733,12 @@ OIC
 [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
 
 refer to section 2(3): Section 45(1) only comes into force on a date appointed by the OIC
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM4088261"></a>
 
@@ -936,20 +940,20 @@ Refer to section 2(1): comes into force on the day that is 3 months after the da
 
 Refer to section 2(1): comes into force on the day that is 3 months after the date on which it receives the Royal assent
 
-**Legislative history**
+**Reprints notes**
 
-2011-10-14 Introduction (Bill 339–1)
+### 1 General
 
-2012-05-08 First reading and referral to Law and Order Committee
+This is a reprint of the Administration of Community Sentences and Orders Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-10-30 Report of Law and Order Committee (Bill 339–2)
+### 2 Legal status
 
-2013-03-20 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-09-26 Committee of the whole House
+### 3 Editorial and format changes
 
-2013-10-15 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-10-22 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Corrections and the Ministry of Justice.
+Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
