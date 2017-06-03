@@ -2,32 +2,40 @@
 title: "Statutes Repeal Act 1907"
 work: "act/public/1907/40"
 number: "1907 No 40"
-assent: "1907-11-19"
+assent: "1907-11-18"
 ---
 
 <a id="DLM136288"></a>
 
 # Statutes Repeal Act 1907
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/40-statutes-repeal-act-1907.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1907/40-statutes-repeal-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/40/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/40-statutes-repeal-act-1907.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1907/40-statutes-repeal-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/40/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 19 November 1907
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered in the Ministry of Justice.
 
-AN ACT for promoting the Revision of the Statute Law by repealing Enactments which have ceased to be in Force or have become unnecessary.
+<details><summary>Amendment history</summary>
+
+- Statutes Repeal Act 1907: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+An Act for promoting the revision of the Statute Law by repealing enactments which have ceased to be in force or have become unnecessary.
 
 <a id="DLM136292"></a>
 
 ## Preamble
 
-WHEREAS it is expedient that certain enactments which may be regarded as spent, or have ceased to be in force otherwise than by express specific repeal by Parliament, or have by lapse of time or otherwise become unnecessary, should be expressly and specifically repealed:
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Whereas it is expedient that certain enactments which may be regarded as spent, or have ceased to be in force otherwise than by express specific repeal by Parliament, or have by lapse of time or otherwise become unnecessary, should be expressly and specifically repealed:
 
 <a id="DLM136295"></a>
 
-#### 1 Short Title
+#### 1 Short title
 
 This Act may be cited as the Statutes Repeal Act 1907.
 
@@ -155,7 +163,21 @@ The enactments and parts of enactments described in the Schedule hereto are here
 | --- | --- | --- |
 | This Schedule is reprinted only to the extent that it affects Provincial Acts and Ordinances. |  |  |
 | Parts of the balance have been omitted by the following enactments: |  |  |
-| 1942 No 13 | The Reserves and Other Lands Disposal Act 1942 | s [19](../1942/13-reserves-and-other-lands-disposal-act-1942.md#DLM235184) |
-| 1962 No 49 | The Reserves and Other Lands Disposal Act 1962 | s [14(1)](../1962/49-reserves-and-other-lands-disposal-act-1962.md#DLM340390) |
-| 1985 No 2(P) | The National Bank of New Zealand Act 1985(P) | s [8(b)](../../private/1985/2-national-bank-of-new-zealand-act-1985.md#DLM111891) |
-| 1987 No 7(L) | The Auckland Domain Act 1987 | s [15](../../local/1987/7-auckland-domain-act-1987.md#DLM78188) |
+| 1942 No 13 | The Reserves and Other Lands Disposal Act 1942 | [s 19](../1942/13-reserves-and-other-lands-disposal-act-1942.md#DLM235184) |
+| 1962 No 49 | The Reserves and Other Lands Disposal Act 1962 | [s 14(1)](../1962/49-reserves-and-other-lands-disposal-act-1962.md#DLM340390) |
+| 1985 No 2(P) | The National Bank of New Zealand Act 1985(P) | [s 8(b)](../../private/1985/2-national-bank-of-new-zealand-act-1985.md#DLM111891) |
+| 1987 No 7(L) | The Auckland Domain Act 1987 | [s 15](../../local/1987/7-auckland-domain-act-1987.md#DLM78188) |
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Statutes Repeal Act 1907 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
