@@ -2,40 +2,48 @@
 title: "Liverpool and London and Globe Insurance Company Act 1879"
 work: "act/private/1879/5"
 number: "1879 No 5"
-assent: "1879-12-19"
+assent: "1879-12-18"
 ---
 
 <a id="DLM90305"></a>
 
 # Liverpool and London and Globe Insurance Company Act 1879
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1879/5-liverpool-and-london-globe-insurance-company-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1879/5-liverpool-and-london-globe-insurance-company-act-1879.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1879/5-liverpool-and-london-globe-insurance-company-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/private/1879/5/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1879/5-liverpool-and-london-globe-insurance-company-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1879/5-liverpool-and-london-globe-insurance-company-act-1879.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1879/5-liverpool-and-london-globe-insurance-company-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/private/1879/5/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 19 December 1879
 
-An Act to give effect in this Colony to the Alteration of the Name of “The Liverpool and London Fire and Life Insurance Company,” and to enable “The Liverpool and London and Globe Insurance Company” to sue and be sued in the Name of the Company, and for other Purposes connected therewith.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+<details><summary>Amendment history</summary>
+
+- Liverpool and London and Globe Insurance Company Act 1879: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+An Act to give effect in this Colony to the alteration of the name of “The Liverpool and London Fire and Life Insurance Company,” and to enable “The Liverpool and London and Globe Insurance Company” to sue and be sued in the name of the Company, and for other purposes connected therewith.
 
 <a id="DLM90309"></a>
 
 ## Preamble
 
-WHEREAS in the year one thousand eight hundred and thirty-six a company or association was established in England, by the name of “The Liverpool Fire and Life Insurance Company,” for the purposes of making and effecting insurances on houses, warehouses, and buildings, shipping in port, goods, wares, and merchandise, farming stock, utensils, and property of all descriptions against loss or damage by fire, insurances on lives and survivorships, the sale and purchase of annuities, reversions, and contingent interests, and the endowment of children, and generally to carry on the business usually called or known as fire and life insurance and all matters connected therewith; and upon the establishment of the said company or association a deed of settlement was made dated the twenty-first day of May, one thousand eight hundred and thirty-six:
+Whereas in the year 1836 a company or association was established in England, by the name of “The Liverpool Fire and Life Insurance Company,” for the purposes of making and effecting insurances on houses, warehouses, and buildings, shipping in port, goods, wares, and merchandise, farming stock, utensils, and property of all descriptions against loss or damage by fire, insurances on lives and survivorships, the sale and purchase of annuities, reversions, and contingent interests, and the endowment of children, and generally to carry on the business usually called or known as fire and life insurance and all matters connected therewith; and upon the establishment of the said company or association a deed of settlement was made dated 21 May 1836:
 
-And whereas, by an Act of the Imperial Parliament passed in the eleventh year of the reign of her present Majesty intituled “An Act to change the Name of “The Liverpool Fire Insurance Company” and for other Purposes relating thereto”, the name of the said Company was changed to “The Liverpool and London Fire and Life Insurance Company,” and a supplement deed of settlement was made by the said Company dated the twenty-eighth day of February, one thousand eight hundred and fifty-one:
+And whereas, by an Act of the Imperial Parliament passed in the 11th year of the reign of her present Majesty intituled “An Act to change the name of “The Liverpool Fire Insurance Company” and for other Purposes relating thereto,” the name of the said Company was changed to “The Liverpool and London Fire and Life Insurance Company,” and a supplement deed of settlement was made by the said Company dated 24 February 1851:
 
-And whereas, by virtue of the powers in that behalf given by the said supplementary deed of settlement to the Board of Directors for the time being of the said Company, a local Board of Directors of the said Company was, in the year one thousand eight hundred and fifty-three, duly appointed in the City of Sydney, in the Colony of New South Wales, for carrying on and managing in Australia, including New Zealand and Tasmania, the business of the said Company and all matters connected therewith, and for other purposes in connection with the affairs of the said Company:
+And whereas, by virtue of the powers in that behalf given by the said supplementary deed of settlement to the Board of Directors for the time being of the said Company, a local Board of Directors of the said Company was, in the year 1853, duly appointed in the City of Sydney, in the Colony of New South Wales, for carrying on and managing in Australia, including New Zealand and Tasmania, the business of the said Company and all matters connected therewith, and for other purposes in connection with the affairs of the said Company:
 
 And whereas the said Company has for many years carried on and still continues to carry on such business in New Zealand under the direction of the said local Board in the name of “The Liverpool and London and Globe Insurance Company:”
 
-And whereas, by an Act of the Imperial Parliament passed in the twenty-seventh and twenty-eighth years of the reign of her present Majesty, intituled “An Act to confirm an Agreement for the Amalgamation of the Globe Insurance Company with the Liverpool and London Fire and Life Insurance Company, and to alter the Name of the last-mentioned Company, and for other Purposes,” the name and style of the said Company was changed into and became “The Liverpool and London and Globe Insurance Company:” And whereas it is expedient to enable the said Liverpool and London and Globe Insurance Company to sue and be sued in this colony, and to give effect in this colony to the said change of name of the said Company, and to remove all doubts as to the effect of the said change of name upon the existing contracts and engagements of the said Company in this colony:
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+And whereas, by an Act of the Imperial Parliament passed in the 27th and 28th years of the reign of her present Majesty, intituled “An Act to confirm an Agreement for the Amalgamation of the Globe Insurance Company with the Liverpool and London Fire and Life Insurance Company, and to alter the name of the last-mentioned Company, and for other Purposes,” the name and style of the said Company was changed into and became “The Liverpool and London and Globe Insurance Company:” And whereas it is expedient to enable the said Liverpool and London and Globe Insurance Company to sue and be sued in this colony, and to give effect in this colony to the said change of name of the said Company, and to remove all doubts as to the effect of the said change of name upon the existing contracts and engagements of the said Company in this colony:
 
 <a id="DLM90316"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is The Liverpool and London and Globe Insurance Company Act 1879.
+The Short Title of this Act is the Liverpool and London and Globe Insurance Company Act 1879.
 
 <a id="DLM90317"></a>
 
@@ -95,7 +103,7 @@ Nothing herein contained shall extend to, or be deemed, constructed, or taken to
 
 #### 11 Power to appoint local trustees
 
-It shall be lawful for the said Company, under the provisions contained in the said deed of settlement and supplemental deed of settlement, to appoint three persons residents of the said colony as local trustees of the property of the said Company in the said colony, in whose names any investments shall be made and taken.
+It shall be lawful for the said Company, under the provisions contained in the said deed of settlement and supplemental deed of settlement, to appoint 3 persons residents of the said colony as local trustees of the property of the said Company in the said colony, in whose names any investments shall be made and taken.
 
 <a id="DLM90327"></a>
 
@@ -105,7 +113,7 @@ When such trustees shall be appointed as aforesaid, the trust moneys, securities
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -113,11 +121,11 @@ When such trustees shall be appointed as aforesaid, the trust moneys, securities
 
 #### 13 Memorial of the names of local agents to be recorded
 
-The said Company shall, within sixty days after the commencement of this Act, cause a memorial of the names of the agent of the said Company in Wellington for the time being, and, in case of the appointment of local trustees as hereinbefore mentioned, then within sixty days after the appointment of such trustees, cause a memorial of the names of such local trustees for the time being of the said Company, in the forms in the Schedule hereto or to the like effect, to be delivered to the Registrar of the High Court at Wellington. And when and as often as any new agent in Wellington or new trustee shall be appointed, then the said Company shall, within thirty days after either of such occurrences, cause a like memorial of the names of the then agent and trustees, including such new agent or trustee in lieu of the agent or trustee in whose place he shall have been appointed, to be delivered as aforesaid. And every such memorial shall be verified by the solemn declaration of the agent of the Company in Wellington, or by a member of the said local Board.
+The said Company shall, within 60 days after the commencement of this Act, cause a memorial of the names of the agent of the said Company in Wellington for the time being, and, in case of the appointment of local trustees as hereinbefore mentioned, then within 60 days after the appointment of such trustees, cause a memorial of the names of such local trustees for the time being of the said Company, in the forms in the [Schedule](#DLM90335) or to the like effect, to be delivered to the Registrar of the High Court at Wellington. And when and as often as any new agent in Wellington or new trustee shall be appointed, then the said Company shall, within 30 days after either of such occurrences, cause a like memorial of the names of the then agent and trustees, including such new agent or trustee in lieu of the agent or trustee in whose place he shall have been appointed, to be delivered as aforesaid. And every such memorial shall be verified by the solemn declaration of the agent of the Company in Wellington, or by a member of the said local Board.
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -125,11 +133,11 @@ The said Company shall, within sixty days after the commencement of this Act, ca
 
 #### 14 Fees to be paid on memorial
 
-There shall be paid to the said Registrar, upon the delivery of every such memorial, the sum of fifty cents; and the said Registrar shall cause every such memorial to be filed and kept in his office, and any person or persons shall from time to time have liberty to search for and inspect such memorial on payment of the sum of ten cents for every search.
+There shall be paid to the said Registrar, upon the delivery of every such memorial, the sum of 50 cents; and the said Registrar shall cause every such memorial to be filed and kept in his office, and any person or persons shall from time to time have liberty to search for and inspect such memorial on payment of the sum of 10 cents for every search.
 
 <details><summary>Amendment history</summary>
 
-- The expressions “fifty cents”, and “ten cents” were substituted, as from 10 July 1967, for the expressions “five shillings”, and “one shilling” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expressions “fifty cents”, and “ten cents” were substituted, as from 10 July 1967, for the expressions “five shillings”, and “one shilling” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -149,16 +157,44 @@ Service upon such agent in Wellington, or upon any one of the local trustees, of
 
 ## Schedule
 
-| MEMORIAL of the name of the agent \[*or* of the names of the trustees, *or* of the agent and trustees, as the case may be\] in New Zealand of the Liverpool and London and Globe Insurance Company to be filed in the High Court of New Zealand pursuant to The Liverpool and London and Globe Insurance Company Act 1879. |  |  |
-| --- | --- | --- |
-|  |  | Trustees |
-|  |  | Agent at Wellington |
-| I, of, do solemnly and sincerely declare that the above memorial contains the name of the present agent in Wellington \[*or* of the trustees, *or* of the agent and trustees, as the case may be\] of the above-named Company in New Zealand. |  |  |
-| Declared at, before me, this day of, 18. |  |  |
-|  | A Justice of the Peace for the Colony of New Zealand. |  |
+**Memorial** of the name of the agent \[*or* of the names of the trustees, *or* of the agent and trustees, as the case may be\] in New Zealand of the Liverpool and London and Globe Insurance Company to be filed in the High Court of New Zealand pursuant to “The Liverpool and London and Globe Insurance Company Act 1879.”
+
+\_\_\_\_
+
+\_\_\_\_ ) Trustees.
+
+\_\_\_\_ )
+
+\_\_\_\_
+
+\_\_\_\_ ) Agent at Wellington.
+
+\_\_\_\_
+
+I,  \_\_\_\_ of \_\_\_\_ , do solemnly and sincerely declare that the above memorial contains the name of the present agent in Wellington \[*or* of the trustees, *or* of the agent and trustees, as the case may be\] of the above-named Company in New Zealand.
+
+Declared at \_\_\_\_ , before me,  \_\_\_\_ this  \_\_\_\_ day of \_\_\_\_ , 18 .
+
+\_\_\_\_
+
+\_\_\_\_ ) A Justice of the Peace for the Colony of New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Liverpool and London and Globe Insurance Company Act 1879 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
