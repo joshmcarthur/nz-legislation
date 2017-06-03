@@ -9,9 +9,19 @@ assent: "1996-06-04"
 
 # Forests Amendment Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/25-forests-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/25-forests-amendment-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/25-forests-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/25-forests-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/25-forests-amendment-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/25-forests-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/25/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 4 June 1996
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+<details><summary>Amendment history</summary>
+
+- Forests Amendment Act 1996: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to amend the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625)
 
@@ -102,3 +112,17 @@ Section [72(1)](../1949/19-forests-act-1949.md#DLM257413) of the principal Act i
 #### 4 Amendments to Co-operative Forestry Companies Act 1978
 
 The Co-operative Forestry Companies Act 1978 is hereby amended by repealing sections 17 and 18 of, and Schedules 2 and 3 to, that Act.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Forests Amendment Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
