@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 3 June 2017
 
 **Assent:** 20 December 1994
 
@@ -18869,8 +18869,8 @@ but does not include money deposited in any account that is—
 
 - (d) a Home Lay-by Account within the meaning of the Post Office Act 1959; or
 - (e) *\[Repealed\]*
-- (f) a Farm Ownership Account within the meaning of the [Farm Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md); or
-- (g) a Fishing Vessel Ownership Account within the meaning of the [Fishing Vessel Ownership Savings Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md)
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
 
 **bank** means—
 
@@ -18919,6 +18919,8 @@ but does not include money deposited in any account that is—
 - Section 157(10) **amount payable** paragraph (c): amended, on 29 August 2011, by [section 186](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389034) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) **amount payable** paragraph (cb): inserted, on 29 August 2011, by [section 186](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389034) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) **amount payable** paragraph (e): repealed, on 2 June 2016, by [section 172(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516226) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 157(10) **amount payable** paragraph (f): repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 157(10) **amount payable** paragraph (g): repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 157(10) **income tax** paragraph (a): replaced (with effect on 1 April 1995), on 23 September 1997, by [section 99(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -22986,6 +22988,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 298–343](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832862)
 
