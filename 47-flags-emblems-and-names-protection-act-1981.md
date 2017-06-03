@@ -2,16 +2,16 @@
 title: "Flags, Emblems, and Names Protection Act 1981"
 work: "act/public/1981/47"
 number: "1981 No 47"
-assent: "1981-10-15"
+assent: "1981-10-14"
 ---
 
 <a id="DLM51357"></a>
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 3 June 2017
 
 **Assent:** 15 October 1981
 
@@ -520,6 +520,27 @@ and, in the context in which it is used or is intended to be used, is not likely
 
 </details>
 
+<a id="DLM7303303"></a>
+
+#### 20AAA Unauthorised use of King George the Fifth Memorial Children’s Health Camps Federation emblem
+
+(1) In this section, **Foundation** means the charitable trust established by deed dated 31 March 1999 with the name Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development.
+
+(2) Despite the repeal of [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999, the emblem of the King George the Fifth Memorial Children's Health Camps Federation is to be the emblem of the Foundation.
+
+(3) No person may,—
+
+- (a) for the purposes of sale, apply or cause to be applied to any article the emblem of the Foundation or any colourable imitation of that emblem without the prior written consent of the Foundation; or
+- (b) knowing that the emblem of the Foundation or any colourable imitation of that emblem has been applied to any article without the prior written consent of the Foundation, sell that article, cause it to be sold, offer or expose that article for sale, or cause it to be offered or exposed for sale.
+
+(4) A person who contravenes subsection (3) commits an offence and is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 20AAA: inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
 <a id="DLM52236"></a>
 
 #### 20A Unauthorised use of emblems, words, and names relating to Olympic Games and Commonwealth Games
@@ -584,15 +605,18 @@ Nothing in this Act shall limit or affect any of the enactments specified in [Sc
 
 #### 24 General penalty
 
-Every person who commits an offence against this Act is liable on conviction,—
+(1) Every person who commits an offence against this Act is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000 and, where the offence is a continuing one, to a further fine not exceeding $5,000 for every day during which the offence has continued.
 
+(2) This section does not apply to an offence against [section 20AAA](#DLM7303303).
+
 <details><summary>Amendment history</summary>
 
 - Section 24: replaced, on 19 December 1998, by [section 3](../1998/121-flags-emblems-and-names-protection-amendment-act-1998.md#DLM19323) of the Flags, Emblems, and Names Protection Amendment Act 1998 (1998 No 121).
-- Section 24: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(2): inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
 
@@ -722,7 +746,6 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 | **Enactment or order** | **Emblem, name, or words protected** |
 | --- | --- |
 | Broadcasting Act 1976: section 15 | Broadcasting Corporation of New Zealand |
-| Children’s Health Camps Board Dissolution Act 1999: [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) | Emblem of the King George the Fifth Memorial Children’s Health Camps Federation |
 | [Commonwealth Games Symbol Protection Act 1974](../1974/23-commonwealth-games-symbol-protection-act-1974.md#DLM412734) | The Xth British Commonwealth Games symbol |
 | Cultural Property (Protection in Armed Conflict) Act 2012: [section 36](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559913) | Distinctive emblem of the Convention for the Protection of Cultural Property in the Event of Armed Conflict |
 | Gambling Act 2003: [section 267](../2003/51-gambling-act-2003.md#DLM209780) | New Zealand Lotteries Commission |
@@ -733,7 +756,6 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 | Museum of New Zealand Te Papa Tongarewa Act 1992: [section 23](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260265) | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
 | National War Memorial Act 1992: [section 15](../1992/20-national-war-memorial-act-1992.md#DLM260656) | National War Memorial, War Memorial, Carillon, and Hall of Memories |
 | New Zealand Antarctic Institute Act 1996: [section 11](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390299) | New Zealand Antarctic Institute, Ross Dependency Research Committee, New Zealand Antarctic Programme |
-| New Zealand Export-Import Corporation Act 1974: section 30 | New Zealand Export-Import Corporation |
 | New Zealand Film Commission Act 1978: [section 34](../1978/61-new-zealand-film-commission-act-1978.md#DLM23059) | New Zealand Film Commission |
 | New Zealand International Convention Centre Act 2013: [section 15](../2013/92-new-zealand-international-convention-centre-act-2013.md#DLM5362248) | New Zealand International Convention Centre, NZICC |
 | Prohibited Marks Order 1957 (SR 1957/179) | Green Cross for Safety symbol |
@@ -749,7 +771,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 
 - Schedule 3 Building Performance Guarantee Corporation Act 1977: section 37: repealed, on 1 January 1988, by [section 2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) of the Finance Act 1987 (1987 No 200).
 - Schedule 3 Children’s Health Camps Act 1972: section 39: repealed, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
-- Schedule 3 Children’s Health Camps Board Dissolution Act 1999: section 14: inserted, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Schedule 3 Children’s Health Camps Board Dissolution Act 1999: section 14: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 3 Consumer Council Act 1966: section 35: repealed, on 1 January 1989, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/144-consumer-council-act-repeal-act-1988.md) of the Consumer Council Act Repeal Act 1988 (1988 No 144).
 - Schedule 3 Cultural Property (Protection in Armed Conflict) Act 2012: inserted, on 1 July 2013, by [section 46](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559930) of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
 - Schedule 3 Development Finance Corporation of New Zealand Act 1986: section 13: repealed, on 23 September 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) of the Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141).
@@ -763,6 +785,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 - Schedule 3 Museum of New Zealand Te Papa Tongarewa Act 1992: section 23: inserted, on 1 July 1992, by [section 33(1)](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260279) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 - Schedule 3 National War Memorial Act 1992: section 15: inserted, on 1 July 1992, by [section 16](../1992/20-national-war-memorial-act-1992.md#DLM260658) of the National War Memorial Act 1992 (1992 No 20).
 - Schedule 3 New Zealand Antarctic Institute Act 1996: section 11: inserted, on 1 July 1996, by [section 18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
+- Schedule 3 New Zealand Export-Import Corporation Act 1974: section 30: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 3 New Zealand International Convention Centre Act 2013: section 15: inserted, on 19 November 2013, by [section 19](../2013/92-new-zealand-international-convention-centre-act-2013.md#DLM5362252) of the New Zealand International Convention Centre Act 2013 (2013 No 92).
 - Schedule 3 Police Regulations 1949 (Reprinted with amendments Nos 1–24: SR 1985/259): regulation 93B: repealed, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Schedule 3 Post Office Act 1959: section 65: repealed, on 1 January 1988, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/115-post-office-act-repeal-act-1987.md) of the Post Office Act Repeal Act 1987 (1987 No 115).
@@ -858,6 +881,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
