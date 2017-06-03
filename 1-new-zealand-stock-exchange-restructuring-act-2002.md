@@ -9,9 +9,9 @@ assent: "2002-02-22"
 
 # New Zealand Stock Exchange Restructuring Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/private/2002/1/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/private/2002/1/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 3 June 2017
 
 **Assent:** 22 February 2002
 
@@ -20,6 +20,12 @@ assent: "2002-02-22"
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Stock Exchange Restructuring Act 2002: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM120803"></a>
 
@@ -462,6 +468,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
