@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 3 June 2017
 
 **Assent:** 26 August 2013
 
@@ -673,7 +673,6 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Fisheries Act 1996 | [ss 181](../1996/88-fisheries-act-1996.md#DLM397965), [221](../1996/88-fisheries-act-1996.md#DLM398660) |
 | Forest and Rural Fires Act 1977 | [ss 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), [64A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) |
 | Gambling Act 2003 | [s 225](../2003/51-gambling-act-2003.md#DLM209716) |
-| Hawke's Bay Earthquake Act 1931 | [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md) |
 | Hazardous Substances and New Organisms Act 1996 | [ss 3](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382987), [61](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384400) |
 | Health Act 1956 | [s 124](../1956/65-health-act-1956.md#DLM308459) |
 | Health and Safety in Employment Act 1992 | [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) |
@@ -690,7 +689,6 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Maori Reserved Land Act 1955 | [s 74](../1955/38-maori-reserved-land-act-1955.md#DLM290438) |
 | Maritime Transport Act 1994 | [ss 58](../1994/104-maritime-transport-act-1994.md#DLM335738), [235](../1994/104-maritime-transport-act-1994.md#DLM337295), 246E, 246F, and [cl 10](../1994/104-maritime-transport-act-1994.md#DLM339541) of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 | [ss 95](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263841), [104](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263870) |
-| Mortgagors and Lessees Rehabilitation Act 1936 | [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) |
 | New Zealand Public Health and Disability Act 2000 | [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) |
 | Niue Act 1966 | [s 75](../1966/38-niue-act-1966.md#DLM375568) |
 | Petroleum Demand Restraint Act 1981 | [s 4](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44028) |
@@ -718,6 +716,12 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Treaty of Waitangi Act 1975 | [cl 8](../1975/114-treaty-of-waitangi-act-1975.md#DLM435886) of Schedule 2 |
 | Veterinarians Act 2005 | [s 48](../2005/126-veterinarians-act-2005.md#DLM364295) |
 | War Pensions Act 1954 | [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM1566193"></a>
 
@@ -850,5 +854,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
