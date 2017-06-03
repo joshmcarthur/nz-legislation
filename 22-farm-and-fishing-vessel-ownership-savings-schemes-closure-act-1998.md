@@ -9,11 +9,23 @@ assent: "1998-05-22"
 
 # Farm and Fishing Vessel Ownership Savings Schemes (Closure) Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/22-farm-and-fishing-vessel-ownership-savings-schemes-closure-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/22-farm-and-fishing-vessel-ownership-savings-schemes-closure-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/22-farm-and-fishing-vessel-ownership-savings-schemes-closure-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/22/en/1998-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/22-farm-and-fishing-vessel-ownership-savings-schemes-closure-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/22-farm-and-fishing-vessel-ownership-savings-schemes-closure-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/22-farm-and-fishing-vessel-ownership-savings-schemes-closure-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/22/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 22 May 1998
 
 **Commencement:** see section 1(2)
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Farm and Fishing Vessel Ownership Savings Schemes (Closure) Act 1998: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to close the savings schemes provided for by the Farm Ownership Savings Act 1974 and the Fishing Vessel Ownership Savings Act 1977
 
@@ -159,4 +171,16 @@ The principal Act is amended by inserting, after [section 29](https://github.com
 >
 > If a depositor with a Fishing Vessel Ownership Account makes any deposit into that Account on or after 30 June 1998, the provisions of Parts 1 and 2 continue to apply to that depositor and that Account, unless and until the Account is closed under section 30.
 
-This Act is administered by the Treasury.
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Farm and Fishing Vessel Ownership Savings Schemes (Closure) Act 1998 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
