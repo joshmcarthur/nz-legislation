@@ -9,15 +9,13 @@ assent: "2007-07-31"
 
 # Parole Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/28-parole-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/28-parole-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/28-parole-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/28/en/2007-10-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/28-parole-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/28-parole-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/28-parole-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/28/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 3 June 2017
 
 **Assent:** 31 July 2007
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Justice and Department of Corrections.
 
@@ -59,11 +57,7 @@ OIC
 
 #### 4 Interpretation
 
-(1) Section [4(1)](../2002/10-parole-act-2002.md#DLM137641) is amended by inserting the following definitions in their appropriate alphabetical order:
-
-> **initial period** means the period that commenced on 30 June 2002 and ended with the close of the day that is immediately before the commencement of section 48 of the Parole Amendment Act 2007
->
-> **parole guidelines** means parole guidelines made by the Sentencing Council under the Sentencing Council Act 2007.
+(1) *\[Repealed\]*
 
 (2) Section [4(1)](../2002/10-parole-act-2002.md#DLM137641) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -71,22 +65,7 @@ OIC
 >
 > **standard extended supervision conditions** means the standard extended supervision conditions set out in section 107JA.
 
-.
-
-(3) Section [4(1)](../2002/10-parole-act-2002.md#DLM137641) is amended by repealing the definitions of **long-term sentence** and **short-term sentence** and substituting the following definitions:
-
-> **long-term sentence** means a sentence of imprisonment that is—
->
-> - (a) a determinate sentence, whenever imposed, that is longer than 12 months (subject to subsection (3)); or
-> - (b) an indeterminate sentence, whenever imposed; or
-> - (c) a notional single sentence that is longer than 12 months (subject to subsection (3))
->
-> **short-term sentence** means a sentence of imprisonment that is—
->
-> - (a) a determinate sentence, whenever imposed, of 12 months or less (subject to subsection (3)); or
-> - (b) a notional single sentence of 12 months or less (subject to subsection (3))
-
-.
+(3) *\[Repealed\]*
 
 (4) Section [4(1)](../2002/10-parole-act-2002.md#DLM137641) is amended by repealing the definitions of **detention conditions**, **home detention**, and **standard detention conditions**.
 
@@ -94,11 +73,15 @@ OIC
 
 (6) The definition of **variation** in section [4(1)](../2002/10-parole-act-2002.md#DLM137641) is amended by omitting “or detention conditions”.
 
-(7) Section [4](../2002/10-parole-act-2002.md#DLM137641) is amended by adding the following subsections:
+(7) *\[Repealed\]*
 
-> (3) For the purpose only of classifying a sentence (including a notional single sentence) in terms of the definitions of long-term sentence or short-term sentence, the length of every determinate sentence imposed in the initial period is deemed to be reduced by one half.
->
-> (4) To avoid any doubt, subsection (3) is limited to the purpose stated in that subsection and does not otherwise affect the length of the sentence.
+<details><summary>Amendment history</summary>
+
+- Section 4(1): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 4(3): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 4(7): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM411050"></a>
 
@@ -222,8 +205,6 @@ The following sections are inserted after section [13](../2002/10-parole-act-200
 
 > - (ab) residential restrictions:
 
-.
-
 <a id="DLM411064"></a>
 
 #### 12 Electronic monitoring
@@ -270,9 +251,13 @@ Section [23](../2002/10-parole-act-2002.md#DLM138489) is repealed and the follow
 
 #### 16 Early referral and consideration for parole
 
-(1) Section [25(1)](../2002/10-parole-act-2002.md#DLM138491) is amended by omitting “exceptional circumstances” and substituting “special circumstances relating to the offender”.
+<details><summary>Amendment history</summary>
 
-(2) Section [25(5)(b)](../2002/10-parole-act-2002.md#DLM138491) is amended by inserting “(as that section was in force in the initial period)” after “section 86”.
+- Section 16: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM411070"></a>
 
@@ -621,8 +606,6 @@ Section [57(2)](../2002/10-parole-act-2002.md#DLM138875) is amended by inserting
 >   - (ii) a suitable residence in an area in which a residential restriction scheme is operated by the chief executive is no longer available; or
 >   - (iii) the offender no longer wishes to be subject to residential restrictions; or
 
-.
-
 <a id="DLM411405"></a>
 
 #### 40 Making interim recall order
@@ -653,8 +636,6 @@ Section [67(2)](../2002/10-parole-act-2002.md#DLM139302) is amended by inserting
 
 > - (aa) a decision under section 13AB to make, or refuse to make, a confidentiality order; or
 > - (aab) a decision under section 13AE to vary or rescind, or to refuse to vary or rescind, a confidentiality order; or
-
-.
 
 <a id="DLM411409"></a>
 
@@ -700,36 +681,25 @@ Section [73(2)](../2002/10-parole-act-2002.md#DLM139310) is amended by omitting 
 
 #### 48 Non-parole periods
 
-(1) Section [84](../2002/10-parole-act-2002.md#DLM139336) is amended by repealing subsections [(1)](../2002/10-parole-act-2002.md#DLM139336) and [(2)](../2002/10-parole-act-2002.md#DLM139336) and substituting the following subsections:
+<details><summary>Amendment history</summary>
 
-> (1) The non-parole period of a long-term sentence (being a determinate sentence other than a notional single sentence or a sentence to which subsection (2) applies) is,—
->
-> - (a) if the sentence is imposed after the initial period, 12 months or two-thirds of the length of the sentence (whichever is longer):
-> - (b) if the sentence is imposed in the initial period, one-third of the length of the sentence.
->
-> (2) The non-parole period of a sentence in respect of which the court has imposed a minimum term of imprisonment (whether under section 86 (as in force in the initial period), 89, or 103 of the Sentencing Act 2002) is the minimum term imposed.
+- Section 48: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-(2) Section [84(5)](../2002/10-parole-act-2002.md#DLM139336) is amended by repealing paragraph [(a)](../2002/10-parole-act-2002.md#DLM139336) and substituting the following paragraph:
+</details>
 
-> - (a) every short-term sentence within the notional single sentence must be treated as if it had a non-parole period of—
->   - (i) two-thirds of its length, if the sentence is imposed after the initial period:
->   - (ii) one-third of its length, if the sentence is imposed in the initial period; and.
+*\[Repealed\]*
 
 <a id="DLM411416"></a>
 
 #### 49 New section 86 substituted
 
-Section [86](../2002/10-parole-act-2002.md#DLM139339) is repealed and the following section substituted:
+<details><summary>Amendment history</summary>
 
-> #### 86 Release date of sentence
->
-> (1) The release date of every determinate sentence, including every notional single sentence, is its sentence expiry date.
->
-> (2) For the purpose of applying subsection (1), the length of every short-term sentence imposed in the initial period (other than any such sentence imposed in that period that forms part of a notional single sentence that is a long-term sentence) is deemed to be reduced by one half.
->
-> (3) An indeterminate sentence does not have a release date.
->
-> (4) This section is subject to section 87.
+- Section 49: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM411418"></a>
 
@@ -738,8 +708,6 @@ Section [86](../2002/10-parole-act-2002.md#DLM139339) is repealed and the follow
 (1) Section [91(5)](../2002/10-parole-act-2002.md#DLM139346) is amended by repealing paragraph [(a)](../2002/10-parole-act-2002.md#DLM139346) and substituting the following paragraph:
 
 > - (a) under legal custody in accordance with the Corrections Act 2004 and serving a sentence of imprisonment; or
-
-.
 
 (2) Section [91](../2002/10-parole-act-2002.md#DLM139346) is amended by repealing subsection [(6)](../2002/10-parole-act-2002.md#DLM139346) and substituting the following subsection:
 
@@ -783,8 +751,6 @@ Section [107A(c)](../2002/10-parole-act-2002.md#DLM139605) is amended by omittin
 (1) Section [107B(2)](../2002/10-parole-act-2002.md#DLM139607) is amended by inserting the following paragraph after paragraph [(o)](../2002/10-parole-act-2002.md#DLM139607):
 
 > - (oa) section 135 (indecent assault), but only if the victim of the offence was under the age of 16 at the time of the offence:
-
-.
 
 (2) Section [107B(2)(v)](../2002/10-parole-act-2002.md#DLM139607) is repealed.
 
@@ -953,23 +919,17 @@ Section [107Q(1)](../2002/10-parole-act-2002.md#DLM139654) is amended by inserti
 
 > - (da) to monitor the compliance by offenders with their release conditions in accordance with section 29B:
 
-.
-
 <a id="DLM411439"></a>
 
 #### 67 New sections 109A and 109B inserted
 
-The following sections are inserted after section [109](../2002/10-parole-act-2002.md#DLM139685):
+<details><summary>Amendment history</summary>
 
-> #### 109A Board must follow parole guidelines
->
-> (1) In directing the release of an offender and imposing any conditions on an offender, the Board must follow any parole guidelines that are relevant to the offender's case unless the Board is satisfied that it would be contrary to the interests of justice to do so.
->
-> (2) Whenever the Board declines to follow relevant parole guidelines, the Board must state in writing in its order or determination why it considers that following the guidelines would be contrary to the interests of justice.
->
-> #### 109B Application of parole guidelines
->
-> A parole guideline applies to the release of an offender on or after the date on which the guideline comes into force, whether or not the guideline was in force when the offender's sentence was imposed or when the offence to which the sentence relates was committed.
+- Section 67: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM411442"></a>
 
@@ -1048,8 +1008,6 @@ The following heading and sections are inserted after section [118](../2002/10-p
 >
 > 1908 No 25 s 9
 
-.
-
 <a id="DLM411451"></a>
 
 #### 72 Transitional provisions relating to home detention
@@ -1094,16 +1052,18 @@ Sections [44](../2002/10-parole-act-2002.md#DLM138844), [47](../2002/10-parole-a
 
 (2) In relation to an extended supervision order made before the commencement of this section and to the person in respect of whom it is made, each reference to standard extended supervision conditions in sections [107J](../2002/10-parole-act-2002.md#DLM139635) and [107K](../2002/10-parole-act-2002.md#DLM139638) must be read as a reference to standard release conditions.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Parole Amendment Act 2007. It incorporates all the amendments to the Parole Amendment Act 2007 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Parole Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 [Parole Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/256-parole-amendment-act-2007-commencement-order-2007.md#DLM972250) (SR 2007/256)
