@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 3 June 2017
 
 **Assent:** 18 December 1986
 
@@ -955,8 +955,6 @@ Quotable Value Limited
 
 Solid Energy New Zealand Limited
 
-Terralink NZ Limited
-
 Transpower New Zealand Limited
 
 <details><summary>Amendment history</summary>
@@ -999,7 +997,7 @@ Transpower New Zealand Limited
 - Schedule 1 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239991) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Schedule 1 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by [section 4(1)](../1990/20-finance-act-1990.md#DLM203567) of the Finance Act 1990 (1990 No 20).
 - Schedule 1 Television New Zealand Limited: repealed, on 28 February 2003, by [section 30](../2003/1-television-new-zealand-act-2003.md#DLM184021) of the Television New Zealand Act 2003 (2003 No 1).
-- Schedule 1 Terralink NZ Limited: inserted, on 1 July 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/165-state-owned-enterprises-order-1996.md#DLM214439) of the State-Owned Enterprises Order 1996 (SR 1996/165).
+- Schedule 1 Terralink NZ Limited: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 1 Timberlands West Coast Limited: repealed, on 1 May 2011, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Tourist Hotel Corporation of New Zealand: repealed, on 23 March 1990, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Schedule 1 Tourist Hotel Corporation of New Zealand Limited: repealed, on 15 June 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
@@ -1042,8 +1040,6 @@ Quotable Value Limited
 
 Solid Energy New Zealand Limited
 
-Terralink NZ Limited
-
 Transpower New Zealand Limited
 
 <details><summary>Amendment history</summary>
@@ -1084,7 +1080,7 @@ Transpower New Zealand Limited
 - Schedule 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239991) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Schedule 2 Telecom Corporation of New Zealand Limited: repealed, on 14 June 1990, by [section 4(3)](../1990/20-finance-act-1990.md#DLM203567) of the Finance Act 1990 (1990 No 20).
 - Schedule 2 Television New Zealand Limited: repealed, on 28 February 2003, by [section 30](../2003/1-television-new-zealand-act-2003.md#DLM184021) of the Television New Zealand Act 2003 (2003 No 1).
-- Schedule 2 Terralink NZ Limited: inserted, on 1 July 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/165-state-owned-enterprises-order-1996.md#DLM214439) of the State-Owned Enterprises Order 1996 (SR 1996/165).
+- Schedule 2 Terralink NZ Limited: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 2 Timberlands West Coast Limited: repealed, on 1 May 2011, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 2 Trans Power New Zealand Limited: repealed, on 21 November 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/299-state-owned-enterprises-transpower-new-zealand-limited-order-1997.md#DLM242248) of the State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
 - Schedule 2 Transmission Holdings Limited: repealed, on 22 March 2007, by [clause 5(3)(a)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426136) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
@@ -1125,8 +1121,6 @@ For the purposes of [section 27C](#DLM98403), the following provisions of [Part 
 For the purposes of [section 27C](#DLM98403), [section 23(1)(b)](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
 
 > - (ii) a statement that the land is to be resumed under section 27C of the State-Owned Enterprises Act 1986 pursuant to a recommendation of the Waitangi Tribunal; and
-
-.
 
 <a id="DLM3924963"></a>
 
@@ -2398,6 +2392,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
+
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
@@ -2451,8 +2447,6 @@ State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/2
 [State-Owned Enterprises Amendment Act 1996](../1996/82-state-owned-enterprises-amendment-act-1996.md#DLM394107) (1996 No 82)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
-
-State-Owned Enterprises Order 1996 (SR 1996/165): [clause 2](../../../secondary-legislation/pco-drafted/1996/165-state-owned-enterprises-order-1996.md#DLM214439)
 
 State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md)
 
