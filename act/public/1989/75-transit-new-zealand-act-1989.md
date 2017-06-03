@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 3 June 2017
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -61,6 +61,11 @@ Title
 
 **Agency** means the New Zealand Transport Agency established under [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
+**Auckland Harbour Bridge** means the bridge structure across the Waitemata Harbour, Auckland, between Birkenhead and Westhaven, that carries the road between the State Highway route positions 01N-0414/09.02 and 01N-0414/10.82, and includes all associated road approaches and on-ramps and off-ramps, but does not include—
+
+- (a) any land or water over which the bridge passes on a structure where there is air space between the land or water and the structure:
+- (b) any building, structure, or other work not forming part of the bridge (which includes any building, structure, or work exclusively used for purposes other than the carriage of motor vehicles) or not forming part of such road approaches, on-ramps, or off-ramps
+
 **Commissioner** means the Commissioner of Police
 
 **council-controlled organisation** means a council-controlled organisation within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
@@ -80,6 +85,8 @@ Title
 **Minister** means the Minister of Transport
 
 **Ministry** means the Ministry of Transport
+
+**motor vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **motorway**—
 
@@ -124,6 +131,7 @@ Title
 - Section 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **approved**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **approved safety (administration) programme**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) **Auckland Harbour Bridge**: inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **Board**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **capital project**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -141,6 +149,7 @@ Title
 - Section 2(1) **Land Transport Safety Authority**: repealed, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **local authority trading enterprise**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **motor vehicle**: inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 2(1) **national land transport strategy** or **strategy**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **national roading programme**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **National Roads Account** or **Account**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -2383,6 +2392,44 @@ and is liable on conviction to a fine not exceeding $500.
 
 </details>
 
+<a id="DLM7303409"></a>
+
+#### 87A Auckland Harbour Bridge
+
+The Auckland Harbour Bridge is declared to be a motorway within the meaning of this Act, and the provisions of this Act and of any other Act and of any regulations relating to motorways accordingly apply to the Auckland Harbour Bridge.
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+<a id="DLM7303410"></a>
+
+#### 87B Auckland Harbour Bridge to be properly lighted
+
+The Agency must at all times ensure that the Auckland Harbour Bridge is adequately lighted so as to provide for the safety of ships and aircraft in the vicinity of the Auckland Harbour Bridge.
+
+<details><summary>Amendment history</summary>
+
+- Section 87B: inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+<a id="DLM7303411"></a>
+
+#### 87C Installation of services on Auckland Harbour Bridge
+
+(1) No person or body may provide, install, maintain, or repair any water main, gas pipe, or other pipe, or any power or telecommunications line, wire, or cable on the Auckland Harbour Bridge without the consent of the Agency, which may be given subject to such conditions as the Agency considers necessary for the protection and safety of the Auckland Harbour Bridge and of traffic using the Auckland Harbour Bridge.
+
+(2) The person or body responsible for any installation on the Auckland Harbour Bridge must pay to the Agency an annual amount for the use of the Auckland Harbour Bridge as may be agreed upon by the Agency and the person or body.
+
+<details><summary>Amendment history</summary>
+
+- Section 87C: inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
 ### Limited access roads
 
 <a id="DLM175464"></a>
@@ -3277,6 +3324,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 13](../2016/104-statutes-amendment-act-2016.md#DLM6623812)
 
