@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 3 June 2017
 
 **Assent:** 3 October 1981
 
@@ -5629,7 +5629,15 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 (4) Notwithstanding the repeal of any enactment by this section or by section 15(2) of the Public Works Amendment Act 1973, every railway the construction of which has been authorised or deemed to have been authorised under any such enactment or by any enactment continued in force by any such enactment shall be deemed to have been authorised to be constructed under [section 164](#DLM47748), and so much of the Acts as are set out in Schedule 9 of the Public Works Act 1928 shall continue in force and operate as if such repeal had not been made.
 
+(5) Despite the repeal of the [Southland Electricity Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017, [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) of the Southland Electricity Act 1993 (which relates to the modification of [sections 40 to 42](#DLM46055) of this Act) continues to apply to the transfer of land or an interest in land to the company pursuant to the Southland Electricity Act 1993 as if that section had not been repealed.
+
 1928 No 21 s 346; 1973 No 44 s 15; 1974 No 144 [s 12(9)](../1974/144-maori-purposes-act-1974.md#DLM430443)
+
+<details><summary>Amendment history</summary>
+
+- Section 248(5): inserted, on 3 June 2017, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM48605"></a>
 
@@ -6377,6 +6385,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [Part 3](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669503)
 
