@@ -9,9 +9,21 @@ assent: "1944-12-12"
 
 # Statutes Amendment Act 1944
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/25-statutes-amendment-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1944/25-statutes-amendment-act-1944.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1944/25-statutes-amendment-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/public/1944/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/25-statutes-amendment-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1944/25-statutes-amendment-act-1944.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1944/25-statutes-amendment-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/public/1944/25/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 12 December 1944
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Statutes Amendment Act 1944: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to amend certain enactments of the Parliament of New Zealand
 
@@ -467,3 +479,17 @@ This Act may be cited as the Statutes Amendment Act 1944.
 #### 71
 
 *\[Repealed\]*
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Statutes Amendment Act 1944 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
