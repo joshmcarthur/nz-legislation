@@ -9,9 +9,9 @@ assent: "2010-11-22"
 
 # Rugby World Cup 2011 (Empowering) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2014-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/123/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 December 2014
+**Version as at:** 3 June 2017
 
 **Assent:** 22 November 2010
 
@@ -25,7 +25,7 @@ This Act is administered by the Ministry of Business, Innovation, and Employment
 
 <details><summary>Amendment history</summary>
 
-- Rugby World Cup 2011 (Empowering) Act 2010: expired, on 4 December 2014, by [section 9(2)](#DLM2902227).
+- Rugby World Cup 2011 (Empowering) Act 2010: repealed (after expiring on 4 December 2014), on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
 
@@ -2240,6 +2240,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
