@@ -9,11 +9,23 @@ assent: "1987-07-20"
 
 # Public Safety Conservation Act Repeal Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/181/en/1987-07-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/181/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 20 July 1987
 
 **Commencement:** see section 1(2)
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Public Safety Conservation Act Repeal Act 1987: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to repeal the Public Safety Conservation Act 1932
 
@@ -39,4 +51,16 @@ The following enactments are hereby repealed:
 - (d) section 84(2) of the Civil Defence Act 1983:
 - (e) so much of [Schedule 1](../1986/114-constitution-act-1986.md#DLM94264) of the Constitution Act 1986 as relates to the Public Safety Conservation Act 1932.
 
-This Act is administered by the Department of Justice.
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Public Safety Conservation Act Repeal Act 1987 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
