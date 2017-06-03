@@ -9,17 +9,17 @@ assent: "2002-10-17"
 
 # Sport and Recreation New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/38/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 3 June 2017
 
 **Assent:** 17 October 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Sport and Recreation New Zealand.
 
@@ -287,46 +287,71 @@ The Minister may not give a direction to the Agency under [section 103](../2004/
 
 ### Nominations advisory group
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
 <a id="DLM157190"></a>
 
 #### 18 Nominations advisory group
 
-(1) The Minister must appoint a nominations advisory group after the first vacancy occurs in the membership of the board that is deemed to have been appointed under [section 14](#DLM157181).
+<details><summary>Amendment history</summary>
 
-(2) The Minister may alter the nominations advisory group.
+- Section 18: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157191"></a>
 
 #### 19 Functions of nominations advisory group
 
-The functions of the nominations advisory group are to—
+<details><summary>Amendment history</summary>
 
-- (a) recommend to the Minister persons to be appointed as members of the board; and
-- (b) advise the Minister concerning the membership of the board.
+- Section 19: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157192"></a>
 
 #### 20 Nominations advisory group’s recommendations and advice
 
-(1) This section applies to decisions made by the Minister concerning the membership of the board after the appointment of the nominations advisory group.
+<details><summary>Amendment history</summary>
 
-(2) The Minister must, before making a decision to which this section applies, take into account the nominations advisory group’s recommendations and advice concerning the membership of the board.
+- Section 20: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-(3) The acts and decisions of the board are valid even if the appointment of any member is defective as a result of a breach of subsection (2) by the Minister.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157193"></a>
 
 #### 21 Membership of nominations advisory group
 
-(1) The Minister may, at any time, appoint or discharge a member of the nominations advisory group and, if the Minister thinks fit, appoint another member in a discharged member’s place.
+<details><summary>Amendment history</summary>
 
-(2) A member of the nominations advisory group may resign office by notice in writing to the Minister.
+- Section 21: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157194"></a>
 
 #### 22 Nominations advisory group to regulate own procedure
 
-Subject to any direction given by the Minister, the nominations advisory group may regulate its own procedure.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 ### Delegation by board
 
@@ -766,100 +791,129 @@ In addition to the matters in [section 118(2)](../2004/115-crown-entities-act-20
 
 <a id="DLM157672"></a>
 
-## Part 3 Dissolution of Hillary Commission, consequential amendments, and repeal
+## Part 3 Consequential amendments and repeal
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: replaced, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 ### Dissolution of Hillary Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM157674"></a>
 
 #### 53 Hillary Commission dissolved
 
-The Hillary Commission is dissolved.
+<details><summary>Amendment history</summary>
+
+- Section 53: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157675"></a>
 
 #### 54 Assets and liabilities vest in Agency
 
-All rights, assets, liabilities, and debts that the Hillary Commission had immediately before the commencement of this Act are deemed to be the rights, assets, liabilities, and debts of the Agency on that commencement.
+<details><summary>Amendment history</summary>
+
+- Section 54: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157676"></a>
 
 #### 55 Transfer of employees
 
-(1) The Agency and the chief executive of the Ministry of Economic Development may, after consulting the employee concerned, agree to the transfer of an employee from the Office of Tourism and Sport in the Ministry of Economic Development to the Agency.
+<details><summary>Amendment history</summary>
 
-(2) The Agency may, after consulting the employee concerned, transfer a person who is employed by the Hillary Commission immediately before the commencement of this Act to the Agency.
+- Section 55: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157677"></a>
 
 #### 56 Terms and conditions of employment of transferred employees
 
-(1) The employment of a transferred employee must be on terms and conditions no less favourable to the transferred employee than those applying to the employee immediately before the date of the person’s transfer to the Agency.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1)—
+- Section 56: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-- (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and the Agency; but
-- (b) does not apply to a transferred employee who receives any subsequent employment with the Agency.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157678"></a>
 
 #### 57 Continuity of employment
 
-(1) Every transferred employee becomes an employee of the Agency on the date of transfer.
+<details><summary>Amendment history</summary>
 
-(2) However, for the purposes of this Act and every enactment, law, determination, contract, and agreement relating to the employment of the employee,—
+- Section 57: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-- (a) the contract of employment of that employee is deemed to have been unbroken; and
-- (b) the employee’s period of service with the previous employer, and every other period of service of that employee that is recognised by the previous employer as continuous service, is deemed to have been a period of service with the Agency.
+</details>
 
-(3) In this section and [section 58](#DLM157679), **previous employer** means the Ministry of Economic Development or the Hillary Commission (as the case may be).
+*\[Repealed\]*
 
 <a id="DLM157679"></a>
 
 #### 58 Restriction of compensation for technical redundancy
 
-(1) An employee is not entitled to receive any payment or other benefit on the ground that his or her position with the previous employer has ceased to exist if—
+<details><summary>Amendment history</summary>
 
-- (a) the position ceases to exist as a result of the transfer of functions from the previous employer to the Agency; and
-- (b) in connection with the transfer of functions,—
-  - (i) the employee is offered equivalent employment in the Agency (whether or not the employee accepts the offer); or
-  - (ii) the employee is offered, and accepts, other employment in the Agency.
+- Section 58: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-(2) **Equivalent employment** to the employee’s employment with the previous employer is employment in the Agency—
+</details>
 
-- (a) in substantially the same position; and
-- (b) in the same general locality; and
-- (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
-- (d) on terms that treat the period of service with the previous employer (and any other service recognised by the previous employer as continuous service) as if it were continuous service with the Agency.
+*\[Repealed\]*
 
 <a id="DLM157680"></a>
 
 #### 59 Final report and accounts
 
-(1) As soon as reasonably practicable after the commencement of this Act, the Agency must arrange for the final report of the Hillary Commission to be delivered to the Minister.
+<details><summary>Amendment history</summary>
 
-(2) The report must—
+- Section 59: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-- (a) describe the Hillary Commission’s operations for the period beginning on 1 July 2002 and ending immediately before the commencement of this Act; and
-- (b) include—
-  - (i) financial statements of the Hillary Commission prepared, in accordance with [Part 5](../1989/44-public-finance-act-1989.md#DLM162706) of the Public Finance Act 1989, for that period; and
-  - (ii) an audit report prepared by the Auditor-General and a management statement relating to those financial statements.
+</details>
 
-(3) The Minister must present a copy of the report to the House of Representatives under [section 44A](../1989/44-public-finance-act-1989.md#DLM162472) of the Public Finance Act 1989.
+*\[Repealed\]*
 
 <a id="DLM157681"></a>
 
 #### 60 References to Hillary Commission
 
-Unless the context otherwise requires, in any enactment, agreement, deed, instrument, application, notice, or in any other document in force immediately before the commencement of this Act, every reference to the Hillary Commission is, on and after that commencement, to be read as a reference to the Agency.
+<details><summary>Amendment history</summary>
+
+- Section 60: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM157682"></a>
 
 #### 61 Proceedings of Hillary Commission
 
-(1) Any proceedings to which the Hillary Commission is a party before the commencement of this Act may be continued, completed, and enforced by or against the Agency.
+<details><summary>Amendment history</summary>
 
-(2) This section is for the avoidance of doubt.
+- Section 61: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 ### Consequential amendments
 
@@ -973,50 +1027,23 @@ The [Sport, Fitness, and Leisure Act 1987](https://github.com/joshmcarthur/nz-le
 
 *Amendment(s) incorporated in the Act(s)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Sport and Recreation New Zealand Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sport and Recreation New Zealand Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md), [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
