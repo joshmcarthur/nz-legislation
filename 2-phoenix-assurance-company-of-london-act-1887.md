@@ -2,32 +2,40 @@
 title: "Phoenix Assurance Company of London Act 1887"
 work: "act/private/1887/2"
 number: "1887 No 2"
-assent: "1887-11-23"
+assent: "1887-11-22"
 ---
 
 <a id="DLM91522"></a>
 
 # Phoenix Assurance Company of London Act 1887
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) · [Official version](https://www.legislation.govt.nz/act/private/1887/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) · [Official version](https://www.legislation.govt.nz/act/private/1887/2/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 23 November 1887
 
-An Act to enable the Phoenix Assurance Company of London to sue and be sued in the Name of the Company, and for other Purposes connected therewith.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+<details><summary>Amendment history</summary>
+
+- Phoenix Assurance Company of London Act 1887: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+An Act to enable the Phoenix Assurance Company of London to sue and be sued in the name of the company, and for other purposes connected therewith.
 
 <a id="DLM91526"></a>
 
 ## Preamble
 
-WHEREAS in the year one thousand seven hundred and eighty-one a company or association was established in England by the name of “The Phoenix Assurance Company of London,” for the purpose of making and effecting insurances on houses, warehouses, and buildings, shipping in port, goods, wares, and merchandise, farming stock, utensils, and property of all descriptions against loss or damage by fire, and generally to carry on the business usually called or known as fire insurance, and all matters connected therewith; and upon the establishment of the said company or association a deed of settlement was made, dated the twenty-seventh day of December, one thousand seven hundred and eighty-one: And whereas by an Act of the Imperial Parliament, passed in the fifty-third year of the reign of His late Majesty King George III, intituled an “Act to enable the Phoenix Assurance Company of London to sue and be sued in the Name of their Secretary or any Member,” the company were enabled to sue and be sued in the name of their Secretary or any member: And whereas the said company has for several years carried on, and still continues to carry on, such business in New Zealand, under the direction of its General Agent and Attorney, in the name of the Phoenix Assurance Company of London: And whereas it is expedient to enable the said Phoenix Assurance Company of London to sue and be sued in New Zealand in the name of the company:
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Whereas in the year 1781 a company or association was established in England by the name of “The Phoenix Assurance Company of London,” for the purpose of making and effecting insurances on houses, warehouses, and buildings, shipping in port, goods, wares, and merchandise, farming stock, utensils, and property of all descriptions against loss or damage by fire, and generally to carry on the business usually called or known as fire insurance, and all matters connected therewith; and upon the establishment of the said company or association a deed of settlement was made, dated 27 December 1781: And whereas by an Act of the Imperial Parliament, passed in the 53rd year of the reign of His late Majesty King George III, intituled an “Act to enable the Phoenix Assurance Company of London to sue and be sued in the Name of their Secretary or any Member,” the company were enabled to sue and be sued in the name of their Secretary or any member: And whereas the said company has for several years carried on, and still continues to carry on, such business in New Zealand, under the direction of its General Agent and Attorney, in the name of the Phoenix Assurance Company of London: And whereas it is expedient to enable the said Phoenix Assurance Company of London to sue and be sued in New Zealand in the name of the company:
 
 <a id="DLM91529"></a>
 
 #### 1 Short Title
 
-The Short Title of this Act is The Phoenix Assurance Company of London Act 1887.
+The Short Title of this Act is the Phoenix Assurance Company of London Act 1887.
 
 <a id="DLM91530"></a>
 
@@ -75,11 +83,11 @@ Where in any action, suit, or proceeding an affidavit or statutory declaration i
 
 #### 9 Memorial and certificate copy of power of attorney to be filed with Registrar of High Court
 
-The company shall, within sixty days after the commencement of this Act, cause a memorial of the name of the General Agent and Attorney of the company, in the form in the Schedule hereto or to the like effect, together with a certified copy of the instrument appointing him to be such General Agent and Attorney, to be filed with the Registrar of the High Court nearest to the place where the company for the time being shall have its head office in New Zealand; and when and as often as any new General Agent and Attorney in New Zealand of the company shall be appointed, then the company shall, within sixty days after such appointment, cause a like memorial of the name of the new General Agent and Attorney, together with a certified copy of the instrument appointing him to be such new General Agent and Attorney, to be filed as aforesaid; and every such memorial shall be verified by the solemn declaration of the General Agent and Attorney of the company in New Zealand.
+The company shall, within sixty days after the commencement of this Act, cause a memorial of the name of the General Agent and Attorney of the company, in the form in the [Schedule](#DLM91546) or to the like effect, together with a certified copy of the instrument appointing him to be such General Agent and Attorney, to be filed with the Registrar of the High Court nearest to the place where the company for the time being shall have its head office in New Zealand; and when and as often as any new General Agent and Attorney in New Zealand of the company shall be appointed, then the company shall, within 60 days after such appointment, cause a like memorial of the name of the new General Agent and Attorney, together with a certified copy of the instrument appointing him to be such new General Agent and Attorney, to be filed as aforesaid; and every such memorial shall be verified by the solemn declaration of the General Agent and Attorney of the company in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- The references to the “High Court” were substituted, as from 1 April 1980, for references to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The references to the “High Court” were substituted, as from 1 April 1980, for references to the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -87,11 +95,11 @@ The company shall, within sixty days after the commencement of this Act, cause a
 
 #### 10 Company to have an office in the colony
 
-The company shall have a head office or place of business in New Zealand, and for the purposes of this Act the following provisions shall have effect:—
+The company shall have a head office or place of business in New Zealand, and for the purposes of this Act the following provisions shall have effect:
 
-(1) The General Agent and Attorney of the company shall, within sixty days after the commencement of this Act, insert in the New Zealand Gazette, and in at least one public newspaper circulating in the town or place where the head office or place of business of the company in New Zealand is, a notice stating the situation and locality of such office or place of business.
+(1) The General Agent and Attorney of the company shall, within 60 days after the commencement of this Act, insert in the *New Zealand Gazette*, and in at least 1 public newspaper circulating in the town or place where the head office or place of business of the company in New Zealand is, a notice stating the situation and locality of such office or place of business.
 
-(2) Such notice shall be inserted in at least three consecutive issues of such *Gazette* and newspaper.
+(2) Such notice shall be inserted in at least 3 consecutive issues of such *Gazette* and newspaper.
 
 (3) If any change shall be made in the situation or locality of such head office or place of business, the General Agent and Attorney of the company shall cause a like notice of such change to be given in the manner hereinbefore provided.
 
@@ -101,12 +109,13 @@ The company shall have a head office or place of business in New Zealand, and fo
 
 #### 11 Fees to be paid on memorial
 
-There shall be paid to the Registrar of the High Court, upon the filing of every such memorial, the sum of fifty cents, and the said Registrar shall cause every such memorial to be filed and kept in his office, and any person or persons shall from time to time have liberty to search for and inspect such memorial on payment of the sum of one shilling for every search.
+There shall be paid to the Registrar of the High Court, upon the filing of every such memorial, the sum of 50 cents, and the said Registrar shall cause every such memorial to be filed and kept in his office, and any person or persons shall from time to time have liberty to search for and inspect such memorial on payment of the sum of 10 cents for every search.
 
 <details><summary>Amendment history</summary>
 
-- The reference to the High Court was substituted, as from 1 April 1980, for a reference to the Supreme Court pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- The words “fifty cents” were substituted, as from 10 July 1967, for the words “five shillings” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The reference to the High Court was substituted, as from 1 April 1980, for a reference to the Supreme Court pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “fifty cents” were substituted, as from 10 July 1967, for the words “five shillings” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The words “ten cents” were substituted, as from 10 July 2967, for the words “one shilling” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265)Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -126,10 +135,34 @@ Nothing herein contained shall be deemed or construed to incorporate the company
 
 ## Schedule
 
-![Image](2-phoenix-assurance-company-of-london-act-1887/act_nzl_pri.1887_002_end_sch_frm.3_gph.4_v1.jpg) MEMORIAL of the name of the General Agent and Attorney in New Zealand of the Phoenix Assurance Company of London, to be filed in the \[High Court\] of New Zealand pursuant to The Phoenix Assurance Company of London Act 1887: \[Here insert name in full, location of head office, &c\] AB, General Agent and Attorney for the Colony of New Zealand. I, AB, of &c, do solemnly and sincerely declare that the above memorial contains the name of the present General Agent and Attorney of the above-named company in New Zealand. Declared at , this day of , 18 , before me, CD, A Justice of the Peace for the Colony of New Zealand.
+**Memorial** of the name of the General Agent and Attorney in New Zealand of the Phoenix Assurance Company of London, to be filed in the High Court of New Zealand pursuant to The Phoenix Assurance Company of London Act 1887: \[*Here insert name in full, location of head office, &c*\]
+
+A B,<br>General Agent and Attorney for the Colony of New Zealand.
+
+\_\_\_\_
+
+I, A B, of  \_\_\_\_ &c, do solemnly and sincerely declare that the above memorial contains the name of the present General Agent and Attorney of the above-named company in New Zealand.
+
+Declared at \_\_\_\_ , this  \_\_\_\_ day of \_\_\_\_ , 18 , before me,
+
+C D,<br>A Justice of the Peace for the Colony of New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- The reference to the High Court was substituted, as from 1 April 1980, for a reference to the Supreme Court pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The reference to the High Court was substituted, as from 1 April 1980, for a reference to the Supreme Court pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Phoenix Assurance Company of London Act 1887 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
