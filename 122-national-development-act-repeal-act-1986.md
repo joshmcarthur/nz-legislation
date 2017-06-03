@@ -9,11 +9,23 @@ assent: "1986-12-17"
 
 # National Development Act Repeal Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/122-national-development-act-repeal-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/122-national-development-act-repeal-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/122-national-development-act-repeal-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/122/en/1993-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/122-national-development-act-repeal-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/122-national-development-act-repeal-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/122-national-development-act-repeal-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/122/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 17 December 1986
 
 **Commencement:** 17 December 1986
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- National Development Act Repeal Act 1986: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to repeal the National Development Act 1979 and to make provision incidental thereto
 
@@ -100,4 +112,16 @@ by [section 3](#DLM97370), every consent granted by those orders, and every cond
 | The National Development (New Zealand Synthetic Fuels Corporation Limited) Order 1982 | SR 1982/37 |
 | The National Development (Petralgas Chemicals NZ Limited) Order 1981, Amendment No 1 | SR 1986/19 |
 
-This Act is administered by the Ministry of Works and Development. The Ministry of Works and Development has been abolished. See the Ministry of Works and Development Abolition Act 1988 (1988 No 42).
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the National Development Act Repeal Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
