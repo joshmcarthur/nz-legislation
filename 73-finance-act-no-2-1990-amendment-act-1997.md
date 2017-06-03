@@ -9,11 +9,21 @@ assent: "1997-09-23"
 
 # Finance Act (No 2) 1990 Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/73-finance-act-no-2-1990-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/73-finance-act-no-2-1990-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/73-finance-act-no-2-1990-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/73/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/73-finance-act-no-2-1990-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/73-finance-act-no-2-1990-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/73-finance-act-no-2-1990-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/73/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 23 September 1997
 
-This Act is administered in the Treasury
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Finance Act (No 2) 1990 Amendment Act 1997: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to amend the [Finance Act (No 2) 1990](../1990/73-finance-act-no-2-1990.md#DLM214112)
 
@@ -56,3 +66,17 @@ This section inserted s [9A](../1990/73-finance-act-no-2-1990.md#DLM214146) of t
 #### 5 Repeal
 
 Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the [Department of Justice (Restructuring) Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) is consequentially amended by repealing the item relating to section [8(5)(a)](../1990/73-finance-act-no-2-1990.md#DLM214139) of the [Finance Act (No 2) 1990](../1990/73-finance-act-no-2-1990.md#DLM214112).
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Finance Act (No 2) 1990 Amendment Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
