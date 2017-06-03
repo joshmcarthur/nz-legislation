@@ -9,9 +9,19 @@ assent: "1986-06-17"
 
 # Wheat Board Amendment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/25-wheat-board-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/25-wheat-board-amendment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/25-wheat-board-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/25-wheat-board-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/25-wheat-board-amendment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/25-wheat-board-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/25/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 17 June 1986
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+<details><summary>Amendment history</summary>
+
+- Wheat Board Amendment Act 1986: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to amend the Wheat Board Act 1965 to provide a new method of grading wheat, and to provide for the removal of regulatory controls on the wheat and flour industry and the eventual abolition of the New Zealand Wheat Board
 
@@ -206,3 +216,17 @@ whichever occurs first.
 </details>
 
 *\[Repealed\]*
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Wheat Board Amendment Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
