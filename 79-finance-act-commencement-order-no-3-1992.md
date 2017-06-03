@@ -10,9 +10,19 @@ gazetted: "1992-04-16"
 
 # Finance Act Commencement Order (No 3) 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/79/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/79/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This order is administered in the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Finance Act Commencement Order (No 3) 1992: revoked, on 3 June 2017, pursuant to [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 PURSUANT to section [1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the [Finance Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -52,6 +62,20 @@ Section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 Section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) removes the company from Schedule 14 to the Income Tax Act 1976 (which relates to the grouping of tax losses). The company will thus cease to be a State-owned enterprise named in that Schedule on that date.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 April 1992.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Finance Act Commencement Order (No 3) 1992 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
