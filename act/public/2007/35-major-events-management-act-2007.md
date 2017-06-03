@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 3 June 2017
 
 **Assent:** 28 August 2007
 
@@ -85,8 +85,6 @@ In this Act, unless the context otherwise requires,—
 
 **court** means the High Court
 
-**Economic Development Minister** means the Minister responsible for the administration of the [Ministry of Economic Development Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md)
-
 **emblem** means an identifying device, seal, indicium, image, mark, trade mark, badge, symbol, design, logotype, or sign; and includes any printed or other visual representation of the emblem—
 
 - (a) on a flag, banner, sign, or other printed or written material; or
@@ -104,6 +102,8 @@ In this Act, unless the context otherwise requires,—
 **major event sponsor** means a person who has the written authorisation of the major event organiser to make a representation suggesting an association between the major event and that person, or goods or services provided by that person
 
 **major event word** means any word that has been declared by Order in Council under [section 8(1)](#DLM413045) to be a major event word for a major event
+
+**Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
 
 **proper name**, in relation to any town or road or other place, means the name assigned or approved in respect of that place by the New Zealand Geographic Board or the Surveyor-General or a territorial authority under any Act
 
@@ -129,6 +129,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **Economic Development Minister**: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 4 **Minister**: inserted, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 4 **registering authority** paragraph (a): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
@@ -159,11 +161,11 @@ This Act binds the Crown.
 
 #### 7 Declaration of major event
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Economic Development Minister after consultation with the Commerce Minister and the Sports Minister, declare that an event is a major event.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister after consultation with the Commerce Minister and the Sports Minister, declare that an event is a major event.
 
 (2) An Order in Council under subsection (1) must identify the major event and the major event organiser.
 
-(3) The Economic Development Minister may only make a recommendation if—
+(3) The Minister may only make a recommendation if—
 
 - (a) an event organiser has applied for an event to be declared to be a major event under this Act; and
 - (b) the event activities will take place, at least in part, in New Zealand; and
@@ -171,7 +173,7 @@ This Act binds the Crown.
   - (i) successfully and professionally stage and manage the event; and
   - (ii) use all practicable measures available under the existing law to prevent unauthorised commercial exploitation of the major event and to protect its intellectual property and other legal rights (including, for example, registering relevant trade marks).
 
-(4) Before making a recommendation, the Economic Development Minister must take into account whether the event will—
+(4) Before making a recommendation, the Minister must take into account whether the event will—
 
 - (a) attract a large number of international participants or spectators and therefore generate significant tourism opportunities for New Zealand:
 - (b) significantly raise New Zealand's international profile:
@@ -179,6 +181,14 @@ This Act binds the Crown.
 - (d) attract significant sponsorship and international media coverage:
 - (e) attract large numbers of New Zealanders as participants or spectators:
 - (f) offer substantial sporting, cultural, social, economic, or other benefits for New Zealand or New Zealanders.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 7(3): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 7(4): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM413044"></a>
 
@@ -188,23 +198,31 @@ This Act binds the Crown.
 
 #### 8 Declaration of major event emblems and words
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Economic Development Minister, declare any or all of the following:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare any or all of the following:
 
 - (a) an emblem to be a major event emblem:
 - (b) a word, words if combined with other words, or a combination of words to be a major event word or major event words.
 
-(2) The Economic Development Minister may only make a recommendation after consultation with—
+(2) The Minister may only make a recommendation after consultation with—
 
 - (a) the Commerce Minister; and
 - (b) the major event organiser; and
 - (c) persons the Minister considers are likely to be substantially affected by the recommendation.
 
-(3) Before making a recommendation, the Economic Development Minister must take into account the extent to which, in relation to the major event, emblems and words require protection in order to—
+(3) Before making a recommendation, the Minister must take into account the extent to which, in relation to the major event, emblems and words require protection in order to—
 
 - (a) obtain maximum benefits for New Zealanders:
 - (b) prevent unauthorised commercial exploitation at the expense of either a major event organiser or a major event sponsor.
 
 (4) A failure to comply with subsection (2)(c) does not affect the validity of an Order in Council made under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 8(2): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 8(3): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM413046"></a>
 
@@ -362,12 +380,12 @@ The content of the supplement and the advertising within it does not breach sect
 
 #### 16 Declaration of clean zones, clean transport routes, and clean periods
 
-(1) By notice in the *Gazette*, the Economic Development Minister may declare, in relation to a major event, either or both of the following:
+(1) By notice in the *Gazette*, the Minister may declare, in relation to a major event, either or both of the following:
 
 - (a) clean zones, and the clean periods that relate to those clean zones:
 - (b) clean transport routes, and the clean periods that relate to those clean transport routes.
 
-(2) Before issuing a notice, the Economic Development Minister must take into account the extent to which, in relation to the major event, clean zones or clean transport routes, and clean periods, are required in order to—
+(2) Before issuing a notice, the Minister must take into account the extent to which, in relation to the major event, clean zones or clean transport routes, and clean periods, are required in order to—
 
 - (a) obtain maximum benefits for New Zealanders:
 - (b) prevent unauthorised commercial exploitation at the expense of either a major event organiser or a major event sponsor.
@@ -408,7 +426,7 @@ The final game of the Football World Cup is to be held at the rugby stadium loca
 
 The Police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007. Falsgrove Street (between Lismore Street and Stevens Street) will also be closed for parts of that day.
 
-After taking into account the matters set out in section 16(2) and looking at the requirements of the particular event, the Economic Development Minister decides to declare a clean zone and a clean period for the final game of the Football World Cup in accordance with section 16(1).
+After taking into account the matters set out in section 16(2) and looking at the requirements of the particular event, the Minister decides to declare a clean zone and a clean period for the final game of the Football World Cup in accordance with section 16(1).
 
 The Minister declares the clean zone to be the area bordered by, and including, the footpaths on the north side of Stevens Street, the west side of Wilsons Road North (between Stevens Street and Lismore Street), the south side of Lismore Street (between Wilsons Road North and Falsgrove Street), and the west side of Falsgrove Street (between Lismore Street and Stevens Street).
 
@@ -418,7 +436,7 @@ The Minister declares the clean period for this clean zone to start at 12.01 am 
 
 **Example 2: Clean transport routes and clean periods**
 
-In accordance with section 16(1), the Economic Development Minister also decides to declare 2 clean transport routes and a clean period for the final game of the Football World Cup.
+In accordance with section 16(1), the Minister also decides to declare 2 clean transport routes and a clean period for the final game of the Football World Cup.
 
 State Highway 73 and the Christchurch Southern Motorway 73 are declared to be a clean transport route from the point on the Christchurch Southern Motorway that is 5 km in a straight line (in a south-westerly direction) from the corner of Falsgrove and Lismore Street, to the point on State Highway 73 that is 5 km in a straight line (in a south-easterly direction) from the corner of Lismore Street and Wilsons Road North.
 
@@ -432,7 +450,11 @@ The clean period for the clean transport routes is declared to start at 8 am on 
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 16(2): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 16(4)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 16 example 1: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 16 example 2: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
 
@@ -1675,11 +1697,11 @@ Five Ring Olympic symbol with a Fern Leaf
 
 International Olympic Committee
 
+National Olympic Committee
+
 New Zealand Commonwealth Games Team
 
 New Zealand Commonwealth Youth Games Team
-
-National Olympic Committee
 
 New Zealand Olympic and Commonwealth Games Association Incorporated
 
@@ -1706,11 +1728,11 @@ Olympic Gold
 
 <a id="DLM1190472"></a>
 
-#### 2 Any abbreviation, extension, or derivation of the names in [clause 1](#DLM1190431).
+#### 2 Any abbreviation, extension, or derivation of the names in clause 1.
 
 <a id="DLM1190473"></a>
 
-#### 3 Names that have the same meaning as, or a similar meaning to, the names in [clause 1](#DLM1190431).
+#### 3 Names that have the same meaning as, or a similar meaning to, the names in clause 1.
 
 <a id="DLM1190440"></a>
 
@@ -1774,6 +1796,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
