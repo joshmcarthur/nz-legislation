@@ -9,9 +9,9 @@ assent: "1971-11-11"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 3 June 2017
 
 **Assent:** 12 November 1971
 
@@ -5795,16 +5795,14 @@ The purpose of the Discipline Committee is to produce sentencing guidelines for 
   - (v) grounds for departure from the sentencing guidelines; and
 - (b) any functions that are incidental and related to, or consequential on, its functions set out in paragraph (a).
 
-(2) In performing its functions, the Discipline Committee must ensure that any sentencing guidelines it produces are, to the extent that they are applicable, consistent with the following:
-
-- (a) the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); and
-- (b) any guidelines published by the Sentencing Council established under the [Sentencing Council Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md).
+(2) In performing its functions, the Discipline Committee must ensure that any sentencing guidelines it produces are, to the extent that it is applicable, consistent with the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
 
 (3) The Discipline Committee must carry out its functions independently of the Minister.
 
 <details><summary>Amendment history</summary>
 
 - Section 162: substituted, on 1 July 2009, by [section 44](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034268) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 162(2): replaced, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
 
@@ -8137,6 +8135,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
