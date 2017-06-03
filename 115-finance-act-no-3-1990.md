@@ -9,9 +9,9 @@ assent: "1990-08-31"
 
 # Finance Act (No 3) 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/115-finance-act-no-3-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/115-finance-act-no-3-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/115-finance-act-no-3-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/115/en/2001-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/115-finance-act-no-3-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/115-finance-act-no-3-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/115-finance-act-no-3-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/115/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2001
+**Version as at:** 3 June 2017
 
 **Assent:** 31 August 1990
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Finance Act (No 3) 1990: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to make provision with respect to public finances and other matters
 
@@ -178,6 +184,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Dairy Industry Restructuring Act 2001 (2001 No 51): [section 165(4)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM110110)
 
