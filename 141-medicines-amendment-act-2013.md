@@ -9,11 +9,19 @@ assent: "2013-12-04"
 
 # Medicines Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/141-medicines-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/141-medicines-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/141-medicines-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/141/en/2013-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/141-medicines-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/141-medicines-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/141-medicines-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/141/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 4 December 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,15 +35,18 @@ This Act is the Medicines Amendment Act 2013.
 
 #### 2 Commencement
 
-(1) [Sections 5(2)](#DLM4096143), [8](#DLM4096155), [11 to 15](#DLM4096158), [17 to 21](#DLM4096180), [29(1)](#DLM4096195), [32](#DLM4096199), [33(2)](#DLM4096200), and [34](#DLM4096201) come into force on the earlier of the following:
-
-- (a) a date appointed by the Governor-General by Order in Council (and 1 or more Orders in Council may be made bringing different provisions into force on different dates):
-- (b) 1 July 2017.
+(1) *\[Repealed\]*
 
 (2) The rest of this Act comes into force on the earlier of the following:
 
 - (a) a date appointed by the Governor-General by Order in Council (and 1 or more Orders in Council may be made bringing different provisions into force on different dates):
 - (b) 1 July 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM4096111"></a>
 
@@ -73,8 +84,6 @@ Other than ss 5(2), 8, 11–15, 17–21, 29(1), 32, 33(2) & 34. Can be brought i
 > - (d) a registered midwife; or
 > - (e) a designated prescriber
 
-.
-
 (2) The definition of **designated prescriber** in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) is amended by—
 
 - (a) inserting “, nurse practitioner, optometrist,” after “practitioner”; and
@@ -83,8 +92,6 @@ Other than ss 5(2), 8, 11–15, 17–21, 29(1), 32, 33(2) & 34. Can be brought i
 (3) [Section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) is amended by repealing the definition of **medical device** and substituting the following definition:
 
 > **medical device** has the meaning given to it by section 3A
-
-.
 
 (4) Paragraph (a) of the definition of **standing order** in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) is amended by omitting “a practitioner or registered midwife” and substituting “a practitioner, registered midwife, nurse practitioner, or optometrist”.
 
@@ -116,8 +123,6 @@ Other than ss 5(2), 8, 11–15, 17–21, 29(1), 32, 33(2) & 34. Can be brought i
 >
 > **responsible authority** has the meaning given to it in section 5(1) of the Health Practitioners Competence Assurance Act 2003
 
-.
-
 <a id="DLM4096143"></a>
 
 #### 5 Meaning of medicine, new medicine, prescription medicine, and restricted medicine
@@ -140,7 +145,7 @@ Other than ss 5(2), 8, 11–15, 17–21, 29(1), 32, 33(2) & 34. Can be brought i
 >   - (v) any animal remedy; or
 >   - (vi) any substance or article of a kind or belonging to a class that is declared by regulations not to be a medicine for the purposes of this Act.
 
-(2) Paragraph (d) of the definition of **new medicine** in [section 3(3)](../1981/118-medicines-act-1981.md#DLM54687) is amended by omitting “24(5)” and substituting “24AA(2)”.
+(2) *\[Repealed\]*
 
 (3) [Section 3(3)](../1981/118-medicines-act-1981.md#DLM54687) is amended by repealing the definition of **prescription medicine** and substituting the following definition:
 
@@ -154,7 +159,11 @@ Other than ss 5(2), 8, 11–15, 17–21, 29(1), 32, 33(2) & 34. Can be brought i
 >   - (i) a prescription given by an authorised prescriber, veterinarian, or delegated prescriber; or
 >   - (ii) a standing order
 
-.
+<details><summary>Amendment history</summary>
+
+- Section 5(2): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM4096149"></a>
 
@@ -198,15 +207,13 @@ The following section is inserted after [section 3](../1981/118-medicines-act-19
 
 #### 8 Functions, powers, and procedures of Medicines Review Committee
 
-(1) [Section 13(1)](../1981/118-medicines-act-1981.md#DLM55022) is amended by repealing paragraph (a) and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (a) to inquire into any objection to the decision of the Minister—
->   - (i) to refuse to give consent, or provisional consent, to the distribution of a medicine; or
->   - (ii) to impose any conditions under section 22(3) or 23(5):
+- Section 8: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-.
+</details>
 
-(2) [Section 13(2)](../1981/118-medicines-act-1981.md#DLM55022) is amended by omitting “22(4)” and substituting “22A(1) or 23AA(1)”.
+*\[Repealed\]*
 
 <a id="DLM4096156"></a>
 
@@ -224,196 +231,61 @@ The following section is inserted after [section 3](../1981/118-medicines-act-19
 
 #### 11 Restrictions on sale or supply of new medicines
 
-(1) [Section 20(1)](../1981/118-medicines-act-1981.md#DLM55054) is amended by omitting “applies” and substituting “and sections 20A to 23AAB apply”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 20(2)](../1981/118-medicines-act-1981.md#DLM55054) is amended by inserting “, given in accordance with sections 20A to 23AAB,” after “the medicine”.
+- Section 11: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096159"></a>
 
 #### 12 New sections 20A to 23AAB substituted
 
-[Sections 21 to 23](../1981/118-medicines-act-1981.md#DLM55057) are repealed and the following sections substituted:
+<details><summary>Amendment history</summary>
 
-> #### 20A Criteria for consenting to distribution of new medicine
->
-> (1) The Minister must not give consent, or provisional consent, to the distribution of a medicine under section 20 unless he or she is satisfied that the likely therapeutic value of the medicine outweighs the risk (if any) of the use of the medicine injuriously affecting the health of any person.
->
-> (2) The Minister may give provisional consent to the distribution of a medicine under section 20 or 23 if he or she is of the opinion that it is desirable that the medicine be sold, supplied, or used on a restricted basis for the treatment of a limited number of patients.
->
-> #### 21 Applications for Minister's consent
->
-> (1) An application for the Minister's consent to the distribution of a medicine under section 20 must be made by one of the following (the **applicant**):
->
-> - (a) the manufacturer, importer, or proprietor, in New Zealand of the medicine; or
-> - (b) the proposed manufacturer, importer, or proprietor, in New Zealand of the medicine; or
-> - (c) any authorised agent of a person referred to in paragraph (a) or (b).
->
-> (2) The application must—
->
-> - (a) be made in the prescribed manner; and
-> - (b) contain, or be accompanied by, the information required by regulations; and
-> - (c) be accompanied by the prescribed fee.
->
-> #### 22 Procedure for determining applications for Minister's consent
->
-> (1) Every application for the Minister's consent to the distribution of a medicine under section 20 must be determined in accordance with regulations.
->
-> (2) In determining an application, the Minister may—
->
-> - (a) give consent to the distribution of the medicine; or
-> - (b) give provisional consent to the distribution of the medicine; or
-> - (c) refuse to give consent to the distribution of the medicine.
->
-> (3) On giving consent, or provisional consent, to the distribution of a medicine, the Minister may impose any conditions that he or she thinks fit, including conditions relating to—
->
-> - (a) the persons to whom the medicine may be sold or supplied; or
-> - (b) the area in which the medicine may be distributed.
->
-> (4) The Minister must, as soon as is reasonably practicable after determining the application,—
->
-> - (a) notify the applicant of his or her decision; and
-> - (b) if applicable, publish, by notice in the *Gazette*, his or her consent, or provisional consent, to the distribution of the medicine.
->
-> #### 22A Objection to decision
->
-> (1) If the Minister refuses to give consent to the distribution of a medicine, or imposes any conditions under section 22(3), the applicant may object in writing to the Minister within 28 days after being notified under section 22(4)(a).
->
-> (2) As soon as is reasonably practicable after receipt of an objection under subsection (1), the Minister must refer the matter to the Medicines Review Committee.
->
-> #### 23 Procedure for applications for Minister's provisional consent
->
-> (1) An application for the Minister's provisional consent to the distribution of a medicine must be made by one of the following (the **applicant**):
->
-> - (a) the manufacturer, importer, or proprietor, in New Zealand of the medicine; or
-> - (b) the proposed manufacturer, importer, or proprietor, in New Zealand of the medicine; or
-> - (c) any authorised agent of a person referred to in paragraph (a) or (b).
->
-> (2) The application must—
->
-> - (a) be made in the prescribed manner; and
-> - (b) contain, or be accompanied by, the information required by regulations; and
-> - (c) be accompanied by the prescribed fee.
->
-> (3) The Minister must determine the application in accordance with regulations.
->
-> (4) In determining the application, the Minister may—
->
-> - (a) give provisional consent to the distribution of the medicine; or
-> - (b) refuse to give provisional consent to the distribution of the medicine.
->
-> (5) On giving provisional consent, the Minister may impose any conditions that he or she thinks fit, including conditions relating to—
->
-> - (a) the persons to whom the medicine may be sold or supplied; or
-> - (b) the area in which the medicine may be distributed.
->
-> (6) The Minister must, as soon as is reasonably practicable after determining the application,—
->
-> - (a) notify the applicant of his or her decision; and
-> - (b) if applicable, publish, by notice in the *Gazette*, his or her provisional consent to the distribution of the medicine.
->
-> #### 23AA Objection to decision
->
-> (1) If the Minister refuses to give provisional consent to the distribution of a medicine, or imposes any conditions under section 23(5), the applicant may object in writing to the Minister within 28 days after being notified under section 23(6)(a).
->
-> (2) As soon as is reasonably practicable after receipt of an objection under subsection (1), the Minister must refer the matter to the Medicines Review Committee.
->
-> #### 23AAB Duration and effect of provisional consent
->
-> (1) A provisional consent has effect for any period, not exceeding 2 years beginning with the date of the publication of the notice under section 22(4)(b) or 23(6)(b), that the Minister specifies in that notice.
->
-> (2) The Minister may, by notice in the *Gazette*, on 1 occasion only, renew a provisional consent for a period not exceeding 2 years beginning with the date of the publication of the notice.
->
-> (3) Section 23(5) and (6)(a), with any necessary modifications, apply to a renewal of a provisional consent under subsection (2).
->
-> (4) If, during the currency of a provisional consent, the Minister consents to the distribution of the same medicine under section 20, the provisional consent is treated as being revoked.
+- Section 12: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096169"></a>
 
 #### 13 Interpretation
 
-(1) Paragraph (a)(i)(A) of the definition of **protected period** in [section 23A](../1981/118-medicines-act-1981.md#DLM55065) is amended by omitting “section 20” and substituting “section 22(4)(b)”.
+<details><summary>Amendment history</summary>
 
-(2) Paragraph (b)(i)(A) of the definition of **protected period** in [section 23A](../1981/118-medicines-act-1981.md#DLM55065) is amended by omitting “section 20” and substituting “section 22(4)(b)”.
+- Section 13: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096172"></a>
 
 #### 14 New sections 23D to 24AA substituted
 
-[Section 24](../1981/118-medicines-act-1981.md#DLM55089) is repealed and the following sections are substituted:
+<details><summary>Amendment history</summary>
 
-> #### 23D Restrictions on sale or supply of changed medicines
->
-> (1) Except as provided in sections 25, 27, 28, 29, and 30, no person may do either of the following without the written consent of the Director-General:
->
-> - (a) sell a medicine in respect of which there has been a material change; or
-> - (b) supply such a medicine by way of gift or loan or sample, or in any other way.
->
-> (2) Every person commits an offence who—
->
-> - (a) fails to comply with subsection (1); or
-> - (b) fails to comply with section 24(1).
->
-> (3) A person who commits an offence against subsection (2) is liable on conviction,—
->
-> - (a) in the case of an individual,—
->   - (i) to imprisonment for a term not exceeding 3 months; or
->   - (ii) to a fine not exceeding $20,000:
-> - (b) in the case of a body corporate, to a fine not exceeding $100,000.
->
-> (4) In this section and section 24, **material change** means, in relation to a medicine, any change to—
->
-> - (a) the purpose for which the medicine is represented to be used:
-> - (b) the recommended dosage:
-> - (c) the recommended manner of administration:
-> - (d) the labelling of the medicine, or of any container or package in which the medicine is packed:
-> - (e) any descriptive matter accompanying any medicine, or accompanying any container or package in which the medicine is packed for sale:
-> - (f) the strength, quality, or purity of the medicine:
-> - (g) the methods of manufacture of the medicine:
-> - (h) the facilities for testing the medicine's strength, quality, purity, or safety:
-> - (i) the location of the premises in which the medicine is manufactured.
->
-> #### 24 Applications for consent to distribution of changed medicines
->
-> (1) If a manufacturer or importer of a medicine makes a material change to the medicine, the applicant must—
->
-> - (a) apply to the Director-General for consent to the distribution of the changed medicine; or
-> - (b) apply to the Minister for consent to distribute the medicine under section 20, if the manufacturer or importer is of the opinion that the change to the medicine is such that the medicine is now a new medicine within the meaning of paragraph (a), (b), or (c) of the definition of new medicine in section 3(3).
->
-> (2) An application under subsection (1)(a) must—
->
-> - (a) be made in the prescribed manner; and
-> - (b) contain, or be accompanied by, the information required by regulations; and
-> - (c) be accompanied by the prescribed fee.
->
-> (3) In this section and section 24AA, **applicant** means—
->
-> - (a) the manufacturer, importer, or proprietor, in New Zealand of the medicine; or
-> - (b) any authorised agent of that manufacturer, importer, or proprietor.
->
-> #### 24AA Procedure for determining applications for Director-General’s consent
->
-> (1) Every application to the Director-General for consent to the distribution of a changed medicine must be determined in accordance with regulations.
->
-> (2) If, after considering the application, the Director-General is of the opinion that the change to the medicine is such that the medicine should be treated as a new medicine, he or she must refer it to the Minister for consideration as an application under section 21.
->
-> (3) The Director-General may, by written notice to the applicant within 45 working days of the date that the application was received, require the applicant to supply any further information or samples that the Director-General may require for the purposes of determining the application.
->
-> (4) In any case where the Director-General has not required the applicant to supply further information or samples, the Director-General must determine the application, or, if the case requires, refer the application to the Minister, within 45 working days of the date that the application was received.
->
-> (5) In determining the application, the Director-General may—
->
-> - (a) give consent to the distribution of the changed medicine; or
-> - (b) refuse to give consent to the distribution of the changed medicine.
->
-> (6) The Director-General must, as soon as is reasonably practicable after determining the application or referring the application to the Minister, notify the applicant of his or her decision.
->
-> (7) An application that is referred to the Minister must be treated as if it had been made under section 21, and sections 22 and 22A apply accordingly.
+- Section 14: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096178"></a>
 
 #### 15 Exemptions for pharmacists
 
-[Section 26(4)](../1981/118-medicines-act-1981.md#DLM55421) is amended by omitting “24” and substituting “23D”.
+<details><summary>Amendment history</summary>
+
+- Section 15: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096179"></a>
 
@@ -427,35 +299,61 @@ The following section is inserted after [section 3](../1981/118-medicines-act-19
 
 #### 17 Exemption for medicine required by medical practitioner
 
-[Section 29(1)](../1981/118-medicines-act-1981.md#DLM55428) is amended by omitting “24” and substituting “23D”.
+<details><summary>Amendment history</summary>
+
+- Section 17: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096181"></a>
 
 #### 18 Exemption for clinical trial
 
-[Section 30(1)](../1981/118-medicines-act-1981.md#DLM55429) is amended by omitting “24” and substituting “23D”.
+<details><summary>Amendment history</summary>
+
+- Section 18: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096182"></a>
 
 #### 19 Exemptions in respect of importation by the Crown
 
-(1) [Section 32A(4)](../1981/118-medicines-act-1981.md#DLM55435) is amended by omitting “24” and substituting “23D”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 32A(5)](../1981/118-medicines-act-1981.md#DLM55435) is amended by omitting “24” and substituting “23D”.
+- Section 19: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4640403"></a>
 
 #### 20 Revocation and suspension of consents
 
-(1) [Section 35(1)](../1981/118-medicines-act-1981.md#DLM55443) is amended by omitting “section 20 or section 23” and substituting “section 20, 23, or 24AA”.
+<details><summary>Amendment history</summary>
 
-(2) [Section 35(1)(a)](../1981/118-medicines-act-1981.md#DLM55443) is amended by omitting “, or in a notice deposited under section 24”.
+- Section 20: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096183"></a>
 
 #### 21 Control of established medicines
 
-[Section 36(1)](../1981/118-medicines-act-1981.md#DLM55444) is amended by omitting “subsection (5) of section 24” and substituting “section 24AA(2)”.
+<details><summary>Amendment history</summary>
+
+- Section 21: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096184"></a>
 
@@ -506,8 +404,6 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 
 > - (ea) in the case of an optometrist, except on the recommendation of the Optometrists and Dispensing Opticians Board; or
 
-.
-
 (3) [Section 48(2)](../1981/118-medicines-act-1981.md#DLM55471) is amended by repealing paragraph (f) and substituting the following paragraph:
 
 > - (f) in the case of any other designated prescriber or delegated prescriber, except on the recommendation of the responsible authority for the health profession to which the designated prescriber or delegated prescriber belongs.
@@ -526,8 +422,6 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 
 > - (f) authorised prescribers:
 > - (g) delegated prescribers:
-
-.
 
 <a id="DLM4096194"></a>
 
@@ -572,7 +466,7 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 
 #### 29 Effect of licences
 
-(1) [Section 52(1)](../1981/118-medicines-act-1981.md#DLM56005) is amended by omitting “24” and substituting “23D”.
+(1) *\[Repealed\]*
 
 (2) [Section 52](../1981/118-medicines-act-1981.md#DLM56005) is amended by repealing subsection (3) and substituting the following subsection:
 
@@ -580,6 +474,12 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 >
 > - (a) any conditions imposed by the licensing authority under section 51(4)(b)(i) or (4A); and
 > - (b) any conditions specified in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM4096196"></a>
 
@@ -606,7 +506,13 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 
 #### 32 Right of appeal to High Court
 
-[Section 89(1)(a)](../1981/118-medicines-act-1981.md#DLM56091) is amended by omitting “20, 23, 24, and 35” and substituting “20, 22, 23, 23AAB, 24AA, and 35”.
+<details><summary>Amendment history</summary>
+
+- Section 32: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096200"></a>
 
@@ -616,25 +522,25 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 
 > - (aa) any medical device:
 
-.
+(2) *\[Repealed\]*
 
-(2) [Section 94(2)(b)](../1981/118-medicines-act-1981.md#DLM56098) is amended by omitting “24(5)” and substituting “24AA(2)”.
+<details><summary>Amendment history</summary>
+
+- Section 33(2): repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM4096201"></a>
 
 #### 34 Certain provisions to apply to related products as if medicines
 
-(1) [Section 96](../1981/118-medicines-act-1981.md#DLM56502) is amended by repealing subsection (2) and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (2) Section 23D applies to related products in the same manner and to the same extent as it applies to medicines, subject to the following modifications:
->
-> - (a) subsection (4)(b) must be read as applying only to the recommended dosage for a therapeutic purpose:
-> - (b) subsection (4)(c) must be read as applying only to the recommended manner of administration for a therapeutic purpose:
-> - (c) subsection (4)(d) must be read as applying only to any labelling relating to a therapeutic purpose:
-> - (d) subsection (4)(e) must be read as applying only to any descriptive matter relating to a therapeutic purpose:
-> - (e) subsection (4)(f) and (g) must be read as applying only to a material change that is relevant to a therapeutic purpose.
+- Section 34: repealed (without coming into force), on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-(2) [Section 96(3)](../1981/118-medicines-act-1981.md#DLM56502) is amended by omitting “Subsections (3) to (6) of section 24, and sections 37, 40” and substituting “Sections 24, 24AA, 37, 40”.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4096202"></a>
 
@@ -650,13 +556,9 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 >   - (iii) the manner in which the application must be determined by the decision-maker; and
 >   - (iv) any matters that the decision-maker must take into account when determining the application:
 
-.
-
 (3) [Section 105(1)](../1981/118-medicines-act-1981.md#DLM56564) is amended by repealing paragraph (i) and substituting the following paragraph:
 
 > - (i) specifying, by name or description, substances or articles, or kinds or classes of substances or articles, that are, or are not, medicines or medical devices for the purposes of this Act:
-
-.
 
 (4) [Section 105(1)(q)](../1981/118-medicines-act-1981.md#DLM56564) is amended by omitting “practitioners, veterinarians, registered midwives, and designated prescribers of prescriptions for the supply of any medicine” and substituting “authorised prescribers, veterinarians, and delegated prescribers of prescriptions for the supply of any medicine, including the transmission and storage of prescriptions”.
 
@@ -664,8 +566,6 @@ The following section is inserted after [section 47](../1981/118-medicines-act-1
 
 > - (qa) authorising any class of registered health professional to prescribe specified prescription medicines, or a specified class or description of prescription medicines, in accordance with any conditions, limitations, requirements, or restrictions specified in or imposed under the regulations:
 > - (qaa) granting and regulating delegated prescribing rights:
-
-.
 
 (6) [Section 105](../1981/118-medicines-act-1981.md#DLM56564) is amended by inserting the following subsections after subsection (5):
 
@@ -787,8 +687,6 @@ Can be brought into force earlier by OIC
 >
 > **Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
 
-.
-
 <a id="DLM4640415"></a>
 
 #### 42 Exemptions from sections 6 and 7
@@ -816,8 +714,6 @@ Can be brought into force earlier by OIC
 > - (fc) nurse practitioners:
 > - (fd) optometrists:
 
-.
-
 <a id="DLM4640417"></a>
 
 #### 44 Powers of Minister to prohibit prescribing, etc
@@ -830,8 +726,6 @@ Can be brought into force earlier by OIC
 
 > - (da) in the case of a nurse practitioner, except on the recommendation of the Nursing Council; or
 > - (db) in the case of an optometrist, except on the recommendation of the Optometrists and Dispensing Opticians Board; or
-
-.
 
 (4) [Section 23(6)](../1975/116-misuse-of-drugs-act-1975.md#DLM436458) is amended by inserting “nurse practitioner, optometrist,” after “midwife,”.
 
@@ -1059,18 +953,20 @@ Can be brought into force earlier by OIC.
 >
 > Nothing in this schedule affects the application of sections 22 to 25 of the Standards Act 1988, any other enactment, or any rule of law.
 
-**Legislative history**
+**Reprints notes**
 
-2011-10-13 Introduction (Bill 345–1)
+### 1 General
 
-2012-02-28 First reading and referral to Health Committee
+This is a reprint of the Medicines Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-08-03 Reported from Health Committee (Bill 345–2)
+### 2 Legal status
 
-2013-03-20 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-11-19 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2013-12-04 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Health.
+### 4 Amendments incorporated in this reprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
