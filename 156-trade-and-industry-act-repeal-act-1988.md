@@ -9,11 +9,23 @@ assent: "1988-11-29"
 
 # Trade and Industry Act Repeal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/156/en/1993-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/156/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 29 November 1988
 
 **Commencement:** see section 1(2)
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This act is administered by the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Trade and Industry Act Repeal Act 1988: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to provide for the abolition of the Department of Trade and Industry and to repeal the Trade and Industry Act
 
@@ -154,4 +166,16 @@ then such action or proceedings may be continued, completed, and enforced by or 
 | The Board of Trade (Wool Packing) Regulations 1948, Amendment No 3 | 1971/94 |
 | The Board of Trade (Wool Packing) Regulations 1948, Amendment No 4 | 1972/196 |
 
-This act is administered by the Ministry of Commerce.
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Trade and Industry Act Repeal Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
