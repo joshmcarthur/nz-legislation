@@ -9,9 +9,9 @@ assent: "2007-07-31"
 
 # Sentencing Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/27-sentencing-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/27/en/2014-01-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/27-sentencing-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/27-sentencing-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/27/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 January 2014
+**Version as at:** 3 June 2017
 
 **Assent:** 31 July 2007
 
@@ -63,8 +63,6 @@ OIC
 
 > **probation area** means an area designated by the chief executive of the Department of Corrections for the administration of release conditions, community-based sentences, sentences of home detention, or orders
 
-.
-
 (3) Section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **curfew address** means the address, specified by a court, where an offender must remain during the curfew period
@@ -87,13 +85,9 @@ OIC
 >
 > **short-term sentence** has the same meaning as in section 4(1) of the Parole Act 2002
 
-.
-
 (4) Section [4(2)](../2002/9-sentencing-act-2002.md#DLM135350) is amended by inserting the following paragraph after paragraph [(a)](../2002/9-sentencing-act-2002.md#DLM135350):
 
 > - (ab) an offender is subject to a sentence of home detention from the date the sentence commences in accordance with section 80W, 80X, or 80Y until the sentence ends in accordance with section 80Z, except when the sentence is suspended under section 80ZG(2):
-
-.
 
 (5) Section [4(2)(b)](../2002/9-sentencing-act-2002.md#DLM135350) is amended by omitting “section 75 or section 76 until the date that it expires in accordance with section 75” and substituting “section 75, 75A, or 76 until the date that it expires in accordance with section 75A”.
 
@@ -101,27 +95,31 @@ OIC
 
 > - (ba) except as provided in paragraph (c), an offender is subject to a sentence of community detention from the date that the sentence commences in accordance with section 75, 75B, or 76 until the date that it expires:
 
-.
-
 <a id="DLM410258"></a>
 
 #### 5 New section 6A inserted
 
-The following section is inserted after section [6](../2002/9-sentencing-act-2002.md#DLM135540):
+<details><summary>Amendment history</summary>
 
-> #### 6A Application of sentencing guidelines
->
-> (1) A sentencing guideline applies to the sentencing of an offender in a District Court, the High Court, Court of Appeal, or Supreme Court for an offence on or after the date on which the guideline comes into force, whether or not the guideline was in force when the offence was committed.
->
-> (2) For the purposes of this section, **District Court** does not include a Youth Court.
+- Section 5: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM410260"></a>
 
 #### 6 Principles of sentencing or otherwise dealing with offenders
 
-(1) Section [8(c)](../2002/9-sentencing-act-2002.md#DLM135544) and [(d)](../2002/9-sentencing-act-2002.md#DLM135544) are repealed.
+(1) *\[Repealed\]*
 
 (2) Section [8(g)](../2002/9-sentencing-act-2002.md#DLM135544) is amended by inserting “, in accordance with the hierarchy of sentences and orders set out in section 10A” after “in the circumstances”.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 <a id="DLM410261"></a>
 
@@ -222,13 +220,13 @@ Sections [19](../2002/9-sentencing-act-2002.md#DLM135564) and [20](../2002/9-sen
 
 #### 12 New heading and section 21A inserted
 
-The following heading and section are inserted after section [21](../2002/9-sentencing-act-2002.md#DLM135566):
+<details><summary>Amendment history</summary>
 
-> ### Sentencing guidelines
->
-> #### 21A Court must adhere to sentencing guidelines
->
-> When sentencing an offender, a court must impose a sentence that is consistent with any sentencing guidelines that are relevant in the offender's case, unless the court is satisfied that it would be contrary to the interests of justice to do so.
+- Section 12: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM410276"></a>
 
@@ -237,8 +235,6 @@ The following heading and section are inserted after section [21](../2002/9-sent
 (1) Section [26(2)](../2002/9-sentencing-act-2002.md#DLM135581) is amended by repealing paragraph [(e)](../2002/9-sentencing-act-2002.md#DLM135581) and substituting the following paragraph:
 
 > - (e) in the case of a proposed sentence of supervision, intensive supervision, or home detention, recommendations on the appropriate conditions of that sentence:
-
-.
 
 (2) Section [26(2)(f)](../2002/9-sentencing-act-2002.md#DLM135581) is amended by inserting “, intensive supervision, or home detention” after “sentence of supervision”.
 
@@ -290,9 +286,13 @@ The following section is inserted after section [26](../2002/9-sentencing-act-20
 
 #### 15 General requirement to give reasons
 
-Section [31](../2002/9-sentencing-act-2002.md#DLM135592) is amended by inserting the following subsection after subsection [(1)](../2002/9-sentencing-act-2002.md#DLM135592):
+<details><summary>Amendment history</summary>
 
-> (1A) If sentencing guidelines indicate that a sentence of a particular kind, or within a particular range, would normally be appropriate for the offence, a court must give reasons for deciding on a sentence of a different kind or outside that range.
+- Section 15: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM410281"></a>
 
@@ -331,8 +331,6 @@ Section [44](../2002/9-sentencing-act-2002.md#DLM136015) is repealed and the fol
 
 > - (ab) the offender is convicted of an offence and the enactment prescribing the offence expressly provides that a sentence of home detention may be imposed on conviction; or
 
-.
-
 (2) Section [45(2)](../2002/9-sentencing-act-2002.md#DLM136018) is amended by omitting “2 years” and substituting “1 year”.
 
 <a id="DLM410286"></a>
@@ -360,8 +358,6 @@ Section [51](../2002/9-sentencing-act-2002.md#DLM136024) is amended by inserting
 
 > - (ba) conditions requiring the offender to undertake training in basic work and living skills:
 
-.
-
 (2) Section [52](../2002/9-sentencing-act-2002.md#DLM136026) is amended by inserting the following subsection after subsection [(3)](../2002/9-sentencing-act-2002.md#DLM136026):
 
 > (3A) No court may impose a condition under this section that the offender submit to electronic monitoring.
@@ -376,13 +372,9 @@ Section [51](../2002/9-sentencing-act-2002.md#DLM136024) is amended by inserting
 
 > - (i) the rehabilitation and reintegration of the offender would be advanced by the remission, suspension, or variation of special conditions, or the imposition of additional special conditions; or
 
-.
-
 (2) Section [54(3)](../2002/9-sentencing-act-2002.md#DLM136028) is amended by repealing paragraph [(a)](../2002/9-sentencing-act-2002.md#DLM136028) and substituting the following paragraph:
 
 > - (a) remit, suspend, or vary any special conditions imposed by the court, or impose additional special conditions:
-
-.
 
 <a id="DLM410290"></a>
 
@@ -569,8 +561,6 @@ The following heading and sections are inserted after section [54A](../2002/9-se
 Section [55(1)](../2002/9-sentencing-act-2002.md#DLM136044) is amended by inserting the following paragraph after paragraph [(a)](../2002/9-sentencing-act-2002.md#DLM136044):
 
 > - (ab) if the offender is convicted of an offence and the enactment prescribing the offence expressly provides that a sentence of home detention may be imposed on conviction; or
-
-.
 
 <a id="DLM410605"></a>
 
@@ -970,8 +960,6 @@ Section [76](../2002/9-sentencing-act-2002.md#DLM136095) is amended by repealing
 > - (b) an offender who is sentenced to community detention must report within 24 hours after being released from detention, unless the 24 hours elapses on a weekend or public holiday, in which case the offender must report on the next working day; and
 > - (c) the sentence does not resume until the offender has reported to a probation officer as required by paragraphs (a) or (b)
 
-.
-
 <a id="DLM410644"></a>
 
 #### 42 Period of suspension not counted towards sentence
@@ -991,8 +979,6 @@ Section [80(3)](../2002/9-sentencing-act-2002.md#DLM136099) is amended by repeal
 > - (a) except as provided in paragraph (b), the offender must report to a probation officer as soon as practicable, and not later than 72 hours, after being released from detention; and
 > - (b) an offender who is sentenced to community detention must report within 24 hours after being released from detention, unless the 24 hours elapses on a weekend or public holiday, in which case the offender must report on the next working day; and
 > - (c) the sentence resumes when the offender has reported as required by paragraphs (a) or (b)
-
-.
 
 <a id="DLM410646"></a>
 
@@ -1543,19 +1529,25 @@ The following subparts are inserted after section [80](../2002/9-sentencing-act-
 
 #### 45 New section 81A inserted
 
-The following section is inserted after section [81](../2002/9-sentencing-act-2002.md#DLM136442):
+<details><summary>Amendment history</summary>
 
-> #### 81A Manner of expression of sentence of imprisonment
->
-> (1) This section applies if a court sentences an offender to a determinate sentence of imprisonment that is a long-term sentence as defined in section 4(1) of the Parole Act 2002.
->
-> (2) The court must, in addition to stating the term of the sentence imposed, state the minimum period of the sentence that the offender must serve under section 84 of the Parole Act 2002 before he or she may be released on parole at the discretion of the Parole Board.
+- Section 45: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM410691"></a>
 
 #### 46 Imposition of minimum period of imprisonment in relation to determinate sentence of imprisonment
 
-Section [86](../2002/9-sentencing-act-2002.md#DLM136450) and the heading above section [86](../2002/9-sentencing-act-2002.md#DLM136450) are repealed.
+<details><summary>Amendment history</summary>
+
+- Section 46: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM410692"></a>
 
@@ -1575,19 +1567,22 @@ Section [91](../2002/9-sentencing-act-2002.md#DLM136464) is amended by repealing
 
 #### 49 Imposition of conditions on release of offender sentenced to imprisonment for short term
 
-(1) Section [93(1)](../2002/9-sentencing-act-2002.md#DLM136469) is amended by omitting “12 months” and substituting “6 months”.
+(1) *\[Repealed\]*
 
-(2) Section [93(2)](../2002/9-sentencing-act-2002.md#DLM136469) is amended by omitting “12 months but not more than 24 months” and substituting “6 months but not more than 12 months”.
+(2) *\[Repealed\]*
 
 (3) *\[Repealed\]*
 
 (4) The definition of **special conditions** in section [93(2B)](../2002/9-sentencing-act-2002.md#DLM136469) is amended by inserting “, or a residential restriction condition as referred to in section 15(3)(ab) of that Act” after “section 15(3)(f) of that Act”.
 
-(5) Section [93(5)](../2002/9-sentencing-act-2002.md#DLM136469) is amended by omitting “24 months” and substituting “12 months”.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 49(2): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 49(3): repealed, on 22 January 2014, by [section 59](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088275) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 49(5): repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
 
@@ -1607,26 +1602,37 @@ Section [100(1)(b)](../2002/9-sentencing-act-2002.md#DLM136489) and [(2)](../200
 
 #### 52 Non-association order
 
-Section [112](../2002/9-sentencing-act-2002.md#DLM136818) is amended by repealing subsection [(5)](../2002/9-sentencing-act-2002.md#DLM136818) and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (5) The court must not make a non-association order if the offender is already detained under a sentence of imprisonment—
->
-> - (a) of more than 12 months if imposed after the commencement of this section; or
-> - (b) of more than 24 months if imposed before the commencement of this section.
+- Section 52: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM410698"></a>
 
 #### 53 Cumulative orders and sentences
 
-Section [114](../2002/9-sentencing-act-2002.md#DLM136820) is amended by repealing subsection [(2)](../2002/9-sentencing-act-2002.md#DLM136820) and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (2) If the court imposes a non-association order on an offender who is already detained under a sentence of imprisonment for 12 months or less if imposed after the commencement of this section or for 24 months or less if imposed before the commencement of this section, the non-association order is cumulative on the other sentence.
+- Section 53: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM410699"></a>
 
 #### 54 Effect of subsequent sentences on non-association order
 
-Section [119](../2002/9-sentencing-act-2002.md#DLM136825) is amended by omitting “24 months” in each place where it appears and substituting in each case “12 months”.
+<details><summary>Amendment history</summary>
+
+- Section 54: repealed, on 3 June 2017, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM411000"></a>
 
@@ -1688,23 +1694,17 @@ Section [207D(1)(f)](../1989/24-children-young-persons-and-their-families-act-19
 
 > - (iii) a sentence of home detention imposed under section 80A of the Sentencing Act 2002; and
 
-.
-
 Section [207K(1)(e)(ii)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152124): omit “; and” and substitute “; or”.
 
 Section [207K(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152124): add:
 
 > - (iii) a sentence of home detention imposed under section 80A of the Sentencing Act 2002; and
 
-.
-
 Section [207Q(1)(c)(ii)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152138): omit “; and” and substitute “; or”.
 
 Section [207Q(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152138): add
 
 > - (iii) a sentence of home detention imposed under section 80A of the Sentencing Act 2002; and
-
-.
 
 Section [248(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152972): omit “Sentencing Act 2002,” and substitute “Sentencing Act 2002), or to a sentence of home detention imposed under section 80A of the Sentencing Act 2002,”.
 
@@ -1715,13 +1715,9 @@ Section [251(1)(j)](../1989/24-children-young-persons-and-their-families-act-198
 >   - (ii) in the case of a young person who is subject to a sentence of community work (within the meaning of that Act), a representative of the agency on whose behalf the young person is required to perform any work for the purposes of the sentence:
 >   - (iii) in the case of a young person who is subject to a sentence of supervision, intensive supervision, or a sentence of home detention (within the meaning of that Act), any person or agency, or a representative of any person or agency, that provides any course or conducts any programme that the young person is required to undertake as a condition of the sentence or to undergo under the sentence:
 
-.
-
 Section [285(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153442): insert after paragraph [(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153442):
 
 > - (ba) any sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
-
-.
 
 Section [285(6)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153442): omit “paragraph (b) or paragraph (c)” and substitute “paragraph (b), (ba), or (c)”.
 
@@ -1745,15 +1741,11 @@ Definition of **person under control or supervision** in section 3(1): insert th
 > - (d) a person who is serving a sentence of imprisonment on home detention:
 > - (e) a person who is subject to conditions under the Parole Act 2002 or under section 80N or 93 of the Sentencing Act 2002
 
-.
-
 Section [5(1)(a)](../2004/50-corrections-act-2004.md#DLM295298): insert “sentences, sentences of home detention.” after “community-based”.
 
 Section [8(1)(c)](../2004/50-corrections-act-2004.md#DLM295404): repeal and substitute:
 
 > - (c) ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the Parole Act 2002 or Sentencing Act 2002, during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
-
-.
 
 Heading above section [24](../2004/50-corrections-act-2004.md#DLM295423): repeal and substitute: “*Persons with powers and functions in relation to administration of community-based sentences, sentences of home detention, conditions of release, parole, or sentences of imprisonment served on home detention*”.
 
@@ -1761,13 +1753,9 @@ Section [25(1)(a)](../2004/50-corrections-act-2004.md#DLM295424): repeal and sub
 
 > - (a) to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, or while serving a sentence of imprisonment on home detention, and to ensure that the conditions of the sentence or of the release are complied with:
 
-.
-
 Section [25(1)(b)](../2004/50-corrections-act-2004.md#DLM295424): repeal and substitute:
 
 > - (b) to arrange and administer community-based sentences and sentences of home detention imposed under section 80A of the Sentencing Act 2002 referred to the officer for that administration, and to ensure that the sentences are carried out:
-
-.
 
 Section [25(1)(c)](../2004/50-corrections-act-2004.md#DLM295424): insert “or sentence of home detention imposed under section 80A of the Sentencing Act 2002” after “community-based sentence”.
 
@@ -1783,15 +1771,11 @@ Section [156(2)(b)(ii)](../2004/50-corrections-act-2004.md#DLM296537): repeal an
 >   - (C) serving a sentence of community detention:
 >   - (D) on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002; or
 
-.
-
 Section [157(1)](../2004/50-corrections-act-2004.md#DLM296538): omit “or from which home detention is or was monitored” and substitute “or from which his or her sentence or any condition of that sentence is or was monitored”.
 
 Section [181(2)](../2004/50-corrections-act-2004.md#DLM296574): insert after paragraph [(a)](../2004/50-corrections-act-2004.md#DLM296574):
 
 > - (ab) if the chief executive is authorised by regulations made under this Act to do so, supply to the chief executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a sentence of home detention:
-
-.
 
 Section [182(1)(b)](../2004/50-corrections-act-2004.md#DLM296576): insert “(when serving a sentence of imprisonment on home detention)” after “on home detention”.
 
@@ -1802,8 +1786,6 @@ Section [182(4)](../2004/50-corrections-act-2004.md#DLM296576): insert “(when 
 Section [182A(3)(a)](../2004/50-corrections-act-2004.md#DLM296579): repeal and substitute:
 
 > - (a) to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under section 93 of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under section 80A of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order:
-
-.
 
 Section [182B(1)(c)](../2004/50-corrections-act-2004.md#DLM296581): repeal and substitute:
 
@@ -1842,8 +1824,6 @@ Definition of **home detention** in section 2(1): repeal.
 Section [4A(3)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369024): insert after paragraph [(a)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369024):
 
 > - (ab) subject to residential restrictions imposed under section 15 of the Parole Act 2002
-
-.
 
 Section [24A(4)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369221): omit “a sentence by way of home detention” and substitute “a sentence of imprisonment by way of home detention or a sentence of home detention imposed under section 80A of the Sentencing Act 2002 or is on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002”.
 
@@ -1895,8 +1875,6 @@ Section [2(4)](../1999/55-extradition-act-1999.md#DLM25635): insert after paragr
 
 > - (ba) subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
-.
-
 <a id="DLM411015"></a>
 
 ###### [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (1975 No 42)
@@ -1911,8 +1889,6 @@ Section [4(2)](../2000/26-international-crimes-and-international-criminal-court-
 
 > - (ba) subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
-.
-
 <a id="DLM411017"></a>
 
 ###### [International War Crimes Tribunals Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) (1995 No 27)
@@ -1920,8 +1896,6 @@ Section [4(2)](../2000/26-international-crimes-and-international-criminal-court-
 Section [31(1)(b)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097): insert after subparagraph [(ii)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097):
 
 > - (iia) subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
-
-.
 
 <a id="DLM411018"></a>
 
@@ -1937,8 +1911,6 @@ Section [38(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM
 
 > - (ba) subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
-.
-
 <a id="DLM411020"></a>
 
 ###### [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432) (1992 No 92)
@@ -1948,8 +1920,6 @@ Section [4(3)(b)(ii)](../1992/92-passports-act-1992.md#DLM277482): insert “, o
 Section [27A(2)(d)](../1992/92-passports-act-1992.md#DLM278052): add:
 
 > - (iv) subject to a sentence of home detention under the Sentencing Act 2002
-
-.
 
 <a id="DLM411021"></a>
 
@@ -1972,8 +1942,6 @@ Definition of **person under control or supervision** in section 4: repeal and s
 > - (f) a person who is arrested and detained under the Armed Forces Discipline Act 1971 pending release or trial:
 > - (g) a service detainee or a service prisoner
 
-.
-
 <a id="DLM411024"></a>
 
 ###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
@@ -1987,8 +1955,6 @@ Paragraph (a) of the item relating to Protection orders under the heading Police
 Paragraph (b) of the item relating to Protection orders under the heading Police Records in Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): repeal and substitute:
 
 > - (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or
-
-.
 
 Paragraph (c) of the item relating to Protection orders under the heading Police Records in Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit “order.” and substitute “order; or”.
 
@@ -2004,8 +1970,6 @@ Paragraph (b) of the item relating to Restraining orders under the heading Polic
 
 > - (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or
 
-.
-
 Item relating to Restraining orders under the heading Police Records in Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): add:
 
 > - (d) a sentence of home detention (including while subject to post-detention conditions).
@@ -2020,19 +1984,13 @@ Section [27B(1)(e)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 > - (ii) subject to release conditions (as that term is defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
 
-.
-
 Section [27B(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): add:
 
 > - (iii) serving the sentence on home detention, subject to detention conditions that prevent him or her undertaking employment:
 
-.
-
 Section [27B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): insert the following paragraph after paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
 > - (ea) a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of supervision, intensive supervision, or home detention and is subject to conditions (including post-detention conditions of a sentence of home detention) that prevent him or her from undertaking employment:
-
-.
 
 <a id="DLM411026"></a>
 
@@ -2043,14 +2001,10 @@ Section [9C(2)](../1957/87-summary-proceedings-act-1957.md#DLM311166): insert af
 > - (ia) impose under section 54B of that Act, a sentence of intensive supervision on the offender:
 > - (ib) impose under section 69B of that Act a sentence of community detention on the offender:
 
-.
-
 Section [88(3)](../1957/87-summary-proceedings-act-1957.md#DLM312264): insert after paragraph [(b)](../1957/87-summary-proceedings-act-1957.md#DLM312264):
 
 > - (ba) subject to sections 80A to 80ZM of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of home detention; or
 > - (bb) subject to sections 69B to 69M and sections 70 to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of community detention; or
-
-.
 
 Section [88](../1957/87-summary-proceedings-act-1957.md#DLM312264): insert after subsection [(3AAA)](../1957/87-summary-proceedings-act-1957.md#DLM312264):
 
@@ -2117,6 +2071,8 @@ This is an eprint of the Sentencing Amendment Act 2007 that incorporates all the
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [section 59](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088275)
 
