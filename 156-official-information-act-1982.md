@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2017
+**Version as at:** 3 June 2017
 
 **Assent:** 17 December 1982
 
@@ -1627,8 +1627,6 @@ Reserve Bank of New Zealand
 
 Rugby World Cup Authority
 
-Sentencing Council
-
 Solid Energy New Zealand Limited
 
 Survey Board of New Zealand
@@ -1790,7 +1788,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Rugby World Cup Authority: inserted, on 23 November 2010, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) of the Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123).
 - Schedule 1 Rural Electrical Reticulation Council: repealed, on 1 April 1997, by [section 56(1)](../1992/122-electricity-act-1992.md#DLM282825) of the Electricity Act 1992 (1992 No 122).
 - Schedule 1 Securities Commission: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Schedule 1 Sentencing Council: inserted, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
+- Schedule 1 Sentencing Council: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 1 The separate independent body appointed by the Board under the Apple and Pear Industry Restructuring Act 1999 to permit other persons to export apples and pears: repealed, on 30 September 2001, by [section 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/50-apple-and-pear-industry-restructuring-act-repeal-act-2001.md) of the Apple and Pear Industry Restructuring Act Repeal Act 2001 (2001 No 50).
 - Schedule 1 Shipping Corporation of New Zealand Limited: repealed, on 13 April 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/154-shipping-corporation-of-new-zealand-act-repeal-act-1988.md) of the Shipping Corporation of New Zealand Act Repeal Act 1988 (1988 No 154).
 - Schedule 1 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
@@ -1905,6 +1903,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
+
 Education Legislation Act 2016 (2016 No 72): [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
@@ -1958,8 +1958,6 @@ Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori
 Criminal Disclosure Act 2008 (2008 No 38): [section 38](../2008/38-criminal-disclosure-act-2008.md#DLM1378898)
 
 New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
-
-Sentencing Council Act 2007 (2007 No 25): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md)
 
 State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17): [clause 3(2)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426134)
 
