@@ -9,11 +9,15 @@ assent: "1933-12-22"
 
 # Land Transfer (Hawke's Bay) Amendment Act 1933
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/39-land-transfer-hawkes-bay-amendment-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/39-land-transfer-hawkes-bay-amendment-act-1933.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1933/39-land-transfer-hawkes-bay-amendment-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/39/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1933/39-land-transfer-hawkes-bay-amendment-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/39-land-transfer-hawkes-bay-amendment-act-1933.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1933/39-land-transfer-hawkes-bay-amendment-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/39/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 June 2017
 
 **Assent:** 22 December 1933
 
-This Act is administered in the Department of Justice.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
 
 An Act to amend the [Land Transfer (Hawke's Bay) Act 1931](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209575)
 
@@ -60,11 +64,13 @@ The expression **adopted** means used for the purpose of making a copy under sec
 
 #### 4 Registrar may apply to Hawke's Bay Adjustment Court for declaratory order in respect of matters concerning the new register
 
-(1) The Registrar may at his discretion at any time apply to the Hawke's Bay Adjustment Court for an order under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md) of the [Hawke's Bay Earthquake Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md) to define the rights and liabilities of any person or persons in or in relation to any land or interest in land within the district, if the definition of such right or liability by that Court would facilitate the making of the new register for the district.
+<details><summary>Amendment history</summary>
 
-(2) Notice of every such application shall be given by the Registrar by registered letter to every person known or believed by him to be entitled to any right or to be subject to any liability in respect of any land the subject-manner of the application.
+- Section 4: repealed, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
-(3) Every such application, until disposed of by the Court, shall be effective as a caveat by the Registrar, and he shall make an entry in the register that such application has been made.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM214775"></a>
 
@@ -120,3 +126,17 @@ Where pursuant to section [15](../1931/27-land-transfer-hawkes-bay-act-1931.md#D
 <a id="DLM214784"></a>
 
 #### 12
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Land Transfer (Hawke's Bay) Amendment Act 1933 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
