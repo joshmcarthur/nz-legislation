@@ -9,19 +9,25 @@ assent: "1972-09-14"
 
 # Finance Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/19-finance-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/19-finance-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/19-finance-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/19/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/19-finance-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/19-finance-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/19-finance-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/19/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 3 June 2017
 
 **Assent:** 14 September 1972
 
 **Commencement:** 14 September 1972
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Finance Act 1972: repealed, on 3 June 2017, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+
+</details>
 
 An Act to make provision with respect to public finance and other matters
 
@@ -65,7 +71,7 @@ Be it therefore enacted as follows:
 Payment of the following amounts shall be deemed to have been validly made, and always to have been validly made, in every way as if payment of those amounts had been expressly authorised under the Education Board Grants Regulations 1970:
 
 - (a) all amounts, paid by way of grants for general purposes to the education boards named in [Schedule 1](#DLM406570), specified in [Part A](#DLM4473718) and [Part B](#DLM4473720) of the said schedule as having been paid in excess of the maximum amounts payable under the Education Board Grants Regulations 1970:
-- (b) all amounts, not exceeding $6,594 in total for the year that ended with 31 January 1971, and not exceeding $17,363 in total for the year that ended with 31 January 1972, paid to education boards for the incidental expenses of any State primary schools, including intermediate schools, under the control of the boards, being calculated according to the number of pupils on the rolls of those schools at a rate which for the firstmentioned year exceeded the maximum rate payable for that year under the Education Board Grants Regulations 1970 by not more than 24 cents for each pupil, and for the second-mentioned year exceeded the maximum rate payable for that year under those regulations by not more than 65 cents for each pupil:
+- (b) all amounts, not exceeding $6,594 in total for the year that ended with 31 January 1971, and not exceeding $17,363 in total for the year that ended with 31 January 1972, paid to education boards for the incidental expenses of any State primary schools, including intermediate schools, under the control of the boards, being calculated according to the number of pupils on the rolls of those schools at a rate which for the first-mentioned year exceeded the maximum rate payable for that year under the Education Board Grants Regulations 1970 by not more than 24 cents for each pupil, and for the second-mentioned year exceeded the maximum rate payable for that year under those regulations by not more than 65 cents for each pupil:
 - (c) all amounts, not exceeding $7,421 in total for the year that ended with 31 January 1971, and not exceeding $7,532 in total for the year that ended with 31 January 1972, paid to education boards for the incidental expenses of any district high schools under the control of the boards, being calculated according to the number of pupils on the rolls of those schools at a rate which for the first-mentioned year exceeded the maximum rate payable for that year under the Education Board Grants Regulations 1970 by not more than $1.50 per pupil for the first 100 secondary pupils, and by not more than 90 cents per pupil for the balance of secondary pupils, on the roll of each of those district high schools, and for the second-mentioned year exceeded the maximum rate payable for that year under those regulations by not more than $2.15 per pupil for the first 100 secondary pupils, and by not more than $1.35 per pupil for the balance of secondary pupils, on the roll of each of those district high schools:
 - (d) all amounts, not exceeding $163 in total for the year that ended with 31 January 1971, and not exceeding $50 in total for the year that ended with 31 January 1972, paid to education boards for the heating of school premises, being calculated according to the number of pupils on the rolls of district high schools under the control of the boards at a rate which for the first-mentioned year exceeded the maximum rate payable for that year under the Education Board Grants Regulations 1970 by not more than 20 cents for each pupil, and for the second-mentioned year exceeded the maximum rate payable for that year under those regulations by not more than 9 cents for each pupil.
 
@@ -88,21 +94,21 @@ Payment of the following amounts shall be deemed to have been validly made, and 
 
 #### 5 Pharmacy bursaries
 
-Whereas for the years and at the rates specified in Schedule 3 bursaries have been paid to students of pharmacy:
+Whereas for the years and at the rates specified in [Schedule 3](#DLM4473727) bursaries have been paid to students of pharmacy:
 
 And whereas regulations for the award, and prescribing the rates, of those bursaries were first made on 6 June 1972 under the title of the Pharmacy Bursary Regulations 1972:
 
-And whereas it is desired to validate and authorise all payments made before the said 6 June 1972 by way of those bursaries as set out in the said Schedule 3:
+And whereas it is desired to validate and authorise all payments made before the said 6 June 1972 by way of those bursaries as set out in the said [Schedule 3](#DLM4473727):
 
 Be it therefore enacted as follows:
 
-All payments, not exceeding $387,070 in total, set out in Schedule 3 made by way of bursaries to students of pharmacy and paid to each student at the rates set out in that schedule shall be deemed to have been validlv made, and always to have been validly made, in every way as if those payments had been made in accordance with regulations authorising them to be made.
+All payments, not exceeding $387,070 in total, set out in [Schedule 3](#DLM4473727) made by way of bursaries to students of pharmacy and paid to each student at the rates set out in that schedule shall be deemed to have been validly made, and always to have been validly made, in every way as if those payments had been made in accordance with regulations authorising them to be made.
 
 <a id="DLM406565"></a>
 
 #### 6 Unauthorised expenditure by education boards in excess of limits
 
-Notwithstanding anything in [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, and notwithstanding that the amounts specified in Schedule 4 expended by the education boards therein named in the year that ended with 31 January 1972 exceed the amount specified by the said section 37 that each board may in any year expend out of its general fund for purposes not authorised by any Act or law for the time being in force, the expenditure by each of the boards of the amount so specified in the said Schedule 4 is hereby validated and declared to have been lawfully made.
+Notwithstanding anything in [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, and notwithstanding that the amounts specified in [Schedule 4](#DLM4473729) expended by the education boards therein named in the year that ended with 31 January 1972 exceed the amount specified by the said section 37 that each board may in any year expend out of its general fund for purposes not authorised by any Act or law for the time being in force, the expenditure by each of the boards of the amount so specified in the said [Schedule 4](#DLM4473729) is hereby validated and declared to have been lawfully made.
 
 <a id="DLM406566"></a>
 
@@ -255,50 +261,23 @@ The following enactments are hereby repealed:
 | Canterbury Education Board | 200 |
 | Southland Education Board | 45 |
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Finance Act 1972. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Finance Act 1972 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Statutes Repeal Act 2017 (2017 No 23): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
 
