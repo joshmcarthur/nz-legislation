@@ -10,9 +10,9 @@ gazetted: "2014-08-22"
 
 # Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Determination 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/287/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/287/en/2017-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2016
+**Version as at:** 9 June 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -580,6 +580,22 @@ Ministers travel frequently outside Wellington, often accompanied by office staf
 - (a) includes charges for breakfast and Internet services; but
 - (b) excludes charges for other meals, laundry, use of a minibar, or parking at the accommodation.
 
+<a id="DLM7314600"></a>
+
+#### 37A Ministers’ accommodation when hosting Guest of Government
+
+(1) This clause applies when a Minister incurs expenses in respect of accommodation outside the Wellington commuting area in connection with the function of hosting an official guest who has been granted full Guest of Government status by the Prime Minister.
+
+(2) The Minister may be paid the actual and reasonable expenses of the accommodation paid, and the maximum amounts specified in [clause 37(2)](#DLM6243391) do not apply.
+
+(3) In this clause, **actual and reasonable expenses** has the same meaning as in [clause 37(4)](#DLM6243391).
+
+<details><summary>Amendment history</summary>
+
+- Clause 37A: inserted, on 9 June 2017, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
+
+</details>
+
 ### Spouse or partner of certain members
 
 <a id="DLM6243394"></a>
@@ -961,7 +977,8 @@ D Morcom,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- **[Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/264-members-of-parliament-accommodation-services-for-members-and-travel-services.md)**
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017**
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016**
 
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
@@ -1066,7 +1083,8 @@ The Act requires the Authority to make a determination on accommodation services
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- **[Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/264-members-of-parliament-accommodation-services-for-members-and-travel-services.md)**
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017**
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -1087,5 +1105,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) (LI 2017/117)
 
 [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/264-members-of-parliament-accommodation-services-for-members-and-travel-services.md) (LI 2016/264)
