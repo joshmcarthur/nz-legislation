@@ -10,7 +10,15 @@ gazetted: "2017-05-18"
 
 # Financial Markets Conduct (Shares in Investment Companies) Designation Notice 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/104/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/104/en/2017-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 June 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to [section 562](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091827) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, having complied with the requirements set out in [section 563](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091828) of that Act, gives the following notice.
 
@@ -37,6 +45,13 @@ This notice comes into force on 19 May 2017.
 **Act** means the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
 **asset manager** means, in relation to an investment company, a person who manages some or all of the investment property of the company
+
+**ASX** means the securities exchange operated by ASX Limited under that name
+
+**ASX shares** means shares to which either of the following applies:
+
+- (a) the shares are quoted on the ASX; or
+- (b) it is a term of an offer of the shares that the shares will be approved for trading on the ASX immediately after the shares are issued
 
 **financial advice** has the same meaning as in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
@@ -77,6 +92,13 @@ This notice comes into force on 19 May 2017.
 
 (5) If an example and a provision to which it relates are inconsistent, the provision prevails.
 
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **ASX**: inserted, on 9 June 2017, by [clause 4](116-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#DLM7276508) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017 (LI 2017/116).
+- Clause 3(1) **ASX shares**: inserted, on 9 June 2017, by [clause 4](116-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#DLM7276508) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017 (LI 2017/116).
+
+</details>
+
 <a id="DLM7244631"></a>
 
 #### 4 Designation of shares as managed investment products
@@ -91,7 +113,13 @@ This notice applies to shares if—
 
 - (a) the shares are issued after the commencement of this notice by an investment company; and
 - (b) either or both of [clauses 6](#DLM7244633) and [8](#DLM7244637) apply; and
-- (c) the shares are not NZX Main Board shares.
+- (c) the shares are not NZX Main Board shares or ASX shares.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(c): amended, on 9 June 2017, by [clause 5](116-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#DLM7276513) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017 (LI 2017/116).
+
+</details>
 
 <a id="DLM7244633"></a>
 
@@ -238,6 +266,10 @@ Nick Kynoch,<br>General Counsel.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017**
+
 This notice comes into force on 19 May 2017. The notice declares that certain shares in investment companies are managed investment products rather than equity securities for the purposes of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (the **Act**), and that the company that issues the shares is a managed investment scheme. The notice also declares that an offer of the shares that could otherwise be made as an unregulated offer in reliance on the exclusion in Schedule 1 of the Act for offers made through a licensed intermediary (eg, a licensed crowd funding service provider) is required to be made as a regulated offer.
 
 The notice applies to shares in investment companies (excluding shares quoted on the NZX Main Board) that satisfy the criteria set out in the notice. The criteria relate to circumstances—
@@ -260,8 +292,28 @@ The FMA is therefore satisfied that making the declaration is necessary or desir
 - to provide for timely, accurate, and understandable information to be provided to persons to assist those persons to make decisions relating to financial products; and
 - to ensure that appropriate governance arrangements apply to financial products that allow for effective monitoring and reduce governance risks.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 May 2017.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Shares in Investment Companies) Designation Notice 2017 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017](116-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#DLM7276500) (LI 2017/116)
