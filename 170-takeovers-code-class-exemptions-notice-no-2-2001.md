@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2017-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2017-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2017
+**Version as at:** 12 June 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -624,6 +624,39 @@ This notice comes into force on 1 July 2001.
 
 </details>
 
+<a id="DLM7314800"></a>
+
+#### 25D Exemption relating to additional information contained in takeover notice that is erroneous or outdated
+
+Every person is exempted from [rule 44(1)(d)(iii)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code to the extent that it relates to information—
+
+- (a) that is erroneous or outdated; or
+- (b) that it is reasonable to omit in consequence of the omission of information to which paragraph (a) applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25D: inserted, on 12 June 2017, by [clause 4](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271608) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017 (LI 2017/115).
+
+</details>
+
+<a id="DLM7314801"></a>
+
+#### 25E Exemption relating to variation of terms and conditions contained in takeover notice
+
+(1) Every person is exempted from [rule 44(1)(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code in respect of a variation to correct an obvious technical error that is minor in nature.
+
+(2) The exemption is subject to the conditions that—
+
+- (a) the person has requested the prior written approval of the directors of the target company for the variation; and
+- (b) the directors of the target company have not, within 1 working day of the request being made, given their prior written approval for the variation under [rule 44(1)(b)(ii)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531); and
+- (c) the Panel has given its prior written approval for the variation.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25E: inserted, on 12 June 2017, by [clause 4](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271608) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017 (LI 2017/115).
+
+</details>
+
 <a id="DLM59538"></a>
 
 #### 26 Exemption for certain oversubscribed partial offers
@@ -852,13 +885,14 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011
-- Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011
-- Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011**
+- **Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010**
 
 The Takeovers Panel has granted exemptions for certain classes of persons, transactions, and offers from compliance with [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Takeovers Code. These exemptions, which are set out in this notice, come into force on 1 July 2001. The terms and conditions of the exemptions are designed to ensure that the underlying purpose and intent of the Code is fulfilled.
 
@@ -910,13 +944,14 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011
-- Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011
-- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011
-- Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011**
+- **Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -937,6 +972,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271600) (LI 2017/115)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099512) (LI 2017/17)
 
