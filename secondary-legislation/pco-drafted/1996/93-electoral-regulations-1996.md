@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2017-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 23 June 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -132,7 +132,7 @@ Every inquiry under [section 89D(1)](../../../act/public/1993/87-electoral-act-1
 
 #### 4B Transfer of electors between electorates
 
-Every request, made pursuant to [section 89C(10)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM6011662) of the Act, for confimation of an elector's new place of residence must be in a form that the Electoral Commission has approved.
+Every request, made pursuant to [section 89C(10)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM6011662) of the Act, for confirmation of an elector's new place of residence must be in a form that the Electoral Commission has approved.
 
 <details><summary>Amendment history</summary>
 
@@ -347,7 +347,7 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 
 (1) Where, for the purposes of any general election being conducted in accordance with the Act, lists of candidates (in this regulation called **party lists**) are submitted to the Electoral Commission under [section 127](../../../act/public/1993/87-electoral-act-1993.md#DLM309429) of the Act, the Electoral Commission must, as soon as reasonably practicable after nomination day for that election, send to each Returning Officer copies of each party list (not being a list rejected under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act).
 
-(2) Where the names of more than 65 candidates are included on a party list only the first 65 of those names shall be included on each copy of that list sent under subclause (1) to each Returning Officer.
+(2) Where the names of more than 65 candidates are included on a party list, only the first 65 of those names shall be included on each copy of that list sent under subclause (1) to each Returning Officer.
 
 (3) *\[Revoked\]*
 
@@ -366,10 +366,10 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 
 #### 19 Facilities for special voting
 
-(1) Following the close of nominations and the completion of the discharge by the Electoral Commission of its duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates, ballot papers may be issued to special voters at any time before the close of the poll—
+(1) Following the close of nominations and the completion of the discharge by the Electoral Commission of its duties under [section 128](../../../act/public/1993/87-electoral-act-1993.md#DLM309442) of the Act in respect of the lists of candidates, ballot papers may be issued to special voters at any time before the close of the poll,—
 
 - (a) in the case of a general election, by any Returning Officer or any Issuing Officer, to electors of any electoral district:
-- (b) in the case of a by-election in any electoral district, by the Returning Officer for the district, or any Issuing Officer or any Registrar of Electors, or any person authorised by any Registrar of Electors to electors of the district.
+- (b) in the case of a by-election in any electoral district, by the Returning Officer for the district, or any Issuing Officer or any Registrar of Electors, or any person authorised by any Registrar of Electors, to electors of the district.
 
 (2) Where an election is to be held in any district, the Returning Officer—
 
@@ -451,7 +451,7 @@ An application for a special vote may be made—
     - (A) contains 2 self-contained compartments; and
     - (B) is addressed by the Issuing Officer to the Returning Officer for the district for which the vote is issued; and
   - (iii) any voting paper required to be issued under any enactment; and
-  - (iv) unless the ballot paper is being issued to the voter in person, an instruction sheet on special voting; and
+  - (iv) unless the ballot paper is being issued to the voter in person, an instruction sheet on special voting.
 - (b) *\[Revoked\]*
 
 (6) Where the voter is not on the main roll or any supplementary roll for the district but an acknowledgment of enrolment of that voter as an elector of that district or other documentary evidence that the voter is an elector of the district, is produced to the Issuing Officer, the Issuing Officer may endorse on the declaration the words “Not on printed roll—form 3 (*or* \[*state nature of the other evidence*\]) produced”.
@@ -771,7 +771,7 @@ An application for a special vote may be made—
 - (d) contain the full name and address of the nominated witness; and
 - (e) be signed by the candidate.
 
-(3) On receipt of any nomination made under this regulation the Returning Officer shall approve or reject the nomination.
+(3) On receipt of any nomination made under this regulation, the Returning Officer shall approve or reject the nomination.
 
 (4) The Returning Officer may at any time revoke his or her approval of the nomination of any witness if he or she has reason to believe that the witness is not complying with any duty imposed on the witness under these regulations.
 
@@ -1021,11 +1021,11 @@ The Electoral Commission must—
 
 #### 37 Allowance or disallowance of votes by Returning Officer
 
-(1) Where the words “Not qualified” have been endorsed on a declaration, the Returning Officer shall disallow the vote of the elector stated in the declaration form.
+(1) Where the words “Not qualified” are shown on a declaration, the Returning Officer shall disallow the vote of the elector stated in the declaration form.
 
-(1A) If the words “Party vote qualified” have been endorsed on a declaration, the Returning Officer must allow the party vote, but disallow the electorate vote, of the elector stated in the declaration form unless the Returning Officer is required to disallow the party vote in accordance with subclause (3) or subclause (4).
+(1A) If the words “Party vote qualified” are shown on a declaration, the Returning Officer must allow the party vote, but disallow the electorate vote, of the elector stated in the declaration form unless the Returning Officer is required to disallow the party vote in accordance with subclause (3) or subclause (4).
 
-(2) Where a declaration has been endorsed with the word “Qualified”, the Returning Officer shall allow the vote of the elector named in the declaration unless the Returning Officer is required to disallow the vote in accordance with subclause (3) or subclause (4).
+(2) If the word “Qualified” is shown on a declaration, the Returning Officer shall allow the vote of the elector named in the declaration unless the Returning Officer is required to disallow the vote in accordance with subclause (3) or subclause (4).
 
 (3) If a declaration of the kind mentioned in subclause (1A) or subclause (2) does not indicate the ground or grounds on which a special vote is claimed, the Returning Officer shall disallow the vote of the elector stated in the declaration except in any case where—
 
@@ -1049,10 +1049,12 @@ the Returning Officer shall not disallow the vote if the Returning Officer is sa
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37(1): amended, on 23 June 2017, by [regulation 4(1)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238908) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 - Regulation 37(1): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 37(1A): inserted, on 16 May 2002, by [regulation 17(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 37(1A): amended, on 23 June 2017, by [regulation 4(1)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238908) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 - Regulation 37(1A): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
-- Regulation 37(2): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 37(2): amended, on 23 June 2017, by [regulation 4(2)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238908) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 - Regulation 37(3): amended, on 16 May 2002, by [regulation 17(2)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 37(4): amended, on 16 May 2002, by [regulation 17(2)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -1121,17 +1123,13 @@ After the votes have been recorded at the official count and after any recount h
 
 - (a) special ballot papers in [form 14](#DLM211024); and
 - (b) party lists in accordance with [regulation 18](#DLM210039); and
-- (c) declarations in a form that the Electoral Commission has approved for use by—
-  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
-  - (ii) a special voter who is overseas or on a fishing vessel; and
+- (c) declarations in a form that the Electoral Commission has approved for use by special voters under this Part or [Part 4](#DLM210540); and
 - (d) any voting paper required to be issued under any enactment.
 
 (3) In the case of a by-election, the Electoral Commission, or an electoral official on behalf of the Electoral Commission, must forward to every Overseas Returning Officer the required number of copies of the following:
 
 - (a) special ballot papers in [form 15](#DLM211026); and
-- (b) declarations in a form that the Electoral Commission has approved for use by—
-  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
-  - (ii) a special voter who is overseas or on a fishing vessel; and
+- (b) declarations in a form that the Electoral Commission has approved for use by special voters under this Part or [Part 4](#DLM210540); and
 - (c) any voting paper required to be issued under any enactment.
 
 (4) Any Overseas Returning Officer must—
@@ -1144,8 +1142,8 @@ After the votes have been recorded at the official count and after any recount h
 <details><summary>Amendment history</summary>
 
 - Regulation 43: replaced, on 1 June 2014, by [regulation 12](../2014/122-electoral-amendment-regulations-2014.md#DLM6042569) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 43(2)(c): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
-- Regulation 43(3)(b): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 43(2)(c): replaced, on 23 June 2017, by [regulation 5(1)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238909) of the Electoral Amendment Regulations 2017 (LI 2017/83).
+- Regulation 43(3)(b): replaced, on 23 June 2017, by [regulation 5(2)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238909) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 
 </details>
 
@@ -1173,13 +1171,13 @@ After the votes have been recorded at the official count and after any recount h
 (1) Following—
 
 - (a) the close of nominations; and
-- (b) the receipt by any Overseas Returning Officer or Overseas Issuing Officer of—
-  - (i) in the case of a general election the copies of the documents forwarded under [regulation 43(2)](#DLM210511); or
+- (b) the receipt by any Overseas Returning Officer or Overseas Issuing Officer of,—
+  - (i) in the case of a general election, the copies of the documents forwarded under [regulation 43(2)](#DLM210511); or
   - (ii) in the case of a by-election, the copies of the documents forwarded under [regulation 43(3)](#DLM210511),—
 
 the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regulation 46](#DLM210523), issue those documents to electors of any electoral district in accordance with [Part 2](#DLM210035) at any time before 4 pm local time on the day before polling day.
 
-(2) Notwithstanding subclause (1)—
+(2) Notwithstanding subclause (1),—
 
 - (a) the declaration form issued to a member of the Defence Force relying upon [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act must be in a form that the Electoral Commission has approved; and
 - (b) the declaration issued to other electors who are outside New Zealand (including members of the Defence Force not relying upon [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act although entitled to do so) must be in a form that the Electoral Commission has approved.
@@ -1230,7 +1228,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 
 (1) The officer commanding every unit comprising members of the Defence Force shall afford all necessary facilities for members of the Defence Force to cast their votes in accordance with this Part so far as may be done consistently with the proper performance of their duties.
 
-(2) Where any member of the Defence Force is in a hospital, sanatorium, or other institution, that member of the Defence Force shall for the purposes of these regulations be deemed to be a member of the unit under the command of the officer in charge of the hospital, sanatorium, or other institution.
+(2) Where any member of the Defence Force is in a hospital, sanatorium, or other institution, that member of the Defence Force shall, for the purposes of these regulations, be deemed to be a member of the unit under the command of the officer in charge of the hospital, sanatorium, or other institution.
 
 (3) *\[Revoked\]*
 
@@ -1243,7 +1241,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 (7) Following—
 
 - (a) the close of nominations; and
-- (b) the receipt by the Issuing Officer of—
+- (b) the receipt by the Issuing Officer of,—
   - (i) in the case of a general election, the copies forwarded under [regulation 43(2)](#DLM210511); and
   - (ii) in the case of a by-election, the copies forwarded under [regulation 43(3)](#DLM210511),—
 
@@ -1421,14 +1419,14 @@ An Electoral Commissioner or electoral official who, on behalf of the Electoral 
 
 - (a) shall compile, and certify as correct, a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
 - (b) shall make up into separate parcels—
-  - (i) all spoilt ballot papers and all spoilt voting papers and all spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
+  - (i) all spoilt ballot papers and all spoilt voting papers and all spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039),—
   - (ii) *\[Revoked\]*
 
 and shall mark each parcel to show the nature of its contents.
 
 (2) The Overseas Returning Officer shall, if the parcels contain papers relating to a general election, deal with those parcels and the other parcels similarly made up by the Overseas Returning Officer as follows:
 
-- (a) the Overseas Returning Officer, having compiled and certified as correct, a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039), shall destroy all unused ballot papers and all unused voting papers and all unused declarations in form 20 or form 21; and
+- (a) the Overseas Returning Officer, having compiled and certified as correct a list showing the consecutive numbers of all unused declarations in [form 20](#DLM211037) or [form 21](#DLM211039), shall destroy all unused ballot papers and all unused voting papers and all unused declarations in form 20 or form 21; and
 - (b) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing spoilt ballot papers and spoilt voting papers and spoilt declarations in [form 20](#DLM211037) or [form 21](#DLM211039); and
 - (c) the Overseas Returning Officer shall enclose in 1 or more separate packets all the parcels containing other papers in connection with the election (including the list compiled under subclause (1)(a)); and
 - (d) the Overseas Returning Officer shall endorse each such packet with a description of its contents, and shall sign the endorsement, and shall despatch the packets to the Electoral Commission at Wellington.
@@ -1502,11 +1500,12 @@ provided that the Returning Officer shall allow the vote if the Returning Office
 
 <a id="DLM210540"></a>
 
-## Part 4 Voting from Tokelau, Campbell Island, Raoul Island, Ross Dependency, fishing vessels, and remote locations overseas
+## Part 4 Voting from Tokelau, Campbell Island, Raoul Island, Ross Dependency, vessels, offshore installations, remote islands administered by Department of Conservation, and remote locations overseas
 
 <details><summary>Amendment history</summary>
 
 - Part 4: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Part 4 heading: amended, on 23 June 2017, by [regulation 6](../2017/83-electoral-amendment-regulations-2017.md#DLM7238910) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 
 </details>
 
@@ -1517,7 +1516,9 @@ provided that the Returning Officer shall allow the vote if the Returning Office
 This Part applies to—
 
 - (a) special voters on Tokelau, Campbell Island, Raoul Island, and the Ross Dependency; and
-- (b) special voters on fishing vessels not scheduled to return to port during the period beginning with the close of nominations and ending with the close of the poll; and
+- (b) special voters on vessels not scheduled to return to port during the period beginning with the close of nominations and ending with the close of the poll; and
+- (ba) special voters on offshore installations; and
+- (bb) special voters on remote islands administered by the Department of Conservation; and
 - (c) special voters who—
   - (i) are overseas during the period between nomination day and polling day; and
   - (ii) by reason of their remote location, have had no access at any time during that period to special voting facilities other than those provided by this Part.
@@ -1525,6 +1526,9 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 53: substituted, on 16 May 2002, by [regulation 29](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120250) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 53(b): amended, on 23 June 2017, by [regulation 7(1)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238911) of the Electoral Amendment Regulations 2017 (LI 2017/83).
+- Regulation 53(ba): inserted, on 23 June 2017, by [regulation 7(2)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238911) of the Electoral Amendment Regulations 2017 (LI 2017/83).
+- Regulation 53(bb): inserted, on 23 June 2017, by [regulation 7(2)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238911) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 
 </details>
 
@@ -1557,19 +1561,13 @@ This Part applies to—
 
 - (a) special ballot papers in [form 14](#DLM211024); and
 - (b) party lists in accordance with [regulation 18](#DLM210039); and
-- (c) declarations in a form that the Electoral Commission has approved for use by—
-  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
-  - (ii) a special voter who is overseas or on a fishing vessel:
-  - (iii) a resident or former resident of Campbell Island or Raoul Island; and
+- (c) declarations in a form that the Electoral Commission has approved for use by special voters under this Part or [Part 4](#DLM210540); and
 - (d) any voting papers required to be issued under any enactment.
 
 (2) In the case of a by-election, the Electoral Commission, or a person authorised by the Electoral Commission to do so, must forward to every Issuing Officer the required number of copies of the following:
 
 - (a) special ballot papers in [form 15](#DLM211026); and
-- (b) declarations in a form that the Electoral Commission has approved for use by—
-  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
-  - (ii) a special voter who is overseas or on a fishing vessel:
-  - (iii) a resident or former resident of Campbell Island or Raoul Island; and
+- (b) declarations in a form that the Electoral Commission has approved for use by special voters under this Part or [Part 4](#DLM210540); and
 - (c) any voting papers required to be issued under any enactment.
 
 (3) If it appears to the Electoral Commission that the copies of the documents referred to in subclause (1) or (2) may not reach an Issuing Officer within the time allowed for the issue of special votes, the Electoral Commission may send those documents to the Issuing Officer by facsimile or electronically.
@@ -1577,8 +1575,8 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 55: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 55(1)(c): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
-- Regulation 55(2)(b): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 55(1)(c): replaced, on 23 June 2017, by [regulation 8(1)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238912) of the Electoral Amendment Regulations 2017 (LI 2017/83).
+- Regulation 55(2)(b): replaced, on 23 June 2017, by [regulation 8(2)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238912) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 
 </details>
 
@@ -1614,7 +1612,9 @@ This Part applies to—
 - (a) electronically; or
 - (b) by post, if it is impracticable to issue them electronically; or
 - (c) by facsimile, if it is impracticable to issue them electronically or by post; or
-- (d) by dictation, if it is impracticable to issue them by any of the methods specified in paragraphs (a) to (c).
+- (d) by dictation, if—
+  - (i) it is impracticable to issue them by any of the methods specified in paragraphs (a) to (c); and
+  - (ii) the request of the special voter to issue a vote by dictation is made no later than 4 pm on the Thursday before polling day.
 
 (3) A copy of the official mark of the Electoral Commission must be on every ballot paper and every declaration issued under this regulation.
 
@@ -1626,6 +1626,7 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 57: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 57(2)(d): replaced, on 23 June 2017, by [regulation 9](../2017/83-electoral-amendment-regulations-2017.md#DLM7238913) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 
 </details>
 
@@ -1642,13 +1643,14 @@ This Part applies to—
 - (c) arrangements to ensure votes are accurately recorded on ballot papers; and
 - (d) arrangements for envelopes containing special votes recorded under this regulation to be marked with the Electoral Commission’s official mark and forwarded to the Returning Officer for the district for which the vote was issued.
 
-(2) A special vote by dictation must be received by the Electoral Commission by 4 pm New Zealand time on the Thursday before polling day (the **deadline**).
+(2) A special vote by dictation must be received by the Electoral Commission by 7 pm New Zealand time on polling day (the **deadline**).
 
 (3) To avoid doubt, a voter who is voting by dictation at the deadline is entitled to complete dictating his or her vote.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 58: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 58(2): amended, on 23 June 2017, by [regulation 10](../2017/83-electoral-amendment-regulations-2017.md#DLM7238914) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 
 </details>
 
@@ -2200,7 +2202,7 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 ### 15 Special ballot paper for by-election
 
-[rr 17(3)](#DLM210037), [21(1)(b)](#DLM210048), [43(3)(a)](#DLM210511), [55(2)(a)](#DLM210546)
+[rr 17(2)(b)](#DLM210037), [21(1)(b)](#DLM210048), [43(3)(a)](#DLM210511), [55(2)(a)](#DLM210546)
 
 ![Election of member of Parliament for the \[insert name\] Electorate - p 1](93-electoral-regulations-1996/electoralsch1form15g1.jpg) Official Mark<br>\[Declaration Number\]<br>Election of member of Parliament for the \[insert name\] ELECTORATE<br>Directions<br>Vote by putting a tick in the circle immediately before the name of the candidate you choose.
 
@@ -2362,6 +2364,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral Amendment Regulations 2017](../2017/83-electoral-amendment-regulations-2017.md#DLM7238900) (LI 2017/83)
 
 Electoral Amendment Act 2017 (2017 No 9): [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
