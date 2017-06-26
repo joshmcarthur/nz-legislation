@@ -10,7 +10,7 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -1264,7 +1264,7 @@ Model Work Health and Safety Regulations r 351 (Aust)
 
 #### 3.3 Duty of PCBU to review control measures
 
-(1) In addition to the circumstances specified in [regulation 8](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727572) of the Health and Safety (General Risk and Workplace Management) Regulations 2016, a PCBU with management or control of a workplace must ensure that a control measure implemented under this Part in relation to a hazardous substance at the workplace is reviewed and, if necessary, revised in the following circumstances:
+(1) In addition to the circumstances specified in [regulation 8](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727572) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016, a PCBU with management or control of a workplace must ensure that a control measure implemented under this Part in relation to a hazardous substance at the workplace is reviewed and, if necessary, revised in the following circumstances:
 
 - (a) after a significant change to—
   - (i) the safety data sheet for that hazardous substance; or
@@ -7542,20 +7542,18 @@ SR 2001/117 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 This Part does not apply to anyhydrous ammonia contained in any plant in which anhydrous ammonia is used as a refrigerant.
 
-<a id="DLM7310260"></a>
+### General duties
 
-### Subpart 1 General duties
-
-<a id="DLM7310261"></a>
+<a id="DLM7366700"></a>
 
 #### 13.3 Duty of PCBU to keep record of application of certain class 6 and 8 substances
 
-(1) A PCBU with management or control of a class 6.1A, 6.1B, 6.1C, 6.6A, 6.7A, 8.2A, or 8.2B substance applied for the purpose of causing biocidal action must ensure that a written record of each application of the substance is kept in accordance with [regulation 13.4](#DLM7310262), if the application is in a place within a workplace—
+(1) A PCBU with management or control of a class 6.1A, 6.1B, 6.1C, 6.6A, 6.7A, 8.2A, or 8.2B substance applied for the purpose of causing biocidal action must ensure that a written record of each application of the substance is kept in accordance with [regulation 13.4](#DLM7366701), if the application is in a place within a workplace—
 
 - (a) where members of the public may lawfully be present; or
 - (b) where the substance is likely to enter air or water and leave the place.
 
-(2) A PCBU with management or control of an organophosphate or carbamate plant protection insecticide applied for plant protection purposes must ensure that a written record of each application of the substance is kept in accordance with [regulation 13.4](#DLM7310262).
+(2) A PCBU with management or control of an organophosphate or carbamate plant protection insecticide applied for plant protection purposes must ensure that a written record of each application of the substance is kept in accordance with [regulation 13.4](#DLM7366701).
 
 (3) The PCBU must ensure that the written record is kept for at least 3 years after the date on which the substance that the record relates to is applied.
 
@@ -7577,11 +7575,11 @@ This Part does not apply to anyhydrous ammonia contained in any plant in which a
 
 SR 2001/117 [r 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310262"></a>
+<a id="DLM7366701"></a>
 
 #### 13.4 Matters to be included in record kept by PCBU
 
-(1) A record required to be kept under [regulation 13.3](#DLM7310261) or [14.18](#DLM7310376) by a PCBU must include the following information and any additional information specified in a relevant safe work instrument:
+(1) A record required to be kept under [regulation 13.3](#DLM7366700) or [14.18](#DLM7310376) by a PCBU must include the following information and any additional information specified in a relevant safe work instrument:
 
 - (a) the product or chemical name of the substance:
 - (b) the date and time of each application of the substance:
@@ -7600,7 +7598,7 @@ SR 2001/117 [r 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 SR 2001/117 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310263"></a>
+<a id="DLM7366702"></a>
 
 #### 13.5 Additional recording and notification requirements when sodium fluoroacetate present
 
@@ -7631,7 +7629,7 @@ SR 2001/117 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/117 [r 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310264"></a>
+<a id="DLM7366703"></a>
 
 #### 13.6 Importation of sodium fluoroacetate
 
@@ -7655,7 +7653,7 @@ LI 2015/46 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 ### Equipment
 
-<a id="DLM7310266"></a>
+<a id="DLM7366705"></a>
 
 #### 13.7 Duty of PCBU to ensure equipment is appropriate
 
@@ -7692,7 +7690,7 @@ LI 2015/46 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/117 [r 7(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310267"></a>
+<a id="DLM7366706"></a>
 
 #### 13.8 Use of personal protective equipment when working with class 6 or 8 substances
 
@@ -7709,7 +7707,7 @@ SR 2001/117 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 ### Certified handler certification and controlled substance licences
 
-<a id="DLM7310269"></a>
+<a id="DLM7366708"></a>
 
 #### 13.9 Certain substances to be under personal control of certified handler or secured
 
@@ -7736,14 +7734,14 @@ SR 2001/117 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310270"></a>
+<a id="DLM7366709"></a>
 
 #### 13.10 Substances not requiring a certified handler to be secured
 
 (1) This regulation applies to a PCBU with management or control of a class 6 or 8 substance—
 
 - (a) in a quantity equal to or more than that specified in [Schedule 14](#DLM7311299) for the substance; and
-- (b) to which [regulation 13.9](#DLM7310269) does not apply.
+- (b) to which [regulation 13.9](#DLM7366708) does not apply.
 
 (2) The PCBU must ensure that the substance, if left unattended, is appropriately secured from access by persons other than those permitted by the PCBU to access the substance.
 
@@ -7752,11 +7750,11 @@ SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
 
-<a id="DLM7310271"></a>
+<a id="DLM7366710"></a>
 
 #### 13.11 Exception for transportation of packaged substances
 
-(1) The certified handler requirements specified in [regulation 13.9](#DLM7310269) must be treated as having been complied with if,—
+(1) The certified handler requirements specified in [regulation 13.9](#DLM7366708) must be treated as having been complied with if,—
 
 - (a) for a substance being transported on land,—
   - (i) the substance is being transported by rail and the person who drives the train that is transporting the substance is fully trained in accordance with a safety system that is referred to in an approved safety case under the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567); and
@@ -7772,7 +7770,7 @@ SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Subclause (1)(a) does not apply to a tank wagon or transportable container to which [Part 16](#DLM7310672) applies.
 
-<a id="DLM7310272"></a>
+<a id="DLM7366711"></a>
 
 #### 13.12 Licence required for possession of certain class 6 substances
 
@@ -7787,14 +7785,14 @@ SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (3) Despite subclause (2), a person who does not have a controlled substance licence may possess the substance if—
 
 - (a) the person is under the immediate supervision of a person who holds a controlled substance licence; or
-- (b) the person is treated by [regulation 13.11](#DLM7310271) as having complied with [regulation 13.9](#DLM7310269); or
+- (b) the person is treated by [regulation 13.11](#DLM7366710) as having complied with [regulation 13.9](#DLM7366708); or
 - (c) the person does not require a controlled substance licence as provided in [regulation 7.9](#DLM7309855).
 
 (4) This regulation does not apply to a fumigant.
 
 (5) A person who contravenes subclause (2) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-<a id="DLM7310273"></a>
+<a id="DLM7366712"></a>
 
 #### 13.13 Licences required for supply and acquisition of certain class 6 substances
 
@@ -7817,7 +7815,7 @@ SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 ### Transport restrictions
 
-<a id="DLM7310275"></a>
+<a id="DLM7366714"></a>
 
 #### 13.14 Carriage of certain class 6 and 8 substances on passenger service vehicles
 
@@ -7841,7 +7839,7 @@ SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/117 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310276"></a>
+<a id="DLM7366715"></a>
 
 #### 13.15 Additional restrictions relating to transport of pesticide
 
@@ -7857,7 +7855,7 @@ SR 2001/117 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) A person who contravenes subclause (2) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-<a id="DLM7310278"></a>
+<a id="DLM7366717"></a>
 
 #### 13.16 Additional restrictions relating to transport of certain vertebrate toxic agents and fumigants
 
@@ -7873,7 +7871,7 @@ SR 2001/117 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 ### Exposure standards and limits
 
-<a id="DLM7310280"></a>
+<a id="DLM7366719"></a>
 
 #### 13.17 Prohibition on use of class 6 substance in excess of tolerable exposure limit
 
@@ -7891,7 +7889,7 @@ SR 2001/117 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2001/117 [r 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310281"></a>
+<a id="DLM7366720"></a>
 
 #### 13.18 Duty of PCBU to ensure prescribed exposure standards for class 6 substances not exceeded
 
@@ -7905,7 +7903,7 @@ SR 2001/117 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 ### Application of certain class 6 substances
 
-<a id="DLM7310283"></a>
+<a id="DLM7366722"></a>
 
 #### 13.19 Signage requirements for vertebrate toxic agents
 
@@ -7936,7 +7934,7 @@ SR 2001/117 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the substance has been retrieved from the place concerned; or
 - (c) the substance is no longer toxic.
 
-(7) [Regulation 13.9](#DLM7310269) does not apply to a substance after it has been applied or laid in accordance with this regulation.
+(7) [Regulation 13.9](#DLM7366708) does not apply to a substance after it has been applied or laid in accordance with this regulation.
 
 (8) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -7945,7 +7943,7 @@ SR 2001/117 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2001/117 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
 
-<a id="DLM7310284"></a>
+<a id="DLM7366723"></a>
 
 #### 13.20 Requirements for aircraft carrying out aerial application of vertebrate toxic agents
 
@@ -7991,7 +7989,7 @@ SR 2001/117 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
 
-<a id="DLM7310285"></a>
+<a id="DLM7366724"></a>
 
 #### 13.21 Restricted access to vicinity in which certain vertebrate toxic agents applied
 
@@ -8009,7 +8007,7 @@ SR 2001/117 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-<a id="DLM7310286"></a>
+<a id="DLM7366725"></a>
 
 #### 13.22 Duties of PCBU with management or control of work using antifouling paints
 
@@ -8041,7 +8039,7 @@ SR 2001/117 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
 
-<a id="DLM7310287"></a>
+<a id="DLM7366726"></a>
 
 #### 13.23 WorkSafe may set restricted entry intervals for pesticide
 
@@ -8050,7 +8048,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) the human exposure to the substance is primarily through inhalation or contact with skin; and
 - (b) scientific data available for the substance is sufficiently reliable to enable a restricted entry interval to be set.
 
-<a id="DLM7310288"></a>
+<a id="DLM7366727"></a>
 
 #### 13.24 Duty of PCBU to ensure restricted entry intervals complied with
 
@@ -8059,11 +8057,11 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) an application plot where a pesticide has been applied:
 - (b) an area specified in a relevant safe work instrument.
 
-(2) A PCBU with management or control of the area must ensure that no person is present in or enters the area until the end of the restricted entry interval set in accordance with [regulation 13.23](#DLM7310287) for the substance.
+(2) A PCBU with management or control of the area must ensure that no person is present in or enters the area until the end of the restricted entry interval set in accordance with [regulation 13.23](#DLM7366726) for the substance.
 
 (3) Despite subclause (2), a person may be present in or enter the area before the end of the restricted entry interval—
 
-- (a) if the person is wearing personal protective equipment in accordance with [regulation 13.8](#DLM7310267); or
+- (a) if the person is wearing personal protective equipment in accordance with [regulation 13.8](#DLM7366706); or
 - (b) in accordance with a relevant safe work instrument.
 
 (4) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -8071,7 +8069,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-<a id="DLM7310289"></a>
+<a id="DLM7366728"></a>
 
 #### 13.25 Duty of PCBU relating to signage for pesticide applied in indoor environment
 
@@ -8100,11 +8098,11 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 ### Storage of certain class 6 or 8 substances not located at hazardous substance location
 
-<a id="DLM7310291"></a>
+<a id="DLM7366730"></a>
 
 #### 13.26 Storage of certain class 6 and 8 substances not located at hazardous substance location
 
-(1) This regulation applies to the storage of a class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substance at a place within a workplace if the PCBU with management or control of the place is not required to establish a hazardous substance location in accordance with [regulation 13.34](#DLM7310303).
+(1) This regulation applies to the storage of a class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substance at a place within a workplace if the PCBU with management or control of the place is not required to establish a hazardous substance location in accordance with [regulation 13.34](#DLM7366742).
 
 (2) The PCBU must ensure that—
 
@@ -8122,7 +8120,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
 
-<a id="DLM7310292"></a>
+<a id="DLM7366731"></a>
 
 #### 13.27 Requirements applicable to farms
 
@@ -8142,17 +8140,17 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 ### Transit depot storage
 
-<a id="DLM7310294"></a>
+<a id="DLM7366733"></a>
 
 #### 13.28 Controls on transit depots where class 6 or 8 substances present
 
-(1) A PCBU with management or control of a transit depot where the quantity of any class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substance exceeds that specified for the relevant substance in [regulation 13.38(1)](#DLM7310307) must—
+(1) A PCBU with management or control of a transit depot where the quantity of any class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substance exceeds that specified for the relevant substance in [regulation 13.38(1)](#DLM7366746) must—
 
 - (a) notify WorkSafe of the following information at least 30 working days before the commissioning of the transit depot as a place for accommodating a class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substance:
   - (i) the street address of the transit depot; and
   - (ii) the maximum quantity and the hazard classification of each of the class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substances that the transit depot is designed or constructed to accommodate; and
 - (b) ensure that all class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substances remain within their closed containers; and
-- (c) ensure that the requirements of [regulation 13.10](#DLM7310270) (if applicable) are met; and
+- (c) ensure that the requirements of [regulation 13.10](#DLM7366709) (if applicable) are met; and
 - (d) ensure that all workers handling a class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substance have received information, instruction, and training in accordance with [regulation 4.5](#DLM7309755); and
 - (e) ensure that any road vehicle loaded with containers of class 6.1A, 6.1B, 6.1C, 8.2A, or 8.2B substances is—
   - (i) not less than 3 m from any other vehicle that is loaded with compatible substances; and
@@ -8174,7 +8172,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 (3) Subclause (1) does not apply to the storage in a transit depot of a class 6.1A, 6.1B, or 6.1C vertebrate toxic agent associated with the imminent start of a pest control operation, provided that—
 
-- (a) the requirements of [regulation 13.26](#DLM7310291) are complied with; and
+- (a) the requirements of [regulation 13.26](#DLM7366730) are complied with; and
 - (b) the PCBU notifies WorkSafe of the place where the substance will be stored at least 24 hours before the commissioning of the place; and
 - (c) the holder of a controlled substance licence for the vertebrate toxic agent is present at the place.
 
@@ -8190,7 +8188,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 ### Segregation requirements for class 6 and 8 substances
 
-<a id="DLM7310296"></a>
+<a id="DLM7366735"></a>
 
 #### 13.29 Duty of PCBU relating to segregation of class 6 and 8 substances
 
@@ -8210,7 +8208,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 ### Secondary containment requirements for class 6 and 8 pooling substances
 
-<a id="DLM7310298"></a>
+<a id="DLM7366737"></a>
 
 #### 13.30 Requirement to have secondary containment system for pooling substances
 
@@ -8219,16 +8217,16 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) there is held in it, or reasonably likely to be held in it on occasion, an aggregate quantity of class 6 or 8 substances more than the quantity specified in [Schedule 16](#DLM7311303); and
 - (b) it is not a port, or part of a port facility, that is used to store hazardous substances for 72 hours or less.
 
-(2) The PCBU with management or control of the place must ensure that the place has a secondary containment system that complies with [regulation 13.31](#DLM7310299), [13.32](#DLM7310300), [13.33](#DLM7310301), [17.100](#DLM7311037), or [17.101](#DLM7311038), depending on the capacities of the above ground container or containers in which the substances are held.
+(2) The PCBU with management or control of the place must ensure that the place has a secondary containment system that complies with [regulation 13.31](#DLM7366738), [13.32](#DLM7366739), [13.33](#DLM7366740), [17.100](#DLM7311037), or [17.101](#DLM7311038), depending on the capacities of the above ground container or containers in which the substances are held.
 
-(3) If 2 or more containers of different capacities (as described in [regulations 13.31](#DLM7310299), [13.32](#DLM7310300), and [13.33](#DLM7310301)) are held at one place, the PCBU with management or control of the place must ensure that the secondary containment system has a capacity of at least the sum of each container category.
+(3) If 2 or more containers of different capacities (as described in [regulations 13.31](#DLM7366738), [13.32](#DLM7366739), and [13.33](#DLM7366740)) are held at one place, the PCBU with management or control of the place must ensure that the secondary containment system has a capacity of at least the sum of each container category.
 
 (4) The PCBU with management or control of the place must ensure, in relation to a secondary containment system, that there are controls, or controls are capable of being instituted, that—
 
 - (a) prevent people from being directly exposed to any toxic or biological corrosive substances contained in the system:
 - (b) prevent any of the substances contained in the system from being contaminated by incompatible substances and materials.
 
-(5) For the purposes of this regulation and [regulations 13.31](#DLM7310299), [13.32](#DLM7310300), [13.33](#DLM7310301), [17.100](#DLM7311037), and [17.101](#DLM7311038), if a class 6 or 8 substance is contained in pipework that is installed and operated so as to manage any loss of containment in the pipework, the substance—
+(5) For the purposes of this regulation and [regulations 13.31](#DLM7366738), [13.32](#DLM7366739), [13.33](#DLM7366740), [17.100](#DLM7311037), and [17.101](#DLM7311038), if a class 6 or 8 substance is contained in pipework that is installed and operated so as to manage any loss of containment in the pipework, the substance—
 
 - (a) is not to be taken into account in determining whether a place is required to have a secondary containment system; and
 - (b) is not required to be located in a secondary containment system.
@@ -8238,7 +8236,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-<a id="DLM7310299"></a>
+<a id="DLM7366738"></a>
 
 #### 13.31 Requirements for surface containers of up to 60 L
 
@@ -8256,7 +8254,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
   - (i) 5% of the total pooling potential; or
   - (ii) 5 000 L.
 
-<a id="DLM7310300"></a>
+<a id="DLM7366739"></a>
 
 #### 13.32 Requirements for surface containers of more than 60 L and up to 450 L
 
@@ -8271,14 +8269,14 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 - (a) if the place’s total pooling potential is less than 20 000 L, the secondary containment system must have a capacity of the greater of—
   - (i) 25% of the total pooling potential; or
-  - (ii) 110% of the capacity of the largest container.
+  - (ii) 110% of the capacity of the largest container:
 - (b) if the place’s total pooling potential is 20 000 L or more, the secondary containment system must have a capacity of the greater of—
   - (i) 5% of the total pooling potential; or
   - (ii) 5 000 L.
 
 (3) This regulation does not apply to a stationary tank to which regulation 17.100 applies.
 
-<a id="DLM7310301"></a>
+<a id="DLM7366740"></a>
 
 #### 13.33 Requirements for surface containers of more than 450 L
 
@@ -8295,7 +8293,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 ### Storage of class 6 or 8 substances at hazardous substance location
 
-<a id="DLM7310303"></a>
+<a id="DLM7366742"></a>
 
 #### 13.34 Duty of PCBU to establish hazardous substance location where certain class 6 or 8 substances present
 
@@ -8313,13 +8311,13 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) the substances are to be present for a period exceeding—
   - (i) 2 hours, in the case of a substance subject to the tracking requirements of [Part 19](#DLM7311086):
   - (ii) 24 hours, in the case of a substance that is not subject to the tracking requirements of [Part 19](#DLM7311086); and
-- (b) the substances are to be present in amounts exceeding the quantities specified for the relevant classifications in [regulation 13.38](#DLM7310307).
+- (b) the substances are to be present in amounts exceeding the quantities specified for the relevant classifications in [regulation 13.38](#DLM7366746).
 
 (3) The PCBU with management or control of the hazardous substance location must ensure that the hazardous substance location complies with,—
 
-- (a) for a store for class 6 or 8 substances other than an indoor storage cabinet, [regulation 13.35](#DLM7310304); or
-- (b) for an indoor storage cabinet for class 6 substances, [regulation 13.36](#DLM7310305); or
-- (c) for an indoor storage cabinet for class 8 substances, [regulation 13.37](#DLM7310306).
+- (a) for a store for class 6 or 8 substances other than an indoor storage cabinet, [regulation 13.35](#DLM7366743); or
+- (b) for an indoor storage cabinet for class 6 substances, [regulation 13.36](#DLM7366744); or
+- (c) for an indoor storage cabinet for class 8 substances, [regulation 13.37](#DLM7366745).
 
 (4) The PCBU with management or control of a hazardous substance location must notify WorkSafe of the following information at least 30 working days before the commissioning of the hazardous substance location as an area for accommodating a substance:
 
@@ -8329,16 +8327,16 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 (5) The PCBU with management or control of the hazardous substance location must also ensure that,—
 
-- (a) where a compliance certificate is required under [regulation 13.38](#DLM7310307), a compliance certificate is obtained that certifies that the requirements of that regulation are met; and
+- (a) where a compliance certificate is required under [regulation 13.38](#DLM7366746), a compliance certificate is obtained that certifies that the requirements of that regulation are met; and
 - (b) a site plan is available for inspection showing, in relation to the legal boundary of the site in which the hazardous substance location is situated,—
   - (i) the physical location of all hazardous substance locations within the workplace that contain the substance; and
   - (ii) all distances from the hazardous substance location to protected places, public places, and other hazardous substance locations within the boundary of the workplace; and
-- (c) the requirements of [regulations 13.9](#DLM7310269), [13.10](#DLM7310270), [14.3](#DLM7310358), and [14.4](#DLM7310359) (if applicable) are met; and
+- (c) the requirements of [regulations 13.9](#DLM7366708), [13.10](#DLM7366709), [14.3](#DLM7310358), and [14.4](#DLM7310359) (if applicable) are met; and
 - (d) all workers handling the hazardous substance have received information, instruction, and training in accordance with [regulation 4.5](#DLM7309755).
 
 (6) This regulation does not apply to the temporary storage (for example, in a vehicle, at a field bait handling area, or at an aircraft loading area) of a class 6.1A, 6.1B, or 6.1C substance associated with the imminent start of a pest control operation or pesticide application task, provided that—
 
-- (a) the requirements of [regulation 13.26](#DLM7310291) are complied with; and
+- (a) the requirements of [regulation 13.26](#DLM7366730) are complied with; and
 - (b) the PCBU notifies WorkSafe of the place where the substance will be stored at least 24 hours before the commissioning of the place.
 
 (7) A PCBU who contravenes subclause (2), (3), or (5) commits an offence and is liable on conviction,—
@@ -8351,11 +8349,11 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
 
-<a id="DLM7310304"></a>
+<a id="DLM7366743"></a>
 
 #### 13.35 Requirements for stores other than indoor storage cabinets
 
-(1) A hazardous substance location that is a store, other than an indoor storage cabinet, for a class 6 or 8 substance referred to in [regulation 13.34(1)](#DLM7310303) must comply with the following requirements:
+(1) A hazardous substance location that is a store, other than an indoor storage cabinet, for a class 6 or 8 substance referred to in [regulation 13.34(1)](#DLM7366742) must comply with the following requirements:
 
 - (a) unless otherwise approved by WorkSafe, the store must be located on a floor that has immediate access for emergency service workers; and
 - (b) the store can be appropriately secured from access by persons other than those permitted by the PCBU to access the store; and
@@ -8364,7 +8362,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (e) where a toxic substance is likely to present an inhalation hazard (of dusts, mists, or vapours) in a store, adequate natural or mechanical ventilation must be provided that is sufficient to—
   - (i) maintain the ambient concentration of any dusts, mists, or vapours in the store as low as reasonably practicable; and
   - (ii) where applicable, maintain exposure levels in the store below prescribed exposure standards; and
-- (f) the store must have a means of either containing a spill or diverting it to a secondary containment system within the boundary of the premises that complies with [regulation 13.30](#DLM7310298); and
+- (f) the store must have a means of either containing a spill or diverting it to a secondary containment system within the boundary of the premises that complies with [regulation 13.30](#DLM7366737); and
 - (g) all areas used for decanting substances must have floors that are capable of containing a spill or of diverting it to a suitable secondary containment system within the boundary of the premises; and
 - (h) where provided, and except where they are designed as spill trays, any racks or shelves in the store must be designed and constructed in such a manner as to prevent the accumulation of pooling liquid; and
 - (i) containers of class 6 or 8 substances must be kept away from sources of heat, be securely closed while not in use, and be kept in such a manner as to avoid spillage; and
@@ -8376,13 +8374,13 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
   - (iii) water for hand-washing; and
 - (m) in relation to a store where containers remain closed at all times, water for hand-washing must be provided.
 
-(2) However, a relevant safe work instrument may modify the requirements of subclause (1) for a substance referred to in [regulation 13.34(1)(f)](#DLM7310303).
+(2) However, a relevant safe work instrument may modify the requirements of subclause (1) for a substance referred to in [regulation 13.34(1)(f)](#DLM7366742).
 
-<a id="DLM7310305"></a>
+<a id="DLM7366744"></a>
 
 #### 13.36 Requirements for indoor storage cabinets for class 6 substances
 
-(1) A hazardous substance location that is an indoor storage cabinet for a class 6 substance referred to in [regulation 13.34(1)](#DLM7310303) must comply with the following requirements:
+(1) A hazardous substance location that is an indoor storage cabinet for a class 6 substance referred to in [regulation 13.34(1)](#DLM7366742) must comply with the following requirements:
 
 - (a) the cabinet must not be used for the storage of substances that are incompatible or that might react dangerously if stored together; and
 - (b) the maximum quantity of toxic substances kept in a single cabinet must not exceed 250 kg or 250 L, of which not more than 25 kg or 25 L may be of class 6.1A and not more than 50 kg or 50 L may be of class 6.1B; and
@@ -8401,13 +8399,13 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
   - (ii) the maximum storage capacity; and
   - (iii) a class 6.1 hazard pictogram.
 
-(2) However, a relevant safe work instrument may modify the requirements of subclause (1) for a substance referred to in [regulation 13.34(1)(f)](#DLM7310303).
+(2) However, a relevant safe work instrument may modify the requirements of subclause (1) for a substance referred to in [regulation 13.34(1)(f)](#DLM7366742).
 
-<a id="DLM7310306"></a>
+<a id="DLM7366745"></a>
 
 #### 13.37 Requirements for indoor storage cabinets for class 8 substances
 
-(1) A hazardous substance location that is an indoor storage cabinet for a class 8 substance referred to in [regulation 13.34(1)](#DLM7310303) must comply with the following requirements:
+(1) A hazardous substance location that is an indoor storage cabinet for a class 8 substance referred to in [regulation 13.34(1)](#DLM7366742) must comply with the following requirements:
 
 - (a) the cabinet must not be used for the storage of substances that are incompatible or that might react dangerously if stored together; and
 - (b) the maximum quantity of class 8 substances kept in a single cabinet must not exceed 1 000 kg or 1 000 L, of which not more than 50 kg or 50 L may be of class 8.2A and not more than 250 kg or 250 L may be of class 8.2B; and
@@ -8422,13 +8420,13 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
   - (ii) the maximum storage capacity; and
   - (iii) a class 8.2 hazard pictogram.
 
-(2) However, a relevant safe work instrument may modify the requirements of subclause (1) for a substance referred to in [regulation 13.34(1)(f)](#DLM7310303).
+(2) However, a relevant safe work instrument may modify the requirements of subclause (1) for a substance referred to in [regulation 13.34(1)(f)](#DLM7366742).
 
-<a id="DLM7310307"></a>
+<a id="DLM7366746"></a>
 
 #### 13.38 Compliance certificate required for hazardous substance location
 
-(1) A PCBU with management or control of a hazardous substance location where more than the following quantities of hazardous substance, in solid or liquid form in the following hazard classifications, are present must ensure that the location has a current compliance certificate that certifies compliance with the requirements specified in [regulation 13.34](#DLM7310303):
+(1) A PCBU with management or control of a hazardous substance location where more than the following quantities of hazardous substance, in solid or liquid form in the following hazard classifications, are present must ensure that the location has a current compliance certificate that certifies compliance with the requirements specified in [regulation 13.34](#DLM7366742):
 
 - (a) 50 kg or 50 L of class 6.1A:
 - (b) 250 kg or 250 L of class 6.1B:
@@ -8454,49 +8452,49 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 - (e) the quantity of each class 8.2B substance present at the location exceeds 3 500 kg or 3 500 L; or
 - (f) the quantity of each substance specified in a relevant safe work instrument present at the location exceeds the quantity specified in the instrument.
 
-(5) Despite subclauses (1) and (4), a relevant safe work instrument may, for a hazardous substance location that contains a substance described in [regulation 13.34(1)(f)](#DLM7310303), provide that the location is not required to have a current compliance certificate.
+(5) Despite subclauses (1) and (4), a relevant safe work instrument may, for a hazardous substance location that contains a substance described in [regulation 13.34(1)(f)](#DLM7366742), provide that the location is not required to have a current compliance certificate.
 
 (6) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-<a id="DLM7310308"></a>
+<a id="DLM7366747"></a>
 
 #### 13.39 Matters to be certified for hazardous substance location where class 6 or 8 substances are present
 
-If a compliance certificate is required for a hazardous substance location under [regulation 13.38](#DLM7310307), the certificate must certify that, for the hazardous substance location,—
+If a compliance certificate is required for a hazardous substance location under [regulation 13.38](#DLM7366746), the certificate must certify that, for the hazardous substance location,—
 
-- (a) the notification requirements of [regulation 13.34(4)](#DLM7310303) have been complied with, and the maximum quantities as notified are not exceeded; and
-- (b) the requirements of [regulations 13.9](#DLM7310269), [13.10](#DLM7310270), [14.3](#DLM7310358), and [14.4](#DLM7310359) (if applicable) are met; and
+- (a) the notification requirements of [regulation 13.34(4)](#DLM7366742) have been complied with, and the maximum quantities as notified are not exceeded; and
+- (b) the requirements of [regulations 13.9](#DLM7366708), [13.10](#DLM7366709), [14.3](#DLM7310358), and [14.4](#DLM7310359) (if applicable) are met; and
 - (c) all workers handling the hazardous substance have received information, instruction, and training in accordance with [regulation 4.5](#DLM7310360); and
 - (d) unless modified by a relevant safe work instrument, the hazardous substance location complies with,—
-  - (i) if it is a store for class 6 or 8 substances, other than an indoor storage cabinet, [regulation 13.35](#DLM7310304); or
-  - (ii) if it is an indoor storage cabinet for class 6 substances, [regulation 13.36](#DLM7310305); or
-  - (iii) if it is an indoor storage cabinet for class 8 substances, [regulation 13.37](#DLM7310306); and
-- (e) the separation requirements for protected places and public places specified in [regulation 13.41](#DLM7310311), [13.42](#DLM7310312), [13.43](#DLM7310313), [17.28](#DLM7310942), or [17.29](#DLM7310943) (if applicable) are met; and
-- (f) the requirements in [regulations 13.29](#DLM7310296) and [13.34(6)](#DLM7310303) are complied with; and
+  - (i) if it is a store for class 6 or 8 substances, other than an indoor storage cabinet, [regulation 13.35](#DLM7366743); or
+  - (ii) if it is an indoor storage cabinet for class 6 substances, [regulation 13.36](#DLM7366744); or
+  - (iii) if it is an indoor storage cabinet for class 8 substances, [regulation 13.37](#DLM7366745); and
+- (e) the separation requirements for protected places and public places specified in [regulation 13.41](#DLM7366750), [13.42](#DLM7366751), [13.43](#DLM7366752), [17.28](#DLM7310942), or [17.29](#DLM7310943) (if applicable) are met; and
+- (f) the requirements in [regulations 13.29](#DLM7366735) and [13.34(6)](#DLM7366742) are complied with; and
 - (g) any fixed structure or installed equipment within the location is constructed from material that is compatible with the class 6 or 8 substances; and
-- (h) any equipment used to handle the hazardous substance and any personal protective equipment used in carrying out work with the substance complies with the requirements of [regulations 13.7](#DLM7310266) and [13.8](#DLM7310267); and
+- (h) any equipment used to handle the hazardous substance and any personal protective equipment used in carrying out work with the substance complies with the requirements of [regulations 13.7](#DLM7366705) and [13.8](#DLM7366706); and
 - (i) the location has signage in place that complies with [regulations 2.5](#DLM7309732) and [2.6](#DLM7309733); and
 - (j) if the quantity of hazardous substance requires it, the requirements for emergency management specified in [Part 5](#DLM7309757) are complied with; and
-- (k) the hazardous substance location has clean-up materials and equipment in accordance with [regulation 13.45](#DLM7310315); and
-- (l) if the quantity of hazardous substances requires it, the requirements for secondary containment specified in [regulation 13.30](#DLM7310298) are met.
+- (k) the hazardous substance location has clean-up materials and equipment in accordance with [regulation 13.45](#DLM7366754); and
+- (l) if the quantity of hazardous substances requires it, the requirements for secondary containment specified in [regulation 13.30](#DLM7366737) are met.
 
 ### Separation of hazardous substance locations holding class 6 and 8 substances
 
-<a id="DLM7310310"></a>
+<a id="DLM7366749"></a>
 
 #### 13.40 Measurement of separation distance
 
-For the purposes of [regulations 13.41](#DLM7310311), [13.42](#DLM7310312), and [13.43](#DLM7310313) and [Schedule 17](#DLM7311305), separation distances may be measured in a horizontal plane around an intervening screen wall, provided that,—
+For the purposes of [regulations 13.41](#DLM7366750), [13.42](#DLM7366751), and [13.43](#DLM7366752) and [Schedule 17](#DLM7311305), separation distances may be measured in a horizontal plane around an intervening screen wall, provided that,—
 
 - (a) where the height of the store is equal to or more than that of the protected place or public place, the wall extends at least 1 m above the highest container in the store; and
 - (b) where the height of the store is less than that of the protected place or public place, the wall extends at least 1 m above the place or extends as a roof above the store; and
 - (c) the wall is marked to indicate the maximum permissible storage height; and
 - (d) the wall and the roof, if any, have a fire-resistance rating of at least 120/120/120 minutes.
 
-<a id="DLM7310311"></a>
+<a id="DLM7366750"></a>
 
 #### 13.41 Minimum separation between protected places and hazardous substance locations containing packaged class 6.1 substances
 
@@ -8514,7 +8512,7 @@ For the purposes of [regulations 13.41](#DLM7310311), [13.42](#DLM7310312), and 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-<a id="DLM7310312"></a>
+<a id="DLM7366751"></a>
 
 #### 13.42 Minimum separation between public places and hazardous substance locations containing packaged class 6.1 substances
 
@@ -8532,7 +8530,7 @@ For the purposes of [regulations 13.41](#DLM7310311), [13.42](#DLM7310312), and 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-<a id="DLM7310313"></a>
+<a id="DLM7366752"></a>
 
 #### 13.43 Minimum separation between protected places and hazardous substance locations containing class 8.2A or 8.2B substances
 
@@ -8555,23 +8553,23 @@ For the purposes of [regulations 13.41](#DLM7310311), [13.42](#DLM7310312), and 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-<a id="DLM7310314"></a>
+<a id="DLM7366753"></a>
 
 #### 13.44 Application for exemption from certain requirements
 
 (1) This regulation applies to 1 or more of the following requirements:
 
-- (a) secondary containment ([regulations 13.30 to 13.33](#DLM7310298)):
-- (b) storage at a hazardous substance location ([regulations 13.34 to 13.37](#DLM7310303)):
-- (c) compliance certification ([regulations 13.38 and 13.39](#DLM7310307)):
-- (d) separation distances ([regulations 13.41 to 13.43](#DLM7310311)).
+- (a) secondary containment ([regulations 13.30 to 13.33](#DLM7366737)):
+- (b) storage at a hazardous substance location ([regulations 13.34 to 13.37](#DLM7366742)):
+- (c) compliance certification ([regulations 13.38 and 13.39](#DLM7366746)):
+- (d) separation distances ([regulations 13.41 to 13.43](#DLM7366750)).
 
 (2) An application for an exemption under [section 220](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) of the Act from 1 or more of the requirements must—
 
 - (a) be in the form required by WorkSafe (if any); and
 - (b) be accompanied by the fee (if any) prescribed in [Schedule 2](#DLM7311193).
 
-<a id="DLM7310315"></a>
+<a id="DLM7366754"></a>
 
 #### 13.45 Additional emergency management requirements
 
@@ -8587,7 +8585,7 @@ For the purposes of [regulations 13.41](#DLM7310311), [13.42](#DLM7310312), and 
 
 ### Additional and modified requirements in safe work instrument
 
-<a id="DLM7310317"></a>
+<a id="DLM7366756"></a>
 
 #### 13.46 Additional and modified requirements in safe work instrument
 
@@ -14259,7 +14257,7 @@ Anti-siphoning device, non-return valve or other valve.
 
 (2) WorkSafe must publish the record.
 
-*Gazette* 2004, p 866, Schedule 8, r 67
+*Gazette* 2004, p 866, Schedule 8, cl 67
 
 <a id="DLM7310996"></a>
 
@@ -14299,7 +14297,7 @@ Anti-siphoning device, non-return valve or other valve.
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
-*Gazette* 2004, p 866, Schedule 8, r 68
+*Gazette* 2004, p 866, Schedule 8, cl 68
 
 <a id="DLM7310997"></a>
 
@@ -14309,7 +14307,7 @@ Anti-siphoning device, non-return valve or other valve.
 
 (2) WorkSafe must publish the record.
 
-*Gazette* 2004, p 867, Schedule 8, r 70
+*Gazette* 2004, p 867, Schedule 8, cl 70
 
 <a id="DLM7310998"></a>
 
@@ -16239,7 +16237,7 @@ A burner for the combustion of a class 3.1D substance or a class 3.1C substance 
 - (a) continues in force on and after that date for the balance of the period (if any) for which it was given; and
 - (b) must be treated as a compliance certificate under [regulation 17.93](#DLM7311029).
 
-(3) Any conditions added to the certification or deemed certification under clause 96(3) of the transfer notice must be treated as conditions added under [regulation 17.95](#DLM7311031).
+(3) Any conditions added to the certification or deemed certification under clause 96(3) of Schedule 8 of the 2004 Transfer Notice must be treated as conditions added under [regulation 17.95](#DLM7311031).
 
 <a id="DLM7311174"></a>
 
@@ -17428,7 +17426,7 @@ SR 2001/116 Schedule 4
 
 ### Table 7 Threshold quantities for secondary containment
 
-[r 12.38](#DLM7310220), [17.99](#DLM7311036)
+[rr 12.38](#DLM7310220), [17.99](#DLM7311036)
 
 | **Hazard classification** | **Quantity** |
 | --- | --- |
@@ -17794,7 +17792,7 @@ SR 2001/117 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 ## Schedule 18 Matters relevant to fumigants
 
-[r 14.7](#DLM7310363), [14.22](#DLM7310381), [14.32](#DLM7310394), [14.38](#DLM7310443),
+[rr 14.7](#DLM7310363), [14.22](#DLM7310381), [14.32](#DLM7310394), [14.38](#DLM7310443)
 
 <a id="DLM7311315"></a>
 
@@ -17899,7 +17897,7 @@ In this table, **BEAR** means broadcast equivalent application rate (kg Tri-Form
 
 ### Table 4 Buffer zones for methyl bromide
 
-[r 14.32](#DLM7310394), [14.38](#DLM7310443)
+[rr 14.32](#DLM7310394), [14.38](#DLM7310443)
 
 | **Use** | **Minimum buffer zones (m)** |
 | --- | --- |
