@@ -10,9 +10,9 @@ gazetted: "2016-06-16"
 
 # Public Finance (Transfers Between Outputs) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/131/en/2017-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/131/en/2017-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2017
+**Version as at:** 30 June 2017
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Public Finance (Transfers Between Outputs) Order 2016: revoked, on 30 June 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/128-public-finance-transfers-between-outputs-order-2017.md) of the Public Finance (Transfers Between Outputs) Order 2017 (LI 2017/128).
+
+</details>
 
 This order is made under [section 26A](../../../act/public/1989/44-public-finance-act-1989.md#DLM161651) of the Public Finance Act 1989 on the advice and with the consent of the Executive Council.
 
@@ -164,5 +170,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Finance (Transfers Between Outputs) Order 2017 (LI 2017/128): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/128-public-finance-transfers-between-outputs-order-2017.md)
 
 Appropriation (2015/16 Confirmation and Validation) Act 2017 (2017 No 19): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/19-appropriation-2015-16-confirmation-and-validation-act-2017.md)
