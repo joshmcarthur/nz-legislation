@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2017-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 30 June 2017
 
 Michael Hardie Boys, Governor General
 
@@ -723,7 +723,7 @@ The following goods or classes of goods are exempt from the requirements of [sec
 - (e) any New Zealand owned or registered craft, not being imported as cargo, that has previously been entered for home consumption:
 - (f) any craft built in New Zealand, not being imported as cargo, that has not previously been entered for export:
 - (g) any stores to which [regulation 18](#DLM220085) applies on the condition that they are declared on a stores list and on a further condition that the stores are kept in a secure area to the satisfaction of the chief executive:
-- (h) the following goods subject to the condition that the importer enters into and complies with such convenants as may be required by the chief executive:
+- (h) the following goods subject to the condition that the importer enters into and complies with such covenants as may be required by the chief executive:
   - (i) any bulk cargo containers and accessories therefor, including clip-on refrigerator units:
   - (ii) any pallet that has a value of less than $100 and is imported laden; provided that the chief executive is satisfied that the pallet has not been imported for sale or re-use in New Zealand:
   - (iii) any pallet that has a value of less than $100 and is imported unladen and any pallet (whether imported laden or unladen) that has a value of $100 or more being in either case a pallet that is imported temporarily and in respect of which a permit under [section 47(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been granted:
@@ -3650,13 +3650,31 @@ Where, in respect of an entry required by [section 70](https://github.com/joshmc
 
 #### 54 When entry of excisable goods deemed to be made
 
-An entry of excisable goods is deemed to have been made on the date it is received by the Customs.
+An entry of excisable goods is deemed to have been made for the purposes of the Act,—
+
+- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS generates a lodgement number in respect of the receipt of that message; and
+- (b) in any other case, when the entry has been received by Customs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54: replaced, on 30 June 2017, by [regulation 4](../2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md#DLM7252808) of the Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017 (LI 2017/114).
+
+</details>
 
 <a id="DLM221247"></a>
 
 #### 55 Passing of entry of excisable goods
 
-An entry of excisable goods is deemed to have been passed on the date it is signed as passed by the Customs.
+An entry of excisable goods is deemed to have been passed in accordance with the Act,—
+
+- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS generates a clearance message in relation to that entry; and
+- (b) in any other case, on the date it is signed as passed by Customs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55: replaced, on 30 June 2017, by [regulation 4](../2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md#DLM7252808) of the Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017 (LI 2017/114).
+
+</details>
 
 <a id="DLM221248"></a>
 
@@ -3829,7 +3847,7 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 - (a) shipping, importation, exportation, and transportation documentation including the following:
   - (i) all entries required to be made under the Act:
-  - (ii) entry documentation (including any declaration, certificate, permit, licence etc):
+  - (ii) entry documentation (including any declaration, certificate, permit, licence, etc):
   - (iii) vouchers:
   - (iv) bills of lading, waybills, air waybills, consolidator waybills:
   - (v) shipping instructions, freight forwarders instructions:
@@ -4064,7 +4082,7 @@ where—
   - (i) a motor vehicle described in Tariff heading 87.03 (other than a motor home or ambulance); or
   - (ii) a light commercial vehicle of a kind that was, before the coming into force of the Tariff (Motor Vehicles) Amendment Order 1998. described in any of Tariff items 8704.21.11, 8704.31.11, or 8704.90.11—
 
-is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter satisfies the chief executive, whether by production of a contract of sale or otherwise, that the vehicle is not intended to be subsequently imported into New Zealand within a 12-month period following the date of the exportation of the vehicle.
+  is exported or is to be exported on or after 3 pm on 25 May 1998, the exporter satisfies the chief executive, whether by production of a contract of sale or otherwise, that the vehicle is not intended to be subsequently imported into New Zealand within a 12-month period following the date of the exportation of the vehicle.
 
 (2) The chief executive may, in his or her discretion, dispense with all or any of the requirements of paragraph (b) of subclause (1).
 
@@ -5486,6 +5504,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017](../2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md#DLM7252800) (LI 2017/114)
 
 [Customs and Excise Amendment Regulations 2016](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044900) (LI 2016/297)
 
