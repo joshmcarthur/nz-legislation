@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 30 June 2017
 
 **Assent:** 26 July 1989
 
@@ -5982,7 +5982,7 @@ This Part is repealed 4 years after the commencement date.
 | Game Animal Council |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
 | Leadership Development Centre Trust |  |  | ![tick](44-public-finance-act-1989/publicsch4tick0.jpg) |  |  |  |  |  |
 | the Māori Trustee |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| National Pacific Radio Trust | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| National Pacific Radio Trust |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Game Bird Habitat Trust Board |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
@@ -5995,6 +5995,7 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 30 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md#DLM7298056) of the Public Finance (National Pacific Radio Trust) Order 2017 (LI 2017/129).
 - Schedule 4: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 4: amended, on 23 July 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503606) of the Public Finance (Road Safety Trust) Order 2015 (LI 2015/147).
 - Schedule 4: amended, on 1 July 2014, by [section 103](../2013/50-public-finance-amendment-act-2013.md#DLM5328664) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -6197,6 +6198,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (National Pacific Radio Trust) Order 2017](../../../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md#DLM7298050) (LI 2017/129)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
