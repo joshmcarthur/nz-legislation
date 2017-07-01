@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 5 October 2010
 
@@ -2500,7 +2500,7 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 
 - (a) the costs of the Authority in performing its functions and exercising its powers and duties under this Act and any other enactment; and
 - (b) the costs that are associated with the Whirinaki agreement referred to in [section 127](#DLM3207100), and any costs incurred by the Crown that are associated with the Whirinaki generating plant after the Whirinaki agreement is terminated; and
-- (c) a portion of the costs of the Energy Efficiency and Conservation Authority in performing its functions and exercising its powers and duties under the [Energy Efficiency and Conservation Act 2000](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54947) in relation to the encouragement, promotion, and support of electricity efficiency, where the size of the portion to be met by levies under this Act is determined by the Minister; and
+- (c) a portion of the costs of the Energy Efficiency and Conservation Authority in performing its functions and exercising its powers and duties under the [Energy Efficiency and Conservation Act 2000](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54947) where the size of the portion to be met by levies under this Act is determined by the Minister; and
 - (d) the costs incurred by the Crown before 1 May 2014 in promoting to customers the benefits of comparing and switching retailers, subject to both of the following limits:
   - (i) a limit of $5 million per financial year; and
   - (ii) an overall limit of $15 million for the period commencing on 1 November 2010 and ending with 30 April 2014; and
@@ -2515,6 +2515,7 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 (5) The regulations may—
 
 - (a) specify the amount of the levy or method of calculating or ascertaining the amount of the levy:
+- (aa) include, in the method of calculating or ascertaining the amount of the levy, provisions related to any shortfall in recovering, or over-recovery of, the actual costs from a previous year:
 - (b) include or provide for including in the levy any shortfall in recovering the actual costs:
 - (c) refund or provide for refunds of any over-recovery of those actual costs:
 - (d) provide for different levies for different classes of industry participants:
@@ -2529,20 +2530,54 @@ The purposes of [sections 121 to 126](#DLM3002223) are—
 
 (8) The Authority must pay into a Crown Bank Account, and separately account for, each levy payment.
 
+<details><summary>Amendment history</summary>
+
+- Section 128(3)(c): amended, on 1 July 2017, by [section 4(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005018) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 128(5)(aa): inserted, on 1 July 2017, by [section 4(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005018) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
+
 <a id="DLM2634545"></a>
 
-#### 129 Consultation about request for appropriation
+#### 129 Authority consultation about request for appropriation
 
-(1) The Authority and the Energy Efficiency and Conservation Authority must, before submitting a request to the Minister seeking an appropriation of public money for the following year, or any change to an appropriation for the current year, that relates to costs that are intended to be recovered by way of levies under [section 128](#DLM2634544), consult about that request with—
+(1) The Authority must, before submitting a request to the Minister seeking an appropriation of public money for the following year, or any change to an appropriation for the current year, that relates to costs that are intended to be recovered by way of levies under [section 128](#DLM2634544), consult about that request with—
 
 - (a) those industry participants who are liable to pay a levy under that section; and
 - (b) any other representatives of persons whom the Authority believes to be significantly affected by a levy.
 
-(2) Each Authority must, at the time when the request is submitted, report to the Minister on the outcome of that consultation.
+(2) The Authority must, at the time when the request is submitted, report to the Minister on the outcome of that consultation.
 
 (3) The Ministry must consult in a like manner in respect of a levy to recover costs referred to in [section 128(3)(g)](#DLM2634544).
 
 (4) This section applies to requests in respect of the financial year beginning 1 July 2011 and later financial years.
+
+<details><summary>Amendment history</summary>
+
+- Section 129 heading: amended, on 1 July 2017, by [section 5(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005019) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 129(1): amended, on 1 July 2017, by [section 5(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005019) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 129(2): amended, on 1 July 2017, by [section 5(3)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005019) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
+
+<a id="DLM7345410"></a>
+
+#### 129A Energy Efficiency and Conservation Authority consultation about request for appropriation
+
+(1) The Energy Efficiency and Conservation Authority must, before submitting a request to the Minister seeking an appropriation of public money for the following year, or any change to an appropriation for the current year, that relates to costs that are intended to be recovered by way of levies under [section 128(3)(c)](#DLM2634544), consult about that request with—
+
+- (a) those industry participants who are liable to pay a levy under that section; and
+- (b) any other representatives of persons whom the Energy Efficiency and Conservation Authority believes to be significantly affected by a levy.
+
+(2) The Energy Efficiency and Conservation Authority must, at the time when the request is submitted, report to the Minister on the outcome of that consultation.
+
+(3) This section applies to requests in respect of the financial year beginning 1 July 2018 and later financial years.
+
+<details><summary>Amendment history</summary>
+
+- Section 129A: inserted, on 1 July 2017, by [section 6](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005020) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
 
 ### Specific authorisations for purposes of Commerce Act 1986
 
@@ -2573,6 +2608,40 @@ No claim for damages may be made against a distributor or the owner of the natio
 
 - (a) the regulations or the Code; or
 - (b) any instruction issued by the Authority or the system operator under the regulations or the Code that the distributor or grid owner was obliged to comply with.
+
+<a id="DLM7345414"></a>
+
+### Subpart 2A Secondary networks
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 1 July 2017, by [section 7](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005022) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
+
+<a id="DLM7345415"></a>
+
+#### 131A Application of electricity industry legislation to secondary networks
+
+(1) This Act, the regulations, and the Electricity Industry Participation Code apply, with all necessary modifications, to a secondary network provider as if that provider were a distributor.
+
+(2) In this section,—
+
+**secondary network** means equipment that—
+
+- (a) is used, designed, or intended for use in, or in connection with, the conveyance of electricity; and
+- (b) is indirectly connected to the national grid
+
+**secondary network provider** means a business that—
+
+- (a) is engaged in the conveyance of electricity on a secondary network; and
+- (b) provides services that are substantially similar to the services provided by a distributor.
+
+<details><summary>Amendment history</summary>
+
+- Section 131A: inserted, on 1 July 2017, by [section 7](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005022) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
 
 <a id="DLM2634548"></a>
 
@@ -4341,6 +4410,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 1](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005015)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
