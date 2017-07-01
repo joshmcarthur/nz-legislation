@@ -9,9 +9,21 @@ assent: "2000-09-25"
 
 # Fire Service Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/36-fire-service-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/36-fire-service-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/36-fire-service-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/36/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/36-fire-service-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/36-fire-service-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/36-fire-service-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/36/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 **Assent:** 25 September 2000
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Fire Service Amendment Act 2000: repealed, on 1 July 2017, pursuant to [section 195(a)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -76,16 +88,16 @@ Section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 (2) The proviso to section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the principal Act is repealed.
 
-**Legislative history**
+**Eprint notes**
 
-29 May 2000 Introduction (Bill 35-1)
+### 1 General
 
-13 June 2000 First reading and referral to Government Administration Committee
+This is an eprint of the Fire Service Amendment Act 2000 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-27 July 2000 Reported from Government Administration Committee
+### 2 About this eprint
 
-22 August 2000 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-19 September 2000 Committee of the whole House (Bill 35-2)
+### 3 Amendments incorporated in this eprint
 
-21 September 2000 Third reading
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 195(a)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505)
