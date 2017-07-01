@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 July 2017
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 28th day of May 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1103,11 +1103,12 @@ A discharge area required by [regulation 36](#DLM36684) must have a boundary tha
 - (a) exclude persons, vehicles, boats, or aircraft not associated with the display; and
 - (b) exclude class 2, 3, 4, and 5 substances unless they are protected so that they cannot be ignited by a 100 g burning object contacting that protection for 30 seconds; and
 - (c) treat or safeguard the ground and any vegetation so that a fire cannot spread more than 5 m from the point of ignition; and
-- (d) provide the fire-fighting capability specified by a Chief Fire Officer.
+- (d) provide the fire-fighting capability specified by a person who is an authorised person within the meaning of [section 6](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 38(5)(b): amended, on 21 November 2013, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+- Regulation 38(5)(d): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -1122,10 +1123,10 @@ A discharge area required by [regulation 36](#DLM36684) must have a boundary tha
 
 (2) The person in charge of the display must obtain prior written agreement for the holding of the display from—
 
-- (a) the New Zealand Fire Service or the New Zealand Rural Fire Authority; and
+- (a) Fire and Emergency New Zealand; and
 - (b) if the firing involves heights over 60 m, the agency responsible for air safety in the vicinity of the display.
 
-(3) If the firing involves heights over 60 m, the agreement of the Fire Service must record that the documented procedures for the display will enable the person in charge of the display to comply with the requirements of [regulation 38(5)(c) and (d)](#DLM36686).
+(3) If the firing involves heights over 60 m, the agreement of Fire and Emergency New Zealand must record that the documented procedures for the display will enable the person in charge of the display to comply with the requirements of [regulation 38(5)(c) and (d)](#DLM36686).
 
 (4) The person in charge of the display must prepare a record of the outdoor pyrotechnic display that includes—
 
@@ -1139,6 +1140,13 @@ A discharge area required by [regulation 36](#DLM36684) must have a boundary tha
 (5) The record must be available for inspection by an enforcement officer not less than 3 days before the display insofar as it relates to the matters specified in subclause (4)(a) to (e).
 
 (6) The record must be retained by the person in charge of the display for a period of not less than 12 months following the display.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(2)(a): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Regulation 39(3): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM36688"></a>
 
@@ -1298,8 +1306,15 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
 (2) The person in charge of the display must also—
 
-- (a) obtain prior written agreement for the holding of the display from the New Zealand Fire Service or the New Zealand Rural Fire Authority; and
-- (b) provide any firefighting capability specified by a Chief Fire Officer in addition to that required by [regulation 45(4)(c)](#DLM36697).
+- (a) obtain prior written agreement for the holding of the display from Fire and Emergency New Zealand; and
+- (b) provide any firefighting capability specified by a person who is an authorised person within the meaning of [section 6](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017 in addition to that required by [regulation 45(4)(c)](#DLM36697).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(2)(a): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Regulation 44(2)(b): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM36697"></a>
 
@@ -3042,7 +3057,7 @@ unless such contact or exposure is intended, in which case the requirements of [
 
 (2) The person in charge of a hazardous substance location where class 5.2 substances are manufactured or used must ensure that it is separated from any other such hazardous substance location by—
 
-- (a) a distance of not less than that specified for incompatible substances or materials in tables 5 and 6 of Schedule 5; or
+- (a) a distance of not less than that specified for incompatible substances or materials in [tables 5](#DLM2028726) and [6](#DLM2028727) of Schedule 5; or
 - (b) a wall—
   - (i) with a fire resistance rating of 120/120/120 minutes; and
   - (ii) that is constructed to prevent a fire on one side of the wall from coming into contact with any such substances on the other side of the wall.
@@ -3267,7 +3282,7 @@ Where a test certificate is required for a hazardous substance location under [r
 
 The unmarked cells in the following table identify the categories of class 1 substances (shown by the letters at top and left of the table) that must be segregated as required in [regulation 21](#DLM36631). The marked cells relax the requirement to the extent specified in the keys below.
 
-![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1.jpg)
+![A grid table with both x and y axes showing letters A to S in indidual squares. At various cross-sections within the grid are ticks, or circles with either the numeral 1, 2, 3, or 4 inside. Some grid squares are empty.](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1.jpg)
 
 <a id="DLM2699148"></a>
 
@@ -3275,11 +3290,11 @@ The unmarked cells in the following table identify the categories of class 1 sub
 
 |  |  |
 | --- | --- |
-| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg1.jpg) | The 2 categories indicated by a cell so marked may be stored and transported together without the segregation required by regulation 21. |
-| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg2.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category B explosive articles are held in a manner (achieved through containment, internal barricading, or separation distance, or any combination of them) that will prevent their accidental initiation propagating to explosive substances of the other category. |
-| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg3.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category F explosive substances are held in such a manner (achieved through a combination of containment, internal barricading, and separation distance) that will substantially reduce the risk of their accidental initiation propagating to explosive substances of the other category. |
-| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg4.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category G pyrotechnic articles are held in a manner (achieved through meeting the packaging requirements) that will prevent their release of loose pyrotechnic substances. |
-| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg5.jpg) | The 2 categories indicated by a cell so marked may be stored without the segregation required by regulation 21, provided they are separated from each other by a wall with a fire resistance rating of 120/120/120 minutes. |
+| ![A tick, or check mark.](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg1.jpg) | The 2 categories indicated by a cell so marked may be stored and transported together without the segregation required by regulation 21. |
+| ![The numeral 1 in a circle.](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg2.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category B explosive articles are held in a manner (achieved through containment, internal barricading, or separation distance, or any combination of them) that will prevent their accidental initiation propagating to explosive substances of the other category. |
+| ![The numeral 2 in a circle.](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg3.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category F explosive substances are held in such a manner (achieved through a combination of containment, internal barricading, and separation distance) that will substantially reduce the risk of their accidental initiation propagating to explosive substances of the other category. |
+| ![The numeral 3 in a circle.](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg4.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category G pyrotechnic articles are held in a manner (achieved through meeting the packaging requirements) that will prevent their release of loose pyrotechnic substances. |
+| ![The numeral 4 in a circle.](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg5.jpg) | The 2 categories indicated by a cell so marked may be stored without the segregation required by regulation 21, provided they are separated from each other by a wall with a fire resistance rating of 120/120/120 minutes. |
 
 <a id="DLM2028703"></a>
 
@@ -3861,13 +3876,15 @@ This is a reprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulati
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
