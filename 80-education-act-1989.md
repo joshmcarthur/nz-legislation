@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 29 September 1989
 
@@ -10272,12 +10272,12 @@ The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/
 - (e) strengthens New Zealand's knowledge base and enhances the contribution of New Zealand's research capabilities to national economic development, innovation, international competitiveness, and the attainment of social and environmental goals; and
 - (f) provides for a diversity of teaching and research that fosters, throughout the system, the achievement of international standards of learning and, as relevant, scholarship.
 
-(2) In making decisions under this Part, [Parts 13A to 18](#DLM183159), and [Part 19](#DLM185939), and under the provisions of [Parts 18A](#DLM185904) and [20 to 24](#DLM185966) that relate to tertiary education, the Minister, the Commission, the Qualifications Authority, and Careers New Zealand must take into account the objects specified in subsection (1), so far as is practicable in the circumstances.
+(2) In making decisions under this Part, [Parts 13A to 18](#DLM183159), and [Part 19](#DLM185939), and under the provisions of [Parts 18A](#DLM185904) and [20 to 24](#DLM185966) that relate to tertiary education, the Minister, the Commission, and the Qualifications Authority must take into account the objects specified in subsection (1), so far as is practicable in the circumstances.
 
 <details><summary>Amendment history</summary>
 
 - Section 159AAA: inserted, on 1 January 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AAA(2): amended, on 30 August 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159AAA(2): amended, on 1 July 2017, by [section 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -10557,12 +10557,12 @@ Revoked unless earlier confirmed by an Act of Parliament
 
 #### 159AB Importance of tertiary education strategy
 
-In exercising their functions under this Act or any other enactment, the Commission, the Qualifications Authority, and Careers New Zealand must have regard to the tertiary education strategy.
+In exercising their functions under this Act or any other enactment, the Commission and the Qualifications Authority must have regard to the tertiary education strategy.
 
 <details><summary>Amendment history</summary>
 
 - Section 159AB: inserted, on 1 January 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AB: amended, on 30 August 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159AB: amended, on 1 July 2017, by [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -10608,7 +10608,7 @@ In exercising their functions under this Act or any other enactment, the Commiss
 
 #### 159AE Ministry may hold and disseminate information
 
-Any information collected and held by the Commission, the Qualifications Authority, or Careers New Zealand may be held by the Ministry on behalf of the relevant agency and be disclosed by the Ministry to—
+Any information collected and held by the Commission or the Qualifications Authority may be held by the Ministry on behalf of the relevant agency and be disclosed by the Ministry to—
 
 - (a) the agency on whose behalf it is held; and
 - (b) any other person or agency that is entitled to receive it.
@@ -10616,7 +10616,7 @@ Any information collected and held by the Commission, the Qualifications Authori
 <details><summary>Amendment history</summary>
 
 - Section 159AE: inserted, on 1 January 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AE: amended, on 30 August 2011, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159AE: amended, on 1 July 2017, by [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -10780,11 +10780,13 @@ The purpose of this Part is to establish—
 
 #### 159E Charging
 
-The Commission may not charge a commercial rate for any goods and services that it provides unless the Minister has given his or her approval.
+(1) The Commission may charge a commercial rate for any goods and services that it provides under [section 159F(1)(bc) to (bg)](#DLM183179).
+
+(2) However, the Commission may not charge a commercial rate for any other goods and services that it provides unless the Minister approves.
 
 <details><summary>Amendment history</summary>
 
-- Section 159E: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 159E: replaced, on 1 July 2017, by [section 128(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -10814,6 +10816,15 @@ The Commission may not charge a commercial rate for any goods and services that 
 - (b) to provide advice to the Minister on the activities and performance of tertiary education organisations and the tertiary education sector generally; and
 - (ba) to develop details of how to implement funding mechanisms; and
 - (bb) to implement funding mechanisms; and
+- (bc) to establish and maintain a database of information about occupations and about post-compulsory education and training:
+- (bd) to make that information available to the public and to institutions, private training establishments, students, and other interested bodies and persons:
+- (be) to provide—
+  - (i) training and assistance to persons who advise about occupations; and
+  - (ii) career advice and associated counselling relating to post-compulsory education and training:
+- (bf) to liaise with, and monitor the needs of, institutions, private training establishments, students and other bodies and persons with respect to—
+  - (i) information, training, and advice relating to occupations; and
+  - (ii) career advice and associated counselling relating to post-compulsory education and training:
+- (bg) to provide support services for the purpose of promoting transition education that prepares students for employment, or further education and training, or both:
 - (c) to provide advice to the Minister on the implementation of policy and on the operational implications of new policy initiatives; and
 - (d) to monitor the performance of organisations that receive funding from the Commission including by measuring performance against specified outcomes; and
 - (da) to undertake any functions that the Minister directs the Commission to undertake under [section 159J](#DLM183190); and
@@ -10830,6 +10841,11 @@ The Commission may not charge a commercial rate for any goods and services that 
 - Section 159F(1)(b): replaced, on 21 December 2010, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)(ba): inserted, on 1 January 2008, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(bb): inserted, on 1 January 2008, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159F(1)(bc): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(bd): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(be): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(bf): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(bg): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 159F(1)(c): replaced, on 21 December 2010, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)(d): replaced, on 1 January 2008, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(da): inserted, on 1 January 2008, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -18718,8 +18734,7 @@ The chief executive is responsible for—
 
 <details><summary>Amendment history</summary>
 
-- Part 22: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Part 22 heading: replaced, on 30 August 2011, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Part 22: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -18727,135 +18742,61 @@ The chief executive is responsible for—
 
 #### 278 Interpretation
 
-In this Part and [Schedule 17](#DLM188313), unless the context otherwise requires,—
-
-**Board** means the Board of the Service
-
-**general manager** means the general manager of the Service
-
-**Service** means the Service continued by [section 279](#DLM186484).
-
 <details><summary>Amendment history</summary>
 
-- Section 278: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 278 heading: replaced, on 19 December 1998, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 278 **document of accountability**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 278 **Service**: replaced, on 19 December 1998, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 278: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186484"></a>
 
 #### 279 Careers New Zealand is service for purposes of this Part
 
-(1) There is to continue to be a Service for the purposes of this Part and the Service is to be known as Careers New Zealand.
-
-(2) The Service is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
-
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Service except to the extent that this Act expressly provides otherwise.
-
-(4) The members of the Service are the Board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
-(5) *\[Repealed\]*
-
-(6) The Service is the same body as the Service that existed under this section immediately before the commencement of [sections 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) and [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011.
-
 <details><summary>Amendment history</summary>
 
-- Section 279: replaced, on 19 December 1998, by [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 279 heading: replaced, on 1 January 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 279 heading: amended, on 30 August 2011, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 279(1): amended, on 30 August 2011, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 279(1): amended, on 1 January 2008, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 279(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(4): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(6): replaced, on 30 August 2011, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 279: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186492"></a>
 
 #### 280 Functions of Service
 
-(1) The functions of the Service are—
-
-- (a) to establish and maintain a database of information about occupations and about post-compulsory education and training:
-- (b) to make that information available to the public and to institutions, private training establishments, students, and other interested bodies and persons:
-- (c) to provide—
-  - (i) training and assistance to persons who advise about occupations; and
-  - (ii) career advice and associated counselling relating to post-compulsory education and training:
-- (d) to liaise with, and monitor the needs of, institutions, private training establishments, students and other bodies and persons with respect to—
-  - (i) information, training, and advice relating to occupations; and
-  - (ii) career advice and associated counselling relating to post-compulsory education and training:
-- (e) to provide support services for the purpose of promoting transition education that prepares students for employment, or further education and training, or both.
-
-(2) On and after the day on which the Board's first statement of intent takes effect, the Service shall not perform any of its functions otherwise than in accordance with the Board's statement of intent.
-
-(3) Before the day on which the Board's first statement of intent takes effect, the Service shall not administer any scheme, activity, or programme, otherwise than in accordance with the Board's charter for the time being.
-
 <details><summary>Amendment history</summary>
 
-- Section 280: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 280(1)(a): amended, on 1 January 2008, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 280(2): inserted, on 25 June 1993, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 280(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 280(3): inserted, on 25 June 1993, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 280(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 280: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186496"></a>
 
 #### 281 Continuation of Board
 
-(1) A Board will continue to manage the affairs of the Service and the Board is to be constituted in accordance with this section.
-
-(2) The Board comprises—
-
-- (a) a chairperson; and
-- (b) 6 members.
-- (c) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 281: replaced, on 19 December 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 281(2)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 281(2)(b): amended, on 20 May 2010, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 281(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 281(2)(c): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 281(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 281(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 281(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 281: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186602"></a>
 
 #### 282 Duties of Board
 
-It is the duty of the Board in managing the affairs of the Service—
-
-- (a) to ensure that the database referred to in [section 280(a)](#DLM186492) is well researched, accurate, and up-to-date:
-- (b) to publicise, as widely as practicable, the services that it provides:
-- (c) to make those services available on an equitable basis to all institutions, private training establishments, students, and other bodies and persons:
-- (d) *\[Repealed\]*
-- (e) to be flexible and responsive to the needs of individuals and the community.
-
 <details><summary>Amendment history</summary>
 
-- Section 282: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 282(a): amended, on 1 January 2008, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 282(d): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 282: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186605"></a>
 
@@ -18957,28 +18898,13 @@ It is the duty of the Board in managing the affairs of the Service—
 
 #### 283H Minister may dismiss Board where non-compliance not rectified
 
-(1) The Minister may, by notice in the *Gazette*, appoint a person to act in place of the Board if the Board is dismissed under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) for breach of its collective duties.
-
-(2) The Minister may, by notice in the *Gazette*, revoke a notice under subsection (1) (or this subsection) and appoint some different person to act in place of the Board.
-
-(3) Until a notice under subsection (1) or subsection (2) is revoked (by notice in the *Gazette*)—
-
-- (a) *\[Repealed\]*
-- (b) the person for the time being appointed to act in place of the Board—
-  - (i) shall have and may exercise and perform all the powers and functions of the Board and the Service in the same manner as if he or she were the Board or the Service, as the case may be; and
-  - (ii) *\[Repealed\]*
-- (c) the provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), and [section 286A](#DLM186651), apply to the person as if he or she were a board under the Crown Entities Act 2004, with necessary modifications.
-
 <details><summary>Amendment history</summary>
 
-- Section 283H: inserted, on 25 June 1993, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 283H(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(b)(i): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(b)(ii): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(c): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 283H: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186639"></a>
 
@@ -19020,119 +18946,97 @@ It is the duty of the Board in managing the affairs of the Service—
 
 #### 286 Powers of Board
 
-(1) *\[Repealed\]*
-
-(2) The Board has power for the purpose of the performance of the functions of the Service to charge for services provided by the Service.
-
 <details><summary>Amendment history</summary>
 
-- Section 286: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 286(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186651"></a>
 
 #### 286A Child care allowances
 
-A member may be paid any allowances in respect of child care that the Board determines.
-
 <details><summary>Amendment history</summary>
 
-- Section 286A: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286A: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186653"></a>
 
 #### 286B Chief executive
 
-(1) The Board must from time to time appoint a chief executive of the Board, on terms and conditions agreed by the Board and the person appointed.
-
-(2) [Section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004 also applies.
-
 <details><summary>Amendment history</summary>
 
-- Section 286B: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286B: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186655"></a>
 
 #### 286C Membership of Government Superannuation Fund
 
-Employment by the Service is Government service within the meaning of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
-
 <details><summary>Amendment history</summary>
 
-- Section 286C: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286C: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186657"></a>
 
 #### 286D Employees transferring from Ministry and education boards
 
-(1) Every person who,—
-
-- (a) before the commencement of this section and while an employee of the Ministry or an education board, received from the Secretary written notice that the person is designated to become an employee of the Service; and
-- (b) immediately before that commencement was still an employee of the Ministry or that education board,—
-
-on that commencement becomes an employee of the Service.
-
-(2) If a person has become an employee of the Service under subsection (1), the person's period of continuous service in the Public Service or, as the case may be, the education service so ended must be treated for all purposes other than superannuation as service in the employment of the Service.
-
 <details><summary>Amendment history</summary>
 
-- Section 286D: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286D: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186659"></a>
 
 #### 286E Board may not delegate power to appoint general manager
 
-(1) The Board may not delegate the power to appoint a general manager.
-
-(2) This section applies despite the power of delegation in [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 286E: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286E: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186661"></a>
 
 #### 286F Delegations to general manager
 
-A delegation to the member who is the general manager continues to have effect,—
-
-- (a) as if made to the general manager for the time being (subject to paragraph (b)), if the general manager to whom it was made ceases to hold office; and
-- (b) as if made to the person for the time being acting in place of the general manager, if there is no general manager for the time being, or if the general manager is absent from duty.
-
 <details><summary>Amendment history</summary>
 
-- Section 286F: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286F: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186663"></a>
 
 #### 286G Taxation
 
-(1) The Service is deemed to be the agent of the Crown in respect of its property and the performance of its functions and is entitled accordingly to all the privileges the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
-
-(2) Subsection (1) does not exempt the Service from—
-
-- (a) the payment of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); or
-- (b) any obligation imposed by that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 286G: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 286G: repealed, on 1 July 2017, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM186665"></a>
 
@@ -25176,6 +25080,96 @@ or earlier by replacement rules (see clause 2(4)(b))
 
 </details>
 
+<a id="DLM7340049"></a>
+
+## Part 4 Provisions relating to Careers New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 1 July 2017, by [section 156(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+
+</details>
+
+<a id="DLM7340050"></a>
+
+#### 4 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**assets** has the same meaning as in [clause 2](#DLM6526381) of Schedule 20
+
+**Careers New Zealand** means the Service that was continued under [section 279](#DLM186484) (as it read immediately before the commencement of this clause)
+
+**Commission** means the Tertiary Education Commission established under [section 159C](#DLM183168)
+
+**liabilities** has the same meaning as in [clause 2](#DLM6526381) of Schedule 20.
+
+<a id="DLM7340059"></a>
+
+#### 5 Dissolution
+
+Careers New Zealand is dissolved.
+
+<a id="DLM7340060"></a>
+
+#### 6 Assets and liabilities
+
+(1) The assets and liabilities of Careers New Zealand vest in the Commission.
+
+(2) All money payable to or by Careers New Zealand becomes payable to or by the Commission.
+
+(3) Anything done, omitted to be done, or to be done by, or in relation to, Careers New Zealand is to be treated as having been done, having been omitted to be done, or having to be done by, or in relation to, the Commission.
+
+(4) However, any individual or collective employment agreement with Careers New Zealand ceases to apply.
+
+<a id="DLM7340061"></a>
+
+#### 7 Transfer of information
+
+(1) All information held by Careers New Zealand is transferred to the Commission.
+
+(2) The transfer does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<a id="DLM7340062"></a>
+
+#### 8 Proceedings
+
+(1) All proceedings or any other matters involving Careers New Zealand that are yet to be determined or completed on the commencement of this clause are to be determined or completed by the Commission in accordance with the provisions of this Act as in force immediately before the commencement of this clause as if the Commission were Careers New Zealand.
+
+(2) No action may be taken in relation to any breach of contract, lease, or licence arrangement arising from—
+
+- (a) the vesting of assets or liabilities in the Commission:
+- (b) the cessation of any individual or collective employment agreement.
+
+<a id="DLM7340063"></a>
+
+#### 9 References to Careers New Zealand
+
+(1) This clause applies to—
+
+- (a) things that are in force or existing immediately before the commencement of this clause; and
+- (b) references in any thing, including (without limitation) enactments, rules, bylaws, deeds, agreements, proceedings, instruments, documents, and notices.
+
+(2) If this clause applies, every reference in any thing specified in subclause (1) to Careers New Zealand is, on or after the commencement of this clause, to be treated as a reference to the Commission unless the context otherwise requires.
+
+(3) This clause does not apply to any collective employment agreement with Careers New Zealand.
+
+<a id="DLM7340064"></a>
+
+#### 10 Repeal of clauses 6 to 9 and this clause
+
+(1) [Clauses 6 to 9](#DLM7340060) are repealed on 1 January 2018.
+
+(2) This clause is repealed on 2 January 2018.
+
+2018-01-01
+
+[Education Act 1989](#DLM175958)
+
+2018-01-02
+
+[Education Act 1989](#DLM175958)
+
 <a id="DLM187629"></a>
 
 ## Schedule 2 Administrative provisions applying to Board continued by section 37
@@ -28305,8 +28299,6 @@ Building Act 1991 (1991 No 150): section 92(1)
 [Education Amendment Act (No 4) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) (1991 No 136)
 
 [Education Amendment Act (No 2) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) (1991 No 90)
-
-Judicature Amendment Act 1991 (1991 No 60): [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
 
 [Education Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) (1991 No 43)
 
