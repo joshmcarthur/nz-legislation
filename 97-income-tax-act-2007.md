@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 1 November 2007
 
@@ -15092,6 +15092,7 @@ amount, capital limitation, deduction, dispose, general limitation, general perm
 
 - (a) the amount is a bad debt and a requirement of subsection (1)(a) is met; and
 - (b) the amount is attributable to the income; and
+- (bb) the person is not associated with the debtor, or is associated with the debtor but the debtor has no deductions for the financial arrangement; and
 - (c) subsection (5) does not limit the deduction.
 
 **Deduction: financial arrangement debt: dealers and holders**
@@ -15186,6 +15187,7 @@ agreement for the sale and purchase of property or services, amount, arrangement
 
 - Section DB 31(1)(a): replaced (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by [section 34(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198195) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(2)(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by [section 34(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198195) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(2)(bb): inserted, on 1 July 2017, by [section 50(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832370) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 31(3) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by [section 95(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391646) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(3): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by [section 95(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391646) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(3B) heading: inserted (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by [section 95(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391646) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -37155,6 +37157,7 @@ amount, fair value method, financial arrangement
 (2) For the purposes of this section,—
 
 - (a) the means by which an amount of debt is forgiven is immaterial:
+- (ab) the debt includes an amount accrued and unpaid at the time of the forgiveness:
 - (b) a group of natural persons (the **single creditor group**) who are creditors or who have interests in the debtor are treated as one creditor holding the total debts and interests of the single creditor group, if each person has natural love and affection for the others. However, a trust may join the single creditor group if—
   - (i) the trust was established mainly to benefit a natural person for whom each person of the single creditor group has natural love and affection; and
   - (ii) the amount given by dividing the amount that the trust forgives the debtor by the trust’s proportional ownership ratio is less than the amount given by dividing the amount that the single creditor group forgives the debtor by the group’s proportional ownership ratio (*for example*: $100 forgiven by the trust ÷ 40% ownership is greater than $100 forgiven by the group ÷ 50% ownership, so the trust may not join the group, even if the required natural love and affection exists):
@@ -37199,6 +37202,7 @@ amount, consideration, employee, group of persons, income, look-through company,
 <details><summary>Amendment history</summary>
 
 - Section EW 46C: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 75(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030431) (and see [section 75(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030431)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 46C(2)(ab): inserted, on 1 July 2017, by [section 76](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030440) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -99309,7 +99313,10 @@ In this Act, unless the context requires otherwise,—
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
 
-**foreign account information-sharing agreement** means a double tax agreement that facilitates the exchange of information named *Agreement between the Government of the United States of America and the Government of New Zealand to Improve International Tax Compliance and to Implement FATCA*
+**foreign account information-sharing agreement** means a double tax agreement that facilitates the automatic exchange by the parties of information relating to financial accounts, including—
+
+- (a) the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA* brought into force for New Zealand by the [Double Tax Agreements (United States of America—FATCA) Order 2014](../../../secondary-legislation/pco-drafted/2014/209-double-tax-agreements-united-states-of-americafatca-order-2014.md#DLM6161652) (LI 2014/209), as amended from time to time:
+- (b) the multilateral *Convention on Mutual Administrative Assistance in Tax Matters, as amended by 2010 Protocol* which was brought into force for New Zealand by the [Double Tax Agreements (Mutual Administrative Assistance) Order 2013](../../../secondary-legislation/pco-drafted/2013/437-double-tax-agreements-mutual-administrative-assistance-order-2013.md#DLM5678600) (SR 2013/437), as amended from time to time
 
 **foreign ASAP** means a financial arrangement that is an agreement for the sale and purchase of property or services and, at the time the ASAP is entered into 50% or more of the consideration in New Zealand dollars is in a foreign currency, measured using spot rates at that time
 
@@ -103271,7 +103278,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fixed-rate share** paragraph (i): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **flat-owning company**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(14)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section YA 1 **foreign account information-sharing agreement**: inserted, on 1 July 2014, by [section 144(15)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **foreign account information-sharing agreement**: replaced, on 1 July 2017, by [section 7](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912425) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **foreign ASAP**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 144(16)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **foreign attributed income** paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(19)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign attributed loss offsets**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(20)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
