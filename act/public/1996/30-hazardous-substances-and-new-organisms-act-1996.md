@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 10 June 1996
 
@@ -2257,7 +2257,7 @@ The Authority may, for a deemed approval under [section 255](#DLM385736),—
 
 - (a) an event involving the release of a new organism for which a national pest management plan has been approved under [section 66](../1993/95-biosecurity-act-1993.md#DLM315701) of the Biosecurity Act 1993; or
 - (b) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
-- (c) an emergency as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
+- (c) an emergency as defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017; or
 - (d) an emergency declared under [Part 9](#DLM384992); or
 - (e) a marine oil spill emergency under the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
@@ -2267,6 +2267,7 @@ The Authority may, for a deemed approval under [section 255](#DLM385736),—
 
 - Section 46(1)(a): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 46(1)(b): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 46(1)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -3844,7 +3845,7 @@ require any person to obtain a test certificate, that person shall obtain the te
 
 - (a) the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
 - (b) a person specified in [section 97](#DLM384649):
-- (ba) the chief executive of the New Zealand Fire Service:
+- (ba) the board of Fire and Emergency New Zealand:
 - (c) an enforcement officer.
 
 <details><summary>Amendment history</summary>
@@ -3854,7 +3855,7 @@ require any person to obtain a test certificate, that person shall obtain the te
 - Section 82A(3)(g): added, on 20 April 2010, by [section 20(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82A(4)(c)(iv): amended, on 20 April 2010, by [section 20(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82A(4)(c)(v): added, on 20 April 2010, by [section 20(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(5)(ba): inserted, on 20 April 2010, by [section 20(3)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(5)(ba): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -4825,7 +4826,7 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
 - (j) knowingly personates any enforcement officer; or
 - (k) wilfully obstructs any enforcement officer in the course of his or her duties; or
 - (l) falsely informs a person that an emergency exists where that person knows the information to be false; or
-- (m) knowingly labels any package or container in such a manner that the label could in an emergency wrongly indicate the presence of hazardous substances to an enforcement officer, fire services officer, or constable.
+- (m) knowingly labels any package or container in such a manner that the label could in an emergency wrongly indicate the presence of hazardous substances to an enforcement officer, an employee, volunteer, or contractor of Fire and Emergency New Zealand, or constable.
 
 (2) *\[Repealed\]*
 
@@ -4836,6 +4837,7 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
 - Section 109(1)(da): inserted, on 5 September 2015, by [section 43(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565005) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)(ea): inserted, on 24 March 2004, by [section 7](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239410) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 109(1)(eb): inserted, on 22 December 2005, by [section 29](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363472) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 109(1)(m): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 109(1)(m): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 109(2): repealed, on 20 April 2010, by [section 27](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853415) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 
@@ -5613,10 +5615,11 @@ In this Part, unless the context otherwise requires,—
 
   arising from a hazardous substance or new organism
 
-**enforcement officer** includes any constable, and any Chief Fire Officer or person exercising the powers of a Chief Fire Officer under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975.
+**enforcement officer** includes any constable, and any employee, volunteer, or contractor of Fire and Emergency New Zealand exercising powers under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700).
 
 <details><summary>Amendment history</summary>
 
+- Section 135 **enforcement officer**: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 135 **enforcement officer**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -5630,7 +5633,7 @@ In this Part, unless the context otherwise requires,—
 - (a) there is an emergency; and
 - (b) either,—
   - (i) no state of emergency has been declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
-  - (ii) the emergency is not being dealt with under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md); or
+  - (ii) the emergency is not being dealt with under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700); or
   - (iii) no emergency has been declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993; or
   - (iv) no other enforcement officer has declared an emergency under this Act; and
 - (c) all or any of the powers set out in [section 137](#DLM385101) should be exercised in order to—
@@ -5658,7 +5661,7 @@ of every occasion on which a hazardous substances or new organisms emergency is 
 
 - (a) 48 hours after the time of declaration; or
 - (b) when a state of emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
-- (c) when the emergency is treated by a Chief Fire Officer as an emergency under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md); or
+- (c) when the emergency is treated by Fire and Emergency New Zealand as an emergency under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700); or
 - (d) when an emergency is declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993,—
 
 whichever is the sooner.
@@ -5670,7 +5673,9 @@ whichever is the sooner.
 <details><summary>Amendment history</summary>
 
 - Section 136(1)(b)(i): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(1)(b)(ii): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 136(4)(b): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(4)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -9607,6 +9612,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
