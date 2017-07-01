@@ -10,9 +10,9 @@ gazetted: "2004-09-09"
 
 # Resource Management (National Environmental Standards for Air Quality) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/309/en/2014-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/309/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 October 2014
+**Version as at:** 1 July 2017
 
 **Former title:** Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Regulations 2004
 
@@ -97,7 +97,7 @@ These regulations are the Resource Management (National Environmental Standards 
   - (i) anything that was not created primarily for showing at a cinema, broadcasting on television, or using for educational purposes; and
   - (ii) home movies
 
-**firefighter** means a member of a fire brigade to which the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) applies, including a member of a defence fire brigade or an industrial fire brigade, within the meaning of that Act
+**firefighter** means an employee, volunteer, or contractor of Fire and Emergency New Zealand who carries out an operational activity within the meaning of [section 6](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017
 
 **hazardous waste** means waste that—
 
@@ -151,7 +151,7 @@ These regulations are the Resource Management (National Environmental Standards 
 - Regulation 3(1) **average exceedances of PM<sub>10</sub> per year**: inserted, on 1 June 2011, by [regulation 5(1)](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650575) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
 - Regulation 3(1) **Basel Convention**: amended, on 25 August 2005, by [regulation 3(2)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847107) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 - Regulation 3(1) **exceedance**: inserted, on 1 June 2011, by [regulation 5(1)](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650575) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
-- Regulation 3(1) **firefighter**: inserted, on 6 November 2008, by [regulation 4](../2008/375-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1658307) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2008 (SR 2008/375).
+- Regulation 3(1) **firefighter**: replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Regulation 3(1) **hazardous waste**: substituted, on 25 August 2005, by [regulation 3(3)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847107) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 - Regulation 3(1) **meaningful PM<sub>10</sub> data**: inserted, on 1 June 2011, by [regulation 5(1)](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650575) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
 - Regulation 3(1) **oil** paragraph (a): amended, on 13 January 2005, by [regulation 3](433-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM304145) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2004 (SR 2004/433).
@@ -943,6 +943,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Notice of Amendment to Materials Incorporated by Reference into the Resource Management (National Environmental Standards for Air Quality) Regulations 2004 (SR 2004/309) (*Gazette* 2014, p 3032)
 
