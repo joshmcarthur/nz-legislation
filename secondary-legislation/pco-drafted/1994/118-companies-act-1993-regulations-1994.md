@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2015
+**Version as at:** 1 July 2017
 
 Catherine A Tizard, Governor-General
 
@@ -114,9 +114,18 @@ The office of each District Registrar shall be open to the public for the transa
 
 (1) Subject to subclause (2), the fees set out in [Part 1](#DLM2299600) of Schedule 2 shall be payable to the Registrar in respect of the matters to which they relate.
 
-(2) The fee set out in [Schedule 2](#DLM190880) for inspection under [section 363(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323211) of the Act of any document that constitutes part of the New Zealand register or the overseas register shall be payable on and after 1 January 1995.
+(2) The fee set out in [Schedule 2](#DLM190880) for registration of financial statements, group financial statements, and auditor’s reports required under [section 207E](../../../act/public/1993/105-companies-act-1993.md#DLM6041575) of the Act is not payable if—
+
+- (a) the statements and reports have been lodged under [section 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) of the Financial Markets Conduct Act 2013; and
+- (b) a fee has been paid under [regulation 9](../2014/110-financial-markets-conduct-fees-regulations-2014.md#DLM6356500) of the Financial Markets Conduct (Fees) Regulations 2014 on the lodgement of the statements and reports.
 
 (3) The fees prescribed by subclause (1) are inclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): replaced, on 1 July 2017, by [regulation 4](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297520) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+
+</details>
 
 <a id="DLM190594"></a>
 
@@ -2136,16 +2145,15 @@ Fax No (if any):
 
 |  |  |  |
 | --- | --- | --- |
-| For an application to register a company under [section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111) of the Act |  | $130 |
-| For an application to reserve the name of a company under [section 22(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320125) of the Act |  | $25 (or $10 if application is lodged by electronic means) |
-| For registration of financial statements, group financial statements, and auditor’s reports under [section 207E](../../../act/public/1993/105-companies-act-1993.md#DLM6041575) of the Act |  | $255.55 |
-| For registration of an annual return under [section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131) of the Act |  | $25 |
-| For registration of documents to effect an amalgamation under [section 223](../../../act/public/1993/105-companies-act-1993.md#DLM321151) of the Act |  | $300 |
-| For an application to restore a company to the New Zealand register under [section 328](../../../act/public/1993/105-companies-act-1993.md#DLM322855) of the Act |  | $200 |
+| For an application to register a company under [section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111) of the Act |  | $103.50 |
+| For an application to reserve the name of a company under [section 22(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320125) of the Act |  | $11.50 |
+| For registration of financial statements, group financial statements, and auditor’s reports under [section 207E](../../../act/public/1993/105-companies-act-1993.md#DLM6041575) of the Act |  | $201.25 |
+| For registration of an annual return under [section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131) of the Act |  | $24.15 (or $20.70 if application is lodged using a Government to Business (G2B) service |
+| For registration of documents to effect an amalgamation under [section 223](../../../act/public/1993/105-companies-act-1993.md#DLM321151) of the Act |  | $402.50 |
+| For an application to restore a company to the New Zealand register under [section 328](../../../act/public/1993/105-companies-act-1993.md#DLM322855) of the Act |  | $172.50 |
 | For an application to register an overseas company under [section 336(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322868) of the Act |  | $130 |
 | For registration of an annual return by an overseas company under [section 340(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322876) of the Act |  | $25 |
 | For inspection under [section 363(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323211) of the Act of any number of documents contained in a single file that is part of the New Zealand register or the overseas register |  | $10 (but no fee if inspection is carried out by electronic means) |
-| For certification of a copy of or extract from any document |  | $25 |
 | For a copy of, or extract from, a document that is part of the New Zealand register or the overseas register, in addition to any fee for certifying the copy or extract,— |  |  |
 | (a) | if a photocopy is made by a member of the public using a photocopy machine provided for public use, for each A4 sheet | $0.20 |
 | (b) | if a photocopy is made by the Registrar, for each A4 sheet | $1 |
@@ -2153,9 +2161,14 @@ Fax No (if any):
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 July 2017, by [regulation 5(1)](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297521) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+- Schedule 2 Part 1: amended, on 1 July 2017, by [regulation 5(2)](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297521) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+- Schedule 2 Part 1: amended, on 1 July 2017, by [regulation 5(3)](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297521) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+- Schedule 2 Part 1: amended, on 1 July 2017, by [regulation 5(4)](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297521) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+- Schedule 2 Part 1: amended, on 1 July 2017, by [regulation 5(5)](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297521) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+- Schedule 2 Part 1: amended, on 1 July 2017, by [regulation 5(6)](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297521) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+- Schedule 2 Part 1: amended, on 1 July 2017, by [regulation 5(7)](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297521) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
 - Schedule 2 Part 1: amended, on 11 September 2014, by [regulation 9](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226756) of the Companies Act 1993 Amendment Regulations (No 2) 2014 (LI 2014/274).
-- Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(a)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
-- Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(b)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
 - Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(c)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
 - Schedule 2 Part 1: amended, on 1 August 2012, by [regulation 4(d)](../2012/119-companies-act-1993-amendment-regulations-2012.md#DLM4480507) of the Companies Act 1993 Amendment Regulations 2012 (SR 2012/119).
 - Schedule 2 Part 1: amended, on 1 July 2007, by [regulation 4(1)](../2007/135-companies-act-1993-amendment-regulations-no-2-2007.md#DLM437833) of the Companies Act 1993 Amendment Regulations (No 2) 2007 (SR 2007/135).
@@ -2194,6 +2207,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Companies Act 1993 Amendment Regulations 2017](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297512) (LI 2017/140)
 
 [Companies Act 1993 Amendment Regulations (No 2) 2014](../2014/274-companies-act-1993-amendment-regulations-no-2-2014.md#DLM6226759) (LI 2014/274)
 
