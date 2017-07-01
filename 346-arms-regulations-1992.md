@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2013-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2013
+**Version as at:** 1 July 2017
 
 Catherine A Tizard, Governor-General
 
@@ -528,15 +528,17 @@ Where any person is required under [section 34A](https://github.com/joshmcarthur
 
 **corrections prison** has the same meaning as in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
-**pepper spray** has the same meaning as in [regulation 120A](../2005/53-corrections-regulations-2005.md#DLM2681408) of the Corrections Regulations 2005
+**pepper spray** has the same meaning as in [regulation 123A](../2005/53-corrections-regulations-2005.md#DLM4868903) of the Corrections Regulations 2005
 
 **staff member** has the same meaning as in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
 
-(2) A staff member of a corrections prison may carry or possess pepper spray belonging to the Crown for the purposes of [regulations 121 to 123](../2005/53-corrections-regulations-2005.md#DLM316283) of the Corrections Regulations 2005.
+(2) A staff member of a corrections prison may carry or possess pepper spray belonging to the Crown in accordance with the [Corrections Regulations 2005](../2005/53-corrections-regulations-2005.md#DLM315416).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 30A: inserted, on 1 January 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/373-arms-amendment-regulations-2009.md) of the Arms Amendment Regulations 2009 (SR 2009/373).
+- Regulation 30A(1) **pepper spray**: amended, on 1 July 2017, by [regulation 6(2)](../2017/113-corrections-amendment-regulations-2017.md#DLM7263615) of the Corrections Amendment Regulations 2017 (LI 2017/113).
+- Regulation 30A(2): amended, on 1 July 2017, by [regulation 6(3)](../2017/113-corrections-amendment-regulations-2017.md#DLM7263615) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 
 </details>
 
@@ -687,6 +689,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Corrections Amendment Regulations 2017 (LI 2017/113): [regulation 6](../2017/113-corrections-amendment-regulations-2017.md#DLM7263615)
 
 [Arms (Records of Licensed Dealers) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/465-arms-records-of-licensed-dealers-amendment-regulations-2013.md) (SR 2013/465)
 
