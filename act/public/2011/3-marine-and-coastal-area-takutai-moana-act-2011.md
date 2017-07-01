@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 31 March 2011
 
@@ -1527,7 +1527,7 @@ In this section and in sections 64 and 65,—
   - (ii) a biosecurity emergency declared under [section 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Biosecurity Act 1993; or
   - (iii) an emergency or a special emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) or [136](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384998) of the Hazardous Substances and New Organisms Act 1996; or
   - (iv) a marine oil spill response under the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659); or
-  - (v) an emergency within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
+  - (v) an emergency within the meaning of [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017; or
   - (vi) emergency works described in [section 330](../1991/69-resource-management-act-1991.md#DLM239003) of the Resource Management Act 1991
 
 **existing**, in relation to an activity, means an activity for which, before the effective date, any necessary resource consents have been granted, whether or not any or all of them have been given effect to before the effective date.
@@ -1535,6 +1535,7 @@ In this section and in sections 64 and 65,—
 <details><summary>Amendment history</summary>
 
 - Section 63 **accommodated infrastructure** paragraph (b)(vi): replaced, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 63 **emergency activity** paragraph (c)(v): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -3905,6 +3906,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
