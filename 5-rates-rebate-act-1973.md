@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 July 2017
 
 **Assent:** 13 June 1973
 
@@ -149,8 +149,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 - (a) so much of the rates payable for that rating year in respect of the property as represents—
   - (i) two-thirds of the amount by which those rates exceed $160, reduced by—
-  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $24,470, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
-- (b) $610,—
+  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $24,790, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+- (b) $620,—
 
 whichever amount is smaller.
 
@@ -163,11 +163,11 @@ whichever amount is smaller.
 - Section 3(1): replaced, on 1 April 1979, by [section 3(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21213) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 3(1): amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 3(1)(a)(i): amended, on 6 May 1982, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) of the Rates Rebate Order 1982 (SR 1982/100).
-- Section 3(1)(a)(ii): amended, on 1 July 2016 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/147-rates-rebate-specified-amounts-order-2016.md) of the Rates Rebate (Specified Amounts) Order 2016 (LI 2016/147).
+- Section 3(1)(a)(ii): amended, on 1 July 2017 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/110-rates-rebate-specified-amounts-order-2017.md) of the Rates Rebate (Specified Amounts) Order 2017 (LI 2017/110).
 - Section 3(1)(a)(ii): amended, on 1 July 2006, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) of the Rates Rebate Order 2006 (SR 2006/60).
 - Section 3(1)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1)(a)(ii): amended, on 1 July 1994, by [section 3](../1994/58-rates-rebate-amendment-act-1994.md#DLM332318) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 3(1)(b): amended, on 1 July 2015 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/99-rates-rebate-specified-amounts-order-2015.md) of the Rates Rebate (Specified Amounts) Order 2015 (LI 2015/99).
+- Section 3(1)(b): amended, on 1 July 2017 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/110-rates-rebate-specified-amounts-order-2017.md) of the Rates Rebate (Specified Amounts) Order 2017 (LI 2017/110).
 - Section 3(1A): replaced, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
@@ -457,9 +457,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Rates Rebate (Specified Amounts) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/147-rates-rebate-specified-amounts-order-2016.md) (LI 2016/147)
-
-[Rates Rebate (Specified Amounts) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/99-rates-rebate-specified-amounts-order-2015.md) (LI 2015/99)
+[Rates Rebate (Specified Amounts) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/110-rates-rebate-specified-amounts-order-2017.md) (LI 2017/110)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
