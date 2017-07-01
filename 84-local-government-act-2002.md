@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 24 December 2002
 
@@ -4629,7 +4629,13 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
   - (iv) land drainage:
   - (v) cemeteries:
   - (vi) reserves, recreation grounds, or other land under the control of the territorial authority:
-- (c) subject to [sections 20 to 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977, of preventing the spread of fires involving vegetation.
+- (c) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 146(c): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM172980"></a>
 
@@ -5034,6 +5040,40 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 
 </details>
 
+<a id="DLM7332800"></a>
+
+#### 152B Effect of Fire and Emergency New Zealand Act 2017 on bylaws
+
+(1) If a territorial authority is satisfied, after consultation with Fire and Emergency New Zealand, that it is appropriate to amend or revoke a relevant fire bylaw, the territorial authority may, despite anything in this Act, amend or revoke the bylaw by resolution publicly notified without being required to—
+
+- (a) consult in accordance with [section 82](#DLM172327); or
+- (b) use the special consultative procedure set out in [section 83](#DLM172328).
+
+(2) In subsection (1), **relevant fire bylaw** means a bylaw that—
+
+- (a) relates to the removal of fire hazards; or
+- (b) declares prohibited or restricted fire seasons; or
+- (c) prohibits or otherwise regulates or controls the lighting of fires in open air; or
+- (d) relates to the prevention of the spread of fires involving vegetation.
+
+(3) If any bylaw made by a territorial authority is inconsistent with the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) or any regulations or notice under that Act,—
+
+- (a) the Act, regulations, or notice prevails and the bylaw has no effect to the extent of the inconsistency; and
+- (b) the territorial authority must amend or revoke the bylaw to remove the inconsistency.
+
+(4) The territorial authority may, despite anything in this Act, amend or revoke the bylaw to remove the inconsistency by resolution publicly notified, without being required to—
+
+- (a) consult in accordance with [section 82](#DLM172327); or
+- (b) use the special consultative procedure set out in [section 83](#DLM172328).
+
+(5) A territorial authority must not make a bylaw that is inconsistent with the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) or any regulations or notice under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 152B: inserted, on 1 July 2017, by [section 199](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073050) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
+
 ### The Crown bound by certain bylaws
 
 <a id="DLM172998"></a>
@@ -5045,12 +5085,18 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 - (a) [section 146(a)(iii)](#DLM172979), in relation to trade wastes:
 - (b) [section 146(a)(iv)](#DLM172979), in relation to solid wastes:
 - (c) [section 146(b)(ii)](#DLM172979), in relation to water supply:
-- (d) [section 146(b)(iii)](#DLM172979), in relation to stormwater from any building and drainage from any infrastructure:
-- (e) [section 146(c)](#DLM172979), in relation to fires in the open air.
+- (d) [section 146(b)(iii)](#DLM172979), in relation to stormwater from any building and drainage from any infrastructure.
+- (e) *\[Repealed\]*
 
 (2) The Crown is not bound by bylaws made by a local authority under any other provision of this Part.
 
 (3) However, the Crown is bound by any bylaw if non-compliance with that bylaw by the Crown would be likely to have an adverse effect on public health or safety.
+
+<details><summary>Amendment history</summary>
+
+- Section 153(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM172999"></a>
 
@@ -7378,7 +7424,7 @@ Every person commits an offence and is liable on conviction to the penalty speci
 
 - (a) prevents the following persons from carrying out their statutory functions or duties:
   - (i) an enforcement officer; or
-  - (ii) a member of the Fire Service established under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md); or
+  - (ii) *\[Repealed\]*
   - (iii) a person authorised or employed to carry out the provisions of this Act; or
 - (b) obstructs or impedes a person—
   - (i) from carrying out the provisions of this Act; or
@@ -7391,6 +7437,7 @@ Every person commits an offence and is liable on conviction to the penalty speci
 <details><summary>Amendment history</summary>
 
 - Section 229: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 229(a)(ii): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 229(a)(iii): amended, on 27 November 2010, by [section 36](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922459) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -11288,7 +11335,7 @@ Without limiting [clause 42](#DLM4927150), a reorganisation scheme in respect of
 - (d) provisions dealing with the requirements in any enactment that relate to plans, programmes, and strategies, including (but not limited to) regional land transport programmes and regional land transport strategies under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
 - (e) provisions dealing with—
   - (i) the administration of an existing, proposed, or operative district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-  - (ii) the administration of any designations, resource consents, and notices of requirement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to [sections 81 to 180](../1991/69-resource-management-act-1991.md#DLM233822) of that Act:
+  - (ii) the administration of any designations, resource consents, and notices of requirement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to [sections 81 to 180](../1991/69-resource-management-act-1991.md#DLM7239716) of that Act:
 - (f) if an area is included in the district of another territorial authority, provisions that the civil defence emergency management group plan for the district in which the area is included applies to the area so included and is the only operative local civil defence plan to apply in that area:
 - (g) if a new district or region is constituted, provisions that every civil defence emergency management group plan that is in force in respect of any area included in that district or region continues in force until a new plan is prepared and approved for the district under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
 - (h) provisions requiring the establishment, by 1 or more affected local authorities, of a council-controlled organisation, which may specify—
@@ -19475,6 +19522,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [sections 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752), [199](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073050)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
