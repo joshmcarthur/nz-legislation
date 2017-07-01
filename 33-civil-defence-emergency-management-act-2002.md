@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 June 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 17 October 2002
 
@@ -112,7 +112,7 @@ In this Act, unless the context otherwise requires,—
 - (b) causes or may cause loss of life or injury or illness or distress or in any way endangers the safety of the public or property in New Zealand or any part of New Zealand; and
 - (c) cannot be dealt with by emergency services, or otherwise requires a significant and co-ordinated response under this Act
 
-**emergency services** means the New Zealand Police, New Zealand Fire Service, National Rural Fire Authority, rural fire authorities, and providers of health and disability services
+**emergency services** means the New Zealand Police, Fire and Emergency New Zealand, and providers of health and disability services
 
 **Group Controller** means a person appointed as a Group Controller under [section 26](#DLM150721)
 
@@ -219,6 +219,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **civil defence emergency management** paragraph (a)(ii): amended, at 9.59 pm on 29 November 2016, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **constable**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **district**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 4 **emergency services**: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 4 **emergency services**: amended, at 9.59 pm on 29 November 2016, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **Group Recovery Manager**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **health and disability services**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
@@ -545,8 +546,8 @@ Each member of a Civil Defence Emergency Management Group—
 
 - (a) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
 - (b) [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
-- (c) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md):
-- (d) [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md):
+- (c) [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700):
+- (d) *\[Repealed\]*
 - (e) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
 - (f) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
 - (g) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
@@ -560,6 +561,8 @@ Each member of a Civil Defence Emergency Management Group—
 
 - Section 17(1)(e): amended, at 9.59 pm on 29 November 2016, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 17(3)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 17(3)(c): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 17(3)(d): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 17(3)(g): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 17(3)(ha): inserted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -604,7 +607,7 @@ Each member of a Civil Defence Emergency Management Group—
 
 - (a) the chief executive officer of each member local authority or a person acting on the chief executive officer's behalf; and
 - (b) a senior Police employee who is assigned for the purpose by the Commissioner of Police; and
-- (c) a senior member of the Fire Service who is assigned for the purpose by the National Commander; and
+- (c) a senior employee, volunteer, or contractor of Fire and Emergency New Zealand who is assigned for the purpose by the board of Fire and Emergency New Zealand; and
 - (d) the chief executive or a senior member of a provider of health and disability services operating in the area; and
 - (e) any other persons that may be co-opted by the Civil Defence Emergency Management Group.
 
@@ -619,6 +622,7 @@ Each member of a Civil Defence Emergency Management Group—
 <details><summary>Amendment history</summary>
 
 - Section 20(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 20(1)(c): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 20(1)(d): replaced, at 9.59 pm on 29 November 2016, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 20(1A): inserted, at 9.59 pm on 29 November 2016, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
@@ -3282,6 +3286,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 [Civil Defence Emergency Management Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) (2016 No 88) (as amended by [Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) (2016 No 92))
 
