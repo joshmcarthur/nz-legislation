@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 22 July 1991
 
@@ -1429,7 +1429,7 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 
 - (c) in the case of geothermal water, the water, heat, or energy is taken or used in accordance with tikanga Maori for the communal benefit of the tangata whenua of the area and does not have an adverse effect on the environment; or
 - (d) in the case of coastal water (other than open coastal water), the water, heat, or energy is required for an individual's reasonable domestic or recreational needs and the taking, use, or diversion does not, or is not likely to, have an adverse effect on the environment; or
-- (e) the water is required to be taken or used for firefighting purposes.
+- (e) the water is required to be taken or used for emergency or training purposes in accordance with [section 48](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678677) of the Fire and Emergency New Zealand Act 2017.
 
 <details><summary>Amendment history</summary>
 
@@ -1438,6 +1438,7 @@ unless expressly allowed by a national environmental standard, a rule in a regio
 - Section 14(3): amended, on 1 October 2009, by [section 14(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3)(a): amended, on 1 October 2009, by [section 14(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218496) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 14(3)(b)(ii): amended, on 19 April 2017, by [section 8](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669161) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 14(3)(e): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -8935,7 +8936,7 @@ commences on the date on which the decision on the application is notified under
 
 </details>
 
-<a id="DLM7447643"></a>
+<a id="DLM7446542"></a>
 
 #### 116B When resource consent commences if subject to grant of application to exchange recreation reserve land
 
@@ -28898,6 +28899,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [Part 1 subpart 1](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669139), [section 188](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501)
 
