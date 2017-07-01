@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 5 April 2012
 
@@ -6728,6 +6728,11 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [109A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313899) and [109B](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314101) | Constable or inspector may obtain and execute search warrant to search for evidence of offences against [section 126](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314154) or [131A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) of Films, Videos, and Publications Classification Act 1993 | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) | [29(1) and (3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231098) | Specified person may enter and search place, vehicle, or other thing by consent or with warrant to ascertain if person is contravening financial markets legislation | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) | [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) | Constable may obtain and execute search warrant to search for evidence of offence against [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) or any regulations made under that Act | All |
+| [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) | [170(1)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888435) | FENZ inspector may enter and inspect land and buildings for the purposes specified in [section 170(2)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888435) of the Fire and Emergency New Zealand Act 2017 | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [171(1)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888436) | FENZ inspector may enter homes and marae with the consent of an occupier or pursuant to a warrant | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [172(2)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888437) | FENZ inspector who has entered land or a building may seize, destroy, suppress, or take a sample of a material, substance, structure, or thing that the inspector reasonably believes is likely to imminently cause an emergency | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [173(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977157) | FENZ inspector who has entered land or a building may, if the inspector believes on reasonable grounds that it is necessary, take or remove a sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for the purpose of assessing compliance with the requirements under fire safety legislation | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [174(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977158) | FENZ may authorise a specified person to enter and search any land, building, vehicle, or other thing, with consent or pursuant to a warrant, if FENZ is satisfied that there are reasonable grounds to believe an offence has been committed under fire safety legislation and that the search will find evidential material | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | [199(1)](../1996/88-fisheries-act-1996.md#DLM398609) | Fishery officer may examine any vessel, vehicle, premises, or other place in the course of enforcement and administration of [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), and [8](#DLM2136883) and section 119) |
 |  | [199A](../1996/88-fisheries-act-1996.md#DLM4428301) | Fishery officer may enter, examine, and search any thing that relates to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | All (except subparts 3 and 8) |
 |  | [200(1)](../1996/88-fisheries-act-1996.md#DLM398610) | Fishery officer may enter dwellinghouse or surrounds or Māori reservation (under power conferred elsewhere in [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)) if authorised to do so by issuing officer | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
@@ -6854,6 +6859,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule: amended, on 1 April 2017, by [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Schedule: amended, on 13 March 2017, by [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Schedule: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
@@ -6888,6 +6894,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631)
 
