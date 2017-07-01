@@ -10,13 +10,19 @@ gazetted: "2016-06-30"
 
 # Local Government Members (2016/17) (Canterbury Regional Council) Determination 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/159/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/159/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2017
+**Version as at:** 1 July 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Members (2016/17) (Canterbury Regional Council) Determination 2016: expired, on the close of 30 June 2017, by [clause 3](#DLM6881458).
+
+</details>
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002, [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016, and the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of Schedule 7 of the Local Government Act 2002, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -421,3 +427,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/57-local-government-members-2016-17-canterbury-regional-council-amendment.md) (LI 2017/57)
 
 [Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/40-local-government-members-2016-17-canterbury-regional-council-amendment.md) (LI 2017/40) (as amended by the [Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) (LI 2017/58))
+
+Local Government Members (2016/17) (Canterbury Regional Council) Determination 2016 (LI 2016/159): [clause 3](#DLM6881458)
