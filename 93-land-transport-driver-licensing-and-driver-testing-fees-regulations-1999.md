@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2015-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2015
+**Version as at:** 1 July 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -481,15 +481,29 @@ The fee to be paid by a person required to undertake a medical examination under
 
 | **Item No** | **Regulation** | **Brief description of fee** | **Fee**<br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type I, O, or V endorsement for a period of 5 years | 141.00 |
-| 2 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type I, O, or V endorsement for a period of 1 year | 28.20 |
-| 3 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type P endorsement for a period of 5 years, if applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 141.00 |
-| 4 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type P endorsement, if applicant is to use the endorsement only for the purpose of driving large passenger service vehicles and has not undergone a fit and proper person check within the previous 5 years | 28.20 |
-| 5 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type P endorsement for a period of 1 year, if applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 28.20 |
-| 6 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of at least 3 years but less than 5 years | 112.80 |
-| 7 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of at least 2 years but less than 3 years | 84.60 |
-| 8 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of at least 1 year but less than 2 years | 56.40 |
-| 9 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of less than 1 year | 28.20 |
+| 1 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type I, O, or V endorsement for a period of 5 years | 48.88 |
+| 2 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type I, O, or V endorsement for a period of 1 year | 9.78 |
+| 3 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type P endorsement for a period of 5 years, if applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 48.88 |
+| 4 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type P endorsement, if applicant is to use the endorsement only for the purpose of driving large passenger service vehicles and has not undergone a fit and proper person check within the previous 5 years | 9.78 |
+| 5 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee for issue or renewal of a Type P endorsement for a period of 1 year, if applicant is to use the endorsement for the purpose of driving small passenger service vehicles or both large and small passenger service vehicles | 9.78 |
+| 6 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of at least 3 years but less than 5 years | 39.10 |
+| 7 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of at least 2 years but less than 3 years | 29.33 |
+| 8 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of at least 1 year but less than 2 years | 19.55 |
+| 9 | [4(c)](#DLM279506), [5(1)(b)](#DLM279508), [6](#DLM279510) | Fit and proper person checking fee payable by a person to whom [regulation 6(2)](#DLM279510) applies, if endorsement applied for is to be issued for a period of less than 1 year | 9.78 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 5 item 1: amended, on 1 July 2017, by [regulation 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 2: amended, on 1 July 2017, by [regulation 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 3: amended, on 1 July 2017, by [regulation 4(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 4: amended, on 1 July 2017, by [regulation 4(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 5: amended, on 1 July 2017, by [regulation 4(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 6: amended, on 1 July 2017, by [regulation 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 7: amended, on 1 July 2017, by [regulation 4(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 8: amended, on 1 July 2017, by [regulation 4(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+- Schedule Part 5 item 9: amended, on 1 July 2017, by [regulation 4(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017 (LI 2017/92).
+
+</details>
 
 <a id="DLM279549"></a>
 
@@ -727,6 +741,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (LI 2017/92)
 
 [Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/404-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (SR 2013/404)
 
