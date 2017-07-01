@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2016
+**Version as at:** 1 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -139,7 +139,7 @@ This plan—
 
 **EOC** means an Emergency Operations Centre, which is a facility that operates at the agency, territorial authority, or unitary authority level and is used to manage the response to an emergency
 
-**fire services** includes the fire service units maintained by the New Zealand Fire Service, the National Rural Fire Authority, rural fire authorities, airport rescue fire services, the New Zealand Defence Force, industrial fire brigades registered under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, and other fire service resources owned by private organisations
+**fire services** includes employees, volunteers, and contractors of Fire and Emergency New Zealand carrying out operational activities, airport rescue fire services, the New Zealand Defence Force, industry brigades that have entered into an agreement with Fire and Emergency New Zealand under [subpart 2](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888247) of Part 2 of the Fire and Emergency New Zealand Act 2017, and other fire service resources owned by private organisations
 
 **GNS Science** means the Institute of Geological and Nuclear Sciences Limited
 
@@ -185,9 +185,10 @@ This plan—
 
 <details><summary>Amendment history</summary>
 
-- Clause 2(1) **group area**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 2(1) **health and disability services**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 2(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 2(1) **fire services**: replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 2(1) **group area**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 2(1) **health and disability services**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 2(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -226,7 +227,7 @@ This plan is for agencies and CDEM Groups with roles and responsibilities in CDE
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(ab): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 5(ab): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -251,8 +252,8 @@ This plan—
 
 <details><summary>Amendment history</summary>
 
-- Clause 6(b)(i): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 6(b)(ia): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 6(b)(i): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 6(b)(ia): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -488,8 +489,8 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 <details><summary>Amendment history</summary>
 
-- Clause 16(1)(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 16(1)(c): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 16(1)(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 16(1)(c): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -520,8 +521,8 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 <details><summary>Amendment history</summary>
 
-- Clause 17(1)(a): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 17(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 17(1)(a): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 17(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -539,8 +540,8 @@ Each CDEM Group—
 
 <details><summary>Amendment history</summary>
 
-- Clause 18(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 18(c): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 18(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 18(c): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -558,7 +559,7 @@ Each CDEM Group—
 
 <details><summary>Amendment history</summary>
 
-- Clause 18A: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 18A: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -576,7 +577,7 @@ Each CDEM Group—
 
 <details><summary>Amendment history</summary>
 
-- Clause 18B: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 18B: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -676,7 +677,7 @@ The principles underlying the role of the MCDEM are to—
 
 <details><summary>Amendment history</summary>
 
-- Clause 24(2)(j): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 24(2)(j): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -696,7 +697,7 @@ The principles underlying the role of the MCDEM are to—
 
 <details><summary>Amendment history</summary>
 
-- Clause 25(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 25(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -717,7 +718,7 @@ Each CDEM Group—
 
 <details><summary>Amendment history</summary>
 
-- Clause 26(d): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 26(d): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -768,8 +769,8 @@ The principles underlying the role of CDEM Groups are to—
 
 <details><summary>Amendment history</summary>
 
-- Clause 29(3)(e): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 29(5): replaced, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 29(3)(e): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 29(5): replaced, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -843,7 +844,13 @@ Currently formed clusters include—
 
 #### 35 Introduction
 
-Emergency services, which include the New Zealand Police, the New Zealand Fire Service, the National Rural Fire Authority, the rural fire authorities, and health and disability services, have duties under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+Emergency services, which include the New Zealand Police, Fire and Emergency New Zealand, and health and disability services, have duties under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 35: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486693"></a>
 
@@ -981,10 +988,16 @@ The objective of the New Zealand Police is to minimise the consequences of an em
 
 #### 42 Introduction
 
-The National Commander of the New Zealand Fire Service, working in support of the Director and the National Controller, is responsible for—
+Fire and Emergency New Zealand, working in support of the Director and the National Controller, is responsible for—
 
 - (a) co-ordinating the fire services; and
 - (b) providing resources required to undertake requests for assistance.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 42: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486702"></a>
 
@@ -996,27 +1009,43 @@ The objective of the fire services under this plan is to provide services to min
 
 #### 44 Principles
 
-The principles underlying the role of the New Zealand Fire Service in this plan are to—
+The principles underlying the role of Fire and Emergency New Zealand in this plan are to—
 
 - (a) plan for, and prepare to fully participate in, the response to any emergency, while at the same time maintaining the capability to deliver its existing operational mandate; and
 - (b) work in concert with the requirements of national, CDEM Group, and local CDEM plans; and
 - (c) ensure that fire services incident management structures adhere to, or work within, the direction and principles of the current CIMS structure; and
 - (d) develop and maintain the capacity to provide an operational response (including incident management, liaison, and advisory support) to CDEM at the national, CDEM Group, and local level; and
-- (e) liaise with other members of the fire services to co-ordinate an effective response to an emergency.
+- (e) liaise with fire services to co-ordinate an effective response to an emergency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 44: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 44(e): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486704"></a>
 
 #### 45 Role of fire services during reduction and readiness
 
-(1) The New Zealand Fire Service maintains business continuity plans to ensure that its functions can continue during an emergency.
+(1) Fire and Emergency New Zealand maintains business continuity plans to ensure that its functions can continue during an emergency.
 
 (2) Those plans identify key risks, prioritise business, plan for the continuance of critical business, and provide for the redeployment of staff.
 
-(3) The New Zealand Fire Service emergency and command planning forms the basis for fire services operations, including action in a state of emergency, and refers to and integrates with CDEM plans at national, CDEM Group, and local levels.
+(3) Fire and Emergency New Zealand emergency and command planning forms the basis for fire services operations, including action in a state of emergency, and refers to and integrates with CDEM plans at national, CDEM Group, and local levels.
 
-(4) The New Zealand Fire Service participates in multi-agency emergency planning and exercises contributing to a co-ordinated response using the CIMS.
+(4) Fire and Emergency New Zealand participates in multi-agency emergency planning and exercises contributing to a co-ordinated response using the CIMS.
 
-(5) The New Zealand Fire Service operates and reviews co-ordination schemes between fire brigades in accordance with the [Fire Services Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md).
+(5) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 45(1): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 45(3): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 45(4): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 45(5): revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486705"></a>
 
@@ -1026,35 +1055,47 @@ The principles underlying the role of the New Zealand Fire Service in this plan 
 
 - (a) firefighting to control, contain, and extinguish fires; and
 - (b) containing releases and spillages of hazardous substances; and
-- (c) urban search and rescue (the New Zealand Fire Service is formally recognised as having a heavy urban search and rescue capability and the ability to co-ordinate urban search and rescue within New Zealand, and the capability to carry out urban search and rescue includes the national support team and urban search and rescue task forces (consisting of technicians, medical staff, engineers, and search dogs)); and
+- (c) urban search and rescue (Fire and Emergency New Zealand is formally recognised as having a heavy urban search and rescue capability and the ability to co-ordinate urban search and rescue within New Zealand, and the capability to carry out urban search and rescue includes the national support team and urban search and rescue task forces (consisting of technicians, medical staff, engineers, and search dogs)); and
 - (d) limiting damage, including the salvage of essential material from endangered locations; and
 - (e) redistributing water, in consultation with the relevant territorial authorities, for firefighting.
 
 (2) On the declaration of a state of emergency, no additional powers or authority are conferred on the fire services (rather, the fire services continue to operate under the relevant sections of their Acts).
 
-(3) [Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 confers authority on the Chief Fire Officer of the relevant fire district, or, if absent, the Deputy Chief Fire Officer, or, in the absence of both, the person who, for the time being, is in charge of a fire incident or other emergency, to direct those under that officer’s control to do whatever is necessary, within reason, for the protection of life and property.
+(3) [Subpart 1](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678608) of Part 2 of the Fire and Emergency New Zealand Act 2017 confers authority on an authorised person (as defined in [section 6](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of that Act) to direct those under that person’s control to do whatever is necessary, within reason, for the protection of life and property.
 
 (4) During an emergency,—
 
-- (a) the Fire Region Commander of the New Zealand Fire Service, or the Fire Region Commander's designated representative,—
+- (a) the board of Fire and Emergency New Zealand, or a delegate of the board,—
   - (i) is responsible to the Local Controllers or the CDEM Group Controllers for the mobilisation, co-ordination, and control of the fire services; and
   - (ii) is located, if required, in the ECC, or the EOC; and
   - (iii) should maintain communications with the national fire co-ordination centre, inform the Local Controllers or the CDEM Group Controllers of significant incidents, and advise on subsequent actions taken or to be taken; and
   - (iv) supports the Local Controllers or the CDEM Group Controllers and is responsible for co-ordinating fire services operations and providing the resources required to undertake requests for assistance; and
   - (v) is the fire services adviser to the Local Controllers or the Group Controller; and
   - (vi) advises on fire services operations, urban search and rescue priorities, and the resources required to continue operations; and
-- (b) the National Commander of the New Zealand Fire Service, or the National Commander’s designated representative,—
+- (b) the board of Fire and Emergency New Zealand, or a delegate of the board,—
   - (i) is responsible to the Director and the National Controller for the mobilisation, co-ordination, and control of fire services; and
   - (ii) is located, if required, in the NCMC; and
   - (iii) should maintain communications with the national fire co-ordination centre, inform the Director and the National Controller of significant incidents, and advise on subsequent actions taken or to be taken; and
   - (iv) supports the Director and the National Controller and is responsible for co-ordinating fire services operations and providing the resources required to undertake requests for assistance; and
   - (v) advises on fire services operations, urban search and rescue priorities, and the resources required to continue operations.
 
-(5) Under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977, principal fire officers of the rural fire authorities have powers to control fires occurring in forest and vegetation within their districts.
+(5) *\[Revoked\]*
 
-(6) If a regional fire emergency exists under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977, the National Rural Fire Officer may, in the public interest, take charge or appoint a Principal Rural Fire Officer or other appropriate fire officer to take charge for the duration of the emergency.
+(6) *\[Revoked\]*
 
-(7) If a state of emergency declaration is proposed in a rural fire authority’s area in response to a rural fire, the appropriate Local Controllers or CDEM Group Controllers will ensure appropriate liaison with the Principal Rural Fire Officer before and after the emergency is declared.
+(7) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 46(1)(c): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 46(3): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 46(4)(a): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 46(4)(b): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 46(5): revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 46(6): revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Schedule clause 46(7): revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486706"></a>
 
@@ -1859,7 +1900,7 @@ The principles underlying building management are to—
 
 <details><summary>Amendment history</summary>
 
-- Clause 80(1)(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 80(1)(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -2005,7 +2046,7 @@ In addition to being addressed through the Act, risk reduction is addressed thro
 - (b) the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
 - (c) the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md):
 - (d) the [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458):
-- (e) the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md):
+- (e) the [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700):
 - (f) the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802):
 - (g) the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md):
 - (h) the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
@@ -2016,6 +2057,12 @@ In addition to being addressed through the Act, risk reduction is addressed thro
 - (m) the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659):
 - (n) the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264):
 - (o) the [Soil Conservation and Rivers Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 89(e): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486755"></a>
 
@@ -2540,9 +2587,15 @@ The principles underlying the maintenance, development, and use of the NCMC are 
 - (i) the Ministry of Transport:
 - (j) the New Zealand Customs Service:
 - (k) the New Zealand Defence Force:
-- (l) the New Zealand Fire Service:
+- (l) Fire and Emergency New Zealand:
 - (m) the New Zealand Police:
 - (n) Transpower.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 124(6)(l): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486796"></a>
 
@@ -2673,8 +2726,14 @@ The principles underlying emergency public information management at the nationa
 - (f) the Ministry of Social Development:
 - (g) the Ministry of Transport:
 - (h) the New Zealand Customs Service:
-- (i) the New Zealand Fire Service:
+- (i) Fire and Emergency New Zealand:
 - (j) the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 133(2)(i): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486807"></a>
 
@@ -2878,9 +2937,15 @@ The principles underlying international assistance are to—
 - (d) the Ministry for Primary Industries:
 - (e) the New Zealand Customs Service:
 - (f) the New Zealand Defence Force:
-- (g) the New Zealand Fire Service:
+- (g) Fire and Emergency New Zealand:
 - (h) the New Zealand Red Cross:
 - (i) the Non-Governmental Organisations Disaster Relief Forum.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 147(3)(g): replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486824"></a>
 
@@ -2935,7 +3000,7 @@ Recovery involves the co-ordinated efforts and processes used to bring about the
 
 <details><summary>Amendment history</summary>
 
-- Clause 152: amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 152: amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -2978,7 +3043,7 @@ Recovery objectives include—
 
 <details><summary>Amendment history</summary>
 
-- Clause 154(1): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 154(1): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -3009,7 +3074,7 @@ Recovery objectives include—
 
 <details><summary>Amendment history</summary>
 
-- Clause 155A: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 155A: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -3027,7 +3092,7 @@ Recovery objectives include—
 
 <details><summary>Amendment history</summary>
 
-- Clause 155B: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 155B: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -3062,12 +3127,12 @@ Recovery objectives include—
 
 <details><summary>Amendment history</summary>
 
-- Clause 156(1): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 156(4): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 156(4)(a): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 156(4)(f): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 156(4)(g): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Clause 156(5): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 156(1): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 156(4): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 156(4)(a): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 156(4)(f): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 156(4)(g): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 156(5): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -3091,7 +3156,7 @@ Recovery objectives include—
 
 <details><summary>Amendment history</summary>
 
-- Clause 157(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 157(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -3215,13 +3280,19 @@ The following agencies are mandated through legislation or expertise to manage a
 | Animal and plant pests and diseases (biosecurity) | Ministry for Primary Industries | Ministry for Primary Industries | [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)<br>[Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |
 | Food safety | Ministry for Primary Industries | Ministry for Primary Industries | [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)<br>[Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802) |
 | Infectious human disease (pandemic) | Ministry of Health | District health board | [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458)<br>[Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839) |
-| Wild fire | National Rural Fire Authority | Rural Fire Authority<br>Department of Conservation (conservation estate)<br>New Zealand Defence Force | [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)<br>[Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609)<br>[Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md#DLM204972) |
-| Urban fire | New Zealand Fire Service | New Zealand Fire Service | [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) |
-| Hazardous substance incidents | New Zealand Fire Service | New Zealand Fire Service | [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)<br>[Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |
+| Wild fire | Fire and Emergency New Zealand | Fire and Emergency New Zealand<br>Department of Conservation (conservation estate)<br>New Zealand Defence Force | [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700)<br>[Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609)<br>[Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md#DLM204972) |
+| Urban fire | Fire and Emergency New Zealand | Fire and Emergency New Zealand | [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) |
+| Hazardous substance incidents | Fire and Emergency New Zealand | Fire and Emergency New Zealand | [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700)<br>[Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) |
 | Terrorism | New Zealand Police | New Zealand Police | [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381)<br>[International Terrorism (Emergency Powers) Act 1987](../../../act/public/1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124822)<br>[Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM151490) |
 | Major transport accident | New Zealand Police | New Zealand Police | Various |
 | Marine oil spill | Maritime New Zealand | Regional council | [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) |
-| Radiation incident | Ministry of Health | New Zealand Fire Service | [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)<br>[Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) |
+| Radiation incident | Ministry of Health | Fire and Emergency New Zealand | [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)<br>[Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Appendix 1: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6486845"></a>
 
@@ -3260,5 +3331,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
