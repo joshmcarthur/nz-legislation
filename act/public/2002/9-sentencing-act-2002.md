@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 5 May 2002
 
@@ -429,7 +429,7 @@ In sentencing or otherwise dealing with an offender the court—
 (4A) In subsection (1)(fb), **emergency health or fire services provider** means a person who has a legal duty (under any enactment, employment contract, other binding agreement or arrangement, or other source) to, at the scene of an emergency, provide services that are either or both—
 
 - (a) ambulance services, first aid, or medical or paramedical care:
-- (b) services provided by or on behalf of a fire brigade (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975) to save life or property.
+- (b) services provided by or on behalf of Fire and Emergency New Zealand to save life, prevent serious injury, or avoid damage to property.
 
 (5) In this section, **procedural requirement** means a requirement imposed by or under—
 
@@ -452,6 +452,7 @@ In sentencing or otherwise dealing with an offender the court—
 - Section 9(2)(h): inserted, on 4 September 2013, by [section 42(3)](../2013/66-bail-amendment-act-2013.md#DLM4454302) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 9(3A): inserted, on 4 September 2013, by [section 42(4)](../2013/66-bail-amendment-act-2013.md#DLM4454302) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 9(4A): inserted, on 18 September 2012, by [section 5(2)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
+- Section 9(4A)(b): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 9(5): inserted, on 1 July 2013, by [section 4(3)](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058809) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
 </details>
@@ -8785,6 +8786,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 26](../2016/104-statutes-amendment-act-2016.md#DLM6623886)
 
