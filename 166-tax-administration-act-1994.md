@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 20 December 1994
 
@@ -183,6 +183,7 @@ as the context requires
 - (b) a late payment penalty; or
 - (c) a shortfall penalty; or
 - (cb) a promoter penalty; or
+- (cc) a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
 - (d) a non-electronic filing penalty; or
 - (e) a civil penalty under [section 215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the KiwiSaver Act 2006
 
@@ -228,6 +229,16 @@ as the context requires
 **correct tax position** means the correct tax position established under 1 or more tax laws
 
 **credit report** is defined in [section 85N](#DLM7227350) for the purposes of [Part 4](#DLM352408)
+
+**CRS applied standard** means the CRS standard as modified by [section 185O](#DLM7330404) for the determination of requirements under this Act
+
+**CRS publication** means the *Standard for Automatic Exchange of Financial Account Information in Tax Matters*, published by the Organisation for Economic Co-operation and Development
+
+**CRS standard** means the *Common Standard on Reporting and Due Diligence for Financial Account Information*, as amended from time to time, which is a standard—
+
+- (a) developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
+- (b) agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
+- (c) contained in Part IIB of the CRS publication
 
 **date interest starts** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
 
@@ -343,6 +354,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **family trust** is defined in [section 173M(5)](#DLM357961) for the purpose of that section
 
+**FATCA agreement** means the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA*, commonly known as the intergovernmental agreement, which was brought into force for New Zealand by the [Double Tax Agreements (United States of America—FATCA) Order 2014](../../../secondary-legislation/pco-drafted/2014/209-double-tax-agreements-united-states-of-americafatca-order-2014.md#DLM6161652) (LI 2014/209), as amended from time to time
+
 **first payment period**, in [section 47](#DLM351529) and [173](#DLM357920), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
@@ -391,13 +404,15 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **inform**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
 
+**information**, for the purpose of [Part 11B](#DLM6191600), includes a self-certification
+
 **information holder** is defined in [section 20B(1)](#DLM350419) for the purposes of [sections 20B to 20F](#DLM350419)
 
 **information requisition** is defined in [section 21(8)](#DLM350437) for the purposes of that section
 
 **initial late payment penalty** means a late payment penalty imposed under [section 139B(2)(a)](#DLM356138)
 
-**Inland Revenue Acts** means the Acts specified in the [Schedule](#DLM359333) of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
+**Inland Revenue Acts** means the Acts specified in [Schedule 1](#DLM359333) of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
 
 **Inland Revenue officer** is defined in [section 81(8)](#DLM352409) for the purposes of section 81
 
@@ -435,6 +450,13 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **legal practitioner** is defined in [section 20](#DLM350415) for the purposes of that section
 
 **life insurer**, in [section 112](#DLM354945), has the same meaning as in paragraph (a) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**maintain**, for a financial institution to which the CRS applied standard or the FATCA agreement applies in relation to a financial account, includes,—
+
+- (a) if the financial account is a custodial account, holding custody over the assets in the financial account, including by holding assets in street name for an account holder in the financial institution:
+- (b) if the financial account is a depository account, having an obligation to make payments with respect to the financial account, other than as agent for another financial institution:
+- (c) if the financial account is an equity or debt interest, being the financial institution in which the interest is held:
+- (d) if the account is a cash value insurance contract or an annuity contract, having an obligation to make payments with respect to the contract
 
 **Maori authority distribution penalty tax** means tax payable under [section 140CB](#DLM356191)
 
@@ -488,6 +510,19 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (b) if the Commissioner sets a new due date for performing the tax obligation, on or before the new due date
 
 **outstanding tax**, in [sections 139BA](#DLM356156), [176](#DLM358332), [177](#DLM358340), [177A](#DLM358350), [177B](#DLM358355) and [177C](#DLM358357), means tax that is payable before or after a due date
+
+**passive income**, in the application of the CRS applied standard to a person or entity for a period, means an amount that is not income from a transaction entered into in the ordinary course of the business of a dealer in financial assets and that is—
+
+- (a) a dividend:
+- (b) interest:
+- (c) income equivalent to interest:
+- (d) rent or a royalty, other than rent or a royalty derived in the active conduct of a business conducted, partly or wholly, by employees of the person or entity:
+- (e) an annuity:
+- (f) for financial assets that give rise to amounts included under paragraphs (a) to (e), the amount by which gains from the sales or exchanges of the financial assets in the period exceed losses from the sales or exchanges:
+- (g) the amount by which gains from the transactions in financial assets in the period exceed losses from the transactions:
+- (h) the amount by which gains from the foreign currency transactions in the period exceed losses from the transactions:
+- (i) the amount by which gains from the swaps in the period exceed losses from the swaps:
+- (j) an amount received under a cash value insurance contract
 
 **PAYE period** means **first payment period** or **second payment period**, as applicable
 
@@ -767,7 +802,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 - (a) means a form or document that a taxpayer is required to complete and return to the Commissioner whether provided in relation to a period or not; and
 - (b) includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner; but
-- (bb) does not include a report required by section 185N to be provided to the Commissioner; and
+- (bb) does not include a report required by [section 185N](#DLM7330402) to be provided to the Commissioner; and
 - (c) does not include the prescribed form or electronic format under [section 185K](#DLM6191607)
 
 **tax shortfall**, for a return period, means the difference between the tax effect of—
@@ -865,6 +900,7 @@ under the tax law
 - Section 3(1) **civil penalty**: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) **civil penalty** paragraph (cc): inserted, on 1 July 2017, by [section 9(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **civil penalty** paragraph (d): replaced, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) **civil penalty** paragraph (e): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) **civil penalty** paragraph (e): amended, on 1 April 2009, by [section 15](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107178) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -887,6 +923,9 @@ under the tax law
 - Section 3(1) **contract payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **co-operative company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **correct tax position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **CRS applied standard**: inserted, on 1 July 2017, by [section 9(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **CRS publication**: inserted, on 1 July 2017, by [section 9(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **CRS standard**: inserted, on 1 July 2017, by [section 9(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **credit report**: inserted, on 1 April 2017, by [section 101(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **date interest starts**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **day of determination of final liability**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(11)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -936,6 +975,7 @@ under the tax law
 - Section 3(1) **family support credit of tax**: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) **family tax credit**: repealed, on 24 May 1999 (applying on and after 1 October 1999), by [section 15](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30017) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 3(1) **family trust**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) **FATCA agreement**: inserted, on 1 July 2017, by [section 9(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **first instalment date**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(22)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **first PAYE period**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **first payment period**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -969,6 +1009,7 @@ under the tax law
 - Section 3(1) **incremental tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(27)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 151(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **inform**: inserted, on 2 June 2016, by [section 76(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **information**: inserted, on 1 July 2017, by [section 9(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **information holder**: inserted, on 21 June 2005, by [section 120(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **initial late payment penalty**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(28)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **initial late payment penalty**: amended, on 19 December 2007, by [section 188(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -996,6 +1037,7 @@ under the tax law
 - Section 3(1) **late payment penalty** paragraph (b)(iv): repealed, on 21 December 2010, by [section 143(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) **late payment penalty** paragraph (b)(viii): amended, on 21 December 2004, by[section 88(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **life insurer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **maintain**: inserted, on 1 July 2017, by [section 9(6)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **Maori**: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 82(8)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **Maori authority distribution penalty tax**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **new provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1016,6 +1058,7 @@ under the tax law
 - Section 3(1) **other income**: repealed, on 20 August 1997 (applying to tax on taxable income for 1998–99 and subsequent income years), by [section 12](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410786) of the Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
 - Section 3(1) **outstanding tax**: inserted, on 17 October 2002 (applying on and after 1 December 2002), by [section 73(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **paid**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(39)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **passive income**: inserted, on 1 July 2017, by [section 9(7)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **PAYE period**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **payment**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(40)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -3044,7 +3087,10 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (ed) is an employer to whom [section RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804) of that Act applies in relation to the treatment of a tax credit for a payroll donation:
 - (f) is a company that is an ICA company, a BETA person, a PCA company, or a PCA person:
 - (fb) is a resident foreign trustee of a foreign trust in any income year:
-- (fc) is a borrower under [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in [section 73](../2011/62-student-loan-scheme-act-2011.md#DLM3180163) of that Act,—
+- (fc) is a borrower under [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in [section 73](../2011/62-student-loan-scheme-act-2011.md#DLM3180163) of that Act:
+- (fd) must meet requirements under [Part 11B](#DLM6191600), including requirements expressed as being imposed on an entity other than a person, of—
+  - (i) a financial institution, as defined in the FATCA agreement:
+  - (ii) a financial institution, as defined in the CRS applied standard,—
 
 shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
@@ -3062,6 +3108,8 @@ shall keep sufficient records to enable the ascertainment readily by the Commiss
 - (l) every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under [section MK 1(2)](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007; and
 - (lb) every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 - (lc) the person’s compliance with [Part 11B](#DLM6191600); and
+- (ld) a failure by the person to obtain a self-certification as required by the CRS applied standard; and
+- (le) steps taken by the person and evidence relied upon by the person in performing obligations under [Part 11B](#DLM6191600) relating to the CRS applied standard; and
 - (m) the financial position of the foreign trust; and
 - (n) adjusted net income under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903),—
 
@@ -3169,6 +3217,8 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(fb): amended, on 14 May 2016, by [section 77(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)(fc): inserted, on 14 May 2016, by [section 77(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)(fc): amended, on 1 July 2017, by [section 10(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)(fd): inserted, on 1 July 2017, by [section 10(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(2)(g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(h): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -3185,6 +3235,8 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(lc): inserted, on 1 July 2014, by [section 152](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736238) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 22(2)(ld): inserted, on 1 July 2017, by [section 10(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)(le): inserted, on 1 July 2017, by [section 10(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(2)(m): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(m): amended, on 14 May 2016, by [section 77(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)(n): inserted, on 14 May 2016, by [section 77(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -10280,6 +10332,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (k) the assessment corrects a tax position taken by the taxpayer or an associated person as a consequence or result of an incorrect tax position taken by another taxpayer, and, at the time the Commissioner makes the assessment, the Commissioner has made, or is able to make, an assessment for that other taxpayer for the correct amount of tax payable by that other taxpayer; or
 - (ka) the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under [section 42B](#DLM3632508), and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
 - (l) the assessment results from an income statement under [Part 3A](#DLM352126); or
+- (lba) the assessment is of a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
 - (lb) the assessment extinguishes all or part of a taxpayer's tax loss in accordance with [section 177C(5)](#DLM358357); or
 - (m) the assessment includes a calculation by the Commissioner of a tax credit identified in [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
 
@@ -10299,6 +10352,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(ka): inserted, on 1 April 2011, by [section 152](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425828) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89C(l): inserted, on 7 October 1998 (applying to assessments made or deemed to be made on and after 1 April 1999), by [section 25(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431974) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 89C(l): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C(lba): inserted, on 1 July 2017, by [section 13](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034410) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -13467,7 +13521,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 #### 94A Assessment of shortfall penalties
 
-(1) The Commissioner may make or amend an assessment of a civil penalty in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
+(1) The Commissioner may make or amend an assessment of a civil penalty other than under [section 142H](#DLM7328820) or [142I](#DLM7328821) in the same way as the Commissioner may make or amend an assessment of the tax in respect of which the penalty is imposed.
 
 (2) The Commissioner must assess a shortfall penalty in the same way as the tax to which it relates, but separately from the tax. However, this subsection does not apply to a penalty under [section 141ED](#DLM1191236).
 
@@ -13480,6 +13534,7 @@ The fact that there has been an application for a private ruling or a product ru
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 26 July 1996, by [section 17](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392969) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 94A(1): amended, on 1 July 2017, by [section 15](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034412) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 94A(2): amended (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 654(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -13509,6 +13564,20 @@ by the partnership or the other group of persons, as the case may be.
 
 - Section 94B: inserted, on 26 July 1996, by [section 17](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392969) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 94B(2): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 454 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+
+</details>
+
+<a id="DLM7328816"></a>
+
+#### 94C Assessment of penalties under sections 142H and 142I
+
+(1) The Commissioner may, for a financial institution having obligations under [Part 11B](#DLM6191600) for financial accounts maintained by the financial institution, make an assessment of the amount of a penalty under [section 142H](#DLM7328820) that, in the Commissioner’s judgement, ought to be imposed and the financial institution is liable to pay the penalty assessed, except so far as the financial institution establishes in proceedings challenging the assessment that the assessment is excessive or that the financial institution is not chargeable with the penalty.
+
+(2) The Commissioner may, for a person or entity having obligations under [Part 11B](#DLM6191600) for the provision of information relating to a person or entity for a financial account, make an assessment of the amount of a penalty under [section 142I](#DLM7328821) that, in the Commissioner’s judgement, ought to be imposed and the person or entity is liable to pay the penalty assessed, except so far as the person or entity establishes in proceedings challenging the assessment that the assessment is excessive or that the person or entity is not chargeable with the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 94C: inserted, on 1 July 2017, by [section 16](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034413) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -18014,6 +18083,75 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 
 </details>
 
+<a id="DLM7328820"></a>
+
+#### 142H Failures of financial institutions to meet requirements under Part 11B and CRS applied standard
+
+(1) If a financial institution fails to meet a requirement under [Part 11B](#DLM6191600) and the CRS applied standard for financial accounts maintained by the financial institution, other than a requirement referred to in subsection (3), the financial institution is liable to pay a penalty of $300 for each failure to which subsection (2) does not apply and for which no penalty under subsection (5) is imposed.
+
+(2) A financial institution is not liable to pay a penalty under subsection (1) for a failure that—
+
+- (a) the financial institution proves is due to circumstances outside the control of the financial institution:
+- (b) occurs before 1 July 2019, if the Commissioner is satisfied that the financial institution makes reasonable efforts to meet the requirement and reasonable efforts to correct the failure within a reasonable period of time after the financial institution becomes aware of the failure.
+
+(3) If a financial institution fails to meet a requirement under [Part 11B](#DLM6191600) and the CRS applied standard to obtain self-certifications when opening a financial account, the financial institution is liable to pay a penalty of $300 for each account if subsection (4) does not apply to the failure and no penalty under subsection (5) is imposed for the failure.
+
+(4) A financial institution is not liable to pay a penalty under subsection (3) for a failure that occurs before 1 July 2019 for an account if the Commissioner is satisfied that the financial institution makes reasonable efforts to meet the requirement and makes reasonable efforts to correct the failure for the account within a reasonable period of time after the financial institution becomes aware of the failure.
+
+(5) If a financial institution fails to take reasonable care to meet a requirement of a financial institution under [Part 11B](#DLM6191600) and the CRS applied standard for financial accounts, and no penalty under subsections (1) and (3) is imposed for the failure, the financial institution is liable to pay a penalty of—
+
+- (a) $20,000 for the first failure:
+- (b) $40,000 for each further failure.
+
+(6) The total amount of penalties for a reporting period for which a financial institution is liable must not exceed—
+
+- (a) $10,000, for penalties under subsections (1) and (3):
+- (b) $100,000, for penalties under subsection (5).
+
+(7) The due date for payment of a penalty imposed under this section is the later of—
+
+- (a) 30 days after the date on which the Commissioner issues the notice of assessment for the penalty:
+- (b) the date specified by the Commissioner in the notice of assessment as being the due date for payment of the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 142H: inserted, on 1 July 2017, by [section 17](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912462) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7328821"></a>
+
+#### 142I Failures to meet requirements under Part 11B to provide information, including self-certifications
+
+(1) This section applies to a person or entity (the **information provider**) required under [Part 11B](#DLM6191600) to provide information, including a self-certification, relating to a person or entity for a financial account.
+
+(2) The information provider is liable to pay a penalty of $1,000 if the information provider—
+
+- (a) provides false information, other than a self-certification, relating to the information provider:
+- (b) signs or otherwise affirms a false self-certification for the information provider:
+- (c) provides false information, other than a self-certification, relating to another person or entity:
+- (d) provides a false self-certification for another person or entity:
+- (e) fails to provide information, other than a self-certification, relating to the information provider within a reasonable time after receiving a request for which the information is required to be provided:
+- (f) fails to sign, or otherwise affirm, and provide a self-certification relating to the information provider within a reasonable time after receiving a request for which the self-certification is required to be provided:
+- (g) fails to provide information, other than a self-certification, relating to another person or entity within a reasonable time after receiving a request for which the information is required to be provided:
+- (h) fails to provide a self-certification relating to another person or entity within a reasonable time after receiving a request obliging the self-certification to be provided:
+- (i) after providing a person or entity with a self-certification or other information, fails to inform the person or entity of a material change in the circumstances relating to the self-certification or information within a reasonable time after the information provider becomes aware of the change.
+
+(3) An information provider is not liable to pay a penalty under subsection (2) for a failure to provide information, including a self-certification, within the control of the information provider, if the Commissioner is satisfied that the failure occurred through no fault of the information provider.
+
+(4) An information provider is not liable to pay a penalty under subsection (2) for a failure to provide information, including a self-certification, relating to another person or entity and not within the control of the information provider, if the Commissioner is satisfied that the information provider makes reasonable efforts to meet the requirement.
+
+(5) The due date for payment of a penalty imposed under this section is the later of—
+
+- (a) 30 days after the date on which the Commissioner issues the notice of assessment for the penalty:
+- (b) the date specified by the Commissioner in the notice of assessment as being the due date for payment of the penalty.
+
+<details><summary>Amendment history</summary>
+
+- Section 142I: inserted, on 1 July 2017, by [section 17](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912462) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 ### Criminal penalties
 
 <details><summary>Amendment history</summary>
@@ -18051,6 +18189,8 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 
 (2B) No person may be convicted of an offence against subsection (1)(ab) if the relevant failure to register occurred through no fault of the person.
 
+(2C) No person may be convicted of an offence against subsection (1) if the requirement with which the person fails to comply is a requirement under the CRS applied standard and [Part 11B](#DLM6191600).
+
 (3) A person who is convicted of an offence against subsection (1) is liable—
 
 - (a) the first time the person is convicted in relation to a particular type of offence, to a fine not exceeding $4,000:
@@ -18070,6 +18210,7 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 - Section 143(1C): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 143(2): replaced, on 25 November 2003, by [section 133](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232914) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143(2B): inserted, on 1 July 2014, by [section 174(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 143(2C): inserted, on 1 July 2017, by [section 18](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912465) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 36(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431988) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 </details>
@@ -18082,6 +18223,7 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 
 - (a) knowingly does not keep the documents required to be kept by a tax law; or
 - (ab) knowingly fails to register with a foreign government agency as required by [Part 11B](#DLM6191600); or
+- (ac) knowingly fails to provide information, including a self-certification, to another person when required to do so under [Part 11B](#DLM6191600); or
 - (b) knowingly does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
 - (c) knowingly provides altered, false, incomplete, or misleading information (including tax returns and tax forms) to the Commissioner or any other person in respect of a tax law or a matter or thing relating to a tax law; or
 - (d) knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed made under a tax law for any purpose other than in payment to the Commissioner; or
@@ -18089,7 +18231,7 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 - (f) knowingly issues 2 tax invoices (as defined in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) in respect of the same taxable supply; or
 - (g) in relation to a recipient of a supply of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person.
 
-(2) No person may be convicted of an offence against subsection (1)(b) for knowingly not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required by the Commissioner to provide the information—
+(2) No person may be convicted of an offence against subsection (1)(ac) for knowingly failing to provide information, including a self-certification, to another person or against subsection (1)(b) for knowingly not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required to provide the information—
 
 - (a) the person did not have the information in the person's knowledge, possession or control; and
 - (b) no non-resident, who under [section 17(1C)](#DLM350197) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
@@ -18138,8 +18280,11 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143A(1)(a): amended, on 29 August 2011, by [section 183](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389031) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143A(1)(ab): inserted, on 1 July 2014, by [section 175](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736263) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 143A(1)(ac): inserted, on 1 July 2017, by [section 19(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143A(1)(g): inserted, on 1 October 2016, by [section 83](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786618) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 143A(2): replaced, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143A(2): amended, on 1 July 2017, by [section 19(2)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 143A(2): amended, on 1 July 2017, by [section 19(2)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143A(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 687(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401684) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 143A(5)(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -18868,7 +19013,7 @@ and includes—
 
 but does not include money deposited in any account that is—
 
-- (d) a Home Lay-by Account within the meaning of the Post Office Act 1959; or
+- (d) a Home Lay-by Account within the meaning of the Post Office Act 1959
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
@@ -20983,19 +21128,36 @@ An account called the Listed PAYE Intermediary Bank Account is established by th
 
 #### 185E Purpose
 
-The purpose of this Part is to give effect to and implement foreign account information-sharing agreements.
+(1) The purpose of this Part is to give effect to and implement foreign account information-sharing agreements.
+
+(2) [Sections 185F to 185M](#DLM6191602) impose requirements on a person relating to information that is the subject of the FATCA agreement.
+
+(3) [Sections 185N](#DLM7330402) and [185O](#DLM7330404) impose requirements on a person relating to information that is the subject of the CRS applied standard.
+
+(4) [Sections 185P to 185R](#DLM7330408) impose requirements on a person relating to either of the FATCA agreement and the CRS applied standard.
 
 <details><summary>Amendment history</summary>
 
 - Section 185E: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185E(2): inserted, on 1 July 2017, by [section 20](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912467) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185E(3): inserted, on 1 July 2017, by [section 20](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912467) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185E(4): inserted, on 1 July 2017, by [section 20](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912467) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+### FATCA agreement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 21](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912468) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
 <a id="DLM6191602"></a>
 
-#### 185F Permitted choices in relation to foreign account information-sharing agreements
+#### 185F Permitted choices in relation to FATCA agreement
 
-(1) This section applies for a person, as described in a foreign account information-sharing agreement (the **agreement**), if—
+(1) This section applies for a person, as described in the FATCA agreement (the **agreement**), if—
 
 - (a) the agreement describes or contemplates a choice or a course of action or inaction (a **permitted choice**) in relation to them:
 - (b) a choice made by the New Zealand government under the agreement allows, as described or contemplated in the agreement, the person a permitted choice.
@@ -21020,38 +21182,44 @@ The purpose of this Part is to give effect to and implement foreign account info
 <details><summary>Amendment history</summary>
 
 - Section 185F: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185F heading: amended, on 1 July 2017, by [section 22(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912469) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185F(1): amended, on 1 July 2017, by [section 22(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912469) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
 <a id="DLM6191603"></a>
 
-#### 185G Obligations related to foreign account information-sharing agreements: registration
+#### 185G Obligations related to FATCA agreement: registration
 
-A person, as described in a foreign account information-sharing agreement (the **agreement**), is required to comply with the relevant registration requirements described or contemplated in the agreement.
+A person, as described in the FATCA agreement (the **agreement**), is required to comply with the relevant registration requirements described or contemplated in the agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 185G: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185G heading: amended, on 1 July 2017, by [section 23(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912470) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185G: amended, on 1 July 2017, by [section 23(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912470) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
 <a id="DLM6191604"></a>
 
-#### 185H Obligations related to foreign account information-sharing agreements: due diligence
+#### 185H Obligations related to FATCA agreement: due diligence
 
-A person, as described in a foreign account information-sharing agreement (the **agreement**), is required to apply the relevant due diligence procedures described or contemplated in the agreement.
+A person, as described in the FATCA agreement (the **agreement**), is required to apply the relevant due diligence procedures described or contemplated in the agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 185H: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185H heading: amended, on 1 July 2017, by [section 24(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912471) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185H: amended, on 1 July 2017, by [section 24(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912471) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
 <a id="DLM6191605"></a>
 
-#### 185I Obligations related to foreign account information-sharing agreements: information for NZ competent authority
+#### 185I Obligations related to FATCA agreement: information for NZ competent authority
 
-(1) A person, as described in a foreign account information-sharing agreement (the **agreement**), must obtain and provide information to the New Zealand competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and including obtaining and providing—
+(1) A person, as described in the FATCA agreement (the **agreement**), must obtain and provide information to the New Zealand competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and including obtaining and providing—
 
 - (a) the information that the New Zealand competent authority is obliged to obtain and exchange with a foreign competent authority:
 - (b) other information that the person is authorised to obtain and provide to the New Zealand competent authority.
@@ -21064,14 +21232,16 @@ A person, as described in a foreign account information-sharing agreement (the *
 <details><summary>Amendment history</summary>
 
 - Section 185I: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185I heading: amended, on 1 July 2017, by [section 25(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912472) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185I(1): amended, on 1 July 2017, by [section 25(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912472) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
 <a id="DLM6191606"></a>
 
-#### 185J Obligations related to foreign account information-sharing agreements: information for third parties
+#### 185J Obligations related to FATCA agreement: information for third parties
 
-(1) A person, as described in a foreign account information-sharing agreement (the **agreement**), must obtain and provide information to a foreign competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and it is validly requested from the person by the foreign competent authority.
+(1) A person, as described in the FATCA agreement (the **agreement**), must obtain and provide information to a foreign competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and it is validly requested from the person by the foreign competent authority.
 
 (2) A person, as described in the agreement, must obtain and provide information to a third party if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and the person is authorised to obtain and provide it to the third party (*for example:* an agreement may contemplate a choice to provide certain information to a third party. If the person chooses to provide that information, [section 185F](#DLM6191602) applies to authorise that choice. The person would then have to provide that information to the third party in accordance with their choice and the agreement).
 
@@ -21083,6 +21253,8 @@ A person, as described in a foreign account information-sharing agreement (the *
 <details><summary>Amendment history</summary>
 
 - Section 185J: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185J heading: amended, on 1 July 2017, by [section 26(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912473) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185J(1): amended, on 1 July 2017, by [section 26(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912473) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -21102,13 +21274,13 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 #### 185L Foreign account information-sharing agreements: anti-avoidance
 
-If a person enters into an arrangement, and a main purpose of the person in entering into the arrangement is to avoid an obligation under this Part, then the arrangement is treated as having no effect for the purposes of applying this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 185L: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185L: repealed, on 1 July 2017, by [section 27](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912474) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6191609"></a>
 
@@ -21121,6 +21293,164 @@ If a person enters into an arrangement, and a main purpose of the person in ente
 <details><summary>Amendment history</summary>
 
 - Section 185M: inserted, on 1 July 2014, by [section 182](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736272) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+### CRS standard
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7330402"></a>
+
+#### 185N Requirements for financial institution
+
+(1) A financial institution must comply with this section for a period in which the financial institution is—
+
+- (a) resident in New Zealand under the CRS applied standard:
+- (b) a branch located in New Zealand under the CRS applied standard.
+
+(2) For the purposes of subsection (1), the requirements for a financial institution that is resident in New Zealand do not include requirements for a branch of the financial institution that is not located in New Zealand.
+
+(3) The financial institution must, for each reporting period and each financial account that is maintained by the financial institution in the reporting period,—
+
+- (a) perform the due diligence procedures, and obtain the information, required by the CRS applied standard; and
+- (b) for each new financial account, obtain the information referred to in subsection (4) for each account holder or controlling person identified by the financial institution as being—
+  - (i) a resident of a foreign jurisdiction other than a reportable jurisdiction; and
+  - (ii) a person or entity who would be a reportable person if the foreign jurisdiction were a reportable jurisdiction.
+
+(4) The information required under subsection (3)(b) to be obtained for an account holder or controlling person is—
+
+- (a) the date of birth for an individual; and
+- (b) the taxpayer identification number issued by the foreign jurisdiction for the person or entity, except if the domestic law of the foreign jurisdiction does not require the collection of the TIN.
+
+(5) The financial institution must, for each reporting period, give to the Commissioner a report of the information that the CRS applied standard and subsection (11) require the financial institution to provide to the competent authority.
+
+(6) The report by the financial institution for a reporting period must be given to the Commissioner by the 30 June following the 31 March that is the end of the reporting period, except as given by subsection (7).
+
+(7) The first report by the financial institution for information with respect to a financial account that is maintained by a financial institution in a reporting period must be given to the Commissioner by—
+
+- (a) 30 June 2018, if the financial account is identified before that date as being a reportable account that is a pre-existing individual account and a high value account:
+- (b) 30 June 2019, if the financial account is identified before that date as being a reportable account that is a pre-existing entity account or that is a pre-existing individual account and a lower value account.
+
+(8) For the purposes of this section, a financial account is not an undocumented account except in a situation described in Section III, subparagraph B(5) or C(5)(c) of the CRS applied standard.
+
+(9) In determining the aggregate balance or value of financial accounts, the financial institution must apply the rules in Section VII, subparagraph C(1) to (3) of the CRS applied standard.
+
+(10) The financial institution may choose that the reporting requirements given by the CRS applied standard for financial accounts held or controlled by a resident of a reportable jurisdiction apply to all financial accounts maintained by the financial institution and held or controlled by a resident of a foreign jurisdiction.
+
+(11) A financial institution that makes the election referred to in subsection (10) must comply with the chosen reporting requirements in each report for a reporting period.
+
+(12) A financial institution that chooses to review pre-existing entity accounts, whether all such accounts or a clearly identified group of such accounts, must complete the review by the date given in Section V, subparagraph D(1) of the CRS applied standard for completion of the review of pre-existing entity accounts with the specified aggregate account balance or value.
+
+(13) A financial institution that chooses to treat a discretionary beneficiary of a trust as not being a controlling person for the trust until the beneficiary receives a distribution must have reasonable safeguards and procedures for identifying when a distribution is made to the beneficiary.
+
+(14) The financial institution is not permitted to choose for a report for a reporting period—
+
+- (a) to use a reporting period other than a period ending with 31 March:
+- (b) to give the average balance of a financial account for a reporting period as being the balance for the financial account for the reporting period.
+
+(15) A report for a reporting period must be in the prescribed electronic format.
+
+<details><summary>Amendment history</summary>
+
+- Section 185N: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7330404"></a>
+
+#### 185O Application of Common Reporting Standard
+
+(1) This section provides for the application of the CRS standard in determining the requirements for a person or entity under the Inland Revenue Acts.
+
+(2) The CRS standard is modified for the purposes of determining the requirements for a person or entity under the Inland Revenue Acts in the ways specified in [Schedule 2](#DLM7333900).
+
+(3) The CRS standard is treated as applying at a time—
+
+- (a) as modified by subsection (2); and
+- (b) consistently with the Commentary on the CRS standard contained in Part IIIB of the CRS publication, as amended at the time.
+
+(4) In the application of the CRS standard at a time, a term defined in the CRS standard and used in the Inland Revenue Acts has the meaning that it has at the time under the CRS standard, as modified by subsection (2).
+
+(5) A person or entity may make an election that is consistent with the CRS standard if the election is not contrary to the Inland Revenue Acts.
+
+(6) A person or entity that makes an election referred to in subsection (5) must meet the requirements of the CRS applied standard consistently with the election.
+
+<details><summary>Amendment history</summary>
+
+- Section 185O: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+### Foreign account information-sharing agreements generally
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7330408"></a>
+
+#### 185P Requirements for persons to provide information to financial institution
+
+(1) This section applies to a person or entity connected with a financial account if the financial institution that maintains the financial account is required under the FATCA agreement or CRS applied standard (the **account requirements**) to perform due diligence for the financial account.
+
+(2) When a financial institution requests a person or entity (the **institution contact**) to provide information that the financial institution is required to obtain under the account requirements for the financial account, the institution contact must—
+
+- (a) provide to the financial institution the required information for the institution contact; and
+- (b) make reasonable efforts to obtain the required information for each other person or entity connected with the financial account, and provide the information to the financial institution.
+
+(3) When a person or entity connected with the financial account (the **secondary contact**) is asked by an institution contact or other person or entity (the **requesting person**) to provide information related to the financial account and referred to in subsection (2)(b), the secondary contact must—
+
+- (a) provide the requesting person with the required information for the secondary contact; and
+- (b) make reasonable efforts to obtain the required information for each other person or entity connected with the financial account and the secondary contact, and provide the information to the requesting person.
+
+(4) If a person or entity provides information to another person or entity as required by this section, the person or entity must, within a reasonable time of becoming aware of a material change in circumstances affecting that information, provide details of the material change to—
+
+- (a) the other person or entity, if the other person or entity is still connected with the financial account and responsible as a requesting person for the information; or
+- (b) the financial institution, if paragraph (a) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 185P: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7330410"></a>
+
+#### 185Q Requirements and penalties for entities that are not persons
+
+(1) If the FATCA agreement or CRS applied standard, or a related provision in this Act, is expressed as imposing a requirement or penalty on an entity that is not a person, the meeting of the requirement or the payment of the penalty for the entity is treated as being a joint and several requirement,—
+
+- (a) if the entity is a trust, for each trustee:
+- (b) if the entity is a partnership, for each partner:
+- (c) if the entity is a joint venture, for each member of the joint venture:
+- (d) if the entity is a legal relationship between persons or entities that is not referred to in paragraphs (a) to (c), for each person or entity in the relationship.
+
+(2) If the FATCA agreement or CRS applied standard, or a related provision in this Act is expressed as requiring information to be provided to an entity that is not a person, the requirement is treated as being to provide the information to the persons given for the entity by subsection (1)(a) to (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 185Q: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7330412"></a>
+
+#### 185R Foreign account information-sharing agreements: anti-avoidance
+
+(1) If a main purpose of a person in entering an arrangement is to avoid a requirement under this Part, the arrangement is treated as having no effect in relation to the person’s requirements under this Part.
+
+(2) The person has the requirements under this Part that the Commissioner considers to be appropriate in the absence of the arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 185R: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -22104,7 +22434,7 @@ shall, unless the context otherwise requires, be deemed to be references to an o
 
 <a id="DLM359333"></a>
 
-## Schedule Inland Revenue Acts
+## Schedule 1 Inland Revenue Acts
 
 [s 3](#DLM348353)
 
@@ -22144,15 +22474,58 @@ Tax Administration Act 1994
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Schedule: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Schedule: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule: amended, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Schedule: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Schedule: amended, on 24 May 1999 (applying on and after 24 May 1999), by [section 17](../1999/64-estate-duty-repeal-act-1999.md#DLM30507) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Schedule: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 10(1)](../1999/61-stamp-duty-abolition-act-1999.md#DLM29381) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Schedule 1: amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Schedule 1: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Schedule 1: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1: amended, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Schedule 1: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 1: amended, on 24 May 1999 (applying on and after 24 May 1999), by [section 17](../1999/64-estate-duty-repeal-act-1999.md#DLM30507) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Schedule 1: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 10(1)](../1999/61-stamp-duty-abolition-act-1999.md#DLM29381) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
+
+<a id="DLM7333900"></a>
+
+## Schedule 2 Application of CRS standard
+
+[s 185O](#DLM7330404)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 July 2017, by [section 30](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912485) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+### Items modifying CRS standard
+
+- 1 The terms **reporting period**, **calendar year or other appropriate reporting period**, **calendar year**, and **year** mean a 12-month period ending with 31 March, unless the context requires a different interpretation.
+- 2 Sections I to VII are replaced by the Sections I to VII included in Annex 5 (Wider Approach to the Common Reporting Standard) of the CRS publication, as amended from time to time, modified by items 3 to 12.
+- 3 In Section I, paragraph C, the words “or with respect to each Financial Account that is opened prior to becoming a Reportable Account” are disregarded.
+- 4 Section I, paragraph F is disregarded.
+- 5 In Section III, subparagraph C(6), the date reference is replaced by 30 June 2017.
+- 6 In Section III, paragraph D, the date reference is replaced by the words “30 June 2018, for pre-existing individual accounts that are high value accounts, or 30 June 2019 for pre-existing individual accounts that are lower value accounts”.
+- 7 In Section V, paragraph A, the date reference is replaced by 30 June 2017.
+- 8 In Section V, paragraph B, the date references are replaced by 30 June 2017.
+- 9 In Section V, subparagraph D(1), the first date reference is replaced by 30 June 2017 and the second date reference is replaced by 30 June 2019.
+- 10 In Section V, subparagraph D(2), the first date reference is replaced by 30 June 2017 and the second date reference is replaced by 31 March.
+- 11 In Section VII, paragraph B, the alternative procedures under the special due diligence rules include the procedure given in paragraph 13 of the Commentary on Section VII.
+- 12 Under Section VII, subparagraph C(4), an entity has the option of treating all dollar amounts referred to in the CRS standard as being in New Zealand dollars.
+- 13 In Section VIII, subsubparagraph B(1)(c), the term **Non-Reporting Financial Institution** includes a person or entity determined by the Commissioner under section 91AAW to be a non-reporting financial institution for the purposes of the CRS applied standard.
+- 14 In Section VIII, subsubparagraph B(8)(b), the date reference is replaced by 1 July 2017.
+- 15 In Section VIII, subsubparagraph B(9)(a), the date reference is replaced by 30 June 2017.
+- 16 In Section VIII, subsubparagraph B(9)(d), the date reference is replaced by 30 June 2018.
+- 17 In Section VIII, subparagraph C(9), the definition of the term **Preexisting Account** is the replacement definition given in paragraph 82 of the Commentary on Section VIII, with the date reference in subsubparagraph (a) of the replacement definition being 30 June 2017.
+- 18 In Section VIII, subparagraph C(10), the definition of the term **New Account** is—
+
+  > **New Account** means a Financial Account maintained by a Reporting Financial Institution that is not a Pre-existing Account.
+
+- 19 In Section VIII, subparagraph C(14), the date reference is replaced by 30 June 2017.
+- 20 In Section VIII, subparagraph C(15), the first date reference is replaced by 30 June 2017 and the second date reference is replaced by 31 March.
+- 21 In Section VIII, subsubsubparagraph C(17)(f)(ii), the date reference is replaced by 1 July 2017.
+- 22 In Section VIII, subsubparagraph C(17)(g), the term **Excluded Account** includes an account determined by the Commissioner under section 91AAW to be an excluded account for the purposes of the CRS applied standard.
+- 23 In Section VIII, subparagraph D(4), the term **Reportable Jurisdiction** means a jurisdiction identified as a reportable jurisdiction by the Governor-General by Order in Council and not subject at the time to a suspension under an Order in Council or a determination of the Commissioner.
+- 24 In Section VIII, subparagraph D(5), the term **Participating Jurisdiction** includes New Zealand in addition to jurisdictions determined by the Commissioner to be participating jurisdictions.
+- 25 In Section VIII, subparagraph E(4), the definition of the term **Related Entity** is the replacement definition given in paragraph 82 of the Commentary on Section VIII.
 
 **Tax Administration Amendment Act (No 2) 1996**
 
@@ -22564,9 +22937,15 @@ taxation law
 - (a) the new law applies to the arrangement or to the person and the arrangement; or
 - (b) this subsection applies to the arrangement or to the person and the arrangement.
 
-arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
+apply, arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
 
 2004 No 35 s YA 4
+
+<details><summary>Amendment history</summary>
+
+- Section ZA 4 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 #### ZA 5 Saving of accrual determinations
 
@@ -23002,7 +23381,7 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
-Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [Part 2](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516099)
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811), [Part 2](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516099)
 
 Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 4](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656301)
 
