@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Markets Authority (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/121/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2015
+**Version as at:** 1 July 2017
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -67,11 +67,28 @@ In these regulations, unless the context otherwise requires,—
 
 **debt security** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
+**DIMS** means—
+
+- (a) a discretionary investment management service (as set out in [section 392](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702225) of the Financial Markets Conduct Act 2013); and
+- (b) a discretionary investment management service (as set out in [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008)
+
+**DIMS retail provider** means either of the following if they provide a DIMS retail service:
+
+- (a) a DIMS licensee (as set out in [section 392](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702225) of the Financial Markets Conduct Act 2013):
+- (b) a person authorised by the FMA under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) to provide a DIMS
+
+**DIMS retail service** means—
+
+- (a) a DIMS that is a retail service (as defined in [clause 35(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702329) of Schedule 1 of the Financial Markets Conduct Act 2013); and
+- (b) a DIMS provided to a retail client (as defined in [section 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008)
+
 **FMC offer** has the same meaning as in [section 5(3)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act
 
 **FMS Act** means the [Financial Markets Supervisors Act 2011](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100)
 
 **FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+**funds under management** has the meaning given in [regulation 7A](#DLM7346429)
 
 **GAAP** or **generally accepted accounting practice**—
 
@@ -92,6 +109,8 @@ In these regulations, unless the context otherwise requires,—
 **licensed NBDT** has the same meaning as in [section 4(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922)of the Non-bank Deposit Takers Act 2013
 
 **listed issuer** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+**managed fund** has the same meaning as in [regulation 5(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Financial Markets Conduct Regulations 2014
 
 **managed investment product** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
@@ -133,8 +152,12 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **authorised dealer**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **custodian**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **debt security**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 3 **DIMS**: inserted, on 1 July 2017, by [regulation 4](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298082) of the Financial Markets Authority (Levies) Amendment Regulations 2017 (LI 2017/143).
+- Regulation 3 **DIMS retail provider**: inserted, on 1 July 2017, by [regulation 4](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298082) of the Financial Markets Authority (Levies) Amendment Regulations 2017 (LI 2017/143).
+- Regulation 3 **DIMS retail service**: inserted, on 1 July 2017, by [regulation 4](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298082) of the Financial Markets Authority (Levies) Amendment Regulations 2017 (LI 2017/143).
 - Regulation 3 **FMC offer**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **FMS Act**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 3 **funds under management**: inserted, on 1 July 2017, by [regulation 4](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298082) of the Financial Markets Authority (Levies) Amendment Regulations 2017 (LI 2017/143).
 - Regulation 3 **GAAP** or **generally accepted accounting practice**: inserted, on 1 December 2014, by [regulation 4(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **generally accepted accounting practice**: revoked, on 1 December 2014, by [regulation 4(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **guaranteeing subsidiary**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
@@ -142,6 +165,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **licensed market operator**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **licensed NBDT**: inserted, on 1 May 2015, by [regulation 13(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288755) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **listed issuer**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Regulation 3 **managed fund**: inserted, on 1 July 2017, by [regulation 4](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298082) of the Financial Markets Authority (Levies) Amendment Regulations 2017 (LI 2017/143).
 - Regulation 3 **managed investment product**: inserted, on 1 December 2014, by [regulation 4(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **manager**: replaced, on 1 December 2014, by [regulation 4(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288708) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
 - Regulation 3 **NBDT**: revoked, on 1 May 2015, by [regulation 13(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288755) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
@@ -239,6 +263,39 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 7(1)(a): amended, on 1 December 2014, by [regulation 7](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288747) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+
+</details>
+
+<a id="DLM7346429"></a>
+
+#### 7A Meaning of funds under management (class 6A)
+
+(1) In these regulations, **funds under management**, in relation to a DIMS retail provider, means the sum of the following:
+
+- (a) the total value of the investors’ portfolios of all of the investors that use the DIMS retail service as at the end of the relevant accounting period (based on the values referred to in subclause (2)):
+- (b) the cash held under the DIMS retail service as at the end of the relevant accounting period.
+
+(2) The values of investors’ portfolios must be based on—
+
+- (a) the current value of the financial products in the investors’ portfolios (as at the time referred to in subclause (1)(a)); or
+- (b) the most recent valuation of those financial products that was available at the time.
+
+(3) If the date of a valuation is earlier than 3 months before the end of the relevant accounting period, the valuation may be used for the purposes of subclause (2)(b) only if the DIMS retail provider is satisfied, on reasonable grounds, that the valuation is likely to be reasonably consistent with the actual current value of the financial products (as at the time referred to in subclause (1)(a)).
+
+(4) In this regulation,—
+
+**due date** means the due date for supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act
+
+**investor** means—
+
+- (a) an investor (as defined in [section (6)(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); and
+- (b) a client (as defined in [section 5A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008)
+
+**relevant accounting period** means the accounting period (as defined in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013) that ended most recently before the due date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 July 2017, by [regulation 5](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298093) of the Financial Markets Authority (Levies) Amendment Regulations 2017 (LI 2017/143).
 
 </details>
 
@@ -431,78 +488,33 @@ In [clause 2](#DLM6077631), **amendment regulations** means the [Financial Marke
 
 [r 8](#DLM4491356)
 
-| **Column 1**<br>**Class** |  | **Column 2**<br>**Description** |  | **Column 3**<br>**Leviable event** |  | **Column 4**<br>**Collector** |  | **Column 5**<br>**Amount of levy** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 |  | Persons that, on or after 1 August 2012, apply under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the FSP Act to be a registered FSP |  | Making the application |  | Registrar of Financial Service Providers |  | $350 |
-|  |  |  |  |  |  |  |  |  |
-| 2 |  | Registered FSPs that are registered banks or licensed NBDTs |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | If the person's total assets—<br>- (a) exceed $50 billion, $350,000; or |
-|  |  |  |  | - (b) exceed $10 billion but do not exceed $50 billion, $80,000; or |  |  |  |  |
-|  |  |  |  |  |  |  | - (c) exceed $2 billion but do not exceed $10 billion, $25,000; or |  |
-|  |  |  |  |  |  |  |  | - (d) exceed $1 billion but do not exceed $2 billion, $15,000; or |
-|  |  |  |  |  |  |  |  | - (e) exceed $20 million but do not exceed $1 billion, $7,500; or |
-|  |  |  |  |  |  |  |  | - (f) do not exceed $20 million, $2,000 |
-|  |  |  |  |  |  |  |  |  |
-| 3 |  | Registered FSPs that are licensed insurers (as defined in the [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)) |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | If the person's annual gross premium revenue—<br>- (a) exceeds $250 million, $150,000; or |
-|  |  |  |  | - (b) exceeds $50 million but does not exceed $250 million, $35,000; or |  |  |  |  |
-|  |  |  |  |  |  |  |  | - (c) exceeds $10 million but does not exceed $50 million, $10,000; or |
-|  |  |  |  |  |  |  |  | - (d) does not exceed $10 million, $2,000 |
-|  |  |  |  |  |  |  |  |  |
-| 4 |  | Registered FSPs that are supervisors licensed under the FMS Act in respect of the supervision of debt securities and managed investment products in registered schemes (but *see* [regulation 9](#DLM4491357)) |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | If the person's total supervised interests—<br>- (a) exceed $5 billion, $100,000; or |
-|  |  |  |  | - (b) exceed $1 billion but do not exceed $5 billion, $60,000; or |  |  |  |  |
-|  |  |  |  |  |  | - (c) exceed $100 million but do not exceed $1 billion, $20,000; or |  |  |
-|  |  |  |  |  |  |  | - (d) do not exceed $100 million, $5,000 |  |
-|  |  |  |  |  |  |  |  |  |
-| 5 |  | Registered FSPs that are managers or superannuation trustees in respect of securities (but *see* [regulation 9](#DLM4491357)) |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | If the person's total managed assets—<br>- (a) exceed $2 billion, $100,000; or |
-|  |  |  |  | - (b) exceed $1 billion but do not exceed $2 billion, $80,000; or |  |  |  |  |
-|  |  |  |  |  |  |  |  | - (c) exceed $500 million but do not exceed $1 billion, $60,000; or |
-|  |  |  |  |  |  |  |  | - (d) exceed $100 million but do not exceed $500 million, $40,000; or |
-|  |  |  |  |  |  |  |  | - (e) exceed $50 million but do not exceed $100 million, $20,000; or |
-|  |  |  |  |  |  |  |  | - (f) exceed $20 million but do not exceed $50 million, $10,000; or |
-|  |  |  |  |  |  |  |  | - (g) do not exceed $20 million, $2,000 |
-|  |  |  |  |  |  |  |  |  |
-| 6 |  | Registered FSPs that are—<br>- (a) persons authorised to undertake trading activities on licensed markets, other than natural persons; or<br>- (b) contributory mortgage brokers (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978); or<br>- (c) persons registered for the financial service described in [section 5(ic)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act; or<br>- (ca) persons registered for the financial service described in [section 5(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act; or<br>- (d) persons that provide the licensed market service of acting as a derivatives issuer as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; or<br>- (da) persons who are authorised dealers (as defined in [regulation 3](#DLM4491307) of these regulations); or<br>- (e) brokers (as defined in [section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008); or<br>- (f) authorised financial advisers (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | One of the following amounts (being whichever applicable amount is the greatest):<br>- (a) if the person is authorised to undertake trading activities on licensed markets, $7,500: |
-|  |  |  |  |  |  | - (b) if the person is a contributory mortgage broker, $2,000: |  |  |
-|  |  |  |  |  |  | - (c) if the person is registered for the financial service described in [section 5(ic)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act, $2,000:<br>- (ca) if the person is registered for the financial service described in [section 5(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act, $2,000: |  |  |
-|  |  |  |  |  |  | - (d) if the person is licensed to provide the licensed market service of acting as a derivatives issuer, $2,000:<br>- (da) if the person is an authorised dealer, $2,000: |  |  |
-|  |  |  |  |  |  | - (e) if the person is a broker, $1,000: |  |  |
-|  |  |  |  |  |  | - (f) if the person is an authorised financial adviser, $400 |  |  |
-| 7 |  | Registered FSPs that are not included in any of classes 2 to 6 |  | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act |  | Registrar of Financial Service Providers |  | $350 |
-|  |  |  |  |  |  |  |  |  |
-| 8 |  | Listed issuers (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013 |  | Being issued with an annual invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) |  | FMA |  | $2,000 |
-|  |  |  |  |  |  |  |  |  |
-| 9 |  | Persons that lodge a product disclosure statement (PDS) under section 48 of the Financial Markets Conduct Act 2013 |  | Lodging a PDS |  | Registrar of Financial Service Providers |  | \$2,000 (except for a PDS for a managed fund (as defined in regulation 5(1) of the Financial Markets Conduct Regulations 2014))<br>\$425 (per fund (as defined in regulation 5(1) of the Financial Markets Conduct Regulations 2014) covered by the PDS, in the case of a managed fund) |
-|  | Specified persons that deliver a prospectus, or on whose behalf a prospectus is delivered, to the Registrar of Financial Service Providers for registration under section 42 of the Securities Act 1978 |  | Delivering the prospectus |  | Registrar of Financial Service Providers |  | $2,000 |  |
-|  |  |  |  |  |  |  |  |  |
-| 10 |  | Licensed market operators (other than those licensed under section 317 of the Financial Markets Conduct Act 2013) |  | Giving a report on compliance to the FMA under section 337 of the Financial Markets Conduct Act 2013 |  | FMA |  | $20,000 |
-|  |  |  |  |  |  |  |  |  |
-| 11 |  | *\[Revoked\]* |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |
-| 12 |  | Accredited bodies (as defined in [section 6(1)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011) |  | Making an annual confirmation under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011 |  | Registrar of Companies |  | $2,000 for each specified licence (as defined in [regulation 3](#DLM4491307)) |
-|  |  |  |  |  |  |  |  |  |
-| 13 |  | Overseas auditors holding a specified licence (as defined in [regulation 3](#DLM4491307)) |  | Being issued with an annual invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) |  | FMA |  | $2,000 |
-|  |  |  |  |  |  |  |  |  |
-| 14 |  | Persons that make an application for registration or incorporation under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) |  | Making the application |  | The person to whom the application is made |  | $10 |
-|  |  |  |  |  |  |  |  |  |
-| 15 |  | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) |  | Making the annual return |  | The person to whom the annual return is made |  | $10 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item relating to class 2: amended, on 1 May 2015, by [regulation 16](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288761) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 2: amended, on 1 December 2014, by [regulation 12(1)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 4: amended, on 1 December 2014, by [regulation 12(2)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 5: amended, on 1 December 2014, by [regulation 12(3)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 6: amended, on 1 December 2014, by [regulation 12(4)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 6: amended, on 1 December 2014, by [regulation 12(5)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 6: amended, on 1 December 2014, by [regulation 12(6)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 6: amended, on 1 December 2014, by [regulation 12(7)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 6: amended, on 1 December 2014, by [regulation 12(8)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 6: amended, on 1 December 2014, by [regulation 12(9)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 8: amended, on 1 December 2014, by [regulation 12(10)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 9: replaced, on 1 December 2014, by [regulation 12(11)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 10: replaced, on 1 December 2014, by [regulation 12(11)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
-- Schedule 2 item relating to class 11: revoked, on 1 December 2014, by [regulation 12(12)](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288753) of the Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014 (LI 2014/334).
+- Schedule 2: replaced, on 1 July 2017, by [regulation 6](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298068) of the Financial Markets Authority (Levies) Amendment Regulations 2017 (LI 2017/143).
 
 </details>
+
+| **Column 1**<br>**Class** | **Column 2**<br>**Description** | **Column 3**<br>**Leviable event** | **Column 4**<br>**Collector** | **Column 5**<br>**Amount of levy** |
+| --- | --- | --- | --- | --- |
+| 1 | Persons that, on or after 1 August 2012, apply under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the FSP Act to be a registered FSP | Making the application | Registrar of Financial Service Providers | $529 |
+| 2 | Registered FSPs that are registered banks or licensed NBDTs | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's total assets—<br>- (a) exceed $50 billion, $615,250; or<br>- (b) exceed $10 billion but do not exceed $50 billion, $149,500; or<br>- (c) exceed $2 billion but do not exceed $10 billion, $43,700; or<br>- (d) exceed $1 billion but do not exceed $2 billion, $25,300; or<br>- (e) exceed $500 million but do not exceed $1 billion, $12,075; or<br>- (f) exceed $40 million but do not exceed $500 million, $8,855; or<br>- (g) do not exceed $40 million, $2,760 |
+| 3 | Registered FSPs that are licensed insurers (as defined in the [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's annual gross premium revenue—<br>- (a) exceeds $500 million, $172,500; or<br>- (b) exceeds $100 million but does not exceed $500 million, $43,700; or<br>- (c) exceeds $50 million but does not exceed $100 million, $27,600; or<br>- (d) exceeds $10 million but does not exceed $50 million, $12,650; or<br>- (e) does not exceed $10 million, $2,530 |
+| 4 | Registered FSPs that are supervisors licensed under the FMS Act in respect of the supervision of debt securities and managed investment products in registered schemes (but *see* [regulation 9](#DLM4491357)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's total supervised interests—<br>- (a) exceed $5 billion, $158,700; or<br>- (b) exceed $1 billion but do not exceed $5 billion, $87,400; or<br>- (c) exceed $100 million but do not exceed $1 billion, $29,900; or<br>- (d) do not exceed $100 million, $7,360 |
+| 5 | Registered FSPs that are managers (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) (but *see* [regulation 9](#DLM4491357)) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the person's total managed assets—<br>- (a) exceed $10 billion, $437,000; or<br>- (b) exceed $5 billion but do not exceed $10 billion, $310,500; or<br>- (c) exceed $2 billion but do not exceed $5 billion, $138,000; or<br>- (d) exceed $1 billion but do not exceed $2 billion, $92,000; or<br>- (e) exceed $500 million but do not exceed $1 billion, $51,750; or<br>- (f) exceed $100 million but do not exceed $500 million, $28,750; or<br>- (g) exceed $20 million but do not exceed $100 million, $7,360; or<br>- (h) exceed $1 but do not exceed $20 million, $1,610 |
+| 6 | Registered FSPs that are—<br>- (a) persons (other than natural persons) who undertook trading activities on licensed markets in the year ending on the date of the leviable event; or<br>- (b) contributory mortgage brokers (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978); or<br>- (c) persons registered for the financial service described in [section 5(1)(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act (other than persons included in class 6A, 6B, 6C, or 6D); or<br>- (d) persons licensed to provide the licensed market service of acting as a derivatives issuer (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); or<br>- (e) authorised financial advisers (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | One of the following amounts (being whichever applicable amount is the greatest):<br>- (a) if the person is authorised to undertake trading activities on licensed markets, $5,175:<br>- (b) if the person is a contributory mortgage broker, $2,070:<br>- (c) if the person is registered for the financial service described in [section 5(1)(k)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the FSP Act, $6,095:<br>- (d) if the person is licensed to provide the licensed market service of acting as a derivatives issuer, $11,040:<br>- (e) if the person is an authorised financial adviser, $379.50 |
+| 6A | Registered FSPs that are DIMS retail providers | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | If the provider’s funds under management—<br>- (a) exceed $2 billion, $41,400; or<br>- (b) exceed $500 million but do not exceed $2 billion, $16,100; or<br>- (c) exceed $100 million but do not exceed $500 million, $5,520; or<br>- (d) exceed $50 million but do not exceed $100 million, $2,760; or<br>- (e) do not exceed $50 million, $1,092 |
+| 6B | Registered FSPs that are brokers (as defined in [section 77A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) other than persons included in class 6(a) or 6C | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | $2,070 |
+| 6C | Registered FSPs that are custodians (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) and persons providing custodial services (as defined in [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | $7,245 |
+| 6D | Registered FSPs that provide a crowd funding service or a peer-to-peer lending service (as those services are defined in [regulation 185(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293529) of the Financial Markets Conduct Regulations 2014) | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | $2,990 |
+| 7 | Registered FSPs that are not included in any of classes 2 to 6D | Supplying an annual confirmation to the Registrar of Financial Service Providers under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the FSP Act | Registrar of Financial Service Providers | $529 |
+| 8 | Listed issuers (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) | Being issued with an annual invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) | FMA | $2,990 |
+| 9 | Persons that lodge a product disclosure statement (PDS) under [section 48](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) of the Financial Markets Conduct Act 2013 | Lodging a PDS | Registrar of Financial Service Providers | \$2,990 (except for a PDS for a managed fund)<br>\$609.50 (per fund (as defined in [regulation 5(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Financial Markets Conduct Regulations 2014) covered by the PDS, in the case of a managed fund) |
+| 10 | Licensed market operators (other than those licensed under [section 317](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091467) of the Financial Markets Conduct Act 2013) | Giving a report on compliance to the FMA under [section 337](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091492) of the Financial Markets Conduct Act 2013 | FMA | $33,350 |
+| 11 | FMC reporting entity (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) | Lodging of financial statements (or group financial statements) and auditor’s reports under [section 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) of the Financial Markets Conduct Act 2013 | Registrar of Financial Service Providers | $55.20 |
+| 12 | Accredited bodies (as defined in [section 6(1)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011) | Making an annual confirmation under [section 43](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3231478) of the Auditor Regulation Act 2011 | Registrar of Companies | $2,990 for each specified licence (as defined in [regulation 3](#DLM4491307)) |
+| 13 | Overseas auditors holding a specified licence (as defined in [regulation 3](#DLM4491307)) | Being issued with an annual invoice by or on behalf of the FMA in accordance with [regulation 13](#DLM4491362) | FMA | $2,990 |
+| 14 | Persons that make an application for registration or incorporation under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the application | The person to whom the application is made | $10.35 |
+| 15 | Persons that are registered or incorporated, and required to make an annual return, under—<br>- (a) the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767); or<br>- (b) the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569); or<br>- (c) the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); or<br>- (d) the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100) | Making the annual return | The person to whom the annual return is made | $10.35 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -525,6 +537,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Authority (Levies) Amendment Regulations 2017](../2017/143-financial-markets-authority-levies-amendment-regulations-2017.md#DLM7298074) (LI 2017/143)
 
 [Financial Markets Authority (Levies) Amendment Regulations (No 2) 2014](../2014/334-financial-markets-authority-levies-amendment-regulations-no-2-2014.md#DLM6288700) (LI 2014/334)
 
