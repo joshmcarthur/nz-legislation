@@ -9,9 +9,9 @@ assent: "1968-12-17"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2016
+**Version as at:** 1 July 2017
 
 **Assent:** 18 December 1968
 
@@ -241,9 +241,9 @@ Every person commits an offence who does any act as a member of any local author
 - (g) the Council of the Victoria University of Wellington:
 - (gg) *\[Repealed\]*
 - (h) the Council of Lincoln University:
-- (i) any Fire Board:
-- (j) any Fire Committee:
-- (k) any Fire Brigade Committee—
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
+- (k) *\[Repealed\]*
 
 shall be entitled to take part in the discussion before that body, or any committee thereof, of any matter that directly or indirectly affects his salary or allowances, but shall not be entitled to vote thereon.
 
@@ -272,9 +272,9 @@ shall be entitled to take part in the discussion before that body, or any commit
 - Section 6(4): amended, on 1 July 2001, by [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 - Section 6(6)(gg): repealed (without coming into force), on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 6(6)(h): amended, on 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
-- Section 6(6)(i): added, on 26 October 1971, by section 6 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
-- Section 6(6)(j): added, on 26 October 1971, by section 6 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
-- Section 6(6)(k): added, on 26 October 1971, by section 6 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 6(6)(i): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 6(6)(j): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 6(6)(k): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -857,6 +857,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99): [section 35](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675708)
 
