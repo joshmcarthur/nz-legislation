@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 24 August 2004
 
@@ -92,7 +92,7 @@ This Act has the following purposes:
 
 - (a) the Minister; and
 - (b) the chief executive; and
-- (c) a territorial authority or regional authority (but only to the extent that the territorial authority or regional authority is performing functions or duties, or exercising powers, in relation to the grant of waivers or modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) and the adoption and review of policy on dangerous, earthquake-prone, and insanitary buildings or, as the case may be, dangerous dams).
+- (c) a territorial authority or regional authority (but only to the extent that the territorial authority or regional authority is performing functions or duties, or exercising powers, under [subpart 6A](#DLM7333519) of Part 2 (which relates to earthquake-prone buildings) or in relation to the grant of waivers or modifications of the building code or the adoption and review of policy on dangerous and insanitary buildings or dangerous dams).
 
 (2) In achieving the purpose of this Act, a person to whom this section applies must take into account the following principles that are relevant to the performance of functions or duties imposed, or the exercise of powers conferred, on that person by this Act:
 
@@ -131,6 +131,7 @@ This Act has the following purposes:
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1)(c): amended, on 1 July 2017, by [section 4](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717705) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 4(2)(k): amended, on 15 March 2008, by [section 5](../2008/4-building-amendment-act-2008.md#DLM1149748) of the Building Amendment Act 2008 (2008 No 4).
 - Section 4(2)(q): inserted, on 13 March 2012, by [section 5](../2012/23-building-amendment-act-2012.md#DLM3387718) of the Building Amendment Act 2012 (2012 No 23).
 
@@ -177,6 +178,26 @@ This Act has the following purposes:
 
 - Section 5(2)(b)(v): inserted, on 1 January 2017, by [section 4](../2016/71-building-pools-amendment-act-2016.md#DLM6581318) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 5(2)(c)(ii): amended, on 14 April 2005, by [section 16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+### Transitional, savings, and related provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 5](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717706) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7337117"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7340918) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 July 2017, by [section 5](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717706) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -305,6 +326,10 @@ In this Act, unless the context otherwise requires,—
 
 **determination** means a determination made by the chief executive under [subpart 1](#DLM307364) of Part 3
 
+**earthquake-prone building** has the meaning given in [section 133AB](#DLM7333573)
+
+**earthquake rating** has the meaning given in [section 133AC](#DLM7340921)
+
 **employee** includes,—
 
 - (a) in relation to a Crown organisation, the chief executive or principal officer (however described) of that organisation; and
@@ -316,6 +341,16 @@ In this Act, unless the context otherwise requires,—
 - (b) prescribed electrical work
 
 **energy work certificate** means a certificate of the kind referred to in [section 19(1)(e)](#DLM306341)
+
+**engineering assessment**, in relation to a building or a part of a building, means an engineering assessment of the building or part that complies with the requirements of the EPB methodology
+
+**EPB exemption notice** means an exemption notice issued under [section 133AN](#DLM7333548)
+
+**EPB methodology** means the methodology for identifying earthquake-prone buildings that is set by the chief executive under [section 133AV](#DLM7337100)
+
+**EPB notice** means an earthquake-prone building notice issued under [section 133AL](#DLM7333564)
+
+**EPB register** means the register of earthquake-prone buildings established and maintained under [section 273(1)(aab)](#DLM308255)
 
 **estimated value**, in relation to building work, means the estimated aggregate of the consideration, determined in accordance with [section 10](../1985/141-goods-and-services-tax-act-1985.md#DLM82442) of the Goods and Services Tax Act 1985, of all goods and services to be supplied for the building work
 
@@ -336,7 +371,19 @@ In this Act, unless the context otherwise requires,—
 
 **gasfitting** has the meaning given to it by [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786) of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
+**heritage building** means a building that is included on—
+
+- (a) the New Zealand Heritage List/Rārangi Kōrero maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) of the Heritage New Zealand Pouhere Taonga Act 2014; or
+- (b) the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu list maintained under [section 81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014
+
+**heritage dam** means a dam that is included on—
+
+- (a) the New Zealand Heritage List/Rārangi Kōrero maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) of the Heritage New Zealand Pouhere Taonga Act 2014; or
+- (b) the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu list maintained under [section 81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **high potential impact dam** means a dam that has been classified under [section 134B](#DLM5769558) as having high potential impact
+
+**high seismic risk** has the meaning given in [section 133AD](#DLM7340926)
 
 **household unit**—
 
@@ -373,12 +420,16 @@ In this Act, unless the context otherwise requires,—
 
 **low potential impact dam** means a dam that has been classified under [section 134B](#DLM5769558) as having low potential impact
 
+**low seismic risk** has the meaning given in [section 133AD](#DLM7340926)
+
 **means of escape from fire**, in relation to a building that has a floor area,—
 
 - (a) means continuous unobstructed routes of travel from any part of the floor area of that building to a place of safety; and
 - (b) includes all active and passive protection features required to warn people of fire and to assist in protecting people from the effects of fire in the course of their escape from the fire
 
 **medium potential impact dam** means a dam that has been classified under [section 134B](#DLM5769558) as having medium potential impact
+
+**medium seismic risk** has the meaning given in [section 133AD](#DLM7340926)
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -467,6 +518,8 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed fee** includes a fee calculated in accordance with a rate or method prescribed for this purpose in regulations made under this Act
 
+**priority building** has the meaning given in [section 133AE](#DLM7340930)
+
 **product certification accreditation body** means the person referred to in [section 261(2)](#DLM308238)
 
 **property**—
@@ -516,6 +569,8 @@ In this Act, unless the context otherwise requires,—
 - (b) includes any plank, coupling, fastening, fitting, or device used in connection with the construction, erection, or use of scaffolding
 
 **scope of accreditation**, in relation to a building consent authority that is not a territorial authority, means the scope of technical competence for which the building consent authority is accredited by a building consent accreditation body in accordance with [section 252](#DLM308218)
+
+**seismic work**, in relation to a building or a part of a building that is subject to an EPB notice, means the building work required to ensure that the building or part is no longer earthquake prone
 
 **sitework** means work on a building site, including earthworks, preparatory to, or associated with, the construction, alteration, demolition, or removal of a building
 
@@ -581,17 +636,29 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **consideration**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **crest**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **dam** paragraph (a)(iii): repealed, on 15 March 2008, by [section 6(1)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **earthquake-prone building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **earthquake rating**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **employee** paragraph (a): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 7 **enforcement officer**: repealed, on 28 November 2013, by [section 4(3)(b)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **engineering assessment**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **EPB exemption notice**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **EPB methodology**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **EPB notice**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **EPB register**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **gasfitting**: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Section 7 **heritage building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 7 **heritage dam**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **high potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **high seismic risk**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **immediate pool area**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7 **independently qualified person**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **independently qualified pool inspector**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7 **large dam**: replaced, on 28 November 2013, by [section 4(7)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **low potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **low seismic risk**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **medium potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **medium seismic risk**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **minor customisation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **minor variation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **national multiple-use approval**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
@@ -607,10 +674,12 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **pool operator**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7 **prescribed**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **priority building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **referable dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **residential pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7 **residential property developer**: repealed, on 1 January 2015, by [section 4(4)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **restricted building work**: replaced, on 13 March 2012, by [section 6(5)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **seismic work**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7 **small heated pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7 **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
@@ -738,15 +807,17 @@ Under this Act, the chief executive—
 - (a) issues acceptable solutions or verification methods and reviews those documents; and
 - (b) warns against, or bans the use of, particular building methods or products; and
 - (ba) determines applications for national multiple-use approvals; and
-- (c) specifies the kinds of applications for a building consent that must be copied to the New Zealand Fire Service Commission under [section 46](#DLM306382); and
+- (c) specifies the kinds of applications for a building consent that must be copied to Fire and Emergency New Zealand under [section 46](#DLM306382); and
 - (ca) has the functions set out in [section 168A](#DLM4357170) in relation to the implementation, administration, and review of this Act; and
 - (d) monitors and reports annually to the Minister in accordance with [section 169](#DLM307366); and
+- (da) monitors, in accordance with [section 169A](#DLM7333532), the application and effectiveness of [subpart 6A](#DLM7333519) of Part 2 (which relates to earthquake-prone buildings); and
 - (e) publishes guidance information on the requirements of this Act and the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (f) registers building consent authorities that have been accredited to allow them to perform functions under [Parts 2](#DLM306332) and [3](#DLM307363); and
 - (fa) accepts (and withdraws acceptance of) independently qualified pool inspectors for the purpose of [section 162D](#DLM7084103); and
 - (g) makes determinations under [subpart 1](#DLM307364) of Part 3; and
 - (h) reviews the operation of territorial authorities, regional authorities, and building consent authorities in relation to their functions under this Act; and
 - (i) grants and revokes accreditation of building consent authorities or appoints a building consent accreditation body to do so; and
+- (ia) sets a methodology under [section 133AV](#DLM7337100) for identifying earthquake-prone buildings; and
 - (j) grants and revokes accreditation of dam owners or appoints a dam owner accreditation body to do so; and
 - (k) appoints a product certification accreditation body under [section 261](#DLM308238); and
 - (l) disseminates information and provides educational programmes on matters relating to building control; and
@@ -769,10 +840,13 @@ Under this Act, the chief executive—
 
 - Section 11(a): amended, on 28 November 2013, by [section 75(1)](../2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
 - Section 11(ba): inserted, on 1 February 2010, by [section 6](../2009/25-building-amendment-act-2009.md#DLM1524724) of the Building Amendment Act 2009 (2009 No 25).
+- Section 11(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 11(ca): inserted, on 13 March 2012, by [section 9](../2012/23-building-amendment-act-2012.md#DLM3387766) of the Building Amendment Act 2012 (2012 No 23).
+- Section 11(da): inserted, on 1 July 2017, by [section 7(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717729) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 11(f): amended, on 14 April 2005, by [section 16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 11(fa): inserted, on 1 January 2017, by [section 7(1)](../2016/71-building-pools-amendment-act-2016.md#DLM6817309) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 11(h): amended, on 14 April 2005, by [section 3(4)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 11(ia): inserted, on 1 July 2017, by [section 7(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717729) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 11(m)(ii): replaced, on 28 November 2013, by [section 5(1)](../2013/100-building-amendment-act-2013.md#DLM3957258) of the Building Amendment Act 2013 (2013 No 100).
 - Section 11(m)(iii): inserted, on 28 November 2013, by [section 5(1)](../2013/100-building-amendment-act-2013.md#DLM3957258) of the Building Amendment Act 2013 (2013 No 100).
 - Section 11(m)(iii): amended, on 1 January 2017, by [section 7(2)](../2016/71-building-pools-amendment-act-2016.md#DLM6817309) of the Building (Pools) Amendment Act 2016 (2016 No 71).
@@ -1660,7 +1734,7 @@ An owner may apply to a territorial authority for a project information memorand
 - (d) details of any authorisation in respect of the proposed building work that the territorial authority, on its own behalf and on behalf of any network utility operator (if the territorial authority is acting as agent for a network utility operator by prior agreement with the network utility operator), is authorised to refuse or require under any Act, except this Act, and, in respect of each authorisation,—
   - (i) a statement of the requirements to be met in order for the authorisation to be granted or imposed; and
   - (ii) the conditions to which an authorisation will be subject; and
-- (e) if the territorial authority considers that the owner of the building or proposed building to which the project information memorandum relates is likely to be required, under [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, to make provision for a scheme that provides for evacuation from the scene of a fire, a statement to that effect; and
+- (e) if the territorial authority considers that the owner of the building or proposed building to which the project information memorandum relates is likely to be required, under [section 76](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017, to make provision for a scheme that provides for evacuation from the scene of a fire, a statement to that effect; and
 - (f) if the territorial authority considers that notification to Heritage New Zealand Pouhere Taonga is likely to be required under [section 39](#DLM306374), a statement to that effect; and
 - (g) either—
   - (i) confirmation, subject to this Act, that building work may be carried out subject to the requirements of a building consent and subject also to all other necessary authorisations being obtained; or
@@ -1688,6 +1762,7 @@ An owner may apply to a territorial authority for a project information memorand
 <details><summary>Amendment history</summary>
 
 - Section 35(1AA): inserted, on 1 February 2010, by [section 11](../2009/25-building-amendment-act-2009.md#DLM1524738) of the Building Amendment Act 2009 (2009 No 25).
+- Section 35(1)(e): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 35(1)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 35(1)(h): amended, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
 - Section 35(1)(i): inserted, on 15 March 2008, by [section 10](../2008/4-building-amendment-act-2008.md#DLM1149769) of the Building Amendment Act 2008 (2008 No 4).
@@ -1908,7 +1983,7 @@ If a project information memorandum contains information previously supplied to 
   - (i) a copy of that national multiple-use approval; and
   - (ii) details of any proposed minor customisations; and
 - (c) contain or be accompanied by any other information that the building consent authority reasonably requires; and
-- (d) be accompanied by any fees and charges imposed by the building consent authority under [section 240](#DLM307894); and
+- (d) be accompanied by any fees and charges imposed by the building consent authority under [section 219](#DLM307862) or [240](#DLM307894) (as applicable); and
 - (e) in the case of an application for a building consent that relates to restricted building work, state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work that is the subject of the application; and
 - (f) if the owner applies for a project information memorandum for the building work under [section 32](#DLM306363) and the project information memorandum is then issued, be accompanied by—
   - (i) the project information memorandum; and
@@ -1952,6 +2027,7 @@ If a project information memorandum contains information previously supplied to 
 
 - Section 45(1)(ba): inserted, on 1 February 2010, by [section 15(1)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(1)(d): replaced, on 13 March 2012, by [section 18(2)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
+- Section 45(1)(d): amended, on 1 July 2017, by [section 8](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571925) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 45(2): replaced, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(2): amended, on 28 November 2013, by [section 19(1)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
 - Section 45(3): replaced, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
@@ -2003,26 +2079,42 @@ If a project information memorandum contains information previously supplied to 
 
 <a id="DLM306382"></a>
 
-#### 46 Copy of certain applications for building consent must be provided to New Zealand Fire Service Commission
+#### 46 Copy of certain applications for building consent must be provided to Fire and Emergency New Zealand
 
 (1) This section applies to an application for a building consent that is of a kind specified by the chief executive by notice published in the *Gazette*.
 
 (2) A copy of the notice must be given by the chief executive to every building consent authority as soon as practicable after it is so published.
 
-(3) A building consent authority must, on receipt of an application to which this section applies, provide a copy of the application to the New Zealand Fire Service Commission.
+(3) A building consent authority must, on receipt of an application to which this section applies, provide a copy of the application to Fire and Emergency New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 46 heading: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 46(3): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM306383"></a>
 
-#### 47 New Zealand Fire Service Commission may give advice on applications under section 46
+#### 47 Fire and Emergency New Zealand may give advice on applications under section 46
 
-(1) The New Zealand Fire Service Commission may, within 10 working days after receiving a copy of an application for a building consent under [section 46](#DLM306382), provide the building consent authority concerned with a memorandum that sets out advice on the following matters in respect of the building to which the application relates:
+(1) Fire and Emergency New Zealand may, within 10 working days after receiving a copy of an application for a building consent under [section 46](#DLM306382), provide the building consent authority concerned with a memorandum that sets out advice on the following matters in respect of the building to which the application relates:
 
 - (a) provisions for means of escape from fire:
 - (b) the needs of persons who are authorised by law to enter the building to undertake fire-fighting.
 
-(2) The New Zealand Fire Service Commission must not, in the memorandum referred to in subsection (1), set out advice that provides for the building to meet performance criteria that exceed the requirements of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
+(2) Fire and Emergency New Zealand must not, in the memorandum referred to in subsection (1), set out advice that provides for the building to meet performance criteria that exceed the requirements of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
-(3) If the New Zealand Fire Service Commission does not provide a memorandum within the period specified in subsection (1), the building consent authority may proceed to determine the application without the memorandum.
+(3) If Fire and Emergency New Zealand does not provide a memorandum within the period specified in subsection (1), the building consent authority may proceed to determine the application without the memorandum.
+
+<details><summary>Amendment history</summary>
+
+- Section 47 heading: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 47(1): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 47(2): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 47(3): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM306384"></a>
 
@@ -2042,7 +2134,7 @@ If a project information memorandum contains information previously supplied to 
 
 (3) In deciding whether to grant or refuse an application for a building consent, the building consent authority must have regard to—
 
-- (a) a memorandum provided by the New Zealand Fire Service Commission under [section 47](#DLM306383) (if any); and
+- (a) a memorandum provided by Fire and Emergency New Zealand under [section 47](#DLM306383) (if any); and
 - (b) whether a building method or product to which a current warning or ban under [section 26(2)](#DLM306354) relates will, or may, be used or applied in the building work to which the building consent relates.
 
 (4) Subsection (3) does not limit [section 49(1)](#DLM306385).
@@ -2054,6 +2146,7 @@ If a project information memorandum contains information previously supplied to 
 - Section 48(1): replaced, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
 - Section 48(1A): inserted, on 1 February 2010, by [section 17(1)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
 - Section 48(2): amended, on 1 February 2010, by [section 17(2)](../2009/25-building-amendment-act-2009.md#DLM1524748) of the Building Amendment Act 2009 (2009 No 25).
+- Section 48(3)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -2753,11 +2846,12 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (3) Subsection (1) and (2)(a) do not apply to a person to whom the owner-builder exemption applies in respect of the restricted building work in question.
 
-(4) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
+(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 85: replaced, on 13 March 2012, by [section 23](../2012/23-building-amendment-act-2012.md#DLM3387837) of the Building Amendment Act 2012 (2012 No 23).
+- Section 85(4): amended, on 1 July 2017, by [section 9](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5719550) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -3093,13 +3187,14 @@ A code compliance certificate must be issued—
 
 - (a) by a building consent authority; and
 - (b) in the prescribed form; and
-- (c) on payment of any fees and charges imposed by the building consent authority under [section 240](#DLM307894).
+- (c) on payment of any fees and charges imposed by the building consent authority under [section 219](#DLM307862) or [240](#DLM307894) (as applicable).
 
 1991 No 150 s 43(3)
 
 <details><summary>Amendment history</summary>
 
 - Section 95(c): replaced, on 13 March 2012, by [section 36(3)](../2012/23-building-amendment-act-2012.md#DLM3387867) of the Building Amendment Act 2012 (2012 No 23).
+- Section 95(c): amended, on 1 July 2017, by [section 10](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571926) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -3590,11 +3685,14 @@ An owner of a building for which a compliance schedule has been issued must—
   - (ii) access and facilities for persons with disabilities; and
 - (c) the improvements referred to in paragraph (b) outweigh any detriment that is likely to arise as a result of the building not complying with the relevant provisions of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
+(3) This section is subject to [section 133AT](#DLM7333567).
+
 1991 No 150 s 38
 
 <details><summary>Amendment history</summary>
 
 - Section 112(1): replaced, on 28 November 2013, by [section 23](../2013/100-building-amendment-act-2013.md#DLM4818924) of the Building Amendment Act 2013 (2013 No 100).
+- Section 112(3): inserted, on 1 July 2017, by [section 11](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717731) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -3809,13 +3907,19 @@ If any provision required by [section 118](#DLM306890) is made at a building in 
 
 <a id="DLM306894"></a>
 
-### Subpart 6 Special provisions for certain categories of buildings
-
-### Definitions of dangerous, affected, earthquake-prone, and insanitary buildings
+### Subpart 6 Special provisions for dangerous, affected, and insanitary buildings
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 28 November 2013, by [section 27](../2013/100-building-amendment-act-2013.md#DLM3957279) of the Building Amendment Act 2013 (2013 No 100).
+- Subpart 6 heading: amended, on 1 July 2017, by [section 12](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616115) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Interpretation and application
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2017, by [section 13](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616116) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -3832,7 +3936,7 @@ If any provision required by [section 118](#DLM306890) is made at a building in 
 
 (2) For the purpose of determining whether a building is dangerous in terms of subsection (1)(b), a territorial authority—
 
-- (a) may seek advice from members of the New Zealand Fire Service who have been notified to the territorial authority by the Fire Service National Commander as being competent to give advice; and
+- (a) may seek advice from employees, volunteers, and contractors of Fire and Emergency New Zealand who have been notified to the territorial authority by the board of Fire and Emergency New Zealand as being competent to give advice; and
 - (b) if the advice is sought, must have due regard to the advice.
 
 1991 No 150 s 64(1), (2), (3)
@@ -3840,6 +3944,7 @@ If any provision required by [section 118](#DLM306890) is made at a building in 
 <details><summary>Amendment history</summary>
 
 - Section 121(1)(b): amended, on 13 March 2012, by [section 51](../2012/23-building-amendment-act-2012.md#DLM3387881) of the Building Amendment Act 2012 (2012 No 23).
+- Section 121(2)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -3862,19 +3967,13 @@ A building is an affected building for the purposes of this Act if it is adjacen
 
 #### 122 Meaning of earthquake-prone building
 
-(1) A building is **earthquake prone** for the purposes of this Act if, having regard to its condition and to the ground on which it is built, and because of its construction, the building—
+<details><summary>Amendment history</summary>
 
-- (a) will have its ultimate capacity exceeded in a moderate earthquake (as defined in the regulations); and
-- (b) would be likely to collapse causing—
-  - (i) injury or death to persons in the building or to persons on any other property; or
-  - (ii) damage to any other property.
+- Section 122: repealed, on 1 July 2017, by [section 14](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616117) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
-(2) Subsection (1) does not apply to a building that is used wholly or mainly for residential purposes unless the building—
+</details>
 
-- (a) comprises 2 or more storeys; and
-- (b) contains 3 or more household units.
-
-1991 No 150 s 66
+*\[Repealed\]*
 
 <a id="DLM306898"></a>
 
@@ -3891,19 +3990,40 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 1991 No 150 s 64(4)
 
-### Powers of territorial authorities in respect of dangerous, affected, earthquake-prone, or insanitary buildings
+<a id="DLM7341562"></a>
+
+#### 123A Application of this subpart to parts of buildings
+
+(1) If a territorial authority is satisfied that only part of a building is dangerous (within the meaning of [section 121](#DLM306896)) or insanitary (within the meaning of [section 123](#DLM306898)),—
+
+- (a) the territorial authority may exercise any of its powers or perform any of its functions under this subpart in respect of that part of the building rather than the whole building; and
+- (b) for the purpose of paragraph (a), this subpart applies with any necessary modifications.
+
+(2) To the extent that a power or function of a territorial authority under this subpart relates to affected buildings,—
+
+- (a) the territorial authority may exercise the power or perform the function in respect of all or part of an affected building; and
+- (b) for the purpose of paragraph (a), this subpart applies with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
+- Section 123A: inserted, on 1 July 2017, by [section 15](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717733) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Powers of territorial authorities in respect of dangerous, affected, or insanitary buildings
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2017, by [section 16](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616118) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Heading: amended, on 28 November 2013, by [section 29](../2013/100-building-amendment-act-2013.md#DLM3957282) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
 <a id="DLM307300"></a>
 
-#### 124 Dangerous, affected, earthquake-prone, or insanitary buildings: powers of territorial authority
+#### 124 Dangerous, affected, or insanitary buildings: powers of territorial authority
 
-(1) This section applies if a territorial authority is satisfied that a building in its district is a dangerous, affected, earthquake-prone, or insanitary building.
+(1) This section applies if a territorial authority is satisfied that a building in its district is a dangerous, affected, or insanitary building.
 
 (2) In a case to which this section applies, the territorial authority may do any or all of the following:
 
@@ -3914,11 +4034,14 @@ A building is **insanitary** for the purposes of this Act if the building—
   - (ii) prevent the building from remaining insanitary:
 - (d) issue a notice that complies with [section 125(1A)](#DLM307301) restricting entry to the building for particular purposes or restricting entry to particular persons or groups of persons.
 
-(3) This section does not limit the powers of a territorial authority.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 124: replaced, on 28 November 2013, by [section 30](../2013/100-building-amendment-act-2013.md#DLM3957283) of the Building Amendment Act 2013 (2013 No 100).
+- Section 124 heading: amended, on 1 July 2017, by [section 17(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616119) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 124(1): amended, on 1 July 2017, by [section 17(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616119) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 124(3): repealed, on 1 July 2017, by [section 17(3)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616119) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -3948,7 +4071,7 @@ A building is **insanitary** for the purposes of this Act if the building—
 - (b) an occupier of the building; and
 - (c) every person who has an interest in the land on which the building is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
-- (e) any statutory authority, if the land or building has been classified; and
+- (e) every statutory authority that has exercised a statutory power to classify or register, for any purpose, the building or the land on which the building is situated; and
 - (f) Heritage New Zealand Pouhere Taonga, if the building is a heritage building.
 
 (3) However, the notice, if fixed on the building, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection (2).
@@ -3960,6 +4083,7 @@ A building is **insanitary** for the purposes of this Act if the building—
 - Section 125 heading: replaced, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
 - Section 125(1): replaced, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
 - Section 125(1A): inserted, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
+- Section 125(2)(e): replaced, on 1 July 2017, by [section 18](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717735) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 125(2)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
@@ -4007,7 +4131,7 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 
 <a id="DLM307304"></a>
 
-#### 128 Prohibition on using dangerous, affected, earthquake-prone, or insanitary building
+#### 128 Prohibition on using dangerous, affected, or insanitary building
 
 (1) This section applies if a territorial authority has done any of the following:
 
@@ -4023,12 +4147,13 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 <details><summary>Amendment history</summary>
 
 - Section 128: replaced, on 28 November 2013, by [section 34](../2013/100-building-amendment-act-2013.md#DLM3957289) of the Building Amendment Act 2013 (2013 No 100).
+- Section 128 heading: amended, on 1 July 2017, by [section 19](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616120) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
 <a id="DLM5769524"></a>
 
-#### 128A Offences in relation to dangerous, affected, earthquake-prone, or insanitary buildings
+#### 128A Offences in relation to dangerous, affected, or insanitary buildings
 
 (1) A person who fails to comply with a notice issued under [section 124(2)(c)](#DLM307300) that is given to that person under [section 125(2)](#DLM307301)—
 
@@ -4043,6 +4168,7 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 <details><summary>Amendment history</summary>
 
 - Section 128A: inserted, on 28 November 2013, by [section 35](../2013/100-building-amendment-act-2013.md#DLM3957291) of the Building Amendment Act 2013 (2013 No 100).
+- Section 128A heading: amended, on 1 July 2017, by [section 20](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616121) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -4052,7 +4178,7 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 
 (1) This section applies if, because of the state of a building,—
 
-- (a) immediate danger to the safety of people is likely in terms of [section 121](#DLM306896) or [section 122](#DLM306897) or [section 123](#DLM306898); or
+- (a) immediate danger to the safety of people is likely in terms of [section 121](#DLM306896) or [123](#DLM306898); or
 - (b) immediate action is necessary to fix insanitary conditions.
 
 (2) The chief executive of a territorial authority may, by warrant issued under his or her signature, cause any action to be taken that is necessary in his or her judgment to—
@@ -4069,6 +4195,12 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 (4) The chief executive of the territorial authority and the territorial authority are not under any liability arising from the issue, in good faith, of a warrant under subsection (2).
 
 1991 No 150 s 70(1), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 129(1)(a): amended, on 1 July 2017, by [section 21](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616122) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 <a id="DLM307306"></a>
 
@@ -4098,19 +4230,32 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 
 </details>
 
-### Policy on dangerous, earthquake-prone, and insanitary buildings
+### Policy on dangerous and insanitary buildings
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 July 2017, by [section 22](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616123) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 <a id="DLM307308"></a>
 
-#### 131 Territorial authority must adopt policy on dangerous, earthquake-prone, and insanitary buildings
+#### 131 Territorial authority must adopt policy on dangerous and insanitary buildings
 
-(1) A territorial authority must, within 18 months after the commencement of this section, adopt a policy on dangerous, earthquake-prone, and insanitary buildings within its district.
+(1) A territorial authority must, within 18 months after the commencement of this section, adopt a policy on dangerous and insanitary buildings within its district.
 
 (2) The policy must state—
 
 - (a) the approach that the territorial authority will take in performing its functions under this Part; and
 - (b) the territorial authority's priorities in performing those functions; and
 - (c) how the policy will apply to heritage buildings.
+
+<details><summary>Amendment history</summary>
+
+- Section 131 heading: amended, on 1 July 2017, by [section 23(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616124) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 131(1): amended, on 1 July 2017, by [section 23(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616124) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 <a id="DLM307309"></a>
 
@@ -4152,6 +4297,806 @@ This subpart does not apply to—
 
 - (a) a building that is a dam; or
 - (b) a part of a building that is a dam.
+
+<a id="DLM7333519"></a>
+
+### Subpart 6A Special provisions for earthquake-prone buildings
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6A: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Application and interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340903"></a>
+
+#### 133AA Buildings to which this subpart applies
+
+(1) This subpart applies to all buildings except the following:
+
+- (a) a building that is used wholly or mainly for residential purposes (but *see* subsection (2)):
+- (b) a farm building (being a shed or other building that is located on a farm and used primarily for farming activities or an ancillary purpose):
+- (c) a stand-alone retaining wall (being a retaining wall that is not integral to the structure of a building):
+- (d) a fence:
+- (e) a monument (including a statue), unless the monument is capable of being entered by a person:
+- (f) a wharf:
+- (g) a bridge:
+- (h) a tunnel:
+- (i) a storage tank:
+- (j) a building that is a dam:
+- (k) a part of a building that is a dam.
+
+(2) Despite subsection (1)(a), this subpart applies to a building described in that subsection if the building—
+
+- (a) comprises 2 or more storeys; and
+- (b) either—
+  - (i) is a hostel, boardinghouse, or other specialised accommodation; or
+  - (ii) contains 3 or more household units.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AA: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333573"></a>
+
+#### 133AB Meaning of earthquake-prone building
+
+(1) A building or a part of a building is **earthquake prone** if, having regard to the condition of the building or part and to the ground on which the building is built, and because of the construction of the building or part,—
+
+- (a) the building or part will have its ultimate capacity exceeded in a moderate earthquake; and
+- (b) if the building or part were to collapse, the collapse would be likely to cause—
+  - (i) injury or death to persons in or near the building or on any other property; or
+  - (ii) damage to any other property.
+
+(2) Whether a building or a part of a building is earthquake prone is determined by the territorial authority in whose district the building is situated: *see* [section 133AK](#DLM7333554).
+
+(3) For the purpose of subsection (1)(a), **ultimate capacity** and **moderate earthquake** have the meanings given to them by regulations.
+
+1991 No 150 s 66
+
+<details><summary>Amendment history</summary>
+
+- Section 133AB: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340921"></a>
+
+#### 133AC Meaning of earthquake rating
+
+(1) In this Act, **earthquake rating**, in relation to a building or a part of a building that a territorial authority has determined is earthquake prone, means the degree to which the building or part meets the requirements of the building code—
+
+- (a) that relate to how a building is likely to perform in an earthquake; and
+- (b) that would be used to design a new building on the same site; and
+- (c) as they apply on the day on which this section comes into force.
+
+(2) The earthquake rating of a building or a part of a building—
+
+- (a) is determined by a territorial authority in accordance with the EPB methodology (*see* [section 133AK](#DLM7333554)); and
+- (b) is specified on the EPB notice issued for the building or part and recorded in the EPB register; and
+- (c) determines the form of the EPB notice issued for the building or part (*see* [section 401C(a)](#DLM7337121)).
+
+(3) An earthquake rating may be expressed as a percentage or a percentage range.
+
+**Example**
+
+**Examples**
+
+If a territorial authority determines that a building meets 25% of the requirements of the building code referred to in subsection (1), the earthquake rating of the building is 25%.
+
+If a territorial authority determines that a building meets between 0% and 10% of the requirements of the building code referred to in subsection (1), the earthquake rating of the building is the range of 0% to 10%.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AC: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340926"></a>
+
+#### 133AD Meaning of low, medium, and high seismic risk
+
+(1) For the purposes of this Act, the area in which a building is located has—
+
+- (a) a **low seismic risk** if the area has a Z factor that is less than 0.15; and
+- (b) a **medium seismic risk** if the area has a Z factor that is greater than or equal to 0.15 and less than 0.3; and
+- (c) a **high seismic risk** if the area has a Z factor that is greater than or equal to 0.3.
+
+(2) For the purpose of subsection (1), the **Z factor** of an area is the seismic hazard factor that would be used to design a new building on a site in that area in accordance with the following, as they relate to calculating Z factors and as they apply on the day on which this section comes into force:
+
+- (a) the building code; and
+- (b) verification methods; and
+- (c) standards incorporated by reference into the building code or a verification method.
+
+(3) The seismic risk of an area affects—
+
+- (a) the time frame within which a territorial authority must—
+  - (i) apply the EPB methodology to identify buildings or parts of buildings in the area that are potentially earthquake prone (*see* [section 133AG](#DLM7340939)); and
+  - (ii) report to the chief executive on its progress towards that objective; and
+- (b) the deadline for completing seismic work on a building or a part of a building in the area, if it is subject to an EPB notice (*see* [section 133AM](#DLM7333546)).
+
+<details><summary>Amendment history</summary>
+
+- Section 133AD: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340930"></a>
+
+#### 133AE Meaning of priority building
+
+(1) In this subpart, **priority building** means any of the following that are located in an area of medium or high seismic risk:
+
+- (a) a hospital building that is likely to be needed in an emergency (within the meaning of the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)) to provide—
+  - (i) emergency medical services; or
+  - (ii) ancillary services that are essential for the provision of emergency medical services:
+- (b) a building that is likely to be needed in an emergency for use as an emergency shelter or emergency centre:
+- (c) a building that is used to provide emergency response services (for example, policing, fire, ambulance, or rescue services):
+- (d) a building that is regularly occupied by at least 20 people and that is used as any of the following:
+  - (i) an early childhood education and care centre licensed under [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+  - (ii) a registered school or an integrated school (within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)):
+  - (iii) a private training establishment registered under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+  - (iv) a tertiary institution established under [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (e) any part of an unreinforced masonry building that could—
+  - (i) fall from the building in an earthquake (for example, a parapet, an external wall, or a veranda); and
+  - (ii) fall onto any part of a public road, footpath, or other thoroughfare that a territorial authority has identified under [section 133AF(2)(a)](#DLM7340942):
+- (f) a building that a territorial authority has identified under [section 133AF(2)(b)](#DLM7340942) as having the potential to impede a transport route of strategic importance (in terms of an emergency response) if the building were to collapse in an earthquake.
+
+(2) For the purposes of subsection (1)(a) and (b), the likelihood of a building being needed in an emergency for a particular purpose must be assessed having regard to—
+
+- (a) any national civil defence emergency management plan made under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
+- (b) the civil defence emergency management group plan approved under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 that covers the district in which the building is situated.
+
+(3) If only part of a building meets the criteria set out in subsection (1), only that part of the building is a priority building.
+
+(4) Whether a building is a priority building affects—
+
+- (a) the deadline by which a territorial authority must identify whether the building or a part of the building is potentially earthquake prone (*see* [section 133AG](#DLM7340939)); and
+- (b) the deadline for completing seismic work on the building or a part of the building, if it is subject to an EPB notice (*see* [section 133AM](#DLM7333546)).
+
+<details><summary>Amendment history</summary>
+
+- Section 133AE: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340942"></a>
+
+#### 133AF Role of territorial authority in identifying certain priority buildings
+
+(1) This section applies to a territorial authority whose district includes any area of medium or high seismic risk.
+
+(2) The territorial authority,—
+
+- (a) for the purpose of [section 133AE(1)(e)](#DLM7340930) (prioritising parts of unreinforced masonry buildings), must use the special consultative procedure in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 to identify any part of a public road, footpath, or other thoroughfare in an area of medium or high seismic risk—
+  - (i) onto which parts of an unreinforced masonry building could fall in an earthquake; and
+  - (ii) that has sufficient vehicle or pedestrian traffic to warrant prioritising the identification and remediation of those parts of unreinforced masonry buildings; and
+- (b) for the purpose of [section 133AE(1)(f)](#DLM7340930) (prioritising buildings that could impede a strategic transport route),—
+  - (i) may, in its discretion, initiate the special consultative procedure in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 to identify buildings for that purpose; but
+  - (ii) must not identify buildings for that purpose other than in accordance with the special consultative procedure.
+
+(3) However, a territorial authority is not required to act under subsection (2)(a) if there is no reasonable prospect of any thoroughfare in its district satisfying the criteria set out in subsection (2)(a)(i) and (ii).
+
+(4) If a territorial authority is required by subsection (2)(a) or decides under subsection (2)(b) to use the special consultative procedure in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002, it must use the procedure within a time frame that enables the territorial authority to meet the applicable time frame under [section 133AG(4)](#DLM7340939) for identifying potentially earthquake-prone priority buildings in its district.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AF: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Identifying earthquake-prone buildings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340939"></a>
+
+#### 133AG Territorial authority must identify potentially earthquake-prone buildings
+
+(1) Within the applicable time frame under subsection (4), a territorial authority—
+
+- (a) must apply the EPB methodology to buildings in its district to identify buildings or parts of buildings that are potentially earthquake prone; and
+- (b) may, if it has reason to suspect that a building or a part of a building in its district may be earthquake prone, identify the building or part as potentially earthquake prone, whether or not by reference to any aspect of the EPB methodology.
+
+(2) Until the end of the applicable time frame, a territorial authority must report to the chief executive on its progress towards identifying buildings or parts of buildings within its district that are potentially earthquake prone as follows:
+
+- (a) if the whole district is of low seismic risk, every 3 years; or
+- (b) if the district includes an area of medium seismic risk, but no areas of high seismic risk, every 2 years; or
+- (c) if the district includes an area of high seismic risk, every year.
+
+(3) After the end of the applicable time frame, a territorial authority may, if it has reason to suspect that a building or a part of a building in its district may be earthquake prone, identify the building or part as potentially earthquake prone, whether or not by reference to the EPB methodology.
+
+(4) The **applicable time frame** is the period commencing on the day on which this section comes into force (the **commencement date**) and ending on,—
+
+- (a) for each area of low seismic risk, the expiry of 15 years after the commencement date; and
+- (b) for each area of medium seismic risk, the expiry of the following period after the commencement date:
+  - (i) 5 years for priority buildings; and
+  - (ii) 10 years for other buildings; and
+- (c) for each area of high seismic risk, the expiry of the following period after the commencement date:
+  - (i) 2 years and 6 months for priority buildings; and
+  - (ii) 5 years for other buildings.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AG: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340955"></a>
+
+#### 133AH Territorial authority must request engineering assessment of potentially earthquake-prone buildings
+
+(1) If a territorial authority identifies a building or a part of a building as potentially earthquake prone, the territorial authority must ask the owner of the building or part to provide an engineering assessment of the building or part.
+
+(2) The request must—
+
+- (a) be in writing; and
+- (b) be dated; and
+- (c) identify the building or the part of a building that the territorial authority has identified as potentially earthquake prone; and
+- (d) explain the basis on which the territorial authority has identified the building or the part of the building as potentially earthquake prone; and
+- (e) explain the owner’s obligations under [section 133AI](#DLM7340950); and
+- (f) state whether the building is a priority building; and
+- (g) state the due date for the engineering assessment, which must be 12 months after the date of the request; and
+- (h) explain that if the owner is not reasonably able to provide an engineering assessment by the due date (for example, because of a shortage of people qualified to conduct engineering assessments), the owner may apply under [section 133AJ](#DLM7340953) for an extension of up to 12 months; and
+- (i) explain the consequences of the owner failing to provide the engineering assessment by the due date; and
+- (j) explain what will happen if the territorial authority determines that the building or the part of the building is earthquake prone.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AH: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340950"></a>
+
+#### 133AI Obligations of owners on receiving request for engineering assessment
+
+(1) If a territorial authority asks the owner of a building or a part of a building to provide an engineering assessment of the building or part under [section 133AH](#DLM7340955), the owner must, by the due date (which may be extended under [section 133AJ](#DLM7340953)),—
+
+- (a) provide to the territorial authority an engineering assessment of the building or part that complies with the requirements of the EPB methodology; or
+- (b) provide to the territorial authority evidence of a factual error in the basis on which the territorial authority has identified the building or part as potentially earthquake prone; or
+- (c) notify the territorial authority that the owner does not intend to provide an engineering assessment.
+
+(2) If a territorial authority is satisfied that it has incorrectly identified a building or a part of a building as potentially earthquake prone, the territorial authority must cancel the request for an engineering assessment and give the owner of the building or part written notice of that fact.
+
+(3) If an owner fails to comply with subsection (1), or notifies the territorial authority under subsection (1)(c) that the owner does not intend to provide an engineering assessment of a building or a part of a building,—
+
+- (a) the territorial authority must, under [section 133AK(4)](#DLM7333554), proceed as if it had determined the building or part to be earthquake prone; and
+- (b) the EPB notice issued for the building or part must, under [section 133AL(4)](#DLM7333564), be in the form that is prescribed for the category of earthquake ratings that includes the lowest earthquake ratings; and
+- (c) the territorial authority may obtain an engineering assessment of the building or part and recover, as a debt due from the owner of the building or part, the costs of doing so.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AI: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340953"></a>
+
+#### 133AJ Owners may apply for extension of time to provide engineering assessment
+
+(1) This section applies if—
+
+- (a) a territorial authority asks the owner of a building or a part of a building to provide an engineering assessment of the building or part under [section 133AH](#DLM7340955); and
+- (b) the owner is unable to provide an engineering assessment by the due date (for example, because of a shortage of people qualified to conduct engineering assessments).
+
+(2) The owner may, no later than 2 months before the due date, apply to the territorial authority for an extension of up to 12 months from the due date.
+
+(3) The territorial authority must deal with the application promptly, by—
+
+- (a) granting the extension and notifying the owner in writing of the revised due date for the engineering assessment; or
+- (b) notifying the owner in writing that the extension has not been granted.
+
+(4) A territorial authority must not extend the due date for an engineering assessment more than once.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AJ: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333554"></a>
+
+#### 133AK Territorial authority must determine whether building is earthquake prone
+
+(1) If a territorial authority receives an engineering assessment of a building or a part of a building in response to a request made under [section 133AH](#DLM7340955), the territorial authority must determine, in accordance with the EPB methodology,—
+
+- (a) whether the building or part is earthquake prone; and
+- (b) if the building or part is earthquake prone, its earthquake rating.
+
+(2) If the territorial authority determines that the building or part is not earthquake prone, the territorial authority must promptly notify the owner in writing of its decision.
+
+(3) If the territorial authority determines that the building or part is earthquake prone, the territorial authority must promptly—
+
+- (a) issue an EPB notice for the building or part under [section 133AL](#DLM7333564); and
+- (b) record the details of the decision in the EPB register and update other information in the EPB register as necessary.
+
+(4) If a territorial authority asks the owner of a building or a part of a building to provide an engineering assessment of the building or part under [section 133AH](#DLM7340955), and either does not receive it by the due date or is notified that the owner does not intend to provide it by the due date,—
+
+- (a) the territorial authority—
+  - (i) must proceed as if it had determined the building or part to be earthquake prone; and
+  - (ii) need not determine the earthquake rating of the building or part; and
+- (b) this Act applies as if the territorial authority had determined the building or part to be earthquake prone.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AK: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Remediation of earthquake-prone buildings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333564"></a>
+
+#### 133AL Territorial authority must issue EPB notice for earthquake-prone buildings
+
+(1) This section applies if a territorial authority makes any of the following decisions:
+
+- (a) determining under [section 133AK](#DLM7333554) or [133AY](#DLM7340965) or [clause 2](#DLM7337111) of Schedule 1AA that a building or a part of a building is earthquake prone; or
+- (b) revoking an exemption under [section 133AN](#DLM7333548); or
+- (c) revoking an extension under [section 133AO](#DLM7333551); or
+- (d) determining under [section 133AQ](#DLM7340970) or [133AY](#DLM7340965) that the earthquake rating of a building or a part of a building that is subject to an EPB notice is different from the earthquake rating (if any) of the building or part that is stated in the notice or the EPB register.
+
+(2) The territorial authority must promptly issue an EPB notice for the building or the part of the building, which must—
+
+- (a) be dated; and
+- (b) be in the prescribed form; and
+- (c) identify the building or the part of a building determined to be earthquake prone; and
+- (d) specify whether the building or part is a priority building; and
+- (e) specify the earthquake rating of the building or part (unless this has not been determined: *see* [section 133AK(4)](#DLM7333554) and [clause 2](#DLM7337111) of Schedule 1AA); and
+- (f) state that the owner of the building or part is required to carry out building work to ensure that the building or part is no longer earthquake prone (**seismic work**); and
+- (g) state the deadline for completing seismic work (*see* [section 133AM](#DLM7333546)); and
+- (h) state that the owner of the building or part may apply under [section 133AN](#DLM7333548) for an exemption from the requirement to carry out seismic work; and
+- (i) if the building is a heritage building to which [section 133AO](#DLM7333551) applies, state that the owner of the building or part may apply under that section for an extension of time to complete seismic work; and
+- (j) state that the owner is not required to complete seismic work if the territorial authority determines or is satisfied, in accordance with [section 133AQ](#DLM7340970), that the building or part is not earthquake prone.
+
+(3) If the earthquake rating of a building or a part of a building is a percentage range that spans more than 1 prescribed category of earthquake ratings, the notice issued for the building or part must be in the form prescribed for the category that includes the lowest point in the percentage range.
+
+(4) If the territorial authority is proceeding under [section 133AK(4)](#DLM7333554) as if it had determined a building or a part of a building to be earthquake prone (because the owner has not provided an engineering assessment),—
+
+- (a) the notice must be in the form prescribed for the category of earthquake ratings that includes the lowest earthquake ratings (*see* [section 401C(a)](#DLM7337121)); and
+- (b) the notice must state—
+  - (i) that the territorial authority has not determined whether the building or part is earthquake prone, but is proceeding as if it had; and
+  - (ii) that the earthquake rating of the building or part has not been determined.
+
+(5) The territorial authority must give a copy of the notice to—
+
+- (a) the owner of the building or the part of the building; and
+- (b) every person who has an interest in the land on which the building is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (c) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
+- (d) every statutory authority that has exercised a statutory power to classify or register, for any purpose, the building or the land on which the building is situated; and
+- (e) Heritage New Zealand Pouhere Taonga, if the building is a heritage building.
+
+(6) However, the notice is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 133AL: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333546"></a>
+
+#### 133AM Deadline for completing seismic work
+
+(1) The owner of a building or a part of a building that is subject to an EPB notice must complete seismic work on the building or part on or before the deadline specified in this section.
+
+(2) The deadline is the expiry of whichever of the following periods, as measured from the date of the first EPB notice issued for the building or the part of the building (rather than any replacement EPB notice), is applicable:
+
+- (a) in an area of low seismic risk, 35 years for any building; and
+- (b) in an area of medium seismic risk, 12 years and 6 months for a priority building and 25 years for any other building; and
+- (c) in an area of high seismic risk, 7 years and 6 months for a priority building and 15 years for any other building.
+
+(3) However,—
+
+- (a) if [clause 2](#DLM7337111) of Schedule 1AA applies to the building or the part of the building, the deadline is the deadline determined in accordance with that clause; and
+- (b) if the building or the part of the building is a heritage building for which an extension is granted under [section 133AO](#DLM7333551), the deadline is the expiry of the period of the extension, as measured from the deadline that would apply under paragraph (a) or subsection (2) if no extension were granted.
+
+(4) To avoid doubt, seismic work may include the demolition of a building or part of a building.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AM: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333548"></a>
+
+#### 133AN Owner may apply for exemption from requirement to carry out seismic work
+
+(1) The owner of a building or a part of a building that is subject to an EPB notice may apply to a territorial authority for an exemption from the requirement to carry out seismic work on the building or part.
+
+(2) An application must be in writing and must be accompanied by any fee imposed by the territorial authority under [section 219](#DLM307862).
+
+(3) The territorial authority must deal with the application promptly, by doing one of the following:
+
+- (a) if the territorial authority is satisfied that the building or the part of the building has the prescribed characteristics (*see* [section 401C(b)](#DLM7337121)),—
+  - (i) granting the exemption and issuing an EPB exemption notice; and
+  - (ii) recording the details of the exemption in the EPB register and updating other information in the EPB register as necessary; or
+- (b) notifying the owner in writing that the exemption has not been granted.
+
+(4) An EPB exemption notice must—
+
+- (a) identify the building or the part of the building that is subject to an EPB notice; and
+- (b) state that the owner of the building or the part of the building is exempt from the requirement to carry out seismic work on the building or part; and
+- (c) give the territorial authority's reasons for granting the exemption.
+
+(5) A territorial authority may review an exemption at any time, and may revoke it if satisfied that the building no longer has the prescribed characteristics.
+
+(6) An exemption stays in force until the territorial authority revokes it.
+
+(7) As soon as practicable after revoking an exemption, a territorial authority must—
+
+- (a) reissue an EPB notice under [section 133AL](#DLM7333564) for the building or the part of the building that is earthquake prone; and
+- (b) record the details of the revocation in the EPB register and update other information in the EPB register as necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AN: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333551"></a>
+
+#### 133AO Owners of certain heritage buildings may apply for extension of time to complete seismic work
+
+(1) This section applies to a building if—
+
+- (a) the building or a part of the building is subject to an EPB notice; and
+- (b) the building is—
+  - (i) included as a Category 1 historic place on the New Zealand Heritage List/Rārangi Kōrero maintained under [section 65](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034912) of the Heritage New Zealand Pouhere Taonga Act 2014; or
+  - (ii) included on the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu list maintained under [section 81](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5034940) of the Heritage New Zealand Pouhere Taonga Act 2014.
+
+(2) The owner of the building or the part of the building (the **owner**) may apply to the territorial authority for an extension of time to complete seismic work on the building or part.
+
+(3) An application must be in writing and must be accompanied by any fee imposed by the territorial authority under [section 219](#DLM307862).
+
+(4) The territorial authority may, by notice in writing to the owner, extend by up to 10 years the deadline for completing seismic work that applies under [section 133AM(2) or (3)(a)](#DLM7333546).
+
+(5) If the territorial authority grants an extension, the owner must—
+
+- (a) take all reasonably practicable steps to manage or reduce the risks associated with the building or the part of the building being earthquake prone; and
+- (b) comply with any conditions imposed by the territorial authority for the purpose of managing or reducing the risks referred to in paragraph (a).
+
+(6) If the owner fails to comply with subsection (5), the territorial authority may revoke the extension.
+
+(7) As soon as practicable after granting or revoking an extension, a territorial authority must—
+
+- (a) reissue an EPB notice under [section 133AL](#DLM7333564) for the building or the part of the building; and
+- (b) record the details of the extension or revocation in the EPB register and update other information in the EPB register as necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AO: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340996"></a>
+
+#### 133AP EPB notices and EPB exemption notices to be attached to earthquake-prone buildings
+
+(1) As soon as practicable after issuing an EPB notice or an EPB exemption notice for a building or a part of a building, the territorial authority must—
+
+- (a) attach, or require the owner of the building or part to attach, the notice in a prominent place on or adjacent to the building; and
+- (b) remove, or authorise the owner of the building or part to remove, any superseded EPB notice or EPB exemption notice that is attached on or adjacent to the building.
+
+(2) If an EPB notice or an EPB exemption notice ceases to be attached in a prominent place on or adjacent to a building, or becomes illegible,—
+
+- (a) the owner of the building or the part of the building to which the notice relates must notify the territorial authority of that fact; and
+- (b) the territorial authority must issue a replacement notice; and
+- (c) subsection (1) applies to the replacement notice.
+
+(3) Subsection (2) does not apply if the removal of the notice is authorised by or under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AP: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340970"></a>
+
+#### 133AQ Territorial authority may assess information relating to earthquake-prone building status at any time
+
+(1) This section applies if, at any time,—
+
+- (a) the owner of a building or a part of a building sends to the territorial authority an engineering assessment of the building or part (whether or not the building or part is already subject to an EPB notice); or
+- (b) a territorial authority is satisfied, on the basis of evidence other than an engineering assessment, that a building or a part of a building that is subject to an EPB notice is not earthquake prone.
+
+(2) As soon as practicable after receiving an engineering assessment under this section for a building or a part of a building, the territorial authority must determine, in accordance with the EPB methodology,—
+
+- (a) whether the building or part is earthquake prone; and
+- (b) if the building or part is earthquake prone, its earthquake rating.
+
+(3) If the territorial authority determines or is satisfied that the building or part is not earthquake prone, the territorial authority must promptly—
+
+- (a) notify the owner in writing of its decision; and
+- (b) if the building or part is already subject to an EPB notice,—
+  - (i) remove the building from the EPB register; and
+  - (ii) remove, or authorise the owner of the building or part to remove, any EPB notice or EPB exemption notice attached on or adjacent to the building.
+
+(4) If the territorial authority determines that the building or part is earthquake prone, the territorial authority must promptly—
+
+- (a) notify the owner in writing of its decision; and
+- (b) if the building or part is not already subject to an EPB notice, issue an EPB notice for the building or part under [section 133AL](#DLM7333564); and
+- (c) if the building or part is already subject to an EPB notice,—
+  - (i) if the earthquake rating has changed, reissue an EPB notice under [section 133AL](#DLM7333564) for the building or part; and
+  - (ii) if the earthquake rating has not changed, notify the owner in writing of that fact; and
+- (d) record the details of the decision in the EPB register and update other information in the EPB register as necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AQ: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Powers of territorial authorities in respect of earthquake-prone buildings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340999"></a>
+
+#### 133AR Territorial authority may impose safety requirements
+
+(1) If a territorial authority determines that a building or a part of a building in its district is earthquake prone, the territorial authority may do any or all of the following:
+
+- (a) put up a hoarding or fence to prevent people from approaching the building or part nearer than is safe:
+- (b) attach in a prominent place, on or adjacent to the building or part, a notice that warns people not to approach the building or part:
+- (c) issue a notice that complies with subsection (2) restricting entry to the building or part for particular purposes or restricting entry to particular persons or groups of persons.
+
+(2) A notice issued under subsection (1)(c)—
+
+- (a) must be in writing; and
+- (b) must be fixed to the building in question; and
+- (c) must be given in the form of a copy to the persons listed in [section 133AL(5)](#DLM7333564); and
+- (d) may be issued for a period of up to 30 days; and
+- (e) may be reissued, but not more than once, for a further period of up to 30 days.
+
+(3) However, a notice issued under subsection (1)(c), if fixed on the building, is not invalid because a copy of it has not been given to any or all of the persons listed in [section 133AL(5)](#DLM7333564).
+
+(4) If, in relation to a building or a part of a building, a territorial authority has put up a hoarding or fence or attached a notice under subsection (1)(b) or (c), no person may, other than in accordance with the terms of a notice issued under subsection (1)(c),—
+
+- (a) use or occupy the building or part; or
+- (b) permit another person to use or occupy the building or part.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AR: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333526"></a>
+
+#### 133AS Territorial authority may carry out seismic work
+
+(1) This section applies if seismic work on a building or a part of a building that is subject to an EPB notice is not completed by the deadline that applies under [section 133AM](#DLM7333546), or is not proceeding with reasonable speed in the light of that deadline.
+
+(2) The territorial authority may apply to the District Court for an order authorising the territorial authority to carry out seismic work on the building or the part of the building.
+
+(3) Before the territorial authority applies to the District Court under subsection (2), the territorial authority must give the owner of the building or the part of the building not less than 10 days' written notice of its intention to do so.
+
+(4) If a territorial authority carries out seismic work on a building or a part of a building under the authority of an order made under subsection (2),—
+
+- (a) the owner of the building or part is liable for the costs of the work; and
+- (b) the territorial authority may recover those costs from the owner; and
+- (c) the amount recoverable by the territorial authority becomes a charge on the land on which the work was carried out.
+
+(5) Seismic work authorised to be done under this section may include the demolition of a building or part of a building.
+
+1991 No 150 s 65(4), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 133AS: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333567"></a>
+
+#### 133AT Alterations to buildings subject to EPB notice
+
+(1) This section applies instead of [section 112](#DLM306875) in relation to an application for a building consent for the alteration of a building or a part of a building that is subject to an EPB notice.
+
+(2) A building consent authority must not grant a building consent for the alteration of the building or part unless the building consent authority is satisfied that,—
+
+- (a) after the alteration, the building will comply, as nearly as is reasonably practicable, with the provisions of the building code that relate to—
+  - (i) means of escape from fire; and
+  - (ii) access and facilities for persons with disabilities (if this is a requirement in terms of [section 118](#DLM306890)); and
+- (b) after the alteration, the building will,—
+  - (i) if it complied with the other provisions of the building code immediately before the building work began, continue to comply with those provisions; or
+  - (ii) if it did not comply with the other provisions of the building code immediately before the building work began, continue to comply at least to the same extent as it did then comply; and
+- (c) in the case of a substantial alteration, the alteration includes the necessary seismic work. An alteration of a building is a **substantial alteration** if the territorial authority is satisfied that the alteration meets criteria prescribed under [section 401C(c)](#DLM7337121).
+
+(3) Despite subsection (2)(a), a territorial authority may, by written notice to the owner of the building or part, specify 1 or more of the provisions of the building code referred to in subsection (2)(a) and allow the alteration of the building or part without the building complying with the specified provisions if the territorial authority is satisfied that—
+
+- (a) the alteration includes the necessary seismic work; and
+- (b) if the building were required to comply with the specified provisions, it would be unduly onerous for the owner in the circumstances; and
+- (c) the permitted non-compliance with the specified provisions is no more than is reasonably necessary in the light of the objective of ensuring that the building or part is no longer earthquake prone; and
+- (d) after the alteration, the building will continue to comply with the specified provisions, and other provisions of the building code, to at least the same extent as it complied with those provisions immediately before the building work began.
+
+(4) When making the assessments required by subsection (3)(b) and (c), the territorial authority must take into account the matters (if any) prescribed under [section 401C(d)](#DLM7337121).
+
+<details><summary>Amendment history</summary>
+
+- Section 133AT: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7342305"></a>
+
+#### 133AU Offences in relation to earthquake-prone buildings
+
+**Failure to complete seismic work**
+
+(1) The owner of a building or a part of a building that is subject to an EPB notice who fails to complete seismic work on the building or part by the deadline that applies under [section 133AM](#DLM7333546)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $200,000.
+
+**Failures relating to EPB notices and EPB exemption notices**
+
+(2) A person commits an offence if—
+
+- (a) a territorial authority requires the person to attach an EPB notice or an EPB exemption notice on or adjacent to a building under [section 133AP](#DLM7340996); and
+- (b) the person—
+  - (i) fails to attach the notice in accordance with that section; or
+  - (ii) attaches the notice otherwise than in accordance with that section.
+
+(3) A person commits an offence if—
+
+- (a) the person is required under [section 133AP(2)(a)](#DLM7340996) to notify the territorial authority when an EPB notice or an EPB exemption notice ceases to be attached on or adjacent to a building or becomes illegible; and
+- (b) the person fails to notify the territorial authority in accordance with that section.
+
+(4) A person who commits an offence under subsection (2) or (3) is liable on conviction to a fine not exceeding $20,000.
+
+**Failure to comply with safety requirements**
+
+(5) A person who fails to comply with [section 133AR(4)](#DLM7340999) commits an offence and is liable on conviction—
+
+- (a) to a fine not exceeding $200,000; and
+- (b) in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AU: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Methodology for identifying earthquake-prone buildings (EPB methodology)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7337100"></a>
+
+#### 133AV Chief executive must set methodology for identifying earthquake-prone buildings (EPB methodology)
+
+(1) The chief executive must set a methodology for identifying earthquake-prone buildings (the **EPB methodology**) that specifies how territorial authorities are to—
+
+- (a) identify the buildings or parts of buildings in their district that are potentially earthquake prone; and
+- (b) determine whether a potentially earthquake-prone building or part of a building is earthquake prone and, if it is, its earthquake rating.
+
+(2) The methodology—
+
+- (a) may specify buildings, parts of buildings, or classes of buildings or parts of buildings that are potentially earthquake prone; and
+- (b) may specify a method for identifying buildings, parts of buildings, or classes of buildings or parts of buildings that are potentially earthquake prone; and
+- (c) must specify the requirements for an engineering assessment of a building or a part of a building; and
+- (d) must specify how a territorial authority may use engineering or other tests completed before the commencement of this section to determine whether a building or a part of a building is earthquake prone or potentially earthquake prone.
+
+(3) The chief executive must set the methodology no later than 1 month after the commencement of this section.
+
+(4) The methodology may incorporate material by reference in accordance with [sections 405 to 413](#DLM309074).
+
+(5) The chief executive may amend or replace the methodology at any time.
+
+(6) If the chief executive amends or replaces the methodology, [sections 133AW](#DLM7341501) and [133AX](#DLM7341503) apply in respect of the amendment or replacement with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AV: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7341501"></a>
+
+#### 133AW Consultation requirements for setting EPB methodology
+
+(1) Before setting the EPB methodology, the chief executive must do everything reasonably practicable on his or her part to consult territorial authorities and any other persons or organisations that appear to the chief executive to be representative of the interests of persons likely to be substantially affected by the setting of the methodology.
+
+(2) The process for consultation should, to the extent practicable in the circumstances, include—
+
+- (a) giving adequate and appropriate notice of the intention to set the methodology; and
+- (b) giving a reasonable opportunity for territorial authorities and other interested persons to make submissions; and
+- (c) giving adequate and appropriate consideration to submissions.
+
+(3) A failure to comply with this section does not affect the validity of the methodology.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AW: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7341503"></a>
+
+#### 133AX Notification and availability of EPB methodology
+
+(1) As soon as practicable after the chief executive has set the EPB methodology, the chief executive must—
+
+- (a) notify territorial authorities that the methodology has been set; and
+- (b) publicly notify that the methodology has been set; and
+- (c) make the methodology available on the Internet in a form that is publicly accessible at all reasonable times; and
+- (d) make the methodology available in printed form for purchase on request by members of the public.
+
+(2) The methodology is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AX: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7340965"></a>
+
+#### 133AY What territorial authority must do if definition of ultimate capacity or moderate earthquake amended
+
+(1) This section applies if the definition of ultimate capacity or moderate earthquake, as set out in regulations made for the purpose of [section 133AB](#DLM7333573) (meaning of earthquake-prone building), is amended or replaced.
+
+(2) As soon as is reasonably practicable after the definition is amended or replaced, a territorial authority—
+
+- (a) must consider whether any decision that it has made under this subpart should be reassessed in the light of the changes to the definition; and
+- (b) may remake the decision.
+
+(3) [Section 133AQ(3) and (4)](#DLM7340970) applies if a decision is remade under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 133AY: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 <a id="DLM307312"></a>
 
@@ -4763,7 +5708,7 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 - (b) attach in a prominent place on, or adjacent to, the dam a notice that warns people not to approach the dam:
 - (c) give written notice requiring work to be carried out on the dam, within a time stated in the notice (which must not be less than 10 days after the notice is given under [section 155](#DLM307339)), to reduce or remove the danger.
 
-(2) This section does not limit the powers of a regional authority under this Part.
+(2) *\[Repealed\]*
 
 (3) A person commits an offence if the person fails to comply with a notice given under subsection (1)(c).
 
@@ -4771,6 +5716,7 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 
 <details><summary>Amendment history</summary>
 
+- Section 154(2): repealed, on 1 July 2017, by [section 25](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717774) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 154(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4790,13 +5736,14 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 - (b) an occupier of the dam; and
 - (c) every person who has an interest in the land on which the dam is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
-- (e) any statutory authority, if the land or dam has been classified; and
+- (e) every statutory authority that has exercised a statutory power to classify or register, for any purpose, the dam or the land on which the dam is situated; and
 - (f) Heritage New Zealand Pouhere Taonga, if the dam is a heritage dam.
 
 (3) However, the notice, if fixed on the dam, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection (2).
 
 <details><summary>Amendment history</summary>
 
+- Section 155(2)(e): replaced, on 1 July 2017, by [section 26](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717775) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 155(2)(f): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
@@ -5229,16 +6176,34 @@ The chief executive must—
 
 </details>
 
+<a id="DLM7333532"></a>
+
+#### 169A Chief executive must monitor application and effectiveness of subpart 6A of Part 2 (earthquake-prone buildings)
+
+The chief executive must monitor the application of [subpart 6A](#DLM7333519) of Part 2 and its effectiveness in regulating earthquake-prone buildings.
+
+<details><summary>Amendment history</summary>
+
+- Section 169A: inserted, on 1 July 2017, by [section 27](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717776) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
 <a id="DLM307367"></a>
 
 #### 170 Chief executive must consult in performing certain functions
 
 The chief executive must, in performing his or her functions, consult with,—
 
-- (a) in the case of functions that involve advice, approval, and determinations about fire safety and fire-engineering practice, the New Zealand Fire Service Commission:
+- (a) in the case of functions that involve advice, approval, and determinations about fire safety and fire-engineering practice, Fire and Emergency New Zealand:
 - (b) in the case of disability issues, the chief executive of the department of State responsible for disability issues.
 
 1991 No 150 s 12(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 170(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM307368"></a>
 
@@ -5330,12 +6295,20 @@ The chief executive must, in performing his or her functions, consult with,—
 - (b) any of the following persons to assist them in the performance of their functions and duties, and in the exercise of their powers (if any), in relation to dams:
   - (i) regional authorities:
   - (ii) owners of dams:
-  - (iii) licensed building practitioners.
+  - (iii) licensed building practitioners; and
+- (c) owners of buildings and members of the public in relation to the application of [subpart 6A](#DLM7333519) of Part 2.
 
 (2) Any information published by the chief executive under this section—
 
 - (a) is only a guide; and
 - (b) if used, does not relieve any person of the obligation to consider any matter to which that information relates according to the circumstances of the particular case.
+
+<details><summary>Amendment history</summary>
+
+- Section 175(1)(b)(iii): amended, on 1 July 2017, by [section 28(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717778) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 175(1)(c): inserted, on 1 July 2017, by [section 28(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717778) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 <a id="DLM6371104"></a>
 
@@ -5404,7 +6377,8 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 - (c) an exemption from building consent requirements under [clause 2](#DLM5770967) of Schedule 1:
 - (d) an amendment to a compliance schedule under [section 106](#DLM306867), [107](#DLM306868), or [109](#DLM306871):
 - (e) a notice to fix:
-- (f) [sections 112](#DLM306875), [113](#DLM306877), [115](#DLM306880), and [116](#DLM306882) (which relate to alterations to, or changes in the use of, a building) and [124](#DLM307300) and [129](#DLM307305) (which relate to dangerous, earthquake-prone, and insanitary buildings):
+- (f) [sections 112](#DLM306875), [113](#DLM306877), [115](#DLM306880), and [116](#DLM306882) (which relate to alterations to, or changes in the use of, a building) and [124](#DLM307300) and [129](#DLM307305) (which relate to dangerous, affected, and insanitary buildings):
+- (fa) any power of decision of a territorial authority under [subpart 6A](#DLM7333519) of Part 2, other than a power of decision under [section 133AS](#DLM7333526) (territorial authority may carry out seismic work):
 - (g) a certificate for public use under [section 363A](#DLM309001):
 - (h) a certificate under [section 224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991.
 
@@ -5416,6 +6390,8 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - Section 177: replaced, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
 - Section 177(3)(c): amended, on 30 May 2017, by [section 6](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972117) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 177(3)(f): amended, on 1 July 2017, by [section 29(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 177(3)(fa): inserted, on 1 July 2017, by [section 29(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616155) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -5470,7 +6446,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 (2) The chief executive—
 
-- (a) may give a direction under subsection (1) either before or after a decision or a power that relates to the matter is made or, as the case may be, is exercised by any person referred to in [section 177](#DLM307374); and
+- (a) may give a direction under subsection (1) either before or after a decision or a power that relates to the matter is made or exercised (as the case may be); and
 - (b) must,—
   - (i) in a case where a direction is given after the decision is made, or the power is exercised, confirm, reverse, or modify the decision or the exercise of the power in his or her determination; or
   - (ii) in a case where a direction is given before the decision is made, or the power is exercised, determine the matter in his or her determination.
@@ -5479,6 +6455,12 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - (a) send a copy of the direction to every party in relation to the matter to which it relates; and
 - (b) publicly notify the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 181(2)(a): replaced, on 1 July 2017, by [section 30](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717779) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 <a id="DLM307380"></a>
 
@@ -6208,7 +7190,7 @@ A person who fails to comply with a notice served on that person under [section 
 
 (2) Subsection (1) does not apply in the case of dams.
 
-(3) A territorial authority must, in performing its functions as a building consent authority, provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under [section 46](#DLM306382).
+(3) A territorial authority must, in performing its functions as a building consent authority, provide to Fire and Emergency New Zealand a copy of every application for a building consent of a kind specified by notice under [section 46](#DLM306382).
 
 (4) Subsection (1)—
 
@@ -6220,6 +7202,7 @@ A person who fails to comply with a notice served on that person under [section 
 - Section 212 heading: amended, on 14 April 2005, by [section 17(1)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
 - Section 212(1): amended, on 14 April 2005, by [section 17(2)](../2005/31-building-amendment-act-2005.md#DLM340870) of the Building Amendment Act 2005 (2005 No 31).
 - Section 212(3): replaced, on 1 February 2010, by [section 26](../2009/25-building-amendment-act-2009.md#DLM1524758) of the Building Amendment Act 2009 (2009 No 25).
+- Section 212(3): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -6278,7 +7261,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (iv) code compliance certificates:
   - (iva) records of work and certificates of work provided by licensed building practitioners under [section 45(2)](#DLM306381) or [88(1)(a)](#DLM306841):
   - (ivb) statutory declarations provided by owner-builders:
-  - (ivc) if applicable, the specified intended life of the building:
+  - (ivc) *\[Repealed\]*
   - (v) compliance schedules:
   - (vi) building warrants of fitness:
   - (vii) energy work certificates relating to building work:
@@ -6301,7 +7284,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 - Section 216(2)(b)(iva): inserted, on 15 March 2008, by [section 40](../2008/4-building-amendment-act-2008.md#DLM1149807) of the Building Amendment Act 2008 (2008 No 4).
 - Section 216(2)(b)(iva): amended, on 13 March 2012, by [section 57(1)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
 - Section 216(2)(b)(ivb): inserted, on 13 March 2012, by [section 57(2)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
-- Section 216(2)(b)(ivc): inserted, on 13 March 2012, by [section 57(2)](../2012/23-building-amendment-act-2012.md#DLM3387888) of the Building Amendment Act 2012 (2012 No 23).
+- Section 216(2)(b)(ivc): repealed, on 1 July 2017, by [section 31](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5719551) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -6342,11 +7325,18 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 <a id="DLM307861"></a>
 
-#### 218 Territorial authority must provide information to chief executive for purpose of facilitating performance of chief executive's function under section 169
+#### 218 Territorial authority must provide information to chief executive for purpose of facilitating performance of chief executive's function under sections 169 and 169A
 
-(1) For the purpose of facilitating the performance of the chief executive's function under [section 169](#DLM307366) (which relates to monitoring current and emerging trends in building design, etc), a territorial authority must provide information to the chief executive in accordance with the regulations.
+(1) For the purpose of facilitating the performance of the chief executive's function under [section 169](#DLM307366) (which relates to monitoring current and emerging trends in building design, etc) and [section 169A](#DLM7333532) (which relates to monitoring the application and effectiveness of [subpart 6A](#DLM7333519) of Part 2 (earthquake-prone buildings)), a territorial authority must provide information to the chief executive in accordance with the regulations.
 
 (2) However, a territorial authority is only required to provide information under subsection (1) about its functions, duties, and powers under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 218 heading: amended, on 1 July 2017, by [section 32(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717781) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 218(1): amended, on 1 July 2017, by [section 32(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717781) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 <a id="DLM307862"></a>
 
@@ -6439,7 +7429,8 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (iv) any residential pool (or the immediate pool area); and
 - (b) to enter premises for—
   - (i) the purpose of inspecting the building; or
-  - (ii) the purpose of determining whether the building is dangerous, earthquake prone, or insanitary within the meaning of subpart 6 of [Part 2](#DLM306332); and
+  - (ii) the purpose of determining whether the building is dangerous or insanitary within the meaning of [subpart 6](#DLM306894) of Part 2; or
+  - (iii) the purpose of determining whether the building or a part of the building is earthquake prone or potentially earthquake prone within the meaning of [subpart 6A](#DLM7333519) of Part 2; and
 - (c) to enter premises for the purpose of determining whether [section 162C](#DLM7084102) is being complied with.
 
 (2) An authorised officer must, on entering private land under subsection (1), and when requested at any subsequent time, produce to the occupier of the land written evidence of the authorised officer's identity.
@@ -6475,7 +7466,8 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 <details><summary>Amendment history</summary>
 
 - Section 222(1)(a)(iv): inserted, on 1 January 2017, by [section 15(1)](../2016/71-building-pools-amendment-act-2016.md#DLM6581350) of the Building (Pools) Amendment Act 2016 (2016 No 71).
-- Section 222(1)(b)(ii): amended, on 1 January 2017, by [section 15(2)](../2016/71-building-pools-amendment-act-2016.md#DLM6581350) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 222(1)(b)(ii): replaced, on 1 July 2017, by [section 33](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616156) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 222(1)(b)(iii): inserted, on 1 July 2017, by [section 33](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616156) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 222(1)(c): inserted, on 1 January 2017, by [section 15(3)](../2016/71-building-pools-amendment-act-2016.md#DLM6581350) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 222(4) **inspection** paragraph (a)(iia): inserted, on 1 January 2017, by [section 15(4)](../2016/71-building-pools-amendment-act-2016.md#DLM6581350) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 
@@ -6713,7 +7705,7 @@ This subpart applies to a building consent authority that—
 (1) A building consent authority must, in performing its functions under [Part 2](#DLM306332),—
 
 - (a) obtain a project information memorandum before granting a building consent; and
-- (b) provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under [section 46](#DLM306382); and
+- (b) provide to Fire and Emergency New Zealand a copy of every application for a building consent of a kind specified by notice under [section 46](#DLM306382); and
 - (c) provide to the territorial authority for the relevant district copies of the information referred to in subsection (2).
 
 (2) The information is—
@@ -6746,6 +7738,7 @@ This subpart applies to a building consent authority that—
 
 <details><summary>Amendment history</summary>
 
+- Section 238(1)(b): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 238(2)(b)(iva): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
 - Section 238(2)(b)(ivb): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
 - Section 238(2)(b)(ivc): inserted, on 13 March 2012, by [section 62(2)](../2012/23-building-amendment-act-2012.md#DLM3387892) of the Building Amendment Act 2012 (2012 No 23).
@@ -7402,6 +8395,7 @@ An application for accreditation under [section 263](#DLM308242) must—
 (1) The chief executive must establish and maintain the following registers:
 
 - (aaa) a register of national multiple-use approvals:
+- (aab) a register of earthquake-prone buildings for the purposes of [subpart 6A](#DLM7333519) of Part 2 (the **EPB register**):
 - (a) a register of building consent authorities for the purposes of [section 191](#DLM307390):
 - (b) *\[Repealed\]*
 - (c) a register of accredited dam owners notified to the chief executive under [section 260](#DLM308235):
@@ -7418,6 +8412,8 @@ An application for accreditation under [section 263](#DLM308242) must—
 - (a) as an electronic register (for example, on the Ministry's website); or
 - (b) in any other manner that the chief executive thinks fit.
 
+(3A) The EPB register must be kept in a manner that enables territorial authorities, as well as the chief executive, to record and update information in the register.
+
 (4) Each register must be operated at all reasonable times unless—
 
 - (a) the chief executive suspends the operation of the register, in whole or in part, in accordance with subsection (5); or
@@ -7430,7 +8426,9 @@ An application for accreditation under [section 263](#DLM308242) must—
 <details><summary>Amendment history</summary>
 
 - Section 273(1)(aaa): inserted, on 1 February 2010, by [section 27](../2009/25-building-amendment-act-2009.md#DLM1524759) of the Building Amendment Act 2009 (2009 No 25).
+- Section 273(1)(aab): inserted, on 1 July 2017, by [section 34(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616157) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 273(1)(b): repealed, on 14 April 2005, by [section 20(1)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
+- Section 273(3A): inserted, on 1 July 2017, by [section 34(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616157) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -7442,6 +8440,7 @@ The purpose of each register is—
 
 - (a) to enable members of the public to know,—
   - (iaa) in the case of the register of national multiple-use approvals, the names and contact details of the persons who have been issued with national multiple-use approvals, together with a description of each approval and any conditions that have been imposed; and
+  - (iab) in the case of the EPB register, information relating to buildings or parts of buildings that territorial authorities have determined to be earthquake prone; and
   - (i) in the case of the register of building consent authorities, the names and contact details of those building consent authorities and, if applicable, the scope of their accreditation; and
   - (ii) *\[Repealed\]*
   - (iii) in the case of the register of accredited dam owners, the names and contact details of those dam owners; and
@@ -7452,6 +8451,7 @@ The purpose of each register is—
 <details><summary>Amendment history</summary>
 
 - Section 274(a)(iaa): inserted, on 1 February 2010, by [section 28](../2009/25-building-amendment-act-2009.md#DLM1524760) of the Building Amendment Act 2009 (2009 No 25).
+- Section 274(a)(iab): inserted, on 1 July 2017, by [section 35](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616158) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 274(a)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
@@ -7467,6 +8467,54 @@ The register of building consent authorities referred to in [section 273(1)(a)](
 - (c) in the case of building consent authorities that are not territorial authorities, the scope of accreditation of each of those authorities.
 
 1991 No 150 s 53(2)
+
+<a id="DLM7342334"></a>
+
+#### 275A Content of EPB register
+
+(1) The EPB register must contain the following information for each building or part of a building that a territorial authority determines is earthquake prone:
+
+- (a) the name of the territorial authority that made the decision:
+- (b) the address of, and any other details necessary to identify, the building or the part of the building determined to be earthquake prone:
+- (c) whether the building is a priority building:
+- (d) the date of the EPB notice issued for the building or part:
+- (e) the earthquake rating of the building or part, as determined by the territorial authority:
+- (f) the deadline for completing seismic work that applies under [section 133AM](#DLM7333546) (unless an exemption from the requirement to carry out seismic work is in force under [section 133AN](#DLM7333548)):
+- (g) the details of any exemption from the requirement to carry out seismic work that is in force under [section 133AN](#DLM7333548):
+- (h) the details of any extension of time for completing seismic work that is in force under [section 133AO](#DLM7333551), including a summary of any conditions imposed by the territorial authority for the purpose of [section 133AO(5)(b)](#DLM7333551):
+- (i) any information prescribed under [section 401C(e)](#DLM7337121).
+
+(2) If the territorial authority is proceeding under [section 133AK(4)](#DLM7333554) as if it had determined the building or the part of the building to be earthquake prone (because the owner has not provided an engineering assessment),—
+
+- (a) subsection (1)(e) does not apply; and
+- (b) the register must contain statements to the following effect:
+  - (i) that the territorial authority has not determined whether the building or part is earthquake prone, but is proceeding as if it had because the owner has not provided an engineering assessment; and
+  - (ii) that the EPB notice issued for the building or part is in the form prescribed for the category of earthquake ratings that includes the lowest earthquake ratings (*see* [section 401C(a)](#DLM7337121)); and
+  - (iii) that the earthquake rating of the building or part has not been determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 275A: inserted, on 1 July 2017, by [section 36](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616159) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+<a id="DLM7333570"></a>
+
+#### 275B Modification of chief executive’s obligation to make EPB register available for public inspection
+
+(1) This section applies to information that is required to be kept in the EPB register by regulations made under [section 401C(e)](#DLM7337121) (the **prescribed information**).
+
+(2) Despite [section 273(2)](#DLM308255), the chief executive need not make the prescribed information available for public inspection, or include the prescribed information in a copy of all or part of the register supplied to a person under that section, unless the regulations require the information to be made available for public inspection.
+
+(3) However, the chief executive may supply any prescribed information contained in the EPB register to an entity in the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)) if the chief executive is satisfied that it is necessary or desirable for the entity to have the information to assist in the exercise of its powers or the performance of its functions under any enactment.
+
+(4) This section does not limit the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 275B: inserted, on 1 July 2017, by [section 36](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616159) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
 
 ### Chief executive may review territorial authorities
 
@@ -10052,7 +11100,8 @@ The continued existence of anything, or the intermittent repetition of any actio
 (1) On the application of any person referred to in subsection (2), the District Court may grant an injunction or make some other appropriate order if it appears to the District Court that—
 
 - (a) a person is committing or is about to commit a breach of [section 40](#DLM306376) or [section 168](#DLM307362); or
-- (b) a building is dangerous, earthquake prone, or insanitary in terms of [subpart 6](#DLM306894) of Part 2 and the territorial authority has failed to take appropriate action; or
+- (b) a building is dangerous or insanitary in terms of [subpart 6](#DLM306894) of Part 2 and the territorial authority has failed to take appropriate action; or
+- (ba) a building or a part of a building is earthquake prone in terms of [subpart 6A](#DLM7333519) of Part 2 and the territorial authority has failed to take appropriate action; or
 - (c) a dam is dangerous in terms of [subpart 7](#DLM307312) of Part 2 and the regional authority has failed to take appropriate action.
 
 (2) The persons are—
@@ -10075,6 +11124,8 @@ The continued existence of anything, or the intermittent repetition of any actio
 
 - Section 381(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 381(1)(a): amended, on 15 March 2008, by [section 86](../2008/4-building-amendment-act-2008.md#DLM1149868) of the Building Amendment Act 2008 (2008 No 4).
+- Section 381(1)(b): amended, on 1 July 2017, by [section 37(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717785) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 381(1)(ba): inserted, on 1 July 2017, by [section 37(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717785) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -10501,6 +11552,27 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 </details>
 
+<a id="DLM7337121"></a>
+
+#### 401C Regulations: earthquake-prone buildings
+
+The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that,—
+
+- (a) for the purpose of [section 133AL](#DLM7333564),—
+  - (i) prescribe categories of earthquake ratings:
+  - (ii) prescribe the form of EPB notice to be issued for buildings or parts of buildings in each earthquake ratings category:
+  - (iii) prescribe the form of EPB notice to be issued for a building or a part of a building to which [clause 2](#DLM7337111) of Schedule 1AA (which is a transitional provision) applies:
+- (b) prescribe the age, construction type, use, level of occupancy, location in relation to other buildings or building types, and any other characteristics that a building or a part of a building must have for a territorial authority to grant an exemption under [section 133AN](#DLM7333548) from the requirement to carry out seismic work on the building or part:
+- (c) prescribe the criteria for determining whether a building alteration is a substantial alteration for the purpose of [section 133AT(2)(c)](#DLM7333567):
+- (d) prescribe the matters that a territorial authority must take into account when making the assessments required by [section 133AT(3)(b) and (c)](#DLM7333567) (for the purpose of deciding whether to allow the alteration of a building or a part of a building that is subject to an EPB notice without the building complying with specified provisions of the building code):
+- (e) prescribe information that must be kept in the EPB register, and specify whether the chief executive is required to make that information available for public inspection (*see* [section 275B](#DLM7333570)).
+
+<details><summary>Amendment history</summary>
+
+- Section 401C: inserted, on 1 July 2017, by [section 38](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616161) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
 <a id="DLM309069"></a>
 
 #### 402 Regulations: general
@@ -10562,7 +11634,8 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) building work; or
   - (ii) building inspection work:
 - (o) prescribing systems or parts of systems that amount to specified systems for the purposes of this Act:
-- (p) defining moderate earthquake for the purposes of [sections 122](#DLM306897) and [153](#DLM307337):
+- (p) defining moderate earthquake for the purposes of [sections 133AB](#DLM7333573) and [153](#DLM307337):
+- (pa) defining ultimate capacity for the purposes of [section 133AB](#DLM7333573) (meaning of earthquake-prone building):
 - (q) defining moderate flood for the purposes of [section 153](#DLM307337):
 - (qa) defining earthquake threshold event for the purposes of [section 153A](#DLM1220589):
 - (qb) defining flood threshold event for the purposes of [section 153A](#DLM1220589):
@@ -10617,6 +11690,8 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 402(1)(n): repealed, on 13 March 2012, by [section 83(4)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
 - Section 402(1)(na): inserted, on 15 March 2008, by [section 87(2)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(o): replaced, on 13 March 2012, by [section 83(5)](../2012/23-building-amendment-act-2012.md#DLM3387914) of the Building Amendment Act 2012 (2012 No 23).
+- Section 402(1)(p): amended, on 1 July 2017, by [section 39(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616163) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 402(1)(pa): inserted, on 1 July 2017, by [section 39(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616163) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 402(1)(qa): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(qb): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(t)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
@@ -10686,7 +11761,7 @@ Any regulations made under [section 402(1)(n)](#DLM309069) must not come into fo
 
 <a id="DLM309074"></a>
 
-#### 405 Incorporation of material by reference into regulations, certain Orders in Council, acceptable solutions, and verification methods
+#### 405 Incorporation of material by reference into certain instruments, solutions, and methods
 
 (1) The following material may be incorporated by reference into any instrument:
 
@@ -10707,15 +11782,17 @@ Any regulations made under [section 402(1)(n)](#DLM309069) must not come into fo
 
 - (a) any regulations; and
 - (b) any acceptable solution or verification method; and
-- (c) any Order in Council made under [section 41](#DLM306377) or [285](#DLM308297).
+- (c) any Order in Council made under [section 41](#DLM306377) or [285](#DLM308297); and
+- (d) the EPB methodology set under [section 133AV](#DLM7337100).
 
 <details><summary>Amendment history</summary>
 
-- Section 405 heading: amended, on 28 November 2013, by [section 68(1)](../2013/100-building-amendment-act-2013.md#DLM3957678) of the Building Amendment Act 2013 (2013 No 100).
-- Section 405 heading: amended, on 15 March 2008, by [section 88(1)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
+- Section 405 heading: amended, on 1 July 2017, by [section 40(1)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616164) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 405(1): amended, on 15 March 2008, by [section 88(2)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(4): inserted, on 15 March 2008, by [section 88(3)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(4)(b): replaced, on 28 November 2013, by [section 68(2)](../2013/100-building-amendment-act-2013.md#DLM3957678) of the Building Amendment Act 2013 (2013 No 100).
+- Section 405(4)(c): amended, on 1 July 2017, by [section 40(2)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616164) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 405(4)(d): inserted, on 1 July 2017, by [section 40(3)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616164) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 
 </details>
 
@@ -11447,6 +12524,84 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 - (a) the extent to which the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) complies with and meets the requirements of this Act; and
 - (b) the extent to which the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) is stated in sufficient detail to provide clear guidance on performance standards that buildings must meet to ensure compliance with the building code.
+
+<a id="DLM7340918"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[ss 5A](#DLM7337117), [133AL](#DLM7333564), [133AM](#DLM7333546), [401C](#DLM7337121)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2017, by [section 41](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5717788) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
+### Transitional provisions relating to Building (Earthquake-prone Buildings) Amendment Act 2016
+
+<a id="DLM7337106"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**amendment Act** means the [Building (Earthquake-prone Buildings) Amendment Act 2016](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616100)
+
+**commencement date** means the day on which [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the amendment Act (which inserts [subpart 6A](#DLM7333519) of Part 2) comes into force.
+
+<a id="DLM7337111"></a>
+
+#### 2 Notices given under section 124 before commencement date
+
+(1) This clause applies to a building or a part of a building if, before the commencement date, a territorial authority issued a written notice under [section 124(2)(c)(i)](#DLM307300) (the **old notice**) requiring work to be carried out on the building or part, by a deadline stated in the old notice (the **old deadline**), to reduce or remove the danger associated with the building or part being earthquake prone (the **seismic work**).
+
+(2) If [subpart 6A](#DLM7333519) of Part 2 does not apply to the building (*see* [section 133AA](#DLM7340903)),—
+
+- (a) the old notice is revoked on the commencement date; and
+- (b) the territorial authority must notify the owner of the building of that fact.
+
+(3) If [subpart 6A](#DLM7333519) of Part 2 does apply to the building,—
+
+- (a) the territorial authority is deemed to have determined that the building or the part of the building is earthquake prone; and
+- (b) the territorial authority need not determine the earthquake rating of the building or part; and
+- (c) the territorial authority must, as soon as practicable after the commencement date,—
+  - (i) issue an EPB notice for the building or the part of the building under [section 133AL](#DLM7333564); and
+  - (ii) record the details of the building or the part of the building in the EPB register and update other information in the EPB register as necessary (but the territorial authority need not record the earthquake rating of the building or part); and
+- (d) the deadline for completing the seismic work is determined as follows:
+  - (i) if the old deadline is earlier than the deadline calculated under [section 133AM(2)](#DLM7333546), the deadline for completing the seismic work is the old deadline (subject to subclause (5)); and
+  - (ii) if the old deadline is on or after the deadline calculated under [section 133AM(2)](#DLM7333546), the deadline for completing the seismic work is the deadline calculated under section 133AM(2); and
+- (e) until the territorial authority issues an EPB notice, the old notice must be treated as if it were an EPB notice issued under this Act.
+
+(4) To avoid doubt, for the purpose of subclause (3)(d) the deadline calculated under [section 133AM(2)](#DLM7333546) is the expiry of the relevant period as measured from the date of the EPB notice and not from the date of the old notice.
+
+(5) If an old deadline is preserved by subclause (3)(d)(i) but the period given for completing the seismic work under the old notice is shorter than the relevant period specified in [section 133AM(2)](#DLM7333546) (for example, an old notice issued for a building in an area of medium seismic risk required the owner to complete seismic work within 20 years after the date of that notice, but the period specified in section 133AM(2) that is relevant to the building is 25 years),—
+
+- (a) the owner of the building or the part of the building may apply to the territorial authority to have the relevant period specified in [section 133AM(2)](#DLM7333546) applied retrospectively to the date of the old notice (which would have the effect of extending the deadline for completing the seismic work); and
+- (b) in deciding whether to grant the application, the territorial authority must have regard to the particular circumstances and any guidance issued by the chief executive under section 175 for that purpose; and
+- (c) if the territorial authority grants the application, the deadline is the expiry of the relevant period specified in [section 133AM(2)](#DLM7333546), as measured from the date of the old notice and not from the date of the EPB notice.
+
+(6) If a territorial authority grants an application under subclause (5), the territorial authority must—
+
+- (a) issue or reissue (as applicable) an EPB notice for the building or part under [section 133AL](#DLM7333564); and
+- (b) record the details of the decision in the EPB register and update other information in the EPB register as necessary.
+
+<a id="DLM7337115"></a>
+
+#### 3 Policy adopted under section 131 before commencement date
+
+(1) This clause applies to a policy under [section 131](#DLM307308) (policy on dangerous, earthquake-prone, and insanitary buildings) that is adopted by a territorial authority before the commencement date.
+
+(2) To the extent that the policy applies to earthquake-prone buildings, the policy ceases to apply on the commencement date.
+
+(3) As soon as is reasonably practicable after the commencement date, the territorial authority must amend or replace the policy to remove references to earthquake-prone buildings.
+
+(4) [Section 132](#DLM307309) applies to an amendment or a replacement made under subclause (3), except that the special consultative procedure in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 (*see* section 132(2)) does not apply unless the amendment or replacement materially affects the policy as it applies to dangerous and insanitary buildings.
+
+<a id="DLM7337116"></a>
+
+#### 4 Effect of certain references to parts of buildings
+
+The fact that provisions added to this Act by the amendment Act refer separately to buildings and parts of buildings does not limit or affect any other provision of this Act in terms of how that provision applies in respect of parts of buildings.
 
 <a id="DLM5770963"></a>
 
@@ -12665,6 +13820,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
+
 Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): [Part 1](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972112)
 
 Building (Pools) Amendment Act 2016 (2016 No 71): [Part 1](../2016/71-building-pools-amendment-act-2016.md#DLM6581304)
@@ -12672,6 +13829,8 @@ Building (Pools) Amendment Act 2016 (2016 No 71): [Part 1](../2016/71-building-p
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Building (Exempt Building Work) Order 2016](../../../secondary-legislation/pco-drafted/2016/108-building-exempt-building-work-order-2016.md#DLM6845795) (LI 2016/108)
+
+[Building (Earthquake-prone Buildings) Amendment Act 2016](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616100) (2016 No 22) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
