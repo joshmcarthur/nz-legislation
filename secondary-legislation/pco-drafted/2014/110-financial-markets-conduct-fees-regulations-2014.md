@@ -10,9 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2016-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2016
+**Version as at:** 1 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -130,15 +130,13 @@ These regulations come into force on 1 April 2014.
 
 #### 7 Fees payable to FMA to be collected by Registrar
 
-(1) A fee of $255.55 is payable to the Registrar on behalf of the FMA for lodging financial statements under [section 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) of the Act.
-
-(2) The fee is payable on the lodgement of the statements by the person lodging the statements.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 7: replaced, on 1 December 2014, by [regulation 5](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299620) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+- Regulation 7: revoked, on 1 July 2017, by [regulation 4](../2017/139-financial-markets-conduct-fees-amendment-regulations-2017.md#DLM7297321) of the Financial Markets Conduct (Fees) Amendment Regulations 2017 (LI 2017/139).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6353399"></a>
 
@@ -349,13 +347,14 @@ In this schedule, in relation to a confirmation notice,—
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Offer document registration fee |  | Payable on the lodgement of a product disclosure statement (PDS) for a managed fund |  | [s 48(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) |  |  | $600 per fund covered by the PDS |
 |  | Payable on the lodgement of a PDS for a financial product (other than a managed investment product in a managed fund) |  | [s 48(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) |  |  | $2,700 |  |
-|  |  | Payable on the lodgement of a limited disclosure document for a managed fund |  | Sch 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702406) | [Sch 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $600 per fund covered by the limited disclosure document |
-|  |  | Payable on the lodgement of a limited disclosure document for a financial product (other than a managed investment product in a managed fund) |  | Sch 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702406) | [Sch 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $2,700 |
+|  |  | Payable on the lodgement of a limited disclosure document for a managed fund |  | Schedule 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) | [Schedule 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $600 per fund covered by the limited disclosure document |
+|  |  | Payable on the lodgement of a limited disclosure document for a financial product (other than a managed investment product in a managed fund) |  | Schedule 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) | [Schedule 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $2,700 |
 | Confirmation fee |  | Payable on the lodgement of a confirmation notice for managed investment products in a managed fund |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [rr 52 to 52B](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $600 per fund covered by the confirmation notice |
 |  |  | Payable on the lodgement of a confirmation notice for financial products (other than managed investment products in a managed fund) |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [rr 52 to 52B](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $2,700 per PDS covered by the confirmation notice |
 | Managed investment scheme annual report fee |  | Payable on the lodgement of an annual report |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [r 62](326-financial-markets-conduct-regulations-2014.md#DLM6293193) |  | $275 |
-| Managed investment scheme registration fee |  | Payable on application for registration of managed investment scheme |  | [s 126](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091111) |  |  | $775 |
-|  |  | Payable on the lodgement of a governing document for a managed investment scheme |  | Sch 4, [cl 22(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) |  |  | $775 |
+| Managed investment scheme registration fee |  | Payable on an application for registration of a managed investment scheme |  | [s 126](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091111) |  |  | $775 |
+|  |  | Payable on the lodgement of a governing document for a managed investment scheme |  | Schedule 4, [cl 22(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) |  |  | $775 |
+| Financial statements fee |  | Payable on the lodgement of financial statements (or group financial statements) and an auditor’s report |  | [s 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) |  |  | $201.25 |
 
 <details><summary>Amendment history</summary>
 
@@ -363,7 +362,7 @@ In this schedule, in relation to a confirmation notice,—
 - Schedule 3 **closed to new investors status**: inserted, on 1 June 2016, by [regulation 6(1)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
 - Schedule 3 **open status**: inserted, on 1 June 2016, by [regulation 6(2)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
 - Schedule 3 **open for applications status**: inserted, on 1 June 2016, by [regulation 6(2)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
-- Schedule 3 table: amended, on 1 June 2016, by [regulation 6(4)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
+- Schedule 3 table: replaced, on 1 July 2017, by [regulation 5](../2017/139-financial-markets-conduct-fees-amendment-regulations-2017.md#DLM7297308) of the Financial Markets Conduct (Fees) Amendment Regulations 2017 (LI 2017/139).
 
 </details>
 
@@ -388,6 +387,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Fees) Amendment Regulations 2017](../2017/139-financial-markets-conduct-fees-amendment-regulations-2017.md#DLM7297313) (LI 2017/139)
 
 [Financial Markets Conduct (Fees) Amendment Regulations 2015](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644627) (LI 2015/279)
 
