@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 26 August 2013
 
@@ -669,9 +669,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Engineering Associates Act 1961 | [s 25](../1961/70-engineering-associates-act-1961.md#DLM337504) |
 | Environment Act 1986 | [s 16](../1986/127-environment-act-1986.md#DLM99748) |
 | Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 | [s 55](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956207) |
-| Fire Service Act 1975 | [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) |
 | Fisheries Act 1996 | [ss 181](../1996/88-fisheries-act-1996.md#DLM397965), [221](../1996/88-fisheries-act-1996.md#DLM398660) |
-| Forest and Rural Fires Act 1977 | [ss 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), [64A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) |
 | Gambling Act 2003 | [s 225](../2003/51-gambling-act-2003.md#DLM209716) |
 | Hazardous Substances and New Organisms Act 1996 | [ss 3](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382987), [61](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384400) |
 | Health Act 1956 | [s 124](../1956/65-health-act-1956.md#DLM308459) |
@@ -719,6 +717,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
 </details>
@@ -856,5 +855,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
