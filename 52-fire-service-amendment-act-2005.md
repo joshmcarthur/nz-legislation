@@ -9,9 +9,21 @@ assent: "2005-05-16"
 
 # Fire Service Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/52-fire-service-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/52-fire-service-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/52-fire-service-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/52-fire-service-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/52/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 **Assent:** 16 May 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Fire Service Amendment Act 2005: repealed, on 1 July 2017, pursuant to [section 195(a)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -214,8 +226,6 @@ Section [28(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 > - (ca) at the time the fire occurred, the most recent evaluation of the Fire Authority's performance under section 14A(2)(m) was considered satisfactory by the National Rural Fire Authority; and
 
-.
-
 <a id="DLM348022"></a>
 
 #### 11 Regulations
@@ -229,8 +239,6 @@ Section [28(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 >   - (i) applications under sections 21C and 21H; and
 >   - (ii) notifications under section 21E:
 
-.
-
 (2) Section [92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the principal Act is repealed.
 
 <a id="DLM348023"></a>
@@ -239,6 +247,16 @@ Section [28(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 Section [56(2)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) is repealed.
 
-**Legislative history**
+**Eprint notes**
 
-10 May 2005 Divided from Statutes Amendment Bill (No 4), third reading
+### 1 General
+
+This is an eprint of the Fire Service Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 195(a)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505)
