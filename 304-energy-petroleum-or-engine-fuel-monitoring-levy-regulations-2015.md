@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Energy (Petroleum or Engine Fuel Monitoring Levy) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/304/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/304/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 July 2017
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Energy (Petroleum or Engine Fuel Monitoring Levy) Regulations 2015: revoked, on 1 July 2017, by [regulation 13](../2017/147-energy-petrol-engine-fuel-and-gas-levy-regulations-2017.md#DLM7296629) of the Energy (Petrol, Engine Fuel, and Gas) Levy Regulations 2017 (LI 2017/147).
+
+</details>
 
 Pursuant to [sections 33(1)](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM195049) and [35(1)(fa)](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM195052) of the Energy (Fuels, Levies, and References) Act 1989, Her Excellency the Administrator of the Government makes the following regulations, acting—
 
@@ -85,7 +91,7 @@ The levy is payable for petroleum or engine fuel that is specified in the table 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6663214"></a>
+<a id="DLM7356101"></a>
 
 ## Explanatory note
 
@@ -125,5 +131,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Energy (Petrol, Engine Fuel, and Gas) Levy Regulations 2017 (LI 2017/147): [regulation 13](../2017/147-energy-petrol-engine-fuel-and-gas-levy-regulations-2017.md#DLM7296629)
 
 Subordinate Legislation Confirmation Act 2016 (2016 No 103): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/103-subordinate-legislation-confirmation-act-2016.md)
