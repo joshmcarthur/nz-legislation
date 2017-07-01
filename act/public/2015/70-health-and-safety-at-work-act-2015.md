@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 4 September 2015
 
@@ -433,8 +433,6 @@ In this Act, unless the context otherwise requires,—
   - (i) all airspace within the territorial limits of New Zealand:
   - (ii) the Ross Dependency
 
-**New Zealand Fire Service** means the New Zealand Fire Service established by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975
-
 **New Zealand ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **New Zealand Transport Agency** means the Agency established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
@@ -490,7 +488,7 @@ In this Act, unless the context otherwise requires,—
 - (e) Maritime New Zealand:
 - (f) the EPA:
 - (g) a local authority:
-- (h) the New Zealand Fire Service:
+- (h) Fire and Emergency New Zealand:
 - (i) a medical officer of health:
 - (j) the Ministry of Health:
 - (k) ACC:
@@ -557,6 +555,13 @@ In this Act, unless the context otherwise requires,—
 **WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 1992 No 96 [s 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); Model Work Health and Safety Act (Aust) s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 16 **New Zealand Fire Service**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 16 **regulatory agency** paragraph (h): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 ### Key terms
 
@@ -2031,11 +2036,17 @@ Model Work Health and Safety Act (Aust) s 107
 **emergency services worker** includes a person who has a legal duty (under any enactment, employment agreement, other binding agreement or arrangement, or other source) to, at the scene of an emergency, provide 1 or more of the following services:
 
 - (a) ambulance services, first aid, or medical or paramedical care:
-- (b) services provided by or on behalf of a fire brigade (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975) to save life or property
+- (b) designated services (as defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017)
 
 **organise or take, or threaten to organise or take, any action** against a person includes not taking a particular action or threatening not to take a particular action in relation to that person.
 
 Model Work Health and Safety Act (Aust) s 108
+
+<details><summary>Amendment history</summary>
+
+- Section 92(4) **emergency services worker** paragraph (b): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM5977035"></a>
 
@@ -6988,6 +6999,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
