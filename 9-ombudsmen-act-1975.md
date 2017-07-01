@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 26 June 1975
 
@@ -1079,8 +1079,6 @@ Building Practitioners Board
 
 Callaghan Innovation
 
-Careers New Zealand
-
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
 Children's Commissioner
@@ -1128,6 +1126,8 @@ External Reporting Board
 Families Commission
 
 Financial Markets Authority
+
+Fire and Emergency New Zealand
 
 Gambling Commission
 
@@ -1210,8 +1210,6 @@ New Zealand Blood Service
 New Zealand Conservation Authority
 
 New Zealand Film Commission
-
-New Zealand Fire Service Commission
 
 New Zealand Fish and Game Council
 
@@ -1365,7 +1363,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Canteen Fund Board: repealed, on 1 October 1987, by [section 5(3)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 - Schedule 1 Part 2 Career Development and Transition Education Service: repealed, on 25 June 1993, by [section 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Schedule 1 Part 2 Career Services: repealed, on 30 August 2011, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Schedule 1 Part 2 Careers New Zealand: inserted, on 30 August 2011, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Schedule 1 Part 2 Careers New Zealand: repealed, on 1 July 2017, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Schedule 1 Part 2 Careers Service: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Part 2 Casino Control Authority: repealed, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
@@ -1414,6 +1412,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 External Reporting Board: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 1 Part 2 Families Commission: inserted, on 1 July 2004, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) of the Families Commission Act 2003 (2003 No 128).
 - Schedule 1 Part 2 Financial Markets Authority: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Schedule 1 Part 2 Fire and Emergency New Zealand: inserted, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 2 Fire Service Commission: repealed, on 1 April 1987, by [section 24(3)(c)](../1987/8-official-information-amendment-act-1987.md#DLM101352) of the Official Information Amendment Act 1987 (1987 No 8).
 - Schedule 1 Part 2 Forestry Corporation of New Zealand Limited: repealed, on 1 October 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
@@ -1503,7 +1502,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Defence Council: repealed, on 1 July 1993, by section 5(2)(b) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 - Schedule 1 Part 2 New Zealand Fast Forward Limited: repealed, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md#DLM2539531) of the Ombudsmen Act (Schedule 1) Order 2009 (SR 2009/354).
 - Schedule 1 Part 2 New Zealand Film Commission: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 1 Part 2 New Zealand Fire Service Commission: inserted, on 1 April 1987, by [section 24(4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) of the Official Information Amendment Act 1987 (1987 No 8).
+- Schedule 1 Part 2 New Zealand Fire Service Commission: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 2 New Zealand Fish and Game Council: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 2 New Zealand Food Safety Authority: repealed, on 1 July 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) of the Ombudsmen Act (Schedule 1) Order 2007 (SR 2007/164).
 - Schedule 1 Part 2 New Zealand Forest Service: repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
@@ -1677,8 +1676,6 @@ Domain Boards
 
 Dunedin Drainage and Sewerage Board
 
-Fire boards
-
 Fish and Game Councils
 
 Greytown Trust Lands Trustees
@@ -1770,6 +1767,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Drainage boards: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Education boards: repealed, on 1 October 1989, pursuant to [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 3 Electric power boards: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
+- Schedule 1 Part 3 Fire boards: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 3 Fish and Game Councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 3 Governing bodies of community colleges: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 3 Governing bodies of secondary schools: repealed, on 18 May 1989, by section 24(3)(a) of the School Trustees Act 1989 (1989 No 3).
@@ -1935,6 +1933,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Update) Amendment Act 2017 (2017 No 20): [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 [Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/178-ombudsmen-act-schedule-1ministry-for-vulnerable-children-oranga-tamariki-order.md) (LI 2016/178)
 
@@ -2394,7 +2396,7 @@ Gaming and Lotteries Amendment Act 1987 (1987 No 76): section 12
 
 Sport, Fitness, and Leisure Act 1987 (1987 No 13): [section 40(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md)
 
-Official Information Amendment Act 1987 (1987 No 8): section 24(1)–(4)
+Official Information Amendment Act 1987 (1987 No 8): section 24(1)–(3)
 
 Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4): section 5(3)
 
