@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2016-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2016
+**Version as at:** 1 July 2017
 
 Catherine A Tizard, Governor-General
 
@@ -121,6 +121,18 @@ Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - Regulation 2(1) **Secretary**: replaced, on 1 November 2012, by [regulation 4(11)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(3): amended, on 1 November 2012, by [regulation 4(12)(a)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 - Regulation 2(3): amended, on 1 November 2012, by [regulation 4(12)(b)](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771208) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+
+</details>
+
+<a id="DLM7344900"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7344935) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 July 2017, by [regulation 4](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265108) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
 
 </details>
 
@@ -659,26 +671,79 @@ The fees and charges prescribed or fixed by or under these regulations are inclu
 
 The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 
+<a id="DLM7344935"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 2A](#DLM7344900)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2017, by [regulation 6](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265117) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
+
+<a id="DLM7344936"></a>
+
+## Part 1 Provisions relating to Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017
+
+<a id="DLM7344937"></a>
+
+#### 1 Interpretation
+
+In this Part, **amending regulations** means the [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265100).
+
+<a id="DLM7344939"></a>
+
+#### 2 Existing charges
+
+Any amount owing as a charge under these regulations on the date on which the amending regulations came into force continues to be owed and may be enforced in any manner in which it could have been enforced before that date.
+
+<a id="DLM7344940"></a>
+
+#### 3 New charge related to accredited medical conclusion
+
+The charge implemented by [regulation 5(3)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the amending regulations does not apply with regard to work performed to reach an accredited medical conclusion that was requested before the date on which the amending regulations came into force even if the work was performed after that date.
+
+<a id="DLM7344941"></a>
+
+#### 4 Charges related to routine monitoring
+
+Any monitoring activity that was subject to be charged for under these regulations as they read before the date on which [regulation 5(5)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the amending regulations came into force and that was conducted before that date may be charged for even if an invoice for that activity is issued after that date.
+
 <a id="DLM148646"></a>
 
-## Schedule Fees and charges
+## Schedule 1 Fees and charges
 
 [rr 4](#DLM148383), [10](#DLM148394)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 1 November 2012, by [regulation 23](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771259) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
+- Schedule 1: replaced, on 1 November 2012, by [regulation 23](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771259) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012 (SR 2012/305).
 
 </details>
 
-<a id="DLM4868842"></a>
+<a id="DLM7344903"></a>
 
-### Definition
+### Definitions
 
-- (1) In this schedule, **standard rate** means,—
-  - (a) for the period from 1 November 2012 to 30 June 2013, $208 per person hour:
-  - (b) for the period from 1 July 2013 to 30 June 2014, $244 per person hour:
-  - (c) from 1 July 2014, $284 per person hour.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 1 July 2017, by [regulation 5(1)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
+
+- (1) In this schedule,—
+
+  **non-routine monitoring** means any inspections or monitoring that ensues from the identification, as a result of general inspections or monitoring carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act, of a civil aviation safety or security issue relating to a particular person or particular persons described in subsection (1)(a), (b), or (c) of that section
+
+  **standard rate** means $284 per person hour.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: replaced, on 1 July 2017, by [regulation 5(1)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 <a id="DLM4868844"></a>
 
@@ -731,9 +796,17 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
   | – renewal | 1,379 |
   | Flight tests for which a fee is not otherwise prescribed | Standard rate |
   | *Medical* |  |
-  | Medical certificate application | 313 |
+  | Medical certificate application | 120.75 |
+  | For any time over 2 person hours required to reach an accredited medical conclusion, within the meaning of [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act, as it relates to a medical certificate application (in addition to the fee for a medical certificate application) | Standard rate |
   | *Trans-Tasman Mutual Recognition Agreement* |  |
   | Registration of licensees recognised under the Trans-Tasman Mutual Recognition Agreement | 197 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: amended, on 1 July 2017, by [regulation 5(2)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+- Schedule 1 clause 2: amended, on 1 July 2017, by [regulation 5(3)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 <a id="DLM4868846"></a>
 
@@ -750,7 +823,12 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
   | Allocation of a particular registration mark | 197 |
   | Reservation of a particular registration mark | 197 |
   | Registration of irrevocable deregistration and export request authorisation (“Cape Town registration”) | 279 |
-  | Foreign owner deregistration | 440 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: amended, on 1 July 2017, by [regulation 5(4)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 - (4) Subject to clause 5, the annual fee for maintenance of the Register is payable in advance on 1 July in respect of the financial year beginning 1 July in one year and ending on 30 June the following year.
 - (5) No annual fee for maintenance of the Register is payable in respect of the financial year ending on 30 June in which the initial registration fee is payable.
@@ -773,8 +851,14 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 - (7) A charge, at the standard rate, is payable in respect of the following:
   - (a) the assessment of an application for the grant of an air operator certificate, with a minimum charge equal to 4 hours at the standard rate payable in advance:
   - (b) the assessment of an application for the renewal of, or any amendment to, an air operator certificate:
-  - (c) the monitoring of the holder of an air operator certificate:
+  - (c) the non-routine monitoring of the holder of an air operator certificate:
   - (d) the assessment of manuals, programmes, or approvals to ensure continued compliance with the conditions of an air operator certificate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(c): amended, on 1 July 2017, by [regulation 5(5)(a)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 <a id="DLM4868849"></a>
 
@@ -791,13 +875,21 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 - (9) A charge, at the standard rate, is payable in respect of the following:
   - (a) the assessment of an application for the grant of a certificate approving or authorising the construction, design, processing, or supply of aircraft or aircraft components, with a minimum charge equal to 2 hours at the standard rate payable in advance:
   - (b) the assessment of an application for the renewal of, or any amendment to, a certificate approving or authorising the construction, design, processing, or supply of aircraft or aircraft components:
-  - (c) the monitoring of a firm or person approved or authorised in respect of the construction, design, processing, or supply of aircraft or aircraft components:
+  - (c) the non-routine monitoring of a firm or person approved or authorised in respect of the construction, design, processing, or supply of aircraft or aircraft components:
   - (d) the assessment or approval of any amendment to a manual, programme, or approval to ensure the continued compliance with the conditions of a certificate of approval or authorisation held in respect of the construction, design, maintenance, processing, or supply of aircraft or aircraft components:
   - (e) the issue or renewal of, or any amendment to, a certificate of approval or authorisation in respect of a simulator:
   - (f) the grant or renewal of, or any amendment to, an approval or authorisation in respect of a training and checking organisation:
-  - (g) the monitoring of an approved training and checking organisation:
+  - (g) the non-routine monitoring of an approved training and checking organisation:
   - (h) the assessment of an application for the grant or renewal of, or any amendment to, a maintenance organisation certificate issued under rules made under the Act:
-  - (i) the monitoring of the holder of a maintenance organisation certificate issued under rules made under the Act.
+  - (i) the non-routine monitoring of the holder of a maintenance organisation certificate issued under rules made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9(c): amended, on 1 July 2017, by [regulation 5(5)(b)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+- Schedule 1 clause 9(g): amended, on 1 July 2017, by [regulation 5(5)(b)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+- Schedule 1 clause 9(i): amended, on 1 July 2017, by [regulation 5(5)(b)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 <a id="DLM4868851"></a>
 
@@ -805,7 +897,7 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 
 - (10) A charge, at the standard rate, is payable in respect of the following:
   - (a) the assessment of an application for, or the grant or renewal of, or any amendment to, a telecommunication service certificate, an air traffic service certificate, an aeronautical information service certificate, or an instrument flight procedure service certificate:
-  - (b) the monitoring of an air traffic services provider, an air navigation installation provider, or an instrument flight procedure service provider:
+  - (b) the non-routine monitoring of an air traffic services provider, an air navigation installation provider, or an instrument flight procedure service provider:
   - (c) the allocation of an ICAO location indicator or an ICAO aircraft operating agency designator:
   - (d) the registration of instrument flight procedures:
   - (e) the assessment of a radio frequency within those parts of the radio frequency spectrum specified in the following table:
@@ -836,6 +928,12 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
     | 960–1 215 | Radio navigation (DME, SSR) |
     | 5 000–5 250 | Radio navigation (MLS) |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10(b): amended, on 1 July 2017, by [regulation 5(5)(c)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
+
 <a id="DLM4868853"></a>
 
 ### Part 7 Aviation security
@@ -845,7 +943,13 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
     - (i) any provider of aviation security services:
     - (ii) any aerodrome security programme or procedure:
     - (iii) any other security programme or procedure that is required by or under the Act, or any person or organisation required to establish such a programme or procedure:
-  - (b) the monitoring of any programme, procedure, or person referred to in paragraph (a).
+  - (b) the non-routine monitoring of any programme, procedure, or person referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(b): amended, on 1 July 2017, by [regulation 5(5)(d)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 <a id="DLM4868854"></a>
 
@@ -853,7 +957,13 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
 
 - (12) A charge, at the standard rate, is payable in respect of the following:
   - (a) the assessment of an application for the grant or renewal of, or any amendment to, a certificate authorising the provision of meteorological services to civil aviation:
-  - (b) the monitoring of the holder of a meteorological certificate issued under rules made under the Act.
+  - (b) the non-routine monitoring of the holder of a meteorological certificate issued under rules made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12(b): amended, on 1 July 2017, by [regulation 5(5)(e)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 <a id="DLM4868855"></a>
 
@@ -868,8 +978,14 @@ The Civil Aviation Charges Regulations 1991 (SR 1991/25) are hereby revoked.
   - (f) any investigation carried out for the purpose of assessing an application for approval of any written examinations or their equivalents:
   - (g) any aeronautical study or safety review conducted for the purposes of rules made under the Act:
   - (h) any aeronautical study conducted to determine whether the proposed construction or alteration of a structure, or any other proposed activity, could constitute a hazard in navigable airspace.
-  - (i) any inspections or monitoring carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act for which a specific charge is not otherwise prescribed:
+  - (i) any non-routine monitoring for which a specific fee or charge is not otherwise prescribed, including any carried out under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Act:
   - (j) any assessment of an application in respect of the grant or renewal of, or any amendment to, any approval, or any monitoring, for any purpose under the Act or any rules made under the Act, that is carried out by any employee of the Authority and for which a fee or charge is not otherwise prescribed or fixed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13(i): replaced, on 1 July 2017, by [regulation 5(6)](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265110) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017 (LI 2017/107).
+
+</details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -929,6 +1045,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265100) (LI 2017/107)
 
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations (No 2) 2016](../2016/290-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-no-2-2016.md#DLM6977906) (LI 2016/290)
 
