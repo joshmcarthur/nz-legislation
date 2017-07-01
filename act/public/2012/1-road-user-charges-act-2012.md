@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 20 February 2012
 
@@ -138,6 +138,7 @@ The purpose of this Act is to—
 - (a) a trailer with a gross vehicle mass of 3 500 kilograms or less:
 - (b) any of the following for the period of the applicable exemption in respect of the vehicle or class of vehicle:
   - (i) light electric RUC vehicles exempted by an Order in Council made under [section 37](#DLM4075211):
+  - (ia) heavy electric RUC vehicles exempted by an Order in Council made under [section 37A](#DLM7345805):
   - (ii) any 1 or more classes of RUC vehicles specified by an Order in Council made under [section 38](#DLM4075212):
   - (iii) a particular RUC vehicle exempted by the RUC collector by notice in the *Gazette* under [section 39](#DLM4075214):
   - (iv) a light RUC vehicle exempted by the RUC collector under [section 40](#DLM4075215)
@@ -152,6 +153,11 @@ The purpose of this Act is to—
 **gross vehicle mass**, in relation to a RUC vehicle, has the same meaning as in Part 2 of the VDAM Rule 2002
 
 **GST** means goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+
+**heavy electric RUC vehicle** means a RUC vehicle with—
+
+- (a) a gross vehicle mass of more than 3 500 kilograms; and
+- (b) motive power wholly or partly derived from an external source of electricity
 
 **heavy RUC vehicle** means a motor vehicle or trailer with a gross vehicle mass of more than 3 500 kilograms
 
@@ -284,6 +290,8 @@ The purpose of this Act is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **exempt vehicle** paragraph (b)(ia): inserted, on 1 July 2017, by [section 21(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) **heavy electric RUC vehicle**: inserted, on 1 July 2017, by [section 21(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) **permit**: amended, on 5 December 2013, by [section 4](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624208) of the Road User Charges Amendment Act 2013 (2013 No 130).
 
 </details>
@@ -900,6 +908,25 @@ If the RUC collector is satisfied that the person held liable for a debt relatin
 - (b) may, from time to time, be amended to provide for a later date.
 
 1977 No 124 [s 24(1)(ga), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
+
+<a id="DLM7345805"></a>
+
+#### 37A Exemption of heavy electric RUC vehicles by Order in Council
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify the period during which road user charges are not payable in respect of heavy electric RUC vehicles.
+
+(2) The Minister must not recommend the making of an order under this section unless the Minister is satisfied that the purpose of the exemption is to encourage and support the uptake of heavy electric RUC vehicles.
+
+(3) An order made under this section must specify the date on which the period of exemption ends, and that date must be no later than,—
+
+- (a) in the case of the first order made under this section, 31 December 2025; and
+- (b) in the case of any subsequent order made under this section, the date that is 5 years after the date on which the period of exemption starts.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 1 July 2017, by [section 22](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005054) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
 
 <a id="DLM4075212"></a>
 
@@ -2452,6 +2479,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 4](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005047)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
