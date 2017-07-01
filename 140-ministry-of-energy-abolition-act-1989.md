@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -54,6 +54,18 @@ Title
 
 </details>
 
+<a id="DLM7345505"></a>
+
+#### 1AAA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7345525) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 1AAA: inserted, on 1 July 2017, by [section 10](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005035) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
+
 <a id="DLM1010703"></a>
 
 #### 1A Act binds the Crown
@@ -76,6 +88,8 @@ In this Act, unless the context otherwise requires,—
 
 **distribution** includes sale
 
+**EECA** means the Energy Efficiency and Conservation Authority established under [section 20](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54993) of the Energy Efficiency and Conservation Act 2000
+
 **energy** means work or heat that is or may be produced or derived from coal, electricity, gas, geothermal activity, petroleum, petroleum products, uranium, wind, biomass, sun, water, or any other fuel (including engine fuel) or any other source
 
 **engine fuel** means any gaseous or liquid fuel that can be used as a fuel for engines, and includes biofuel, diesel, petrol (which is called motor spirit in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996)), synthetic fuel, and blends of these
@@ -91,6 +105,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 1B: inserted, on 1 October 2008, by [section 4](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382710) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 1B **EECA**: inserted, on 1 July 2017, by [section 9](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005032) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 1B **engine fuel**: substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 1B **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -248,6 +263,8 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 - (ba) compliance by the Crown with New Zealand’s obligation, under Article 2 of the International Energy Agreement, to maintain the emergency reserve commitment set out in that Article; and
 - (c) the recovery of those levies.
 
+(2A) Despite subsections (1) and (2), levies recovered under [sections 23](#DLM195026) and [24](#DLM195028) may be applied for the purpose of meeting a portion of the costs of the EECA, in performing its functions and exercising its powers and duties under the [Energy Efficiency and Conservation Act 2000](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54947), where the size of the portion to be met by each levy under this Act is determined by the Minister.
+
 (3) Levies recovered under [section 24](#DLM195028) may be applied for the purpose of meeting the reasonable costs and expenses incurred by the Crown for the purpose set out in subsection (2)(ba) on and from 1 July 2013, even though subsection (2)(ba) commences after that date.
 
 (4) In this section, **International Energy Agreement** has the meaning given in [section 2](../1976/155-international-energy-agreement-act-1976.md#DLM440515) of the International Energy Agreement Act 1976.
@@ -260,8 +277,26 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 - Section 14(1)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 14(1)(c): amended, on 1 November 2010, by [section 159](../2010/116-electricity-industry-act-2010.md#DLM2634599) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 14(2)(ba): inserted, on 24 February 2015, by [section 4(1)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 14(2A): inserted, on 1 July 2017, by [section 11](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005037) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 14(3): inserted, on 24 February 2015, by [section 4(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 14(4): inserted, on 24 February 2015, by [section 4(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720914) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+
+</details>
+
+<a id="DLM7345511"></a>
+
+#### 14A Energy Efficiency and Conservation Authority consultation about request for appropriation
+
+(1) The EECA must, before submitting a request to the Minister seeking an appropriation of public money for the following year, or any change to an appropriation for the current year, that relates to costs that are intended to be recovered by way of a levy under [section 23](#DLM195026) or [24](#DLM195028), consult about that request with—
+
+- (a) those persons who are liable to pay the levy; and
+- (b) any other representatives of persons whom the EECA believes to be significantly affected by the levy.
+
+(2) The EECA must, at the time when the request is submitted, report to the Minister on the outcome of that consultation.
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 1 July 2017, by [section 12](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005038) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 
 </details>
 
@@ -375,28 +410,25 @@ provided that any person or body who or which has sold from such generation less
 
 #### 23 Gas levies
 
-(1) In this section, unless the context otherwise requires, expressions defined in the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) shall have the meanings so defined.
+(1) A gas retailer who sells piped gas must, not later than 30 days after the last day of March, June, September, and December in each year,—
 
-(2) Nothing in this section shall apply to gas sold for use as a feedstock or for the generation of electricity or to liquefied petroleum gas.
+- (a) supply the Secretary with a return of the energy content of all piped gas sold by the retailer during the preceding 3-month period ending with the last day of March, June, September, and December, respectively; and
+- (b) pay to the Secretary the levy for the relevant 3-month period calculated in accordance with this section and with regulations made under [section 33](#DLM195049).
 
-(3) Not later than 30 days after the last days of March, June, September, and December in each year—
+(2) The levy for the relevant 3-month period is payable, for each complete gigajoule of piped gas sold, at the rate or amount calculated or ascertained in accordance with this section and with regulations made under [section 33](#DLM195049).
 
-- (a) every person or body who or which sells piped gas to a gas retailer (whether or not that gas retailer is also a gas wholesaler); and
-- (b) every gas retailer who sells piped gas which is not subject to a levy pursuant to paragraph (a)—
+(3) However, the levy is not payable on, and a return is not required to include,—
 
-shall supply the Secretary with true and accurate returns of the energy content of all such gas that has been so sold during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section.
+- (a) piped gas of a prescribed type; or
+- (b) piped gas that is to be used for a prescribed purpose.
 
-(4) Notwithstanding anything in subsection (3), any person or body who or which has sold, during any period referred to in that subsection in respect of which a levy would, apart from this subsection, be payable under this section by that person or body, less than 10 000 gigajoules of gas need not supply a return, nor pay any levy, in respect of that period.
+(4) All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section must be made by the use of methods approved by the Secretary.
 
-(5) The levy payable on all piped gas that has been so sold during the said periods of 3 months shall be 2 cents for each complete gigajoule or such lesser amount for each complete gigajoule as may be prescribed.
-
-(6) All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made by the use of methods approved by the Secretary.
-
-1977 No 33 s 15K; 1987 No 97 s 3(1); 1988 No 134 s 3
+(5) In this section, unless the context otherwise requires, expressions defined in the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
-- Section 23: substituted, on 1 April 1993, by [section 58(2)](../1992/124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
+- Section 23: replaced, on 1 July 2017, by [section 13](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005040) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 
 </details>
 
@@ -567,9 +599,14 @@ under this section as witnesses have in courts of law.
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing, for levies that are payable under this Part,—
 
 - (a) amounts or rates of the levies; or
-- (b) formulas for calculating amounts or rates of the levies.
+- (b) methods of calculating or ascertaining amounts or rates of the levies.
 
-(2) However, an amount or rate prescribed, or calculated using a prescribed formula, must not exceed any maximum amount or rate set out in this Part.
+(1A) Regulations made under subsection (1) may—
+
+- (a) specify the periods for which amounts or rates of the levies apply; and
+- (b) include, in any prescribed method of calculating or ascertaining amounts or rates of the levies, provisions relating to any shortfall in recovering, or over-recovery of, the actual costs of EECA from a previous levy period.
+
+(2) However, an amount or rate prescribed, or calculated using a prescribed method, must not exceed any maximum amount or rate set out in this Part.
 
 (3) Before recommending that regulations be made under this section, the Minister must consult persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
 
@@ -578,6 +615,9 @@ under this section as witnesses have in courts of law.
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 24 February 2015, by [section 9](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720922) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 33(1)(b): amended, on 1 July 2017, by [section 14(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005041) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 33(1A): inserted, on 1 July 2017, by [section 14(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005041) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 33(2): amended, on 1 July 2017, by [section 14(3)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005041) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 33(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
@@ -985,6 +1025,7 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 - (eg) prescribing the records that are required to be kept under [section 35B](#DLM1661015) and the length of time they must be kept:
 - (eh) prescribing the form of search warrants issued under [section 37A](#DLM1661056):
 - (f) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
+- (faa) prescribing any matter that [section 23(3)](#DLM195026) provides is to be prescribed:
 - (fa) prescribing, in respect of the levy that is payable under [section 24](#DLM195028), the types of petroleum or engine fuels for which the levy is payable:
 - (g) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
@@ -1021,6 +1062,7 @@ It is hereby declared that the levies payable under this Part are exclusive of g
 - Section 35(1)(eg): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(eh): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(f): amended, on 28 July 1997, by [section 2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) of the Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50).
+- Section 35(1)(faa): inserted, on 1 July 2017, by [section 15](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7244901) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 35(1)(fa): inserted, on 24 February 2015, by [section 10(2)](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720925) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 35(1A): repealed, on 23 December 2008, by [section 5(3)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(2): added, on 7 May 1999, by [section 2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
@@ -1485,6 +1527,38 @@ After the commencement of this section, all regulations made under the Ministry 
 
 Notwithstanding the repeal of the Ministry of Energy Act 1977 effected by this Act, any levies that are, immediately before the commencement of this section, payable to the Secretary of Energy, shall from the commencement of this section, become payable to the Secretary as if they were payable under this Act.
 
+<a id="DLM7345525"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 1AAA](#DLM7345505)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2017, by [section 16](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005042) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+</details>
+
+<a id="DLM7345526"></a>
+
+## Part 1 Provisions relating to Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017
+
+<a id="DLM7345527"></a>
+
+#### 1 Provision in relation to Energy Efficiency and Conservation Authority consultation about request for appropriation
+
+[Section 14A](#DLM194794) applies to requests in respect of the financial year beginning 1 July 2018 and later financial years.
+
+<a id="DLM7345528"></a>
+
+#### 2 Provision in relation to gas levies
+
+(1) [Section 23](#DLM195026) (as in force immediately before commencement) continues to apply in respect of piped gas sold in the 3-month period ending with 30 June 2017.
+
+(2) A person, body, or gas retailer referred to in subsection (3) of [section 23](#DLM195026) (as in force immediately before commencement) remains liable to supply the Secretary, not later than 30 days after 30 June 2017, with the return and levy referred to in that subsection.
+
+(3) In this clause, **commencement** means 1 July 2017.
+
 <a id="DLM195059"></a>
 
 ## Schedule 1 Enactments amended
@@ -1789,6 +1863,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 2](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005029)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
@@ -1818,8 +1894,6 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 [Ministry of Energy (Abolition) Amendment Act 1998](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427276) (1998 No 68)
 
 [Ministry of Energy (Abolition) Amendment Act 1997](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410389) (1997 No 50)
-
-Gas Act 1992 (1992 No 124): [section 58(2)](../1992/124-gas-act-1992.md#DLM286566)
 
 Electricity Act 1992 (1992 No 122): [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137)
 
