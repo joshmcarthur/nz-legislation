@@ -10,9 +10,9 @@ gazetted: "2006-12-21"
 
 # Building (Accreditation of Building Consent Authorities) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2014-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/399/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2014
+**Version as at:** 1 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -74,15 +74,51 @@ In these regulations, unless the context requires otherwise,—
 - (o) [section 90](../../../act/public/2004/72-building-act-2004.md#DLM306844):
 - (p) [section 91](../../../act/public/2004/72-building-act-2004.md#DLM306847):
 - (q) [sections 93 to 95A](../../../act/public/2004/72-building-act-2004.md#DLM306850):
-- (r) [sections 102 to 104](../../../act/public/2004/72-building-act-2004.md#DLM306863):
+- (r) [section 102](../../../act/public/2004/72-building-act-2004.md#DLM306863):
+- (ra) [sections 103](../../../act/public/2004/72-building-act-2004.md#DLM306864) and [104](../../../act/public/2004/72-building-act-2004.md#DLM306865):
 - (s) [section 112](../../../act/public/2004/72-building-act-2004.md#DLM306875):
 - (t) [sections 164 to 166](../../../act/public/2004/72-building-act-2004.md#DLM307354):
-- (u) [sections 238 to 240](../../../act/public/2004/72-building-act-2004.md#DLM307892).
+- (u) [sections 238 to 240](../../../act/public/2004/72-building-act-2004.md#DLM307892)
+
+**specified New Zealand qualification** means any of the following qualifications offered by a New Zealand tertiary education provider:
+
+- (a) National Diploma in Building Control Surveying (Small Buildings):
+- (b) National Diploma in Building Control Surveying (Medium and Large Buildings):
+- (c) Diploma in Building Surveying:
+- (d) Diploma in Construction Management:
+- (e) Diploma in Construction:
+- (f) Diploma in Quantity Surveying:
+- (g) Diploma in Architectural Drafting:
+- (h) Diploma in Architectural Technology:
+- (i) Bachelor of Applied Technology - Building:
+- (j) Bachelor of Architecture:
+- (k) Bachelor of Architectural Studies:
+- (l) Bachelor of Building Science:
+- (m) Bachelor of Construction:
+- (n) Bachelor of Engineering:
+- (o) a qualification in the field of building design or construction—
+  - (i) at or above level 6 in the New Zealand Qualifications Framework administered by the New Zealand Qualifications Authority (established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); or
+  - (ii) equivalent to a qualification in subparagraph (i).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **building control function** paragraph (da): inserted, on 30 November 2013, by [regulation 4(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712739) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 - Regulation 3 **building control function** paragraph (q): amended, on 30 November 2013, by [regulation 4(2)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712739) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 3 **building control function** paragraph (r): replaced, on 1 July 2017, by [regulation 4(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049171) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 3 **building control function** paragraph (ra): inserted, on 1 July 2017, by [regulation 4(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049171) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 3 **specified New Zealand qualification**: inserted, on 1 July 2017, by [regulation 4(1)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049171) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
+
+<a id="DLM7325231"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM424695) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2017, by [regulation 5](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049179) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 
 </details>
 
@@ -92,39 +128,23 @@ In these regulations, unless the context requires otherwise,—
 
 (1) The criteria and standards that an applicant must meet to be accredited as a building consent authority are set out in [regulations 5 to 18](#DLM424680).
 
-(2) Applicants in the period starting on 1 February 2007 and ending on 30 November 2007 must—
+(2) *\[Revoked\]*
 
-- (a) meet the criteria and standards in [regulations 5 to 16](#DLM424680); and
-- (b) meet the criteria and standards in [regulation 17](#DLM424692) before 1 December 2010; and
-- (c) meet the criteria and standards in [regulation 18](#DLM424693) in the phased way required by subclause (4A) of this regulation (which requires full compliance before 1 December 2015).
+(3) *\[Revoked\]*
 
-(3) Applicants in the period starting on 1 December 2007 and ending on 30 November 2010 must—
+(4) *\[Revoked\]*
 
-- (a) meet the criteria and standards in [regulations 5 to 16](#DLM424680); and
-- (b) meet the criteria and standards in [regulation 17](#DLM424692) before 1 December 2010; and
-- (c) meet the criteria and standards in [regulation 18](#DLM424693) in the phased way required by subclause (4A) of this regulation (which requires full compliance before 1 December 2015).
+(4A) *\[Revoked\]*
 
-(4) Applicants in the period starting on 1 December 2010 and ending on 30 November 2015 must—
-
-- (a) meet the criteria and standards in [regulations 5 to 17](#DLM424680); and
-- (b) meet the criteria and standards in [regulation 18](#DLM424693) in the phased way required by subclause (4A) of this regulation (which requires full compliance before 1 December 2015).
-
-(4A) An applicant specified in subclause (2), (3), or (4) meets the criteria and standards in [regulation 18](#DLM424693) in the phased way required by this subclause if, before each date stated in each of the following paragraphs, the applicant has a system for ensuring that not less than the proportion stated in that paragraph of the applicant's employees and contractors to whom regulation 18 applies complies with regulation 18(2)(a), (b), or (c):
-
-- (a) 1 December 2013—one-third of them:
-- (b) 1 December 2014—two-thirds of them:
-- (c) 1 December 2015—all of them.
-
-(5) Applicants on or after 1 December 2015 must meet the criteria and standards in [regulations 5 to 18](#DLM424680).
+(5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(2)(c): amended, on 30 November 2013, by [regulation 5(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712742) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Regulation 4(3)(c): amended, on 30 November 2013, by [regulation 5(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712742) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Regulation 4(4): amended, on 30 November 2013, by [regulation 5(2)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712742) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Regulation 4(4)(b): amended, on 30 November 2013, by [regulation 5(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712742) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Regulation 4(4A): inserted, on 30 November 2013, by [regulation 5(3)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712742) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Regulation 4(5): amended, on 30 November 2013, by [regulation 5(4)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712742) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 4(2): revoked, on 1 July 2017, by [regulation 6](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049181) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 4(3): revoked, on 1 July 2017, by [regulation 6](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049181) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 4(4): revoked, on 1 July 2017, by [regulation 6](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049181) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 4(4A): revoked, on 1 July 2017, by [regulation 6](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049181) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 4(5): revoked, on 1 July 2017, by [regulation 6](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049181) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 
 </details>
 
@@ -135,18 +155,77 @@ In these regulations, unless the context requires otherwise,—
 The policies, procedures, and systems required by these regulations must be—
 
 - (a) written or electronic; and
-- (b) appropriate for their purposes.
+- (b) appropriate for their purposes; and
+- (c) implemented in a consistent and effective manner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(b): amended, on 1 July 2017, by [regulation 7(1)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049182) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 5(c): inserted, on 1 July 2017, by [regulation 7(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049182) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
 
 <a id="DLM424681"></a>
 
-#### 6 Building consent authority's observance of policies, procedures, and systems
+#### 6 Building consent authority's decisions under policies, procedures, and systems
 
 A building consent authority must record—
 
-- (a) the means by which it ensures that it implements effectively the policies, procedures, and systems required by these regulations; and
+- (a) *\[Revoked\]*
 - (b) the decisions it makes under the policies, procedures, and systems required by these regulations; and
 - (c) the reasons for the decisions; and
 - (d) the outcomes of the decisions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6 heading: amended, on 1 July 2017, by [regulation 8(1)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049183) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 6(a): revoked, on 1 July 2017, by [regulation 8(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049183) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
+
+<a id="DLM7325232"></a>
+
+#### 6A Notice
+
+(1) A building consent authority must have a system for notifying the building consent accreditation body and the Ministry of any of the following matters within 20 working days of the matter taking place:
+
+- (a) a significant change in the legal, commercial, or organisational status of the building consent authority or the wider organisation in which it operates:
+- (b) the departure of the building consent authority’s authorised representative or responsible manager:
+- (c) in any one quarter of a calendar year, a reduction of 25% or more of employees doing technical jobs who are not replaced with employees who have equivalent qualifications and competence:
+- (d) a transfer under [section 233](../../../act/public/2004/72-building-act-2004.md#DLM307885) or [244](../../../act/public/2004/72-building-act-2004.md#DLM308204) of the Act of—
+  - (i) 1 or more functions of the building consent authority to another building consent authority:
+  - (ii) 1 or more functions of another building consent authority to the building consent authority:
+- (e) an arrangement being made under [section 213](../../../act/public/2004/72-building-act-2004.md#DLM307856) of the Act for—
+  - (i) another building consent authority to perform a significant amount of the functions of the building consent authority:
+  - (ii) the building consent authority to perform a significant amount of the functions of another building consent authority:
+- (f) a material amendment to the building consent authority’s policies, procedures, or systems required by these regulations.
+
+(2) A building consent authority that is not a territorial authority or a regional authority must also have a system for notifying the building consent accreditation body and the Ministry of any of the following matters within 20 working days of the matter taking place:
+
+- (a) any professional misconduct of the building consent authority or its management (including conduct that may give rise to a professional misconduct action being taken by a professional association):
+- (b) a civil claim being made against the building consent authority or its management in relation to contract or tort:
+- (c) a conviction of, or pending proceedings against, the building consent authority or its management, in New Zealand or in another country, for—
+  - (i) a crime involving dishonesty:
+  - (ii) a building control offence.
+
+(3) In this regulation,—
+
+**building control offence** means an offence against any of the following Acts or against any regulations or orders made under those Acts:
+
+- (a) [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
+- (b) [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058):
+- (c) [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264):
+- (d) [Weathertight Homes Resolution Services Act 2006](../../../act/public/2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529)
+
+**crime involving dishonesty** has the same meaning as in [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
+
+**management**, in relation to a building consent authority, means the chief executive officer and every manager or director who is responsible for directing or controlling the building control functions of the authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 July 2017, by [regulation 9](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049184) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
 
 <a id="DLM424682"></a>
 
@@ -194,7 +273,7 @@ A building consent authority must have a system for allocating its building cont
 
 (1) A building consent authority must have a system for establishing the competence of a person who applies to it for employment as an employee performing building control functions.
 
-(2) A building consent authority must have a system for assessing annually (or more regularly) the competence of its employees performing building control functions.
+(2) A building consent authority must have a system for assessing annually (or more frequently) the competence of its employees performing building control functions.
 
 (3) The competence assessment system must cover the following:
 
@@ -210,6 +289,7 @@ A building consent authority must have a system for allocating its building cont
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(2): amended, on 1 July 2017, by [regulation 10](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7099704) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 - Regulation 10(2): amended, on 30 November 2013, by [regulation 6](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712743) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 
 </details>
@@ -222,13 +302,19 @@ A building consent authority must have a system for allocating its building cont
 
 (2) The system must cover the following:
 
-- (a) making regular training needs assessments; and
+- (a) making annual (or more frequent) training needs assessments; and
 - (b) preparing training plans that specify the training outcomes required; and
 - (c) ensuring that employees receive the training agreed for them; and
 - (d) monitoring and reviewing employees' application of the training they have received, including by observing relevant activities; and
 - (e) supervising employees under training; and
 - (f) recording employees' qualifications, experience, and training; and
 - (g) recording continuing training information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(a): amended, on 1 July 2017, by [regulation 11](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049190) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
 
 <a id="DLM424687"></a>
 
@@ -243,7 +329,13 @@ A building consent authority must have a system for allocating its building cont
 - (c) making written or electronic agreements with contractors; and
 - (d) recording contractors' qualifications; and
 - (e) monitoring and reviewing contractors' performance; and
-- (f) regularly assessing contractors' competence.
+- (f) annually (or more frequently) assessing contractors' competence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2)(f): amended, on 1 July 2017, by [regulation 12](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7099705) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
 
 <a id="DLM424688"></a>
 
@@ -303,24 +395,24 @@ A building consent authority must have a system for providing, and for ensuring 
 
 #### 17 Assuring quality
 
-(1) A building consent authority must have a system for assuring the quality of its performance of its building control functions.
+(1) A building consent authority must have a system for assuring the quality of its performance of its building control functions and of the policies, procedures, and systems required by these regulations.
 
 (2) The quality assurance system must cover the following:
 
-- (a) the policies, procedures, and systems described in [regulations 5 to 16](#DLM424680); and
+- (a) the policies, procedures, and systems described in [regulations 5 to 16](#DLM424680) and [18](#DLM424693); and
 - (b) the policy on quality; and
 - (c) the procedure for ensuring that the building consent authority operates within its scope of accreditation; and
-- (d) the procedure for the building consent authority's management to review the authority's performance; and
+- (d) the procedure for the building consent authority's management to review annually (or more frequently) the authority's performance; and
 - (e) the procedure for continuous improvement in the performance of the building consent authority's functions; and
 - (f) *\[Revoked\]*
 - (g) *\[Revoked\]*
-- (h) the procedure for ensuring that an internal audit of every building control function occurs within 12 months of the completion of the last internal audit of the function; and
+- (h) the procedure for ensuring that an internal audit of every building control function occurs annually (or more frequently); and
 - (i) the procedure for identifying and managing conflicts of interest; and
-- (j) the procedure for communicating with internal and external persons; and
+- (j) the procedure for communicating with internal and external persons.
 - (k) *\[Revoked\]*
 - (l) *\[Revoked\]*
 - (m) *\[Revoked\]*
-- (n) the procedure for the building consent authority's management to review the effectiveness of the authority's quality assurance system.
+- (n) *\[Revoked\]*
 
 (3) A building consent authority must record who is responsible for managing its quality assurance system.
 
@@ -337,19 +429,25 @@ A building consent authority must have a system for providing, and for ensuring 
   - (i) the authority's quality assurance system; or
   - (ii) the contractor's quality assurance system.
 
-(5) A building consent authority must have a system for periodically—
+(5) A building consent authority must have a system for annually (or more frequently)—
 
 - (a) reviewing its quality assurance system; and
 - (b) making appropriate changes in the quality assurance system.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(1): amended, on 1 July 2017, by [regulation 13(1)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049191) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 17(2)(a): amended, on 1 July 2017, by [regulation 13(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049191) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+- Regulation 17(2)(d): amended, on 1 July 2017, by [regulation 13(3)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049191) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 - Regulation 17(2)(f): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 - Regulation 17(2)(g): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 17(2)(h): amended, on 1 July 2017, by [regulation 13(4)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049191) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 - Regulation 17(2)(k): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 - Regulation 17(2)(l): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
 - Regulation 17(2)(m): revoked, on 30 November 2013, by [regulation 8(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 17(2)(n): revoked, on 1 July 2017, by [regulation 13(5)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049191) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 - Regulation 17(3A): inserted, on 1 March 2014, by [regulation 8(2)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712601) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 17(5): amended, on 1 July 2017, by [regulation 13(6)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049191) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 
 </details>
 
@@ -357,188 +455,197 @@ A building consent authority must have a system for providing, and for ensuring 
 
 #### 18 Requiring technical qualifications
 
-(1) Subclause (2) applies to a building consent authority's employees and contractors who perform the authority's building control functions by doing a technical job, unless—
+(1) A building consent authority must have a system for ensuring that each employee and contractor who performs the authority’s building control functions by doing a technical job—
 
-- (a) they are the building consent authority's contractors, are specialist contractors, and their competence is established and their qualifications are recorded by the building consent authority's (contractor choice and use) system required by [regulation 12](#DLM424687); or
-- (b) they are employees or contractors who have been identified and recorded by the building consent authority's (particular circumstances) system required by subclause (3).
+- (a) has an appropriate specified New Zealand qualification; or
+- (b) is working towards having an appropriate specified New Zealand qualification within a reasonable time; or
+- (c) has an appropriate foreign qualification recognised in New Zealand that is equivalent to a specified New Zealand qualification.
 
-(2) The building consent authority must have a system for ensuring that each employee or contractor to whom this subclause applies—
-
-- (a) has an appropriate New Zealand qualification; or
-- (b) is working towards having an appropriate New Zealand qualification within a reasonable time; or
-- (c) has an appropriate foreign qualification recognised in New Zealand.
+(2) However, subclause (1) does not apply in respect of employees and contractors identified and recorded by the building consent authority's system required by subclause (3).
 
 (3) The building consent authority must have a system for—
 
-- (a) establishing particular circumstances that would make it both unreasonable and impractical for the building consent authority to be required to have a system for ensuring that employees or contractors with those circumstances comply with subclause (2)(a), (b), or (c); and
+- (a) establishing circumstances of employees and contractors that would make it unreasonable and impractical for the authority to implement the system referred to in subclause (1) in respect of those employees and contractors; and
 - (b) identifying and recording which employees and contractors have those circumstances.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18(1): replaced, on 30 November 2013, by [regulation 9(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712745) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Regulation 18(2): amended, on 30 November 2013, by [regulation 9(2)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712745) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Regulation 18(3): inserted, on 30 November 2013, by [regulation 9(3)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712745) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 18: replaced, on 1 July 2017, by [regulation 14](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049192) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 
 </details>
 
 <a id="DLM424694"></a>
 
-#### 19 Application for accreditation
+#### 19 Fees
 
-An application under [section 253](../../../act/public/2004/72-building-act-2004.md#DLM308220) of the Act must contain the information requested—
+(1) The fees set out in [Schedule 2](#DLM7325242) are payable in respect of the matters to which they relate.
 
-- (a) in the form in the [Schedule](#DLM424695); and
-- (b) in requests made by the building consent accreditation body after the form is submitted.
-
-<a id="DLM424695"></a>
-
-## Schedule Application form for accreditation as building consent authority
-
-[r 19](#DLM424694)
-
-<a id="DLM424696"></a>
-
-### Form Application form for accreditation as building consent authority
-
-[Section 253](../../../act/public/2004/72-building-act-2004.md#DLM308220), Building Act 2004
-
-###### Details of organisation applying
-
-Full name:
-
-Physical address:
-
-Postal address:
-
-Email address:
-
-Telephone number:
-
-Fax number:
-
-###### Details of person who authorised application
-
-Full name:
-
-Role in organisation:
-
-Signature:
-
-###### Details of person responsible for application
-
-Full name:
-
-Role in organisation:
-
-Signature:
-
-###### Date of application
-
-###### Legal status of organisation
-
-###### Details of ownership of organisation
-
-###### Information required for purposes of assessing organisation against criteria and standards
-
-Please state the scope of accreditation for which the organisation is applying (*to be answered only by organisations that are not territorial authorities or regional authorities*).
-
-Please state which of the following are the primary areas of building control function work done by the organisation:
-
-- (a) residential; and
-- (b) commercial; and
-- (c) industrial; and
-- (d) dams.
-
-Please state any changes in the following areas of building control function work in the organisation in the 24 months immediately before the date of the application:
-
-- (a) residential; and
-- (b) commercial; and
-- (c) industrial; and
-- (d) dams.
-
-Please state approximately how many of the following the organisation issues or performs annually:
-
-- (a) building consents for residential work; and
-- (b) building consents for commercial work; and
-- (c) building consents for industrial work; and
-- (d) building consents for dams; and
-- (e) inspections; and
-- (f) notices to fix; and
-- (g) code compliance certificates; and
-- (h) compliance schedules.
-
-Please state the number of employees directly involved in building control function work part-time.
-
-Please state the number of employees directly involved in building control function work full-time.
-
-Please state the following information for every contractor and technical consultant directly involved in building control function work:
-
-- (a) name; and
-- (b) function or role; and
-- (c) contact details.
-
-Please state the following information about the equipment the organisation has for building control function work:
-
-- (a) name, ie, whatever is available of description, make, model, range, and unique identifier; and
-- (b) quantity; and
-- (c) information that the organisation considers that the building consent accreditation body should know about the equipment.
-
-Please attach 1 copy of a list of building consents, code compliance certificates, and notices to fix issued by the organisation in the 12 months immediately before the date of the application. The list must include the following information:
-
-- (a) property address; and
-- (b) consent number; and
-- (c) description of work; and
-- (d) total value of work.
-
-Please attach 1 copy of the organisation's current organisational chart.
-
-Please attach 1 copy of a document showing relevant delegations and responsibilities.
-
-Please attach 1 copy of the organisation's policies and procedures on building control function work.
-
-Please attach 1 copy of the following documents as they relate to the organisation's building control function work:
-
-- (a) technical skills matrices for employees and contractors; and
-- (b) employee training records and plans; and
-- (c) written and electronic contracts for performing building control function work; and
-- (d) results of previous accreditation assessments (if any).
-
-Please attach 1 copy of the organisation's quality assurance system.
-
-Please attach 1 copy of the organisation's system for ensuring that persons doing technical jobs have, or are working towards having within a reasonable time, appropriate qualifications.
-
-Please read [regulations 5 to 18](#DLM424680) of the Building (Accreditation of Building Consent Authorities) Regulations 2006. The building consent accreditation body assesses your application against the criteria and standards in the regulations.
-
-However, you do not have to comply with all the regulations at once.
-
-If you apply in the period starting on 1 February 2007 and ending on 30 November 2007, you must—
-
-- (a) meet the criteria and standards in [regulations 5 to 16](#DLM424680); and
-- (b) meet the criteria and standards in [regulation 17](#DLM424692) before 1 December 2010; and
-- (c) meet the criteria and standards in [regulation 18](#DLM424693) in the phased way required by [regulation 4(4A)](#DLM424679) (which requires full compliance before 1 December 2015).
-
-If you apply in the period starting on 1 December 2007 and ending on 30 November 2010, you must—
-
-- (a) meet the criteria and standards in [regulations 5 to 16](#DLM424680); and
-- (b) meet the criteria and standards in [regulation 17](#DLM424692) before 1 December 2010; and
-- (c) meet the criteria and standards in [regulation 18](#DLM424693) in the phased way required by [regulation 4(4A)](#DLM424679) (which requires full compliance before 1 December 2015).
-
-If you apply in the period starting on 1 December 2010 and ending on 30 November 2015, you must—
-
-- (a) meet the criteria and standards in [regulations 5 to 17](#DLM424680); and
-- (b) meet the criteria and standards in [regulation 18](#DLM424693) in the phased way required by [regulation 4(4A)](#DLM424679) (which requires full compliance before 1 December 2015).
-
-If you apply on or after 1 December 2015, you must meet the criteria and standards in [regulations 5 to 18](#DLM424680).
-
-You might have information that is additional to the information you have already provided, that is relevant to the regulations you must comply with, and that you think would help the building consent accreditation body to assess your application. If so, please set it out here.
+(2) The fees set out in [Schedule 2](#DLM7325242) are exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 30 November 2013, by [regulation 10(1)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712746) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Schedule: amended, on 30 November 2013, by [regulation 10(2)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712746) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
-- Schedule: amended, on 30 November 2013, by [regulation 10(3)](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712746) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013 (SR 2013/456).
+- Regulation 19: replaced, on 1 July 2017, by [regulation 14](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049192) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
 
 </details>
+
+<a id="DLM424695"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#DLM7325231)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 1 July 2017, by [regulation 15](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049146) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
+
+<a id="DLM7325239"></a>
+
+## Part 1 Provisions relating to Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017
+
+<a id="DLM7325240"></a>
+
+#### 1 Administrative overhead cost
+
+(1) This clause applies if a building consent authority has been granted accreditation before commencement.
+
+(2) In the case of the first audit of the building consent authority to take place on or after commencement,—
+
+- (a) for the purposes of [clause 6(1)](#DLM7325255) of Schedule 2, the date that the building consent authority was originally granted accreditation is deemed to be commencement; and
+- (b) for the purposes of [clause 6(2)](#DLM7325255) of Schedule 2, the date that the previous audit took place is deemed to be commencement.
+
+(3) In this clause, **commencement** means 1 July 2017.
+
+<a id="DLM7325242"></a>
+
+## Schedule 2 Fees
+
+[r 19](#DLM424694)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 July 2017, by [regulation 15](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049146) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
+
+<a id="DLM7325243"></a>
+
+## Part 1 Fees payable
+
+<a id="DLM7325244"></a>
+
+#### 1 Accreditation application fee
+
+The accreditation application fee payable by an applicant in connection with an application made under [section 250](../../../act/public/2004/72-building-act-2004.md#DLM308215) of the Act is the amount calculated in accordance with the following formula:
+
+a + b + c = d
+
+where—
+
+*a* is the personnel cost calculated in accordance with [clause 3](#DLM7325249) of Part 2
+
+*b* is the technical expert cost calculated in accordance with [clause 4](#DLM7325252) of Part 2
+
+*c* is the disbursement cost calculated in accordance with [clause 5](#DLM7325254) of Part 2
+
+*d* is the amount payable.
+
+<a id="DLM7325246"></a>
+
+#### 2 Audit fee
+
+The audit fee payable by a building consent authority in connection with an audit conducted under [section 249](../../../act/public/2004/72-building-act-2004.md#DLM308212) of the Act is the amount calculated in accordance with the following formula:
+
+a + b + c + d = e
+
+where—
+
+*a* is the personnel cost calculated in accordance with [clause 3](#DLM7325249) of Part 2
+
+*b* is the technical expert cost calculated in accordance with [clause 4](#DLM7325252) of Part 2
+
+*c* is the disbursement cost calculated in accordance with [clause 5](#DLM7325254) of Part 2
+
+*d* is the administrative overhead cost calculated in accordance with [clause 6](#DLM7325255) of Part 2
+
+*e* is the amount payable.
+
+<a id="DLM7325248"></a>
+
+## Part 2 Calculation of costs
+
+<a id="DLM7325249"></a>
+
+#### 3 Personnel cost
+
+(1) The personnel cost is calculated in accordance with the following formula:
+
+(a × $215) + (b × $105)
+
+where—
+
+*a* is the sum of the number of hours (including part-hours) spent by each building consent accreditation body staff member performing the accreditation assessment or the audit (as applicable)
+
+*b* is the sum of the number of hours (including part-hours) spent by each building consent accreditation body staff member travelling for the purpose of performing the accreditation assessment or the audit (as applicable).
+
+(2) However, the maximum amount of the personnel cost in respect of any one building consent accreditation body staff member for any one day is capped at $1,720.
+
+(3) For the purposes of this clause and [clause 5](#DLM7325254), **performing the accreditation assessment or the audit** may include the following (as applicable):
+
+- (a) accepting and processing an application for accreditation:
+- (b) desk-based document review:
+- (c) on-site pre-assessment meeting:
+- (d) on-site assessment, including witnessing and auditing and engagement on corrective actions:
+- (e) report writing:
+- (f) following up on an audit, including corrective actions:
+- (g) confirmation of accreditation (or revocation) proceedings:
+- (h) any follow-up on-site assessment required.
+
+<a id="DLM7325252"></a>
+
+#### 4 Technical expert cost
+
+(1) The technical expert cost is calculated in accordance with the following formula:
+
+(a × $156) + (b × $105)
+
+where—
+
+*a* is the sum of the number of hours (including part-hours) spent by each building consent accreditation body technical expert supporting the accreditation assessment or the audit (as applicable)
+
+*b* is the sum of the number of hours (including part-hours) spent by each building consent accreditation body technical expert travelling for the purpose of supporting the accreditation assessment or the audit (as applicable).
+
+(2) However, the maximum amount of the technical expert cost in respect of any one building consent accreditation body technical expert for any one day is capped at $1,248.
+
+<a id="DLM7325254"></a>
+
+#### 5 Disbursement cost
+
+The disbursement cost is the actual and reasonable costs incurred by—
+
+- (a) each building consent accreditation body staff member in connection with performing the accreditation assessment or the audit (as applicable), including accommodation and travel costs; and
+- (b) each building consent accreditation body technical expert in connection with supporting the accreditation assessment or the audit (as applicable), including accommodation and travel costs.
+
+<a id="DLM7325255"></a>
+
+#### 6 Administrative overhead cost
+
+(1) If the building consent authority has not had a previous audit, the administrative overhead cost is calculated in accordance with the following formula:
+
+a × $106.25
+
+where—
+
+*a* is the number of whole months since the date that the building consent authority was originally granted accreditation.
+
+(2) If the building consent authority has had a previous audit, the administrative overhead cost is calculated in accordance with the following formula:
+
+b × $106.25
+
+where—
+
+*b* is the number of whole months since the date that the previous audit took place.
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
@@ -561,5 +668,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049164) (LI 2017/14)
 
 [Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013](../2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM5712731) (SR 2013/456)
