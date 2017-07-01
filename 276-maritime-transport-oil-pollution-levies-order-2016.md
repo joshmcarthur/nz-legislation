@@ -10,7 +10,9 @@ gazetted: "2016-11-24"
 
 # Maritime Transport (Oil Pollution Levies) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/276/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/276/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 21st day of November 2016
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Transport.
 
 This order is made under [section 333(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337853) of the Maritime Transport Act 1994—
 
@@ -320,118 +328,107 @@ The [Maritime Transport (Oil Pollution Levies) Order 2013](https://github.com/jo
 
 ### Levies for part year: 1 January 2017 to 30 June 2017
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
+
+</details>
+
 <a id="DLM7016512"></a>
 
 #### 23 Definition
 
-In [clauses 24 to 29](#DLM7016506), **Period** means the period beginning on 1 January 2017 and ending on 30 June 2017.
+<details><summary>Amendment history</summary>
+
+- Clause 23: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7016506"></a>
 
 #### 24 Oil pollution levies for Period: contributing ships
 
-(1) Oil pollution levies are imposed for the Period with respect to every contributing ship within 1 or more classes specified in the first column of the [Schedule](#DLM7016516).
+<details><summary>Amendment history</summary>
 
-(2) Oil pollution levies for the Period for a ship that belongs to a class or classes specified in the first column of the [Schedule](#DLM7016516) are calculated as set out in the second column of the Schedule in the corresponding row or rows, but with the following modifications:
+- Clause 24: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
 
-- (a) in the case of a domestic oil tanker carrying non-persistent or persistent oil as cargo, substituting “in the Period” for “in the year” in each place:
-- (b) in the case of a ship in the class “Domestic ship using bunker fuel (other than a New Zealand fishing vessel)”, substituting “131.61” for “265.40”:
-- (c) in the case of a ship in the class “New Zealand fishing vessel”, substituting “31.13” for “62.78”.
+</details>
 
-(3) For a domestic ship, an oil pollution levy is a single levy for the Period.
-
-(4) For a domestic oil tanker, an oil pollution levy with respect to carrying oil as cargo is to be determined initially on the basis of an estimate of oil to be carried as cargo in the Period and to be adjusted at the end of the Period to reflect the actual amount carried.
-
-(5) For a foreign ship, an oil pollution levy is a per entry levy payable on each entry during the Period of the ship into a New Zealand port from outside the harbour limits of that port.
+*\[Revoked\]*
 
 <a id="DLM7016774"></a>
 
 #### 25 Oil pollution levies for Period: contributing oil sites
 
-An oil pollution levy is imposed for the Period with respect to every contributing oil site within one of the following classes in the amount specified:
+<details><summary>Amendment history</summary>
 
-- (a) for a FPSO, $42,242.92:
-- (b) for an offshore installation that is not an FPSO, $4,407.92:
-- (c) for an oil pipeline, $4,407.92:
-- (d) for an exploration oil well, $4,407.92.
+- Clause 25: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7016508"></a>
 
 #### 26 Capability levies for Period: contributing ships
 
-(1) Capability levies are imposed for the Period with respect to every contributing ship within 1 or more classes specified in the first column of the [Schedule](#DLM7016516).
+<details><summary>Amendment history</summary>
 
-(2) Capability levies for the Period for a ship that belongs to a class or classes specified in the first column of the [Schedule](#DLM7016516) are calculated as set out in the third column of the Schedule in the corresponding row or rows, but with the following modifications:
+- Clause 26: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
 
-- (a) in the case of a domestic oil tanker carrying non-persistent or persistent oil as cargo, substituting “in the Period” for “in the year” in each place:
-- (b) in the case of a ship in the class “Domestic ship using bunker fuel (other than a New Zealand fishing vessel)”, substituting “73.29” for “147.79”:
-- (c) in the case of a ship in the class “New Zealand fishing vessel”, substituting “17.34” for “34.96”.
+</details>
 
-(3) For a domestic ship, a capability levy is a single levy for the Period.
-
-(4) For a domestic oil tanker, a capability levy with respect to carrying oil as cargo is to be determined initially on the basis of an estimate of oil to be carried as cargo in the Period and to be adjusted at the end of the Period to reflect the actual amount carried.
-
-(5) For a foreign ship, a capability levy is a per entry levy payable on each entry during the Period of the ship into a New Zealand port from outside the harbour limits of that port.
+*\[Revoked\]*
 
 <a id="DLM7016775"></a>
 
 #### 27 Capability levies for Period: contributing oil sites
 
-A capability levy is imposed for the Period with respect to every contributing oil site within one of the following classes in the amount specified:
+<details><summary>Amendment history</summary>
 
-- (a) for an FPSO, $9,825.57:
-- (b) for an offshore installation that is not an FPSO, $139.35:
-- (c) for an oil pipeline, $112.07:
-- (d) for an oil exploration well, $31.24.
+- Clause 27: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7016776"></a>
 
 #### 28 Reduced proportional levy where use arises after 1 January 2017
 
-(1) Despite [clauses 24 to 27](#DLM7016506), a levy imposed under one of those clauses for the Period in respect of a domestic ship or a contributing oil site is to be reduced to a proportional amount calculated in accordance with subclause (2) if,—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of a domestic ship, its first ever entry into a New Zealand port occurred after 1 January in the Period; and
-- (b) in the case of a contributing oil site, it first commenced operation after 1 January in the Period.
+- Clause 28: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
 
-(2) The amount of the reduced proportional levy is to be calculated in accordance with the following formula:
+</details>
 
-FullLevy × DaysLeftinPeriod ÷ 181
-
-where—
-
-*FullLevy* is the levy otherwise determined under the applicable clause of [clauses 24 to 27](#DLM7016506)
-
-*DaysLeftinPeriod* is the number of days remaining in the Period from and including, in the case of a domestic ship, the date of the ship’s first ever entry into a New Zealand port and, in the case of a contributing oil site, the date on which it first commenced operation.
+*\[Revoked\]*
 
 <a id="DLM7016778"></a>
 
 #### 29 Application of clauses 14 to 17, 20, and 21 in relation to levies under clauses 24 to 28
 
-[Clauses 14 to 17](#DLM7016711), [20](#DLM7016713), and [21](#DLM7016715) apply with respect to levies payable under [clauses 24 to 28](#DLM7016506) with any modifications that the circumstances require, including the following:
+<details><summary>Amendment history</summary>
 
-- (a) a reference to a year is to be read as a reference to the Period:
-- (b) a reference to an annual levy is to be read as a reference to a single levy for the Period:
-- (c) references to [clauses 6 to 10](#DLM7016502) are to be read as references to [clauses 24 to 28](#DLM7016506), respectively:
-- (d) “365” is to be read as “181”:
-- (e) “DaysLeftinYear” is to be read as “DaysLeftinPeriod”.
+- Clause 29: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7016779"></a>
 
 #### 30 Refund of part of former annual levy
 
-(1) The Director must refund out of an annual levy paid under the [Maritime Transport (Oil Pollution Levies) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) (the **former order**) for the year beginning on 1 July 2016 the amount that is in excess of the portion of the levy that is attributable to the period beginning on 1 July 2016 and ending on 31 December 2016 (the **part-year**).
+<details><summary>Amendment history</summary>
 
-(2) The following examples are only illustrative. Subclause (1) prevails over the examples and is not limited by them.
+- Clause 30: revoked, on the close of 30 June 2017, by [clause 3](#DLM7016724).
 
-**Example**
+</details>
 
-**Examples**
-
-In the case of a levy under the former order that is calculated in relation to the number of tonnes of cargo carried by a ship, the portion of it attributable to the part-year would ordinarily be the product of the per tonne rate and the cargo carried during the part-year.
-
-In the case of a levy under the former order that is calculated in relation to the gross tons of a ship, the portion of it attributable to the part-year would ordinarily be proportionate to the relationship between the number of days in the part-year (184 days) and the number of days in the entire year (365 days), that is, 184/365 of the levy paid.
-
-For contributing oil sites, the levy rate under clause 25 of this order is equivalent to that under clause 5 of the former order. Therefore, the refund with regard to a levy paid under clause 5 of the former order will ordinarily be equal to (and be applied in accordance with clause 19 to fully pay) the levy owing under clause 25.
+*\[Revoked\]*
 
 <a id="DLM7016516"></a>
 
@@ -451,25 +448,24 @@ For contributing oil sites, the levy rate under clause 25 of this order is equiv
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7016784"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order comes into force on 1 January 2017. It revokes and replaces the [Maritime Transport (Oil Pollution Levies) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) (the **former order**). It imposes capability levies for the period from 1 January 2017 to 30 June 2022. The rates of these levies for contributing oil sites are the same as for comparable levies under the former order. For ships, the new rates of these levies range from 74% to 898% of the rates for comparable levies under the former order. The order also continues oil pollution levies (with the same rates as in the former order for contributing oil sites and new rates for ships) applicable from 1 January 2017. For ships, the new rates range from 32% to 365% of the ones under the former order.
-
-**Regulatory impact statement**
-
-The Ministry of Transport produced a regulatory impact statement in June 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.transport.govt.nz/assets/Uploads/About/Documents/RIS-Revision-of-New-Zealands-Oil-Pollution-Levy.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 November 2016.
 
-This order is administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Maritime Transport (Oil Pollution Levies) Order 2016 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Maritime Transport (Oil Pollution Levies) Order 2016 (LI 2016/276): [clause 3](#DLM7016724)
