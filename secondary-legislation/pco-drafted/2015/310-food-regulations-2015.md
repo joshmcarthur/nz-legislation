@@ -10,7 +10,9 @@ gazetted: "2015-12-10"
 
 # Food Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2015-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 7th day of December 2015
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 2(1)](../../../act/public/2014/32-food-act-2014.md#DLM6087002), [8(3)](../../../act/public/2014/32-food-act-2014.md#DLM2995824), [43](../../../act/public/2014/32-food-act-2014.md#DLM3435502), [76](../../../act/public/2014/32-food-act-2014.md#DLM2996179), [381](../../../act/public/2014/32-food-act-2014.md#DLM2996523), [383](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [384](../../../act/public/2014/32-food-act-2014.md#DLM2996526), [386 to 392](../../../act/public/2014/32-food-act-2014.md#DLM2996528), and [418](../../../act/public/2014/32-food-act-2014.md#DLM2996581) of the Food Act 2014, Her Excellency the Administrator of the Government makes the following regulations,—
 
@@ -825,9 +833,22 @@ The operator must ensure that the design, construction, and location of the plac
 
 #### 47 Cleaning
 
-(1) The operator must have procedures for cleaning and sanitising facilities, equipment, and the place of food business that are sufficient to enable food to be safe and suitable.
+(1) The operator must, for the purpose of enabling food to be safe and suitable,—
 
-(2) The operator must ensure that facilities, equipment, and the place of food business are cleaned and sanitised in accordance with the procedures.
+- (a) have procedures for cleaning facilities, equipment, and the place of food business; and
+- (b) have procedures for sanitising facilities, equipment, and the place of food business if, and to the extent that, it is necessary to sanitise the facilities, equipment, and the place of food business to enable food to be safe and suitable.
+
+(1A) The procedures required under subclause (1) must be sufficient to enable food to be safe and suitable.
+
+(2) The operator must ensure that facilities, equipment, and the place of food business are cleaned and, if applicable, sanitised in accordance with the procedures.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1): replaced, on 1 July 2017, by [regulation 4(1)](../2017/99-food-amendment-regulations-2017.md#DLM7247778) of the Food Amendment Regulations 2017 (LI 2017/99).
+- Regulation 47(1A): inserted, on 1 July 2017, by [regulation 4(1)](../2017/99-food-amendment-regulations-2017.md#DLM7247778) of the Food Amendment Regulations 2017 (LI 2017/99).
+- Regulation 47(2): amended, on 1 July 2017, by [regulation 4(2)](../2017/99-food-amendment-regulations-2017.md#DLM7247778) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684375"></a>
 
@@ -836,7 +857,7 @@ The operator must ensure that the design, construction, and location of the plac
 (1) The operator must ensure that facilities, equipment, and the place of food business are—
 
 - (a) maintained in a state of repair and condition that—
-  - (i) facilitate cleaning and sanitising; and
+  - (i) facilitate cleaning and, if applicable, sanitising; and
   - (ii) enable the facilities, equipment, and place of food business to function as intended; and
   - (iii) prevent or manage the risk of contaminating food; and
 - (b) maintained in a way that does not—
@@ -847,6 +868,19 @@ The operator must ensure that the design, construction, and location of the plac
 
 - (a) maintenance needed in respect of the place of food business and facilities and equipment is identified; and
 - (b) all maintenance performed on the place of food business and facilities and equipment is recorded.
+
+(3) Subclause (2)(b) does not apply to a food business if, and only to the extent that, it is—
+
+- (a) a food business that is subject to national programme level 1; or
+- (b) a retailer of manufacturer-packaged chilled or frozen food (excluding ice cream, iced confectionery, and iced desserts); or
+- (c) a food service provided to pre-school children (including children under 5 years of age) in a centre-based service setting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1)(a)(i): amended, on 1 July 2017, by [regulation 5(1)](../2017/99-food-amendment-regulations-2017.md#DLM7247779) of the Food Amendment Regulations 2017 (LI 2017/99).
+- Regulation 48(3): inserted, on 1 July 2017, by [regulation 5(2)](../2017/99-food-amendment-regulations-2017.md#DLM7247779) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684376"></a>
 
@@ -936,8 +970,14 @@ The operator must ensure that facilities, equipment, and essential services are 
 
 The operator must—
 
-- (a) provide facilities and equipment for cleaning and sanitising the place of food business; and
+- (a) provide facilities and equipment for cleaning and, if applicable, sanitising the place of food business; and
 - (b) ensure that such facilities and equipment are sufficient to enable food to be safe and suitable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(a): amended, on 1 July 2017, by [regulation 6](../2017/99-food-amendment-regulations-2017.md#DLM7247780) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 ### Facilities and essential services
 
@@ -1199,15 +1239,39 @@ The operator must ensure that food is produced or processed and handled in a way
 
 (8) The operator must ensure that a record is kept of any instance where clothing or a lack of appropriate clothing has resulted in the safety or suitability of food being compromised.
 
+(9) Subclauses (2), (6), and (8) do not apply to a food business if, and only to the extent that, it is—
+
+- (a) a food business that is subject to national programme level 1; or
+- (b) a retailer of manufacturer-packaged chilled or frozen food (excluding ice cream, iced confectionery, and iced desserts); or
+- (c) a food service provided to pre-school children (including children under 5 years of age) in a centre-based service setting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74(9): inserted, on 1 July 2017, by [regulation 7](../2017/99-food-amendment-regulations-2017.md#DLM7247781) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
+
 <a id="DLM6684406"></a>
 
 #### 75 Protection during transportation
 
-The operator must ensure that—
+(1) The operator must ensure that—
 
 - (a) any temperature, humidity, atmosphere, or other condition necessary for the safety or suitability of food is maintained while the food is being transported; and
 - (b) corrective action is taken if food is not transported in a manner that maintains its safety and suitability; and
 - (c) records are kept of the matters referred to in paragraphs (a) and (b).
+
+(2) Subclause (1)(c) does not apply to a food business if, and only to the extent that, it is—
+
+- (a) a food business that is subject to national programme level 1 other than a transporter or distributor of food products; or
+- (b) a retailer of manufacturer-packaged chilled or frozen food (excluding ice cream, iced confectionery, and iced desserts); or
+- (c) a food service provided to pre-school children (including children under 5 years of age) in a centre-based service setting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(2): inserted, on 1 July 2017, by [regulation 8](../2017/99-food-amendment-regulations-2017.md#DLM7247782) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684407"></a>
 
@@ -1404,13 +1468,19 @@ In this Part, the frequency of verification is calculated from the date that the
 (1) The operator of a food business that is subject to a template food control plan must ensure that the plan and the food business are verified by a verification agency or verifier,—
 
 - (a) in the case of an existing business, within 1 year of registration; or
-- (b) in the case of a new business, within 1 month of registration.
+- (b) in the case of a new business, within 6 weeks of registration.
 
 (2) A verification agency or verifier must, after completion of the initial verification, verify the plan and food business—
 
 - (a) no more frequently than every 3 months; and
 - (b) at least once every 18 months; and
 - (c) in accordance with [regulation 90](#DLM6684105).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88(1)(b): amended, on 1 July 2017, by [regulation 9](../2017/99-food-amendment-regulations-2017.md#DLM7247783) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684432"></a>
 
@@ -1459,13 +1529,19 @@ In this Part, the frequency of verification is calculated from the date that the
 (1) The operator of a food business that is subject to national programme level 3 must ensure that the food business’s compliance with the national programme is verified by a verification agency or verifier,—
 
 - (a) in the case of an existing business, within 6 months of registration; or
-- (b) in the case of a new business, within 1 month of registration.
+- (b) in the case of a new business, within 6 weeks of registration.
 
 (2) A verification agency or verifier must, after completion of the initial verification, verify the food business’s compliance with national programme level 3—
 
 - (a) no more frequently than every 3 months; and
 - (b) at least once every 2 years; and
 - (c) in accordance with [regulation 94](#DLM6684110).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 91(1)(b): amended, on 1 July 2017, by [regulation 10](../2017/99-food-amendment-regulations-2017.md#DLM7247785) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684439"></a>
 
@@ -1474,13 +1550,19 @@ In this Part, the frequency of verification is calculated from the date that the
 (1) The operator of a food business that is subject to national programme level 2 must ensure that the food business’s compliance with the national programme is verified by a verification agency or verifier,—
 
 - (a) in the case of an existing business, within 1 year of registration; or
-- (b) in the case of a new business, within 1 month of registration.
+- (b) in the case of a new business, within 6 weeks of registration.
 
 (2) A verification agency or verifier must, after completion of the initial verification, verify the food business’s compliance with national programme level 2—
 
 - (a) no more frequently than every 3 months; and
 - (b) at least once every 3 years; and
 - (c) in accordance with [regulation 94](#DLM6684110).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 92(1)(b): amended, on 1 July 2017, by [regulation 11](../2017/99-food-amendment-regulations-2017.md#DLM7247786) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684440"></a>
 
@@ -1489,12 +1571,18 @@ In this Part, the frequency of verification is calculated from the date that the
 (1) The operator of a food business that is subject to national programme level 1 must ensure that the food business’s compliance with the national programme is verified by a verification agency or verifier,—
 
 - (a) in the case of an existing business, within 1 year of registration; or
-- (b) in the case of a new business, within 1 month of registration.
+- (b) in the case of a new business, within 6 weeks of registration.
 
 (2) A verification agency or verifier must—
 
 - (a) carry out an initial verification of the food business's compliance with national programme level 1; and
 - (b) carry out any subsequent verification in accordance with [regulation 94(3) and (4)](#DLM6684110).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 93(1)(b): amended, on 1 July 2017, by [regulation 12](../2017/99-food-amendment-regulations-2017.md#DLM7247787) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684110"></a>
 
@@ -1530,6 +1618,51 @@ In this Part, the frequency of verification is calculated from the date that the
 - (a) if the food business is subject to national programme level 3, to a level set out in steps 6 to 2 of the table; or
 - (b) if the food business is subject to national programme level 2, to a level set out in steps 7 to 2 of the table; or
 - (c) if the food business is subject to national programme level 1, to a level set out in steps 8 to 2 of the table.
+
+<a id="DLM7342913"></a>
+
+### Subpart 2A Extensions of time for new businesses
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 1 July 2017, by [regulation 13](../2017/99-food-amendment-regulations-2017.md#DLM7247788) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
+
+<a id="DLM7342914"></a>
+
+#### 94A Operators of new businesses may request extension of time to fulfil verification obligations
+
+(1) If an operator of a new business that is subject to a custom food control plan, template food control plan, or national programme level 3, 2, or 1 wishes to extend the prescribed time by which the operator must fulfil its verification obligations,—
+
+- (a) the operator may, no later than 2 weeks before the due date, request that the registration authority extend the prescribed time; and
+- (b) the registration authority may extend the prescribed time to a date no later than 6 weeks after the due date if—
+  - (i) the operator has advised that it will not start trading on or before the day that is 2 weeks before the due date; or
+  - (ii) the authority is satisfied there are special circumstances that justify the extension.
+
+(2) A request for an extension must include reasons.
+
+(3) The operator may request an extension (in respect of the same matter) more than once. However, the last day of any subsequent extension must still be a date that is no later than 6 weeks after the due date.
+
+(4) In this regulation,—
+
+**due date** means the last day within the prescribed time
+
+**prescribed time** means, as applicable, the time prescribed in [regulation 87(1)(b)](#DLM6684101), [88(1)(b)](#DLM6684103), [91(1)(b)](#DLM6684438), [92(1)(b)](#DLM6684439), or [93(1)(b)](#DLM6684440)
+
+**verification obligations** means, as applicable, the operator’s obligations—
+
+- (a) under [regulation 87(1)](#DLM6684101) to ensure that the custom food control plan and food business are verified; or
+- (b) under [regulation 88(1)](#DLM6684103) to ensure that the template food control plan and the food business are verified; or
+- (c) under [regulation 91(1)](#DLM6684438) to ensure that the food business’s compliance with national programme level 3 is verified; or
+- (d) under [regulation 92(1)](#DLM6684439) to ensure that the food business’s compliance with national programme level 2 is verified; or
+- (e) under [regulation 93(1)](#DLM6684440) to ensure that the food business’s compliance with national programme level 1 is verified.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 94A: inserted, on 1 July 2017, by [regulation 13](../2017/99-food-amendment-regulations-2017.md#DLM7247788) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684448"></a>
 
@@ -1753,7 +1886,15 @@ Verification of the operations of a registered importer may be carried out only 
 - (e) the outcome of the verification; and
 - (f) any recommendations concerning corrective actions (*see* [regulations 103](#DLM6684464) and [104](#DLM6684465)); and
 - (g) if applicable, any aspects of an unacceptable outcome that have triggered an increase in verification frequency; and
-- (h) the proposed date of the next verification, noting that this does not prevent an unscheduled verification.
+- (h) the proposed date of the next verification, noting that this does not prevent an unscheduled verification; and
+- (i) the names of any technical experts who had a role in any verification activity and information about their competence for that role (for example, relevant qualifications and experience).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 105(5)(h): amended, on 1 July 2017, by [regulation 14(1)](../2017/99-food-amendment-regulations-2017.md#DLM7247797) of the Food Amendment Regulations 2017 (LI 2017/99).
+- Regulation 105(5)(i): inserted, on 1 July 2017, by [regulation 14(2)](../2017/99-food-amendment-regulations-2017.md#DLM7247797) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684467"></a>
 
@@ -2387,9 +2528,15 @@ When specifying in a notice the maximum residue levels of an agricultural compou
 
 - (a) drying; or
 - (b) dehydration; or
-- (c) concentration (including in the production of wine).
+- (c) concentration.
 
 (2) If a food has been dried, dehydrated, or concentrated, the maximum residue level of an agricultural compound that may be present in the food must be determined with respect to the mass of the food after dilution or reconstitution.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 142(1)(c): amended, on 1 July 2017, by [regulation 15](../2017/99-food-amendment-regulations-2017.md#DLM7247798) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
 
 <a id="DLM6684519"></a>
 
@@ -2535,6 +2682,81 @@ In determining compliance with a standard, nothing in this Part or [Schedule 2](
 
 (2) A reminder notice for an infringement offence must be in [form 2](#DLM6684158) of Schedule 3.
 
+<a id="DLM7342938"></a>
+
+## Part 8 Various food standards and related matters
+
+<details><summary>Amendment history</summary>
+
+- Part 8: inserted, on 1 July 2017, by [regulation 16](../2017/99-food-amendment-regulations-2017.md#DLM7247799) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
+
+<a id="DLM7342939"></a>
+
+#### 154 Application of this Part
+
+This Part applies to any person who trades in food.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 154: inserted, on 1 July 2017, by [regulation 16](../2017/99-food-amendment-regulations-2017.md#DLM7247799) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
+
+<a id="DLM7342940"></a>
+
+#### 155 Standards relating to labelling of imported wine
+
+(1) The name and description of the wine shown on a label of imported wine—
+
+- (a) must not include any reference to a single variety of grape unless the wine has been manufactured from not less than 75% by volume of juice derived from that variety of grape; and
+- (b) must not include a reference to 2 or more varieties of grape unless—
+  - (i) the wine has been manufactured from not less than 75% by volume of juice derived from those varieties of grape; and
+  - (ii) the names of the varieties of grape are listed on the label in descending order of proportion.
+
+(2) In this regulation, **wine** means a product of the complete or partial fermentation of fresh grapes, or a mixture of that product and products derived solely from grapes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155: inserted, on 1 July 2017, by [regulation 16](../2017/99-food-amendment-regulations-2017.md#DLM7247799) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
+
+<a id="DLM7342942"></a>
+
+#### 156 Standards relating to water
+
+(1) This regulation applies to water that—
+
+- (a) may be added to food; and
+- (b) is supplied by a drinking-water supplier.
+
+(2) The water—
+
+- (a) must be potable; and
+- (b) may include fluoride to a level permitted under any drinking-water standard.
+
+(3) In this regulation, **drinking-water standard**, **drinking-water supplier**, and **potable** have the meanings given to them by [section 69G](../../../act/public/1956/65-health-act-1956.md#DLM1409680) of the Health Act 1956.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 156: inserted, on 1 July 2017, by [regulation 16](../2017/99-food-amendment-regulations-2017.md#DLM7247799) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
+
+<a id="DLM7342946"></a>
+
+#### 157 Exemption relating to hemp seed oil
+
+Subsections (5)(a) and (6)(e) of Standard 1.1.1–10 of the Australia New Zealand Food Standards Code do not apply to oil extracted from hemp seed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 157: inserted, on 1 July 2017, by [regulation 16](../2017/99-food-amendment-regulations-2017.md#DLM7247799) of the Food Amendment Regulations 2017 (LI 2017/99).
+
+</details>
+
 <a id="DLM6683557"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -2582,7 +2804,7 @@ In determining compliance with a standard, nothing in this Part or [Schedule 2](
 
 (3) In this clause, **on-licence food service business** means a food business that—
 
-- (a) belongs to the food service sector described in [Part 3](../../../act/public/2014/32-food-act-2014.md#DLM2996854) of Schedule 1 of the Act; and
+- (a) belongs to the food service sector described in [Part 3](../../../act/public/2014/32-food-act-2014.md#DLM2996624) of Schedule 1 of the Act; and
 - (b) has an on-licence under the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302).
 
 ### Dates
@@ -3010,83 +3232,24 @@ Infringement fees may be paid to \[*the Ministry for Primary Industries or the r
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6684556"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 March 2016 and are made under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802) (the **Act**). These regulations implement the new food safety regime established by the Act, which replaces the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) and restates and reforms the law relating to how persons trade in food.
-
-Under the Act, the primary duty of persons who trade in food is to ensure that it is safe and suitable. The Act, among other things,—
-
-- provides for the classification of food sectors into 3 classes based on, among other things, the level of risk that they pose to public health; and
-- requires food businesses to operate under the risk-based measure that applies to the food sector to which they belong (unless certain circumstances apply).
-
-The risk-based measure for food businesses in food sectors that generally pose a high level of risk to public health is the requirement to operate under a food control plan. *[Part 1](#DLM6684185)* sets out requirements relating to food control plans and to food businesses operating under a food control plan. In particular, *Part 1* provides for—
-
-- matters relating to the content of food control plans; and
-- the process for evaluating custom food control plans for the purposes of [section 53(3)(b)](../../../act/public/2014/32-food-act-2014.md#DLM2996150) of the Act; and
-- requirements that the operator of a registered food control plan must meet in order to ensure that food is safe and suitable.
-
-The risk-based measure for food businesses in food sectors that generally pose a medium or medium-to-low level of risk to public health is that those food businesses must operate under a level 3, 2, or 1 national programme. The requirements for food businesses operating under a national programme are set out in *[Part 2](#DLM6684187)*.
-
-*Part 2*—
-
-- imposes a level 3, 2, and 1 national programme (each level having the same requirements) on persons and food businesses that are subject to a national programme under [Schedule 2](../../../act/public/2014/32-food-act-2014.md#DLM2996685) of the Act; and
-- identifies the appropriate registration authority for food businesses that are subject to a national programme and provides for the duration of registration; and
-- provides for requirements that the operator of a food business that is subject to a national programme must comply with in order to ensure that food is safe and suitable.
-
-*[Part 3](#DLM6683576)* relates to verification. Food businesses operating under risk-based measures and the operations of registered importers are required to be verified at set frequencies by a verification agency or verifier. Verification includes the application of methods, procedures, tests, and other checks to confirm ongoing—
-
-- compliance with the applicable requirements of the Act:
-- compliance of a food business with a risk-based measure:
-- applicability of a risk-based measure to the operations of a food business:
-- effectiveness of a risk-based measure.
-
-The frequency of verification may change depending on the outcome of the previous verification. Provision is also made for the reconsideration of a verification decision and for unscheduled verifications.
-
-The Act enables the chief executive to grant recognition to agencies, natural persons, and classes of natural persons to carry out specified functions and activities. *[Part 4](#DLM6684190)* of these regulations contains requirements that the chief executive must take account of before granting recognition as well as requirements relating to the maintenance of recognition.
-
-*[Part 5](#DLM6684192)* relates to imported food and provides for the duties of registered importers of food and the powers of food safety officers in relation to imported food. Notably, *[regulation 128](#DLM6683551)* specifies the following 2 categories of imported food:
-
-- high regulatory interest food (which requires clearance for entry):
-- increased regulatory interest food (which requires clearance for entry only if specified in a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act).
-
-The chief executive must consider criteria set out in *[regulation 128](#DLM6683551)* before making a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act specifying food that fits into the category of high regulatory interest food or increased regulatory interest food.
-
-*[Part 6](#DLM6684197)* provides for standards and notices relating to the residue levels of an agricultural compound in food. The chief executive may by notice under [section 406(1)(u)](../../../act/public/2014/32-food-act-2014.md#DLM5431612) of the Act—
-
-- specify the maximum residue levels of an agricultural compound that may be present in food:
-- provide that no maximum residue level of agricultural compound applies to a food or a specified food in certain situations.
-
-*[Regulation 144](#DLM6684199)* prohibits the sale of food containing residues of an agricultural compound except in specified circumstances.
-
-*[Part 7](#DLM6684201)* and *[Schedules 2](#DLM6684143) and [3](#DLM6684145)*—
-
-- state offences in the Act that are infringement offences; and
-- prescribe infringement offences for the breach of, or failure to comply with, adopted joint food standards; and
-- prescribe infringement fees for the infringement offences; and
-- prescribe the form of infringement notices and reminder notices.
-
-*[Schedule 1](#DLM6683557)* provides for transitional, savings, and related matters. In particular, the schedule specifies the start of the Act’s introductory period, during which the provisions of the former food regime continue in force. By the end of the introductory period, every food business must be operating under the risk-based measure that applies under the Act (if any). An authorised transition period is set for each food sector. In order to facilitate the transition of existing businesses to the new regime, the schedule specifies the relevant date by which the operator of an existing business must—
-
-- apply to register a food control plan; or
-- apply to register an existing business that is subject to a national programme.
-
-*[Clause 7](#DLM6684163)* of *Schedule 1* specifies 1 March 2016 as the date appointed for the purpose of commencing the repeals effected by [section 420(2)](../../../act/public/2014/32-food-act-2014.md#DLM2996583) of the Act (which repeals the provisions of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) other than those already repealed by section 420(1) of the Act).
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 27 August 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://mpi.govt.nz/law-and-policy/legal-overviews/regulatory-impact-statements/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 December 2015.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Food Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Food Amendment Regulations 2017](../2017/99-food-amendment-regulations-2017.md#DLM7247770) (LI 2017/99)
