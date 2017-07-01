@@ -10,9 +10,9 @@ gazetted: "2001-04-26"
 
 # Personal Property Securities Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2012-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2012
+**Version as at:** 1 July 2017
 
 Silvia Cartwright, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 23rd day of April 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 190](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47638) of the Personal Property Securities Act 1999, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -271,14 +271,14 @@ The Registrar may disclose access information only if—
 (1) The fees set out below are payable for the following matters:
 
 - (a) for registering a financing statement under [section 141](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47160) of the Act,—
-  - (i) for a person who is a G2B user, $10:
-  - (ii) for any other person, $20:
+  - (i) for a person who is a G2B user, $8.05:
+  - (ii) for any other person, $16.10:
 - (b) for renewing the registration of a financing statement under [section 154](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47178) of the Act,—
-  - (i) for a person who is a G2B user, $10:
-  - (ii) for any other person, $20:
+  - (i) for a person who is a G2B user, $8.05:
+  - (ii) for any other person, $16.10:
 - (c) for searching the register, and obtaining a printed search result, under [section 171](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47608) of the Act,—
-  - (i) for a person who is a G2B user, $1.50:
-  - (ii) for any other person, $3:
+  - (i) for a person who is a G2B user, $1.15:
+  - (ii) for any other person, $2.30:
 - (d) for sending a verification statement by post, $10:
 - (e) for a certified copy of a registered financing statement, $25.
 
@@ -288,8 +288,14 @@ The Registrar may disclose access information only if—
 
 - Regulation 21(1): substituted, on 1 July 2004, by [regulation 3](../2004/133-personal-property-securities-amendment-regulations-2004.md#DLM257862) of the Personal Property Securities Amendment Regulations 2004 (SR 2004/133).
 - Regulation 21(1)(a): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(a)(i): amended, on 1 July 2017, by [regulation 4(1)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
+- Regulation 21(1)(a)(ii): amended, on 1 July 2017, by [regulation 4(2)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 - Regulation 21(1)(b): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(b)(i): amended, on 1 July 2017, by [regulation 4(3)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
+- Regulation 21(1)(b)(ii): amended, on 1 July 2017, by [regulation 4(4)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 - Regulation 21(1)(c): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(c)(i): amended, on 1 July 2017, by [regulation 4(5)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
+- Regulation 21(1)(c)(ii): amended, on 1 July 2017, by [regulation 4(6)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 
 </details>
 
@@ -740,54 +746,27 @@ The parties to a security agreement may contract out of certain provisions of th
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 April 2001.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Personal Property Securities Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Personal Property Securities Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Personal Property Securities Amendment Regulations 2017](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297044) (LI 2017/144)
 
 [Personal Property Securities Amendment Regulations 2012](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481068) (SR 2012/126)
 
