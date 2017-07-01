@@ -10,9 +10,9 @@ gazetted: "2007-09-27"
 
 # Building (Registration of Building Consent Authorities) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/300/en/2007-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/300/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2007
+**Version as at:** 1 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 24th day of September 2007
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-The Building (Registration of Building Consent Authorities) Regulations 2007 are administered by the Department of Building and Housing.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -54,31 +54,15 @@ In these regulations, unless the context otherwise requires,—
 
 **application** means an application under [section 194](../../../act/public/2004/72-building-act-2004.md#DLM307398) of the Act for registration in the register of building consent authorities
 
-**building control function** means a function of a building consent authority under any of the following provisions of the Act:
-
-- (a) [section 19](../../../act/public/2004/72-building-act-2004.md#DLM306341):
-- (b) [section 28](../../../act/public/2004/72-building-act-2004.md#DLM306356):
-- (c) [section 31](../../../act/public/2004/72-building-act-2004.md#DLM306362):
-- (d) [section 45](../../../act/public/2004/72-building-act-2004.md#DLM306381):
-- (e) [section 46(3)](../../../act/public/2004/72-building-act-2004.md#DLM306382):
-- (f) [section 47(3)](../../../act/public/2004/72-building-act-2004.md#DLM306383):
-- (g) [sections 48 to 52](../../../act/public/2004/72-building-act-2004.md#DLM306384):
-- (h) [section 53(2)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306390):
-- (i) [section 54](../../../act/public/2004/72-building-act-2004.md#DLM306393):
-- (j) [section 58](../../../act/public/2004/72-building-act-2004.md#DLM306398):
-- (k) [section 63](../../../act/public/2004/72-building-act-2004.md#DLM306806):
-- (l) [section 67](../../../act/public/2004/72-building-act-2004.md#DLM306812):
-- (m) [sections 71 to 74](../../../act/public/2004/72-building-act-2004.md#DLM306818):
-- (n) [section 77](../../../act/public/2004/72-building-act-2004.md#DLM306825):
-- (o) [section 90](../../../act/public/2004/72-building-act-2004.md#DLM306844):
-- (p) [section 91](../../../act/public/2004/72-building-act-2004.md#DLM306847):
-- (q) [sections 93 to 95](../../../act/public/2004/72-building-act-2004.md#DLM306850):
-- (r) [sections 102 to 104](../../../act/public/2004/72-building-act-2004.md#DLM306863):
-- (s) [section 112](../../../act/public/2004/72-building-act-2004.md#DLM306875):
-- (t) [sections 164 to 166](../../../act/public/2004/72-building-act-2004.md#DLM307354):
-- (u) [sections 238 to 240](../../../act/public/2004/72-building-act-2004.md#DLM307892)
+**building control function** has the same meaning as in [regulation 3](../2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md#DLM424672) of the Building (Accreditation of Building Consent Authorities) Regulations 2006
 
 **management**, in relation to an applicant, means the chief executive of the applicant, and every manager or director of the applicant who is responsible for directing or controlling the applicant's building control functions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **building control function**: replaced, on 1 July 2017, by [regulation 17(2)](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049160) of the Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14).
+
+</details>
 
 <a id="DLM973544"></a>
 
@@ -270,63 +254,24 @@ Dated at \[*place*\] on \[*date*\].
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1304200"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 November 2007, relate to applications for registration in the register of building control authorities under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035). These regulations, amongst other things, prescribe—
-
-- the criteria and standards that the applicant must meet:
-- the form of the application:
-- the fee that must accompany the application.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Building (Registration of Building Consent Authorities) Regulations 2007. The reprint incorporates all the amendments to the Building (Registration of Building Consent Authorities) Regulations 2007 as at 27 September 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building (Registration of Building Consent Authorities) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Building (Accreditation of Building Consent Authorities) Amendment Regulations 2017 (LI 2017/14): [regulation 17](../2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md#DLM7049160)
