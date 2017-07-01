@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers (Fees) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/236/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/236/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -79,13 +79,25 @@ These regulations come into force on 16 August 2010.
 
 #### 4 Application fee
 
-The fee in respect of an application to be registered as a financial service provider under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the Act is $350 plus the supplement (unless the supplement is waived under [regulation 6](#DLM3143707)).
+The fee in respect of an application to be registered as a financial service provider under [section 15](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109513) of the Act is $345 plus the supplement (unless the supplement is waived under [regulation 6](#DLM3143707)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: amended, on 1 July 2017, by [regulation 4](../2017/141-financial-service-providers-fees-amendment-regulations-2017.md#DLM7297029) of the Financial Service Providers (Fees) Amendment Regulations 2017 (LI 2017/141).
+
+</details>
 
 <a id="DLM3143743"></a>
 
 #### 5 Annual confirmation fee
 
-The fee in respect of an annual confirmation of a registered financial service provider's details under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Act is $60 plus the supplement (unless the supplement is waived under [regulation 6](#DLM3143707)).
+The fee in respect of an annual confirmation of a registered financial service provider's details under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Act is $86.25 plus the supplement (unless the supplement is waived under [regulation 6](#DLM3143707)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 1 July 2017, by [regulation 5](../2017/141-financial-service-providers-fees-amendment-regulations-2017.md#DLM7297030) of the Financial Service Providers (Fees) Amendment Regulations 2017 (LI 2017/141).
+
+</details>
 
 <a id="DLM3143707"></a>
 
@@ -140,5 +152,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Fees) Amendment Regulations 2017](../2017/141-financial-service-providers-fees-amendment-regulations-2017.md#DLM7297021) (LI 2017/141)
 
 [Financial Service Providers (Fees and Levy) Amendment Regulations 2014](../2014/201-financial-service-providers-fees-and-levy-amendment-regulations-2014.md#DLM6152511) (LI 2014/201)
