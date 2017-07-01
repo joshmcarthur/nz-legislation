@@ -10,9 +10,9 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 1 July 2017
 
 Edward Denis Blundell, Governor-General<br>By his Deputy, Richard Wild
 
@@ -97,8 +97,6 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) a certificate of fitness or permit issued under [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Act and these regulations before 1 March 1999; and
 - (b) a warrant of fitness issued under these regulations before 1 March 1999
-
-**fire authority** means a Chief Fire Officer or Deputy Chief Fire Officer appointed under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or a Rural Fire Officer appointed under the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), as the case may require
 
 **flush median**, in relation to any portion of a roadway, means an area marked by white diagonal lines which—
 
@@ -364,7 +362,7 @@ SR 1956/217 rr 3, 33(3), 42(1), 80; SR 1962/86 r 14(2); SR 1964/119 r 2; SR 1964
 - Regulation 2 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 2 **driver**: amended, on 1 March 1984, by regulation 2(3) of the Traffic Regulations 1976, Amendment No 10 (SR 1984/31).
 - Regulation 2 **evidence of vehicle inspection**: inserted, on 1 March 1999, by [regulation 2(1)](../1999/29-traffic-amendment-regulations-1999.md#DLM275454) of the Traffic Amendment Regulations 1999 (SR 1999/29).
-- Regulation 2 **fire authority**: amended, on 1 April 1979, pursuant to [section 70(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977 (1977 No 52).
+- Regulation 2 **fire authority**: revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Regulation 2 **flush median**: inserted, on 1 September 1997, by [regulation 2(2)](../1997/143-traffic-amendment-regulations-1997.md#DLM235891) of the Traffic Amendment Regulations 1997 (SR 1997/143).
 - Regulation 2 **gross vehicle mass**: inserted, on 1 September 1999, by [regulation 2(1)](../1999/239-traffic-amendment-regulations-no-3-1999.md#DLM290118) of the Traffic Amendment Regulations (No 3) 1999 (SR 1999/239).
 - Regulation 2 **gross vehicle mass** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -3517,6 +3515,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
+
 [Traffic Amendment Regulations 2016](../2016/279-traffic-amendment-regulations-2016.md#DLM7037508) (LI 2016/279)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
@@ -3608,5 +3608,3 @@ Traffic Regulations 1976, Amendment No 9 (SR 1983/282)
 Traffic Regulations 1976, Amendment No 7 (SR 1981/311)
 
 Traffic Regulations 1976, Amendment No 4 (SR 1980/31)
-
-Forest and Rural Fires Act 1977 (1977 No 52): [section 70(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
