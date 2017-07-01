@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2017
+**Version as at:** 1 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -234,7 +234,7 @@ For the purpose of determining whether the individual who is the applicant and e
 
 - (a) a floor plan of the buildings concerned and a site plan of the premises concerned, showing dimensions and clearly indicating the uses to which each part of the buildings and the entire premises (whether indoor or outdoor) will be put; and
 - (b) evidence satisfactory to the Secretary that the centre complies with the premises and facilities standard set out in [regulation 45](#DLM1412618), and the requirements of [regulation 20A](#DLM3902707) (which relates to premises), and is suitable for use as a centre; and
-- (c) a copy of an operative evacuation scheme for public safety that meets the requirements of [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) of the Fire Safety and Evacuation of Buildings Regulations 2006; and
+- (c) a copy of an operative evacuation scheme for public safety that meets the requirements of [section 76](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017 and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) of the Fire Safety and Evacuation of Buildings Regulations 2006; and
 - (d) evidence that the premises comply with the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) in respect of their use as a centre; and
 - (e) if the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) applies, evidence that the premises comply with that Act in respect of their use as a centre and, if applicable, a copy of—
   - (i) a compliance schedule required under [section 100](../../../act/public/2004/72-building-act-2004.md#DLM306860) of the Building Act 2004; and
@@ -250,6 +250,7 @@ For the purpose of determining whether the individual who is the applicant and e
 
 - Regulation 9(1)(b): amended, on 1 July 2011, by [regulation 5](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773553) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 9(1)(b): amended, on 1 February 2009, by [regulation 5(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 9(1)(c): amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Regulation 9(1)(e): substituted, on 1 February 2009, by [regulation 5(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(1)(f): revoked, on 1 February 2009, by [regulation 5(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 9(2)(a): amended, on 1 February 2009, by [regulation 5(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808308) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
@@ -506,7 +507,7 @@ Every licence must be—
 
 - (a) an all-day licence; or
 - (b) a sessional licence; or
-- (c) a mixed licence; or
+- (c) a mixed licence.
 - (d) *\[Revoked\]*
 
 (3) Every licence for a centre  must authorise the provision of education and care that is—
@@ -1522,6 +1523,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
