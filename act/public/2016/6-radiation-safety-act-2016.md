@@ -9,9 +9,9 @@ assent: "2016-03-07"
 
 # Radiation Safety Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/6-radiation-safety-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/6-radiation-safety-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/6-radiation-safety-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/6/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/6-radiation-safety-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/6-radiation-safety-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/6-radiation-safety-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/6/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 July 2017
 
 **Assent:** 7 March 2016
 
@@ -176,7 +176,7 @@ SR 1982/72 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) the requirements of this Act, regulations, and the codes of practice; and
 - (b) the requirements of any radiation safety plan; and
 - (c) the conditions of any authorisation; and
-- (d) the conditions of any exemption granted under [section 86(3)](#DLM6339739)
+- (d) the conditions of any exemption granted under [section 86(3)](#DLM6339744)
 
 **radiation source** means radioactive material to which this Act applies or an irradiating apparatus
 
@@ -722,8 +722,14 @@ A person who has management or control of a controlled radiation source must,—
 
 - (a) the Director-General; or
 - (b) an enforcement officer; or
-- (c) the chief executive of the New Zealand Fire Service; or
+- (c) a person approved by the board of Fire and Emergency New Zealand; or
 - (d) a person approved by the Director.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2)(c): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 ### Records
 
@@ -1111,8 +1117,8 @@ In this subpart, unless the context otherwise requires,—
 
 **enforcement officer** means—
 
-- (a) an enforcement officer within the meaning of [section 5(1)](#DLM6339690); or
-- (b) any constable, chief fire officer, or person exercising the powers of a chief fire officer under section 28, 28A, or 29 of the Fire Service Act 1975; or
+- (a) an enforcement officer within the meaning of [section 5(1)](#DLM6339526); or
+- (b) any constable, or an employee, volunteer, or contractor of Fire and Emergency New Zealand exercising functions under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) or regulations made under that Act; or
 - (c) a person appointed, for the purpose of enforcing the provisions of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), by a person referred to in [section 97](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) of that Act
 
 **non-invasive radioactivity testing** means the non-invasive testing of a person for the purpose of determining whether the person is so contaminated that the person has become a source of radiation
@@ -1120,6 +1126,12 @@ In this subpart, unless the context otherwise requires,—
 **non-invasive testing** means the testing of a person by visual inspection, screening devices, or other means that do not involve physical contact, except where the physical contact is minor or transitory in nature
 
 **on site** means at the place where there is an actual or imminent danger to the health or safety of people or to the environment resulting from possible exposure to radiation.
+
+<details><summary>Amendment history</summary>
+
+- Section 53 **enforcement officer** paragraph (b): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6339704"></a>
 
@@ -1129,12 +1141,12 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) the Director has reasonable grounds to believe there is a radiation danger; and
 - (b) a state of emergency is not in force under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
-- (c) the radiation danger is not being dealt with under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md); and
+- (c) the radiation danger is not being dealt with under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700); and
 - (d) the Police are not exercising any emergency management powers in response to the radiation danger.
 
 (2) Despite subsection (1),—
 
-- (a) subsection (1)(c) does not apply if the fire officer in control of the emergency and an enforcement officer jointly decide that the provision does not apply:
+- (a) subsection (1)(c) does not apply if the employee, volunteer, or contractor of Fire and Emergency New Zealand who is in control of the emergency and an enforcement officer jointly decide that the provision does not apply:
 - (b) subsection (1)(d) does not apply if the member of the Police in control of the emergency and an enforcement officer jointly decide that the provision does not apply.
 
 (3) The Director must specify the area to which the declaration of a radiation emergency applies.
@@ -1154,6 +1166,13 @@ In this subpart, unless the context otherwise requires,—
 
 (8) Despite subsections (4) and (5), a declaration of a radiation emergency under this section ceases when a state of emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
 
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 54(2)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
+
 <a id="DLM6339705"></a>
 
 #### 55 On site declaration of radiation emergency
@@ -1162,12 +1181,12 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) the officer has reasonable grounds to believe there is a radiation danger; and
 - (b) a state of emergency is not in force under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
-- (c) the radiation danger is not being dealt with under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md); and
+- (c) the radiation danger is not being dealt with under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700); and
 - (d) the Police are not exercising any emergency management powers in response to the radiation danger.
 
 (2) Despite subsection (1),—
 
-- (a) subsection (1)(c) does not apply if the fire officer in control of the emergency and an enforcement officer jointly decide that the provision does not apply:
+- (a) subsection (1)(c) does not apply if the employee, volunteer, or contractor of Fire and Emergency New Zealand who is in control of the emergency and an enforcement officer jointly decide that the provision does not apply:
 - (b) subsection (1)(d) does not apply if the member of the Police in control of the emergency and an enforcement officer jointly decide that the provision does not apply.
 
 (3) The enforcement officer must declare the radiation emergency by—
@@ -1182,7 +1201,7 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) 48 hours after the time of declaration:
 - (b) when a state of emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md):
-- (c) when the radiation emergency is managed under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md):
+- (c) when the radiation emergency is managed under the [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700):
 - (d) when the Police exercise their emergency management powers in response to the emergency.
 
 (6) Despite subsection (5), a declaration of a radiation emergency may be extended by the Director for a period of up to 10 days.
@@ -1190,6 +1209,14 @@ In this subpart, unless the context otherwise requires,—
 (7) If a declaration of emergency under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) is in force at the same time as a declaration under this section is in force, the declaration under this section overrides the declaration under that Act.
 
 (8) A declaration of a radiation emergency under this section has effect over the area announced under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 55(2)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 55(5)(c): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6339706"></a>
 
@@ -1237,9 +1264,15 @@ In this subpart, unless the context otherwise requires,—
 
 (5) Every person who is required by an enforcement officer, under subsection (1), to take any action, or not to take any action, must comply with that requirement.
 
-(6) In subsection (1)(f), **person** includes the New Zealand Defence Force or New Zealand Fire Service.
+(6) In subsection (1)(f), **person** includes the New Zealand Defence Force or Fire and Emergency New Zealand.
 
 1996 No 30 [s 137](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385101)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(6): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM6339709"></a>
 
@@ -1250,7 +1283,7 @@ In this subpart, unless the context otherwise requires,—
 (2) If this section applies, reasonable compensation for any loss or damage caused by the requisition or destruction of the property must, at the written request of a person with an interest in the property, be paid,—
 
 - (a) if the enforcement officer is a member of the Police, out of money appropriated by Parliament for the purpose; or
-- (b) if the enforcement officer was appointed under [section 36](#DLM6339706), by the Director; or
+- (b) if the enforcement officer was appointed under [section 36](#DLM6339665), by the Director; or
 - (c) in any other case, by the organisation whose chief executive appointed the enforcement officer.
 
 (3) Compensation is not payable under this section to any person who caused, or contributed substantially to, the emergency that brought about the requisition or destruction.
@@ -1460,7 +1493,7 @@ A person who refuses an enforcement officer's request for entry under [section 3
 
 #### 73 Defence in prosecution for strict liability offence
 
-(1) This section applies in a prosecution for an offence against any of sections [62 to 67](#DLM6339714) and [70 to 72](#DLM6339722).
+(1) This section applies in a prosecution for an offence against any of [sections 62 to 67](#DLM6339714) and [70 to 72](#DLM6339722).
 
 (2) The defendant has a defence if the defendant proves that—
 
@@ -2932,7 +2965,7 @@ In [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### Environment Act 1986 (1986 No 127)
 
-In the [Schedule](../1986/127-environment-act-1986.md#DLM99782), replace the item relating to the Radiation Protection Act 1965 with:
+In the [Schedule](../1986/127-environment-act-1986.md#DLM99782), replace the item relating to the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) with:
 
 > Radiation Safety Act 2016
 
@@ -3039,5 +3072,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](48-senior-courts-act-2016.md#DLM5759564)
