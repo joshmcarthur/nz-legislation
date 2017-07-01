@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 4 December 1964
 
@@ -15082,13 +15082,13 @@ In determining the base rate in relation to a person in respect of any period th
 
 (1) This clause specifies the applicable asset thresholds that apply annually for the year 1 July 2012 to 30 June 2013 and for all later years beginning on 1 July.
 
-(2) Threshold A is $219,889 and applies to every resident assessed as requiring care—
+(2) Threshold A is $224,654 and applies to every resident assessed as requiring care—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a resident assessed as requiring care; or
 - (c) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her rather than Threshold B.
 
-(3) Threshold B is $120,416 and applies to every resident assessed as requiring care—
+(3) Threshold B is $123,025 and applies to every resident assessed as requiring care—
 
 - (a) whose spouse or partner is not a resident assessed as requiring care; and
 - (b) who has not elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her.
@@ -15096,8 +15096,8 @@ In determining the base rate in relation to a person in respect of any period th
 <details><summary>Amendment history</summary>
 
 - Schedule 27 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
-- Schedule 27 clause 1(2): amended, on 1 July 2016, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2016 (LI 2016/107).
-- Schedule 27 clause 1(3): amended, on 1 July 2016, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2016 (LI 2016/107).
+- Schedule 27 clause 1(2): amended, on 1 July 2017, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
+- Schedule 27 clause 1(3): amended, on 1 July 2017, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
 
 </details>
 
@@ -15199,9 +15199,9 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under [section 155](#DLM366354)):
 
-- (a) $964, if the person is single; or
-- (b) $1,928, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,892, if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $982, if the person is single; or
+- (b) $1,964, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $2,946, if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
@@ -15211,9 +15211,9 @@ but does not include the following:
 - Schedule 27 clause 5 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 clause 5 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 clause 5 **income-from-assets exemption**: replaced, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2016, by [regulation 3(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2016 (LI 2016/107).
-- Schedule 27 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2016, by [regulation 3(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2016 (LI 2016/107).
-- Schedule 27 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2016, by [regulation 3(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2016 (LI 2016/107).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2017, by [regulation 3(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2017, by [regulation 3(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2017, by [regulation 3(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
 - Schedule 27 clause 5 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
@@ -17385,6 +17385,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) (LI 2017/96)
+
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md)
 
 Property Law Amendment Act 2016 (2016 No 66): [section 9](../2016/66-property-law-amendment-act-2016.md#DLM6944727)
@@ -17394,8 +17396,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) (2016 No 36)
-
-[Social Security (Long-term Residential Care) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) (LI 2016/107)
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [sections 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
