@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 8 November 1974
 
@@ -18858,24 +18858,28 @@ and each of those expressions includes all necessary approaches and means of ent
 
 #### 647 Fire hydrants
 
-(1) In every part of the district in which there is a water supply provided under [section 130](../2002/84-local-government-act-2002.md#DLM172933) of the Local Government Act 2002, the council shall fix fire hydrants in the main pipes, other than trunk mains, of the waterworks at the most convenient places for extinguishing any fire as the council determines, or, in any part of the district that is included in a fire district under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, as the New Zealand Fire Service Commission approves, and shall keep those fire hydrants in effective working order.
+(1) In every part of the district in which there is a water supply provided under [section 130](../2002/84-local-government-act-2002.md#DLM172933) of the Local Government Act 2002, the council shall fix fire hydrants in the main pipes, other than trunk mains, of the waterworks at the most convenient places for extinguishing any fire as the council determines with the approval of Fire and Emergency New Zealand, and shall keep those fire hydrants in effective working order.
 
 (2) Where a water supply is provided in the district or in any part of the district by any other local authority, the council may arrange with that local authority to fix fire hydrants in the main pipes, other than trunk mains, situated in the district or in that part, as the case may be.
 
-(3) Fire hydrants shall be fixed at such distances from each other as the council decides or, in the case of hydrants fixed in any part of the district that is included in a fire district of the New Zealand Fire Service Commission, as that Commission approves.
+(3) Fire hydrants shall be fixed at such distances from each other as the council decides with the approval of Fire and Emergency New Zealand.
 
-(4) The council shall put near each fire hydrant a conspicuous notice or a mark of a kind approved by the New Zealand Fire Service Commission, in the case of a hydrant fixed in any part of the district that is included in a fire district of that Commission, or, in any other case, approved by the council, showing the situation of the hydrant, and that notice may, if the council thinks fit, be put on any building.
+(4) The council shall put near each fire hydrant a conspicuous notice or a mark of a kind approved by Fire and Emergency New Zealand showing the situation of the hydrant, and that notice may, if the council thinks fit, be put on any building.
 
 (5) In this section the term **trunk main** means a main used for the purpose of conveying water from a source of supply to a filter or reservoir, or from one filter or reservoir to another filter or reservoir, or for the purpose of conveying water in bulk from one part of the limits of supply to another part of those limits, or for the purpose of giving or taking a supply of water in bulk.
 
-(6) Where the council is dissatisfied with any decision of the New Zealand Fire Service Commission under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to the District Court, whose decision shall be final.
+(6) Where the council is dissatisfied with any decision of Fire and Emergency New Zealand under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to the District Court, whose decision shall be final.
 
 1954 No 76 s 257; 1956 No 64 s 285; 1972 No 131 s 12; 1972 No 132 s 23
 
 <details><summary>Amendment history</summary>
 
 - Section 647: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 647(1): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 647(1): amended, on 7 July 2004, by [section 20](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304011) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 647(3): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 647(4): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 647(6): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 647(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -23556,6 +23560,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
