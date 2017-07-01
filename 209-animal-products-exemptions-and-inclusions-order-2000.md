@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Animal Products (Exemptions and Inclusions) Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/209/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 July 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This order is administered by the New Zealand Food Safety Authority.
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305), [15](../../../act/public/1999/93-animal-products-act-1999.md#DLM34321), and [49](../../../act/public/1999/93-animal-products-act-1999.md#DLM34809) of the Animal Products Act 1999, His Excellency the Governor-General, on the recommendation of the Minister of Agriculture made in accordance with those sections, and acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -169,6 +169,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 (1) [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the processing of dairy products for human consumption if—
 
+- (aa) the processing is carried out under a risk-based measure under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802); and
 - (a) the processing is carried out at the premises where all the resulting product is consumed; and
 - (b) no dairy product is exported from those premises; and
 - (c) the dairy product is sold only by way of retail sale.
@@ -178,6 +179,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 <details><summary>Amendment history</summary>
 
 - Clause 7A: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 7A(1)(aa): inserted, on 1 July 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2017 (LI 2017/100).
 - Clause 7A(2): inserted, on 1 March 2016, by [regulation 96(2)](../2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671542) of the Raw Milk for Sale to Consumers Regulations 2015 (LI 2015/309).
 
 </details>
@@ -186,7 +188,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 #### 7B Processing of certain dairy products that are food
 
-(1) [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the processing of the following dairy material or products (being material or products that consist of or contain dairy material or products):
+(1) [Parts 2 to 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Act do not apply to the processing of the following dairy material or products (being material or products that consist of or contain dairy material or products) if the processing is carried out under a risk-based measure under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802):
 
 - (a) multi-ingredient foods and other prepared foods that, despite containing 1 or more ingredients that are dairy material or products, do not consist principally of dairy material or products (for example, biscuits, cakes, bread, soups, sauces, snack goods, pastries, confectionery, and also prepared meals that do not consist principally of dairy product):
 - (b) formulated caffeinated beverages and alcoholic beverages.
@@ -198,6 +200,7 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 <details><summary>Amendment history</summary>
 
 - Clause 7B: inserted, on 1 June 2005, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Clause 7B(1): amended, on 1 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2017 (LI 2017/100).
 - Clause 7B(3): added, on 30 June 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/63-animal-products-exemptions-and-inclusions-amendment-order-2008.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2008 (SR 2008/63).
 
 </details>
@@ -277,6 +280,24 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 </details>
 
+<a id="DLM7344815"></a>
+
+#### 8BA Raw milk produced and processed under regulated control scheme
+
+(1) A farm dairy operator who produces and processes RCS raw milk is not required to carry out those activities under a risk management programme.
+
+(2) A depot operator who stores RCS raw milk on behalf of farm dairy operators is not required to store that milk under a risk management programme.
+
+(3) A transport operator who transports RCS raw milk on behalf of farm dairy operators is not required to transport that milk under a risk management programme.
+
+(4) In this clause, **depot operator**, **RCS raw milk**, and **transport operator** have the meanings given to each of them by [regulation 4(1)](../2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671308) of the Raw Milk for Sale to Consumers Regulations 2015.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8BA: inserted, on 1 July 2017, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2017 (LI 2017/100).
+
+</details>
+
 <a id="DLM1496747"></a>
 
 #### 8C Transporting of certain animal products for export
@@ -333,16 +354,20 @@ In this order, **the Act** means the [Animal Products Act 1999](../../../act/pub
 
 #### 10 Exemption from requirement to have risk management programme for fish on retail premises
 
-(1) A person who, from any premises, sells fish by way of retail sale only is exempt from the requirement to have a risk management programme for fish at those premises if no fish from those premises are exported.
+(1) A person who, from any premises, sells fish by way of retail sale only is exempt from the requirement to have a risk management programme for fish at those premises if—
+
+- (a) no fish from those premises are exported; and
+- (b) the fish are sold from those premises under a risk-based measure under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802).
 
 (2) A person who, from any premises, sells fish by way of both retail and wholesale sale is exempt from the requirement to have a risk management programme in respect of all fish at those premises if—
 
 - (a) no fish from those premises are exported; and
-- (b) the premises are covered by a risk-based measure under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802).
+- (b) the fish are sold from those premises under a risk-based measure under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802).
 
 <details><summary>Amendment history</summary>
 
-- Clause 10(2)(b): amended, on 1 March 2016, by [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Clause 10(1): replaced, on 1 July 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2017 (LI 2017/100).
+- Clause 10(2)(b): replaced, on 1 July 2017, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) of the Animal Products (Exemptions and Inclusions) Amendment Order 2017 (LI 2017/100).
 
 </details>
 
@@ -661,6 +686,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Animal Products (Exemptions and Inclusions) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) (LI 2017/100)
 
 Raw Milk for Sale to Consumers Regulations 2015 (LI 2015/309): [regulation 96](../2015/309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671542)
 
