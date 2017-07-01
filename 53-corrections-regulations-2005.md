@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 1 July 2017
 
 Silvia Cartwright, Governor-General
 
@@ -2705,16 +2705,13 @@ In these regulations a **baton** means a blunt object that is designed to be use
 
 #### 120A Meaning of pepper spray
 
-In these regulations, **pepper spray** means an aerosol spray that—
-
-- (a) contains a pepper-based irritant to the eyes and respiratory passages (for example, oleoresin capsicum); and
-- (b) is designed for use as a disabling weapon.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 120A: inserted, on 1 January 2010, by [regulation 7](../2009/374-corrections-amendment-regulations-2009.md#DLM2577712) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 120A: revoked, on 1 July 2017, by [regulation 4](../2017/113-corrections-amendment-regulations-2017.md#DLM7263608) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM316283"></a>
 
@@ -2773,54 +2770,77 @@ In these regulations, **pepper spray** means an aerosol spray that—
 
 <a id="DLM4868903"></a>
 
-#### 123A Restrictions on carrying pepper spray
+#### 123A Meaning of pepper spray
 
-(1) A security officer, or a staff member who is not an officer, must not carry pepper spray while performing his or her functions in any circumstance.
+In these regulations, **pepper spray** means an aerosol spray or other aerosol substance that—
 
-(2) An officer must not carry pepper spray outside a prison while performing his or her functions as a staff member in any circumstance.
-
-(3) An officer may carry pepper spray only if—
-
-- (a) the officer has received adequate training in the use of pepper spray; and
-- (b) the pepper spray was issued at the direction of—
-  - (i) the manager; or
-  - (ii) another officer who has received adequate training in the use of pepper spray, if it is impracticable for the manager to direct the issue of the pepper spray.
-
-(4) Officers trained to use pepper spray must undergo refresher courses, approved by the chief executive, in the use of pepper spray at least once a year.
+- (a) contains a pepper-based (for example, oleoresin capsicum) or synthetic irritant to the eyes and respiratory passages; and
+- (b) is designed for use as a disabling weapon.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 123A: inserted, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+- Regulation 123A: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 
 </details>
 
 <a id="DLM4868904"></a>
 
-#### 123B Issue and storage of pepper spray
+#### 123B Issue of pepper spray
 
-(1) The manager must ensure that pepper spray is securely stored at all times except when it has been issued to officers.
+(1) Pepper spray may be issued only to an officer and only if the officer has received adequate training in the use of pepper spray.
 
-(2) The manager, or officer, as the case may be, may direct the issue of pepper spray to officers only if he or she reasonably believes that it is, or will be, necessary to use force against a prisoner.
+(2) A security officer, or a staff member who is not an officer, must not, in any circumstance,—
+
+- (a) be issued pepper spray; or
+- (b) carry pepper spray while performing his or her functions.
+
+(3) Pepper spray may be issued only at the direction of—
+
+- (a) the manager of a prison; or
+- (b) an officer (other than the officer to whom the pepper spray is to be issued) who has received adequate training in the use of pepper spray, if it is impracticable for the manager to direct the issue of the pepper spray.
+
+(4) The issuing of pepper spray must comply with any further conditions or restrictions imposed by the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 123B: inserted, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+- Regulation 123B: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 
 </details>
 
 <a id="DLM4868905"></a>
 
-#### 123C Use of pepper spray
+#### 123C Drawing and use of pepper spray
 
-(1) An officer who has been issued pepper spray may draw or use the pepper spray if he or she has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+(1) An officer who has been issued pepper spray may draw or use it while performing his or her functions—
 
-(2) An officer must use pepper spray in a way that minimises pain or injury to the prisoner, as far as it is consistent with protecting prison security or the safety of any person.
+- (a) in a prison; or
+- (b) on escort duty.
 
-(3) The manager or officer who directs the issue of pepper spray must promptly direct that the pepper spray be returned to storage once he or she reasonably believes that it is no longer necessary to use force against a prisoner.
+(2) The officer may draw or use the pepper spray only against a prisoner and only if the officer has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+
+(3) The officer must use the pepper spray in a way that minimises pain or injury to the prisoner, so far as that is consistent with protecting prison security or the safety of any person.
+
+(4) Officers trained in the use of pepper spray must undergo refresher courses, approved by the chief executive, at least once a year.
+
+(5) The drawing and use of pepper spray must also comply with any further conditions or restrictions imposed by the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 123C: inserted, on 2 November 2012, by [regulation 5](../2012/310-corrections-amendment-regulations-2012.md#DLM4770209) of the Corrections Amendment Regulations 2012 (SR 2012/310).
+- Regulation 123C: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
+
+</details>
+
+<a id="DLM7345009"></a>
+
+#### 123D Keeping pepper spray secure
+
+(1) An officer must ensure that any pepper spray issued to him or her is kept secure.
+
+(2) The manager of a prison must ensure that pepper spray is securely stored at all times except when it is issued to an officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 123D: inserted, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 
 </details>
 
@@ -5901,6 +5921,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Corrections Amendment Regulations 2017](../2017/113-corrections-amendment-regulations-2017.md#DLM7263600) (LI 2017/113)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
