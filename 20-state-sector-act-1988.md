@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 30 March 1988
 
@@ -3766,12 +3766,11 @@ The Treasury
 |  |  |
 | --- | --- |
 | **Departmental agency** | **Host department** |
-|  |  |
+| Social Investment Agency | State Services Commission |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: amended, on 19 April 2016, by [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
-- Schedule 1A: amended, on 1 February 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md) of the State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014 (LI 2014/372).
+- Schedule 1A: amended: on 1 July 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/67-state-sector-social-investment-agency-order-2017.md) of the State Sector (Social Investment Agency) Order 2017 (LI 2017/67).
 
 </details>
 
@@ -4490,13 +4489,13 @@ Statutes Repeal Act 2017 (2017 No 23): [sections 3(2)](https://github.com/joshmc
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
+State Sector (Social Investment Agency) Order 2017 (LI 2017/67): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/67-state-sector-social-investment-agency-order-2017.md)
+
 Statutes Amendment Act 2016 (2016 No 104): [Part 27](../2016/104-statutes-amendment-act-2016.md#DLM6623899)
 
 Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 [State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md) (LI 2016/177)
-
-Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365)
 
 [State Sector (Ministry for Women) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) (LI 2015/245)
 
