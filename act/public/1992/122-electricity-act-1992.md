@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2017-05-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 May 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 17 December 1992
 
@@ -135,8 +135,6 @@ The purposes of this Act are—
 
 - (a) in relation to works owned by the Corporation, means any works constructed before 1 January 1988; and includes any works that were wholly or partly in existence, or work on the construction of which commenced, before 1 January 1988:
 - (b) in relation to works owned by any other person, means any works constructed before 1 January 1993; and includes any works that were wholly or partly in existence, or work on the construction of which commenced, before 1 January 1993
-
-**fire brigade** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; and includes a defence fire brigade and an industrial fire brigade within the meaning of that Act
 
 **fittings** means everything used, or designed or intended for use, in or in connection with the generation, conversion, transformation, conveyance, or use of electricity
 
@@ -344,6 +342,7 @@ and, in this definition,—
 - Section 2(1) **electricity operator**: substituted, on 14 May 1999, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 2(1) **electricity operator** paragraph (b): amended, on 22 October 2003, by [section 3](../2003/72-electricity-amendment-act-2003.md#DLM217027) of the Electricity Amendment Act 2003 (2003 No 72).
 - Section 2(1) **employer licence**: substituted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) **fire brigade**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) **GPS objectives and outcomes**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **industry participant**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **infringement fee**: inserted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -827,20 +826,24 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 #### 17 Interference with scene of accident
 
-(1) No person shall interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies without the permission of WorkSafe, or if WorkSafe is not present, a constable or a member of a fire brigade, except to the extent that the person believes is necessary to avoid or minimise further injury or damage or to restore the safe supply of electricity.
+(1) No person shall interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies without the permission of WorkSafe, or if WorkSafe is not present, a constable or an employee, volunteer, or contractor of Fire and Emergency New Zealand carrying out designated services, except to the extent that the person believes is necessary to avoid or minimise further injury or damage or to restore the safe supply of electricity.
 
 (2) Where any person does interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies, the person shall as soon as practicable notify WorkSafe of the action the person has taken.
 
 (3) Nothing in subsection (1) applies in respect of any person who is investigating the accident pursuant to the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
+(4) In subsection (1), **designated services** has the same meaning as in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017.
+
 1982 No 27 s 14(4), (5)
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 17(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 17(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 17(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 17(3): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 17(4): inserted, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -8092,6 +8095,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16): [section 19](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7066680)
 
