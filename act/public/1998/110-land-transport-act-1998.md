@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 8 December 1998
 
@@ -195,9 +195,9 @@ An Act—
 
 **fire brigade** includes—
 
-- (a) a volunteer fire brigade, a defence fire brigade, and an industrial fire brigade (as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975); and
-- (b) an airport fire brigade; and
-- (c) the employed firefighters or other members of any fire brigade referred to in this definition
+- (a) a defence fire brigade and an industry brigade (as those terms are defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017); and
+- (b) employed firefighters or other members of a defence fire brigade or an industry brigade; and
+- (c) employees, volunteers, and contractors of Fire and Emergency New Zealand who are operational personnel delivering designated services (as those terms are defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017)
 
 **former enactment** means a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), or of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act
 
@@ -757,6 +757,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **financial year**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **fire brigade**: replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) **goods service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **goods service licence**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **goods service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1434,7 +1435,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 - (p) providing that, subject to the erection of the prescribed signs, vehicles on roads must travel in 1 specified direction only:
 - (q) prohibiting, subject to the erection of the prescribed signs, vehicles on a roadway turning from facing or travelling in 1 direction to facing or travelling in the opposite direction, or prohibiting vehicles on a road, other than vehicles of a specified class, from turning to the right or to the left:
-- (r) prescribing, subject to the marking of lanes on the roadway, that on any road any traffic lane may be used or any turning movement may be made only by buses, taxis, or vehicles of other specified classes or vehicles carrying specified classes of loads or no fewer than a specified number of occupants:
+- (r) prescribing, subject to the marking of lanes on the roadway, that on any road any traffic lane may be used or any turning movement may be made only by vehicles of specified classes or vehicles carrying specified classes of loads or no fewer than a specified number of occupants:
 
 **Livestock**
 
@@ -1536,7 +1537,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - Section 22AB(1)(p) heading: added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(p): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(q): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(r): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)(r): replaced, on 1 July 2017, by [section 18](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005046) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 22AB(1)(s) heading: added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(s): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(t): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -2488,7 +2489,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 (4) No transport service licence for a transport service operated by any of the following may be suspended or revoked for any reason:
 
 - (a) the Armed Forces; or
-- (b) the Fire Services Commission; or
+- (b) Fire and Emergency New Zealand; or
 - (c) the Police; or
 - (d) any emergency service organisation approved by the Agency for the purposes of this section.
 
@@ -2498,6 +2499,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 - Section 30O: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30O(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30O(4)(b): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 30O(4)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2898,11 +2900,12 @@ Nothing in this Part applies in respect of any rail service vehicle.
 
 (4) To avoid doubt, the rules may extend the limits for a cumulative work day or period for a specified activity or service.
 
-(5) This section does not apply to a driver of an ambulance service, a fire brigade, or a rural fire party who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
+(5) This section does not apply to a driver of an ambulance service or a fire brigade who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
 
 <details><summary>Amendment history</summary>
 
 - Section 30ZC: substituted, on 7 August 2011, by [section 17](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231175) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 30ZC(5): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -8512,15 +8515,17 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 #### 145 Evidence of approved vehicle surveillance equipment
 
-(1) In proceedings for a moving vehicle offence, an image produced by means of an exposure taken by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, the fact that a toll has not been paid in respect of the vehicle, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
+(1) In proceedings for a moving vehicle offence or a special vehicle lane offence, an image produced by means of an exposure taken by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, the fact that a toll has not been paid in respect of the vehicle, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
 
-(2) The production in proceedings for a moving vehicle offence of an image purporting to be an image referred to in subsection (1) is, in the absence of proof to the contrary, sufficient evidence that the image was produced by means of an exposure taken by approved vehicle surveillance equipment.
+(2) The production, in proceedings for a moving vehicle offence or a special vehicle lane offence, of an image purporting to be an image referred to in subsection (1) is, in the absence of proof to the contrary, sufficient evidence that the image was produced by means of an exposure taken by approved vehicle surveillance equipment.
 
 1962 No 135 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 145(1): amended, on 1 July 2017, by [section 19(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7244902) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 145(1): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 145(2): amended, on 1 July 2017, by [section 19(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7244902) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 
 </details>
 
@@ -12299,6 +12304,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 3](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005043)
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 16](../2016/104-statutes-amendment-act-2016.md#DLM6623825)
 
