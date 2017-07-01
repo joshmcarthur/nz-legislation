@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Building (Infringement Offences, Fees, and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 1 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -91,7 +91,7 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 | [s 108(5)(c)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Displaying a building warrant of fitness other than in accordance with section 108 | 1,000 |
 | [s 116B(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306886) | Using, or knowingly permitting the use of, a building for a use for which it is not safe or not sanitary | 1,500 |
 | [s 116B(1)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306886) | Using, or knowingly permitting the use of, a building that has inadequate means of escape from fire | 2,000 |
-| [s 124](../../../act/public/2004/72-building-act-2004.md#DLM307300) | Failing to comply with a notice, within the time stated in the notice, requiring work to be carried out on a dangerous, earthquake-prone, or insanitary building | 1,000 |
+| [s 124](../../../act/public/2004/72-building-act-2004.md#DLM307300) | Failing to comply with a notice, within the time stated in the notice, requiring work to be carried out on a dangerous or insanitary building | 1,000 |
 | [s 128A(2)](../../../act/public/2004/72-building-act-2004.md#DLM5769524) | Using or occupying a building, or permitting another person to do so, contrary to a territorial authority's hoarding, fence, or notice | 2,000 |
 | [s 162E](../../../act/public/2004/72-building-act-2004.md#DLM7084108) | Supplying a pool product without an approved notice | 500 |
 | [s 168(1AA)](../../../act/public/2004/72-building-act-2004.md#DLM307362) | Failing to comply with a notice to fix in relation to a means of restricting access to a residential pool | 500 |
@@ -104,6 +104,11 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 | [s 363](../../../act/public/2004/72-building-act-2004.md#DLM308699) | Using, or permitting use of, building having no consent or code compliance certificate or certificate for public use for premises for public use | 1,500 |
 | [s 367](../../../act/public/2004/72-building-act-2004.md#DLM309012) | Wilfully obstructing, hindering, or resisting a person executing powers conferred under the Act or its regulations | 500 |
 | [s 368](../../../act/public/2004/72-building-act-2004.md#DLM309014) | Wilfully removing or defacing a notice published under the Act or inciting another person to do so | 500 |
+|  | *Earthquake-prone building offences* |  |
+| [s 133AU(1)](../../../act/public/2004/72-building-act-2004.md#DLM7342305) | Failing to complete seismic work by deadline | 1,000 |
+| [s 133AU(2)](../../../act/public/2004/72-building-act-2004.md#DLM7342305) | Failing to comply with requirement to attach EPB notice or EPB exemption notice | 1,000 |
+| [s 133AU(3)](../../../act/public/2004/72-building-act-2004.md#DLM7342305) | Failing, when EPB notice or EPB exemption notice ceases to be attached or becomes illegible, to notify the territorial authority | 1,000 |
+| [s 133AU(5)](../../../act/public/2004/72-building-act-2004.md#DLM7342305) | Using or occupying an earthquake-prone building, or permitting another person to do so, contrary to a territorial authority’s hoarding, fence, or notice | 2,000 |
 |  | *Dam safety offences* |  |
 | [s 134C](../../../act/public/2004/72-building-act-2004.md#DLM5769560) | Dam owner failing to classify a dam | 500 |
 | [s 138](../../../act/public/2004/72-building-act-2004.md#DLM307318) | Dam owner failing to comply with a direction from a regional authority to have a classification re-audited and submitted | 250 |
@@ -116,6 +121,8 @@ The fees specified in the third column of [Schedule 1](#DLM6340509) are the infr
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2017, by [regulation 4(1)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
+- Schedule 1: amended, on 1 July 2017, by [regulation 4(2)](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296876) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017 (LI 2017/137).
 - Schedule 1: amended, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 
 </details>
@@ -449,6 +456,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2017](../2017/137-building-infringement-offences-fees-and-forms-amendment-regulations-2017.md#DLM7296868) (LI 2017/137)
 
 Building (Pools) Amendment Act 2016 (2016 No 71): [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370)
 
