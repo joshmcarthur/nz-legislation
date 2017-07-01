@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2016
+**Version as at:** 1 July 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -165,7 +165,7 @@ In this rule, unless the context otherwise requires,—
 
 **daytime running lamp** has the same meaning as in Part 2 of the Land Transport Rule: Vehicle Lighting 2004
 
-**defence fire brigade** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975
+**defence fire brigade** has the same meaning as in [section 6](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017
 
 **defence force emergency vehicle** means a vehicle that is—
 
@@ -200,13 +200,10 @@ In this rule, unless the context otherwise requires,—
 - (b) a Police employee who is not a constable who is authorised for the purpose by the Commissioner of Police:
 - (c) a person who is appointed to that office by warrant under [section 208](../../../act/public/1998/110-land-transport-act-1998.md#DLM435637) of the Act or who holds that office by virtue of the Act
 
-**Fire Authority** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977
-
 **fire service vehicle** means a vehicle that is—
 
-- (a) owned by the New Zealand Fire Service Commission or a Fire Authority; or
-- (b) operated by the New Zealand Fire Service, a defence fire brigade, or any brigade responding under a co-ordination agreement and approved by the National Commander of the New Zealand Fire Service; or
-- (c) operated and approved by a Fire Authority
+- (a) owned or operated by Fire and Emergency New Zealand; or
+- (b) owned or operated by a defence fire brigade or an industry brigade
 
 **flush median**, in relation to a portion of a roadway, means an area marked by white diagonal lines for the purpose of separating opposing traffic that is—
 
@@ -558,6 +555,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **child restraint**: inserted, on 1 November 2013, by [clause 6(2)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **defence fire brigade**: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Clause 1.6 **defence force emergency vehicle**: replaced, on 1 November 2012, by [clause 6(1)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
 - Clause 1.6 **defence force emergency vehicle** paragraph (b): amended, on 1 December 2016, by [clause 6(a)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 1.6 **defence force emergency vehicle** paragraph (c): amended, on 1 December 2016, by [clause 6(b)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
@@ -565,6 +563,8 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 1.6 **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Clause 1.6 **Fire Authority**: revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Clause 1.6 **fire service vehicle**: replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Clause 1.6 **headlamp**: substituted, on 1 November 2009, by [clause 6(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **large passenger service vehicle**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **mobile phone**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -3099,6 +3099,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 [Land Transport (Road User) Amendment Rule 2016](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986978) (LI 2016/251)
 
