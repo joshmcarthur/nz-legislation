@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 18 December 2012
 
@@ -197,8 +197,6 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - (b) at any particular time, includes a person who,—
   - (i) at that time, is authorised by an enactment other than this Act to enter the premises; or
   - (ii) enters the premises to deal with an emergency occurring at that time
-
-**fire service** means the New Zealand Fire Service established by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975
 
 **former licensing Act** means an enactment—
 
@@ -389,6 +387,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **approved financial reporting standard**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5(1) **fire service**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **permitted trading hours** paragraph (b): amended, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **permitted trading hours** paragraph (c): inserted, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
@@ -477,7 +476,7 @@ Nothing in this Act applies to the sale or supply of alcohol by a person, in the
 - (a) a canteen or mess, or any other place in a naval ship or defence area (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990), where the consumption and possession of alcohol is authorised by or under the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) or by the Chief of Defence Force:
 - (b) an amenity set up and conducted by the Armed Forces Canteen Council constituted by [section 3(1)](../1948/51-armed-forces-canteens-act-1948.md#DLM249694) of the Armed Forces Canteens Act 1948:
 - (c) a police canteen established with the authority of the Commissioner of Police:
-- (d) a canteen established with the authority of the New Zealand Fire Service Commission constituted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975.
+- (d) a canteen established with the authority of Fire and Emergency New Zealand.
 
 (2) The competent authority must put in place and (so far as is reasonably practicable) ensure that there is implemented on premises of a kind described in subsection (1) a code of practice, following as closely as is reasonably possible the requirements of this Act relating to the sale, supply, or keeping for sale or supply, of alcohol on premises for which a club licence is held.
 
@@ -486,9 +485,16 @@ Nothing in this Act applies to the sale or supply of alcohol by a person, in the
 - (a) for a canteen or mess, or any other place in a naval ship or defence area (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990), where the consumption and possession of alcohol is authorised by or under the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) or by the Chief of Defence Force, means the Chief of Defence Force:
 - (b) for an amenity set up and conducted by the Armed Forces Canteen Council constituted by [section 3(1)](../1948/51-armed-forces-canteens-act-1948.md#DLM249694) of the Armed Forces Canteens Act 1948, means the Chief of Defence Force:
 - (c) for a police canteen established with the authority of the Commissioner of Police, means the Commissioner of Police:
-- (d) for a canteen established with the authority of the New Zealand Fire Service Commission constituted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, means the chief executive appointed under [section 17A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or [section 17I(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of that Act.
+- (d) for a canteen established with the authority of the board of Fire and Emergency New Zealand, means that board.
 
 1989 No 63 [s 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(d): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 10(3)(d): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM3339472"></a>
 
@@ -1893,11 +1899,17 @@ An application for a licence—
 - (b) must be made in the prescribed form and manner; and
 - (c) must contain the prescribed particulars; and
 - (d) if it relates to any premises, must be accompanied by a statement by the applicant that—
-  - (i) the owner of the building in which the premises are situated provides and maintains an evacuation scheme as required by [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
+  - (i) the owner of the building in which the premises are situated provides and maintains an evacuation scheme as required by [section 76](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017; or
   - (ii) because of the building's current use, its owner is not required to provide and maintain such a scheme; or
   - (iii) because of the nature of the building, its owner is exempt from the requirement to provide and maintain such a scheme; and
 - (e) must be accompanied by the prescribed fee; and
 - (f) except in the case of an application relating to a conveyance, must be accompanied by a certificate by the territorial authority that the proposed use of the premises meets requirements of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and of the building code.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(d)(i): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM3339580"></a>
 
@@ -2352,12 +2364,18 @@ The licensing authority or licensing committee concerned must not renew a licenc
 - (c) must be made in the prescribed form and manner; and
 - (d) must contain the prescribed particulars; and
 - (e) if it relates to any premises, must be accompanied by a statement by the applicant that—
-  - (i) the owner of the building in which the premises are situated provides and maintains an evacuation scheme as required by [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
+  - (i) the owner of the building in which the premises are situated provides and maintains an evacuation scheme as required by [section 76](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017; or
   - (ii) because of the building's current use, its owner is not required to provide and maintain such a scheme; or
   - (iii) because of the nature of the building, its owner is exempt from the requirement to provide and maintain such a scheme; and
 - (f) must be accompanied by the prescribed fee.
 
 (3) The applicant must comply with the notification requirements set out in [section 101](#DLM3339580); but public notice of the application must be given within 10 working days after filing the application, not 20 working days.
+
+<details><summary>Amendment history</summary>
+
+- Section 127(2)(e)(i): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM3339605"></a>
 
@@ -2757,7 +2775,7 @@ The licensing committee concerned may issue a special licence subject to particu
 (1) This section applies to every decision to grant an application for a licence or a manager's certificate if—
 
 - (a) an objection to the application has been duly filed and has not been withdrawn; or
-- (b) a report has been submitted by the Police or an inspector or a member of the fire service or a Medical Officer of Health recommending that the application be refused.
+- (b) a report has been submitted by the Police or an inspector or an employee, volunteer, or contractor of Fire and Emergency New Zealand or a Medical Officer of Health recommending that the application be refused.
 
 (2) A decision to which this section applies has no effect during the period allowed for filing an appeal against the decision and, if an appeal is filed against the decision, also has no effect while the appeal is pending.
 
@@ -2770,6 +2788,12 @@ The licensing committee concerned may issue a special licence subject to particu
 (6) In this section and in [section 153](#DLM4925343), **appellate tribunal** means the licensing authority or the court that hears and determines an appeal under this Act.
 
 1989 No 63 [s 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 152(1)(b): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM4925343"></a>
 
@@ -3499,7 +3523,7 @@ For the purposes of this Act, the chief executive of the territorial authority i
 
 (2) With the leave of the chairperson of the licensing committee or the licensing authority (as the case may be), any of the following persons may appear and be heard, whether personally or by counsel, in any proceedings stated in subsection (1):
 
-- (a) a member of the fire service authorised to undertake fire safety inspections:
+- (a) an employee, volunteer, or contractor of Fire and Emergency New Zealand authorised to undertake fire safety inspections:
 - (b) a person authorised in that behalf by any territorial authority:
 - (c) any other person who satisfies the licensing committee or the licensing authority that he or she has an interest in the proceedings, apart from any interest in common with the public.
 
@@ -3510,6 +3534,12 @@ For the purposes of this Act, the chief executive of the territorial authority i
 - (c) an inspector:
 - (d) a constable:
 - (e) a Medical Officer of Health.
+
+<details><summary>Amendment history</summary>
+
+- Section 204(2)(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM3951567"></a>
 
@@ -4967,9 +4997,9 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 
 #### 286 Suspension of licence for non-compliance with public health or fire precaution requirements
 
-(1) A Medical Officer of Health or any member of the fire service authorised to enter buildings under [section 21F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 may apply to the licensing committee for the suspension of the licence if he or she has reason to believe that, because of the failure of the holder of any on-licence or club licence to comply with any requirements described in subsection (2), the health of persons using the premises is likely to be injured or their safety is likely to be endangered.
+(1) A Medical Officer of Health or any person appointed as a FENZ inspector under [section 166](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888432) of the Fire and Emergency New Zealand Act 2017 may apply to the licensing committee for the suspension of the licence if he or she has reason to believe that, because of the failure of the holder of any on-licence or club licence to comply with any requirements described in subsection (2), the health of persons using the premises is likely to be injured or their safety is likely to be endangered.
 
-(2) The requirements are those relating to public health or to the escape of people in the event of fire (whether in accordance with an evacuation scheme for public safety which meets the requirements of [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 or by other means) other than requirements under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
+(2) The requirements are those relating to public health or to the escape of people in the event of fire (whether in accordance with an evacuation scheme for public safety which meets the requirements of [section 76](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Fire and Emergency New Zealand Act 2017 or by other means) other than requirements under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 (3) The licensing committee must give notice in writing to the licensee calling upon the licensee to appear before the committee at a time and place to be specified in the notice, being not earlier than 7 working days after the giving of the notice, to show cause why the licence should not be suspended.
 
@@ -4987,6 +5017,13 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 (8) While any licence is suspended the premises must be treated as not being licensed premises.
 
 1989 No 63 [s 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 286(1): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 286(2): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM3951582"></a>
 
@@ -7525,6 +7562,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 25](../2016/104-statutes-amendment-act-2016.md#DLM6623875)
 
