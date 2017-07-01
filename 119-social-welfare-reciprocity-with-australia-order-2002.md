@@ -10,9 +10,9 @@ gazetted: "2002-05-16"
 
 # Social Welfare (Reciprocity with Australia) Order 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/119/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/119/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 July 2017
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Welfare (Reciprocity with Australia) Order 2002: revoked, on 1 July 2017, by [clause 6](../2017/86-social-welfare-reciprocity-with-australia-order-2017.md#DLM7241763) of the Social Welfare (Reciprocity with Australia) Order 2017 (LI 2017/86).
+
+</details>
 
 Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -256,7 +262,7 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 
   |  |
   | --- |
-  | ![Image](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art9.jpg) |
+  | ![formula](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art9.jpg) |
 
   subject to the following provisions:
 
@@ -279,7 +285,7 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 
   |  |
   | --- |
-  | ![Image](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art10.jpg) |
+  | ![formula](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art10.jpg) |
 
   Where ‘Y’ equals the aggregate of the periods of working age residence in Australia and New Zealand at the date of severe disablement by which the person became severely disabled and subject to the following provisions:
 
@@ -342,13 +348,13 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 4. | (a) |  | Where an age pension is payable, by virtue of this Agreement or otherwise, to a person who is in New Zealand and who has less than 10 years as a New Zealand resident, then the rate of that age pension shall be determined (subject to paragraph 1) in accordance with the following formula: |
-|  |  |  | ![Image](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art13g1.jpg) |
+|  |  |  | ![formula](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art13g1.jpg) |
 |  | where, |  |  |
 |  | A | = | rate payable. |
 |  | Z | = | period in months of working age residence in New Zealand. |
 |  | R | = | the rate that would have been payable if that person had been in Australia and was qualified under the social security law of Australia to receive age pension. |
 |  | (b) |  | Where an age pension is payable, by virtue of this agreement or otherwise, to a person who is in New Zealand and who has more than 10 years as a New Zealand resident, then the rate of age pension shall be determined (subject to paragraph 1) in accordance with the following formula: |
-|  |  |  | ![Image](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art13g2.jpg) |
+|  |  |  | ![formula](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art13g2.jpg) |
 |  | where, |  |  |
 |  | A | = | rate payable. |
 |  | W | = | period in months of working age residence in Australia with a minimum period of 12 months. |
@@ -358,7 +364,7 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 
   |  |
   | --- |
-  | ![Image](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art13g3.jpg) |
+  | ![formula](119-social-welfare-reciprocity-with-australia-order-2002/socialsch1art13g3.jpg) |
 
   |  |  |  |
   | --- | --- | --- |
@@ -794,6 +800,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Welfare (Reciprocity with Australia) Order 2017 (LI 2017/86): [clause 6](../2017/86-social-welfare-reciprocity-with-australia-order-2017.md#DLM7241763)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
