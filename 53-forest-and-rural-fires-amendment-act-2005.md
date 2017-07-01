@@ -9,9 +9,21 @@ assent: "2005-05-16"
 
 # Forest and Rural Fires Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/53-forest-and-rural-fires-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/53-forest-and-rural-fires-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/53-forest-and-rural-fires-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/53/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/53-forest-and-rural-fires-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/53-forest-and-rural-fires-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/53-forest-and-rural-fires-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/53/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 **Assent:** 16 May 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Forest and Rural Fires Amendment Act 2005: repealed, on 1 July 2017, pursuant to [section 195(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,8 +59,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 > - (e) in relation to an area subject to an agreement made under section 14(1) or section 14(2), means the party appointed to act, to the extent provided by the agreement:
 > - (f) in relation to an area in respect of which a territorial authority exercises the powers of a Fire Authority under section 9(b), means the territorial authority to the extent provided by the agreement between the New Zealand Fire Service Commission, the National Rural Fire Authority, and the territorial authority
 
-.
-
 (2) Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the principal Act is amended by repealing the definition of **fire safety margin**, and substituting the following definition:
 
 > **fire safety margin**,—
@@ -60,8 +70,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 > - (b) in relation to a forest area, means the land outside the forest area but within such a distance (not exceeding 1 km) from the boundary of the forest area as is approved by the Fire Authority for the area; but
 > - (c) does not include any land being the whole or part of a defence area within the meaning of the Defence Act 1990
 
-.
-
 (3) The definition of **State area** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the principal Act is amended by—
 
 - (a) omitting from paragraph (a)(vi) the word “and”, and substituting the word “but” ; and
@@ -71,8 +79,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 > - (x) any fire safety margin attached to a State area by operation of this Act
 
-.
-
 (5) Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the principal Act is amended by repealing the definition of **territorial area**, and substituting the following definition:
 
 > **territorial area** means the land within the boundaries of a territorial authority that is not otherwise included in—
@@ -81,8 +87,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 > - (b) a fire district within the meaning of the Fire Service Act 1975; or
 > - (c) a State area; or
 > - (d) a fire safety margin attached to a State area
-
-.
 
 <a id="DLM348039"></a>
 
@@ -176,8 +180,16 @@ Section [67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 > - (g) prescribing the content of fire plans:
 
-.
+**Eprint notes**
 
-**Legislative history**
+### 1 General
 
-10 May 2005 Divided from Statutes Amendment Bill (No 4), third reading
+This is an eprint of the Forest and Rural Fires Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 195(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505)
