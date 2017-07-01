@@ -9,11 +9,21 @@ assent: "1989-12-01"
 
 # Forest and Rural Fires Amendment Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/120/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/120-forest-and-rural-fires-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/120/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 **Assent:** 1 December 1989
 
-This Act is administered in the Department of Internal Affairs.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Forest and Rural Fires Amendment Act 1989: repealed, on 1 July 2017, pursuant to [section 195(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 An Act to amend the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
 
@@ -90,3 +100,17 @@ Notwithstanding anything in sections [60A to 60F](https://github.com/joshmcarthu
 
 - (a) Sections [60A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) and [60D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the principal Act (as so inserted) shall apply as if the reference to the 30th day of November in that year were a reference to the 31st day of January 1990:
 - (b) Section [60B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the principal Act (as so inserted) shall be read as if the reference to the 31st day of October in that year were a reference to the 31st day of December 1989.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Forest and Rural Fires Amendment Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 195(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505)
