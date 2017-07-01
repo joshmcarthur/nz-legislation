@@ -10,9 +10,9 @@ gazetted: "2010-12-16"
 
 # Electricity Industry (Levy of Industry Participants) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/457/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/457/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -66,6 +66,17 @@ These regulations come into force on 20 December 2010.
 
 **Act** means the [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634200)
 
+**actual costs**, for a financial year, means (other than in [regulation 11](#DLM3420997)) the amount—
+
+- (a) identified in the audited financial statements of the EECA for the financial year as the portion of costs, exclusive of any goods and services tax, to be met out of the levy under [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act; and
+- (b) that does not exceed the total amount appropriated for that financial year in respect of the costs referred to in paragraph (a); and
+- (c) that does not exceed the portion of the costs of the EECA, exclusive of any goods and services tax, determined by the Minister to be met out of the levy under [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act for the financial year
+
+**actual revenue**, for a financial year, means the amount—
+
+- (a) identified in the audited financial statements of the Ministry for the financial year as the amount of the levy recovered for that financial year; and
+- (b) that is attributable to the portion of the costs of the EECA, exclusive of any goods and services tax, determined by the Minister to be met out of the levy under [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act for the financial year
+
 **associate** has the same meaning as in [clause 8](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2510089) of Schedule 2 of the Act
 
 **Authority** means the Electricity Authority established by [section 12](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634336) of the Act
@@ -94,6 +105,20 @@ These regulations come into force on 20 December 2010.
 - (a) an industry participant that is a business engaged in distribution; and
 - (b) Transpower
 
+**EECA** means the Energy Efficiency and Conservation Authority established under [section 20](../../../act/public/2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54993) of the Energy Efficiency and Conservation Act 2000
+
+**EECA adjustment amount**, for a financial year, means the difference between the actual costs and the actual revenue in the financial year immediately before the previous financial year and,—
+
+- (a) if the actual costs are higher than the actual revenue, the adjustment amount is positive; and
+- (b) if the actual costs are lower than the actual revenue, the adjustment amount is negative
+
+**EECA operations** means the functions, powers, and duties of the EECA that give rise to the costs that are within the portion of total costs that is determined by the Minister to be the portion to be met by levies under [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act
+
+**EECA supplementary estimates amount**, for a financial year, means any supplementary appropriations sought during the previous financial year—
+
+- (a) in a supplementary Appropriation Bill and set out in the Supplementary Estimates; and
+- (b) in respect of the portion of costs of the EECA to be met by levies under [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act during the previous financial year, exclusive of goods and services tax
+
 **electricity conveyed**,—
 
 - (a) in relation to the grid, means the quantity of electricity injected at grid injection points; and
@@ -103,11 +128,6 @@ These regulations come into force on 20 December 2010.
   - (ii) at points of connection with other embedded networks; and
   - (iii) at points of connection with embedded generating stations; but
 - (d) does not include any quantity of electricity that is conveyed by a distributor for its own consumption or for the consumption of its associates
-
-**electricity efficiency operations** means the functions, powers, and duties of the Energy Efficiency and Conservation Authority under the [Energy Efficiency and Conservation Act 2000](../../../act/public/2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54947) that—
-
-- (a) relate to the encouragement, promotion, and support of electricity efficiency; and
-- (b) give rise to the costs that are within the portion of total costs that is determined by the Minister to be the portion to be met by levies under [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act
 
 **electricity generated**, in relation to a generator,—
 
@@ -128,7 +148,7 @@ These regulations come into force on 20 December 2010.
   - (ii) any appropriation sought in an Appropriation Bill and set out in the Estimates:
 - (c) does not exceed, in the case of the costs referred to in [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act, the portion referred to in that provision
 
-**Estimates** has the meaning set out in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM161663) of the Public Finance Act 1989 and includes the Supplementary Estimates (within the meaning of that section)
+**Estimates** has the meaning set out in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM161663) of the Public Finance Act 1989 and includes the Supplementary Estimates
 
 **financial year** means the year beginning on 1 July and ending with the following 30 June
 
@@ -173,6 +193,8 @@ These regulations come into force on 20 December 2010.
 
 **retailer** means an industry participant that buys electricity from the clearing manager and supplies it to a customer or to another retailer
 
+**Supplementary Estimates** has the meaning set out in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
+
 **supply reliability operations** means—
 
 - (a) the activities of the Authority that relate to Part 9, security of supply, of the Code:
@@ -192,10 +214,31 @@ These regulations come into force on 20 December 2010.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1) **actual costs**: inserted, on 1 July 2017, by [regulation 4(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 4(1) **actual revenue**: inserted, on 1 July 2017, by [regulation 4(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 - Regulation 4(1) **consumer participation operations**: inserted, on 1 July 2015, by [regulation 4(1)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
 - Regulation 4(1) **customer switching fund**: revoked, on 1 July 2015, by [regulation 4(1)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 4(1) **EECA**: inserted, on 1 July 2017, by [regulation 4(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 4(1) **EECA adjustment amount**: inserted, on 1 July 2017, by [regulation 4(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 4(1) **EECA operations**: inserted, on 1 July 2017, by [regulation 4(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 4(1) **EECA supplementary estimates amount**: inserted, on 1 July 2017, by [regulation 4(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 4(1) **electricity efficiency operations**: revoked, on 1 July 2017, by [regulation 4(1)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 4(1) **Estimates**: amended, on 1 July 2017, by [regulation 4(2)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 - Regulation 4(1) **market operations**: replaced, on 30 June 2015, by [regulation 4(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
 - Regulation 4(1) **registry and consumer operations**: amended, on 1 July 2015, by [regulation 4(3)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 4(1) **Supplementary Estimates**: inserted, on 1 July 2017, by [regulation 4(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296123) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+
+</details>
+
+<a id="DLM7349525"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7349539) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 July 2017, by [regulation 5](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296137) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 
 </details>
 
@@ -207,9 +250,15 @@ These regulations come into force on 20 December 2010.
 
 (2) The levy—
 
-- (a) must initially be calculated under [regulations 7](#DLM3420984) and [9](#DLM3420991) (which provide for calculation on the basis of estimated costs); and
+- (a) must initially be calculated under [regulations 7](#DLM3420984) and [9](#DLM3420991) (which provide for calculation on the basis of estimated costs and, in the case of EECA operations, the EECA supplementary estimates amount (if any) and the EECA adjustment amount for the financial year); and
 - (b) may be adjusted under [regulation 10](#DLM3420995) (for example, if estimated costs increase or decrease or if a different quantity of electricity is generated, purchased, or conveyed than was anticipated); and
 - (c) must be reconciled against the levy that would have been payable after the end of the financial year under [regulation 11](#DLM3420997) or [12](#DLM3421002).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(a): amended, on 1 July 2017, by [regulation 6](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296125) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+
+</details>
 
 <a id="DLM3420981"></a>
 
@@ -258,12 +307,14 @@ These regulations come into force on 20 December 2010.
 | Registry and consumer operations | – | One-half to retailers | One-half to distributors other than Transpower |
 | Supply reliability operations | – | All to purchasers | – |
 | Transmission operations | – | – | All to Transpower |
-| Electricity efficiency operations | – | All to purchasers | – |
+| EECA operations | – | All to purchasers | – |
 | Consumer participation operations | – | All to retailers | – |
 | Other activities | One-third | One-third to purchasers | One-third |
 | Establishment costs relating to transition of functions to Commerce Commission | – | – | All to Transpower |
 | Establishment costs relating to Energy Efficiency and Conservation Authority | – | All to purchasers | – |
 | All other establishment costs | One-third | One-third to purchasers | One-third |
+
+(2A) In addition, the EECA supplementary estimates amount (if any) and the EECA adjustment amount for the financial year must be allocated to the costs of EECA operations in column 1 of table 1.
 
 (3) *Step 2* is that the costs of each activity must be allocated to the classes of industry participants according to the proportions listed in column 2 of table 1 (this determines the costs payable by each participant class per activity).
 
@@ -279,7 +330,7 @@ These regulations come into force on 20 December 2010.
 | Market operations | G | P |  |
 | Registry and consumer operations |  | C | C |
 | Supply reliability operations |  | P |  |
-| Electricity efficiency operations |  | P |  |
+| EECA operations |  | P |  |
 | Consumer participation operations |  | C |  |
 | Other activities | G | P | D |
 | Establishment costs | G | P | D |
@@ -287,7 +338,10 @@ These regulations come into force on 20 December 2010.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(2) table 1: amended, on 1 July 2017, by [regulation 7(1)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296127) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 - Regulation 7(2) table 1: amended, on 1 July 2015, by [regulation 5(1)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486225) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 7(2A): inserted, on 1 July 2017, by [regulation 7(2)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296127) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 7(4) table 2: amended, on 1 July 2017, by [regulation 7(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296127) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 - Regulation 7(4) table 2: amended, on 1 July 2015, by [regulation 5(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486225) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
 
 </details>
@@ -321,7 +375,7 @@ As soon as practicable after calculating the annual levy rates under [regulation
 | Market operations |  | G<sub>im</sub> | P<sub>im</sub> | – |
 | Registry and consumer operations |  | – | C<sub>im</sub>/12 | C<sub>im</sub>/12 |
 | Supply reliability operations |  | – | P<sub>im</sub> | – |
-| Electricity efficiency operations |  | – | P<sub>im</sub> | – |
+| EECA operations |  | – | P<sub>im</sub> | – |
 | Consumer participation operations |  | – | C<sub>im</sub>/12 | – |
 | Other activities |  | G<sub>im</sub> | P<sub>im</sub> | D<sub>im</sub> |
 | Establishment costs |  | G<sub>im</sub> | P<sub>im</sub> | D<sub>im</sub> |
@@ -337,6 +391,7 @@ As soon as practicable after calculating the annual levy rates under [regulation
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(2) table 3: amended, on 1 July 2017, by [regulation 8](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296129) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 - Regulation 9(2) table 3: amended, on 1 July 2015, by [regulation 6](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486226) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
 
 </details>
@@ -376,20 +431,30 @@ As soon as practicable after calculating the annual levy rates under [regulation
 - (b) have the reconciliation calculation referred to in paragraph (a) independently audited; and
 - (c) publish the reconciled annual levy rates in accordance with [regulation 8](#DLM3420989).
 
+(1A) However, subclause (1) does not apply to the part of the levy payable by purchasers in respect of costs allocated to EECA operations and no reconciliation is to be carried out for this part of the levy.
+
 (2) For the purposes of subclause (1),—
 
 **actual costs** for a financial year is the amount—
 
 - (a) identified in audited financial statements for that year as the costs, net of the income, that are to be met out of the levy under [section 128(3)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act; and
 - (b) that does not exceed the total amount appropriated for that year in respect of those costs; and
-- (c) that does not exceed, in the case of the costs referred to [section 128(3)(c)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act, the portion referred to in that provision; and
+- (c) *\[Revoked\]*
 - (d) that is exclusive of goods and services tax
 
 **audited financial statements** means the audited financial statements of—
 
 - (a) the Authority:
-- (b) the Energy Efficiency and Conservation Authority:
+- (b) *\[Revoked\]*
 - (c) the Ministry for the time being responsible for any activities of which the costs are to be met out of the levy under [section 128(3)](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634544) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1A): inserted, on 1 July 2017, by [regulation 9(1)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296131) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 11(2) **actual costs** paragraph (c): revoked, on 1 July 2017, by [regulation 9(2)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296131) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+- Regulation 11(2) **audited financial statements** paragraph (b): revoked, on 1 July 2017, by [regulation 9(3)](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296131) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+
+</details>
 
 <a id="DLM3421002"></a>
 
@@ -445,17 +510,25 @@ The [Electricity (Levy of Industry Participants) Regulations 2005](https://githu
 
 #### 16 Reconciliation of levy for period ending 31 October 2010
 
-Reconciliations may be done under the [Electricity (Levy of Industry Participants) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/72-electricity-levy-of-industry-participants-regulations-2005.md) as if 31 October 2010 were the end of the financial year and with all other necessary modifications.
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on 1 July 2017, by [regulation 10](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296133) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM3421010"></a>
 
 #### 17 Levy for period commencing 1 November 2010 and ending 30 June 2011
 
-These regulations apply to the period commencing on 1 November 2010 and ending with 30 June 2011—
+<details><summary>Amendment history</summary>
 
-- (a) as if references to year and to annual were references to the period commencing on 1 November 2010 and ending with 30 June 2011; and
-- (b) as if references to 12 monthly payments were references to equal monthly payments; and
-- (c) with all other necessary modifications.
+- Regulation 17: revoked, on 1 July 2017, by [regulation 10](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296133) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM3421011"></a>
 
@@ -475,25 +548,62 @@ These regulations apply to the period commencing on 1 November 2010 and ending w
 
 #### 19 Levy for year ending 30 June 2015
 
-The levy for the 2014/15 financial year is payable in accordance with these regulations as amended by [regulation 4(2)](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486201) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015, irrespective of the fact that that regulation was made after the 2014/15 financial year had commenced.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 19: inserted, on 1 July 2015, by [regulation 7](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486227) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 19: revoked, on 1 July 2017, by [regulation 10](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296133) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6531407"></a>
 
 #### 20 Levy for year ending 30 June 2016
 
-The levy for the 2015/16 financial year and subsequent years is payable in accordance with these regulations as amended by the [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486213).
+The levy for the 2015/16 financial year is payable in accordance with these regulations as amended by the [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486213).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: inserted, on 1 July 2015, by [regulation 7](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486227) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015 (LI 2015/134).
+- Regulation 20: amended, on 1 July 2017, by [regulation 11](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296135) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
 
 </details>
+
+<a id="DLM7349539"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 4A](#DLM7349525)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2017, by [regulation 12](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296120) of the Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017 (LI 2017/148).
+
+</details>
+
+<a id="DLM7349541"></a>
+
+## Part 1 Provisions relating to Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017
+
+<a id="DLM7349542"></a>
+
+#### 1 Reconciliation of levy for year ending 30 June 2017
+
+The levy for the 2016/17 financial year is payable in accordance with these regulations as they were immediately before the [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296148) came into force.
+
+<a id="DLM7349543"></a>
+
+#### 2 Reconciliation of levy for year ending 30 June 2017
+
+Reconciliations for the 2016/17 financial year must be done under these regulations as they were immediately before the [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296148) came into force.
+
+<a id="DLM7349544"></a>
+
+#### 3 Levy for year ending 30 June 2018 and subsequent years
+
+(1) The levy for the 2017/18 financial year and subsequent years is payable in accordance with these regulations as amended by the [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296148).
+
+(2) However, the levy rate for the 2017/18 financial year must be calculated by the Authority under these regulations as they were immediately before the [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296148) came into force.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -516,5 +626,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electricity Industry (Levy of Industry Participants) Amendment Regulations 2017](../2017/148-electricity-industry-levy-of-industry-participants-amendment-regulations-2017.md#DLM7296148) (LI 2017/148)
 
 [Electricity Industry (Levy of Industry Participants) Amendment Regulations 2015](../2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md#DLM6486213) (LI 2015/134)
