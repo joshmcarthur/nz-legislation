@@ -9,11 +9,21 @@ assent: "1986-06-16"
 
 # Fire Service Amendment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/18-fire-service-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/18-fire-service-amendment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/18-fire-service-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/18-fire-service-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/18-fire-service-amendment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/18-fire-service-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/18/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 **Assent:** 16 June 1986
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Fire Service Amendment Act 1986: repealed, on 1 July 2017, pursuant to [section 195(a)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 An Act to amend the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
 
@@ -204,3 +214,17 @@ The Fire Service (Levy) Regulations 1975 and the Fire Service (Levy) Regulations
 ## Schedule New Schedule 3 to principal Act
 
 Section [7(2)](#DLM92814)
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fire Service Amendment Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 195(a)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505)
