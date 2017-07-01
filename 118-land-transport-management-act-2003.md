@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 12 November 2003
 
@@ -2270,7 +2270,7 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 
 - (a) as a Police vehicle:
 - (b) as an ambulance service vehicle:
-- (c) as a fire service vehicle.
+- (c) as a vehicle for the delivery of designated services (as defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017) by an employee, volunteer, or contractor of Fire and Emergency New Zealand.
 
 <details><summary>Amendment history</summary>
 
@@ -2282,6 +2282,7 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 - Section 52(3B): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(5): replaced, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(6): inserted, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(6)(c): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -5578,6 +5579,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 17](../2016/104-statutes-amendment-act-2016.md#DLM6623832)
 
