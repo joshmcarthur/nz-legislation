@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Former title:** Superannuation Act 1956
 
@@ -89,7 +89,7 @@ An Act to consolidate and amend the law relating to superannuation
 - (b) a contributor employed in the education service, means the employer as defined in [section 2](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426046) of the State Sector Act 1988:
 - (c) *\[Repealed\]*
 - (ca) a contributor employed by the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, means the chief executive of that Authority:
-- (cb) a contributor employed by Careers New Zealand established under [Part 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 means the general manager of that Service:
+- (cb) *\[Repealed\]*
 - (cc) a contributor employed by the Tertiary Education Commission established under [Part 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 means the chief executive of the Commission:
 - (d) *\[Repealed\]*
 - (e) a contributor employed in a State enterprise, means the chief executive of that enterprise:
@@ -194,8 +194,7 @@ provided that this subsection shall not apply with respect to any contributor wh
 - Section 2(1) **controlling authority** paragraph (b): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **controlling authority** paragraph (c): repealed, on 19 December 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 2(1) **controlling authority** paragraph (ca): inserted, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) **controlling authority** paragraph (cb): replaced, on 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 2(1) **controlling authority** paragraph (cb): amended, on 30 August 2011, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 2(1) **controlling authority** paragraph (cb): repealed, on 1 July 2017, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) **controlling authority** paragraph (cc): inserted, on 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(1) **controlling authority** paragraph (d): repealed, on 9 June 1995, by [section 2(3)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366231) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 2(1) **controlling authority** paragraph (ea): inserted, on 1 August 1990, by [section 2](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214611) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
@@ -3273,10 +3272,7 @@ where—
 
 - (a) the final average earnings of a contributor computed in accordance with the following formula:
 
-  |  |  |  |  |  |  |  |  |  |
-  | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-  | FAE = \[(E1 × | P5 | ) + (E2 × | P5 | ) + (E3 × | P5 | ) + (E4 × | P5 | ) + E5\] ÷ 5 |
-  | P1 | P2 | P3 | P4 |  |  |  |  |  |
+  FAE = {\[E1 × (P5 ÷ P1)\] + \[E2 × (P5 ÷ P2)\] + \[E3 × (P5 ÷ P3)\] + \[E4 × (P5 ÷ P4)\] + E5} ÷ 5
 
   where—
 
@@ -3471,10 +3467,7 @@ but shall not in any event exceed the earnings of the contributor during the 12 
 
 (7) The rate of the allowance payable each financial year to or on behalf of any child under this section shall be—
 
-|  |  |
-| --- | --- |
-| $1,000 × | A |
-| B |  |
+$1,000 × (A ÷ B)
 
 where—
 
@@ -4632,10 +4625,7 @@ whichever is the earlier.
 
 (7) In any case where the contributor's date of retirement is on or after 1 April 1990, the formula for the purposes of subsection (6) is—
 
-|  |
-| --- |
-| C |
-| 1 + (0.02 × n) |
+C ÷ \[1 + (0.02 × n)\]
 
 where—
 
@@ -5847,10 +5837,7 @@ where—
 
 (6) The rate of the allowance payable each financial year to or on behalf of any child under this section shall be—
 
-|  |  |
-| --- | --- |
-| $1,000 × | A |
-| B |  |
+$1,000 × (A ÷ B)
 
 where—
 
@@ -6556,10 +6543,7 @@ whichever is the earlier.
 
 (5) In any case where the person ceases to be a member on or after 1 April 1990, the formula for the purposes of subsection (4) is—
 
-|  |
-| --- |
-| C |
-| 1 + (0.02 × n) |
+C ÷ \[1 + (0.02 × n)\]
 
 where—
 
@@ -6910,10 +6894,7 @@ Where any person who is in receipt of, or who would otherwise become entitled to
 
 (8) The rate of the allowance payable each year to or on behalf of any child under this section shall be—
 
-|  |  |
-| --- | --- |
-| $1,000 × | A |
-| B |  |
+$1,000 × (A ÷ B)
 
 where—
 
@@ -7284,10 +7265,7 @@ where—
 
 (2) The refund payable under subsection (1) to any person who has 5 or more years' service in the Police and who was a contributor to the Fund under [Part 2](../1962/130-superannuation-amendment-act-1962.md#DLM340793) of the Government Superannuation Fund Amendment Act 1962 shall be further increased in accordance with the following formula:
 
-|  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | ﴾ | A | + | C | + | E | + | G | ﴿ | × | I |
-| B | D | F | H |  |  |  |  |  |  |  |  |
+\[(A ÷ B) + (C ÷ D) + (E ÷ F) + (G ÷ H)\] × I
 
 where—
 
@@ -7311,10 +7289,7 @@ where—
 
 (3) The refund payable under subsection (1) to any person who has 5 or more years' service in the Police and all the contributor's contributory service as a member of the Police is on or after 1 May 1985 shall be further increased in accordance with the following formula:
 
-|  |  |
-| --- | --- |
-| J | × I |
-| K |  |
+(J ÷ K) × I
 
 where—
 
@@ -10150,10 +10125,7 @@ provided that the additional contribution of 1% shall be proportionately adjuste
 - (a) 90%; and
 - (b) 80% plus a percentage calculated in accordance with the following formula:
 
-  |  |
-  | --- |
-  | 20p |
-  | h + p |
+  20 × p ÷ (h + p)
 
   where—
 
@@ -10233,7 +10205,7 @@ provided that the adjustment in the year 1969 shall be made on and after the com
 
 (1C) If this subsection applies, the aggregate percentage of increase to be applied to a basic allowance in accordance with section 6 for the purpose of determining the annual adjustment each year must be calculated in accordance with the following formula:
 
-![Aggregate Percentage of Increase Formula](47-superannuation-act-1956/governments5%281c%29.jpg)
+({\[1 + (P1 ÷ 100)\] × \[1 + (P2 ÷ 100)\]} − 1) × 100
 
 where—
 
@@ -10407,7 +10379,7 @@ s 5
 |  |  |  |
 | --- | --- | --- |
 | 1 | Where the contributory service terminated before 15 June 1969. | 90% |
-| 2 | Where the contributory service commenced before 15 June 1969 and has not terminated by that date, and the case is not one to which clause 3 of this schedule applies. | The higher of—<br>- (a) 90%; and<br>- (b) 80% plus a percentage calculated in accordance with the following formula:<br>![This graphic contains a formula](47-superannuation-act-1956/act_nzl_pub.2005_105_end_sch_gph.5_v1.jpg)<br>where—<br>*a* is the period of contributory service after 14 June 1969; and<br>*b* is the total period of contributory service,—<br>the calculation to be to the nearest whole number percent unless the application of the formula gives a figure exactly 0.5% below a whole number percent, in which case the calculation must be to the nearest whole number percent above. |
+| 2 | Where the contributory service commenced before 15 June 1969 and has not terminated by that date, and the case is not one to which clause 3 of this schedule applies. | The higher of—<br>- (a) 90%; and<br>- (b) 80% plus a percentage calculated in accordance with the following formula:<br>(a ÷ b) × 20%<br>where—<br>*a* is the period of contributory service after 14 June 1969; and<br>*b* is the total period of contributory service,—<br>the calculation to be to the nearest whole number percent unless the application of the formula gives a figure exactly 0.5% below a whole number percent, in which case the calculation must be to the nearest whole number percent above. |
 | 3 | Where—<br>- (a) the contributory service commences on or after 15 June 1969; or<br>- (b) the retiring allowance, annual allowance, or annuity is payable under Part 2A, Part 3A, Part 4, Part 5A, Part 6A, or Part 6B of the principal Act; or<br>- (ba) the annual retiring allowance, annual allowance, or annuity is payable under Part 6 of the principal Act as a result of a person ceasing to be a member after 30 June 1992; or<br>- (c) the retiring allowance, annual allowance, or annuity is payable to or in respect of any person in respect of whom an election has been made under section 16 or section 17 of the Government Superannuation Fund Amendment Act 1986. | 100%. |
 
 ## Schedule 3 Date of qualification
@@ -11284,10 +11256,7 @@ Every instalment payable under section 89 of the principal Act after 31 March 19
 
 The amount of the reduction to be made in accordance with this Part to each instalment of a retiring allowance, annual allowance, or annuity that would, but for this Part, have been payable, shall be a percentage of that instalment where the percentage to apply in respect of that allowance or annuity is calculated at the commencement of this Act in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| T | × | 100 |
-| P | 1 |  |
+(T ÷ P) × 100
 
 where—
 
@@ -11952,6 +11921,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Update) Amendment Act 2017 (2017 No 20): [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -11969,8 +11940,6 @@ Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-en
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Education Amendment Act 2011 (2011 No 66): [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
