@@ -9,11 +9,21 @@ assent: "1990-12-21"
 
 # Forest and Rural Fires Amendment Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/137-forest-and-rural-fires-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/137-forest-and-rural-fires-amendment-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/137-forest-and-rural-fires-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/137/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/137-forest-and-rural-fires-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/137-forest-and-rural-fires-amendment-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/137-forest-and-rural-fires-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/137/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2017
 
 **Assent:** 21 December 1990
 
-This Act is administered in the Department of Internal Affairs.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Forest and Rural Fires Amendment Act 1990: repealed, on 1 July 2017, pursuant to [section 195(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 An Act to amend the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
 
@@ -306,3 +316,17 @@ Sections 2(1)(a) and 7 of the Forest and Rural Fires Amendment Act 1987 are here
 #### 38 Validation
 
 Any action taken under the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) in the period beginning with the 1st day of October 1990 and ending with the close of the 31st day of December 1990 which would have been valid if the provisions of this Act and of the [Fire Service Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) that come into force on the 1st day of January 1991 had come into force on the 1st day of October 1990 is hereby declared to be and always to have been valid.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Forest and Rural Fires Amendment Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 195(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6680505)
