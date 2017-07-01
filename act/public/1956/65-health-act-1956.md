@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 25 October 1956
 
@@ -2650,13 +2650,14 @@ Drinking-water standards (and any amendments to those standards) come into force
 
 If any drinking-water supplier considers that its ability to maintain an adequate supply of drinking water is or may be at imminent risk for any reason, it must—
 
-- (a) notify the medical officer of health, the New Zealand Fire Service, and the territorial authorities and regional councils in the area where the water is supplied of the circumstances giving rise to the risk; and
+- (a) notify the medical officer of health, Fire and Emergency New Zealand, and the territorial authorities and regional councils in the area where the water is supplied of the circumstances giving rise to the risk; and
 - (b) request that 1 or more of those territorial authorities and regional councils exercise its powers under any enactment (for example, by making a bylaw to restrict the use of water for other than essential purposes) to assist that supplier to continue to provide an adequate supply of drinking water; and
 - (c) if the supplier is a bulk supplier, notify the drinking-water supplier to which the bulk supplier supplies water of the circumstances giving rise to the risk.
 
 <details><summary>Amendment history</summary>
 
 - Section 69T: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69T(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -3923,9 +3924,9 @@ Every compliance order must state—
 
 (4) Every person commits an offence who, without reasonable excuse, takes any water from a fire hydrant, unless—
 
-- (a) that person is a firefighter (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975); or
-- (b) that person is a member of a volunteer fire brigade (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975); or
-- (c) that person takes the water for the purposes of firefighting; or
+- (a) that person is an employee, volunteer, or contractor of Fire and Emergency New Zealand and is carrying out an operational activity; or
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) that person—
   - (i) has the written approval of the drinking-water supplier who supplies water to the hydrant; and
   - (ii) has been assessed by that drinking-water supplier as being competent to take water from that hydrant in a way that does not endanger the networked system of which the hydrant forms a part or the water in that system.
@@ -3935,6 +3936,9 @@ Every compliance order must state—
 - Section 69ZZR: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 69ZZR(1)(d): amended, on 5 December 2013, by [section 14](../2013/119-health-amendment-act-2013.md#DLM5622421) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZZR(1)(e): amended, on 5 December 2013, by [section 14](../2013/119-health-amendment-act-2013.md#DLM5622421) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZZR(4)(a): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 69ZZR(4)(b): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 69ZZR(4)(c): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
 
@@ -9630,6 +9634,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
