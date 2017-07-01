@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 19 August 2000
 
@@ -7633,7 +7633,7 @@ must keep confidential any statement, admission, or document created or made for
 
 (2) Despite subsection (1), a person who is employed or engaged by the chief executive to provide mediation services and who holds a general authority to sign agreed terms of settlement under [section 149(1)](#DLM60919) must not sign agreed terms of settlement in which a party agrees to forgo all, or part, of the party's entitlements specified in subsection (3).
 
-(3) This section applies to wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), or the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902).
+(3) This section applies to wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902), or the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103).
 
 <details><summary>Amendment history</summary>
 
@@ -7642,6 +7642,7 @@ must keep confidential any statement, admission, or document created or made for
 - Section 148A(1): amended, on 1 April 2016, by [section 20(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 148A(2): amended, on 1 April 2016, by [section 20(3)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 148A(3): inserted, on 1 April 2016, by [section 20(4)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 148A(3): amended, on 1 July 2017, by [section 20(2)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 
 </details>
 
@@ -8002,6 +8003,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (m) actions for the recovery of penalties—
   - (i) under this Act for a breach of an employment agreement:
   - (ii) under this Act for a breach of any provision of this Act (being a provision that provides for the penalty to be recovered in the Authority):
+  - (iia) under the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
   - (iii) under [section 76](../2003/129-holidays-act-2003.md#DLM237184) of the Holidays Act 2003:
   - (iiia) under [section 25](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601000) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016:
   - (iv) under [section 10](../1983/115-minimum-wage-act-1983.md#DLM74447) of the Minimum Wage Act 1983:
@@ -8035,6 +8037,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(1)(la): inserted, on 6 March 2015, by [section 66(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 - Section 161(1)(m)(iii): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 161(1)(m)(iiia): inserted, on 25 February 2016, by [section 31(3)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
@@ -9717,6 +9720,7 @@ The functions of the chief executive under this Act are—
 (1) The chief executive may designate as Labour Inspectors such employees of the department as the chief executive from time to time considers necessary for the purposes of—
 
 - (a) this Act; and
+- (ab) the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103); and
 - (b) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); and
 - (c) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
 - (ca) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902); and
@@ -9731,6 +9735,7 @@ The functions of the chief executive under this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 223(1)(ab): inserted, on 1 July 2017, by [section 20(4)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 - Section 223(1)(c): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 223(1)(ca): inserted, on 25 February 2016, by [section 31(4)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 223(1)(da): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -10331,6 +10336,7 @@ that employer may choose any other person to represent that employer for the pur
 
 - (a) this Act:
 - (b) the Accident Compensation Act 2001:
+- (ba) the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
 - (c) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
 - (d) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
 - (da) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902):
@@ -10345,6 +10351,7 @@ that employer may choose any other person to represent that employer for the pur
 
 - Section 236(4)(b): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 236(4)(b): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 236(4)(ba): inserted, on 1 July 2017, by [section 20(5)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 - Section 236(4)(d): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 236(4)(da): inserted, on 25 February 2016, by [section 31(5)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 236(4)(h): amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
@@ -10884,7 +10891,13 @@ The disposal of sewage.
 
 #### 6
 
-The work of a fire brigade within the meaning of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (but excluding the work performed by members of volunteer fire brigades).
+The delivery of designated services (within the meaning of [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017) by employees of Fire and Emergency New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part A clause 6: replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
 
 <a id="DLM61710"></a>
 
@@ -12928,6 +12941,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24): [section 20](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172)
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13): [Part 1](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972011)
 
