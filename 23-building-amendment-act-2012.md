@@ -9,9 +9,9 @@ assent: "2012-03-12"
 
 # Building Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 1 July 2017
 
 **Assent:** 12 March 2012
 
@@ -1911,7 +1911,7 @@ OIC
 >     - (i) a copy of that national multiple-use approval; and
 >     - (ii) details of any proposed minor customisations; and
 >   - (d) contain or be accompanied by any other information that the building consent authority reasonably requires; and
->   - (e) be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+>   - (e) be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 >   - (f) if the work is required to be carried out by a licensed building practitioner, state the name of each licensed building practitioner who will be involved in carrying out or supervising the building work; and
 >   - (g) if the owner applies for a project information memorandum for the building work under section 32 and the project information memorandum is then issued, be accompanied by—
 >     - (i) the project information memorandum; and
@@ -1946,7 +1946,7 @@ OIC
 >     - (i) a copy of that national multiple-use approval; and
 >     - (ii) details of any proposed minor customisations; and
 >   - (d) contain or be accompanied by any other information that the building consent authority reasonably requires; and
->   - (e) be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+>   - (e) be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 >   - (f) state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the building work; and
 >   - (g) if the owner applies for a project information memorandum for the building work under section 32 and the project information memorandum is then issued, be accompanied by—
 >     - (i) the project information memorandum; and
@@ -1981,7 +1981,7 @@ OIC
 >     - (i) a copy of that national multiple-use approval; and
 >     - (ii) details of any proposed minor customisations; and
 >   - (d) contain or be accompanied by any other information that the building consent authority reasonably requires; and
->   - (e) be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+>   - (e) be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 >   - (f) state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work; and
 >   - (g) if the owner applies for a project information memorandum for the building work under section 32 and the project information memorandum is then issued, be accompanied by—
 >     - (i) the project information memorandum; and
@@ -2020,7 +2020,7 @@ OIC
 >     - (i) a copy of that national multiple-use approval; and
 >     - (ii) details of any proposed minor customisations; and
 >   - (e) contain or be accompanied by any other information that the building consent authority reasonably requires; and
->   - (f) be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+>   - (f) be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 >   - (g) in the case of an application for a commercial building consent that relates to restricted building work, state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work that is the subject of the application; and
 >   - (h) if the owner applies for a project information memorandum for the building work under section 32 and the project information memorandum is then issued, be accompanied by—
 >     - (i) the project information memorandum; and
@@ -2101,6 +2101,15 @@ OIC
 > - (2) If any of the building work was restricted building work, the owner must include with the application any records of work provided by licensed building practitioners under section 88(1).
 > - (3) If the building work comprises or includes energy work in respect of which a building consent has been granted, the owner must also include with the application any energy work certificate that relates to the energy work.
 
+<details><summary>Amendment history</summary>
+
+- New Schedule 1A clause 1(e): amended, on 1 July 2017, by [section 42(2)(a)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571965) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- New Schedule 1B clause 1(e): amended, on 1 July 2017, by [section 42(2)(b)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571965) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- New Schedule 1C clause 1(e): amended, on 1 July 2017, by [section 42(2)(c)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571965) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- New Schedule 1D clause 1(f): amended, on 1 July 2017, by [section 42(2)(d)](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571965) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+</details>
+
 **Reprints notes**
 
 ### 1 General
@@ -2118,6 +2127,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): [section 7](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972118)
+
+Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22): [section 42](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571965)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
