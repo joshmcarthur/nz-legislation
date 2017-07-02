@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2017-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 2 July 2017
 
 **Assent:** 14 June 2010
 
@@ -55,7 +55,7 @@ This Act is the Local Government (Auckland Transitional Provisions) Act 2010.
 <details><summary>Amendment history</summary>
 
 - Section 3(2)(c): amended, on 4 September 2013, by [section 4(1)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464011) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
-- Section 3(2)(d): inserted, on 4 September 2013, by [section 4(2)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464009) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 3(2)(d): inserted, on 4 September 2013, by [section 4(2)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464011) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 
 </details>
 
@@ -81,11 +81,7 @@ An Order in Council made under any provision of [section 5](#DLM3016613) or [Par
 
 (3) Any regulations made under subsection (1) that are in force on 31 October 2013 expire at the close of that day.
 
-(4) The Governor-General may, by Order in Council made on the recommendation of the Minister for the Environment, make regulations to—
-
-- (a) prescribe matters in respect of the preparation of the first Auckland combined plan that may be in addition to or in place of the provisions of [Part 4](#DLM5600613):
-- (b) provide that, subject to any conditions specified in the regulations, during a specified period or in specified circumstances, specified provisions of [Part 4](#DLM5600613), or of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), do not apply, or apply with modifications, to the preparation of the first Auckland combined plan:
-- (c) make provision for a situation in respect of the preparation of the first Auckland combined plan for which no or insufficient provision is made by [Part 4](#DLM5600613).
+(4) *\[Repealed\]*
 
 (5) The Minister for the Environment must not recommend the making of regulations under subsection (4) unless he or she is satisfied that the regulations—
 
@@ -109,7 +105,7 @@ An Order in Council made under any provision of [section 5](#DLM3016613) or [Par
 - Section 5(1): expired, on 1 November 2013, by [section 5(2)](#DLM3016613).
 - Section 5(2): amended, on 4 September 2013, by [section 5(2)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(3): amended, on 4 September 2013, by [section 5(3)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
-- Section 5(4): inserted, on 4 September 2013, by [section 5(4)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 5(4): repealed, on the close of 1 July 2017, by [section 5(7)(a)](#DLM3016613).
 - Section 5(5): inserted, on 4 September 2013, by [section 5(4)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(6): inserted, on 4 September 2013, by [section 5(4)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(7): inserted, on 4 September 2013, by [section 5(4)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
@@ -211,11 +207,11 @@ The October 2013 triennial general elections for the Auckland Council must be he
 
 #### 11 First steps for board established by Part 7 of Local Government (Auckland Council) Act 2009
 
-(1) The clauses referred to in this section are in Schedule 2 of the Local Government (Auckland Council) Act 2009.
+(1) The clauses referred to in this section are in [Schedule 2](../2009/32-local-government-auckland-council-act-2009.md#DLM3338699) of the Local Government (Auckland Council) Act 2009.
 
-(2) The board referred to in this section is the board established by Part 7 of the Local Government (Auckland Council) Act 2009.
+(2) The board referred to in this section is the board established by [Part 7](../2009/32-local-government-auckland-council-act-2009.md#DLM3338662) of the Local Government (Auckland Council) Act 2009.
 
-(3) The initial members of the board, appointed in accordance with section 53 of the Reorganisation Act, must hold the first meeting of the board no later than 15 November 2010.
+(3) The initial members of the board, appointed in accordance with [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act, must hold the first meeting of the board no later than 15 November 2010.
 
 (4) The board must appoint a member to act as chairperson and a member to act as deputy chairperson at its first meeting.
 
@@ -312,7 +308,7 @@ The October 2013 triennial general elections for the Auckland Council must be he
 
 #### 16 Council dealings with directors of council-controlled organisations appointed under Reorganisation Act
 
-(1) The Council may deal with any director appointed to a council-controlled organisation under section 48 or 49 of the Reorganisation Act in accordance with its powers under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the constitution of the organisation.
+(1) The Council may deal with any director appointed to a council-controlled organisation under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) or [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in accordance with its powers under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the constitution of the organisation.
 
 (2) This section is for the avoidance of doubt.
 
@@ -514,7 +510,7 @@ unless s 27(4)(b) above happens earlier.
 
 <details><summary>Amendment history</summary>
 
-- Section 27: expired, on 1 July 2012, by section 27(4).
+- Section 27: expired, on 1 July 2012, by [section 27(4)](#DLM3016671).
 
 </details>
 
@@ -550,7 +546,7 @@ Nothing in the Takeovers Code in force under the [Takeovers Act 1993](../1993/10
 
 #### 30 Charges on rates
 
-(1) This section applies if, by operation of section 35 of the Reorganisation Act, the Auckland Council assumes liability for a loan or an incidental arrangement in relation to which an existing local authority has charged a rate or rates revenue as security.
+(1) This section applies if, by operation of [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act, the Auckland Council assumes liability for a loan or an incidental arrangement in relation to which an existing local authority has charged a rate or rates revenue as security.
 
 (2) [Section 115](../2002/84-local-government-act-2002.md#DLM172396) of the Local Government Act 2002 applies as if the security had been charged by the Auckland Council.
 
@@ -707,7 +703,7 @@ In sections 41 to 43,—
 
 **unchanged rating unit**, in respect of a particular rating year, means a rating unit that, compared with the immediately preceding rating year, is unchanged in terms of the information to be used for setting and assessing rates for the rating unit. For the purposes of this definition, the following are not changes in information:
 
-- (a) a change resulting from the valuation required by section 18B of the Reorganisation Act; or
+- (a) a change resulting from the valuation required by [section 18B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act; or
 - (b) a change resulting from an objection under [section 29](../2002/6-local-government-rating-act-2002.md#DLM132264) of the Local Government (Rating) Act 2002; or
 - (c) a change resulting from a correction under [section 40](../2002/6-local-government-rating-act-2002.md#DLM132282) of the Local Government (Rating) Act 2002; or
 - (d) a change resulting from the implementation of a decision of the Land Valuation Tribunal under [section 39](../1998/69-rating-valuations-act-1998.md#DLM427687) of the Rating Valuations Act 1998.
@@ -788,9 +784,9 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 45 Planning document treated as satisfying sections 93 and 95 of Local Government Act 2002
 
-(1) The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must be treated as the Council's long-term plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2012.
+(1) The planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act must be treated as the Council's long-term plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2012.
 
-(2) The planning document prepared by the Transition Agency under section 19A of the Reorganisation Act must also be treated as the Council's annual plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2011.
+(2) The planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act must also be treated as the Council's annual plan for the period beginning on 1 November 2010 and ending at the close of 30 June 2011.
 
 (2A) Subsections (1) and (2) do not apply to the following policies included in the planning document:
 
@@ -819,9 +815,9 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 46 Policies included in planning document treated as policies of Council
 
-(1) On and from 1 November 2010, the policies referred to in clause 4 of Schedule 2 of the Reorganisation Act, included in the planning document prepared by the Transition Agency under section 19A of that Act, must be treated as the policies of the Auckland Council, and may be amended in accordance with [section 93](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002.
+(1) On and from 1 November 2010, the policies referred to in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of Schedule 2 of the Reorganisation Act, included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of that Act, must be treated as the policies of the Auckland Council, and may be amended in accordance with [section 93](../2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002.
 
-(2) However, the development contributions policies referred to in clause 4(3)(a) of that schedule must be amended in accordance with [section 54](#DLM3016735) of this Act.
+(2) However, the development contributions policies referred to in [clause 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of that schedule must be amended in accordance with [section 54](#DLM3016735) of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -835,9 +831,9 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 (1) This section applies to—
 
-- (a) the policies of the existing local authorities included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in accordance with clause 4(3) of Schedule 2 of that Act; and
-- (b) any policies of the existing local authorities included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in accordance with clause 4(4) of Schedule 2 of that Act; and
-- (c) any policies or adjusted policies of the existing local authorities included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in accordance with clause 4(5)(b) or (c) of Schedule 2 of that Act.
+- (a) the policies of the existing local authorities included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in accordance with [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of Schedule 2 of that Act; and
+- (b) any policies of the existing local authorities included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in accordance with [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of Schedule 2 of that Act; and
+- (c) any policies or adjusted policies of the existing local authorities included in the planning document prepared by the Transition Agency under [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act in accordance with [clause 4(5)(b) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of Schedule 2 of that Act.
 
 (2) The policies have effect only within the former district of each of the existing local authorities.
 
@@ -921,7 +917,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 52 Reports prepared by terminating organisations under section 40 of Reorganisation Act
 
-(1) A receiving entity must complete and adopt a report prepared by its terminating organisation under section 40(3) of the Reorganisation Act.
+(1) A receiving entity must complete and adopt a report prepared by its terminating organisation under [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act.
 
 (2) [Sections 67](../2002/84-local-government-act-2002.md#DLM171897) and [68](../2002/84-local-government-act-2002.md#DLM171899) of the Local Government Act 2002 apply, with any necessary modifications, to a report completed and adopted under subsection (1) as if the report were an annual report.
 
@@ -941,7 +937,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 54 Interim development contributions policies
 
-(1) This section applies to the development contributions policies referred to in clause 4(3)(a) of Schedule 2 of the Reorganisation Act.
+(1) This section applies to the development contributions policies referred to in [clause 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of Schedule 2 of the Reorganisation Act.
 
 (2) Each policy must be amended to remove any power of the Auckland Council to require a development contribution for water supply or wastewater services infrastructure, in accordance with the following procedure:
 
@@ -970,7 +966,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 (2) Subsections (3) to (5) apply to a development contribution—
 
 - (a) described in subsection (1):
-- (b) vested in Watercare Services Limited by operation of section 37 of the Reorganisation Act.
+- (b) vested in Watercare Services Limited by operation of [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act.
 
 (3) [Sections 204](../2002/84-local-government-act-2002.md#DLM173844) and [209](../2002/84-local-government-act-2002.md#DLM173853) of the Local Government Act 2002 apply in relation to the development contribution as if—
 
@@ -1029,7 +1025,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 (2) Subsection (3) applies to a financial contribution—
 
 - (a) described in subsection (1); or
-- (b) vested in Watercare Services Limited by operation of section 37 of the Reorganisation Act.
+- (b) vested in Watercare Services Limited by operation of [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act.
 
 (3) Watercare Services Limited must use the financial contribution in reasonable accordance with the purposes for which the money was received by the existing local authorities or the Auckland Council.
 
@@ -1279,7 +1275,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 #### 69 Standing orders
 
-The standing orders prescribed by any Order in Council made under section 46 of the Reorganisation Act remain in force until standing orders adopted by the Auckland Council come into force.
+The standing orders prescribed by any Order in Council made under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act remain in force until standing orders adopted by the Auckland Council come into force.
 
 ### Delegations
 
@@ -1337,11 +1333,11 @@ The standing orders prescribed by any Order in Council made under section 46 of 
 
 #### 73 Building
 
-(1) On and from 1 November 2010, the Auckland Council may act as a building consent authority in accordance with the entry of its name in the register of building consent authorities by the chief executive acting under section 52 of the Reorganisation Act.
+(1) On and from 1 November 2010, the Auckland Council may act as a building consent authority in accordance with the entry of its name in the register of building consent authorities by the chief executive acting under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act.
 
 (2) The name of the Auckland Council remains in the register of building consent authorities for the period that—
 
-- (a) starts on the date on which the chief executive acts under section 52 of the Reorganisation Act; and
+- (a) starts on the date on which the chief executive acts under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act; and
 - (b) ends on the earlier of the following:
   - (i) the date on which the chief executive, having applied [sections 191 to 197](../2004/72-building-act-2004.md#DLM307390) of the Building Act 2004, enters the Council's name in the register:
   - (ii) 31 October 2011.
@@ -1645,7 +1641,7 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 (9) The Council is not required to consult on matters that have already been the subject of consultation by the existing local authorities acting under [section 13(1)(cb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act if their consultation satisfied the requirements of [section 50(3)(b)](../2008/89-waste-minimisation-act-2008.md#DLM1235825) of the Waste Minimisation Act 2008.
 
-(10) In relation to the levy money that the Auckland Council receives on or about 20 January 2011 (including the levy money it receives by operation of section 35 of the Reorganisation Act), the Council may spend it under [section 32](../2008/89-waste-minimisation-act-2008.md#DLM1154603) of the Waste Minimisation Act 2008 without regard to the former boundaries of the existing local authorities.
+(10) In relation to the levy money that the Auckland Council receives on or about 20 January 2011 (including the levy money it receives by operation of [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act), the Council may spend it under [section 32](../2008/89-waste-minimisation-act-2008.md#DLM1154603) of the Waste Minimisation Act 2008 without regard to the former boundaries of the existing local authorities.
 
 (11) In relation to the levy money that the Auckland Council receives in the period from 20 April 2011 until the date on which it completes its review of the ACWMMP, the Council may spend the money in one or both of the following ways:
 
@@ -1709,7 +1705,7 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 #### 87 Remuneration Authority determination
 
-(1) This section applies to the Remuneration Authority determination made under section 51 of the Reorganisation Act.
+(1) This section applies to the Remuneration Authority determination made under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act.
 
 (2) The determination remains in force for the purposes of payments under [clause 12](../2002/84-local-government-act-2002.md#DLM175662) of Schedule 7 of the Local Government Act 2002 until the Remuneration Authority makes a new determination in relation to the Auckland Council under that Act.
 
@@ -1725,12 +1721,12 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 - (b) the [Museum of Transport and Technology Act 2000](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119384) (**MOTATA**); and
 - (c) the [Auckland Regional Amenities Funding Act 2008](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140000) (**ARAFA**).
 
-(2) The dissolution of the existing local authorities under section 35(1) of the Reorganisation Act has the following consequences for the regional facilities Acts:
+(2) The dissolution of the existing local authorities under [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act has the following consequences for the regional facilities Acts:
 
 - (a) no appointments can be made to the Auckland Museum Electoral College constituted by [section 13(1)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83612) of the Auckland War Memorial Museum Act 1996; and
 - (b) no contributing authorities (as defined in [section 2](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83375) of AWMMA and [section 3](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119392) of MOTATA) or contributing authority (as defined in [section 4](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140010) of ARAFA) separately exist.
 
-(3) Subject to certain exceptions stated in the section, section 35(1) of the Reorganisation Act, transfers the functions, powers, duties, and obligations of contributing authorities (as defined in the regional facilities Acts) to the Auckland Council.
+(3) Subject to certain exceptions stated in the section, [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Reorganisation Act, transfers the functions, powers, duties, and obligations of contributing authorities (as defined in the regional facilities Acts) to the Auckland Council.
 
 (4) The regional facilities Acts are amended by [section 113(1)](#DLM3016880)—
 
@@ -2413,7 +2409,7 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 
 (1) This section provides for regulations to be made that specifically relate to the preparation of the Auckland combined plan.
 
-(2) Regulations may be made under [section 360(1)](../1991/69-resource-management-act-1991.md#DLM235494) of the RMA for the purposes of the preparation of that plan and as if references to the RMA in that subsection include references to this Part.
+(2) Regulations may be made under [section 360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the RMA for the purposes of the preparation of that plan and as if references to the RMA in that subsection include references to this Part.
 
 <details><summary>Amendment history</summary>
 
@@ -5456,6 +5452,6 @@ Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](124-loc
 
 [Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/359-local-government-tamaki-makaurau-reorganisation-terminating-organisations-order.md) (SR 2010/359)
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sections 5(2)](#DLM3016613), [27(4)](#DLM3016671), [96(6)](#DLM3016834)
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sections 5(2), (7)](#DLM3016613), [27(4)](#DLM3016671), [96(6)](#DLM3016834)
 
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
