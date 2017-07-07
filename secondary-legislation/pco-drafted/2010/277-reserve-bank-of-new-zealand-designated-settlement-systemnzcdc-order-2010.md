@@ -10,9 +10,9 @@ gazetted: "2010-09-02"
 
 # Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/277/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/277/en/2017-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -58,18 +58,23 @@ In this order, unless the context otherwise requires,—
 
 **NZCDC contact person** has the meaning given to it in [clause 7](#DLM3180922)
 
-**NZCDC settlement system** means the settlement system owned by, and operated and managed by or on behalf of, NZCDC and includes—
+**NZCDC settlement system** means the settlement system owned by, and operated and managed by or on behalf of, the NZX Limited Group and includes—
 
-- (a) the operation of the central counterparty clearing house by NZ Clearing; and
-- (b) the operation of the central product depository by NZ Depository; and
-- (c) the performance of the custodian trustee role by NZD Nominee; and
-- (d) a system for the transfer of legal title to financial products, including by electronic means
+- (a) a system for the transfer of legal title to financial products, including by electronic means; and
+- (b) the operation of the central counterparty clearing house by NZ Clearing; and
+- (c) the operation of the central product depository by NZ Depository; and
+- (d) the performance of the custodian trustee role by NZD Nominee; and
+- (e) the performance of a governance role by NZCDC; and
+- (f) the performance of an oversight role, and the provision of technology infrastructure and services, by NZX Limited
 
-**NZD Nominee** means New Zealand Depository Nominee Limited, a wholly owned subsidiary of NZ Depository.
+**NZD Nominee** means New Zealand Depository Nominee Limited, a wholly owned subsidiary of NZ Depository
+
+**NZX Limited Group** means NZX Limited, NZ Clearing, NZ Depository, NZD Nominee, and NZCDC.
 
 <details><summary>Amendment history</summary>
 
-- Clause 3 **NZCDC settlement system** paragraph (d): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Clause 3 **NZCDC settlement system**: replaced, on 7 July 2017, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Clause 3 **NZX Limited Group**: inserted, on 7 July 2017, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
 
 </details>
 
@@ -143,17 +148,26 @@ The designation of the NZCDC settlement system as a designated settlement system
 - (c) that the NZCDC contact person notifies the joint regulators immediately upon becoming aware that any of the specified agreements will, or may, terminate or expire; and
 - (d) that there is no change to any of the following without the prior written approval of the joint regulators:
   - (i) the constitution of a system operator:
-  - (ii) the ownership of the shares of a system operator; and
+  - (ii) the ownership of the shares of a system operator other than NZX Limited; and
 - (e) that the NZCDC contact person notifies the joint regulators a reasonable time before there is a change—
   - (i) to the financial resources policy; or
   - (ii) to the risk management framework; or
-  - (iii) of system operators; or
+  - (iii) *\[Revoked\]*
   - (iv) of the NZCDC settlement system's contact person; or
-  - (v) to an existing delegation or assignment of a system operator's material powers, discretions, rights, and obligations, other than as advised to the joint regulators before the day on which this order comes into force; or
+  - (v) to an existing delegation or assignment of material powers, discretions, rights, and obligations—
+    - (A) of a system operator other than NZX Limited; or
+    - (B) of NZX Limited, if that delegation or assignment may affect the NZCDC settlement system; or
   - (vi) to any of the specified agreements; or
-  - (vii) of directors or senior managers of a system operator or of the NZCDC settlement system; and
-- (f) that the NZCDC contact person notifies the joint regulators a reasonable time before a new delegation or assignment of a system operator's material powers, discretions, rights, and obligations is made; and
-- (g) that each of the system operators obtains and maintains appropriate insurance having regard to its legal arrangements with third parties (including NZX Limited and its subsidiaries) and to its business, operations, and risks; and
+  - (vii) of directors of a system operator; or
+  - (viii) of senior managers of a system operator other than NZX Limited; or
+  - (ix) of senior managers of NZX Limited who have responsibilities—
+    - (A) related to NZX Limited’s oversight role in respect of the NZCDC settlement system; or
+    - (B) for the provision of technology infrastructure and services to the NZCDC settlement system; or
+  - (x) of senior managers of NZX Limited seconded to NZCDC, NZ Clearing, and NZ Depository; or
+  - (xi) of the external independent member of the Conflicts Committee of the NZX Limited board; or
+  - (xii) to a specified governance document, if that change relates to or may impact the NZCDC settlement system; and
+- (f) that the NZCDC contact person notifies the joint regulators a reasonable time before a new delegation or assignment of a system operator's material powers, discretions, rights, and obligations that may affect the NZCDC settlement system is made; and
+- (g) that each of the system operators obtains and maintains appropriate insurance having regard to its legal arrangements with third parties and to its business, operations, and risks; and
 - (h) that each of the system operators takes reasonable steps to ensure that all participants who apply to lend financial products through the financial products lending facility that is operated as part of the NZCDC settlement system are aware that that lending—
   - (i) will be uncollateralised as between the participant and NZ Clearing; and
   - (ii) may be to NZ Clearing in circumstances where NZ Clearing is borrowing financial products to cover the obligations of another participant who failed to deliver financial products when required to do so; and
@@ -161,7 +175,7 @@ The designation of the NZCDC settlement system as a designated settlement system
   - (i) publishes an audit report on the NZCDC settlement system; and
   - (ii) publishes a self-assessment carried out against the required standards; and
   - (iii) reports to the joint regulators, and, if required to do so by the joint regulators, publishes information, on—
-    - (A) the financial statements for, and financial resources of, the NZCDC settlement system over the reporting period and the extent to which financial resources have been maintained in accordance with the financial resources policy; and
+    - (A) the consolidated financial statements of NZCDC and the financial resources of the NZCDC settlement system over the reporting period and the extent to which financial resources have been maintained in accordance with the financial resources policy; and
     - (B) the risk management of the NZCDC settlement system over the reporting period and the extent to which risks have been managed in accordance with the risk management framework; and
     - (C) the operational performance of the NZCDC settlement system over the reporting period; and
     - (D) the governance of the NZCDC settlement system over the reporting period; and
@@ -169,8 +183,20 @@ The designation of the NZCDC settlement system as a designated settlement system
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 1(d)(ii): replaced, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 1(e)(iii): revoked, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 1(e)(v): replaced, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 1(e)(vii): replaced, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 1(e)(viii): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/148).
+- Schedule clause 1(e)(ix): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/148).
+- Schedule clause 1(e)(x): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/148).
+- Schedule clause 1(e)(xi): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/148).
+- Schedule clause 1(e)(xii): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/148).
+- Schedule clause 1(f): amended, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 1(g): amended, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
 - Schedule clause 1(h): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule clause 1(h)(ii): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule clause 1(i)(iii)(A): replaced, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
 
 </details>
 
@@ -185,12 +211,13 @@ In this [schedule](#DLM3180926),—
 - (a) means any policy or procedure of the system operators concerning—
   - (i) the quantity of capital that they consider is required to support the operation of the NZCDC settlement system; or
   - (ii) the method for calculating the capital requirement referred to in subparagraph (i); or
-  - (iii) their financial performance or financial position in relation to the NZCDC settlement system; and
+  - (iii) their financial performance or financial position in relation to the NZCDC settlement system; or
+  - (iv) the manner in which the capital referred to in subparagraph (i) is funded; and
 - (b) includes—
   - (i) the NZCDC Capital Management Policy; and
   - (ii) the NZCDC Investment Policy; and
   - (iii) the NZCDC Treasury Policy; and
-  - (iv) the deed between NZCDC and NZX Limited dated 27 July 2010 that relates to the provision of additional risk capital funding by NZX Limited to NZCDC
+  - (iv) any bank financing agreements under which NZX Limited provides financial accommodation to NZCDC
 
 **material non-compliance**, **material increase of risk**, and **material incidents** include matters that could—
 
@@ -200,10 +227,7 @@ In this [schedule](#DLM3180926),—
 
 **reasonable time before** means a period of time that, in the circumstances, is sufficient to allow the joint regulators to properly consider the effect of a change on the NZCDC settlement system and the system operators before the change occurs
 
-**required standards** means—
-
-- (a) the *Recommendations for Securities Settlement Systems* and the *Recommendations for Central Counterparties* published by the Committee on Payment and Settlement Systems and the International Organization of Securities Commissions; or
-- (b) any standard that replaces those recommendations
+**required standards** means the *Principles for financial market infrastructures* published by the Committee on Payment and Settlement Systems and the Technical Committee of the International Organization of Securities Commissions, or any standards that replace those principles
 
 **risk management framework** means any policy or procedure of the system operators concerning the management of their risks in relation to the NZCDC settlement system, and includes—
 
@@ -220,18 +244,43 @@ In this [schedule](#DLM3180926),—
 - (b) an addendum between NZCDC, NZ Clearing, NZ Depository, NZX Limited, and Tata Consultancy Services Limited dated 27 May 2010 to the software licence agreement between NZX Limited and Tata Consultancy Services Limited dated 22 October 2007; and
 - (c) the data licence agreement between NZX Limited, NZCDC, NZ Clearing, and NZ Depository dated 27 July 2010; and
 - (d) the arrangement between NZ Clearing, NZ Depository, and NZX Limited dated 27 July 2010 that relates to the sharing, use, and disclosure of information about their activities as (as applicable) system operators and the operator of financial products markets; and
-- (e) the agreement between NZCDC, NZ Clearing, NZ Depository, and NZX Limited dated 27 July 2010 that relates to the secondment of senior managers and employees of NZX Limited to NZCDC, NZ Clearing, and NZ Depository
+- (e) the agreement between NZCDC, NZ Clearing, NZ Depository, and NZX Limited dated 27 July 2010 that relates to the secondment of senior managers and employees of NZX Limited to NZCDC, NZ Clearing, and NZ Depository; and
+- (f) any agreement that amends or replaces any of those agreements
+
+**specified governance document** means any of the following:
+
+- (a) the NZX board charter:
+- (b) the New Zealand Clearing and Depository Corporation Limited board charter:
+- (c) the NZX Audit and Risk Committee terms of reference:
+- (d) the NZX Clearing Committee terms of reference:
+- (e) the NZX Human Resources and Remuneration Committee terms of reference:
+- (f) the NZX Participants User Group terms of reference:
+- (g) the NZX Regulatory Governance Committee terms of reference:
+- (h) the NZX Conflicts Committee terms of reference:
+- (i) the NZX conflict management policy:
+- (j) the NZX Credit Committee terms of reference:
+- (k) the NZCDC delegated authority policy:
+- (l) the NZCDC governance policy
 
 **system operator** means—
 
 - (a) NZCDC:
 - (b) NZ Clearing:
 - (c) NZ Depository:
-- (d) NZD Nominee.
+- (d) NZD Nominee:
+- (e) NZX Limited.
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 2 **financial resources policy** paragraph (a)(iii): amended, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 2 **financial resources policy** paragraph (a)(iv): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 2 **financial resources policy** paragraph (b)(iv): replaced, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 2 **required standards**: replaced, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
 - Schedule clause 2 **specified agreements** paragraph (d): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule clause 2 **specified agreements** paragraph (e): amended, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 2 **specified agreements** paragraph (f): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 2 **specified governance document**: inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
+- Schedule clause 2 **system operator** paragraph (e): inserted, on 7 July 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) of the Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017 (LI 2017/119).
 
 </details>
 
@@ -256,5 +305,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/119-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-amendment-order.md) (LI 2017/119)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
