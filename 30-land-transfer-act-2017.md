@@ -9,7 +9,7 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2017-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2017-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 10 July 2017
 
@@ -3600,7 +3600,7 @@ The court may, on application by the applicant, order that the caveat be removed
 
 (2) In the case of an access strip that is not subject to this Act, if the Registrar is satisfied that a caveat is lodged by a person who is the owner of a freehold estate in the access strip, the Registrar must refuse the application to the extent that it relates to an estate protected by the caveat.
 
-(3) In the case of any access strip, if the Registrar is satisfied that a caveat is lodged by a territorial authority or statutory body, the Registrar must refuse the application to the extent that the whole or part of the access strip is a road, service, land, or access way that the territorial authority or statutory body has jurisdiction over.
+(3) In the case of any access strip, if the Registrar is satisfied that a caveat is lodged by a territorial authority or statutory body, the Registrar must refuse the application to the extent that the whole or part of the access strip is a road, service lane, or access way that the territorial authority or statutory body has jurisdiction over.
 
 (4) A caveat must remain noted under [section 187](#DLM6731381) if an application is fully or partially refused.
 
@@ -4320,11 +4320,11 @@ The Crown must meet the cost of a survey certified by the Surveyor-General as re
 
 (4) This section is repealed on the expiry of 3 years after the date on which it comes into force.
 
-This section is repealed on the expiry of 3 years after the date on which section 228 comes into force. section 228(4)
+OIC LI 2018/192 2021-11-12
 
 [Land Transfer Act 2017](#DLM6731002)
 
-Section 228 is repealed 3 years after it comes into force
+This section is repealed on the expiry of 3 years after the date on which section 228 comes into force. section 228(4). Section 228 is repealed 3 years after it comes into force
 
 ### Fees and charges
 
@@ -4517,11 +4517,11 @@ Section 228 is repealed 3 years after it comes into force
 
 [Sections 238 to 246](#DLM6731460) amend the Property Law Act 2007.
 
-2019-01-10
+OIC LI 2018/192 2018-11-12
 
 [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961)
 
-One or more orders may be made under subsection (1) bringing different provisions into force on different dates. s 2(2). Any provision that has not earlier been brought into force comes into force on the day that is 18 months after the date on which this Act receives the Royal assent. s 2(3)
+See Land Transfer Act 2017 Commencement Order 2018, (see section 2 PCO No 21478) Derek 17/10/2018
 
 <a id="DLM6731460"></a>
 
@@ -4747,11 +4747,11 @@ After [section 318](../2007/91-property-law-act-2007.md#DLM969556), insert:
 - (a) [section 133AL(5)(b)](../2004/72-building-act-2004.md#DLM7333564) of the principal Act is amended by replacing “Land Transfer Act 1952” with “Land Transfer Act 2017”; and
 - (b) [section 133AL(5)(c)](../2004/72-building-act-2004.md#DLM7333564) of the principal Act is amended by replacing “section 137 of the Land Transfer Act 1952” with “section 138 of the Land Transfer Act 2017”.
 
-2019-01-10
+OIC LI 2018/192 2018-11-12
 
 [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)
 
-One or more orders may be made under subsection (1) bringing different provisions into force on different dates. s 2(2). Any provision that has not earlier been brought into force comes into force on the day that is 18 months after the date on which this Act receives the Royal assent. s 2(3)
+See Land Transfer Act 2017 Commencement Order 2018, (see section 2 PCO No 21478) Derek 17/10/2018
 
 ### Repeals and revocations
 
@@ -4763,11 +4763,11 @@ One or more orders may be made under subsection (1) bringing different provision
 
 (2) The [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) (1928 No 18) is repealed.
 
-2019-01-10
+OIC LI 2018/192 2018-11-12
 
 [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md)
 
-One or more orders may be made under subsection (1) bringing different provisions into force on different dates. s 2(2). Any provision that has not earlier been brought into force comes into force on the day that is 18 months after the date on which this Act receives the Royal assent. s 2(3)
+See Land Transfer Act 2017 Commencement Order 2018, (see section 2 PCO No 21478) Derek 17/10/2018
 
 <a id="DLM6731491"></a>
 
@@ -4777,13 +4777,13 @@ One or more orders may be made under subsection (1) bringing different provision
 
 (2) The [Land Transfer (Compulsory Electronic Lodgement) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/87-land-transfer-compulsory-electronic-lodgement-order-2007.md) (SR 2007/87) is revoked.
 
-(3) The Land Transfer (Compulsory Electronic Lodgement) Order 2008 (SR 2008/379) is revoked.
+(3) The [Land Transfer (Compulsory Electronic Lodgement) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/379-land-transfer-compulsory-electronic-lodgement-order-2008.md) (SR 2008/379) is revoked.
 
-2019-01-10
+OIC LI 2018/192 2018-11-12
 
-[Land Transfer Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) [Land Transfer (Compulsory Electronic Lodgement) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/87-land-transfer-compulsory-electronic-lodgement-order-2007.md) Land Transfer (Compulsory Electronic Lodgement) Order 2008
+[Land Transfer Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) [Land Transfer (Compulsory Electronic Lodgement) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/87-land-transfer-compulsory-electronic-lodgement-order-2007.md) [Land Transfer (Compulsory Electronic Lodgement) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/379-land-transfer-compulsory-electronic-lodgement-order-2008.md)
 
-One or more orders may be made under subsection (1) bringing different provisions into force on different dates. s 2(2). Any provision that has not earlier been brought into force comes into force on the day that is 18 months after the date on which this Act receives the Royal assent. s 2(3)
+See Land Transfer Act 2017 Commencement Order 2018, (see section 2 PCO No 21478) Derek 17/10/2018
 
 ### Amendments to other enactments
 
@@ -4793,11 +4793,11 @@ One or more orders may be made under subsection (1) bringing different provision
 
 The enactments specified in [Schedule 2](#DLM6731505) are amended in the manner set out in that schedule.
 
-2019-01-10
+OIC LI 2018/192 2018-11-12
 
-[Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) [Anglican Trust for Women and Children Act 1962](../../private/1962/4-church-of-england-childrens-trust-act-1962.md#DLM103844) [Anglican Trust for Women and Children Amendment Act 1968](../../private/1968/4-anglican-childrens-trust-amendment-act-1968.md#DLM105872) [Auckland Harbour Board (Westhaven) Vesting and Empowering Act 1979](../../local/1979/20-auckland-harbour-board-westhaven-vesting-and-empowering-act-1979.md#DLM74746) [Auckland Improvement Trust Act 1971](../../local/1971/9-auckland-improvement-trust-act-1971.md#DLM68744) [Auckland War Memorial Museum Act 1996](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83369) [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) [Canterbury Property Boundaries and Related Matters Act 2016](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634503) [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) [Children's Health Camps Board Dissolution Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) [Christchurch City Council (Lancaster Park) Land Vesting Act 2008](../../local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md#DLM1143800) [Christian Churches New Zealand Property Trust Board Empowering Act 2016](../../private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md#DLM6547200) [City of Dunedin Leasing Empowering Act 1952](../../local/1952/10-city-of-dunedin-leasing-empowering-act-1952.md#DLM55585) [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) [Crown Grants Act 1908](../1908/33-crown-grants-act-1908.md#DLM139195) [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291) [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) [Dempsey Trust Act 1892](../../local/1892/11-dempsey-trust-act-1892.md#DLM23334) [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) [District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976](../../private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md#DLM109063) [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) [Education Lands Act 1949](../1949/24-education-lands-act-1949.md#DLM257454) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) [Finance Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) [Finance Act 1988](../1988/107-finance-act-1988.md#DLM133221) [Finance Act (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/51-finance-act-no-2-1989.md) [Finance Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md) [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) [Forestry Encouragement Act 1962](../1962/20-farm-forestry-act-1962.md#DLM339607) [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) [Gisborne District Council (Alfred Cox Park) Validation Act 2006](../../local/2006/1-gisborne-district-council-alfred-cox-park-validation-act-2006.md#DLM88826) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [Grand Lodge of Freemasons of New Zealand Trustees Act 1903](../../private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md#DLM92366) [Greater Christchurch Regeneration Act 2016](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579200) [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) [Housing Assets Transfer Act 1993](../1993/50-housing-assets-transfer-act-1993.md#DLM302546) [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) [Hutt Valley Drainage Act 1967](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM64669) [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Irrigation Schemes Act 1990](../1990/52-irrigation-schemes-act-1990.md#DLM211805) [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254) [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) [Land Transfer (Hawke’s Bay) Act 1931](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209575) [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) [Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954](../../private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md#DLM101653) [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) [Masonic Property Trusts Act 1956](../../private/1956/1-masonic-property-trusts-act-1956.md#DLM102367) [Methodist Church Property Trust Act 1887](../../private/1887/4-wesleyan-methodist-church-property-trust-act-1887.md#DLM91550) [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688) [Ministry of Works and Development Abolition Act 1988](../1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM130799) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) [New Plymouth Airport Act 1961](../../local/1961/2-new-plymouth-airport-act-1961.md#DLM59405) [New Zealand Railways Staff Welfare Society Dissolution Act 1999](../1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md#DLM22705) [Otago Regional Council (Kuriwao Endowment Lands) Act 1994](../../local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md#DLM81979) [Palmerston North Reserves Empowering Act 1966](../../local/1966/28-palmerston-north-reserves-empowering-act-1966.md#DLM64341) [Presbyterian Church Property Act 1885](../1885/33-presbyterian-church-property-act-1885.md#DLM132632) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) [Provincial Grand Lodge of New Zealand (Irish Constitution) Trustees Act 1946](../../private/1946/1-provincial-grand-lodge-of-new-zealand-irish-constitution-trustees-act-1946.md#DLM99146) [Public Authorities (Party Wall) Empowering Act 1919](../1919/17-public-authorities-party-wall-empowering-act-1919.md#DLM190763) [Public Bodies Leases Act 1969](../1969/141-public-bodies-leases-act-1969.md#DLM394841) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800) [Ratings Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Roman Catholic Bishops Empowering Act 1997](../../private/1997/4-roman-catholic-bishops-empowering-act-1997.md#DLM118075) [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) [Southland Electricity Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) [State Insurance Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) [Succession (Homicide) Act 2007](../2007/95-succession-homicide-act-2007.md#DLM970267) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Tourist Hotel Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) [Waterfront Industry Reform Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/6-waterfront-industry-reform-act-1989.md) [Wellington Town Belt Act 2016](../../local/2016/1-wellington-town-belt-act-2016.md#DLM6482843) [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md#DLM296471) [Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) [Climate Change (Forestry Sector) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) [Climate Change (Pre-1990 Forest Land Allocation Plan) Order 2010](../../../secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md#DLM3074900) [Electronic Transactions Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/288-electronic-transactions-regulations-2003.md) [Fire Safety and Evacuation of Buildings Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) [Forests (Permanent Forest Sink) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) [Forests (Planted Indigenous Forest Certificate) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/27-forests-planted-indigenous-forest-certificate-regulations-2007.md#DLM426584) [Incorporated Societies Regulations 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) [Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md#DLM1387918) [Lawyers and Conveyancers Act (Conveyancing Practitioners: Conduct and Client Care) Rules 2008](../../../secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md#DLM1445816) [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](../../../secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md#DLM1439125) [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md#DLM1472600) [Local Government (Tamaki Makaurau Reorganisation) Council-controlled Organisations Vesting Order 2010](../../../secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md#DLM3254400) [Maori Occupation Orders Regulations 1994](../../../secondary-legislation/pco-drafted/1994/201-maori-occupation-orders-regulations-1994.md#DLM195183) [Mining Tenures Registration Regulations 1996](../../../secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md#DLM209051) [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365) [Property Law (Mortgagees’ Sales Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md#DLM1061028) [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259) [Retirement Villages (Fees) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/297-retirement-villages-fees-regulations-2006.md#DLM409861) [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md#DLM409889) [Rock Oyster Farming Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) [Unit Titles Regulations 2011](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md#DLM3695700)
+[Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) [Anglican Trust for Women and Children Act 1962](../../private/1962/4-church-of-england-childrens-trust-act-1962.md#DLM103844) [Anglican Trust for Women and Children Amendment Act 1968](../../private/1968/4-anglican-childrens-trust-amendment-act-1968.md#DLM105872) [Auckland Harbour Board (Westhaven) Vesting and Empowering Act 1979](../../local/1979/20-auckland-harbour-board-westhaven-vesting-and-empowering-act-1979.md#DLM74746) [Auckland Improvement Trust Act 1971](../../local/1971/9-auckland-improvement-trust-act-1971.md#DLM68744) [Auckland War Memorial Museum Act 1996](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83369) [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) [Canterbury Property Boundaries and Related Matters Act 2016](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634503) [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) [Children's Health Camps Board Dissolution Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) [Christchurch City Council (Lancaster Park) Land Vesting Act 2008](../../local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md#DLM1143800) [Christian Churches New Zealand Property Trust Board Empowering Act 2016](../../private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md#DLM6547200) [City of Dunedin Leasing Empowering Act 1952](../../local/1952/10-city-of-dunedin-leasing-empowering-act-1952.md#DLM55585) [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) [Crown Grants Act 1908](../1908/33-crown-grants-act-1908.md#DLM139195) [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291) [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) [Dempsey Trust Act 1892](../../local/1892/11-dempsey-trust-act-1892.md#DLM23334) [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) [District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976](../../private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md#DLM109063) [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) [Education Lands Act 1949](../1949/24-education-lands-act-1949.md#DLM257454) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) [Finance Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) [Finance Act 1988](../1988/107-finance-act-1988.md#DLM133221) [Finance Act (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/51-finance-act-no-2-1989.md) [Finance Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md) [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) [Forestry Encouragement Act 1962](../1962/20-farm-forestry-act-1962.md#DLM339607) [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) [Gisborne District Council (Alfred Cox Park) Validation Act 2006](../../local/2006/1-gisborne-district-council-alfred-cox-park-validation-act-2006.md#DLM88826) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) [Grand Lodge of Freemasons of New Zealand Trustees Act 1903](../../private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md#DLM92366) [Greater Christchurch Regeneration Act 2016](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579200) [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) [Housing Assets Transfer Act 1993](../1993/50-housing-assets-transfer-act-1993.md#DLM302546) [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) [Hutt Valley Drainage Act 1967](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM64669) [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Irrigation Schemes Act 1990](../1990/52-irrigation-schemes-act-1990.md#DLM211805) [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254) [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) [Land Transfer (Hawke’s Bay) Act 1931](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209575) [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) [Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954](../../private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md#DLM101653) [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) [Masonic Property Trusts Act 1956](../../private/1956/1-masonic-property-trusts-act-1956.md#DLM102367) [Methodist Church Property Trust Act 1887](../../private/1887/4-wesleyan-methodist-church-property-trust-act-1887.md#DLM91550) [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688) [Ministry of Works and Development Abolition Act 1988](../1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM130799) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) [New Plymouth Airport Act 1961](../../local/1961/2-new-plymouth-airport-act-1961.md#DLM59405) [New Zealand Railways Staff Welfare Society Dissolution Act 1999](../1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md#DLM22705) [Otago Regional Council (Kuriwao Endowment Lands) Act 1994](../../local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md#DLM81979) [Palmerston North Reserves Empowering Act 1966](../../local/1966/28-palmerston-north-reserves-empowering-act-1966.md#DLM64341) [Presbyterian Church Property Act 1885](../1885/33-presbyterian-church-property-act-1885.md#DLM132632) [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) [Provincial Grand Lodge of New Zealand (Irish Constitution) Trustees Act 1946](../../private/1946/1-provincial-grand-lodge-of-new-zealand-irish-constitution-trustees-act-1946.md#DLM99146) [Public Authorities (Party Wall) Empowering Act 1919](../1919/17-public-authorities-party-wall-empowering-act-1919.md#DLM190763) [Public Bodies Leases Act 1969](../1969/141-public-bodies-leases-act-1969.md#DLM394841) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800) [Ratings Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Roman Catholic Bishops Empowering Act 1997](../../private/1997/4-roman-catholic-bishops-empowering-act-1997.md#DLM118075) [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) [Southland Electricity Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) [State Insurance Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) [Succession (Homicide) Act 2007](../2007/95-succession-homicide-act-2007.md#DLM970267) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Tourist Hotel Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) [Waterfront Industry Reform Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/6-waterfront-industry-reform-act-1989.md) [Wellington Town Belt Act 2016](../../local/2016/1-wellington-town-belt-act-2016.md#DLM6482843) [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md#DLM296471) [Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) [Climate Change (Forestry Sector) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) [Climate Change (Pre-1990 Forest Land Allocation Plan) Order 2010](../../../secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md#DLM3074900) [Electronic Transactions Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/288-electronic-transactions-regulations-2003.md) [Fire Safety and Evacuation of Buildings Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) [Forests (Permanent Forest Sink) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) [Forests (Planted Indigenous Forest Certificate) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/27-forests-planted-indigenous-forest-certificate-regulations-2007.md#DLM426584) [Incorporated Societies Regulations 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) [Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md#DLM1387918) [Lawyers and Conveyancers Act (Conveyancing Practitioners: Conduct and Client Care) Rules 2008](../../../secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md#DLM1445816) [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](../../../secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md#DLM1439125) [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md#DLM1472600) [Local Government (Tamaki Makaurau Reorganisation) Council-controlled Organisations Vesting Order 2010](../../../secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md#DLM3254400) [Maori Occupation Orders Regulations 1994](../../../secondary-legislation/pco-drafted/1994/201-maori-occupation-orders-regulations-1994.md#DLM195183) [Mining Tenures Registration Regulations 1996](../../../secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md#DLM209051) [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365) [Property Law (Mortgagees’ Sales Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md#DLM1061028) [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259) [Retirement Villages (Fees) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/297-retirement-villages-fees-regulations-2006.md#DLM409861) [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md#DLM409889) [Rock Oyster Farming Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) [Unit Titles Regulations 2011](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md#DLM3695700)
 
-One or more orders may be made under subsection (1) bringing different provisions into force on different dates. s 2(2). Any provision that has not earlier been brought into force comes into force on the day that is 18 months after the date on which this Act receives the Royal assent. s 2(3)
+See Land Transfer Act 2017 Commencement Order 2018, (see section 2 PCO No 21478) Derek 17/10/2018
 
 <a id="DLM6731494"></a>
 
@@ -4975,7 +4975,7 @@ Except as provided in [clauses 1 to 12](#DLM6731495) or in regulations made unde
 
 <a id="DLM6731507"></a>
 
-#### [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) (1969 No 52)
+#### Administration Act 1969 (1969 No 52)
 
 In [section 18(3)](../1969/52-administration-act-1969.md#DLM392821), replace “Land Transfer Act 1952” with “Land Transfer Act 2017” in each place.
 
@@ -4983,7 +4983,7 @@ In [section 18(3)](../1969/52-administration-act-1969.md#DLM392821), replace “
 
 <a id="DLM6731508"></a>
 
-#### [Anglican Trust for Women and Children Act 1962](../../private/1962/4-church-of-england-childrens-trust-act-1962.md#DLM103844) (1962 No 4 (P))
+#### Anglican Trust for Women and Children Act 1962 (1962 No 4 (P))
 
 In [section 7(5)](../../private/1962/4-church-of-england-childrens-trust-act-1962.md#DLM103867), replace “Every District Land Register and every other person having charge of any register” with “The Registrar-General of Land and every other person having charge of a register”.
 
@@ -4991,13 +4991,13 @@ In [section 7(5)](../../private/1962/4-church-of-england-childrens-trust-act-196
 
 <a id="DLM6731509"></a>
 
-#### [Anglican Trust for Women and Children Amendment Act 1968](../../private/1968/4-anglican-childrens-trust-amendment-act-1968.md#DLM105872) (1968 No 4 (P))
+#### Anglican Trust for Women and Children Amendment Act 1968 (1968 No 4 (P))
 
 In [section 3](../../private/1968/4-anglican-childrens-trust-amendment-act-1968.md#DLM105884), definition of **Registrar**, replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
 <a id="DLM6731513"></a>
 
-#### [Auckland Harbour Board (Westhaven) Vesting and Empowering Act 1979](../../local/1979/20-auckland-harbour-board-westhaven-vesting-and-empowering-act-1979.md#DLM74746) (1979 No 20 (L))
+#### Auckland Harbour Board (Westhaven) Vesting and Empowering Act 1979 (1979 No 20 (L))
 
 In [section 8(2)](../../local/1979/20-auckland-harbour-board-westhaven-vesting-and-empowering-act-1979.md#DLM74766), replace “District Land Registrar for the North Auckland Land Registration District” with “Registrar-General of Land”.
 
@@ -5009,13 +5009,13 @@ In [section 13](../../local/1979/20-auckland-harbour-board-westhaven-vesting-and
 
 <a id="DLM6731515"></a>
 
-#### [Auckland Improvement Trust Act 1971](../../local/1971/9-auckland-improvement-trust-act-1971.md#DLM68744) (1971 No 9 (L))
+#### Auckland Improvement Trust Act 1971 (1971 No 9 (L))
 
 In [section 10](../../local/1971/9-auckland-improvement-trust-act-1971.md#DLM69316), replace “District Land Registrar for the Land Registration District of Auckland” with “Registrar-General of Land”.
 
 <a id="DLM6731516"></a>
 
-#### [Auckland War Memorial Museum Act 1996](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83369) (1996 No 4 (L))
+#### Auckland War Memorial Museum Act 1996 (1996 No 4 (L))
 
 In [section 30(1)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83636), replace “No Registrar of Deeds or District Land Registrar or other person charged with the keeping of any books or registers is” with “The Registrar-General of Land, the Registrar of Deeds, or any other person charged with the keeping of any books or registers is not”.
 
@@ -5023,7 +5023,7 @@ In [section 30(3)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#D
 
 <a id="DLM6731519"></a>
 
-#### [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (2004 No 72)
+#### Building Act 2004 (2004 No 72)
 
 In [section 10(c)(i)](../2004/72-building-act-2004.md#DLM306323), replace “Land Transfer Act 1952 and comprised in 1 certificate of title or for which 1 certificate of title” with “Land Transfer Act 2017 and comprised in 1 record of title or for which 1 record of title”.
 
@@ -5095,7 +5095,7 @@ In [section 392(2)(c)](../2004/72-building-act-2004.md#DLM309047), replace “ce
 
 <a id="DLM6731520"></a>
 
-#### [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) (1965 No 22)
+#### Building Societies Act 1965 (1965 No 22)
 
 In [section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774), definition of **land**, paragraph (b)(i), replace “section 121A of the Land Transfer Act 1952” with “section 122 of the Land Transfer Act 2017”.
 
@@ -5109,7 +5109,7 @@ In [section 113S(3)](../1965/22-building-societies-act-1965.md#DLM372355), repla
 
 <a id="DLM6731522"></a>
 
-#### [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) (1964 No 75)
+#### Burial and Cremation Act 1964 (1964 No 75)
 
 In [section 31(4)](../1964/75-burial-and-cremation-act-1964.md#DLM355491), replace “District Land Registrar” with “Registrar-General of Land”.
 
@@ -5139,7 +5139,7 @@ In [section 53(4)](../1964/75-burial-and-cremation-act-1964.md#DLM355867), repla
 
 <a id="DLM6731523"></a>
 
-#### [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) (2002 No 12)
+#### Cadastral Survey Act 2002 (2002 No 12)
 
 In [section 47(4)](../2002/12-cadastral-survey-act-2002.md#DLM142498), replace “section 167 of the Land Transfer Act 1952” with “section 224 of the Land Transfer Act 2017”.
 
@@ -5155,7 +5155,7 @@ In [section 69(3)(d)](../2002/12-cadastral-survey-act-2002.md#DLM142639), replac
 
 <a id="DLM7049102"></a>
 
-#### [Canterbury Property Boundaries and Related Matters Act 2016](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634503) (2016 No 40)
+#### Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40)
 
 Replace [section 9(3)](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634529) with:
 
@@ -5168,7 +5168,7 @@ Replace [section 9(3)](../2016/40-canterbury-property-boundaries-and-related-mat
 
 <a id="DLM6731525"></a>
 
-#### [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795) (1957 No 18)
+#### Charitable Trusts Act 1957 (1957 No 18)
 
 Replace [section 4(3)](../1957/18-charitable-trusts-act-1957.md#DLM309915) with:
 
@@ -5180,7 +5180,7 @@ In [section 14(2)](../1957/18-charitable-trusts-act-1957.md#DLM309932), replace 
 
 <a id="DLM6731526"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 In [section 169(5)(a)](../1991/142-child-support-act-1991.md#DLM256594), replace “the Statutory Land Charges Registration Act 1928” with “subpart 5 of Part 3 of the Land Transfer Act 2017”.
 
@@ -5196,13 +5196,13 @@ In [section 187(3)](../1991/142-child-support-act-1991.md#DLM257040), replace �
 
 <a id="DLM6731527"></a>
 
-#### [Children's Health Camps Board Dissolution Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) (1999 No 141)
+#### Children's Health Camps Board Dissolution Act 1999 (1999 No 141)
 
 In [section 3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md), delete “and on any outstanding documents of title”.
 
 <a id="DLM6731528"></a>
 
-#### [Christchurch City Council (Lancaster Park) Land Vesting Act 2008](../../local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md#DLM1143800) (2008 No 5 (L))
+#### Christchurch City Council (Lancaster Park) Land Vesting Act 2008 (2008 No 5 (L))
 
 In [section 13(1)](../../local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md#DLM1143826), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -5212,19 +5212,19 @@ In [Schedule 2](../../local/2008/5-christchurch-city-council-lancaster-park-land
 
 <a id="DLM7049106"></a>
 
-#### [Christian Churches New Zealand Property Trust Board Empowering Act 2016](../../private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md#DLM6547200) (2016 No 1 (P))
+#### Christian Churches New Zealand Property Trust Board Empowering Act 2016 (2016 No 1 (P))
 
 In [section 3](../../private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md#DLM6547213), definition of **property**, paragraph (b)(iii), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
 <a id="DLM6731531"></a>
 
-#### [City of Dunedin Leasing Empowering Act 1952](../../local/1952/10-city-of-dunedin-leasing-empowering-act-1952.md#DLM55585) (1952 No 10 (L))
+#### City of Dunedin Leasing Empowering Act 1952 (1952 No 10 (L))
 
 In [section 4](../../local/1952/10-city-of-dunedin-leasing-empowering-act-1952.md#DLM55595), replace “District Land Registrar” with “Registrar-General of Land”.
 
 <a id="DLM6731532"></a>
 
-#### [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) (2002 No 40)
+#### Climate Change Response Act 2002 (2002 No 40)
 
 In [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592), replace the definition of **registered lease** with:
 
@@ -5241,7 +5241,7 @@ In [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799), 
 
 <a id="DLM6731536"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 In [section 225A(1)](../1993/105-companies-act-1993.md#DLM321156), replace “no Registrar of Deeds or District Land Registrar or other person charged with the keeping of any books or registers shall be” with “the Registrar-General of Land, Registrar of Deeds, or other person charged with the keeping of any books or registers is not”.
 
@@ -5257,7 +5257,7 @@ In [section 331(4)](../1993/105-companies-act-1993.md#DLM322859), replace “Lan
 
 <a id="DLM6731537"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
 In [section 16A(8)](../1987/65-conservation-act-1987.md#DLM104281), replace “District Land Registrars are” with “The Registrar-General of Land is”.
 
@@ -5337,7 +5337,7 @@ In [section 64(5)(a)](../1987/65-conservation-act-1987.md#DLM106983), replace �
 
 <a id="DLM6731538"></a>
 
-#### [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) (1989 No 11)
+#### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 In [section 72(1)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145340), replace “District Land Registrar” with “the Registrar-General of Land”.
 
@@ -5345,7 +5345,7 @@ In [section 72(2)](../1989/11-corporations-investigation-and-management-act-1989
 
 <a id="DLM6731541"></a>
 
-#### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
+#### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 In [section 75(5)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213148), replace “sections 62 to 64, 75, 182, and 183 of the Land Transfer Act 1952” with “sections 24, 44, 51, and 52 of the Land Transfer Act 2017”.
 
@@ -5355,7 +5355,7 @@ In [section 76(2)(a)](../2003/52-credit-contracts-and-consumer-finance-act-2003.
 
 <a id="DLM6731542"></a>
 
-#### [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) (2009 No 8)
+#### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
 
 In [section 60(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451197), replace “section 99 of the Land Transfer Act 1952” with “section 89 of the Land Transfer Act 2017”.
 
@@ -5371,7 +5371,7 @@ In [section 147(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451355)
 
 <a id="DLM6731543"></a>
 
-#### [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) (1989 No 99)
+#### Crown Forest Assets Act 1989 (1989 No 99)
 
 In the heading to [section 6](../1989/99-crown-forest-assets-act-1989.md#DLM192311), replace “**Certificates of title**” with “**Records of title**”.
 
@@ -5492,7 +5492,7 @@ In [section 32](../1989/99-crown-forest-assets-act-1989.md#DLM192351), replace �
 
 <a id="DLM6731544"></a>
 
-#### [Crown Grants Act 1908](../1908/33-crown-grants-act-1908.md#DLM139195) (1908 No 33)
+#### Crown Grants Act 1908 (1908 No 33)
 
 In [section 32(1)](../1908/33-crown-grants-act-1908.md#DLM139567), replace “District Land Registrar of the district” with “Registrar-General of Land”.
 
@@ -5504,7 +5504,7 @@ In [section 36B](../1908/33-crown-grants-act-1908.md#DLM139577), replace “Dist
 
 <a id="DLM6731545"></a>
 
-#### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 In [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310), replace “certificate of title” with “record of title”.
 
@@ -5542,7 +5542,7 @@ Repeal [section 88](../1991/70-crown-minerals-act-1991.md#DLM246768).
 
 <a id="DLM6731547"></a>
 
-#### [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) (1998 No 65)
+#### Crown Pastoral Land Act 1998 (1998 No 65)
 
 In [section 23I(7)](../1998/65-crown-pastoral-land-act-1998.md#DLM4594256), replace “computer register” with “record of title”.
 
@@ -5572,7 +5572,7 @@ In [section 99](../1998/65-crown-pastoral-land-act-1998.md#DLM427206), replace �
 
 <a id="DLM6731548"></a>
 
-#### [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291) (1992 No 47)
+#### Crown Research Institutes Act 1992 (1992 No 47)
 
 In [section 29(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265635), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -5612,7 +5612,7 @@ Replace [section 37](../1992/47-crown-research-institutes-act-1992.md#DLM265647)
 
 <a id="DLM6731549"></a>
 
-#### [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) (1908 No 40)
+#### Deeds Registration Act 1908 (1908 No 40)
 
 In [section 2](../1908/40-deeds-registration-act-1908.md#DLM141140), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -5626,7 +5626,7 @@ In [section 6(2)](../1908/40-deeds-registration-act-1908.md#DLM141156), replace 
 
 <a id="DLM6731551"></a>
 
-#### [Dempsey Trust Act 1892](../../local/1892/11-dempsey-trust-act-1892.md#DLM23334) (1892 No 11 (L))
+#### Dempsey Trust Act 1892 (1892 No 11 (L))
 
 In the [Schedule](../../local/1892/11-dempsey-trust-act-1892.md#DLM23356), clause 21 of the form of lease, replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -5634,13 +5634,13 @@ In the [Schedule](../../local/1892/11-dempsey-trust-act-1892.md#DLM23356), parag
 
 <a id="DLM7049108"></a>
 
-#### [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) (2016 No 49)
+#### District Court Act 2016 (2016 No 49)
 
 In [section 188(2)](../2016/49-district-court-act-2016.md#DLM6942552), replace “Land Transfer Act 1952” with “Land Transfer Act 2017” in each place.
 
 <a id="DLM6731553"></a>
 
-#### [District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976](../../private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md#DLM109063) (1976 No 1 (P))
+#### District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976 (1976 No 1 (P))
 
 In [section 2](../../private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md#DLM109071), definition of **legal proceedings**, replace “any District Land Registrar” with “the Registrar-General of Land”.
 
@@ -5664,7 +5664,7 @@ In [Schedule 2](../../private/1976/1-district-grand-lodges-and-district-grand-ro
 
 <a id="DLM6731555"></a>
 
-#### [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467) (1975 No 53)
+#### Domestic Actions Act 1975 (1975 No 53)
 
 In [section 10(2)](../1975/53-domestic-actions-act-1975.md#DLM435301), replace “the provisions of the Statutory Land Charges Registration Act 1928” with “subpart 5 of Part 3 of the Land Transfer Act 2017”.
 
@@ -5672,13 +5672,13 @@ In [section 10(3)](../1975/53-domestic-actions-act-1975.md#DLM435301), replace �
 
 <a id="DLM6731556"></a>
 
-#### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (1995 No 86)
+#### Domestic Violence Act 1995 (1995 No 86)
 
 In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), definition of **dwellinghouse**, paragraph (a), replace “section 121A of the Land Transfer Act 1952” with “section 122 of the Land Transfer Act 2017”.
 
 <a id="DLM6731558"></a>
 
-#### [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) (1993 No 84)
+#### Earthquake Commission Act 1993 (1993 No 84)
 
 In [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md), replace “appropriate District Land Registrar” with “Registrar-General of Land”.
 
@@ -5690,7 +5690,7 @@ In Schedule 3, [clause 3(d)](https://github.com/joshmcarthur/nz-legislation/blob
 
 <a id="DLM6731559"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 In [section 204(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “District Land Registrar for the land registration district in which the land is situated” with “Registrar-General of Land”.
 
@@ -5736,7 +5736,7 @@ In [section 243(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 <a id="DLM6731560"></a>
 
-#### [Education Lands Act 1949](../1949/24-education-lands-act-1949.md#DLM257454) (1949 No 24)
+#### Education Lands Act 1949 (1949 No 24)
 
 In [section 15(2)](../1949/24-education-lands-act-1949.md#DLM258268), replace “District Land Registrar” with “Registrar-General of Land”.
 
@@ -5762,13 +5762,13 @@ In [section 18](../1949/24-education-lands-act-1949.md#DLM258279), replace “La
 
 <a id="DLM6731561"></a>
 
-#### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+#### Electricity Act 1992 (1992 No 122)
 
 In [section 2(3)](../1992/122-electricity-act-1992.md#DLM281866), definition of **specific agreement**, paragraph (a)(iii), replace “registered proprietor” with “registered owner”.
 
 <a id="DLM6731563"></a>
 
-#### [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) (1992 No 56)
+#### Energy Companies Act 1992 (1992 No 56)
 
 In [section 2(1)](../1992/56-energy-companies-act-1992.md#DLM267128), definition of **land**, replace “section 2 of the Land Transfer Act 1952” with “section 5(1) of the Land Transfer Act 2017”.
 
@@ -5776,7 +5776,7 @@ In [section 53(1)](../1992/56-energy-companies-act-1992.md#DLM267797), replace �
 
 <a id="DLM6731565"></a>
 
-#### [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) (1968 No 35)
+#### Estate and Gift Duties Act 1968 (1968 No 35)
 
 In [section 87A(1)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387387), replace “Land Transfer Act 1952” with “Land Transfer Act 2017” in each place.
 
@@ -5788,7 +5788,7 @@ In [section 87B(4)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387389), re
 
 <a id="DLM6731566"></a>
 
-#### [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) (1978 No 50)
+#### Fencing Act 1978 (1978 No 50)
 
 In [section 5(1)](../1978/50-fencing-act-1978.md#DLM21851), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -5796,19 +5796,19 @@ In [section 6(1)](../1978/50-fencing-act-1978.md#DLM21852), replace “Land Tran
 
 <a id="DLM6731567"></a>
 
-#### [Finance Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md) (1986 No 134)
+#### Finance Act 1986 (1986 No 134)
 
 In [section 3(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md), replace “the Statutory Land Charges Registration Act 1928” with “subpart 5 of Part 3 of the Land Transfer Act 2017”.
 
 <a id="DLM6731568"></a>
 
-#### [Finance Act 1988](../1988/107-finance-act-1988.md#DLM133221) (1988 No 107)
+#### Finance Act 1988 (1988 No 107)
 
 In [section 14(1)](../1988/107-finance-act-1988.md#DLM133268), replace “No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be” with “The Registrar of Deeds, District Land Registrar, or any other person charged with the keeping of any books or registers is not”.
 
 <a id="DLM6731570"></a>
 
-#### [Finance Act (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/51-finance-act-no-2-1989.md) (1989 No 51)
+#### Finance Act (No 2) 1989 (1989 No 51)
 
 In [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/51-finance-act-no-2-1989.md), replace “District Land Registrars are hereby authorised to make such entries in their respective registers” with “The Registrar-General of Land is authorised to make such entries in records of title”.
 
@@ -5816,19 +5816,19 @@ In [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 <a id="DLM6731571"></a>
 
-#### [Finance Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md) (1994 No 134)
+#### Finance Act (No 2) 1994 (1994 No 134)
 
 In [section 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md), replace “The District Land Registrar of the Otago Land Registration District shall do all things, and make all entries in the registers” with “The Registrar-General of Land must do all things, and make all entries in the register”.
 
 <a id="DLM6731572"></a>
 
-#### [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) (1977 No 52)
+#### Forest and Rural Fires Act 1977 (1977 No 52)
 
 In [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), replace “the Statutory Land Charges Registration Act 1928” with “subpart 5 of Part 3 of the Land Transfer Act 2017”.
 
 <a id="DLM6731573"></a>
 
-#### [Forestry Encouragement Act 1962](../1962/20-farm-forestry-act-1962.md#DLM339607) (1962 No 20)
+#### Forestry Encouragement Act 1962 (1962 No 20)
 
 In [section 2(1)](../1962/20-farm-forestry-act-1962.md#DLM339615), definition of **Registrar**, replace “Land Transfer Act 1952” with “Land Transfer Act 2017” in each place.
 
@@ -5862,7 +5862,7 @@ In [section 7(2B)](../1962/20-farm-forestry-act-1962.md#DLM339648), replace “t
 
 <a id="DLM6731576"></a>
 
-#### [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448) (1983 No 42)
+#### Forestry Rights Registration Act 1983 (1983 No 42)
 
 In [section 2](../1983/42-forestry-rights-registration-act-1983.md#DLM72454), definition of **forestry covenant**, replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -5894,7 +5894,7 @@ In [section 7(2)](../1983/42-forestry-rights-registration-act-1983.md#DLM72617),
 
 <a id="DLM6731579"></a>
 
-#### [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) (1949 No 19)
+#### Forests Act 1949 (1949 No 19)
 
 In the heading to [section 67K](../1949/19-forests-act-1949.md#DLM256647), replace “**certificate of title**” with “**record of title**”.
 
@@ -5961,7 +5961,7 @@ In [section 67ZE(4)](../1949/19-forests-act-1949.md#DLM257128), replace “the S
 
 <a id="DLM6731580"></a>
 
-#### [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) (1982 No 118)
+#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 In the heading to [section 32](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59853), replace “**District Land Registrar**” with “**Registrar-General of Land**”.
 
@@ -5987,13 +5987,13 @@ In [section 113(8)](../1982/118-friendly-societies-and-credit-unions-act-1982.md
 
 <a id="DLM6731583"></a>
 
-#### [Gisborne District Council (Alfred Cox Park) Validation Act 2006](../../local/2006/1-gisborne-district-council-alfred-cox-park-validation-act-2006.md#DLM88826) (2006 No 1 (L))
+#### Gisborne District Council (Alfred Cox Park) Validation Act 2006 (2006 No 1 (L))
 
 In the [Schedule](../../local/2006/1-gisborne-district-council-alfred-cox-park-validation-act-2006.md#DLM88839), replace “certificate of title” with “record of title”.
 
 <a id="DLM6731584"></a>
 
-#### [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
 In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), definition of **land**, paragraph (a)(iv), replace “flat-owning or office-owning company, as defined in section 121A of the Land Transfer Act 1952” with “flat or office owning company to which subpart 6 of Part 3 of the Land Transfer Act 2017 applies”.
 
@@ -6001,7 +6001,7 @@ In [section 3(3)(c)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823), r
 
 <a id="DLM6731586"></a>
 
-#### [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) (1989 No 75)
+#### Government Roading Powers Act 1989 (1989 No 75)
 
 In [section 43](../1989/75-transit-new-zealand-act-1989.md#DLM175232), repeal the definition of **District Land Registrar**.
 
@@ -6037,7 +6037,7 @@ In [section 95(3)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175475), rep
 
 <a id="DLM6731588"></a>
 
-#### [Grand Lodge of Freemasons of New Zealand Trustees Act 1903](../../private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md#DLM92366) (1903 No 1 (P))
+#### Grand Lodge of Freemasons of New Zealand Trustees Act 1903 (1903 No 1 (P))
 
 In [section 9](../../private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md#DLM92394), replace “certificate of title” with “record of title”.
 
@@ -6053,7 +6053,7 @@ In the [Schedule](../../private/1903/1-grand-lodge-of-freemasons-of-new-zealand-
 
 <a id="DLM6962721"></a>
 
-#### [Greater Christchurch Regeneration Act 2016](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579200) (2016 No 14)
+#### Greater Christchurch Regeneration Act 2016 (2016 No 14)
 
 In [section 75(1)(b)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579306), replace “section 167 of the Land Transfer Act 1952” with “the Land Transfer Act 2017”.
 
@@ -6091,7 +6091,7 @@ In [section 105](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM657
 
 <a id="DLM6731589"></a>
 
-#### [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777) (1991 No 104)
+#### Harbour Boards Dry Land Endowment Revesting Act 1991 (1991 No 104)
 
 In the heading to [section 8](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM249310), replace “**certificates of title**” with “**records of title**”.
 
@@ -6135,7 +6135,7 @@ In the [Schedule](../1991/104-harbour-boards-dry-land-endowment-revesting-act-19
 
 <a id="DLM6731590"></a>
 
-#### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
+#### Health Act 1956 (1956 No 65)
 
 In [section 2(1)](../1956/65-health-act-1956.md#DLM305845), definition of **owner**, replace “Land Transfer Act 1952 as the proprietor” with “Land Transfer Act 2017 as owner”.
 
@@ -6149,7 +6149,7 @@ In [section 132(c)](../1956/65-health-act-1956.md#DLM308711), replace “the Sta
 
 <a id="DLM6731592"></a>
 
-#### [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) (1993 No 23)
+#### Health Sector (Transfers) Act 1993 (1993 No 23)
 
 In [section 6(2)(a)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294995), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6200,7 +6200,7 @@ In Schedule 1, [clause 12(3)](../1993/23-health-reforms-transitional-provisions-
 
 <a id="DLM6731594"></a>
 
-#### [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) (2014 No 26)
+#### Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26)
 
 In [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423), definition of **registered interest**, paragraph (a), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6216,7 +6216,7 @@ In [section 41(3)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DL
 
 <a id="DLM6731596"></a>
 
-#### [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) (1955 No 51)
+#### Housing Act 1955 (1955 No 51)
 
 In [section 17](../1955/51-housing-act-1955.md#DLM291301), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6278,13 +6278,13 @@ Replace [section 38](../1955/51-housing-act-1955.md#DLM291351) with:
 
 <a id="DLM6731598"></a>
 
-#### [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) (2013 No 72)
+#### Housing Accords and Special Housing Areas Act 2013 (2013 No 72)
 
 In [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
 <a id="DLM6731599"></a>
 
-#### [Housing Assets Transfer Act 1993](../1993/50-housing-assets-transfer-act-1993.md#DLM302546) (1993 No 50)
+#### Housing Assets Transfer Act 1993 (1993 No 50)
 
 In [section 5(2)](../1993/50-housing-assets-transfer-act-1993.md#DLM302567), replace “a District Land Registrar or Chief Surveyor” with “the Registrar-General of Land or Surveyor-General”.
 
@@ -6337,7 +6337,7 @@ In [section 10(3)](../1993/50-housing-assets-transfer-act-1993.md#DLM302574), re
 
 <a id="DLM6731601"></a>
 
-#### [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) (1974 No 19)
+#### Housing Corporation Act 1974 (1974 No 19)
 
 In [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), definition of **registered**, replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6347,7 +6347,7 @@ Replace [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM6731603"></a>
 
-#### [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
+#### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
 
 In [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435), repeal the definition of **District Land Registrar**.
 
@@ -6400,7 +6400,7 @@ In [section 172(c)](../1992/76-housing-restructuring-act-1992.md#DLM6091297), re
 
 <a id="DLM6731605"></a>
 
-#### [Hutt Valley Drainage Act 1967](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM64669) (1967 No 3 (L))
+#### Hutt Valley Drainage Act 1967 (1967 No 3 (L))
 
 In [section 30(1)(c)(ii)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65085), replace “registered proprietor” with “registered owner” in each place.
 
@@ -6408,7 +6408,7 @@ In [section 30(1)(c)(iii)](../../local/1967/3-hutt-valley-drainage-act-1967.md#D
 
 <a id="DLM6731606"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section CB 6A(1)(a)](../2007/97-income-tax-act-2007.md#DLM6662300), replace “Land Transfer Act 1952” with “Land Transfer Act 2017” in each place.
 
@@ -6430,7 +6430,7 @@ In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of *
 
 <a id="DLM6731607"></a>
 
-#### [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) (1908 No 212)
+#### Incorporated Societies Act 1908 (1908 No 212)
 
 In [section 27(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6440,7 +6440,7 @@ In [section 27(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6731608"></a>
 
-#### [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (1908 No 81)
+#### Industrial and Provident Societies Act 1908 (1908 No 81)
 
 In [section 10(h)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144490), replace “District Land Registrar of any district to which its operations extend” with “Registrar-General of Land”.
 
@@ -6450,7 +6450,7 @@ In [section 10(h)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM
 
 <a id="DLM6731609"></a>
 
-#### [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) (2006 No 55)
+#### Insolvency Act 2006 (2006 No 55)
 
 In [section 105(1)](../2006/55-insolvency-act-2006.md#DLM386408), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6470,7 +6470,7 @@ In [section 318(b)](../2006/55-insolvency-act-2006.md#DLM387555), replace “Lan
 
 <a id="DLM6731610"></a>
 
-#### [Irrigation Schemes Act 1990](../1990/52-irrigation-schemes-act-1990.md#DLM211805) (1990 No 52)
+#### Irrigation Schemes Act 1990 (1990 No 52)
 
 In [section 2](../1990/52-irrigation-schemes-act-1990.md#DLM211812), repeal the definition of **District Land Registrar**.
 
@@ -6536,7 +6536,7 @@ In [section 11(2)](../1990/52-irrigation-schemes-act-1990.md#DLM211841), delete 
 
 <a id="DLM6731612"></a>
 
-#### [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254) (1964 No 45)
+#### Joint Family Homes Act 1964 (1964 No 45)
 
 In [section 2](../1964/45-joint-family-homes-act-1964.md#DLM352261), definition of **flat-owning company**, replace “flat-owning company within the meaning of Part 7A of the Land Transfer Act 1952” with “flat or office owning company to which subpart 6 of Part 3 of the Land Transfer Act 2017 applies”.
 
@@ -6568,7 +6568,7 @@ Replace [section 12(1)(b)](../1964/45-joint-family-homes-act-1964.md#DLM353053) 
 
 <a id="DLM6731619"></a>
 
-#### [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (1948 No 64)
+#### Land Act 1948 (1948 No 64)
 
 In [section 42(1)](../1948/64-land-act-1948.md#DLM251428), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6732,7 +6732,7 @@ In [Schedule 2](../1948/64-land-act-1948.md#DLM253256), replace “District Land
 
 <a id="DLM6731621"></a>
 
-#### [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) (1908 No 96)
+#### Land Drainage Act 1908 (1908 No 96)
 
 Replace the heading to [section 71](../1908/96-land-drainage-act-1908.md#DLM167336) with “**Deed of assent to be filed with Registrar-General of Land**”.
 
@@ -6742,7 +6742,7 @@ In [section 75](../1908/96-land-drainage-act-1908.md#DLM167343), replace “Dist
 
 <a id="DLM6731622"></a>
 
-#### [Land Transfer (Hawke’s Bay) Act 1931](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209575) (1931 No 27)
+#### Land Transfer (Hawke’s Bay) Act 1931 (1931 No 27)
 
 In [section 1(1)](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209580), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6750,7 +6750,7 @@ In [section 2](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209582), defin
 
 <a id="DLM6731624"></a>
 
-#### [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (2003 No 118)
+#### Land Transport Management Act 2003 (2003 No 118)
 
 Replace [section 64](../2003/118-land-transport-management-act-2003.md#DLM227574) with:
 
@@ -6760,7 +6760,7 @@ Replace [section 64](../2003/118-land-transport-management-act-2003.md#DLM227574
 
 <a id="DLM6731626"></a>
 
-#### [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
+#### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 In [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948), definition of **conveyancing**, paragraph (d), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6782,7 +6782,7 @@ In Schedule 3, [clause 10(2)(d)](../2006/1-lawyers-and-conveyancers-act-2006.md#
 
 <a id="DLM6731629"></a>
 
-#### [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) (2011 No 4)
+#### Legal Services Act 2011 (2011 No 4)
 
 In [section 18(4)](../2011/4-legal-services-act-2011.md#DLM3142832), replace “section 137 of the Land Transfer Act 1952” with “section 138 of the Land Transfer Act 2017”.
 
@@ -6790,7 +6790,7 @@ In [section 36(4)(a)](../2011/4-legal-services-act-2011.md#DLM3142855), replace 
 
 <a id="DLM6731630"></a>
 
-#### [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) (2010 No 110)
+#### Limitation Act 2010 (2010 No 110)
 
 In [section 19(1)](../2010/110-limitation-act-2010.md#DLM2033214), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6800,7 +6800,7 @@ In [section 25(1)(a)](../2010/110-limitation-act-2010.md#DLM2033223), replace �
 
 <a id="DLM6731631"></a>
 
-#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### Local Government Act 1974 (1974 No 66)
 
 In [section 327A](../1974/66-local-government-act-1974.md#DLM420432), replace “District Land Registrar” with “Registrar-General of Land”.
 
@@ -6888,7 +6888,7 @@ In Schedule 10, [clause 10](../1974/66-local-government-act-1974.md#DLM425710), 
 
 <a id="DLM6731632"></a>
 
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
+#### Local Government Act 2002 (2002 No 84)
 
 In [section 208(d)](../2002/84-local-government-act-2002.md#DLM173850), replace “the Statutory Land Charges Registration Act 1928” with “subpart 5 of Part 3 of the Land Transfer Act 2017”.
 
@@ -6900,7 +6900,7 @@ In Schedule 9, [clause 3(2)](../2002/84-local-government-act-2002.md#DLM176038),
 
 <a id="DLM6731633"></a>
 
-#### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
+#### Local Government (Rating) Act 2002 (2002 No 6)
 
 In [section 5](../2002/6-local-government-rating-act-2002.md#DLM132004), definition of **land transfer register**, replace “section 33 of the Land Transfer Act 1952” with “section 9 of the Land Transfer Act 2017”.
 
@@ -6922,7 +6922,7 @@ In [section 90(6)(a)](../2002/6-local-government-rating-act-2002.md#DLM132765), 
 
 <a id="DLM6731636"></a>
 
-#### [Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954](../../private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md#DLM101653) (1954 No 3 (P))
+#### Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954 (1954 No 3 (P))
 
 In [section 11](../../private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md#DLM101679), replace “All District Land Registrars” with “The Registrar-General of Land”.
 
@@ -6942,7 +6942,7 @@ In [section 15](../../private/1954/3-loyal-orange-institution-of-new-zealand-inc
 
 <a id="DLM6731637"></a>
 
-#### [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) (1989 No 68)
+#### Maori Affairs Restructuring Act 1989 (1989 No 68)
 
 In [section 13A(2)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170443), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -6986,7 +6986,7 @@ Replace [section 86A(7)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM1
 
 <a id="DLM6731638"></a>
 
-#### [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) (1955 No 38)
+#### Maori Reserved Land Act 1955 (1955 No 38)
 
 In [section 6(1)](../1955/38-maori-reserved-land-act-1955.md#DLM289755), replace “District Land Registrar” with “Registrar-General of Land”.
 
@@ -7022,7 +7022,7 @@ In [section 87(7)](../1955/38-maori-reserved-land-act-1955.md#DLM290459), replac
 
 <a id="DLM6731639"></a>
 
-#### [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) (1997 No 101)
+#### Maori Reserved Land Amendment Act 1997 (1997 No 101)
 
 In the heading to [section 11](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418668), replace “**District Land Registrar to note certificate of title**” with “**Registrar-General of Land to note record of title**”.
 
@@ -7050,7 +7050,7 @@ In [section 16(4)(b)](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM4
 
 <a id="DLM6731642"></a>
 
-#### [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) (2011 No 3)
+#### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
 
 In [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146), definition of **Registrar**, replace “under section 4 of the Land Transfer Act 1952” with “in accordance with section 231 of the Land Transfer Act 2017”.
 
@@ -7102,7 +7102,7 @@ In [section 44(6)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#D
 
 <a id="DLM6731645"></a>
 
-#### [Masonic Property Trusts Act 1956](../../private/1956/1-masonic-property-trusts-act-1956.md#DLM102367) (1956 No 1 (P))
+#### Masonic Property Trusts Act 1956 (1956 No 1 (P))
 
 In [section 6](../../private/1956/1-masonic-property-trusts-act-1956.md#DLM102392), replace “registered proprietors” with “registered owners”.
 
@@ -7116,7 +7116,7 @@ In the [Schedule](../../private/1956/1-masonic-property-trusts-act-1956.md#DLM10
 
 <a id="DLM6731647"></a>
 
-#### [Methodist Church Property Trust Act 1887](../../private/1887/4-wesleyan-methodist-church-property-trust-act-1887.md#DLM91550) (1887 No 4 (P))
+#### Methodist Church Property Trust Act 1887 (1887 No 4 (P))
 
 In [section 7](../../private/1887/4-wesleyan-methodist-church-property-trust-act-1887.md#DLM91586), replace “any District Land Registrar” with “the Registrar-General of Land”.
 
@@ -7124,7 +7124,7 @@ In the [Schedule](../../private/1887/4-wesleyan-methodist-church-property-trust-
 
 <a id="DLM6731648"></a>
 
-#### [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688) (1962 No 48)
+#### Mining Tenures Registration Act 1962 (1962 No 48)
 
 In [section 2(1)](../1962/48-mining-tenures-registration-act-1962.md#DLM339694), repeal the definition of **District Land Registrar**.
 
@@ -7227,13 +7227,13 @@ In the [Schedule 4](../1962/48-mining-tenures-registration-act-1962.md#DLM340368
 
 <a id="DLM6731650"></a>
 
-#### [Ministry of Works and Development Abolition Act 1988](../1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM130799) (1988 No 42)
+#### Ministry of Works and Development Abolition Act 1988 (1988 No 42)
 
 In [section 7(2)](../1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131614), replace “any District Land Registrar, Registrar of Companies, or Registrar of the High Court” with “the Registrar-General of Land, any Registrar of Companies, or any Registrar of the High Court”.
 
 <a id="DLM6731651"></a>
 
-#### [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) (1980 No 66)
+#### National Parks Act 1980 (1980 No 66)
 
 In [section 73(6)](../1980/66-national-parks-act-1980.md#DLM38517), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -7245,25 +7245,25 @@ In [section 76(1)](../1980/66-national-parks-act-1980.md#DLM38520), replace “c
 
 <a id="DLM6731652"></a>
 
-#### [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) (1990 No 126)
+#### National Provident Fund Restructuring Act 1990 (1990 No 126)
 
 In [section 33(1)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226008), replace “District Land Registrar” with “Registrar-General of Land”.
 
 <a id="DLM6731653"></a>
 
-#### [New Plymouth Airport Act 1961](../../local/1961/2-new-plymouth-airport-act-1961.md#DLM59405) (1961 No 2 (L))
+#### New Plymouth Airport Act 1961 (1961 No 2 (L))
 
 In [section 6(8)](../../local/1961/2-new-plymouth-airport-act-1961.md#DLM59417), replace “section 167 of the Land Transfer Act 1952” with “section 224 of the Land Transfer Act 2017”.
 
 <a id="DLM6731654"></a>
 
-#### [New Zealand Railways Staff Welfare Society Dissolution Act 1999](../1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md#DLM22705) (1999 No 17)
+#### New Zealand Railways Staff Welfare Society Dissolution Act 1999 (1999 No 17)
 
 In [section 6(1)](../1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md#DLM22725), replace “District Land Registrar” with “the Registrar-General of Land”.
 
 <a id="DLM6731655"></a>
 
-#### [Otago Regional Council (Kuriwao Endowment Lands) Act 1994](../../local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md#DLM81979) (1994 No 4 (L))
+#### Otago Regional Council (Kuriwao Endowment Lands) Act 1994 (1994 No 4 (L))
 
 In [section 3(1)](../../local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md#DLM82637), definition of **Registrar**, replace “Registrar for the Otago Land Registration District” with “Registrar-General of Land”.
 
@@ -7281,7 +7281,7 @@ In column 3 of [Schedule 1](../../local/1994/4-otago-regional-council-kuriwao-en
 
 <a id="DLM6731657"></a>
 
-#### [Palmerston North Reserves Empowering Act 1966](../../local/1966/28-palmerston-north-reserves-empowering-act-1966.md#DLM64341) (1966 No 28 (L))
+#### Palmerston North Reserves Empowering Act 1966 (1966 No 28 (L))
 
 In [section 4A(4)](../../local/1966/28-palmerston-north-reserves-empowering-act-1966.md#DLM64367), replace “District Land Registrar” with “Registrar-General of Land”.
 
@@ -7320,7 +7320,7 @@ In [Schedule 2, form 2](../../local/1966/28-palmerston-north-reserves-empowering
 
 <a id="DLM6731659"></a>
 
-#### [Presbyterian Church Property Act 1885](../1885/33-presbyterian-church-property-act-1885.md#DLM132632) (1885 No 33)
+#### Presbyterian Church Property Act 1885 (1885 No 33)
 
 Replace [section 17](../1885/33-presbyterian-church-property-act-1885.md#DLM132676) with:
 
@@ -7336,7 +7336,7 @@ Replace [section 17](../1885/33-presbyterian-church-property-act-1885.md#DLM1326
 
 <a id="DLM6731661"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 In [Schedule 2, Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), replace the item relating to the Land Transfer Act 1952 with:
 
@@ -7348,7 +7348,7 @@ In [Schedule 2, Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM6731663"></a>
 
-#### [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) (1975 No 129)
+#### Private Schools Conditional Integration Act 1975 (1975 No 129)
 
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md), definition of **land**, replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -7358,7 +7358,7 @@ In [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6731665"></a>
 
-#### [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) (2007 No 91)
+#### Property Law Act 2007 (2007 No 91)
 
 In [section 4](../2007/91-property-law-act-2007.md#DLM968969), repeal the definition of **deed**.
 
@@ -7540,7 +7540,7 @@ In the [Schedule 6](../2007/91-property-law-act-2007.md#DLM969741) heading, repl
 
 <a id="DLM6731689"></a>
 
-#### [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) (1976 No 166)
+#### Property (Relationships) Act 1976 (1976 No 166)
 
 In [section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012), definition of **dwellinghouse**, replace “section 121A of the Land Transfer Act 1952” with “section 122 of the Land Transfer Act 2017”.
 
@@ -7568,7 +7568,7 @@ In [section 42(4)](../1976/166-matrimonial-property-act-1976.md#DLM441723), repl
 
 <a id="DLM6731692"></a>
 
-#### [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (1988 No 4)
+#### Protection of Personal and Property Rights Act 1988 (1988 No 4)
 
 In [section 38(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127032), replace “section 122 of the Land Transfer Act 1952 to have a transmission registered, a District Land Registrar” with “[section 87](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127528) of the Land Transfer Act 2017 to have a transmission registered, the Registrar-General of Land”.
 
@@ -7588,7 +7588,7 @@ In Schedule 1, [clause 1(a)(vii)](../1988/4-protection-of-personal-and-property-
 
 <a id="DLM6731693"></a>
 
-#### [Provincial Grand Lodge of New Zealand (Irish Constitution) Trustees Act 1946](../../private/1946/1-provincial-grand-lodge-of-new-zealand-irish-constitution-trustees-act-1946.md#DLM99146) (1946 No 1 (P))
+#### Provincial Grand Lodge of New Zealand (Irish Constitution) Trustees Act 1946 (1946 No 1 (P))
 
 In [section 9](../../private/1946/1-provincial-grand-lodge-of-new-zealand-irish-constitution-trustees-act-1946.md#DLM99170), replace “certificate of title” with “record of title”.
 
@@ -7600,19 +7600,19 @@ In the [Schedule](../../private/1946/1-provincial-grand-lodge-of-new-zealand-iri
 
 <a id="DLM6731694"></a>
 
-#### [Public Authorities (Party Wall) Empowering Act 1919](../1919/17-public-authorities-party-wall-empowering-act-1919.md#DLM190763) (1919 No 17)
+#### Public Authorities (Party Wall) Empowering Act 1919 (1919 No 17)
 
 In [section 3(2)](../1919/17-public-authorities-party-wall-empowering-act-1919.md#DLM190777), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
 <a id="DLM6731695"></a>
 
-#### [Public Bodies Leases Act 1969](../1969/141-public-bodies-leases-act-1969.md#DLM394841) (1969 No 141)
+#### Public Bodies Leases Act 1969 (1969 No 141)
 
 In [section 23(1B)](../1969/141-public-bodies-leases-act-1969.md#DLM395405), replace “section 117 of the Land Transfer Act 1952” with “section 95 of the Land Transfer Act 2017”.
 
 <a id="DLM6731696"></a>
 
-#### [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) (2001 No 100)
+#### Public Trust Act 2001 (2001 No 100)
 
 In [section 105(3)](../2001/100-public-trust-act-2001.md#DLM124030), replace “registered proprietor” with “registered owner”.
 
@@ -7626,7 +7626,7 @@ In [section 144(3)(a)](../2001/100-public-trust-act-2001.md#DLM124078), replace 
 
 <a id="DLM6731697"></a>
 
-#### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
+#### Public Works Act 1981 (1981 No 35)
 
 In [section 2](../1981/35-public-works-act-1981.md#DLM45433), repeal the definition of **District Land Registrar**.
 
@@ -7847,7 +7847,7 @@ In [section 236(4)](../1981/35-public-works-act-1981.md#DLM48372), replace “Di
 
 <a id="DLM6731701"></a>
 
-#### [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800) (1977 No 102)
+#### Queen Elizabeth the Second National Trust Act 1977 (1977 No 102)
 
 In [section 22(6)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -7873,7 +7873,7 @@ In [section 22A(5)](../1977/102-queen-elizabeth-the-second-national-trust-act-19
 
 <a id="DLM6731702"></a>
 
-#### [Ratings Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) (1998 No 69)
+#### Ratings Valuations Act 1998 (1998 No 69)
 
 In the heading to [section 5A](../1998/69-rating-valuations-act-1998.md#DLM427497), replace “**certificate of title**” with “**record of title**”.
 
@@ -7905,7 +7905,7 @@ In [section 5C(5)(b)(ii)](../1998/69-rating-valuations-act-1998.md#DLM427602), r
 
 <a id="DLM6731705"></a>
 
-#### [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) (2008 No 66)
+#### Real Estate Agents Act 2008 (2008 No 66)
 
 In [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928), definition of **land**, replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -7915,7 +7915,7 @@ In [section 4(2)](../2008/66-real-estate-agents-act-2008.md#DLM1151928), replace
 
 <a id="DLM6731708"></a>
 
-#### [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (1989 No 157)
+#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
 In [section 125(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201261), replace “No Registrar of Deeds, or District Land Registrar,” with “Neither the Registrar of Deeds nor the Registrar-General of Land,”.
 
@@ -7925,7 +7925,7 @@ In [section 135(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM20128
 
 <a id="DLM6731709"></a>
 
-#### [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (1977 No 66)
+#### Reserves Act 1977 (1977 No 66)
 
 In [section 12(1)](../1977/66-reserves-act-1977.md#DLM444476), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8025,7 +8025,7 @@ In [section 116(9)](../1977/66-reserves-act-1977.md#DLM445066), replace “Distr
 
 <a id="DLM6731710"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 In [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272), definition of **company lease**, replace “section 121A of the Land Transfer Act 1952” with “section 122 of the Land Transfer Act 2017”.
 
@@ -8209,7 +8209,7 @@ In [section 417(8)](../1991/69-resource-management-act-1991.md#DLM240601), repla
 
 <a id="DLM6731714"></a>
 
-#### [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (2003 No 112)
+#### Retirement Villages Act 2003 (2003 No 112)
 
 Replace [section 10(2)(b)(i)](../2003/112-retirement-villages-act-2003.md#DLM220837) with:
 
@@ -8233,7 +8233,7 @@ In [section 23(3)](../2003/112-retirement-villages-act-2003.md#DLM220856), repla
 
 <a id="DLM6731715"></a>
 
-#### [Roman Catholic Bishops Empowering Act 1997](../../private/1997/4-roman-catholic-bishops-empowering-act-1997.md#DLM118075) (1997 No 4 (P))
+#### Roman Catholic Bishops Empowering Act 1997 (1997 No 4 (P))
 
 In [section 2](../../private/1997/4-roman-catholic-bishops-empowering-act-1997.md#DLM118085), definition of **registered proprietor**, replace “proprietor of the estate or interest under the Land Transfer Act 1952” with “owner of the estate or interest under the Land Transfer Act 2017”.
 
@@ -8241,7 +8241,7 @@ In [section 2](../../private/1997/4-roman-catholic-bishops-empowering-act-1997.m
 
 <a id="DLM7049112"></a>
 
-#### [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) (2016 No 48)
+#### Senior Courts Act 2016 (2016 No 48)
 
 Replace [section 20(1)(e)](../2016/48-senior-courts-act-2016.md#DLM5759328) with:
 
@@ -8253,13 +8253,13 @@ In [Schedule 4, Part 2](../2016/48-senior-courts-act-2016.md#DLM6926065), repeal
 
 <a id="DLM6731718"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 In [section 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **owner**, paragraph (c), replace “Part 7A of the Land Transfer Act 1952” with “subpart 6 of Part 3 of the Land Transfer Act 2017”.
 
 <a id="DLM6731720"></a>
 
-#### [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) (1941 No 12)
+#### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
 
 In [section 30A(3)](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231025), delete “In any such case it shall not be necessary for the Registrar to record the like memorial on the duplicate certificate of title or lease.”
 
@@ -8269,7 +8269,7 @@ In [section 30A(14)(d)](../1941/12-soil-conservation-and-rivers-control-act-1941
 
 <a id="DLM6731721"></a>
 
-#### [Southland Electricity Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) (1993 No 147)
+#### Southland Electricity Act 1993 (1993 No 147)
 
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md), repeal the definition of **District Land Registrar**.
 
@@ -8315,7 +8315,7 @@ In [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6731723"></a>
 
-#### [State Insurance Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) (1990 No 36)
+#### State Insurance Act 1990 (1990 No 36)
 
 In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md), definition of **land**, replace “section 2 of the Land Transfer Act 1952” with “section 5(1) of the Land Transfer Act 2017”.
 
@@ -8323,7 +8323,7 @@ In [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6731725"></a>
 
-#### [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) (1986 No 124)
+#### State-Owned Enterprises Act 1986 (1986 No 124)
 
 In [section 24(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98075), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8369,13 +8369,13 @@ In [section 27C(2)](../1986/124-state-owned-enterprises-act-1986.md#DLM98403), r
 
 <a id="DLM6962727"></a>
 
-#### [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) (2011 No 21)
+#### Student Loan Scheme Act 2011 (2011 No 21)
 
 In section 54C(1)(a), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
 <a id="DLM6731726"></a>
 
-#### [Succession (Homicide) Act 2007](../2007/95-succession-homicide-act-2007.md#DLM970267) (2007 No 95)
+#### Succession (Homicide) Act 2007 (2007 No 95)
 
 In [section 13(1)](../2007/95-succession-homicide-act-2007.md#DLM970304), replace “section 137 of the Land Transfer Act 1952” with “section 138 of the Land Transfer Act 2017”.
 
@@ -8385,7 +8385,7 @@ In [section 13(4)](../2007/95-succession-homicide-act-2007.md#DLM970304), replac
 
 <a id="DLM6731727"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 In [section 81(4)(v)](../1994/166-tax-administration-act-1994.md#DLM352409), replace “section 156J of the Land Transfer Act 1952” with “section 86 of the Land Transfer Act 2017”.
 
@@ -8395,7 +8395,7 @@ In [section 169(11)(a)](../1994/166-tax-administration-act-1994.md#DLM357493), r
 
 <a id="DLM7049110"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 In [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897), repeal the definition of District Land Registrar.
 
@@ -8582,7 +8582,7 @@ In [section 347](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293004), replace 
 
 <a id="DLM6731728"></a>
 
-#### [Tourist Hotel Corporation of New Zealand Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) (1989 No 130)
+#### Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130)
 
 In [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md), definition of **land**, replace “section 2 of the Land Transfer Act 1952” with “section 5(1) of the Land Transfer Act 2017”.
 
@@ -8590,7 +8590,7 @@ In [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6731730"></a>
 
-#### [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) (1975 No 114)
+#### Treaty of Waitangi Act 1975 (1975 No 114)
 
 In [section 8E(2)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435569), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8614,7 +8614,7 @@ In [section 8HF(4)(a)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435812), re
 
 <a id="DLM6731731"></a>
 
-#### [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) (1956 No 61)
+#### Trustee Act 1956 (1956 No 61)
 
 In [section 13P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8630,7 +8630,7 @@ In [section 57(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6731732"></a>
 
-#### [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) (1967 No 35)
+#### Trustee Companies Act 1967 (1967 No 35)
 
 In [section 4(5)](../1967/35-trustee-companies-act-1967.md#DLM381443), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8646,7 +8646,7 @@ In [section 42(2)](../1967/35-trustee-companies-act-1967.md#DLM381731), replace 
 
 <a id="DLM6731734"></a>
 
-#### [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) (2010 No 22)
+#### Unit Titles Act 2010 (2010 No 22)
 
 In [section 5(1)](../2010/22-unit-titles-act-2010.md#DLM1160448), repeal the definition of **computer register**.
 
@@ -8830,7 +8830,7 @@ In [section 217(m)](../2010/22-unit-titles-act-2010.md#DLM1160856), delete “co
 
 <a id="DLM6731743"></a>
 
-#### [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) (2008 No 101)
+#### Walking Access Act 2008 (2008 No 101)
 
 In [section 4](../2008/101-walking-access-act-2008.md#DLM1244023), replace the definition of **register** with:
 
@@ -8848,7 +8848,7 @@ In [section 41(1)](../2008/101-walking-access-act-2008.md#DLM1244154), replace �
 
 <a id="DLM6731748"></a>
 
-#### [Waterfront Industry Reform Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/6-waterfront-industry-reform-act-1989.md) (1989 No 6)
+#### Waterfront Industry Reform Act 1989 (1989 No 6)
 
 In [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/6-waterfront-industry-reform-act-1989.md), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8858,7 +8858,7 @@ In [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM6962728"></a>
 
-#### [Wellington Town Belt Act 2016](../../local/2016/1-wellington-town-belt-act-2016.md#DLM6482843) (2016 No 1 (L))
+#### Wellington Town Belt Act 2016 (2016 No 1 (L))
 
 In [section 5](../../local/2016/1-wellington-town-belt-act-2016.md#DLM6482857), definition of **Registrar-General**, replace “under section 4 of the Land Transfer Act 1952” with “in accordance with section 231 of the Land Transfer Act 2017”.
 
@@ -8872,7 +8872,7 @@ In [section 28](../../local/2016/1-wellington-town-belt-act-2016.md#DLM6484702),
 
 <a id="DLM6731750"></a>
 
-#### [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md#DLM296471) (SR 2004/385)
+#### Building (Forms) Regulations 2004 (SR 2004/385)
 
 In the Schedule, Part 2, [form 2](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md#DLM1904105), replace “*certificate of title*” with “*record of title*”.
 
@@ -8888,13 +8888,13 @@ In the Schedule, Part 2, [form 15](../../../secondary-legislation/pco-drafted/20
 
 <a id="DLM6731751"></a>
 
-#### [Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) (SR 2011/254)
+#### Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011 (SR 2011/254)
 
 In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md), replace “Computer Freehold Register” with “record of title” in each place.
 
 <a id="DLM6731752"></a>
 
-#### [Climate Change (Forestry Sector) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) (SR 2008/355)
+#### Climate Change (Forestry Sector) Regulations 2008 (SR 2008/355)
 
 In [regulation 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md), replace “or provisionally registered under the Land Transfer Act 1952” with “under the Land Transfer Act 2017”.
 
@@ -8918,7 +8918,7 @@ In Schedule 3, [form 2](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM6731753"></a>
 
-#### [Climate Change (Pre-1990 Forest Land Allocation Plan) Order 2010](../../../secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md#DLM3074900) (SR 2010/190)
+#### Climate Change (Pre-1990 Forest Land Allocation Plan) Order 2010 (SR 2010/190)
 
 In the Schedule, [clause 5(1)(a)(i)](../../../secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md#DLM3074932), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8932,7 +8932,7 @@ In the Schedule, [clause 9(1)(f)](../../../secondary-legislation/pco-drafted/201
 
 <a id="DLM6962730"></a>
 
-#### [Electronic Transactions Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/288-electronic-transactions-regulations-2003.md) (SR 2003/288)
+#### Electronic Transactions Regulations 2003 (SR 2003/288)
 
 Replace [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/288-electronic-transactions-regulations-2003.md) with:
 
@@ -8944,13 +8944,13 @@ Replace [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM6731754"></a>
 
-#### [Fire Safety and Evacuation of Buildings Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) (SR 2006/123)
+#### Fire Safety and Evacuation of Buildings Regulations 2006 (SR 2006/123)
 
 In Schedule 4, [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md), paragraph 1, replace “Certificate of title” with “Record of title”.
 
 <a id="DLM6731755"></a>
 
-#### [Forests (Permanent Forest Sink) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) (SR 2007/354)
+#### Forests (Permanent Forest Sink) Regulations 2007 (SR 2007/354)
 
 In [regulation 4(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -8976,7 +8976,7 @@ In Schedule 2, [form 5](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM6731756"></a>
 
-#### [Forests (Planted Indigenous Forest Certificate) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/27-forests-planted-indigenous-forest-certificate-regulations-2007.md#DLM426584) (SR 2007/27)
+#### Forests (Planted Indigenous Forest Certificate) Regulations 2007 (SR 2007/27)
 
 Replace [regulation 5(3)(a)(i)](../../../secondary-legislation/pco-drafted/2007/27-forests-planted-indigenous-forest-certificate-regulations-2007.md#DLM426704) with:
 
@@ -8988,7 +8988,7 @@ In [regulation 5(3)(a)(iii)](../../../secondary-legislation/pco-drafted/2007/27-
 
 <a id="DLM6731757"></a>
 
-#### [Incorporated Societies Regulations 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) (SR 1979/93)
+#### Incorporated Societies Regulations 1979 (SR 1979/93)
 
 In [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md), replace “a District Land Registrar” with “the Registrar-General of Land”.
 
@@ -9002,13 +9002,13 @@ In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 <a id="DLM6731758"></a>
 
-#### [Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md#DLM1387918) (SR 2008/189)
+#### Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008 (SR 2008/189)
 
 In the Schedule, [clause 2(f)(i)](../../../secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md#DLM1387987), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
 <a id="DLM6731759"></a>
 
-#### [Lawyers and Conveyancers Act (Conveyancing Practitioners: Conduct and Client Care) Rules 2008](../../../secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md#DLM1445816) (SR 2008/244)
+#### Lawyers and Conveyancers Act (Conveyancing Practitioners: Conduct and Client Care) Rules 2008 (SR 2008/244)
 
 In [rule 8(c)](../../../secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md#DLM1445842), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -9016,7 +9016,7 @@ In [rule 9(1)](../../../secondary-legislation/pco-drafted/2008/244-lawyers-and-c
 
 <a id="DLM6731760"></a>
 
-#### [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](../../../secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md#DLM1439125) (SR 2008/213)
+#### Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008 (SR 2008/213)
 
 In [rule 11.2](../../../secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md#DLM1439182), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -9024,13 +9024,13 @@ In [Schedule 5](../../../secondary-legislation/pco-drafted/2008/213-lawyers-and-
 
 <a id="DLM6731761"></a>
 
-#### [Local Government (Auckland Regional Parks) Order 2008](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md#DLM1472600) (SR 2008/254)
+#### Local Government (Auckland Regional Parks) Order 2008 (SR 2008/254)
 
 In the [Schedule](../../../secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md#DLM1472607), first column, replace “**Computer freehold register or certificate of title**” with “**Record of title**”.
 
 <a id="DLM6731762"></a>
 
-#### [Local Government (Tamaki Makaurau Reorganisation) Council-controlled Organisations Vesting Order 2010](../../../secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md#DLM3254400) (SR 2010/358)
+#### Local Government (Tamaki Makaurau Reorganisation) Council-controlled Organisations Vesting Order 2010 (SR 2010/358)
 
 In Schedule 1, [Part 2](../../../secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md#DLM3254459), under the heading “*Manukau City Council*”, replace “certificate of title” with “record of title”.
 
@@ -9040,7 +9040,7 @@ In [Schedule 2](../../../secondary-legislation/pco-drafted/2010/358-local-govern
 
 <a id="DLM6731763"></a>
 
-#### [Maori Occupation Orders Regulations 1994](../../../secondary-legislation/pco-drafted/1994/201-maori-occupation-orders-regulations-1994.md#DLM195183) (SR 1994/201)
+#### Maori Occupation Orders Regulations 1994 (SR 1994/201)
 
 In [regulation 3(2)(c)](../../../secondary-legislation/pco-drafted/1994/201-maori-occupation-orders-regulations-1994.md#DLM195197), replace “Land Transfer Act 1952” with “Land Transfer Act 2017”.
 
@@ -9048,7 +9048,7 @@ In [regulation 3(2)(c)](../../../secondary-legislation/pco-drafted/1994/201-maor
 
 <a id="DLM6731764"></a>
 
-#### [Mining Tenures Registration Regulations 1996](../../../secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md#DLM209051) (SR 1996/65)
+#### Mining Tenures Registration Regulations 1996 (SR 1996/65)
 
 In [regulation 2(b)](../../../secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md#DLM209056), replace “required for a Memorandum of Extension under section 116 of the Land Transfer Act 1952” with “required for a lease variation instrument under section 92 of the Land Transfer Act 2017”.
 
@@ -9056,7 +9056,7 @@ In the Schedule, replace “Certificate of Title” with “Record of title”.
 
 <a id="DLM6731765"></a>
 
-#### [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365) (SR 2005/220)
+#### Overseas Investment Regulations 2005 (SR 2005/220)
 
 In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341371), revoke the definition of **certificate of title**.
 
@@ -9064,13 +9064,13 @@ In [regulation 14(b)](../../../secondary-legislation/pco-drafted/2005/220-overse
 
 <a id="DLM6731767"></a>
 
-#### [Property Law (Mortgagees’ Sales Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md#DLM1061028) (SR 2007/363)
+#### Property Law (Mortgagees’ Sales Forms) Regulations 2007 (SR 2007/363)
 
 In the Schedule, [form 1](../../../secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md#DLM1061050), under the heading **Notes for mortgagee or receiver completing notice**, paragraph 3(d), replace “section 137 of the Land Transfer Act 1952” with “section 138 of the Land Transfer Act 2017”.
 
 <a id="DLM6731768"></a>
 
-#### [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259) (SR 2003/153)
+#### Resource Management (Forms, Fees, and Procedure) Regulations 2003 (SR 2003/153)
 
 In Schedule 1, [form 31](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM196452), Schedule A, replace “*certificate of title*” with “*record of title*”.
 
@@ -9082,7 +9082,7 @@ In Schedule 1, [form 32](../../../secondary-legislation/pco-drafted/2003/153-res
 
 <a id="DLM6731769"></a>
 
-#### [Retirement Villages (Fees) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/297-retirement-villages-fees-regulations-2006.md#DLM409861) (SR 2006/297)
+#### Retirement Villages (Fees) Regulations 2006 (SR 2006/297)
 
 In [regulation 4(b)](../../../secondary-legislation/pco-drafted/2006/297-retirement-villages-fees-regulations-2006.md#DLM409876), replace “certificates of title or computer registers” with “records of title”.
 
@@ -9094,7 +9094,7 @@ In [regulation 7](../../../secondary-legislation/pco-drafted/2006/297-retirement
 
 <a id="DLM6731770"></a>
 
-#### [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md#DLM409889) (SR 2006/298)
+#### Retirement Villages (General) Regulations 2006 (SR 2006/298)
 
 In [regulation 14(4)(a)(ii)](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md#DLM410518), replace “Part 7A of the Land Transfer Act 1952” with “subpart 6 of Part 3 of the Land Transfer Act 2017”.
 
@@ -9106,7 +9106,7 @@ In Schedule 1, [form 4](../../../secondary-legislation/pco-drafted/2006/298-reti
 
 <a id="DLM6731771"></a>
 
-#### [Rock Oyster Farming Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) (SR 1964/207)
+#### Rock Oyster Farming Regulations 1964 (SR 1964/207)
 
 In [regulation 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md), replace “in the Land Registry Office” with “under the Land Transfer Act 2017”.
 
@@ -9114,7 +9114,7 @@ In [regulation 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM6731773"></a>
 
-#### [Unit Titles Regulations 2011](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md#DLM3695700) (SR 2011/122)
+#### Unit Titles Regulations 2011 (SR 2011/122)
 
 Replace [regulation 33(f)(vii)](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md#DLM3695764) with:
 
