@@ -9,7 +9,7 @@ assent: "2017-07-10"
 
 # Outer Space and High-altitude Activities Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2017-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2017-07-10C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 10 July 2017
 
@@ -1717,7 +1717,7 @@ re section 88(5) — expires 3 years after the commencement of this section.
 
 (2) In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definition of **infringement notice**, after the second paragraph (jb), insert:
 
-> - (jc) section 82 of the Outer Space and High-altitude Activities Act 2017; or
+> - (jba) section 82 of the Outer Space and High-altitude Activities Act 2017; or
 
 2017-12-21
 
