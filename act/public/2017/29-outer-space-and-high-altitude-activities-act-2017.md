@@ -9,7 +9,7 @@ assent: "2017-07-10"
 
 # Outer Space and High-altitude Activities Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2017-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2017-07-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 10 July 2017
 
@@ -1641,6 +1641,18 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 (6) Regulations made under this Act are not invalid merely because they confer any discretion on, or allow any matter to be determined or approved by, any person.
 
+2020-12-21
+
+[Outer Space and High-altitude Activities (Licences and Permits) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md#DLM7364100)
+
+re section 88(5) — expires 3 years after the commencement of this section.
+
+2020-12-21
+
+[Outer Space and High-altitude Activities (Definition of High-altitude Vehicle) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/251-outer-space-and-high-altitude-activities-definition-of-high-altitude-vehicle.md#DLM7416500)
+
+re section 88(5) — expires 3 years after the commencement of this section.
+
 <a id="DLM7224230"></a>
 
 #### 89 Incorporation by reference
@@ -1836,7 +1848,7 @@ Any action or process undertaken before the commencement date by the Minister or
 
 > |  |  |  |  |
 > | --- | --- | --- | --- |
-> | Outer Space and High-altitude Activities Act 2017 | 60 | Powers of enforcement officers | Subparts 1, 4, 6, 7, 9, and 10 (except for sections 118 and 119) |
+> | Outer Space and High-altitude Activities Act 2017 | 60 | Powers of enforcement officers | Subparts 1, 4, 5, 6, 7, 9, and 10 (except for sections 118 and 119) |
 > |  | 61 | Provisions relating to entry to dwellinghouse or marae | Subparts 1, 3, 4, 5, 7, 9, and 10 (except that sections 118 and 119 apply only in respect of warrant issued to a named constable or to every constable) |
 
 **Legislative history**
