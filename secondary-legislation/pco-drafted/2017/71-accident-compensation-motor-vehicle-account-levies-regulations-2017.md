@@ -10,9 +10,9 @@ gazetted: "2017-04-20"
 
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/2017-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 12 July 2017
 
 Patsy Reddy, Governor-General
 
@@ -201,24 +201,24 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM72
 
 | **Petrol driven**<br>**Band** | **Levy ($)** |
 | --- | --- |
-| 1 | 80.65 |
-| 2 | 53.27 |
-| 3 | 36.79 |
-| 4 | 17.38 |
+| 1 | 80.64 |
+| 2 | 53.53 |
+| 3 | 37.22 |
+| 4 | 18.00 |
 
 | **Non-petrol driven**<br>**Band** | **Levy ($)** |
 | --- | --- |
-| 1 | 150.63 |
-| 2 | 123.25 |
-| 3 | 106.78 |
-| 4 | 87.36 |
+| 1 | 149.14 |
+| 2 | 122.03 |
+| 3 | 105.72 |
+| 4 | 86.50 |
 
 | **Light electric vehicle**<br>**Band** | **Levy ($)** |
 | --- | --- |
-| 1 | 80.65 |
-| 2 | 53.27 |
-| 3 | 36.79 |
-| 4 | 17.38 |
+| 1 | 80.64 |
+| 2 | 53.53 |
+| 3 | 37.22 |
+| 4 | 18.00 |
 
 (3) The motor vehicle levy payable for a light passenger vehicle that is not specified in [Schedule 2](#DLM7215901) is determined according to the vehicle year that applies to that vehicle as follows:
 
@@ -228,10 +228,10 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM72
 
 | **Vehicle year** | **Levy ($)** |
 | --- | --- |
-| Prior to 1996 | 80.65 |
-| 1996 to 2000 | 53.27 |
-| 2001 to 2008 | 36.79 |
-| 2009 onwards | 17.38 |
+| Prior to 1996 | 80.64 |
+| 1996 to 2000 | 53.53 |
+| 2001 to 2008 | 37.22 |
+| 2009 onwards | 18.00 |
 
 |  |
 | --- |
@@ -239,10 +239,10 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM72
 
 | **Vehicle year** | **Levy ($)** |
 | --- | --- |
-| Prior to 1996 | 150.63 |
-| 1996 to 2000 | 123.25 |
-| 2001 to 2008 | 106.78 |
-| 2009 onwards | 87.36 |
+| Prior to 1996 | 149.14 |
+| 1996 to 2000 | 122.03 |
+| 2001 to 2008 | 105.72 |
+| 2009 onwards | 86.50 |
 
 |  |
 | --- |
@@ -250,10 +250,16 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM72
 
 | **Vehicle year** | **Levy ($)** |
 | --- | --- |
-| Prior to 1996 | 80.65 |
-| 1996 to 2000 | 53.27 |
-| 2001 to 2008 | 36.79 |
-| 2009 onwards | 17.38 |
+| Prior to 1996 | 80.64 |
+| 1996 to 2000 | 53.53 |
+| 2001 to 2008 | 37.22 |
+| 2009 onwards | 18.00 |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: replaced, on 12 July 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/152-accident-compensation-motor-vehicle-account-levies-amendment-regulations-no-2.md) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations (No 2) 2017 (LI 2017/152).
+
+</details>
 
 <a id="DLM7215892"></a>
 
@@ -2107,5 +2113,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/152-accident-compensation-motor-vehicle-account-levies-amendment-regulations-no-2.md) (LI 2017/152)
 
 [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/124-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2017.md) (LI 2017/124)
