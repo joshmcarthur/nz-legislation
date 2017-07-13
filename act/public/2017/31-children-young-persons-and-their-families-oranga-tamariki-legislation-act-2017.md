@@ -9,7 +9,7 @@ assent: "2017-07-13"
 
 # Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/31/en/2017-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/31/en/2017-07-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 13 July 2017
 
@@ -777,7 +777,7 @@ Replace [section 66](../1989/24-children-young-persons-and-their-families-act-19
 > - (c) the purpose or purposes served by creating or analysing the combined datasets:
 > - (d) the privacy safeguards relating to the use of the combined datasets.
 >
-> #### 66E Application of sections 66G to 66J
+> #### 66E Application of sections 66F to 66J
 >
 > Sections 66F to 66J do not apply until a Code for information sharing approved by the Minister under section 66N(1) comes into force.
 >
