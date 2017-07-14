@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Criminal Disclosure Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 25 June 2008
 
@@ -90,7 +90,7 @@ This Act binds the Crown.
 - (a) a written statement, whether signed or unsigned, made by a witness that is intended to be used by the prosecutor or the defendant for the purpose of a hearing or trial; and
 - (b) a document prepared by the prosecutor or the defendant from a statement or statements made by a witness and that is intended to be used by the prosecutor or the defendant as the basis for eliciting the testimony of the witness at a hearing or trial
 
-**child** means a child as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989
+**child** means a child as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
 **counsel** means a barrister and solicitor as those terms are defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982
 
@@ -137,7 +137,7 @@ This Act binds the Crown.
 
 **working day** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011
 
-**young person** means a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
+**young person** means a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989.
 
 (2) In this Act, a reference to **information** means any recorded information—
 
@@ -148,12 +148,14 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1) **child**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 6(1) **criminal proceedings** paragraph (a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 6(1) **criminal proceedings** paragraph (c)(i): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **defendant**: repealed, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **prosecutor** paragraph (b): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **prosecutor** paragraph (c): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **working day**: inserted, on 1 July 2013, by [section 4](../2013/28-criminal-disclosure-amendment-act-2013.md#DLM5189043) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
+- Section 6(1) **young person**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 6(3): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 
 </details>
@@ -241,7 +243,7 @@ For the purposes of this Act, criminal proceedings are commenced at the earliest
 - (b) a summary of the defendant's right to apply for further information under subsection (2); and
 - (c) the maximum penalty, and the minimum penalty (if one is provided for), for the offence; and
 - (d) a list of the defendant's previous convictions that are known to the prosecutor; and
-- (e) a list of any previous offences proved to have been committed by the defendant and of a kind to which [section 284(1)(g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153441) of the Children, Young Persons, and Their Families Act 1989 applies, that are known to the prosecutor.
+- (e) a list of any previous offences proved to have been committed by the defendant and of a kind to which [section 284(1)(g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153441) of the Oranga Tamariki Act 1989 applies, that are known to the prosecutor.
 
 (2) At any time after criminal proceedings are commenced or, in the case of a child or young person who appears in the Youth Court in relation to the commission or possible commission of an offence, at any time after that person's first appearance in the Youth Court, the prosecutor must, if requested by the defendant in writing, as soon as is reasonably practicable disclose the following information to the defendant:
 
@@ -271,6 +273,7 @@ For the purposes of this Act, criminal proceedings are commenced at the earliest
 
 - Section 12(1)(aa): inserted, on 1 July 2013, by [section 4](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058007) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 12(1)(b): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(1)(e): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 12(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12(3): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 12(4)(a): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
@@ -314,13 +317,14 @@ For the purposes of this Act, criminal proceedings are commenced at the earliest
 
 - (a) *\[Repealed\]*
 - (b) requesting a hearing in accordance with [section 21(6)](#DLM1378876) of the Summary Proceedings Act 1957 (unless the request is accompanied by an admission of liability); or
-- (c) denying the charge during any appearance before the Youth Court under [Part 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of the Children, Young Persons, and Their Families Act 1989.
+- (c) denying the charge during any appearance before the Youth Court under [Part 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of the Oranga Tamariki Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1): replaced, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 13(7)(a): repealed, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 13(7)(b): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 13(7)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -975,6 +979,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
