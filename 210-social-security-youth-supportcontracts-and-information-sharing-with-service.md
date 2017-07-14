@@ -10,9 +10,9 @@ gazetted: "2012-08-09"
 
 # Social Security (Contracts and Information Sharing with Service Providers) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/210/en/2016-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/210/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2016
+**Version as at:** 14 July 2017
 
 **Former title:** Social Security (Youth Support—Contracts and Information Sharing with Service Providers) Regulations 2012
 
@@ -70,7 +70,7 @@ These regulations are the Social Security (Contracts and Information Sharing wit
 
 **benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act
 
-**Child, Youth and Family** means that part of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**Child, Youth and Family** means that part of the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **contracted service provider** has the meaning given to it by [section 125A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act
 
@@ -92,6 +92,7 @@ These regulations are the Social Security (Contracts and Information Sharing wit
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **Child, Youth and Family**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Regulation 3(1) **main benefit**: inserted, on 6 September 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/310-social-security-contracts-and-information-sharing-with-service-providers.md) of the Social Security (Contracts and Information Sharing with Service Providers) Amendment Regulations 2013 (SR 2013/310).
 - Regulation 3(1) **young person**: revoked, on 8 July 2016, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
@@ -352,7 +353,13 @@ The chief executive and employees of the department may release or disclose to a
 - (a) when a young person is identified as not being in education, employment, or training, or as at risk of not being in education, employment, or training, so that the contracted service provider may contact the young person to offer services of the kind referred to in [section 123E(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
 - (b) when a young person consents to participate in the contracted youth service, provided that—
   - (i) the information is requested by the contracted service provider; and
-  - (ii) the information is relevant to the young person's involvement in the contracted youth service; for example, information about the young person's education, involvement with Child, Youth and Family, and involvement with Work and Income.
+  - (ii) the information is relevant to the young person's involvement in the contracted youth service; for example, information about the young person's education, involvement with the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and involvement with Work and Income.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(b)(ii): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM4630937"></a>
 
@@ -397,8 +404,14 @@ The information sharing permitted by [regulations 10](#DLM4630939) and [11](#DLM
 (2) The personal information may include (but is not limited to) the following:
 
 - (a) contact details:
-- (b) relevant information about the young person's involvement with Child, Youth and Family:
+- (b) relevant information about the young person's involvement with the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (c) relevant information about the young person's involvement with Work and Income.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(b): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM4630941"></a>
 
@@ -446,6 +459,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [sections 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401), [150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
 Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
 
