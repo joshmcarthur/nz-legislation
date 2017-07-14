@@ -9,9 +9,9 @@ assent: "2003-11-25"
 
 # Children's Commissioner Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 14 July 2017
 
 **Assent:** 25 November 2003
 
@@ -66,15 +66,17 @@ The purposes of this Act are—
 
 **investigation** includes an inquiry undertaken under [section 12(1)(l)](#DLM230470)
 
-**Minister** means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**Minister** means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **officeholder** means the individual who, for the time being, holds office as Commissioner.
 
-(2) Terms not defined in this Act but defined in the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) have the same meaning in this Act.
+(2) Terms not defined in this Act but defined in the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) have the same meaning in this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **fees framework**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1) **Minister**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -192,7 +194,13 @@ In performing or exercising the Commissioner's functions or powers under this Ac
 - (a) the Convention:
 - (b) the principle that the Commissioner should give serious consideration to the views of children and take those views into account:
 - (c) the principle that the Commissioner should recognise the diversity of children in New Zealand:
-- (d) the principles stated in [sections 5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) and [6](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149441) of the Children, Young Persons, and Their Families Act 1989, so far as they are applicable and with all necessary modifications.
+- (d) the principles stated in [sections 5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) and [6](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149441) of the Oranga Tamariki Act 1989, so far as they are applicable and with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM230470"></a>
 
@@ -234,9 +242,9 @@ In performing or exercising the Commissioner's functions or powers under this Ac
 
 <a id="DLM230472"></a>
 
-#### 13 Functions in relation to Children, Young Persons, and Their Families Act 1989
+#### 13 Functions in relation to Oranga Tamariki Act 1989
 
-(1) The Commissioner has the following functions in relation to the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+(1) The Commissioner has the following functions in relation to the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 
 - (a) to investigate any decision or recommendation made, or any act done or omitted, under that Act in respect of any child or young person in that child's or young person's personal capacity:
 - (b) to monitor and assess—
@@ -246,9 +254,17 @@ In performing or exercising the Commissioner's functions or powers under this Ac
 - (d) on the Commissioner's own initiative or at the request of the Minister, to advise the Minister on any matter that relates to the administration of that Act or regulations made under that Act:
 - (e) to keep under review, and make recommendations on, the working of that Act.
 
-(2) In this section, **child** has the same meaning as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
+(2) In this section, **child** has the same meaning as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989.
 
 1989 No 24 [s 411(1)(a), (b), (c), (h), (i)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154595)
+
+<details><summary>Amendment history</summary>
+
+- Section 13 heading: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 13(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 13(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM230474"></a>
 
@@ -311,7 +327,7 @@ In conducting an investigation, the Commissioner must have regard to the questio
 (4) The statutory officers referred to in subsection (1) are—
 
 - (a) the Chief Commissioner under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211):
-- (b) the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (b) the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (c) the Commissioner of Police:
 - (d) the Health and Disability Commissioner:
 - (e) the Chief Ombudsman exercising jurisdiction under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
@@ -322,6 +338,7 @@ In conducting an investigation, the Commissioner must have regard to the questio
 
 <details><summary>Amendment history</summary>
 
+- Section 19(4)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 19(4)(f): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
@@ -403,7 +420,7 @@ In conducting an investigation, the Commissioner must have regard to the questio
 (3) The statutory officers referred to in subsection (1) are—
 
 - (a) the Chief Commissioner under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211):
-- (b) the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (b) the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (c) the Commissioner of Police:
 - (d) the Health and Disability Commissioner:
 - (e) the Chief Ombudsman exercising jurisdiction under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
@@ -414,6 +431,7 @@ In conducting an investigation, the Commissioner must have regard to the questio
 
 <details><summary>Amendment history</summary>
 
+- Section 23(3)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 23(3)(f): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
@@ -529,9 +547,9 @@ The provisions in [Schedule 1](#DLM230915) apply to the Commissioner.
 
 #### 31 Continuation of office, appointment of Commissioner, and employment of employees
 
-(1) The office continued by [section 6](#DLM230455) is the office of Commissioner for Children as established by [section 410](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154592) of the Children, Young Persons, and Their Families Act 1989, and, accordingly, every reference to the Commissioner for Children in an enactment or document made before the commencement of this Act is a reference to the Children's Commissioner continued by section 6.
+(1) The office continued by [section 6](#DLM230455) is the office of Commissioner for Children as established by [section 410](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154592) of the Oranga Tamariki Act 1989, and, accordingly, every reference to the Commissioner for Children in an enactment or document made before the commencement of this Act is a reference to the Children's Commissioner continued by section 6.
 
-(2) On the commencement of this Act, the person who, immediately before that commencement, held office as Commissioner for Children under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) is to be taken to have been appointed as Commissioner under this Act—
+(2) On the commencement of this Act, the person who, immediately before that commencement, held office as Commissioner for Children under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) is to be taken to have been appointed as Commissioner under this Act—
 
 - (a) for a term that, immediately before that commencement, represented the remainder of the person's term as Commissioner for Children; and
 - (b) subject to the conditions of employment, determined under [section 417](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155010) of that Act, that applied to the person immediately before that commencement; and
@@ -543,6 +561,8 @@ The provisions in [Schedule 1](#DLM230915) apply to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
+- Section 31(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 31(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 31(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 31(2)(c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 31(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -551,11 +571,18 @@ The provisions in [Schedule 1](#DLM230915) apply to the Commissioner.
 
 <a id="DLM230906"></a>
 
-#### 32 Application of Act to matters commenced under Children, Young Persons, and Their Families Act 1989
+#### 32 Application of Act to matters commenced under Oranga Tamariki Act 1989
 
-(1) The Commissioner may continue or complete any act, matter, or thing commenced by the Commissioner for Children under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) but not completed on the commencement of this Act.
+(1) The Commissioner may continue or complete any act, matter, or thing commenced by the Commissioner for Children under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) but not completed on the commencement of this Act.
 
 (2) The provisions of this Act apply with all necessary modifications to the continuation or completion of any act, matter, or thing referred to in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 32 heading: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 32(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM230907"></a>
 
@@ -1494,6 +1521,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
