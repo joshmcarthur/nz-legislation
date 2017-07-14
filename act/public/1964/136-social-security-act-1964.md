@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 4 December 1964
 
@@ -188,8 +188,8 @@ Every person exercising or performing a function, duty or power under this Act m
   - (i) whose care is primarily the responsibility of the person; and
   - (ii) who is being maintained as a member of that person's family; and
   - (iii) who is financially dependent on that person:
-- (b) does not include a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989:
-- (c) despite paragraph (b), includes a child or a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989)—
+- (b) does not include a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
+- (c) despite paragraph (b), includes a child or a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989)—
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
   - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person:
@@ -293,7 +293,7 @@ and used for paying or reimbursing those costs
   - (x) any amount of output tax charged in respect of a supply of goods and services made by that person:
   - (xi) any amount of goods and services tax payable by the Commissioner of Inland Revenue to that person:
   - (xii) any debt insurance payment or any health or disability insurance payment:
-  - (xiii) any money received under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) in respect of the care of a child or young person (as those terms are defined in that Act):
+  - (xiii) any money received under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) in respect of the care of a child or young person (as those terms are defined in that Act):
   - (xiv) any lump sum payment received by the person—
     - (A) under a contract of insurance on the life of the person's deceased spouse or partner; or
     - (B) where the person is a dependent child, under a contract of insurance on the life of his or her deceased parent or step-parent; or
@@ -443,7 +443,7 @@ and used for paying or reimbursing those costs
 
 - (a) any body of persons (whether incorporated or unincorporated); or
 - (b) any person who is the proprietor of, or employed in,—
-  - (i) a residence established under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+  - (i) a residence established under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
   - (ii) *\[Repealed\]*
   - (iii) any other institution in which the child is being cared for
 
@@ -654,6 +654,8 @@ and used for paying or reimbursing those costs
 - Section 3(1) **dentist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **department**: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **dependent child**: replaced, on 24 August 2010, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **dependent child** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3(1) **dependent child** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **dependent child** paragraph (d): amended, on 15 July 2013, by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **dependent child** paragraph (d): amended, on 20 August 2012, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **dependent child** paragraph (e): inserted, on 20 August 2012, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -712,6 +714,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **income** paragraph (f)(ix): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 3(1) **income** paragraph (f)(ix): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) **income** paragraph (f)(xiii): inserted, on 17 September 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) **income** paragraph (f)(xiii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **income** paragraph (f)(xiv): inserted, on 17 September 1997, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) **income** paragraph (f)(xiv)(A): replaced, on 1 April 2007, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **income** paragraph (f)(xiv)(A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -797,6 +800,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **physiotherapist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **principal caregiver**: inserted, on 25 July 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 - Section 3(1) **principal caregiver**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 3(1) **principal caregiver** paragraph (b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **principal caregiver** paragraph (b)(ii): repealed, on 1 October 2004, by [section 59(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120919) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(1) **psychologist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **purchaser**: repealed, on 15 November 2000, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md) of the Social Security Amendment Act 2000 (2000 No 81).
@@ -3446,7 +3450,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 (1) A person is entitled to a supported living payment under this section if he or she satisfies the criteria in subsections (2) and (3), and the chief executive is satisfied that the person is required to give full-time care and attention at home to some other person (other than the person's spouse or partner) (in this section and [sections 40E](#DLM5469768), [40H](#DLM5469771), and [40HA](#DLM5469772) called the **patient**) who would otherwise have to receive care that is, or is equivalent to,—
 
 - (a) hospital care, rest home care, or residential disability care, within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974); or
-- (b) care of the kind referred to in [section 141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029) of the Children, Young Persons, and Their Families Act 1989 (which is a section relating to care of severely disabled children and young persons).
+- (b) care of the kind referred to in [section 141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029) of the Oranga Tamariki Act 1989 (which is a section relating to care of severely disabled children and young persons).
 
 (2) An applicant must not be granted a supported living payment under this section unless,—
 
@@ -3460,6 +3464,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 <details><summary>Amendment history</summary>
 
 - Section 40D: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40D(1)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 40D(2)(b): amended, on 25 October 2016, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
@@ -5982,10 +5987,6 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 Sections 61HA(2A) and (7) repealed; see subs (7)
 
-2018-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md)
-
 <details><summary>Amendment history</summary>
 
 - Section 61HA: inserted, on 27 September 2010, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -7458,11 +7459,11 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 (2) **Excluded beneficiary**, in subsection (1), means,—
 
 - (a) for the purposes of subsections (3) to (6), a beneficiary who is—
-  - (i) a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989); or
+  - (i) a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
   - (ii) a beneficiary who is not receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension; or
   - (iii) a beneficiary (for example, one who is receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, but) who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under [section 132L](#DLM5479844); and
 - (b) for the purposes of subsections (7) and (8), a beneficiary who is—
-  - (i) a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989); or
+  - (i) a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
   - (ii) a beneficiary who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under [section 132L](#DLM5479844).
 
 (3) The chief executive must as soon as practicable give the beneficiary a notice (to be delivered in accordance with [section 86J](#DLM364887)) that—
@@ -7505,6 +7506,8 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 <details><summary>Amendment history</summary>
 
 - Section 75B: inserted, on 15 July 2013, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 75B(2)(a)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 75B(2)(b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -13143,7 +13146,7 @@ In this Part and in Schedule 26,—
 - (a) means the parents or guardians or other person who had the care of the young person most recently before the young person turned 16 years; and
 - (b) includes any other parent, or guardian or former guardian, willing to have financial responsibility for the young person; but
 - (c) does not include—
-  - (i) the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) in his or her official capacity; or
+  - (i) the chief executive of the department responsible for administering the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) in his or her official capacity; or
   - (ii) any body or organisation approved under [section 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of that Act
 
 **service costs** has the same meaning as in [section 61E(1)](#DLM362802)
@@ -13165,6 +13168,7 @@ In this Part and in Schedule 26,—
 
 - Section 157: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 157 **NCEA level 2**: repealed, on 8 July 2016, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 157 **parents** paragraph (c)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 157 **specified beneficiary** paragraph (a): repealed, on 15 July 2013, by [section 93(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 **specified beneficiary** paragraph (b): amended, on 8 July 2016, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 93(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -13226,7 +13230,7 @@ In this Part and in Schedule 26,—
 - (a) each of his or her parents (and guardians (if any)) is unable to support him or her financially; or
 - (b) his or her relationship with his or her parents (and guardians (if any)) has broken down, and none of them is prepared to support him or her financially; or
 - (c) he or she has ceased to be subject to—
-  - (i) an agreement under [section 140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026) of the Children, Young Persons, and Their Families Act 1989; or
+  - (i) an agreement under [section 140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026) of the Oranga Tamariki Act 1989; or
   - (ii) an order under [section 78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [101](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420), or [283(n)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of that Act; or
   - (iii) a sole guardianship order under [section 110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act; or
 - (d) the chief executive is satisfied that (for some other good and sufficient reason) the young person cannot reasonably be expected to be financially dependent on his or her parents or any other person.
@@ -13241,6 +13245,7 @@ In this Part and in Schedule 26,—
 <details><summary>Amendment history</summary>
 
 - Section 159: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 159(2)(c)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -17384,6 +17389,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) (LI 2017/96)
 
