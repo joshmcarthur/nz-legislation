@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 4 December 2006
 
@@ -1296,7 +1296,13 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (c) information compiled or prepared by the party or the party’s legal adviser:
 - (d) information compiled or prepared at the request of the party, or the party’s legal adviser, by any other person.
 
-(3) If the proceeding is under, or to be under, [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989 or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) (other than a criminal proceeding under that Part or that Act), a Judge may, if satisfied that it is in the best interests of the child to do so, determine that subsection (2) does not apply in respect of any communication or information that the Judge specifies.
+(3) If the proceeding is under, or to be under, [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989 or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) (other than a criminal proceeding under that Part or that Act), a Judge may, if satisfied that it is in the best interests of the child to do so, determine that subsection (2) does not apply in respect of any communication or information that the Judge specifies.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM393664"></a>
 
@@ -2469,7 +2475,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 (6) A pre-trial witness anonymity order may be made—
 
 - (a) by a District Court Judge who holds a warrant under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) to conduct jury trials:
-- (b) if the preliminary hearing is held in the Youth Court, by a Judge referred to in [section 274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the Children, Young Persons, and Their Families Act 1989:
+- (b) if the preliminary hearing is held in the Youth Court, by a Judge referred to in [section 274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the Oranga Tamariki Act 1989:
 - (c) by a High Court Judge.
 
 1908 No 56 [s 13B(1)–(5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
@@ -2480,6 +2486,7 @@ If an application for directions is made under [section 103](#DLM393936), before
 - Section 110(2): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 110(6)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 110(6)(a): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 110(6)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 110(6)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -4975,6 +4982,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
 
