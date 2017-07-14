@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 16 November 2009
 
@@ -212,7 +212,7 @@ In this Act, unless the context otherwise requires,—
 
 **education provider** means a provider of a course of study, and—
 
-- (a) in relation to any institution controlled by a board of trustees constituted under Part 9 of the Education Act 1989, means that board:
+- (a) in relation to any institution controlled by a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, means that board:
 - (b) in relation to any institution controlled by the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), means that chief executive:
 - (c) in relation to any university, means the appropriate university council:
 - (d) in any other case, means the institution, body, or person that or who is entitled to the fees payable by or on behalf of the persons undertaking the course, or that or who would be so entitled if any such fees were payable
@@ -8377,7 +8377,7 @@ The chief executive may approve any premises for the purpose of detention under 
 Every person who is placed in custody under [section 313](#DLM1441104) and is to be detained overnight must be detained,—
 
 - (a) in the case of a person under 18 years of age who is not married or in a civil union, in—
-  - (i) a residence (within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+  - (i) a residence (within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
   - (ii) any other premises agreed to by an immigration officer and the person’s parent, guardian, or responsible adult; or
 - (b) in any other case, in—
   - (i) premises approved by the chief executive under [section 330](#DLM1441127); or
@@ -8388,6 +8388,7 @@ Every person who is placed in custody under [section 313](#DLM1441104) and is to
 <details><summary>Amendment history</summary>
 
 - Section 331(a): amended, on 7 May 2015, by [section 80(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655159) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 331(a)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 331(a)(ii): amended, on 7 May 2015, by [section 80(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655159) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -8399,7 +8400,7 @@ Every person who is placed in custody under [section 313](#DLM1441104) and is to
 Every person who is to be detained in custody under a warrant of commitment must be detained,—
 
 - (a) in the case of a person under 18 years of age who is not married or in a civil union, in a place approved for the purpose by the District Court Judge before whom the person is brought, being—
-  - (i) a residence (within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+  - (i) a residence (within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989) or other premises under the control of, or approved by, the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
   - (ii) any other premises agreed to by an immigration officer and the person's parent, guardian, or responsible adult; or
   - (iii) premises approved by the chief executive under [section 330](#DLM1441127); or
 - (b) in any other case,—
@@ -8411,6 +8412,7 @@ Every person who is to be detained in custody under a warrant of commitment must
 <details><summary>Amendment history</summary>
 
 - Section 332(a): amended, on 7 May 2015, by [section 81(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655160) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 332(a)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 332(a)(ii): amended, on 7 May 2015, by [section 81(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655160) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -9390,7 +9392,7 @@ For the purposes of [section 370(3)](#DLM1441182), or any other proceedings unde
   - (i) a parent, guardian, or relative of the minor; or
   - (ii) a person suggested by the minor; or
   - (iii) any other person having responsibility for the minor or who is otherwise suitable to represent the minor’s interests; or
-  - (iv) if no appropriate person is otherwise available under this subsection, a person designated by the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
+  - (iv) if no appropriate person is otherwise available under this subsection, a person designated by the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
 - (d) except in the case of a parent or guardian of the minor, the person agrees in writing to be nominated as a responsible adult.
 
 (5) Should the need arise, and after such consultation as is reasonable in the circumstances, a substitute responsible adult may be nominated in accordance with the requirements of this section.
@@ -9403,6 +9405,12 @@ For the purposes of [section 370(3)](#DLM1441182), or any other proceedings unde
 (7) A responsible adult who is representing the interests of a minor in any matter of a kind referred to in subsection (2) must supply to an immigration officer, a refugee and protection officer, or the Tribunal, as the case may require, an address in New Zealand at which any communication relating to the minor may be notified to that adult.
 
 1987 No 74 [s 141B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 375(4)(c)(iv): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM1441192"></a>
 
@@ -13361,6 +13369,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
