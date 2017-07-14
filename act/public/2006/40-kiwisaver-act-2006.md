@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 6 September 2006
 
@@ -102,7 +102,7 @@ This Act is the KiwiSaver Act 2006.
 
 **CYPFA guardian**, of a person, means any other person—
 
-- (a) appointed by an order under [section 110(1)(a) to (d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
+- (a) appointed by an order under [section 110(1)(a) to (d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
 - (b) whose sole guardianship of the person arises under [section 119](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150465) of that Act (about the death of a guardian appointed under [section 110(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act who, on his or her death, was the person's sole guardian)
 
 **deduction rate** means the rate at which deductions must be made under [section 66](#DLM379040) or [66A](#DLM1233453), as the case may be
@@ -312,6 +312,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **CYPFA guardian**: inserted, on 1 July 2014, by [section 4(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110701) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 4(1) **CYPFA guardian** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **deduction rate**: substituted, on 1 April 2008, by [section 27(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **default investment product**: amended, on 1 December 2014, by [section 75(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **default KiwiSaver provider**: amended, on 1 December 2014, by [section 75(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -6729,6 +6730,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 209–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267)
 
