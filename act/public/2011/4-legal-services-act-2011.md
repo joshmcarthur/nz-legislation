@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 11 April 2011
 
@@ -79,8 +79,8 @@ The purpose of this Act is to promote access to justice by establishing a system
 **civil proceedings** includes—
 
 - (a) proceedings under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467), the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or [subparts 5](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403994), [7](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404133), [8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404150), and [9](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404170) of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
-- (b) proceedings under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), other than proceedings in respect of an offence; and
-- (c) despite paragraph (b), proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989 on the ground specified in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of that Act
+- (b) proceedings under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), other than proceedings in respect of an offence; and
+- (c) despite paragraph (b), proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989 on the ground specified in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of that Act
 
 **Commissioner** means the Legal Services Commissioner appointed under [section 70](#DLM3142903)
 
@@ -190,7 +190,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - (f) to enable—
   - (i) a person to apply for a protection order under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, or an order relating to property under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act; or
   - (ii) a person who has applied for an order described in subparagraph (i) to appeal, or respond to an appeal, against the determination of the person's application; or
-- (g) in respect of a proceeding under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [3A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151673) of the Children, Young Persons, and Their Families Act 1989; or
+- (g) in respect of a proceeding under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [3A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151673) of the Oranga Tamariki Act 1989; or
 - (h) in respect of a proceeding that is specified in [section 7(1)(j) to (n)](#DLM3142817) and that involves, or is connected with, the recognition of a person as a refugee or protected person
 
 **specified legal services** means legal services specified by the Secretary under [section 68(2)(b)](#DLM3142900)
@@ -224,11 +224,14 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **civil proceedings** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4(1) **civil proceedings** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **criminal proceedings** paragraph (b): amended, on 13 February 2012, by [section 26](32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 4(1) **criminal proceedings** paragraph (c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **prescribed repayment amount**: amended, on 2 September 2013, by [section 4(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application** paragraph (ca): inserted, on 12 December 2014, by [section 142(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 4(1) **specified application** paragraph (g): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **user charge**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 
 </details>
@@ -281,7 +284,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (c) appeals to the Judicial Committee of the Privy Council in civil proceedings in any case where—
   - (i) the applicant has succeeded in the Court of Appeal and is the respondent in the appeal to the Privy Council, if the grant of aid is approved by the Minister; or
   - (ii) the Attorney-General certifies that a question of law of exceptional public importance is involved and that the grant of aid is desirable in the public interest:
-- (d) proceedings commenced by way of application in the Youth Court under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Children, Young Persons, and Their Families Act 1989 or in respect of any review of any determination of, or any order made in, the Youth Court in any such proceedings:
+- (d) proceedings commenced by way of application in the Youth Court under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Oranga Tamariki Act 1989 or in respect of any review of any determination of, or any order made in, the Youth Court in any such proceedings:
 - (e) in any case where the Commissioner considers that the case is one that requires legal representation (having regard to the nature of the proceedings and to the applicant's personal interest) and considers that the applicant would suffer substantial hardship if aid were not granted, proceedings in—
   - (i) the Māori Land Court; or
   - (ii) the Māori Appellate Court; or
@@ -353,6 +356,7 @@ Legal aid may be granted in respect of the following criminal matters:
 <details><summary>Amendment history</summary>
 
 - Section 7(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 7(1)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(3A): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
@@ -394,10 +398,11 @@ Legal aid may be granted in respect of the following criminal matters:
 - (a) an appeal; or
 - (b) a proceeding to which [section 6(c)](#DLM3142816) applies.
 
-(5) Despite subsection (1)(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in the Youth Court.
+(5) Despite subsection (1)(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in the Youth Court.
 
 <details><summary>Amendment history</summary>
 
+- Section 8(5): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 8(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -3377,8 +3382,6 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
-[Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (other than [Parts 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) and [5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154027) and [sections 351 to 360](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154093))
-
 [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (other than [Parts 6 to 8](../1980/94-family-proceedings-act-1980.md#DLM40476))
@@ -3387,7 +3390,15 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
+[Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (other than [Parts 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) and [5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154027) and [sections 351 to 360](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154093))
+
 [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM3143036"></a>
 
@@ -3673,8 +3684,6 @@ Definition of **community law centre** in [section 6](../2006/1-lawyers-and-conv
 
 > **community law centre** means a community law centre within the meaning of section 93 of the Legal Services Act 2011 that is providing community legal services under a contract entered into by the Secretary for Justice pursuant to section 94 of that Act
 
-.
-
 [Section 9(1)(e)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708): omit “Legal Services Agency” and substitute “Ministry of Justice”.
 
 [Section 31(4)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365740): omit “Legal Services Agency” and substitute “Secretary for Justice”.
@@ -3688,8 +3697,6 @@ Definition of **community law centre** in [section 6](../2006/1-lawyers-and-conv
 >   - (ii) legal services within the meaning of section 4(1) of the Legal Services Act 2011; or
 > - (b) acts as an employee of the Ministry of Justice; or
 > - (c) provides to the public legal services within the meaning of the Legal Services Act 2011; or
-
-.
 
 <a id="DLM3143079"></a>
 
@@ -3788,6 +3795,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
