@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 21 November 2004
 
@@ -261,7 +261,7 @@ In this Act, unless the context otherwise requires,—
 
 **day-to-day care** includes care that is provided only for 1 or more specified days or parts of days
 
-**department** means the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**department** means the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **faxed copy**, in relation to a warrant issued under this Act, means a copy of the warrant that is produced by a fax machine, computer, or other electronic device when the warrant is sent by facsimile transmission
 
@@ -320,6 +320,7 @@ In this Act, unless the context otherwise requires,—
 - Section 8 **counsellor**: inserted, on 31 March 2014, by [section 6(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 8 **de facto partner**: repealed (without coming into force), on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 8 **de facto relationship**: repealed (without coming into force), on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 8 **department**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 8 **lawyer**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 8 **parenting information programme**: inserted, on 31 March 2014, by [section 6(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896299) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 8 **partner of a parent**: repealed (without coming into force), on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
@@ -572,14 +573,14 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 
 - (a) has a testamentary guardian appointed by the court under [section 26(3)](#DLM317443); or
 - (b) has a court-appointed guardian because of an appointment under [section 27](#DLM317444); or
-- (c) is or has been involved in proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989; or
+- (c) is or has been involved in proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
 - (d) is or has been an applicant for, or the subject of, a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
 
 (2) No appointment of an additional guardian of a child may be made under [section 23](#DLM317431) if a parent authorised by [section 21](#DLM317427) to make the appointment—
 
 - (a) has already appointed an additional guardian for the child under [section 23](#DLM317431); or
 - (b) has been deprived of his or her guardianship by an order under [section 29](#DLM317448); or
-- (c) is or has been involved in proceedings concerning a child under this Act, a former Act corresponding to this Act, or [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989; or
+- (c) is or has been involved in proceedings concerning a child under this Act, a former Act corresponding to this Act, or [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
 - (d) is or has been a respondent or associated respondent in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
 
 (3) No appointment of an additional guardian of a child may be made under [section 23](#DLM317431) unless the child, or a parent of the child, is either a New Zealand citizen or a person who is ordinarily resident in New Zealand.
@@ -587,6 +588,13 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 (4) No appointment of an additional guardian of a child may be made under [section 23](#DLM317431) if any of the statutory declarations required by section 23(5) cannot be made in the affirmative.
 
 (5) An appointment of an additional guardian under [section 23](#DLM317431) is void if the proposed additional guardian is disqualified under section 23(2)(d), even though the relevant statutory declarations under [section 24(d)(i)](#DLM317438) were all made in the affirmative.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 22(2)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM317431"></a>
 
@@ -601,7 +609,7 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 (2) A spouse or partner of a parent is an **eligible spouse or partner of a parent** in relation to a parent of a child and an appointment under this section only if the parent is making the appointment (either alone, or with the other parent, or a guardian, of the child) and the spouse or partner—
 
 - (a) shares responsibility for the child’s day-to-day care, and has done so for not less than 1 year; and
-- (b) is not, and has never been, involved in proceedings concerning a child under this Act, a former Act corresponding to this Act, or [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989; and
+- (b) is not, and has never been, involved in proceedings concerning a child under this Act, a former Act corresponding to this Act, or [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; and
 - (c) is not, and has never been, either a respondent or an associated respondent in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and
 - (d) has never been convicted of an offence involving harm to a child, including (without limitation),—
   - (i) an offence involving violence (that is, physical abuse or sexual abuse), ill-treatment, abuse, neglect, or deprivation in relation to a child; or
@@ -633,6 +641,7 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 - Section 23 heading: amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 23(1): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 23(2): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 23(2)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 23(5): amended, on 31 March 2014, by [section 7](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574201) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
@@ -779,7 +788,7 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 
 (1) The court may, on application, revoke the appointment under [section 27](#DLM317444) of a person as a guardian of a child or young person if—
 
-- (a) the person is a permanent caregiver (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) who is not a special guardian (as defined in that Act); and
+- (a) the person is a permanent caregiver (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989) who is not a special guardian (as defined in that Act); and
 - (b) the application is made at the same time as an application referred to in [section 110A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892419) of that Act; and
 - (c) a guardianship order under [section 110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act, and a special guardianship order under [section 113A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6890569) of that Act, are made.
 
@@ -788,6 +797,7 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 30 June 2016, by [section 43(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110589) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 29A(1)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -873,7 +883,7 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 - (c) any of the following applies:
   - (i) the application seeks an order appointing the chief executive to be the agent of the court, either generally or for a particular purpose, in respect of the child who is the subject of the application; or
   - (ii) the application does not seek an order of the kind described in subparagraph (i), but the court considers, at any stage of the proceedings, that it is likely to make such an order; or
-  - (iii) the child who is the subject of the application is in the custody or under the guardianship or in the care of the chief executive or any other person under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+  - (iii) the child who is the subject of the application is in the custody or under the guardianship or in the care of the chief executive or any other person under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
   - (iv) a warrant in respect of the child who is the subject of the application has been issued under any of [sections 39](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002), [40](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005), [122](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150481), [157(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074), [205(2)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151666), and [386](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154515) of that Act.
 
 (2) When this section applies,—
@@ -894,6 +904,7 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 
 - Section 32(1)(a)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 32(1)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 32(1)(c)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1300,7 +1311,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 - (b) is without notice; or
 - (c) is for a consent order; or
 - (d) seeks the enforcement of an existing order; or
-- (e) relates to a child who is the subject of proceedings already begun under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989; or
+- (e) relates to a child who is the subject of proceedings already begun under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
 - (f) is accompanied by an affidavit that provides evidence of either of the following matters:
   - (i) that at least 1 of the parties to the family dispute is unable to participate effectively in family dispute resolution:
   - (ii) that at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to domestic violence by one of the other parties to the dispute.
@@ -1312,6 +1323,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 <details><summary>Amendment history</summary>
 
 - Section 46E: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46E(4)(e): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1876,12 +1888,18 @@ If a court proposes to make a parenting order that does not give a parent the ro
 
 (4) Subsections (1) and (2) apply to orders of the kind referred to in those subsections whether or not the orders were made after the commencement of this Act, but nothing in those subsections applies to—
 
-- (a) any order under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (a) any order under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (b) any interim order or adoption order under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660).
 
 (5) Subsection (2) does not limit [section 29](#DLM317448).
 
 1968 No 63 s 17
+
+<details><summary>Amendment history</summary>
+
+- Section 56(4)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM317624"></a>
 
@@ -1922,7 +1940,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 **approved provider** means a supervised contact service provider who is—
 
 - (a) approved—
-  - (i) by the chief executive as a community service under [section 403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Children, Young Persons, and Their Families Act 1989; or
+  - (i) by the chief executive as a community service under [section 403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Oranga Tamariki Act 1989; or
   - (ii) by the Secretary; or
   - (iii) by an officer of the court appointed under [section 8(2)](../1980/161-family-courts-act-1980.md#DLM42273) of the Family Court Act 1980; and
 - (b) nominated by the court or Registrar for the particular case
@@ -1935,6 +1953,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 <details><summary>Amendment history</summary>
 
 - Section 58: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 58 **approved provider** paragraph (a)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 58 **approved provider** paragraph (a)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -3433,14 +3452,16 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 - (a) in any proceedings commenced by an application under [section 105](#DLM317928) or a request under [section 111](#DLM317934); or
 - (b) against—
-  - (i) the Crown, whether acting through the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or otherwise; or
-  - (ii) a person in whose custody the child concerned has been placed pursuant to an order made under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+  - (i) the Crown, whether acting through the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or otherwise; or
+  - (ii) a person in whose custody the child concerned has been placed pursuant to an order made under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (c) in respect of an appointment under [section 130](#DLM317960), where a lawyer has been appointed under that section to provide to the court independent advice on any complex legal issue.
 
 <details><summary>Amendment history</summary>
 
 - Section 131: replaced, on 31 March 2014, by [section 26](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5242823) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 131(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 131(5)(b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 131(5)(b)(ii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -4051,7 +4072,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 
 (1) Nothing in this Act affects the following Acts:
 
-- (a) [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (a) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (b) [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722).
 
 (2) This section is subject to [sections 66](#DLM317648) and [149 to 151](#DLM317984) and [Schedules 2 to 4](#DLM318163).
@@ -4060,6 +4081,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 
 <details><summary>Amendment history</summary>
 
+- Section 148(1)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 148(2): amended, on 31 March 2014, by [section 40](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897384) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
@@ -4866,6 +4888,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
