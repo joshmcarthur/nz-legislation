@@ -1,5 +1,5 @@
 ---
-title: "Children, Young Persons, and Their Families (Minimum Rates of Payment for Board and Lodgings) Order 2017"
+title: "Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2017"
 work: "secondary-legislation/pco-drafted/2017/35"
 number: "LI 2017/35"
 made: "2017-02-27"
@@ -8,9 +8,13 @@ gazetted: "2017-03-02"
 
 <a id="DLM7117508"></a>
 
-# Children, Young Persons, and Their Families (Minimum Rates of Payment for Board and Lodgings) Order 2017
+# Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/35-children-young-persons-and-their-families-minimum-rates-of-payment-for-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/35-children-young-persons-and-their-families-minimum-rates-of-payment-for-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/35-children-young-persons-and-their-families-minimum-rates-of-payment-for-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/35/en/2017-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/35-children-young-persons-and-their-families-minimum-rates-of-payment-for-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/35-children-young-persons-and-their-families-minimum-rates-of-payment-for-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/35-children-young-persons-and-their-families-minimum-rates-of-payment-for-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/35/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 July 2017
+
+**Former title:** Children, Young Persons, and Their Families (Minimum Rates of Payment for Board and Lodgings) Order 2017
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +24,13 @@ At Wellington this 27th day of February 2017
 
 Present:<br>The Right Hon Bill English presiding in Council
 
-This order is made under [section 363(5)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989 on the advice and with the consent of the Executive Council.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Vulnerable Children, Oranga Tamariki.
+
+This order is made under [section 363(5)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989 on the advice and with the consent of the Executive Council.
 
 **Order**
 
@@ -28,13 +38,13 @@ This order is made under [section 363(5)](../../../act/public/1989/24-children-y
 
 #### 1 Title
 
-This order is the Children, Young Persons, and Their Families (Minimum Rates of Payment for Board and Lodgings) Order 2017.
+This order is the Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2017.
 
 <a id="DLM7117513"></a>
 
 #### 2 Commencement
 
-By virtue of [section 363(8)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989, this order comes into force on 1 April 2017.
+By virtue of [section 363(8)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, this order comes into force on 1 April 2017.
 
 <a id="DLM7117514"></a>
 
@@ -42,11 +52,17 @@ By virtue of [section 363(8)](../../../act/public/1989/24-children-young-persons
 
 (1) This order adjusts the rates that—
 
-- (a) are the minimum rates of payment to persons and organisations in whose charge a child or young person is placed pursuant to [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Children, Young Persons, and Their Families Act 1989; and
+- (a) are the minimum rates of payment to persons and organisations in whose charge a child or young person is placed pursuant to [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Oranga Tamariki Act 1989; and
 - (b) are determined under [section 363(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of that Act; and
 - (c) were in force immediately before the commencement of this order.
 
 (2) The rates that this order adjusts are increased by 1.10%.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7117515"></a>
 
@@ -60,18 +76,24 @@ The [Children, Young Persons, and Their Families (Minimum Rates of Payment for B
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7117517"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 April 2017, increases the minimum rates of payment made to persons and organisations in whose charge a child or young person is placed under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087). The rates may be found at http://www.cyf.govt.nz (or, on or after 1 April 2017, at any corresponding Internet site of the Ministry for Vulnerable Children, Oranga Tamariki).
-
-The increase of 1.10% reflects (as required by [section 363(5)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of that Act) the annual increase in the New Zealand Consumers Price Index from the December 2015 quarter to the December 2016 quarter (calculated for all quarters using the New Zealand Consumers Price Index (All Groups), excluding cigarettes and other tobacco products).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 March 2017.
 
-This order is administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2017 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
