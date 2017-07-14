@@ -10,7 +10,15 @@ gazetted: "2016-03-10"
 
 # Education (Pastoral Care of International Students) Code of Practice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/57/en/2016-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/57/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 July 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This code is administered by the Ministry of Education.
 
 Pursuant to [section 238F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, the Minister for Tertiary Education, Skills and Employment makes the following code of practice.
 
@@ -342,9 +350,15 @@ Each signatory must—
   - (i) report and address health and safety issues (for both on campus and off campus activities); and
   - (ii) respond to an emergency (for both on campus and off campus activities); and
   - (iii) access health and counselling services; and
-  - (iv) engage with relevant government agencies such as the New Zealand Police and Child, Youth and Family; and
+  - (iv) engage with relevant government agencies such as the New Zealand Police and the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
 - (d) have up-to-date contact details for each international student and his or her next of kin; and
 - (e) ensure that at all times (24 hours a day, 7 days a week) there is at least 1 staff member available to be contacted by an international student in an emergency.
+
+<details><summary>Amendment history</summary>
+
+- Clause 22(c)(iv): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6748132"></a>
 
@@ -378,7 +392,7 @@ Each signatory must—
 
 - (a) appropriate measures are put in place to address the needs and issues of international students at risk or with special needs; and
 - (b) the parent or legal guardian of a student under 18 years or the next of kin of a student 18 years or over is aware of any situation where the student is at risk or has special needs; and
-- (c) where appropriate and in compliance with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), issues relating to the students are reported to relevant agencies such as the New Zealand Police and Child, Youth and Family, and to the code administrator.
+- (c) where appropriate and in compliance with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), issues relating to the students are reported to relevant agencies such as the New Zealand Police and the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and to the code administrator.
 
 (2) A student is at risk if the signatory has reasonable grounds to believe that there is a serious issue relating to the student’s health, safety, or well-being, including, for example, —
 
@@ -391,6 +405,12 @@ Each signatory must—
 - (b) requires the provision of adapted programmes or learning environments, or specialised equipment or materials to support him or her to access the curriculum, participate, learn, and achieve.
 
 (4) This clause applies in addition to the requirements set out in [clauses 22](#DLM6748129), [23](#DLM6748132) and [24](#DLM6748137).
+
+<details><summary>Amendment history</summary>
+
+- Clause 25(1)(c): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6748329"></a>
 
@@ -606,32 +626,24 @@ Dated at Wellington this 2nd day of March 2016.
 
 Hon Steven Joyce,<br>Minister for Tertiary Education, Skills and Employment.
 
-<a id="DLM6748349"></a>
-
-## Explanatory note
-
-*This note is not part of the code, but is intended to indicate its general effect.*
-
-This code of practice, which comes into force on 1 July 2016, provides a framework for the pastoral care of international students. This code is published by the Minister for Tertiary Education, Skills and Employment in accordance with [Part 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
-
-The code imposes requirements on the code administrator and providers of educational instruction to international students that are signatories to the code (**signatories**). The requirements on the code administrator include those relating to receiving and assessing applications from providers seeking to become signatories to the code and publishing an annual report.
-
-The requirements on signatories relate to—
-
-- marketing and promotion to prospective international students; and
-- managing and monitoring the agents acting on behalf of the signatories; and
-- supporting international students to make informed decisions regarding offers, enrolment and entering into contracts with signatories; and
-- ensuring adherence to the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
-- providing an appropriate and informative orientation programme; and
-- providing a safe, supportive environment for international students; and
-- ensuring that international students are informed about the advice and services that are available; and
-- managing the withdrawal of an international student or the closure of a course of educational instruction or signatory appropriately; and
-- providing access to procedures for dealing with grievances.
-
-The code also provides a procedure for addressing complaints from international students that the code has been breached.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 March 2016.
 
-This code is administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (Pastoral Care of International Students) Code of Practice 2016 that incorporates all the amendments to that code as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
