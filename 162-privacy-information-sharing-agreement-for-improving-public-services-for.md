@@ -10,7 +10,9 @@ gazetted: "2015-07-02"
 
 # Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/162/en/2015-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/162/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 29th day of June 2015
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Social Development.
 
 Pursuant to [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act, makes the following order.
 
@@ -56,7 +64,7 @@ This order comes into force on 3 August 2015.
 
 **environment** includes an environment in which a child’s basic emotional, physical, social, developmental, or cultural needs are not met at the child’s home or in the community
 
-**family** has the same meaning as family group in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons and Their Families Act 1989
+**family** has the same meaning as family group in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
 **Health Information Privacy Code** means the Health Information Privacy Code 1994 issued by the Privacy Commissioner under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
@@ -84,6 +92,12 @@ This order comes into force on 3 August 2015.
 - (b) if Government priorities are set under [section 7](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501642) of the Vulnerable Children Act 2014, the term has the meaning given to it by [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of that Act.
 
 (3) Any term that is used but not defined in this order has the same meaning as in [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **family**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6513015"></a>
 
@@ -179,11 +193,17 @@ The public service that the agreement is intended to facilitate is improving the
 - (k) information about whether a parent or caregiver of a child has a mental illness:
 - (l) information about whether a parent or caregiver of a child has a substance abuse problem or a history of domestic violence:
 - (m) information about a person who may pose a risk to a child and information about that risk:
-- (n) an assessment of a child for the purposes of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+- (n) an assessment of a child for the purposes of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 (2) A party to the agreement may share personal information with the Hub for 1 or more of the purposes in [clause 6](#DLM6513017).
 
 (3) The Hub may share personal information with a party to the agreement for 1 or more of the purposes in [clause 6](#DLM6513017).
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(1)(n): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### How personal information shared under agreement may be used
 
@@ -203,14 +223,21 @@ The public service that the agreement is intended to facilitate is improving the
 
 (1) This clause states the adverse actions that the parties can reasonably be expected to take as a result of the sharing of personal information under the agreement.
 
-(2) A party to the agreement can reasonably be expected to report under [section 15](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of the Children, Young Persons, and Their Families Act 1989 if the party believes that a child has been, or is likely to be, harmed (whether physically, emotionally, or sexually), ill-treated, abused, neglected, or deprived.
+(2) A party to the agreement can reasonably be expected to report under [section 15](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of the Oranga Tamariki Act 1989 if the party believes that a child has been, or is likely to be, harmed (whether physically, emotionally, or sexually), ill-treated, abused, neglected, or deprived.
 
 (3) The Ministry of Social Development can reasonably be expected to undertake either or both of the following:
 
-- (a) action under the[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (a) action under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (b) law enforcement action in relation to the commission or suspected commission of an offence.
 
 (4) The New Zealand Police can reasonably be expected to undertake law enforcement action in relation to the commission or suspected commission of an offence.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(2): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Clause 13(3)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6513030"></a>
 
@@ -252,45 +279,34 @@ In [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 | **Name of agreement** | **Public service(s) to be facilitated by agreement** | **Internet address where copy of agreement can be accessed** | **Lead agency for agreement** | **Description of personal information or type of personal information to be shared under agreement** |
 | --- | --- | --- | --- | --- |
 | Approved Information Sharing Agreement for Improving Public Services for Vulnerable Children dated 25 June 2015 | Improving the well-being of vulnerable children | http://www.msd.govt.nz http://childrensactionplan.govt.nz | Ministry of Social Development | - (a) the name and address of a child, and the names, and address or addresses, of the child’s parents and caregivers:<br>- (b) a child’s date of birth:<br>- (c) a notification or an alert from a health practitioner that a child or the child’s family is at risk:<br>- (d) any history of harm to a child or history of harm to a child in the child’s family:<br>- (e) information about a child’s physical or mental health that may indicate that the child has been abused or neglected or is at risk of abuse or neglect:<br>- (f) information about a child’s current and previous well-being, including financial circumstances, and issues of concern about the child’s well-being, including financial circumstances:<br>- (g) information about a child’s psychological or emotional difficulties:<br>- (h) information about the capacities and strengths of a child and the child’s family: |
-|  |  |  |  | - (i) issues of concern that have been raised with respect to a child’s education, including any special education needs:<br>- (j) information that indicates that a child has a record of a substance abuse problem or a history of violence:<br>- (k) information about whether a parent or caregiver of a child has a mental illness:<br>- (l) information about whether a parent or caregiver of a child has a substance abuse problem or a history of domestic violence:<br>- (m) information about a person who may pose a risk to a child and information about that risk:<br>- (n) any assessments of a child for the purposes of the Children, Young Persons, and Their Families Act 1989. |
+|  |  |  |  | - (i) issues of concern that have been raised with respect to a child’s education, including any special education needs:<br>- (j) information that indicates that a child has a record of a substance abuse problem or a history of violence:<br>- (k) information about whether a parent or caregiver of a child has a mental illness:<br>- (l) information about whether a parent or caregiver of a child has a substance abuse problem or a history of domestic violence:<br>- (m) information about a person who may pose a risk to a child and information about that risk:<br>- (n) any assessments of a child for the purposes of the Oranga Tamariki Act 1989. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6513037"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 3 August 2015, approves a new information sharing agreement under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the **Act**).
-
-The agreement is between—
-
-- the Ministry of Education; and
-- the Ministry of Health; and
-- the Ministry of Justice; and
-- the Ministry of Social Development; and
-- the New Zealand Police; and
-- the Children’s Action Plan Directorate.
-
-The objectives of the agreement are to—
-
-- provide a framework for the secure and confidential sharing of information about a child and his or her family by parties to the Hub so that the Hub can make an initial assessment of the child’s needs and refer the child and his or her family to appropriate services designed to meet their needs and improve their well-being; and
-- help remove barriers to effective information sharing to ensure that vulnerable children and their families receive integrated and co-ordinated services; and
-- provide certainty about the circumstances in which personal information about vulnerable children and their families can be shared by the parties; and
-- provide security and transparency for the sharing of personal information.
-
-This order includes provisions stating—
-
-- the information privacy principles that are modified in respect of the parties to the agreement:
-- the public service that the agreement is intended to facilitate:
-- how the parties may use the personal information:
-- the adverse actions that the parties may take as a result of the sharing of the personal information.
-
-This order also inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted under [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 July 2015.
 
-This order is administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
