@@ -10,9 +10,9 @@ gazetted: "2007-07-26"
 
 # Evidence Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2017-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 January 2017
+**Version as at:** 14 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -73,7 +73,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Police employee** has the meaning given to it by [section 4](../../../act/public/2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **review application** means—
 
@@ -90,6 +90,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **lawyer’s copy**: replaced, on 9 January 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 - Regulation 3 **party’s copy**: inserted, on 9 January 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 - Regulation 3 **Police employee**: inserted, on 9 January 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 3 **responsible department**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -529,8 +530,8 @@ SR 1990/164 r 11A
 
 - (a) allowing parties to a proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the lawyer for any of those parties to view the video record:
 - (b) assisting a person that the Family Court Judge considers qualified to prepare a cultural, medical, psychiatric, or psychological report on the child under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
-- (c) allowing parties to a proceeding under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Children, Young Persons, and Their Families Act 1989 or the lawyer for any of those parties to view the video record:
-- (d) assisting a person to prepare a medical, psychiatric, or psychological report on the child under [section 178](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151614) of the Children, Young Persons, and Their Families Act 1989.
+- (c) allowing parties to a proceeding under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989 or the lawyer for any of those parties to view the video record:
+- (d) assisting a person to prepare a medical, psychiatric, or psychological report on the child under [section 178](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151614) of the Oranga Tamariki Act 1989.
 
 (2) In response to a request made under subclause (1), the Police must supply one of the following to the Family Court:
 
@@ -541,7 +542,7 @@ SR 1990/164 r 11A
 
 (4) The Family Court may only show the video record if—
 
-- (a) a Family Court Judge is satisfied that showing it is in the best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
+- (a) a Family Court Judge is satisfied that showing it is in the best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
 - (b) a Family Court Judge authorises in writing the viewing of it by the person or persons concerned; and
 - (c) the viewing takes place within the Family Court premises; and
 - (d) the viewing is supervised by a registrar of the Family Court or by any person nominated by a registrar; and
@@ -558,6 +559,9 @@ SR 1990/164 r 11B
 <details><summary>Amendment history</summary>
 
 - Regulation 22(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 22(1)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 22(1)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 22(4)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -584,7 +588,7 @@ SR 1990/164 r 11C(1), (2)
 
 (3) Despite subclauses (1) and (2), the responsible department or a Family Court may copy or arrange for the copying of a transcript in its custody under [regulation 23](#DLM443428) if—
 
-- (a) satisfied that doing so is in the best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
+- (a) satisfied that doing so is in the best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
 - (b) satisfied that doing so is not likely to jeopardise any pending criminal proceeding; and
 - (c) a record is kept of every person to whom a copy of the transcript is given.
 
@@ -594,11 +598,18 @@ SR 1990/164 r 11C(1), (2)
 
 (6) The responsible department or a Family Court may only show a transcript in its custody under [regulation 23](#DLM443428) to a person if—
 
-- (a) satisfied that doing so is in the best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Children, Young Persons, and their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
+- (a) satisfied that doing so is in the best interests of the child who is the subject of the proceeding under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or the care or protection proceeding under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
 - (b) satisfied that doing so is not likely to jeopardise any pending criminal proceeding; and
 - (c) a record is kept of every person to whom a copy of the transcript is shown.
 
 SR 1990/164 r 11C(3)–(7)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(3)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 24(6)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Request for video record under section 119A of the Act by Judge or judicial officer in other proceedings
 
@@ -1498,6 +1509,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Evidence Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) (LI 2016/292)
 
