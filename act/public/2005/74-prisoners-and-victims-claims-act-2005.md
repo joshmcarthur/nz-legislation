@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 3 June 2005
 
@@ -139,7 +139,7 @@ In this Act, unless the context otherwise requires,—
 
 **penal institution** has the same meaning as in section 2(1) of the Penal Institutions Act 1954
 
-**parent** has the same meaning as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989
+**parent** has the same meaning as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
 **person arrested and detained under the Armed Forces Discipline Act 1971 pending release or trial** means a person who, in accordance with that Act, and in or outside New Zealand, is—
 
@@ -224,6 +224,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **Court Martial**: inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 4 **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 **parent**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4 **person under control or supervision**: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 **person under control or supervision** paragraph (h): inserted, on 1 July 2013, by [section 6](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913022) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 4 **service detainee** paragraph (a): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -521,8 +522,8 @@ Nothing in this subpart prevents a person under control or supervision from comp
 **order of reparation** means—
 
 - (a) an order under [section 106](../2002/9-sentencing-act-2002.md#DLM136807), [section 108](../2002/9-sentencing-act-2002.md#DLM136810), or [section 110](../2002/9-sentencing-act-2002.md#DLM136814) of the Sentencing Act 2002; or
-- (b) an order under [section 84(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150084) of the Children, Young Persons, and Their Families Act 1989; or
-- (c) an order under [section 283(f) or (g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
+- (b) an order under [section 84(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150084) of the Oranga Tamariki Act 1989; or
+- (c) an order under [section 283(f) or (g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
 - (d) an order that—
   - (i) requires the payment of an amount to compensate, or to make restitution to, the victim of an offence against an enactment; and
   - (ii) is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
@@ -537,6 +538,8 @@ Nothing in this subpart prevents a person under control or supervision from comp
 
 - Section 18(1)(a)(i): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 18(1)(a)(iii): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 18(2) **order of reparation** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 18(2) **order of reparation** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(2) **order of reparation** paragraph (d): replaced, on 13 February 2012, by [section 4](../2011/43-prisoners-and-victims-claims-amendment-act-2011.md#DLM3557507) of the Prisoners' and Victims' Claims Amendment Act 2011 (2011 No 43).
 
 </details>
@@ -1674,6 +1677,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
