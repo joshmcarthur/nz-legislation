@@ -9,11 +9,19 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 July 2017
 
 **Assent:** 1 March 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice and the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -7103,7 +7111,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - (b) the Court of Appeal or the High Court continued by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202):
 - (c) the District Court reconstituted under [section 7](../2016/49-district-court-act-2016.md#DLM6942275) of the District Court Act 2016:
 - (d) the Family Court established under the [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253):
-- (e) the Youth Court established under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (e) the Youth Court established under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (f) the Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
 - (g) the Maori Appellate Court and the Maori Land Court continued under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
 - (h) the Court Martial Appeal Court constituted under the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966):
@@ -7121,6 +7129,12 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - (t) the Waitangi Tribunal established under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367):
 - (u) Review Tribunals established under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
 - (v) the Plumbers, Gasfitters, and Drainlayers Board continued by the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 4 paragraph (e): amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6844947"></a>
 
@@ -7733,16 +7747,20 @@ In [regulation 7](../../../secondary-legislation/pco-drafted/2003/187-trade-mark
 
 In [regulation 40](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md#DLM2055777), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
-**Legislative history**
+**Reprints notes**
 
-2016-05-19 Introduction (Bill 134–1)
+### 1 General
 
-2016-06-14 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Contract and Commercial Law Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-12-14 Reported from Justice and Electoral Committee (Bill 134–2)
+### 2 Legal status
 
-2017-02-16 Second reading, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-03-01 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Justice and the Ministry of Business, Innovation, and Employment.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
