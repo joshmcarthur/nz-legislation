@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Former title:** Family Courts Rules 2002
 
@@ -134,7 +134,7 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (5) In this rule, **proceedings in a Family Court** includes all proceedings in a District Court under—
 
 - (a) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980; or
-- (b) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989.
+- (b) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989.
 
 SR 1992/109 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -142,6 +142,7 @@ SR 1992/109 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Rule 5(3): replaced, on 31 March 2014, by [rule 5(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 5(4): amended, on 31 March 2014, by [rule 5(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 5(5)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -167,7 +168,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 - (a) [rules 240 to 253](#DLM147522) ([Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)):
 - (b) [rules 254 to 273](#DLM147542) ([Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)):
-- (c) [rules 274 to 303](#DLM147571) ([Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
+- (c) [rules 274 to 303](#DLM147571) ([Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
 - (d) [rules 304 to 332](#DLM148211) ([Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)):
 - (e) [rules 333 to 376](#DLM148249) ([Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004):
 - (f) [rules 377 to 387](#DLM149155) ([Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703)):
@@ -178,6 +179,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 <details><summary>Amendment history</summary>
 
+- Rule 6(1)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 6(1)(e): amended, on 31 March 2014, by [rule 6(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884213) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 6(2): inserted, on 31 March 2014, by [rule 6(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884213) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
@@ -218,7 +220,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 **court**—
 
 - (a) means a Family Court; and includes a Family Court Judge; and
-- (b) in any case where a District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989 to hear and determine any proceedings, includes a District Court and a District Court Judge; and
+- (b) in any case where a District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes a District Court and a District Court Judge; and
 - (c) in relation to proceedings,—
   - (i) means the court in which they were commenced; but
   - (ii) if they have been transferred, or the hearing of them has been transferred, to another Family Court, means that other court
@@ -246,7 +248,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 **Judge**—
 
 - (a) means a Family Court Judge; and
-- (b) in any case where a District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989 to hear and determine any proceedings, includes a District Court Judge; and
+- (b) in any case where a District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes a District Court Judge; and
 - (c) in relation to any proceedings, means the Judge who is presiding in the proceedings
 
 **judgment** has the meaning given to it in [rule 196](#DLM146741)
@@ -296,7 +298,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 - (g) a person appointed as a guardian *ad litem* for a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988; or
 - (h) a person appointed as an attorney for another person under an enduring power of attorney for the purpose of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 (but only if that enduring power of attorney authorises the attorney to bring or defend proceedings on behalf of the person, and only in a proceeding to which that authority extends)
 
-**social worker** has the same meaning as in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989
+**social worker** has the same meaning as in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
 **without notice**, in relation to an application under a family law Act or the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566), includes an application that the Act provides, or that those rules provide, may be made *ex parte*
 
@@ -309,11 +311,13 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Rule 8(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 8(1) **court** paragraph (b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 8(1) **DCRs**: replaced, on 1 July 2014, by [rule 5(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **HCRs** or **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 8(1) **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8(1) **Judge** paragraph (b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 8(1) **lawyer**: replaced, on 1 March 2014, by [rule 4(2)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 8(1) **litigation guardian** paragraph (a): replaced, on 1 March 2014, by [rule 4(3)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
@@ -321,6 +325,7 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **Registrar's list date**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **Registrar's list of section 37 applications**: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 8(1) **representative**: replaced, on 1 March 2014, by [rule 4(4)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **social worker**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 8(1) **without notice**: amended, on 1 July 2014, by [rule 5(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(1) **working day**: replaced, on 1 July 2014, by [rule 5(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(2): inserted, on 1 July 2014, by [rule 5(4)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
@@ -570,13 +575,14 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660) (*see* [rule 242](#DLM147528) – evidence of child's identity, and [rule 245](#DLM147531) – other documents):
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see* [rule 266(2)](#DLM147562) – further information to be filed and served before hearing):
-- (c) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 279](#DLM147583) – application under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of Act to be accompanied by documents on family group conference, and [rule 289](#DLM147594) – documents filed on family group conference):
+- (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 279](#DLM147583) – application under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of Act to be accompanied by documents on family group conference, and [rule 289](#DLM147594) – documents filed on family group conference):
 - (d) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (*see* [rule 308](#DLM148221) – certificate of lawyer to be included in certain applications without notice, and [rule 309](#DLM148222) – documents to be filed to make certain applications):
 - (e) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (*see* [rule 338](#DLM148275) – separation order or separation agreement, [rule 339](#DLM148277) – marriage or civil union certificate, and [rule 344](#DLM148287) – affidavit of financial means and their sources):
 - (f) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see* [rule 408(a)](#DLM150113) – medical or other report in support of application to be filed).
 
 <details><summary>Amendment history</summary>
 
+- Rule 22(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 22(e): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -618,7 +624,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 - (b) the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944); or
 - (c) the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (*see* [rule 385(1)](#DLM149169)).
 
-(2) However, applications made together under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) must not relate to more than 1 child or young person unless the same persons or organisations are to be parties to the proceedings in respect of those children or young persons.
+(2) However, applications made together under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) must not relate to more than 1 child or young person unless the same persons or organisations are to be parties to the proceedings in respect of those children or young persons.
 
 (3) Applications made together may be made in a single combined application form, and—
 
@@ -633,6 +639,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 <details><summary>Amendment history</summary>
 
 - Rule 25(1)(b): replaced, on 31 March 2014, by [rule 11](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884219) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 25(2): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -645,7 +652,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 - (a) the location of the court in which the earlier application or applications were made (if known to the applicant); and
 - (b) the file number of the earlier application or, if the applicant does not know the file number, any information that may help the Registrar to find it out.
 
-(2) If the earlier application and the later application were made under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or a former Act that corresponds to that Act, subclause (1) applies only if those applications are made in respect of the same child or young person.
+(2) If the earlier application and the later application were made under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or a former Act that corresponds to that Act, subclause (1) applies only if those applications are made in respect of the same child or young person.
 
 (3) If the later application is made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the reference in subclause (1) to “the earlier application” must be read as if it includes references to applications for an order under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or under the Guardianship Act 1968 or under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232).
 
@@ -655,6 +662,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 <details><summary>Amendment history</summary>
 
+- Rule 26(2): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 26(3): amended, on 1 July 2005, by [rule 8](../2005/101-family-courts-amendment-rules-2005.md#DLM326614) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -688,7 +696,7 @@ Every document or form to be filed must comply with applicable requirements stat
 (3) [Part 5](#DLM147518) contains special rules about the proper court for the following applications:
 
 - (a) applications under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) if the Commissioner is a party (*see* [rule 261](#DLM147557)); and
-- (b) applications under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 277](#DLM147580)); and
+- (b) applications under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 277](#DLM147580)); and
 - (c) applications under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (*see* [rule 312](#DLM148225)); and
 - (d) applications under, and certain applications filed with or in relation to applications under, [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 (*see* [rule 340](#DLM148280)); and
 - (e) applications under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see* [rule 390](#DLM149189)); and
@@ -697,6 +705,7 @@ Every document or form to be filed must comply with applicable requirements stat
 <details><summary>Amendment history</summary>
 
 - Rule 28(2)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Rule 28(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -829,7 +838,7 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660) (*see*, for example, [rule 253](#DLM147540) – directions as to service of application for variation or discharge of adoption order):
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see*, for example, [rule 266](#DLM147562)):
-- (c) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see*, for example, [rules 280](#DLM147584), [281](#DLM147585), and [284](#DLM147588)):
+- (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see*, for example, [rules 280](#DLM147584), [281](#DLM147585), and [284](#DLM147588)):
 - (d) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (*see*, for example, [rule 342](#DLM148283) – restriction on service of application for separation order):
 - (e) [Family Protection Act 1955, Law Reform (Testamentary Promises) Act 1949](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) (*see*, for example, [rule 382](#DLM149166) – order for directions as to service or for representation):
 - (f) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see*, for example, [rule 394](#DLM149197) – who must be given notice of applications under Act):
@@ -839,6 +848,7 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 
 - Rule 37(b): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 37(c): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 37(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 37(d): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 37(d): amended, on 31 March 2014, by [rule 12](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884220) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 37(e): replaced, on 1 July 2005, by [rule 9](../2005/101-family-courts-amendment-rules-2005.md#DLM326615) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -1131,7 +1141,7 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A party to proceedings or the Judge may (under the following rules or under the provisions of the family law Acts referred to in those rules) ask the Registrar to arrange for the following conferences, chaired by a Judge, to be convened:
 
-- (a) ([rules 292 to 295](#DLM147597)) a [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) mediation conference or judicial conference:
+- (a) ([rules 292 to 295](#DLM147597)) a [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) mediation conference or judicial conference:
 - (b) *\[Revoked\]*
 - (c) ([rule 413](#DLM150118)) a [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) pre-hearing conference.
 
@@ -1149,6 +1159,7 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Rule 52(1)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 52(1)(b): revoked, on 31 March 2014, by [rule 13](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884221) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 52(2): replaced, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 52(2A): inserted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
@@ -1751,7 +1762,7 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) This rule is subject to enactments that permit or require a court or Registrar to appoint a lawyer for a party, for example,—
 
-- (a) [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Children, Young Persons, and Their Families Act 1989:
+- (a) [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Oranga Tamariki Act 1989:
 - (b) [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
 - (c) [section 162](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41840) of the Family Proceedings Act 1980:
 - (d) [section 7](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004:
@@ -1760,6 +1771,7 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 80(1A): inserted, on 31 March 2014, by [rule 20](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884230) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 80(2)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 80(2)(d): replaced, on 1 July 2005, by [rule 11](../2005/101-family-courts-amendment-rules-2005.md#DLM326617) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -1967,7 +1979,7 @@ In [rules 90 to 98](#DLM144786), unless the context otherwise requires,—
 - (b) is permitted by an enactment to take part in proceedings without a next friend or litigation guardian (for example, [section 50(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 52](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441913) of the Property (Relationships) Act 1976, [section 158](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41829) of the Family Proceedings Act 1980, [section 225](../../../act/public/1991/142-child-support-act-1991.md#DLM257337) of the Child Support Act 1991, and [section 31(2)(e)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004); or
 - (c) is authorised under [rule 90A](#DLM5972530) to take part in proceedings without a next friend or litigation guardian.
 
-SR 2002/261 r 89(2), (4) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+SR 2002/261 r 89(2), (4) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.31](../2016/225-high-court-rules-2016.md#DLM6951345)
 
 <details><summary>Amendment history</summary>
 
@@ -1991,7 +2003,7 @@ SR 2002/261 r 89(2), (4) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.31](http
 - (a) the minor is capable of making the decisions required or likely to be required in the proceedings; and
 - (b) no reason exists that would make it in the interests of the minor to be represented by a next friend or litigation guardian.
 
-1908 No 89 Schedule 2 [r 4.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 [r 4.32](../2016/225-high-court-rules-2016.md#DLM6951346)
 
 <details><summary>Amendment history</summary>
 
@@ -2039,7 +2051,7 @@ SR 2002/261 r 90(4) (pre-1 March 2014)
 - (a) on the court's or Registrar's own initiative; or
 - (b) on an interlocutory application made with or without notice by any person, including a person seeking to be appointed as litigation guardian.
 
-SR 2002/261 r 90(1), (3) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+SR 2002/261 r 90(1), (3) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.35](../2016/225-high-court-rules-2016.md#DLM6951349)
 
 <details><summary>Amendment history</summary>
 
@@ -2081,7 +2093,7 @@ SR 2002/261 r 90(2), (3) (pre-1 March 2014)
 
 (2) If a person becomes an incapacitated person during a proceeding, a party must not take any step in the proceeding without the permission of the court until the incapacitated person has a litigation guardian.
 
-SR 2002/261 r 89(2A), (2B) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+SR 2002/261 r 89(2A), (2B) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.30](../2016/225-high-court-rules-2016.md#DLM6951344)
 
 <details><summary>Amendment history</summary>
 
@@ -2110,7 +2122,7 @@ SR 2002/261 r 89(2A), (2B) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.30](ht
 - (a) on the court's or Registrar's own initiative; or
 - (b) on the application of any person, including a person seeking to be appointed as litigation guardian.
 
-SR 2002/261 r 90(3A), (3B), (3C) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+SR 2002/261 r 90(3A), (3B), (3C) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.35](../2016/225-high-court-rules-2016.md#DLM6951349)
 
 <details><summary>Amendment history</summary>
 
@@ -2126,7 +2138,7 @@ SR 2002/261 r 90(3A), (3B), (3C) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.
 
 (2) A person appointed as a guardian *ad litem* for a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 must file in the court a copy of the order appointing him or her in that capacity unless [rule 92](#DLM144788) applies.
 
-SR 2002/269 r 90(5) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+SR 2002/269 r 90(5) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.37](../2016/225-high-court-rules-2016.md#DLM6951351)
 
 <details><summary>Amendment history</summary>
 
@@ -2436,7 +2448,7 @@ A document must not be served on a Sunday, Christmas Day, New Year's Day, Good F
 - (c) it is an interim order; or
 - (d) it is a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); or
 - (e) it is an order or warrant to prevent the removal of a child or young person from New Zealand (for example, an order made or issued—
-  - (i) under [section 205](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151666) of the Children, Young Persons, and Their Families Act 1989; or
+  - (i) under [section 205](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151666) of the Oranga Tamariki Act 1989; or
   - (ii) under [section 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665), or under [sections 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665) and [118](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317943), of the Care of Children Act 2004); or
 - (f) service of it is authorised under [rule 419(4)](#DLM144105) (sittings when court office closed).
 
@@ -2444,6 +2456,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 104(e)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 104(e)(ii): replaced, on 1 July 2005, by [rule 13](../2005/101-family-courts-amendment-rules-2005.md#DLM326619) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -2481,7 +2494,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (c) a party's lawyer or an agent of a party's lawyer:
 - (d) a party's agent, delegate for the purpose, or employee:
 - (e) the Commissioner of Inland Revenue or some other person authorised by that Commissioner, if that Commissioner is a party:
-- (f) a social worker, if the proceedings are under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) and the document relates to those proceedings.
+- (f) a social worker, if the proceedings are under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) and the document relates to those proceedings.
 
 (2) Except where service is effected by a person referred to in subclause (1)(e) or (f), no party or representative of a party may effect personal service, but the party or representative may be present when the service is effected.
 
@@ -2493,13 +2506,15 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 **chief executive** means the chief executive of the department
 
-**department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+**department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 SR 1996/148 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 106(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 106(1)(f): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 106(5) **department**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2509,7 +2524,7 @@ SR 1996/148 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) Personal service of a document may be effected by leaving the document with the person to be served or, if that person does not accept it, by putting it down in that person's presence and bringing it to that person's attention.
 
-(2) In proceedings under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), personal service of a document may also be effected by leaving it for the person to be served at that person's place of residence with any person—
+(2) In proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), personal service of a document may also be effected by leaving it for the person to be served at that person's place of residence with any person—
 
 - (a) who is normally resident with the person to be served at that place; and
 - (b) who appears to be over the age of 18 years.
@@ -2527,6 +2542,7 @@ SR 1989/295 [r 37(1)(b)](../1989/295-children-young-persons-and-their-families-r
 
 <details><summary>Amendment history</summary>
 
+- Rule 107(2): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 107(3)(a): amended, on 1 March 2014, by [rule 13](../2014/3-family-courts-amendment-rules-2014.md#DLM5883493) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
@@ -2811,7 +2827,7 @@ SR 1992/109 [r 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (6) This rule does not limit or affect [rule 119(3A)](#DLM145635) (which relates to when a document is transmitted electronically to the fax number or email address of a solicitor in a State or Territory of Australia under [rule 118(c) or (d)](#DLM145634)).
 
-1908 No 89 Schedule 2 [r 6.6(6)–(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.44.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+1908 No 89 Schedule 2 [r 6.6(6)–(11)](../2016/225-high-court-rules-2016.md#DLM6951513); SR 2009/257 [r 3.44.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3015,7 +3031,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660):
 - (b) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (c) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
-- (d) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (d) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
 - (f) [Domestic Violence Act 1995](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
 - (g) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745):
@@ -3033,6 +3049,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 <details><summary>Amendment history</summary>
 
 - Rule 130: replaced, on 1 July 2014, by [rule 12](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095323) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 130(4)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3189,10 +3206,16 @@ SR 1992/109 [r 384](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) [Rule 135](#DLM145665) does not limit the following provisions, or any other enactments that empower the court to hear and determine an application or proceedings before it in conjunction with another application or other proceedings:
 
-- (a) [section 158](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151079) of the Children, Young Persons, and Their Families Act 1989:
+- (a) [section 158](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151079) of the Oranga Tamariki Act 1989:
 - (b) [section 160(2) and (3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41833) of the Family Proceedings Act 1980.
 
 SR 1992/109 [r 385](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 136(2)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Getting more information and admissions
 
@@ -4787,7 +4810,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 (2) However, nothing in this rule or in [rules 210 to 213](#DLM146764) affects, or applies to the extent that it is inconsistent with, the following:
 
-- (a) [section 204](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151664) of the Children, Young Persons, and Their Families Act 1989:
+- (a) [section 204](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151664) of the Oranga Tamariki Act 1989:
 - (b) [section 173](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41863) of the Family Proceedings Act 1980:
 - (c) [section 118(3)](../../../act/public/1991/142-child-support-act-1991.md#DLM255384) of the Child Support Act 1991.
 
@@ -4800,6 +4823,12 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 (6) If an order under subclause (5) is not made, then the application does not operate as a stay of proceedings.
 
 SR 1992/109 [r 494(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 209(2)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM146764"></a>
 
@@ -4965,7 +4994,7 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 (2) An application need not be made on notice if subclause (1) does not apply and the application, or an application of that kind, is not expressly required to be made on notice by the family law Act or District Courts Rule under which it is made or by any other of these rules, and the court is satisfied that—
 
 - (a) the delay that would be caused by making the application on notice would or might entail,—
-  - (i) in proceedings under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), serious injury or undue hardship, or risk to the personal safety of the child or young person who is the subject of the proceedings, or any person with whom that child or young person is residing, or both; and
+  - (i) in proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), serious injury or undue hardship, or risk to the personal safety of the child or young person who is the subject of the proceedings, or any person with whom that child or young person is residing, or both; and
   - (ii) in proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), serious injury or undue hardship, or risk to the personal safety of the applicant, or any child of the applicant's family, or both; and
   - (iii) in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), a risk of harm or undue hardship to the applicant, or any child of the applicant's family, or both; and
   - (iv) in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), irreparable injury; or
@@ -4975,6 +5004,7 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 <details><summary>Amendment history</summary>
 
+- Rule 220(2)(a)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 220(2)(a)(ii): amended, on 1 July 2005, by [rule 18](../2005/101-family-courts-amendment-rules-2005.md#DLM326625) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -5261,7 +5291,7 @@ SR 1996/148 [r 64(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660) (*see* [rules 240 to 253](#DLM147522)):
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see* [rules 254 to 273](#DLM147542)):
-- (c) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rules 274 to 303](#DLM147571)):
+- (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rules 274 to 303](#DLM147571)):
 - (d) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (*see* [rules 304 to 332](#DLM148211)):
 - (e) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004 (which relates to international child abduction) (*see* [rules 333 to 376](#DLM148249)):
 - (f) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (*see* [rules 377 to 387](#DLM149155)):
@@ -5272,6 +5302,7 @@ SR 1996/148 [r 64(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <details><summary>Amendment history</summary>
 
+- Rule 239(3)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 239(3)(e): amended, on 31 March 2014, by [rule 26](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884237) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
@@ -5730,7 +5761,13 @@ Where the court makes an order under the Act, the Registrar or other responsible
 
 SR 1992/58 [r 35(4)](../1992/58-child-support-rules-1992.md#DLM153225)
 
-### Children, Young Persons, and Their Families Act 1989
+### Oranga Tamariki Act 1989
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM147571"></a>
 
@@ -5738,11 +5775,17 @@ SR 1992/58 [r 35(4)](../1992/58-child-support-rules-1992.md#DLM153225)
 
 In this rule and [rules 275 to 303](#DLM147578), unless the context otherwise requires,—
 
-**Act** means the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**Act** means the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **chief executive** means the chief executive of the department
 
 **department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 274 **Act**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM147578"></a>
 
@@ -8451,7 +8494,7 @@ SR 1988/213 r 34(1), (4)
 
 <details><summary>Amendment history</summary>
 
-- Section 416A: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416A: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8496,7 +8539,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 416B: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416B: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8532,7 +8575,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 416C: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416C: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8554,7 +8597,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 416D: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416D: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8572,7 +8615,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 416E: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416E: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8618,7 +8661,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 416F: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416F: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8632,7 +8675,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 416G: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416G: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8653,7 +8696,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416H: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416H: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 416H(b): amended, on 31 March 2014, by [rule 4](../2014/87-family-courts-amendment-rules-no-3-2014.md#DLM6003306) of the Family Courts Amendment Rules (No 3) 2014 (LI 2014/87).
 
 </details>
@@ -8715,7 +8758,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416I: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416I: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8742,7 +8785,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416J: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416J: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8772,7 +8815,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416K: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416K: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8784,7 +8827,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416L: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416L: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8796,7 +8839,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416M: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416M: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8808,7 +8851,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416N: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416N: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8820,7 +8863,7 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416O: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416O: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8843,7 +8886,7 @@ An application without notice may be made only if—
 - (a) make orders by consent:
 - (b) appoint, in accordance with [section 7](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317243) of the Act, a lawyer to represent the child or children:
 - (c) appoint, under [section 130](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317960) of the Act, a lawyer to assist the court:
-- (d) seek a report referred to in [section 132(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317962) of the Act by requesting, or directing the Registrar to request, a copy of an application for guardianship or for a parenting order (other than an interim parenting order) to be supplied to the chief executive of the department responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (d) seek a report referred to in [section 132(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317962) of the Act by requesting, or directing the Registrar to request, a copy of an application for guardianship or for a parenting order (other than an interim parenting order) to be supplied to the chief executive of the department responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) request, or direct the Registrar to request, under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act, the preparation of a cultural report, medical report, psychiatric report, or psychological report:
 - (f) give approval under [section 133(10)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act for the preparation and presentation of a second opinion:
 - (g) direct the parties to attend FDR (but only in accordance with [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act):
@@ -8853,7 +8896,8 @@ An application without notice may be made only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 416P: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416P: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416P(2)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -8869,7 +8913,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 <details><summary>Amendment history</summary>
 
-- Section 416Q: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416Q: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8883,7 +8927,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 <details><summary>Amendment history</summary>
 
-- Section 416R: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416R: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8923,7 +8967,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 <details><summary>Amendment history</summary>
 
-- Section 416S: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416S: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8946,7 +8990,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 <details><summary>Amendment history</summary>
 
-- Section 416T: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416T: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -8969,7 +9013,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 <details><summary>Amendment history</summary>
 
-- Section 416U: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416U: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9006,7 +9050,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 <details><summary>Amendment history</summary>
 
-- Section 416V: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416V: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9046,7 +9090,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 <details><summary>Amendment history</summary>
 
-- Section 416W: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416W: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9066,7 +9110,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416X: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416X: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9103,7 +9147,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416Y: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416Y: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9132,7 +9176,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416Z: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416Z: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9161,7 +9205,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZA: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZA: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9175,7 +9219,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZB: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZB: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9189,7 +9233,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZC: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZC: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9211,7 +9255,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZD: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZD: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9239,7 +9283,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZE: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZE: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9270,7 +9314,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZF: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZF: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9290,7 +9334,7 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZG: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZG: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9302,7 +9346,7 @@ At a formal proof hearing, no witnesses may be called, but the party or parties 
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZH: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZH: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9324,7 +9368,7 @@ A party to proceedings under the Act who asks the court (under [section 136(1)](
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZI: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZI: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9336,7 +9380,7 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 <details><summary>Amendment history</summary>
 
-- Section 416ZJ: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZJ: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
 
@@ -9576,7 +9620,7 @@ In [rules 427 to 430](#DLM150144),—
 - (b) a lawyer acting for a party to the proceedings:
 - (ba) a lawyer appointed to represent a child or young person in the proceedings:
 - (bb) a lawyer appointed to assist the court in the proceedings:
-- (c) any of the following persons in relation to proceedings under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (c) any of the following persons in relation to proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
   - (i) *\[Revoked\]*
   - (ii) *\[Revoked\]*
   - (iii) a lay advocate appointed to appear in support of a child or young person who is the subject of the proceedings:
@@ -9595,6 +9639,7 @@ In [rules 427 to 430](#DLM150144),—
 - Rule 427: replaced, on 1 March 2014, by [rule 21](../2014/3-family-courts-amendment-rules-2014.md#DLM5883705) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 427(2)(ba): inserted, on 1 August 2014, by [rule 17(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 427(2)(bb): inserted, on 1 August 2014, by [rule 17(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 427(2)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 427(2)(c)(i): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 427(2)(c)(ii): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 427(3): amended, on 1 July 2014, by [rule 32](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095359) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
@@ -10248,7 +10293,7 @@ On application made to it, the court orders—
 
 **or**
 
-\[*If the application is made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).*\]
+\[*If the application is made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).*\]
 
 \[*Full name*\] has filed an application in respect of \[*name of the person the application is about*\] for the following order(s) (*or* declaration(s)): \[*specify order(s) or declaration(s) applied for*\].
 
@@ -10282,6 +10327,7 @@ Any person knowing the whereabouts of \[*full name*\] is asked to bring this not
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 10: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 form G 10: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -10302,7 +10348,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 |  |
 | --- |
-| \*Insert if application is made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087). |
+| \*Insert if application is made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087). |
 
 - (2) Extracts that are taken from the above newspapers and that contain the advertisements are annexed to this affidavit and marked with the letters B, C, etc.
 
@@ -10311,6 +10357,12 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 **Sworn** (*or* **Affirmed**) at \[*place*\], \[*date*\], before me:
 
 \_\_\_\_ <br>Registrar<br>(*or* Justice of the Peace<br>*or* Solicitor of the High Court
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM2512090"></a>
 
@@ -10369,7 +10421,7 @@ I say:
 - (3) \[*State why you support or oppose the application.*\]
 - (4) \[*State any other information relating to the application, or the circumstances of the matter, that you think the court should know about.*\]
 
-\[*If the application is made under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).*\]
+\[*If the application is made under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).*\]
 
 My relationship or status in relation to the child (*or* young person) the application is about is as follows: \[*specify*\].
 
@@ -10385,13 +10437,19 @@ Family Court at \[*place*\]
 
 **To** the applicant
 
-\[*If the application is made under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).*\]
+\[*If the application is made under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).*\]
 
 **and**
 
 **To** the barrister or solicitor representing the child (*or* young person) the application is about.
 
 This notice is filed by \[*full name*\], whose address for service is at \[*address*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM2512092"></a>
 
@@ -13094,13 +13152,19 @@ I am satisfied that—
 
 <a id="DLM151262"></a>
 
-## Schedule 4 Forms for proceedings under Children, Young Persons, and Their Families Act 1989
+## Schedule 4 Forms for proceedings under Oranga Tamariki Act 1989
 
 [rr 62(2)](#DLM144748), [275](#DLM147578)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512555"></a>
 
-### CYPF 1 Front page for documents filed in court under Children, Young Persons, and Their Families Act 1989
+### CYPF 1 Front page for documents filed in court under Oranga Tamariki Act 1989
 
 [rr 72(1)(a)](#DLM144760), [275](#DLM147578)
 
@@ -13118,9 +13182,15 @@ I am satisfied that—
 
 This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 1 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512556"></a>
 
-### CYPF 2 Heading of documents issued by court or Registrar under Children, Young Persons, and Their Families Act 1989
+### CYPF 2 Heading of documents issued by court or Registrar under Oranga Tamariki Act 1989
 
 [rr 73(1)(a)](#DLM144762), [275](#DLM147578)
 
@@ -13132,13 +13202,19 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 \[*Full name of child or young person the application is about*\], born on \[*date of birth*\].
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 2 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512557"></a>
 
 ### CYPF 3 Certificate as to holding of family group conference
 
 [r 279(1)(a)](#DLM147583)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (Heading—Form CYPF 2)
 
@@ -13146,7 +13222,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 - (\*(a) a family group conference has been held in relation to \[*full name of child or young person*\]; and
 - (\*(b) the members of the conference were unable to agree on what decisions, recommendations, or plans should be made or formulated in relation to that child (*or* young person); or
-- (\*(c) agreement on the decisions, recommendations, and plans made or formulated by that conference has been secured under [section 30](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149490) of the Children, Young Persons, and Their Families Act 1989; or
+- (\*(c) agreement on the decisions, recommendations, and plans made or formulated by that conference has been secured under [section 30](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149490) of the Oranga Tamariki Act 1989; or
 - (\*(d) the members of the conference agreed on what decisions, recommendations, and plans should be made or formulated in relation to the child (*or* young person), but \[*full name*\], acting in his (*or* her) capacity as \[*state capacity*\], did not agree to those decisions, recommendations, and plans.
 
 \*I certify that reasonable enquiries have been made to ascertain the whereabouts of a member of the family, whanau, or family group of \[*full name of child or young person*\], and that it has not been possible to ascertain the whereabouts of any such person.
@@ -13157,9 +13233,15 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 \_\_\_\_ <br>Care and Protection Co-ordinator<br>(*or* Youth Justice Co-ordinator)<br> \_\_\_\_ <br>Date
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 3: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512558"></a>
 
-### CYPF 4 Information sheet to accompany applications under Children, Young Persons, and Their Families Act 1989
+### CYPF 4 Information sheet to accompany applications under Oranga Tamariki Act 1989
 
 [r 20(1)(b)](#DLM144174)
 
@@ -13304,13 +13386,19 @@ The accompanying applications are filed by \[*full name*\], whose address for se
 | --- | --- |
 | For court use: | Date stamp: |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 4 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512559"></a>
 
 ### CYPF 5 Notice of application
 
 [r 32(2)(b)](#DLM144194)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (Heading—Form CYPF 2)
 
@@ -13374,6 +13462,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 form CYPF 5: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 4 form CYPF 5: amended, on 3 August 2009, by [rule 13](../2009/185-family-courts-amendment-rules-2009.md#DLM2167030) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -13384,11 +13473,11 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 300(2)](#DLM148205)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (Front page—CYPF 1)
 
-I, \[*full name*\], of \[*address*\], \[*occupation*\], consent to the making of the following order (*or* the imposing of the following condition) under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order or condition consented to*\].
+I, \[*full name*\], of \[*address*\], \[*occupation*\], consent to the making of the following order (*or* the imposing of the following condition) under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order or condition consented to*\].
 
 This consent is given subject to the following conditions: \[*state any conditions on which this consent is given*\].
 
@@ -13408,13 +13497,19 @@ Address:  \_\_\_\_
 
 Occupation:  \_\_\_\_
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 6: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512561"></a>
 
 ### CYPF 7 Notice of proposal to make order
 
 [r 300(4)](#DLM148205)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (Heading—Form CYPF 2)
 
@@ -13426,7 +13521,7 @@ Occupation:  \_\_\_\_
 
 \_\_\_\_
 
-The court proposes to make the following order under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order proposed to be made*\].
+The court proposes to make the following order under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order proposed to be made*\].
 
 \*The order may not be made without your consent.
 
@@ -13458,13 +13553,19 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 7: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512562"></a>
 
 ### CYPF 8 Summons to attend mediation conference (*or* hearing)
 
 [r 275](#DLM147578)
 
-[Section 156](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071) (or [section 175](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151610)), Children, Young Persons, and Their Families Act 1989
+[Section 156](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071) (or [section 175](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151610)), Oranga Tamariki Act 1989
 
 ###### (Heading—Form CYPF 2)
 
@@ -13500,13 +13601,19 @@ If, without sufficient cause, you refuse or neglect to attend, you may be prosec
 
 \_\_\_\_ <br>Judge (*or* Registrar)<br> \_\_\_\_ <br>Date
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 8: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM2512563"></a>
 
 ### CYPF 9 Summons for attendance of child or young person at hearing
 
 [r 275](#DLM147578)
 
-[Section 157](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074), Children, Young Persons, and Their Families Act 1989
+[Section 157](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074), Oranga Tamariki Act 1989
 
 ###### (Heading—Form CYPF 2)
 
@@ -13514,11 +13621,17 @@ If, without sufficient cause, you refuse or neglect to attend, you may be prosec
 
 **You are required** to ensure that \[*full name of child or young person*\] is present at the Family Court at \[*time*\] on \[*date*\] at \[*place*\].
 
-The presence of that child (*or* young person) is necessary to enable the court to hear and determine an application made in respect of him (*or* her) under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+The presence of that child (*or* young person) is necessary to enable the court to hear and determine an application made in respect of him (*or* her) under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 If you fail to take all reasonable steps to ensure that the child (*or* young person) appears before the court, you may be prosecuted and fined.
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 9: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM2512564"></a>
 
@@ -13526,13 +13639,13 @@ If you fail to take all reasonable steps to ensure that the child (*or* young pe
 
 [r 275](#DLM147578)
 
-[Section 156(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071), Children, Young Persons, and Their Families Act 1989
+[Section 156(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071), Oranga Tamariki Act 1989
 
 ###### (Heading—Form CYPF 2)
 
 **To** every constable
 
-\[*Full name*\], of \[*address*\], was summoned to appear before the Family Court at \[*place*\] on \[*date*\]. The presence of that person is necessary to enable the court to hear and determine an application under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+\[*Full name*\], of \[*address*\], was summoned to appear before the Family Court at \[*place*\] on \[*date*\]. The presence of that person is necessary to enable the court to hear and determine an application under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 That person failed to appear.
 
@@ -13544,6 +13657,7 @@ I direct you to arrest \[*full name*\] and bring him (*or* her) before the Famil
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 form CYPF 10: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 4 form CYPF 10: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -13554,7 +13668,7 @@ I direct you to arrest \[*full name*\] and bring him (*or* her) before the Famil
 
 [r 275](#DLM147578)
 
-[Section 157(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074), Children, Young Persons, and Their Families Act 1989
+[Section 157(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074), Oranga Tamariki Act 1989
 
 ###### (Heading—Form CYPF 2)
 
@@ -13564,7 +13678,7 @@ I direct you to arrest \[*full name*\] and bring him (*or* her) before the Famil
 
 **To** \[*full name*\], \[*occupation*\]
 
-On \[*date*\], a summons was served on \[*full name*\], of \[*address*\], requiring that person to ensure that \[*full name of child or young person*\] appeared at the hearing of an application under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087). The presence of that child (*or* young person) is necessary to enable the court to hear and determine that application.
+On \[*date*\], a summons was served on \[*full name*\], of \[*address*\], requiring that person to ensure that \[*full name of child or young person*\] appeared at the hearing of an application under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087). The presence of that child (*or* young person) is necessary to enable the court to hear and determine that application.
 
 That child (*or* young person) failed to appear.
 
@@ -13572,12 +13686,13 @@ I am satisfied that the summons was duly served.
 
 I authorise you to take possession of \[*full name of child or young person*\] and bring him (*or* her) before the Family Court at \[*time*\] on \[*date*\] at \[*place*\].
 
-For the purpose of executing this warrant, you are authorised by [section 123](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150482) of the Children, Young Persons, and Their Families Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+For the purpose of executing this warrant, you are authorised by [section 123](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150482) of the Oranga Tamariki Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
 \_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 form CYPF 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 4 form CYPF 11: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -13588,7 +13703,7 @@ For the purpose of executing this warrant, you are authorised by [section 123](.
 
 [r 275](#DLM147578)
 
-[Section 122](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150481), Children, Young Persons, and Their Families Act 1989
+[Section 122](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150481), Oranga Tamariki Act 1989
 
 ###### (Heading—Form CYPF 2)
 
@@ -13598,18 +13713,19 @@ For the purpose of executing this warrant, you are authorised by [section 123](.
 
 **To** \[*full name*\], \[*occupation*\]
 
-I am satisfied on the application of \[*full name*\], of \[*address*\], \[*occupation*\], that he (*or* she) is entitled to access to \[*full name of child or young person*\], aged \[*specify*\] years, under an order made under [section 121](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150478) of the Children, Young Persons, and Their Families Act 1989.
+I am satisfied on the application of \[*full name*\], of \[*address*\], \[*occupation*\], that he (*or* she) is entitled to access to \[*full name of child or young person*\], aged \[*specify*\] years, under an order made under [section 121](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150478) of the Oranga Tamariki Act 1989.
 
 The child (*or* young person) is in the care of \[*full name*\], of \[*address*\].
 
 I authorise you to take possession of \[*full name of child or young person*\] and deliver him (*or* her) to \[*full name*\].
 
-For the purpose of executing this warrant, you are authorised by [section 123](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150482) of the Children, Young Persons, and Their Families Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+For the purpose of executing this warrant, you are authorised by [section 123](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150482) of the Oranga Tamariki Act 1989 to enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
 \_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 form CYPF 12: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 4 form CYPF 12: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -13620,7 +13736,7 @@ For the purpose of executing this warrant, you are authorised by [section 123](.
 
 [r 275](#DLM147578)
 
-[Section 85](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150086), Children, Young Persons, and Their Families Act 1989
+[Section 85](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150086), Oranga Tamariki Act 1989
 
 ###### (Heading—Form CYPF 2)
 
@@ -13650,6 +13766,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 form CYPF 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 4 form CYPF 13: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -13660,20 +13777,20 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 275](#DLM147578)
 
-[Section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) or [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)), Children, Young Persons, and Their Families Act 1989
+[Section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) or [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)), Oranga Tamariki Act 1989
 
 ###### (Front page—Form CYPF 1)
 
 I, \[*full name*\], apply—
 
-- (\*(a) under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Children, Young Persons, and Their Families Act 1989 for an approval authorising the continued detention of \[*full name*\] in secure care.
-- (\*(b) without notice under [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) of the Children, Young Persons, and Their Families Act 1989 for an order authorising the continued detention of \[*full name*\] in secure care.
-- (\*(c) under [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) of the Children, Young Persons, and Their Families Act 1989 for the renewal of an approval granted under section 376(1) of that Act authorising the continued detention of \[*full name*\] in secure care.
-- (\*(d) under [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) of the Children, Young Persons, and Their Families Act 1989 for a review of the decision of the Family Court (*or* Youth Court *or* District Court)—
+- (\*(a) under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Oranga Tamariki Act 1989 for an approval authorising the continued detention of \[*full name*\] in secure care.
+- (\*(b) without notice under [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) of the Oranga Tamariki Act 1989 for an order authorising the continued detention of \[*full name*\] in secure care.
+- (\*(c) under [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) of the Oranga Tamariki Act 1989 for the renewal of an approval granted under section 376(1) of that Act authorising the continued detention of \[*full name*\] in secure care.
+- (\*(d) under [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) of the Oranga Tamariki Act 1989 for a review of the decision of the Family Court (*or* Youth Court *or* District Court)—
   - (\*(i) to grant an approval under [section 376](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care.
   - (\*(ii) to grant a renewal of an approval under section 376 of that Act authorising the continued detention of \[*full name*\] in secure care.
   - (\*(iii) to impose conditions under section 376 (*or* section 377) of that Act relating to the continued detention of \[*full name*\] in secure care.
-- (\*(e) on notice (*or* without notice) under [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Children, Young Persons, and Their Families Act 1989 for a review of the decision of the Director-General to place \[*full name*\] in secure care.
+- (\*(e) on notice (*or* without notice) under [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Oranga Tamariki Act 1989 for a review of the decision of the Director-General to place \[*full name*\] in secure care.
 
 |  |
 | --- |
@@ -13719,6 +13836,7 @@ If this is an application under [section 371](../../../act/public/1989/24-childr
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 form CYPF 14: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 4 form CYPF 14: amended, on 21 October 2002, pursuant to [section 11(5)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -13729,7 +13847,7 @@ If this is an application under [section 371](../../../act/public/1989/24-childr
 
 [r 275](#DLM147578)
 
-[Section 371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [section 377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)), Children, Young Persons, and Their Families Act 1989
+[Section 371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [section 377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)), Oranga Tamariki Act 1989
 
 ###### (Heading—Form CYPF 2)
 
@@ -13754,6 +13872,12 @@ If you wish to appear at the hearing of the application, either to support or to
 At any hearing of the matter, you are entitled to appear and be heard as a party to the application, and you may have a barrister or solicitor acting for you. You may be entitled to legal aid in the proceedings. You must contact a lawyer as soon as possible if you wish to have legal representation.
 
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 15: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151500"></a>
 
@@ -14993,7 +15117,7 @@ This order protects the following person(s):
       - (A) that is reasonably necessary in any emergency; or
       - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
       - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+      - (D) that is necessary for the purposes of attending a family group conference under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
       - (E) that is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
 |  |
@@ -15263,6 +15387,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form DV 14: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
@@ -15403,7 +15528,7 @@ This order protects the following person(s):
       - (A) that is reasonably necessary in any emergency; or
       - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
       - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+      - (D) that is necessary for the purposes of attending a family group conference under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
       - (E) that is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
 |  |
@@ -15612,6 +15737,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 <details><summary>Amendment history</summary>
 
 - Schedule 5 form DV 15 heading: amended, on 1 July 2010, by [rule 7(1)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Schedule 5 form DV 15: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
@@ -20585,7 +20711,7 @@ I make this application in my capacity as—
 
 - (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
 - (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
-- (\*(c) a social worker employed by the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+- (\*(c) a social worker employed by the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 - (\*(d) a medical practitioner.
 - (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the court has jurisdiction in accordance with [section 6](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126577) of the Act.
 - (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
@@ -20652,6 +20778,7 @@ If the court makes an order, it will be required to specify in it a date by whic
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 8: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 9 form PPPR 8: amended, on 7 August 2008, by [rule 28](../2008/207-family-courts-amendment-rules-2008.md#DLM1425839) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 8: amended, on 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
 - Schedule 9 form PPPR 8: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -20793,7 +20920,7 @@ I make this application in my capacity as—
 
 - (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
 - (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
-- (\*(c) a social worker employed by the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+- (\*(c) a social worker employed by the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 - (\*(d) a medical practitioner.
 - (\*(e) a trustee corporation.
 - (\*(f) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the court has jurisdiction in accordance with [section 25](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127004) of the Act.
@@ -20861,6 +20988,7 @@ If the court makes an order, it will be required to specify a date by which the 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 9 form PPPR 11: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -20995,7 +21123,7 @@ I make this application in my capacity as—
 
 - (\*(a) a \[*specified relative*\] of \[*name of the person in respect of whom the application is made*\].
 - (\*(b) the attorney of \[*name of the person in respect of whom the application is made*\].
-- (\*(c) a social worker employed by the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+- (\*(c) a social worker employed by the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 - (\*(d) a medical practitioner.
 - (\*(e) a representative of \[*name of group*\], being a group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the court has jurisdiction in accordance with both [sections 6](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126577) and [25](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127004) of the Protection of Personal and Property Rights Act 1988.
 - (\*(f) the superintendent (*or* licensee *or* supervisor *or* other person in charge) of \[*name of institution*\], being the hospital (*or* home *or* other institution) in which \[*name of the person in respect of whom the application is made*\] is a patient (*or* resident).
@@ -21071,6 +21199,7 @@ If the court makes an order, it will be required to specify a date by which the 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 13: amended, on 7 August 2008, by [rule 30(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425841) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 13: amended, on 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
@@ -22633,7 +22762,7 @@ Date of notification in *Gazette*: 23 January 2014.
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a reprint of the Family Court Rules 2002 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -22644,6 +22773,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [sections 254–255](../../../act/public/2016/49-district-court-act-2016.md#DLM6942669)
 
