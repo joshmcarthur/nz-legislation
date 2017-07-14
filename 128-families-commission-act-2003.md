@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Families Commission Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/128-families-commission-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/128-families-commission-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/128/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/128-families-commission-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/128-families-commission-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/128/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2014
+**Version as at:** 14 July 2017
 
 **Assent:** 17 December 2003
 
@@ -249,7 +249,7 @@ In the exercise and performance of its powers and functions, the Commission must
 
 - (a) spouses, civil union partners, and de facto partners:
 - (b) parents, fathers, and mothers:
-- (c) children and young persons (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989), and older persons who are under the age of 18 years:
+- (c) children and young persons (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989), and older persons who are under the age of 18 years:
 - (d) grandparents and the elderly:
 - (e) caregivers:
 - (f) men and women:
@@ -262,6 +262,7 @@ In the exercise and performance of its powers and functions, the Commission must
 
 - Section 13(1): amended, on 25 March 2014, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 13(2)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 13(2)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1133,6 +1134,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Families Commission Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/9-families-commission-amendment-act-2014.md) (2014 No 9)
 
