@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # Crown Prosecution Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/178/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/178/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 387(1)(a) to (c)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Criminal Procedure Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Crown Law Office.
+
+Pursuant to [section 387(1)(a) to (c)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -44,15 +52,22 @@ These regulations come into force on 1 July 2013.
 
 **Act** means the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902)
 
-**child** has the meaning given by [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989
+**child** has the meaning given by [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
 **Crown prosecution notice** means a notice filed under [section 189](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360323) of the Act
 
 **notice period** means the period referred to in [sections 190(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360324), [191(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865766), and [192(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360325) of the Act
 
-**young person** has the meaning given by [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
+**young person** has the meaning given by [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989.
 
 (2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in these regulations has the meaning given by the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **child**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 3(1) **young person**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM5193832"></a>
 
@@ -125,29 +140,29 @@ The Solicitor-General must assume responsibility for proceedings that are Crown 
 | [s 118](../../../act/public/1961/43-crimes-act-1961.md#DLM329010) | Assisting escape of prisoners of war or internees |
 | [s 129(1)\*](../../../act/public/1961/43-crimes-act-1961.md#DLM329070) | Attempted sexual violation |
 | [s 129(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM329070) | Assault with intent to commit sexual violation |
-| [s 130\*](../../../act/public/1961/43-crimes-act-1961.md#DLM329081) | Incest |
+| [s 130](../../../act/public/1961/43-crimes-act-1961.md#DLM329081)\* | Incest |
 | [s 131(1)\*](../../../act/public/1961/43-crimes-act-1961.md#DLM329085) | Sexual connection with dependent family member under 18 |
 | [s 131(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM329085) | Attempted sexual connection with dependent family member under 18 |
-| [s 131B†](../../../act/public/1961/43-crimes-act-1961.md#DLM329200) | Meeting young person following sexual grooming, etc |
+| [s 131B](../../../act/public/1961/43-crimes-act-1961.md#DLM329200)† | Meeting young person following sexual grooming, etc |
 | [s 132(2)\*](../../../act/public/1961/43-crimes-act-1961.md#DLM329203) | Attempted sexual connection with child under 12 |
 | [s 132(3)](../../../act/public/1961/43-crimes-act-1961.md#DLM329203) | Indecent act on child under 12 |
-| [s 133‡](../../../act/public/1961/43-crimes-act-1961.md#DLM329208) | Indecency with girl under 12 |
+| [s 133](../../../act/public/1961/43-crimes-act-1961.md#DLM329208)‡ | Indecency with girl under 12 |
 | [s 134(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM329212) | Sexual connection with young person under 16 |
 | [s 134(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM329212) | Attempted sexual connection with young person under 16 |
 | [s 138(1)\*](../../../act/public/1961/43-crimes-act-1961.md#DLM329227) | Exploitative sexual connection with person with significant impairment |
 | [s 138(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM329227) | Attempted exploitative sexual connection with person with significant impairment |
-| [s 140‡](../../../act/public/1961/43-crimes-act-1961.md#DLM329236) | Indecency with boy under 12 |
-| [s 142‡](../../../act/public/1961/43-crimes-act-1961.md#DLM329251) | Anal intercourse |
-| [s 144A§](../../../act/public/1961/43-crimes-act-1961.md#DLM329264) | Sexual conduct with children and young people outside New Zealand |
+| [s 140](../../../act/public/1961/43-crimes-act-1961.md#DLM329236)‡ | Indecency with boy under 12 |
+| [s 142](../../../act/public/1961/43-crimes-act-1961.md#DLM329251)‡ | Anal intercourse |
+| [s 144A](../../../act/public/1961/43-crimes-act-1961.md#DLM329264)§ | Sexual conduct with children and young people outside New Zealand |
 | [s 144C](../../../act/public/1961/43-crimes-act-1961.md#DLM329270) | Organising or promoting child sex tours |
-| [s 151∥](../../../act/public/1961/43-crimes-act-1961.md#DLM329292) | Duty to provide the necessaries of life |
-| [s 152∥](../../../act/public/1961/43-crimes-act-1961.md#DLM329293) | Duty of parent or guardian to provide necessaries |
+| [s 151](../../../act/public/1961/43-crimes-act-1961.md#DLM329292)∥ | Duty to provide the necessaries of life |
+| [s 152](../../../act/public/1961/43-crimes-act-1961.md#DLM329293)∥ | Duty of parent or guardian to provide necessaries |
 | [s 153](../../../act/public/1961/43-crimes-act-1961.md#DLM329294) | Duty of employers to provide necessaries |
 | [s 176](../../../act/public/1961/43-crimes-act-1961.md#DLM329328) | Accessory after the fact to murder |
 | [s 180](../../../act/public/1961/43-crimes-act-1961.md#DLM329348) | Suicide pact |
 | [s 181](../../../act/public/1961/43-crimes-act-1961.md#DLM329350) | Concealing dead body of child |
 | [s 186](../../../act/public/1961/43-crimes-act-1961.md#DLM329362) | Supplying means of procuring abortion |
-| [s 195∥](../../../act/public/1961/43-crimes-act-1961.md#DLM329384) | Cruelty to a child |
+| [s 195](../../../act/public/1961/43-crimes-act-1961.md#DLM329384)∥ | Cruelty to a child |
 | [s 195](../../../act/public/1961/43-crimes-act-1961.md#DLM329384) | Ill-treatment or neglect of child or vulnerable adult (where the offence entails an omission that gives rise to complex causation issues or results in grievous bodily harm) |
 | [s 195A](../../../act/public/1961/43-crimes-act-1961.md#DLM4360818) | Failure to protect child or vulnerable adult |
 | [s 198A(2)](../../../act/public/1961/43-crimes-act-1961.md#DLM329392) | Using firearm with intent to resist lawful arrest or detention |
@@ -218,26 +233,24 @@ The Solicitor-General must assume responsibility for proceedings that are Crown 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5193837"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which are made under [section 387(1)(a) to (c)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Criminal Procedure Act 2011 (the **Act**), come into force on 1 July 2013.
-
-*[Regulation 3](#DLM5193821)* relates to interpretation.
-
-*[Regulation 4](#DLM5193832)* provides that certain proceedings are Crown prosecutions for the purposes of the Act. The Solicitor-General must assume responsibility for and conduct every Crown prosecution.
-
-*[Regulation 5](#DLM5193833)* prescribes the time or stage at which the Solicitor-General must assume responsibility for Crown prosecutions.
-
-*[Regulation 6](#DLM5193834)* prescribes, for proceedings referred to in *[regulation 4(1)(a), (b), (c), (e), and (2)(b)](#DLM5193832)*, the periods within which the Solicitor-General or a Crown prosecutor may file a notice to amend any charge, to add a new charge, or to withdraw a charge. No notice period is prescribed for a proceeding referred to in *regulation 4(1)(d)*.
-
-The *[Schedule](#DLM5193812)* sets out offences listed for the purposes of *[regulation 4(1)(b)](#DLM5193832)*.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Crown Law Office.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Crown Prosecution Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
