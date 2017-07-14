@@ -9,11 +9,19 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2016-10-17C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 July 2017
 
 **Assent:** 17 October 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -202,10 +210,16 @@ The court has the following divisions:
 
 - (a) a general division, to exercise the ordinary civil and criminal jurisdiction of the court, including common law and equitable jurisdiction and admiralty jurisdiction:
 - (b) a division known as the Family Court, to exercise the jurisdiction conferred by [section 11](../1980/161-family-courts-act-1980.md#DLM42279) of the Family Court Act 1980:
-- (c) a division known as the Youth Court, to exercise the jurisdiction conferred by [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989:
+- (c) a division known as the Youth Court, to exercise the jurisdiction conferred by [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Oranga Tamariki Act 1989:
 - (d) a division known as the Disputes Tribunal, to exercise the jurisdiction conferred by [section 10](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunal Act 1988 and a provision of any other enactment.
 
 1947 No 16 [s 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Court offices
 
@@ -325,7 +339,7 @@ A person may be appointed as a Judge if—
 
 (2) A Judge must not undertake any other paid employment or hold any other office (whether paid or not) without the approval of the Chief District Court Judge.
 
-(3) However, subsection (1) does not apply to another office if an enactment permits or requires the office to be held by a Judge.
+(3) However, subsection (2) does not apply to another office if an enactment permits or requires the office to be held by a Judge.
 
 (4) The Chief District Court Judge may approve other employment or any other office only if he or she is satisfied that the other employment or office is consistent with judicial office.
 
@@ -358,9 +372,15 @@ A person may be appointed as a Judge if—
 - (a) hearing and determining proceedings in the court; and
 - (b) exercising the powers conferred by this Act or any other enactment on the court or Judges of the court.
 
-(3) Nothing in subsection (1) limits [section 436](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155051) of the Children, Young Persons, and Their Families Act 1989.
+(3) Nothing in subsection (1) limits [section 436](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155051) of the Oranga Tamariki Act 1989.
 
 1947 No 16 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6942297"></a>
 
@@ -531,9 +551,15 @@ A Judge may resign from office at any time by written notice to the Attorney-Gen
 
 (3) Before advising the Governor-General to make an appointment under subsection (1), the Attorney-General must have received a certificate signed by the Chief District Court Judge certifying that the appointment is necessary for the proper conduct of the court.
 
-(4) Despite [section 435](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155048) of the Children, Young Persons, and Their Families Act 1989, any person appointed under subsection (1) may at the same time or at any subsequent time during the term of that person’s appointment be designated as a Youth Court Judge, and the designation takes effect during any period when and in any place where that person is entitled to act as a Judge.
+(4) Despite [section 435](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155048) of the Oranga Tamariki Act 1989, any person appointed under subsection (1) may at the same time or at any subsequent time during the term of that person’s appointment be designated as a Youth Court Judge, and the designation takes effect during any period when and in any place where that person is entitled to act as a Judge.
 
 (5) In this section, **former Judge** means a person who has retired or resigned from holding office as a District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6942315"></a>
 
@@ -703,9 +729,15 @@ A Community Magistrate must not—
 - (e) be an officer of the High Court or of the District Court; or
 - (f) be a party to a prison management contract entered into under [section 198(1)](../2004/50-corrections-act-2004.md#DLM297118) of the Corrections Act 2004 or to a security contract entered into under [section 166](../2004/50-corrections-act-2004.md#DLM296556) of the Corrections Act 2004; or
 - (g) be a security officer as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004; or
-- (h) be a social worker as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
+- (h) be a social worker as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989.
 
 1947 No 16 [s 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45(h): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Immunity for Community Magistrates
 
@@ -9417,12 +9449,20 @@ The appointment under [section 4(2A)](https://github.com/joshmcarthur/nz-legisla
 
 The [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) must be treated as having been made under [section 228](#DLM6942629) and on the commencement of this schedule continue in force with the title of the District Court Rules 2014.
 
-**Legislative history**
+**Reprints notes**
 
-2016-09-14 Divided from Judicature Modernisation Bill (Bill 178–2) as Bill 178–3B
+### 1 General
 
-2016-10-11 Third reading
+This is a reprint of the District Court Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-10-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
