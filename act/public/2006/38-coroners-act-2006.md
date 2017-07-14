@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 29 August 2006
 
@@ -205,9 +205,9 @@ In this Act, unless the context otherwise requires,—
 **death in official custody or care** means the death of any of the following:
 
 - (a) a patient who is required to be detained in an institution pursuant to an order under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) of the Alcoholism and Drug Addiction Act 1966 (whether or not the death occurred in the institution):
-- (b) a child or young person who has been placed in a residence within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) or [364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989 (whether or not the death occurred in the residence):
+- (b) a child or young person who has been placed in a residence within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) or [364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989 (whether or not the death occurred in the residence):
 - (c) a child or young person who—
-  - (i) is in the custody or care of an iwi social service, a cultural social service, a residential disability care operator, or the director of a child and family support service pursuant to [section 43](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150012), [78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [101](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420), [102](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150423), [110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441), [139](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151023), [140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026), [141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029), [142](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151035), [234](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [238](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948), or [345](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154077) of the Children, Young Persons, and Their Families Act 1989; or
+  - (i) is in the custody or care of an iwi social service, a cultural social service, a residential disability care operator, or the director of a child and family support service pursuant to [section 43](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150012), [78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [101](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420), [102](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150423), [110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441), [139](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151023), [140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026), [141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029), [142](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151035), [234](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [238](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948), or [345](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154077) of the Oranga Tamariki Act 1989; or
   - (ii) is in the charge of any person or organisation pursuant to [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
 - (d) a patient within the meaning of [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (whether or not the death occurred in the hospital concerned):
 - (e) a care recipient or proposed care recipient within the meaning of [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (whether or not the death occurred in the facility concerned):
@@ -331,6 +331,8 @@ In this Act, unless the context otherwise requires,—
 - Section 9 **chief coroner**: replaced, on 21 July 2016, by [section 7(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **death**: amended, on 21 July 2016, by [section 7(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **death in official custody or care**: replaced, on 21 July 2016, by [section 7(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **death in official custody or care** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 9 **death in official custody or care** paragraph (c)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 9 **dentist**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **designated coroner**: replaced, on 21 July 2016, by [section 7(4)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **expert**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -3765,6 +3767,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
