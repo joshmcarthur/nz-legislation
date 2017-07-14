@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 16 September 2008
 
@@ -642,7 +642,7 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **criminal prosecution proceedings** against a person in respect of the offence for which particulars were taken, means proceedings—
 
-- (a) commenced against the person in respect of that offence or offences including that offence under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (alone or, if the person is a child or a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989, in conjunction with that Act); and
+- (a) commenced against the person in respect of that offence or offences including that offence under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (alone or, if the person is a child or a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989, in conjunction with that Act); and
 - (b) some or all of which (for example, any pre-trial proceedings) are heard or determined, at first instance, in the District Court, the High Court, or the Youth Court, or a combination of those courts
 
 **the offence for which the particulars were taken** includes (without limitation) an offence that arose from the same event or series of events as, and that replaces, that offence.
@@ -652,6 +652,7 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 30 August 2011 (applying at all times from 1 October 2008), by [section 6](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937722) of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
+- Section 34(3) **criminal prosecution proceedings** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 34(3) **criminal prosecution proceedings** paragraph (a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 34(3) **criminal prosecution proceedings** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 34(3) **criminal prosecution proceedings** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -665,14 +666,16 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 - (a) the person admits to, and completes a programme of diversion (being a programme conducted by the Police) for, the offence for which the particulars were taken:
-- (b) the person is convicted of the offence for which the particulars were taken (for example, by virtue of the District Court or the High Court entering a conviction, or the Youth Court entering a conviction and making an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989):
-- (c) the Youth Court makes an order under any of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 in respect of the person and the offence for which the particulars were taken:
+- (b) the person is convicted of the offence for which the particulars were taken (for example, by virtue of the District Court or the High Court entering a conviction, or the Youth Court entering a conviction and making an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989):
+- (c) the Youth Court makes an order under any of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989 in respect of the person and the offence for which the particulars were taken:
 - (d) the person is discharged under [section 106](../2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002 in respect of the offence for which the particulars were taken.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 30 August 2011 (applying at all times from 1 October 2008), by [section 6](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937722) of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
+- Section 34A(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 34A(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 34A(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3515,6 +3518,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Policing (Cost Recovery) Amendment Act 2016](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117702) (2016 No 81)
 
