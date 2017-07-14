@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Former title:** District Courts Rules 2014
 
@@ -216,10 +216,16 @@ to **file**, in relation to a document, means to lodge the document in the form 
 
 - (a) proceedings in the Family Court; or
 - (b) proceedings in the District Court acting under—
-  - (i) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989; or
+  - (i) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989; or
   - (ii) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980.
 
 [HCR 1.4(1)–(3)](../2016/225-high-court-rules-2016.md#DLM6951195); SR 2009/257 [r 1.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.5(2)(b)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6115771"></a>
 
@@ -18746,6 +18752,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 246](../../../act/public/2016/49-district-court-act-2016.md#DLM6942656), [247](../../../act/public/2016/49-district-court-act-2016.md#DLM6942657)
 
