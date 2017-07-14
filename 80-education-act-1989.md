@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 29 September 1989
 
@@ -1713,20 +1713,22 @@ If a student has been suspended, the student, the student's parents, and their r
 
 #### 18A Recommendation that student should attend particular school
 
-(1) The Secretary may, on the recommendation of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), direct the board of a State school to enrol at the school any person; and in that case the board must do so.
+(1) The Secretary may, on the recommendation of the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), direct the board of a State school to enrol at the school any person; and in that case the board must do so.
 
 (2) No direction may be given under subsection (1) unless the Secretary has taken all reasonable steps to consult—
 
 - (a) the person's parents; and
 - (b) the board of the school concerned; and
-- (c) the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), and any other person or organisation that, in the Secretary's opinion, may be interested in, or able to advise on or help with, the person's education or welfare.
+- (c) the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), and any other person or organisation that, in the Secretary's opinion, may be interested in, or able to advise on or help with, the person's education or welfare.
 
 (3) A board must comply with a direction under subsection (1), and the direction overrides the provisions of any enrolment scheme the school may have in place.
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 18A(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(1): amended, on 8 July 2000, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 18A(2)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(3): replaced, on 8 July 2000, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
@@ -1877,7 +1879,7 @@ and may be revoked under this section accordingly.
 
 (2) The Secretary shall not exempt under subsection (1) any person who has neither completed the work of form 2 nor enrolled for a class above form 2.
 
-(3) The Secretary shall tell the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087) the name and address of every person exempted under subsection (1).
+(3) The Secretary shall tell the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087) the name and address of every person exempted under subsection (1).
 
 (4) If satisfied that it is in the best interests of any person to do so, the Secretary may revoke the person's certificate under subsection (1).
 
@@ -1886,26 +1888,27 @@ and may be revoked under this section accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 22(1): amended, on 1 January 1993, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 22(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 22(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
 <a id="DLM178235"></a>
 
-#### 22A Secretary may exempt from enrolment persons placed in residence or programme under Children, Young Persons, and Their Families Act 1989
+#### 22A Secretary may exempt from enrolment persons placed in residence or programme under Oranga Tamariki Act 1989
 
-(1) On an application from the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), the Secretary may, by a certificate given to the chief executive of that department, exempt a person from the requirements of [section 20](#DLM178225) if satisfied that the requirements set out in subsection (2) have been met.
+(1) On an application from the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), the Secretary may, by a certificate given to the chief executive of that department, exempt a person from the requirements of [section 20](#DLM178225) if satisfied that the requirements set out in subsection (2) have been met.
 
 (2) The requirements referred to in subsection (1) are that the person—
 
 - (a) has been placed—
-  - (i) in a residence established under [section 364](24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989; or
+  - (i) in a residence established under [section 364](24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989; or
   - (ii) in a residential programme instituted by, and operated under contract with, the chief executive of that department where the person would otherwise be in a residence established under [section 364](24-children-young-persons-and-their-families-act-1989.md#DLM154320) of that Act; and
 - (b) will receive education services appropriate to the person's needs.
 
 (3) The Secretary may at any time revoke a certificate granted under subsection (1)—
 
-- (a) on notification by the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087) that the person exempted has been released from a residence other than for a temporary period; or
+- (a) on notification by the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087) that the person exempted has been released from a residence other than for a temporary period; or
 - (b) if the Secretary is no longer satisfied that the person exempted meets the requirements of subsection (2); or
 - (c) at the request of the chief executive of that department and if satisfied that an exemption from [section 20](#DLM178225) is no longer required.
 
@@ -1914,6 +1917,10 @@ and may be revoked under this section accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 22A: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 22A heading: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 22A(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 22A(2)(a)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 22A(3)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2170,7 +2177,7 @@ commits an offence, and is liable on conviction to a fine not exceeding an amoun
 
 (2) Notwithstanding subsection (1), a fine imposed for an offence against that subsection shall not exceed $300 for a first offence against the subsection (or [section 120(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964), or $3,000 for a second or subsequent offence.
 
-(3) The imposition of a penalty under this section does not affect or restrict the operation of any provision of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+(3) The imposition of a penalty under this section does not affect or restrict the operation of any provision of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 1964 No 135[ss 119(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
@@ -2181,6 +2188,7 @@ commits an offence, and is liable on conviction to a fine not exceeding an amoun
 - Section 29(1): amended, on 17 December 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 - Section 29(2): amended, on 17 December 2008, by [section 5(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 - Section 29(2): amended, on 17 December 2008, by [section 5(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
+- Section 29(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -5788,7 +5796,7 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 
 - (a) for the time being specified in [Schedule 5](#DLM187696); or
 - (b) a correspondence school; or
-- (c) an institution (other than an institution that is part of a school) situated in a health camp, an institution under the control of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), or a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001)
+- (c) an institution (other than an institution that is part of a school) situated in a health camp, an institution under the control of the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087), or a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001)
 
 **State school** means an institution that is a primary school, a composite school, or a secondary school; and,—
 
@@ -5833,6 +5841,7 @@ has no immediate caregiver.
 - Section 92(1) **principal**: amended, on 20 May 2010, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) **secondary school**: inserted, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) **Secretary**: replaced, on 1 January 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 92(1) **special institution** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 92(1) **special institution** paragraph (c): amended, on 20 May 2010, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) **special institution** paragraph (c): amended, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 92(1) **special institution** paragraph (c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -20398,7 +20407,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) registered schools (within the meaning of [section 2(1)](#DLM175965)):
 - (b) hostels (within the meaning of [section 2(1)](#DLM175965)):
-- (c) residences (within the meaning of [section 2(1)](24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989):
+- (c) residences (within the meaning of [section 2(1)](24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
 - (d) institutions under the control of the Ministry of Health or a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000:
 - (e) hospital care institutions (within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120598) of the Health and Disability Services (Safety) Act 2001):
 - (f) children's health camps operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development:
@@ -20423,6 +20432,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 310: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 310(2)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 310(2)(ha): inserted, on 21 December 2010, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)(a): amended, on 21 December 2010, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)(b)(i): amended, on 21 December 2010, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
@@ -28231,6 +28241,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Education (Update) Amendment Act 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) (2017 No 20)
 
