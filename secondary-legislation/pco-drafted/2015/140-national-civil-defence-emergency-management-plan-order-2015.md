@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -1594,14 +1594,20 @@ The principles applying to the delivery of welfare services are to—
 
 #### 70 Care and protection services for children and young people
 
-(1) At the national and CDEM Group levels, the Ministry of Social Development, through Child, Youth and Family, is the agency responsible for planning the delivery and co-ordination of statutory care and protection services to those children and young people who have been identified (after registration) as being separated from their parents, legal guardians, or usual caregivers during an emergency.
+(1) At the national and CDEM Group levels, the Ministry of Social Development, through the Ministry for Vulnerable Children, Oranga Tamariki, is the agency responsible for planning the delivery and co-ordination of statutory care and protection services to those children and young people who have been identified (after registration) as being separated from their parents, legal guardians, or usual caregivers during an emergency.
 
 (2) To provide these services, support from the following agencies at both the national and CDEM Group levels may be required:
 
 - (a) the Ministry of Education, to work with education providers to ensure continuity of care to children and young people at educational facilities during an emergency (a handover of care to the New Zealand Police, or another appropriate agency, will occur for those children and young people who cannot be reunited with their parent, guardian, or other approved person within a reasonable time frame); and
-- (b) the New Zealand Police, as the agency responsible for a process to co-ordinate inquiries (where inquiries have been made by responding agencies in relation to establishing contact between a child or young person and their family, whānau, or usual caregiver and have not been successful, and the child’s or young person's physical or mental well-being is, or is likely to be, impaired, the New Zealand Police will exercise their powers under [section 48](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150022) (unaccompanied children and young persons) of the Children, Young Persons, and Their Families Act 1989); and
+- (b) the New Zealand Police, as the agency responsible for a process to co-ordinate inquiries (where inquiries have been made by responding agencies in relation to establishing contact between a child or young person and their family, whānau, or usual caregiver and have not been successful, and the child’s or young person's physical or mental well-being is, or is likely to be, impaired, the New Zealand Police will exercise their powers under [section 48](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150022) (unaccompanied children and young persons) of the Oranga Tamariki Act 1989); and
 - (c) the New Zealand Red Cross, to support and supervise unaccompanied children during emergencies, as required, and to notify the New Zealand Police as soon as practicable; and
 - (d) Te Puni Kōkiri (national and regional offices), to provide independent advice and support to iwi, hapū, whānau, and other Māori communities and to work with central and local government authorities to reconnect tamariki and rangatahi who have become separated from their usual carers during an emergency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 70(2)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6486733"></a>
 
@@ -3331,6 +3337,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
