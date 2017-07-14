@@ -10,9 +10,9 @@ gazetted: "1996-06-13"
 
 # Domestic Violence Rules 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2015-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2015
+**Version as at:** 14 July 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -490,7 +490,7 @@ SR 1983/31 r 17
 
 (4) Nothing in this rule applies to an application made, on behalf of any person, by a representative, where the application is intended to be made by the representative applying in person.
 
-1908 No 89 Schedule 2 [r 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1991/132 r 13; SR 1992/109 [r 260](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+1908 No 89 Schedule 2 r 237; SR 1991/132 r 13; SR 1992/109 [r 260](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -956,7 +956,7 @@ SR 1983/31 r 27(4); SR 1992/109 [r 214](https://github.com/joshmcarthur/nz-legis
 
 (4) Where a document is served under [rule 46(c)](#DLM212979), the lawyer to whom the document was sent or transmitted must, on receiving the document, immediately give to the person by whom the document was served an acknowledgment, in writing or by facsimile transmission, that the document has been received and must include in that acknowledgment a statement of the date of service.
 
-1908 No 89 Schedule 2 [r 206A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1991/132 r 12; SR 1992/109 [r 233](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+1908 No 89 Schedule 2 r 206A; SR 1991/132 r 12; SR 1992/109 [r 233](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <a id="DLM212981"></a>
 
@@ -3089,7 +3089,7 @@ It is a condition of this order that—
     - (i) as is reasonably necessary in any emergency; or
     - (ii) as is permitted under any order or written agreement relating to custody of, or access to, any minor; or
     - (iii) as is permitted under any special condition of this protection order; or
-    - (iv) as is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+    - (iv) as is necessary for the purposes of attending a family group conference under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
     - (v) as is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
 \*\**The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf*
@@ -3334,6 +3334,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form DV 16: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 form DV 16: amended, on 1 October 2014, by [rule 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) of the Domestic Violence Amendment Rules 2014 (LI 2014/215).
 - Schedule 1 form DV 16: amended, on 1 October 2014, by [rule 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) of the Domestic Violence Amendment Rules 2014 (LI 2014/215).
 - Schedule 1 form DV 16: amended, on 1 October 2014, by [rule 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) of the Domestic Violence Amendment Rules 2014 (LI 2014/215).
@@ -3409,7 +3410,7 @@ It is a condition of this order that—
     - (i) as is reasonably necessary in any emergency; or
     - (ii) as is permitted under any order or written agreement relating to custody of, or access to, any minor; or
     - (iii) as is permitted under any special condition of this protection order; or
-    - (iv) as is necessary for the purposes of attending a family group conference under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+    - (iv) as is necessary for the purposes of attending a family group conference under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
     - (v) as is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
 
 *\*\*The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf*
@@ -3618,6 +3619,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form DV 17: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 form DV 17: amended, on 1 October 2014, by [rule 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) of the Domestic Violence Amendment Rules 2014 (LI 2014/215).
 - Schedule 1 form DV 17: amended, on 1 October 2014, by [rule 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) of the Domestic Violence Amendment Rules 2014 (LI 2014/215).
 - Schedule 1 form DV 17: amended, on 1 October 2014, by [rule 18(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) of the Domestic Violence Amendment Rules 2014 (LI 2014/215).
@@ -4847,6 +4849,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Domestic Violence Amendment Rules 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/156-domestic-violence-amendment-rules-2015.md) (LI 2015/156)
 
