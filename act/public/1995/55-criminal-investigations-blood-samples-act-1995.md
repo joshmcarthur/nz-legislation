@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -129,7 +129,7 @@ and **convicted** has a corresponding meaning
 
 **imprisonable offence** means an offence punishable by a term of imprisonment; and includes an offence punishable by imprisonment for life
 
-**independent adult** has the meaning given to it in section 2A
+**independent adult** has the meaning given to it in [section 2A](#DLM3218120)
 
 **juvenile compulsion order** means an order made under [section 23](#DLM369098)
 
@@ -314,7 +314,7 @@ This Act binds the Crown.
 (1) For the purposes of [section 4](#DLM369021) and [Part 3](#DLM369243), a person is **detained under a sentence of imprisonment** if he or she has been convicted of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule and in relation to that offence he or she is detained under a sentence of imprisonment—
 
 - (a) in a prison; or
-- (b) in a residence administered by the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (b) in a residence administered by the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (c) in, or on leave from, a hospital—
   - (i) under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
   - (ii) following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
@@ -341,6 +341,7 @@ This Act binds the Crown.
 - Section 4A: inserted, on 15 April 2004, by [section 8](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221483) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 4A(1): amended, on 5 December 2013, by [section 4(1)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 4A(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4A(1)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4A(1)(c): substituted, on 1 September 2004, by [section 50(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4A(1)(d): added, on 1 September 2004, by [section 50(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4A(2)(a): amended, on 5 December 2013, by [section 4(2)(a)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
@@ -511,7 +512,7 @@ Subject to [section 8](#DLM369050), every notice given pursuant to [section 6(2)
 - (a) applies in respect of a suspect who is a child or was a child at the time the offence in relation to which the request is made was committed; or
 - (b) makes a person of the kind referred to in paragraph (a) capable of consenting to the taking of a bodily sample in response to a request made under that section.
 
-(1A) However, a suspect who is a child, or was a child at the time the offence is alleged to have been committed, may consent to the taking of a buccal sample as a result of a [Part 2A](#DLM3219800) request if, in accordance with [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989, he or she may not be lawfully prosecuted under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) for that offence.
+(1A) However, a suspect who is a child, or was a child at the time the offence is alleged to have been committed, may consent to the taking of a buccal sample as a result of a [Part 2A](#DLM3219800) request if, in accordance with [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Oranga Tamariki Act 1989, he or she may not be lawfully prosecuted under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) for that offence.
 
 (2) Where a suspect request is made under [section 6](#DLM369042) to a suspect who is of or over the age of 14 years but under 17 years, that section and [section 7](#DLM369045) shall apply subject to the following modifications:
 
@@ -532,6 +533,7 @@ Subject to [section 8](#DLM369050), every notice given pursuant to [section 6(2)
 
 - Section 8(1): substituted, on 15 April 2004, by [section 11(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221488) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 8(1A): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(1A): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 8(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 8(2)(b)(i): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -818,7 +820,7 @@ merely because such an order has previously been sought or made in respect of th
     - (A) that is alleged to have been committed when the suspect was aged 12 or 13 years; and
     - (B) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
   - (iii) an offence (other than murder or manslaughter)—
-    - (A) that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+    - (A) that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Oranga Tamariki Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
     - (B) for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years); and
 - (c) in the case of a suspect who was of or over the age of 14 years at the time the offence in relation to which the application is made was committed,—
   - (i) a suspect request has been made to the suspect in respect of that offence, or a related offence; but
@@ -835,7 +837,7 @@ merely because such an order has previously been sought or made in respect of th
 - (a) the applicant shall serve notice of the application on—
   - (i) the respondent; and
   - (ii) a parent or other person having the care of the respondent; and
-  - (iii) where a lay advocate is for the time being appointed in respect of the respondent under [section 326](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Children, Young Persons, and Their Families Act 1989, that lay advocate; and
+  - (iii) where a lay advocate is for the time being appointed in respect of the respondent under [section 326](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Oranga Tamariki Act 1989, that lay advocate; and
 - (b) the following persons are entitled to appear and to adduce evidence at the hearing of the application:
   - (i) the applicant:
   - (ii) the respondent:
@@ -854,12 +856,14 @@ merely because such an order has previously been sought or made in respect of th
 - Section 18(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)(a): amended, on 5 December 2011, by [section 40(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829302) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(1)(b): substituted, on 1 October 2010, by [section 55(3)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 18(1)(b)(iii)(A): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(1)(c): amended, on 15 April 2004, by [section 15(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221493) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)(c)(ii): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 18(2)(a): amended, on 5 December 2011, by [section 40(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829302) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(2)(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(2)(c): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 18(3)(a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(3)(b)(vii): amended, on 5 December 2011, by [section 40(4)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829302) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
@@ -911,11 +915,17 @@ the Judge shall appoint a lawyer to represent the respondent in the proceedings.
 (3) Where,—
 
 - (a) pursuant to subsection (1), a Judge is required to appoint a lawyer to represent a respondent in any proceedings; and
-- (b) a lawyer has been appointed, pursuant to [section 323](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Children, Young Persons, and Their Families Act 1989, to represent the respondent in any proceedings,—
+- (b) a lawyer has been appointed, pursuant to [section 323](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) of the Oranga Tamariki Act 1989, to represent the respondent in any proceedings,—
 
 the Judge shall, where possible, appoint that lawyer under this section to represent the respondent.
 
 1989 No 24 [s 323](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035)
+
+<details><summary>Amendment history</summary>
+
+- Section 21(3)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM369097"></a>
 
@@ -943,7 +953,7 @@ the Judge shall, where possible, appoint that lawyer under this section to repre
     - (A) that is alleged to have been committed when the respondent was aged 12 or 13 years; and
     - (B) for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
   - (iii) an offence (other than murder or manslaughter)—
-    - (A) that is alleged to have been committed when the respondent was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+    - (A) that is alleged to have been committed when the respondent was aged 12 or 13 years, and was for the purposes of [section 272(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Oranga Tamariki Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
     - (B) for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years); and
 - (c) where the respondent was of or over the age of 14 years at the time the offence in relation to which the application is made was committed,—
   - (i) a suspect request has been made to the respondent in respect of that offence, or a related offence; and
@@ -984,6 +994,7 @@ the Judge shall, where possible, appoint that lawyer under this section to repre
 - Section 23(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)(a): amended, on 5 December 2011, by [section 41](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829303) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 23(1)(b): substituted, on 1 October 2010, by [section 55(4)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839117) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 23(1)(b)(iii)(A): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 23(1)(c): amended, on 15 April 2004, by [section 16(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221494) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)(c)(ii): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)(d): substituted, on 15 April 2004, by [section 16(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221494) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -1111,18 +1122,20 @@ the Judge shall, where possible, appoint that lawyer under this section to repre
 
 #### 24C Authority to obtain buccal sample from suspect
 
-(1) In a criminal investigation in respect of an offence committed or believed to have been committed by a suspect who is a child or was a child at the time the offence was committed and for which, in accordance with [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989, that suspect may not be lawfully prosecuted under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), a buccal sample may be taken from that suspect, for the purposes of the investigation, on behalf of any constable, only if—
+(1) In a criminal investigation in respect of an offence committed or believed to have been committed by a suspect who is a child or was a child at the time the offence was committed and for which, in accordance with [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Oranga Tamariki Act 1989, that suspect may not be lawfully prosecuted under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), a buccal sample may be taken from that suspect, for the purposes of the investigation, on behalf of any constable, only if—
 
 - (a) both the suspect and a parent of the suspect have consented to the taking of a buccal sample under [section 24G](#DLM369237); and
 - (b) the sample is taken in accordance with the procedures set out in [Part 4](#DLM369527).
 
 (2) This section is subject to [section 72](#DLM369832).
 
-(3) Every reference in this Part to an offence for which a suspect who is or was a child at the time the offence was committed may not be lawfully prosecuted is a reference to an offence for which, in accordance with [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Children, Young Persons, and Their Families Act 1989, that suspect may not be lawfully prosecuted under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+(3) Every reference in this Part to an offence for which a suspect who is or was a child at the time the offence was committed may not be lawfully prosecuted is a reference to an offence for which, in accordance with [section 272](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418) of the Oranga Tamariki Act 1989, that suspect may not be lawfully prosecuted under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 <details><summary>Amendment history</summary>
 
 - Section 24C: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24C(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 24C(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1143,7 +1156,7 @@ A constable may request that a suspect give a buccal sample (being a **Part 2A r
 - (a) there is good cause to suspect that the suspect has committed or may have committed an offence for which the suspect may not lawfully be prosecuted (because the suspect is a child or was a child at the time the offence was committed); and
 - (b) the suspect—
   - (i) is under the age of 17 years; and
-  - (ii) is a person in relation to whom an application for a declaration for care or protection may be made on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989 if the suspect’s involvement in the offence tends to be confirmed by the analysis of a buccal sample; and
+  - (ii) is a person in relation to whom an application for a declaration for care or protection may be made on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989 if the suspect’s involvement in the offence tends to be confirmed by the analysis of a buccal sample; and
 - (c) a constable has reasonable grounds to believe that the analysis of a buccal sample from the suspect would tend to confirm or disprove the suspect’s involvement in the commission of the offence.
 
 <details><summary>Amendment history</summary>
@@ -1151,6 +1164,7 @@ A constable may request that a suspect give a buccal sample (being a **Part 2A r
 - Section 24D: inserted, on 15 April 2004, by [section 19](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221499) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 24D: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 24D(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24D(b)(ii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 24D(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1172,7 +1186,7 @@ If a constable makes a Part 2A request, the Police must—
   - (vi) that if the suspect or a parent of the suspect consents to the taking of the buccal sample, he or she may, at any time before the buccal sample is taken, withdraw his or her consent to it being taken; and
   - (vii) that the suspect and any parent of the suspect may wish to consult a lawyer before deciding whether or not to consent to the buccal sample being taken; and
   - (viii) that the suspect or any parent of the suspect is able to consult with any person (not being a constable) that he or she wishes before deciding whether or not to consent to the buccal sample being taken; and
-  - (ix) that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989, but may not be used to prosecute the suspect for any offence.
+  - (ix) that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, but may not be used to prosecute the suspect for any offence.
 
 <details><summary>Amendment history</summary>
 
@@ -1180,6 +1194,7 @@ If a constable makes a Part 2A request, the Police must—
 - Section 24E: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 24E(c)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 24E(c)(viii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 24E(c)(ix): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1199,7 +1214,7 @@ A notice given under [section 24E(a)](#DLM369233) must—
   - (vi) a statement that the suspect and any parent of the suspect may wish to consult a lawyer before consenting to the taking of the buccal sample:
   - (vii) a statement that the suspect or any parent of the suspect is able to consult with any person (not being a constable) that he or she wishes before consenting to the buccal sample being taken:
   - (viii) a statement that, if the suspect or a parent of the suspect consents to the taking of the sample, he or she may, at any time before the buccal sample is taken, withdraw his or her consent to it being taken:
-  - (ix) a statement that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989, but may not be used to prosecute the suspect for any offence:
+  - (ix) a statement that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, but may not be used to prosecute the suspect for any offence:
   - (x) a summary of [section 49A](#DLM369556) relating to who may take the buccal sample:
   - (xi) a statement that a buccal sample may be taken in the presence of a parent:
   - (xii) a summary of [section 52A](#DLM369574) relating to who must be present if the suspect takes a buccal sample himself or herself:
@@ -1213,6 +1228,7 @@ A notice given under [section 24E(a)](#DLM369233) must—
 - Section 24F: inserted, on 15 April 2004, by [section 19](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221499) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 24F(b)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24F(b)(vii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 24F(b)(ix): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1509,9 +1525,9 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 - (ab) any DNA profile derived from a bodily sample taken from a person under [Part 2B](#DLM3219800) if—
   - (i) that person is convicted of the triggering offence, or of a related imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule (unless the conviction is subsequently quashed); and
   - (ii) the offence of which the person is convicted is an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule; and
-  - (iii) in the case of a person who was a young person on the date of the offence, a sentence of imprisonment or of a non-custodial nature is imposed for the offence or the Youth Court makes an order under [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989:
+  - (iii) in the case of a person who was a young person on the date of the offence, a sentence of imprisonment or of a non-custodial nature is imposed for the offence or the Youth Court makes an order under [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989:
 - (ac) any DNA profile derived from a bodily sample taken from a young person under [Part 2B](#DLM3219800) if—
-  - (i) the Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved; and
+  - (i) the Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Oranga Tamariki Act 1989 discharging the charge relating to the offence after finding that the offence was proved; and
   - (ii) the offence in relation to which the order was made is a relevant offence, or a related offence:
 - (b) subject to [section 36](#DLM369278), any DNA profile derived from a bodily sample taken from any person pursuant to this Part.
 
@@ -1523,8 +1539,10 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 - Section 26(ab): inserted, on 6 September 2010, by [section 8(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829259) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(ab)(i): amended, on 5 December 2011, by [section 45(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829310) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(ab)(ii): amended, on 5 December 2011, by [section 45(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829310) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26(ab)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26(ab)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26(ac): inserted, on 6 September 2010, by [section 8(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829259) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26(ac)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26(ac)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26(ac)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -1541,14 +1559,14 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 - (a) the person was a young person on the date of the offence; and
 - (b) any of the following applies:
-  - (i) the Youth Court made an order under 1 or more of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
-  - (ii) the Youth Court made an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 but no court imposed a sentence of imprisonment for the offence; or
+  - (i) the Youth Court made an order under 1 or more of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
+  - (ii) the Youth Court made an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989 but no court imposed a sentence of imprisonment for the offence; or
   - (iii) the District Court (rather than the Youth Court) convicted the person of the offence but did not impose a sentence of imprisonment.
 
 (3) In the case of a profile stored under [section 26(ac)](#DLM369247), the storage of the profile is subject to subsection (4) if—
 
 - (a) the person was a young person on the date of the offence; and
-- (b) the Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
+- (b) the Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Oranga Tamariki Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
 
 (4) The retention periods and effect of certain subsequent offences are as follows:
 
@@ -1589,9 +1607,12 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 6 September 2010, by [section 9](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301426) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26A(2)(b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(2)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26A(2)(b)(ii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(2)(b)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26A(2)(b)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26A(3)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26A(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26A(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1608,7 +1629,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 - (a) before the commencement of this section,—
   - (i) a DNA profile of the person was taken and stored on a DNA databank under [Part 2](#DLM369033) when the person was a young person; and
-  - (ii) the Youth Court made an order in relation to the person under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) or [283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 in relation to an offence but no court imposed a sentence of imprisonment for the offence; and
+  - (ii) the Youth Court made an order in relation to the person under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) or [283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989 in relation to an offence but no court imposed a sentence of imprisonment for the offence; and
 - (b) within 10 years after the date of that order, the person is not convicted of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule.
 
 (2) The person’s DNA profile must be removed from the DNA databank and destroyed if the person applies in writing to the Commissioner requesting the removal of the profile.
@@ -1616,6 +1637,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 <details><summary>Amendment history</summary>
 
 - Section 26B: inserted, on 6 September 2010, by [section 9](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301426) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26B(1)(a)(ii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26B(1)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26B(1)(b): amended, on 5 December 2011, by [section 47](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301440) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
@@ -2256,13 +2278,14 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 - (a) the person to whom the notice relates:
 - (b) if the person to whom the notice relates is under the age of 17 years, a parent or other person having the care of that person:
-- (c) if a lay advocate has been appointed under [section 326](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Children, Young Persons, and Their Families Act 1989 in respect of the person to whom the notice relates, that lay advocate:
+- (c) if a lay advocate has been appointed under [section 326](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Oranga Tamariki Act 1989 in respect of the person to whom the notice relates, that lay advocate:
 - (d) the constable in charge of the Police station where the constable who filed the notice of hearing is stationed.
 
 <details><summary>Amendment history</summary>
 
 - Section 41B: inserted, on 15 April 2004, by [section 23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 41B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 41B(2)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 41B(2)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 41B(2)(d): amended, on 1 October 2008, pursuant to [section 116(a)(v)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -2282,7 +2305,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 - (a) any person who is a parent or other person having the care of the person to whom the databank compulsion notice relates:
 - (b) any lawyer representing a person referred to in paragraph (a):
-- (c) a lay advocate of the person to whom the databank compulsion notice relates, if any has been appointed under [section 326](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Children, Young Persons, and Their Families Act 1989:
+- (c) a lay advocate of the person to whom the databank compulsion notice relates, if any has been appointed under [section 326](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154039) of the Oranga Tamariki Act 1989:
 - (d) with the leave of the Judge, any other person.
 
 (3) The provisions of [sections 21](#DLM369096) and [22](#DLM369097) (which relate to the appointment of a lawyer to represent a respondent who is under the age of 17 years) apply, with any necessary modifications, to a databank compulsion notice hearing if the person to whom the hearing relates is under the age of 17 years.
@@ -2290,6 +2313,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 <details><summary>Amendment history</summary>
 
 - Section 41C: inserted, on 15 April 2004, by [section 23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 41C(2)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2611,7 +2635,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 (1) This section applies to a person in respect of whom a compulsion order has been made, or a databank compulsion notice has been issued, if that person is detained—
 
 - (a) in the custody of the Police; or
-- (b) in the custody of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (b) in the custody of the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (c) in custody in any prison; or
 - (d) in a hospital under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (e) in a facility under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577).
@@ -2635,6 +2659,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 <details><summary>Amendment history</summary>
 
 - Section 46: substituted, on 15 April 2004, by [section 24(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222135) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 46(1)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 46(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 46(1)(d): amended, on 1 September 2004, by [section 50(4)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 46(1)(e): added, on 1 September 2004, by [section 50(4)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -3231,7 +3256,7 @@ Subject to any regulations made under this Act, on the taking of a fingerprick s
 
 then, if practicable, a part of that material sufficient for analysis shall, at the request of the person so charged, be made available to him or her or to any other person nominated by him or her.
 
-(2) Subsection (1) applies with all necessary modifications to a buccal sample taken as a result of a Part 2A request if an application is made for a declaration that the suspect from whom the buccal sample is taken is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989.
+(2) Subsection (1) applies with all necessary modifications to a buccal sample taken as a result of a Part 2A request if an application is made for a declaration that the suspect from whom the buccal sample is taken is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989.
 
 <details><summary>Amendment history</summary>
 
@@ -3239,6 +3264,7 @@ then, if practicable, a part of that material sufficient for analysis shall, at 
 - Section 57(1)(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 57(1)(c): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 57(2): added, on 15 April 2004, by [section 36(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222159) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 57(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3433,8 +3459,8 @@ commencing on the day after the day on which the relevant period (or, as the cas
 (1) The Commissioner must ensure that a buccal sample taken from a suspect as a result of a Part 2A request, and the information referred to in subsection (2), is destroyed,—
 
 - (a) in a case where the results of analysis of the buccal sample do not tend to confirm the suspect’s involvement in the offence in relation to which the buccal sample was taken, as soon as practicable after the Police receive those results; or
-- (b) in a case where the results of analysis of the buccal sample tend to confirm the suspect’s involvement in the offence in relation to which the buccal sample was taken but an application is not made for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989, not later than 60 days after the Police receive the results of analysis of the buccal sample; or
-- (c) in the case where the results of analysis of the buccal sample tend to confirm the suspect’s involvement in the offence in relation to which the buccal sample was taken and an application has been made for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Children, Young Persons, and Their Families Act 1989, as soon as practicable after a decision is made by the Family Court in relation to that application (whether or not a declaration is made).
+- (b) in a case where the results of analysis of the buccal sample tend to confirm the suspect’s involvement in the offence in relation to which the buccal sample was taken but an application is not made for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, not later than 60 days after the Police receive the results of analysis of the buccal sample; or
+- (c) in the case where the results of analysis of the buccal sample tend to confirm the suspect’s involvement in the offence in relation to which the buccal sample was taken and an application has been made for a declaration that the suspect is in need of care or protection on the ground set out in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, as soon as practicable after a decision is made by the Family Court in relation to that application (whether or not a declaration is made).
 
 (2) The information is—
 
@@ -3446,6 +3472,8 @@ commencing on the day after the day on which the relevant period (or, as the cas
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 15 April 2004, by [section 37](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222160) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 61A(1)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 61A(1)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 61A(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3730,12 +3758,13 @@ Notwithstanding any other enactment or rule of law, no person shall be capable o
 
 Where, pursuant to [section 18(3)(b)(vi)](#DLM369087) or [section 41C(2)(c)](#DLM369506), any person appears at the hearing of an application for a juvenile compulsion order or at a databank compulsion notice hearing for a person under the age of 17 years,—
 
-- (a) the fees and expenses of that person in connection with that appearance shall be deemed, for the purposes of [section 328A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154042) of the Children, Young Persons, and Their Families Act 1989, to be fees and expenses of that person in his or her capacity as a lay advocate; and
+- (a) the fees and expenses of that person in connection with that appearance shall be deemed, for the purposes of [section 328A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154042) of the Oranga Tamariki Act 1989, to be fees and expenses of that person in his or her capacity as a lay advocate; and
 - (b) the provisions of that section of that Act shall apply in relation to those fees and expenses accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 75: amended, on 15 April 2004, by [section 44](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222168) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 75(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -4191,6 +4220,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
