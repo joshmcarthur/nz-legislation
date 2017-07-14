@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 17 October 2011
 
@@ -108,7 +108,7 @@ The purpose of this Act is to—
 **Category 3 offences**
 
 - (k) in general terms, a category 3 offence is an offence punishable by a term of imprisonment of 2 years or more (other than a category 4 offence):
-- (l) a defendant charged with a category 3 offence has a choice about whether or not to elect a trial by jury (*see* section 50):
+- (l) a defendant charged with a category 3 offence has a choice about whether or not to elect a trial by jury (*see* [section 50](#DLM3360100)):
 - (m) a trial for a category 3 offence will be in the District Court unless an order is made transferring the proceeding to the High Court for trial (see [sections 68](#DLM3360130) and [70](#DLM3360133)):
 - (n) the procedure for a category 3 offence generally depends on whether the defendant elects trial by jury:
 - (o) if the defendant does not elect trial by jury, and the matter proceeds to trial, the trial will be a Judge-alone trial:
@@ -341,12 +341,13 @@ and **private prosecutor** has a corresponding meaning
 
 (2) Except as expressly provided in the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), this Act does not apply to proceedings under that Act, or to proceedings on appeal from any decision under that Act.
 
-(3) Except as expressly provided in the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), this Act does not apply to proceedings in the Youth Court or to proceedings on appeal from any decision of the Youth Court.
+(3) Except as expressly provided in the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), this Act does not apply to proceedings in the Youth Court or to proceedings on appeal from any decision of the Youth Court.
 
 1957 No 87 [s 209](../1957/87-summary-proceedings-act-1957.md#DLM314093); 1961 No 43 [s 313(1)](../1961/43-crimes-act-1961.md#DLM331215)
 
 <details><summary>Amendment history</summary>
 
+- Section 7(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1037,7 +1038,7 @@ A defendant who is charged with a category 3 offence, and who pleads not guilty 
 
 #### 51 Timing of election
 
-(1) An election under section 50 must be made at the time of entering a not guilty plea, unless the defendant obtains the leave of the court under subsection (2).
+(1) An election under [section 50](#DLM3360100) must be made at the time of entering a not guilty plea, unless the defendant obtains the leave of the court under subsection (2).
 
 (2) The court may grant leave to make an election at a later time, but only if the court is satisfied that there has been a change in circumstances that might reasonably affect the defendant's decision whether to elect a trial by jury.
 
@@ -1099,7 +1100,7 @@ A judicial officer or Registrar may receive an election under [section 50](#DLM3
 - (a) whether the defendant intends to change his or her plea:
 - (b) whether the prosecutor intends to seek leave to amend or withdraw any charges:
 - (c) whether the prosecutor proposes to add a new charge or charges against the defendant:
-- (d) whether the defendant requests a sentence indication under section 61:
+- (d) whether the defendant requests a sentence indication under [section 61](#DLM3360116):
 - (e) whether the prosecutor or the defendant, or both, consider there is a matter (other than one in paragraph (a), (b), or (d)) that requires judicial intervention and, if so, the nature of that matter:
 - (f) if the offence is a category 2 or 3 offence, whether the prosecutor considers that it is a protocol offence and,—
   - (i) if so, the views of the prosecutor and the defendant as to the appropriate court in which the proceeding should be tried; or
@@ -1553,7 +1554,7 @@ If, as a result of any decision referred to in [section 134(6)](#DLM3360223), [1
 
 (3) The order may be made on any terms and subject to any conditions that the court thinks fit.
 
-(4) Nothing in this section, or section 78, or in any order made under this section, affects—
+(4) Nothing in this section, or [section 78](#DLM3360141), or in any order made under this section, affects—
 
 - (a) the right of the prosecutor or the defendant to seek to adduce evidence that he or she claims is admissible during the trial; or
 - (b) the discretion of the court at the trial to allow or exclude any evidence in accordance with any rule of law.
@@ -1564,7 +1565,7 @@ If, as a result of any decision referred to in [section 134(6)](#DLM3360223), [1
 
 #### 80 Court may order that certain pre-trial processes under subpart 8 apply
 
-(1) The court to which an application is made under [section 78](#DLM3360141) may, to assist the court to determine whether or not to make an order as to the admissibility of the evidence under section 79(2),—
+(1) The court to which an application is made under [section 78](#DLM3360141) may, to assist the court to determine whether or not to make an order as to the admissibility of the evidence under [section 79(2)](#DLM3360143),—
 
 - (a) make an order requiring any potential witness or witnesses to file a formal statement; or
 - (b) make an order that the evidence of a potential witness be taken orally.
@@ -1745,7 +1746,7 @@ If the defendant wishes to apply, under [section 109(1)(d)](../2006/69-evidence-
 
 #### 92 Making oral evidence order
 
-(1) On an application under section 90 the court may make an oral evidence order if the court is satisfied that—
+(1) On an application under [section 90](#DLM2568012) the court may make an oral evidence order if the court is satisfied that—
 
 - (a) it is necessary to take the oral evidence of the witness in order to determine a pre-trial application on any matter; or
 - (b) the person has been requested to give evidence in the form of a formal statement but has failed or refused to do so, and the anticipated evidence of that person is relevant to the charge against the defendant; or
@@ -3187,7 +3188,7 @@ An order for a retrial under [section 151](#DLM3360243) or [154](#DLM3360264) ma
 - (a) order that, unless he or she consents to give evidence or to be sworn or to answer the questions put to him or her, as the case may be, he or she be detained in custody for any period not exceeding 7 days; and
 - (b) issue a warrant for his or her arrest and detention in accordance with the order.
 
-(4) If the person is under the age of 20 years, the warrant issued under subsection (3)(b) may direct that the person be detained in the custody of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+(4) If the person is under the age of 20 years, the warrant issued under subsection (3)(b) may direct that the person be detained in the custody of the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 (5) Subsection (6) applies if a person detained under subsection (3), on being brought up at the adjourned hearing, again refuses to give evidence or to be sworn or, having been sworn, to answer the questions put to him or her.
 
@@ -3198,6 +3199,12 @@ An order for a retrial under [section 151](#DLM3360243) or [154](#DLM3360264) ma
 (8) Nothing in this section limits or affects any power or authority of the court to punish any witness for contempt of court.
 
 1957 No 87 [s 39](../1957/87-summary-proceedings-act-1957.md#DLM311640); 1961 No 43 [s 352](../1961/43-crimes-act-1961.md#DLM331497)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(4): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM3360285"></a>
 
@@ -3338,20 +3345,23 @@ A defendant who has been remanded in custody on any charge may be brought before
 
 (1) This section applies to any person under the age of 17 years who is charged with or convicted of an offence in the District Court or High Court.
 
-(2) Despite [section 15](../2000/38-bail-act-2000.md#DLM68921) of the Bail Act 2000, the court may remand the person in the custody of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) if—
+(2) Despite [section 15](../2000/38-bail-act-2000.md#DLM68921) of the Bail Act 2000, the court may remand the person in the custody of the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) if—
 
 - (a) in the court's opinion it is desirable to do so by reason of special circumstances; and
 - (b) the court is satisfied that the chief executive of that department is able and willing to keep the person in custody in accordance with this section.
 
-(3) If a person is remanded in the custody of the chief executive, that person may, until he or she is brought up for hearing or sentence, be placed in any residence under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or under the care of any suitable person pursuant to this Act.
+(3) If a person is remanded in the custody of the chief executive, that person may, until he or she is brought up for hearing or sentence, be placed in any residence under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or under the care of any suitable person pursuant to this Act.
 
-(4) This section is subject to the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+(4) This section is subject to the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 1985 No 120 [s 142(3), (4B), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 173(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 173(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 173(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 173(4): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3359,7 +3369,7 @@ A defendant who has been remanded in custody on any charge may be brought before
 
 #### 174 Remand of defendant under 17 years for assessment report
 
-(1) Any court may remand a defendant who is under 17 years in the custody of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) for the purposes of an assessment report under [section 38](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 if—
+(1) Any court may remand a defendant who is under 17 years in the custody of the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) for the purposes of an assessment report under [section 38](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 if—
 
 - (a) the court is satisfied that the chief executive is able and willing to keep the defendant in custody for the purpose of the assessment report for any period, not exceeding 14 days, that the court thinks fit; and
 - (b) the court would (in the absence of [section 171](#DLM3360298) or [172](#DLM3360300)) have remanded the defendant to a prison in accordance with [section 38(2)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 for the purposes of the assessment report.
@@ -3370,9 +3380,16 @@ A defendant who has been remanded in custody on any charge may be brought before
 - (b) any reference to the manager of a prison were a reference to the chief executive; and
 - (c) any reference to penal custody were a reference to the custody of the chief executive.
 
-(3) If a person is remanded in the custody of the chief executive under subsection (1), that person may, until he or she is brought up for hearing or sentence, be placed in any residence under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or under the care of any suitable person pursuant to that Act.
+(3) If a person is remanded in the custody of the chief executive under subsection (1), that person may, until he or she is brought up for hearing or sentence, be placed in any residence under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or under the care of any suitable person pursuant to that Act.
 
 1985 No 120 [s 142(5)–(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 174(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 174(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM3360304"></a>
 
@@ -3380,18 +3397,26 @@ A defendant who has been remanded in custody on any charge may be brought before
 
 (1) This section applies to a person who is remanded pending hearing or sentence and who appears to the court to be of or over the age of 17 years but under the age of 20 years.
 
-(2) Despite section 15 of the Bail Act 2000, the court may—
+(2) Despite [section 15](../2000/38-bail-act-2000.md#DLM68921) of the Bail Act 2000, the court may—
 
-- (a) remand the defendant in the custody of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) if—
+- (a) remand the defendant in the custody of the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) if—
   - (i) in the court's opinion it is desirable to do so by reason of special circumstances; and
   - (ii) the court is satisfied that the chief executive of that department is able and willing to keep the person in custody in accordance with this section; or
 - (b) direct that the defendant be detained in a prison if, in the court's opinion, no other course is desirable having regard to all of the circumstances.
 
-(3) If a person is remanded in the custody of the chief executive, that person may, until he or she is brought up for hearing or sentence, be placed in any residence under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or under the care of any suitable person pursuant to that Act.
+(3) If a person is remanded in the custody of the chief executive, that person may, until he or she is brought up for hearing or sentence, be placed in any residence under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or under the care of any suitable person pursuant to that Act.
 
-(4) This section is subject to the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+(4) This section is subject to the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 1985 No 120 [s 142(4)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 175(2)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 175(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 175(4): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Stay of proceedings
 
@@ -3491,7 +3516,7 @@ If a retrial or rehearing is ordered—
   - (i) by the District Court Judge who imposed the sentence; or
   - (ii) by any District Court Judge if the Judge who imposed the sentence is not available or the sentence was imposed by 1 or more Community Magistrates or Justices.
 
-(3) The court may, by order, remove the matter into the first appeal court described in section 297, and that court may deal with it as if it were an appeal on a question of law under [section 296](#DLM3360484).
+(3) The court may, by order, remove the matter into the first appeal court described in [section 297](#DLM3360485), and that court may deal with it as if it were an appeal on a question of law under [section 296](#DLM3360484).
 
 (4) In this section, the term **sentence** includes—
 
@@ -5301,7 +5326,7 @@ The first appeal court may, at any time before determining an appeal under this 
 (1) A first appeal court must determine a first appeal under this subpart by—
 
 - (a) confirming the ruling appealed against; or
-- (b) doing any of the following if the court considers the ruling is erroneous and, in the case of the person’s conviction or acquittal or of a direction by a court to stay the prosecution or to dismiss the charge under section 147, also resulted in a miscarriage of justice:
+- (b) doing any of the following if the court considers the ruling is erroneous and, in the case of the person’s conviction or acquittal or of a direction by a court to stay the prosecution or to dismiss the charge under [section 147](#DLM3360237), also resulted in a miscarriage of justice:
   - (i) setting aside the conviction and entering an acquittal, if the person has been convicted; or
   - (ii) directing a new trial, in any case; or
 - (c) varying or substituting the sentence or remitting the sentence to the sentencing court with directions, if the decision relates to sentence and the court thinks the decision is erroneous; or
@@ -5345,7 +5370,7 @@ The first appeal court may, at any time before determining an appeal under this 
 
 #### 302 How determination of appeal affects outcome of trial
 
-(1) This section applies if, before a first appeal is determined, the trial to which a first appeal relates proceeds and the outcome is an acquittal, a conviction, a dismissal under section 147, or a stay of prosecution.
+(1) This section applies if, before a first appeal is determined, the trial to which a first appeal relates proceeds and the outcome is an acquittal, a conviction, a dismissal under [section 147](#DLM3360237), or a stay of prosecution.
 
 (2) The trial court may, if the person is convicted, postpone sentencing the person or defer the commencement of any sentence imposed until—
 
@@ -5616,7 +5641,7 @@ The Solicitor-General may, with the leave of the Supreme Court, refer a question
 
 #### 320 Meaning of related right of appeal
 
-(1) For the purpose of section 321, **related right of appeal**,—
+(1) For the purpose of [section 321](#DLM3360514), **related right of appeal**,—
 
 - (a) in relation to a first appeal by a convicted person to the Court of Appeal against conviction or sentence, means a right of appeal to the High Court or the Supreme Court against conviction or sentence for—
   - (i) an offence that arises from the same incident or series of incidents as the offence to which the appeal to the Court of Appeal relates; or
@@ -5629,7 +5654,7 @@ The Solicitor-General may, with the leave of the Supreme Court, refer a question
 
 (2) In subsection (1)(d), **suppression decision** means a decision—
 
-- (a) to make or refuse to make a suppression order within the meaning of section 282; or
+- (a) to make or refuse to make a suppression order within the meaning of [section 282](#DLM3360467); or
 - (b) to renew, vary, or revoke a suppression order under [section 208](#DLM3360359).
 
 1961 No 43 [s 384A(1)](../1961/43-crimes-act-1961.md#DLM1402138)
@@ -5640,7 +5665,7 @@ The Solicitor-General may, with the leave of the Supreme Court, refer a question
 
 (1) This section applies if—
 
-- (a) a convicted person appeals to the Court of Appeal against conviction under section 229:
+- (a) a convicted person appeals to the Court of Appeal against conviction under [section 229](#DLM3360397):
 - (b) a convicted person appeals to the Court of Appeal against sentence under [section 244](#DLM3360419) or the prosecutor appeals to that court against sentence under [section 246](#DLM3360421).
 
 (2) Appeals arising from the exercise of a related right of appeal by the convicted person or the prosecutor must be heard and determined by the Court of Appeal.
@@ -5941,7 +5966,7 @@ An appeal under this Part to the District Court or the High Court must be dealt 
 
 (1) The Court of Appeal and the Supreme Court may each exercise any other powers that may for the time being be exercised by the court on appeals in civil matters.
 
-(2) Any appeal court may issue any warrants necessary for enforcing the orders made under section 335, and [sections 162 to 164](#DLM3360280) apply to those warrants.
+(2) Any appeal court may issue any warrants necessary for enforcing the orders made under [section 335](#DLM3360536), and [sections 162 to 164](#DLM3360280) apply to those warrants.
 
 ### Abandonment
 
@@ -6387,7 +6412,7 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
   - (ii) make an order under [section 65A(2)(b)](../1998/110-land-transport-act-1998.md#DLM4738730) of the Land Transport Act 1998:
 - (gc) must, if that offence is an offence to which [section 65B(1)](../1998/110-land-transport-act-1998.md#DLM4738731) of the Land Transport Act 1998 applies, make an order authorising the person to apply for a zero alcohol licence that has effect for a period of 3 years from the date on which the licence is issued:
 - (h) must, if the offence is one to which [section 63](../1998/110-land-transport-act-1998.md#DLM434812) of the Land Transport Act 1998 applies, make, in addition to any other penalty the court may impose, and despite [section 94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 63 of that Act disqualifying the person from driving any vehicle being used in a transport service (other than a rental service) for any period exceeding 1 year but not exceeding 10 years that the court thinks fit:
-- (i) must, if that offence is an offence to which [section 79D](../1998/110-land-transport-act-1998.md#DLM434861) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under [section 79D](../1998/110-land-transport-act-1998.md#DLM434861) of that Act disqualifying the person from holding or obtaining a transport service licence for 6 months or more, unless the court, for special reasons relating to the offence, thinks fit to order otherwise.
+- (i) must, if that offence is an offence to which [section 79D](../1998/110-land-transport-act-1998.md#DLM434861) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 79D of that Act disqualifying the person from holding or obtaining a transport service licence for 6 months or more, unless the court, for special reasons relating to the offence, thinks fit to order otherwise.
 
 (2) Nothing in this section restricts [section 357](#DLM3360563) or any other duty or power of the District Court presided over by 1 or more Community Magistrates—
 
@@ -6683,7 +6708,7 @@ Any person may apply to the District Court presided over by a District Court Jud
 - (a) a person is charged before the District Court presided over by a District Court Judge with an offence; and
 - (b) the evidence establishes 1 or more grounds that would justify the making of an order for a bond for keeping the peace.
 
-(2) Whether or not the defendant is convicted of the offence and whether or not any penalty is imposed on the defendant in respect of the offence, the court may make an order under [section 367](#DLM3360583) as if an application had been made under section 366.
+(2) Whether or not the defendant is convicted of the offence and whether or not any penalty is imposed on the defendant in respect of the offence, the court may make an order under [section 367](#DLM3360583) as if an application had been made under [section 366](#DLM3360582).
 
 1957 No 87 [s 188](../1957/87-summary-proceedings-act-1957.md#DLM313766)
 
@@ -6860,12 +6885,13 @@ No charging document, summons, conviction, sentence, order, bond, warrant, or ot
 
 (3) On the application of either party, a retrial of the charge may be granted under [section 177](#DLM3865762).
 
-(4) If, at the time appointed for the retrial, the defendant is still a child or young person within the meaning of the Children, Young Persons, and Their Families Act 1989, the court must remit the proceedings to the Youth Court to be dealt with in that court.
+(4) If, at the time appointed for the retrial, the defendant is still a child or young person within the meaning of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the court must remit the proceedings to the Youth Court to be dealt with in that court.
 
 <details><summary>Amendment history</summary>
 
 - Section 380: replaced, on 1 July 2013, by [section 17](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785530) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 380(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 380(4): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 380(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -7109,7 +7135,7 @@ The provisions specified in [section 2(1)(b)](#DLM4059601) apply to any proceedi
 
 (1) This section applies if an Order in Council is made under [section 2(1)](#DLM4059601) bringing the provisions specified in section 2(1)(c) into force before the date appointed under section 2(2) or provided by section 2(3).
 
-(2) Until the date appointed under [section 2(2)](#DLM4059601) or provided by section 2(3), section 196(3) applies as if instead of the reference in that section to [section 97](#DLM3360162) of this Act, there was a reference to [section 185C](../1957/87-summary-proceedings-act-1957.md#DLM313743) of the Summary Proceedings Act 1957.
+(2) Until the date appointed under [section 2(2)](#DLM4059601) or provided by section 2(3), [section 196(3)](#DLM3360338) applies as if instead of the reference in that section to [section 97](#DLM3360162) of this Act, there was a reference to [section 185C](../1957/87-summary-proceedings-act-1957.md#DLM313743) of the Summary Proceedings Act 1957.
 
 (3) Until the date appointed under [section 2(2)](#DLM4059601) or provided by section 2(3), [section 206(1)](#DLM3360356) applies as if, instead of paragraph (a) of that subsection, there were the following paragraph:
 
@@ -7118,7 +7144,7 @@ The provisions specified in [section 2(1)(b)](#DLM4059601) apply to any proceedi
 >   - (ii) grants a defendant bail under section 28 of the Bail Act 2000; or
 >   - (iii) remands a defendant in custody under section 46(2) of the Summary Proceedings Act 1957; and
 
-(4) Until the date appointed under section 2(2) or provided by section 2(3), [section 211](#DLM3865769) must be read as if the offences prescribed in that section were punishable on summary conviction.
+(4) Until the date appointed under [section 2(2)](#DLM4059601) or provided by section 2(3), [section 211](#DLM3865769) must be read as if the offences prescribed in that section were punishable on summary conviction.
 
 <a id="DLM3865808"></a>
 
@@ -7245,7 +7271,7 @@ Any warrant of appointment held under section 28B of the District Courts Act 194
 
 (2) The proceedings against the defendant or defendants must be conducted in accordance with the law as it was before the commencement date as if any charging document filed under this Act were an information laid and filed under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(3) The prosecutor must give a notice to the court and the defendant or defendants stating whether the charging document referred to in subsection (2) is to be treated as an information in form 1 of Schedule 2 of the Summary Proceedings Act 1957 or an information in form 2 of Schedule 2 of that Act.
+(3) The prosecutor must give a notice to the court and the defendant or defendants stating whether the charging document referred to in subsection (2) is to be treated as an information in form 1 of [Schedule 2](../1957/87-summary-proceedings-act-1957.md#DLM314528) of the Summary Proceedings Act 1957 or an information in form 2 of Schedule 2 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -8598,7 +8624,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 #### [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) (1996 No 37)
 
-Section 6(1): omit “on indictment”.
+[Section 6(1)](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386883): omit “on indictment”.
 
 [Section 8](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386885): omit “on indictment”.
 
@@ -16838,6 +16864,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Criminal Procedure Amendment Act 2016](../2016/61-criminal-procedure-amendment-act-2016.md#DLM6944302) (2016 No 61)
 
