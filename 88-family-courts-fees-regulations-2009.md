@@ -10,9 +10,9 @@ gazetted: "2009-04-09"
 
 # Family Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 14 July 2017
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to section 16B(1) of the Family Courts Act 1980 and [section 187](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42205) of the Family Proceedings Act 1980, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 16B(1)](../../../act/public/1980/161-family-courts-act-1980.md#DLM2061227) of the Family Courts Act 1980 and [section 187](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42205) of the Family Proceedings Act 1980, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -86,32 +86,39 @@ The court fees, if any, payable in respect of a proceeding or an intended procee
 
 (2) Despite subclause (1), the fees in items 1 and 2 of [Schedule 2](#DLM4710712) are not payable by an applicant if the child in respect of whom the application under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) or [56(1)(a) or 56(1)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) of the Care of Children Act 2004 is made is subject to—
 
-- (a) an order under [section 101(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to—
+- (a) an order under [section 101(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Oranga Tamariki Act 1989 and is living with the applicant pursuant to—
   - (i) a direction under [section 104(2)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
   - (ii) an arrangement under [section 105(1)(c) or (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150432) of that Act; or
   - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
-- (b) an order under [section 101(1)(b) or (c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to—
+- (b) an order under [section 101(1)(b) or (c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Oranga Tamariki Act 1989 and is living with the applicant pursuant to—
   - (i) a direction under [section 104(2)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
   - (ii) a direction under [section 106(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150434) of that Act; or
   - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
-- (c) an order under [section 101(1)(d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to—
+- (c) an order under [section 101(1)(d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Oranga Tamariki Act 1989 and is living with the applicant pursuant to—
   - (i) a direction under [section 104(2)(c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
   - (ii) a direction under [section 106(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150434) of that Act; or
   - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
-- (d) an order under [section 101(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Children, Young Persons, and Their Families Act 1989 and is living with the applicant pursuant to that order:
-- (e) a sole guardianship order under [section 110(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
+- (d) an order under [section 101(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of the Oranga Tamariki Act 1989 and is living with the applicant pursuant to that order:
+- (e) a sole guardianship order under [section 110(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
   - (i) a direction under [section 104(2)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
   - (ii) an arrangement under [section 105(1)(c) or (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150432) of that Act; or
   - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
-- (f) a sole guardianship order under [section 110(1)(b) or (c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
+- (f) a sole guardianship order under [section 110(1)(b) or (c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to—
   - (i) a direction under [section 104(2)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150427) of that Act; or
   - (ii) a direction under [section 106(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150434) of that Act; or
   - (iii) a placement under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
-- (g) a sole guardianship order under [section 110(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Children, Young Persons, and Their Families Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to that order.
+- (g) a sole guardianship order under [section 110(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989 (but not an order under [section 101](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420) of that Act) and is living with the applicant pursuant to that order.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5A: inserted, on 2 November 2012, by [regulation 4](../2012/308-family-courts-fees-amendment-regulations-no-2-2012.md#DLM4768222) of the Family Courts Fees Amendment Regulations (No 2) 2012 (SR 2012/308).
+- Regulation 5A(2)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 5A(2)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 5A(2)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 5A(2)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 5A(2)(e): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 5A(2)(f): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 5A(2)(g): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -317,6 +324,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
