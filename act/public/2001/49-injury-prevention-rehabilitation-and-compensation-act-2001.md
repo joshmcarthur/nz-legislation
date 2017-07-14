@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 14 July 2017
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -7153,11 +7153,17 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 #### 283 Disclosure of information by Corporation for injury prevention purposes
 
-(1) The purpose of this section is to facilitate the disclosure of information by the Corporation to the Department of Child, Youth and Family Services for the purpose of preventing or limiting injury to children or young persons arising through unlawful activity.
+(1) The purpose of this section is to facilitate the disclosure of information by the Corporation to the department responsible for administering the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) for the purpose of preventing or limiting injury to children or young persons arising through unlawful activity.
 
 (2) For the purpose of this section, the Corporation may provide information to that agency about claimants and other persons if the Corporation believes on reasonable grounds that it is reasonably necessary to achieve the purpose of this section.
 
 (3) Information must be provided under subsection (2) in accordance with an agreement between the Corporation and the chief executive of that department.
+
+<details><summary>Amendment history</summary>
+
+- Section 283(1): amended, on 14 July 2017, by [section 150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM103407"></a>
 
@@ -13322,6 +13328,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 1](../2016/104-statutes-amendment-act-2016.md#DLM6623736)
 
