@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 10 October 2000
 
@@ -462,7 +462,7 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 but no other enactment.
 
-(3) Subject to [sections 171(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360298) and [172(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360300) of the Criminal Procedure Act 2011 and to the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), this section applies in respect of a defendant who is under the age of 17 years and who is charged with or convicted of any offence in the District Court or the High Court.
+(3) Subject to [sections 171(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360298) and [172(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360300) of the Criminal Procedure Act 2011 and to the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), this section applies in respect of a defendant who is under the age of 17 years and who is charged with or convicted of any offence in the District Court or the High Court.
 
 1985 No 120 [s 142(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -472,6 +472,7 @@ but no other enactment.
 - Section 15(1): replaced, on 4 September 2013, by [section 9(2)](../2013/66-bail-amendment-act-2013.md#DLM4454144) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(2)(a): amended, on 4 September 2013, by [section 9(3)](../2013/66-bail-amendment-act-2013.md#DLM4454144) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(2)(b): replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 15(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 15(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 15(3): amended, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 
@@ -1303,7 +1304,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 - (a) by giving the notice personally and in writing to the defendant:
 - (b) by giving the notice personally and orally to the defendant, then, unless the notice requires the defendant only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the defendant:
-- (c) if the notice is given under [section 30T(1)(a)](#DLM7253657), by giving the notice by telephone or other means of electronic communication (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002) to the defendant, then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the defendant.
+- (c) if the notice is given under [section 30T(1)(a)](#DLM7253657), by giving the notice by telephone or other means of electronic communication (as defined in [section 209](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844433) of the Contract and Commercial Law Act 2017) to the defendant, then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the defendant.
 
 (2) An automated system must, in response to a defendant contacting it as required by a notice given under [section 30T(1)(c)](#DLM7253657) and subsection (1), give the defendant a spoken or written response notice specifying whether the defendant is required to undergo testing.
 
@@ -1567,11 +1568,12 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 (2) The Police must bring a defendant on bail with an EM condition who surrenders himself or herself to Police custody before a judicial officer at the earliest opportunity.
 
-(3) If a defendant on bail with an EM condition who is under the age of 17 years surrenders himself or herself to Police custody, [sections 234(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [235](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152943), and [236](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152945) of the Children, Young Persons, and Their Families Act 1989 apply with any necessary modifications.
+(3) If a defendant on bail with an EM condition who is under the age of 17 years surrenders himself or herself to Police custody, [sections 234(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [235](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152943), and [236](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152945) of the Oranga Tamariki Act 1989 apply with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 4 September 2013, by [section 24](../2013/66-bail-amendment-act-2013.md#DLM4454192) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 34A(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2871,6 +2873,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151050)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 3](../2016/104-statutes-amendment-act-2016.md#DLM6623740)
 
