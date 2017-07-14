@@ -9,9 +9,9 @@ assent: "2015-09-22"
 
 # Te Rarawa Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2017
+**Version as at:** 14 July 2017
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -4282,9 +4282,15 @@ Nothing given effect to or authorised by this subpart—
 
 #### 217 Status of contracts and other instruments
 
-(1) In subsection (2), **contracts and other instruments** means contracts, agreements, conveyances, deeds, leases, licences, other instruments, undertakings, approvals granted under [sections 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) and [403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Children, Young Persons, and Their Families Act 1989, and notices entered into by, made with, given to or by, or addressed to Te Runanga (whether alone or with another person) before the commencement of this Act and having effect immediately before that date.
+(1) In subsection (2), **contracts and other instruments** means contracts, agreements, conveyances, deeds, leases, licences, other instruments, undertakings, approvals granted under [sections 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) and [403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Oranga Tamariki Act 1989, and notices entered into by, made with, given to or by, or addressed to Te Runanga (whether alone or with another person) before the commencement of this Act and having effect immediately before that date.
 
 (2) Contracts and other instruments are binding on, and enforceable by, against, or in favour of, the trustee as if the contract or other instrument were entered into by, made with, given to or by or addressed to or by the trustees and not Te Runanga.
+
+<details><summary>Amendment history</summary>
+
+- Section 217(1): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6578114"></a>
 
@@ -5424,5 +5430,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Māori Purposes Act 2017 (2017 No 18): [Part 3](../2017/18-maori-purposes-act-2017.md#DLM6982905)
