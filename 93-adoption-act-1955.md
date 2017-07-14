@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 27 October 1955
 
@@ -59,7 +59,7 @@ In this Act, unless the context otherwise requires,—
 
 **court** means the Family Court or the District Court in its civil jurisdiction; and includes the High Court acting in its jurisdiction on appeal under this Act
 
-**department** means the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**department** means the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **interim order** means an interim order made under this Act
 
@@ -96,6 +96,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **court**: replaced, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
 - Section 2 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **department**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 **department**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **father**: repealed, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
 - Section 2 **Maori**: amended, on 23 March 1995, by [section 2(1)](../1995/4-adoption-amendment-act-1995.md#DLM359344) of the Adoption Amendment Act 1995 (1995 No 4).
@@ -181,7 +182,7 @@ provided that, where application to the court for an adoption order is made befo
 
 (4) This section shall not apply in any case where—
 
-- (a) the child is in the home pursuant to any provision of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or to an order made pursuant to that Act; or
+- (a) the child is in the home pursuant to any provision of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or to an order made pursuant to that Act; or
 - (b) the child is in the home pursuant to an order made pursuant to the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232); or
 - (c) the child is in the home of one of the child's parents and a step-parent of the child; or
 - (d) the child is in the home of a relative of the child (not being a relative who, in the absence of special circumstances, is prohibited, by reason of age or sex, from adopting the child).
@@ -192,6 +193,7 @@ provided that, where application to the court for an adoption order is made befo
 - Section 6(2): amended, on 1 April 1972, by [section 23(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 6(3): amended, on 1 April 1972, by [section 23(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 6(4): replaced, on 1 November 1989, by [section 450(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155092) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 6(4)(a): amended on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 6(4)(b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
@@ -1135,6 +1137,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
