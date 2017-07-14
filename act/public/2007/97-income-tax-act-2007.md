@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 1 November 2007
 
@@ -3970,7 +3970,7 @@ accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, 
 
 **Amendment of assessments**
 
-(2) [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, or under subpart LP (Tax credits for supplementary dividends), as applicable.
+(2) [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax, or under the imputation rules, the NRWT rules, the RWT rules, or under subpart LP (Tax credits for supplementary dividends), as applicable.
 
 **Refunds**
 
@@ -9798,6 +9798,7 @@ exempt income, pay
   - (iii) a funeral grant:
   - (iv) a survivor’s grant:
   - (v) a childcare payment:
+- (ba) a payment under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
 - (c) a participation allowance under regulations made under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (d) a disabled workshop payment:
 - (e) an amount derived by a trustee of a trust created for the benefit of persons harmed by thalidomide, or a distribution to a beneficiary from the trust:
@@ -9814,6 +9815,7 @@ amount, disabled workshop payment, exempt income, income, income-tested benefit,
 <details><summary>Amendment history</summary>
 
 - Section CW 33(1)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CW 33(1)(ba): inserted, on 14 July 2017, by [section 146](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064736) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -33668,7 +33670,7 @@ amount, assessable income, deduction, depreciation loss, development, income yea
 
 (4) If the person leases an aircraft engine, or an aircraft including an unpriced aircraft engine, under a lease that ends before the end of the scheduled overhaul period relating to the preceding acquisition or aircraft engine overhaul of the aircraft engine, the person must allocate to the income year in which the lease ends the part of the deduction for the preceding acquisition or aircraft engine overhaul that would otherwise be allocated under subsection (2) to a later income year.
 
-aircraft engine, aircraft engine overhaul, associated person, blood relationship, business, deduction, income year, lease, scheduled overhaul period, unpriced aircraft engine
+aircraft engine, aircraft engine overhaul, associated person, business, deduction, income year, lease, scheduled overhaul period, unpriced aircraft engine
 
 <details><summary>Amendment history</summary>
 
@@ -33742,7 +33744,7 @@ aircraft engine, Commissioner, deduction, finance lease, financial statements, I
 - (b) before the person’s return for the third consecutive income year in which the person does not meet the requirements of subsection (1); and
 - (c) before the person notifies the Commissioner, when or before making a return based on an approach other than the elected approach, that the election is revoked.
 
-aircraft engine, associated person, business, blood relationship, business, deduction, income year, notice, notify, return, unpriced aircraft engine
+aircraft engine, associated person, business, deduction, income year, notice, notify, return, unpriced aircraft engine
 
 <details><summary>Amendment history</summary>
 
@@ -37328,7 +37330,7 @@ amount, associated person, deduction, income, pay
 - (a) income, under [section CC 3(1)](#DLM1512512) (Financial arrangements), of the guarantor; and
 - (b) a deduction that the debtor is allowed under [section DB 13(1)](#DLM1513602) (Repayment of debt in certain circumstances).
 
-amount, associated person, base price adjustment, deduction, income
+amount, associated person, deduction, income
 
 <details><summary>Amendment history</summary>
 
@@ -61167,7 +61169,7 @@ amount, beneficiary income, excluded income, group investment fund, income year,
 
 **guardian** has the meaning set out in [section 15](../2004/90-care-of-children-act-2004.md#DLM317411) of the Care of Children Act 2004, and persons are connected by guardianship if 1 is the guardian of the other, but guardian does not include a guardian appointed under—
 
-- (a) section 110(1)(a) to (d) of the Children, Young Persons, and their Families Act 1989; or
+- (a) [section 110(1)(a) to (d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989; or
 - (b) [section 31](../2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004; or
 - (c) section 53 of the Public Trust Office Act 1957 by a court order; or
 - (d) [section 7(4)](../1955/93-adoption-act-1955.md#DLM293138) of the Adoption Act 1955
@@ -61181,6 +61183,7 @@ agent, amount, associated person, beneficiary income, financial assistance, guar
 <details><summary>Amendment history</summary>
 
 - Section HC 36(5) **associated person** or **person associated**: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 36(5) **guardian** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section HC 36(5) **relative**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -74958,7 +74961,7 @@ civil union partner, de facto partner, family scheme income, income year, non-re
 - (i) a payment under an insurance contract, other than a payment for a loss of income:
 - (j) compensation for a loss other than a loss of income:
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
-- (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989:
+- (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
 - (l) a monetary benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that is exempt income:
 - (m) a pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) that is exempt income:
 - (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
@@ -74986,6 +74989,7 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(f): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 24 February 2016, by [section 210(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391800) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 13(2)(g): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MB 13(2)(kb): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MB 13(2)(m): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
@@ -75275,7 +75279,7 @@ abating WFF tax credit, Commissioner, family tax credit, financially independent
 - (b) does not include—
   - (i) a body of persons, incorporated or otherwise:
   - (ii) the spouse, civil union partner, or de facto partner of a person eligible to be a transitional resident who has not made an election under [section HR 8(4)](#DLM1517674) (Transitional residents):
-  - (iii) a person who is the proprietor of, or employed in, a residence established under the Children, Young Persons, and Their Families Act 1989, or a residential disability care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001, or another institution in which a child is cared for.
+  - (iii) a person who is the proprietor of, or employed in, a residence established under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or a residential disability care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001, or another institution in which a child is cared for.
 
 **Meaning for abating WFF tax credit, family tax credit, child tax credit**
 
@@ -75315,6 +75319,7 @@ abating WFF tax credit, child tax credit, civil union partner, Commissioner, de 
 
 <details><summary>Amendment history</summary>
 
+- Section MC 10(1)(b)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MC 10(2) heading: amended, on 1 April 2008, by [section 464(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172774) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10(2): amended, on 1 April 2008, by [section 464(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172774) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10(3) heading: amended, on 1 April 2008, by [section 464(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172774) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -75626,7 +75631,7 @@ in-work tax credit
 
 **Inclusions**
 
-(2) A child for whom payments are made under section 363 of the Children, Young Persons, and Their Families Act 1989, or a child for whom a benefit is paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is treated as financially dependent on the person.
+(2) A child for whom payments are made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, or a child for whom a benefit is paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is treated as financially dependent on the person.
 
 **Relationship with section MC 8**
 
@@ -75639,6 +75644,7 @@ child, in-work tax credit, principal caregiver
 <details><summary>Amendment history</summary>
 
 - Section MD 6(1): amended, on 1 April 2008, by [section 471(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172784) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 6(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MD 6(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 358(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178660) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 6(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 358(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178660) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 6 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 471(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172784) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -87230,7 +87236,7 @@ amount, assessable income, basic tax rate, dividend, imputation credit, imputati
 
 **Benchmark calculations**
 
-(4) In the application of [sections GB 35](#DLM1516997), [GB 36](#DLM1517000), [OA 18](#DLM1518689), [OB 60](#DLM1518852), [OB 61](#DLM1518861) (which relate to imputation credit ratios) under [section LP 5](#DLM1518300) (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
+(4) In the application of [sections GB 35](#DLM1516997), [GB 36](#DLM1517000), [OA 18](#DLM1518689), [OB 60](#DLM1518852), and [OB 61](#DLM1518861) (which relate to imputation credit ratios) under [section LP 5](#DLM1518300) (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
 
 **Relationship with exempt income rules**
 
@@ -90071,7 +90077,7 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
   - (i) a superannuation payment:
   - (ii) a pension:
   - (iii) a retiring or other allowance:
-  - (iv) an annuity.
+  - (iv) an annuity; or
 - (d) a benefit under [section CE 2(2) and (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under [section RD 7B](#DLM7269557).
 
 **Value or amount included in salary or wages**
@@ -98522,9 +98528,9 @@ In this Act, unless the context requires otherwise,—
   - (ii) who is maintained as a member of that person's family; and
   - (iii) who is financially dependent on that person:
 - (b) does not include a child in relation to whom—
-  - (i) a payment is made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989:
+  - (i) a payment is made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
   - (ii) a benefit is being paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
-- (c) despite paragraph (b)(i), includes a child or a young person, as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989,—
+- (c) despite paragraph (b)(i), includes a child or a young person, as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989,—
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
   - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person
@@ -103124,6 +103130,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **deductible output tax** paragraph (a)(iv): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **defined benefit fund**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **dependent child**: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by [section 7(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
+- Section YA 1 **dependent child** paragraph (b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section YA 1 **dependent child** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section YA 1 **derivative instrument**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(41)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **derived from New Zealand**: repealed, on 21 December 2010, by [section 132(10)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **descendant**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(13)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -124911,6 +124919,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [sections 146](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064736), [149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
