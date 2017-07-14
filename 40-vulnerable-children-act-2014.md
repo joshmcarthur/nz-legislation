@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 30 June 2014
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Social Development and the Ministry of Education.
+This Act is administered by the Ministry for Vulnerable Children, Oranga Tamariki and the Ministry of Education.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -81,7 +81,7 @@ The purpose of this Part is to—
 
 **children’s agencies** mean those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
 
-- (a) [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (a) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (b) [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 - (c) [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
 - (d) [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100):
@@ -100,6 +100,12 @@ The purpose of this Part is to—
 **vulnerable children’s plan** means the plan prepared, approved, published, and from time to time amended or replaced, under this Part.
 
 (2) The Governor-General may, by Order in Council, prescribe any other Act or Acts for the purposes of paragraph (f) of the definition of children's agencies in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **children’s agencies** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM5501640"></a>
 
@@ -128,7 +134,7 @@ In this Part, **improving the well-being of vulnerable children**, in relation t
 
 #### 8 Preparation of vulnerable children’s plan
 
-(1) The chief executives of the children’s agencies must after priorities are set or changed under [section 7](#DLM5501642) work together to do both of the following no later than a date specified (under this subsection and, if applicable, [section 12(1)(b)](#DLM5501647)) by the responsible Minister:
+(1) The chief executives of the children’s agencies must after priorities are set or changed under [section 7](#DLM5501642) work together, under the co-ordination of the chief executive of the department responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), to do both of the following no later than a date specified (under this subsection and, if applicable, [section 12(1)(b)](#DLM5501647)) by the responsible Minister:
 
 - (a) develop a draft vulnerable children’s plan; and
 - (b) submit it to the responsible Minister for approval.
@@ -145,11 +151,37 @@ In this Part, **improving the well-being of vulnerable children**, in relation t
 - (a) in the *Gazette*; or
 - (b) by 1 or more other means of publication (for example, on Internet sites maintained by or on behalf of children's agencies) each of which has been approved by the responsible Minister and notified in the *Gazette*.
 
+<details><summary>Amendment history</summary>
+
+- Section 8(1): amended, on 14 July 2017, by [section 4](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329313) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+
+</details>
+
 <a id="DLM5501644"></a>
 
 #### 9 Content of vulnerable children’s plan
 
-The vulnerable children’s plan (and any draft of it) must set out steps that will be taken by chief executives of the children’s agencies to work together to achieve the Government’s priorities for improving the well-being of vulnerable children.
+(1) The vulnerable children’s plan (and any draft of it) must set out steps that will be taken by chief executives of the children’s agencies to work together to achieve the Government’s priorities for improving the well-being of vulnerable children.
+
+(2) Without limiting subsection (1), the vulnerable children’s plan (and any draft of it) must—
+
+- (a) set out the outcomes aligned with the Government’s priorities to be achieved in relation to children and young persons who have early risk factors for future involvement in the statutory care, protection, and youth justice systems under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (b) set out the steps that the chief executives of the children’s agencies will take to achieve those outcomes:
+- (c) apply to children and young persons receiving assistance or in care or receiving transition support from the department (irrespective of whether those persons are in need of care or protection) under [Parts 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) and [7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Oranga Tamariki Act 1989 and to children and young persons who are subject to proceedings or orders under [Part 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of that Act (which relates to youth justice):
+- (d) specify the steps that the chief executives of the children’s agencies will take to improve the well-being of children and young persons referred to in paragraph (c), including—
+  - (i) participation by the children’s agencies (and any contracted or related service providers) in assessment, planning, and decision making in relation to those children and young persons:
+  - (ii) the provision of services (including any contracted or related services where appropriate) to those children and young persons:
+- (e) apply also to any other persons aged less than 21 years who have been in care under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or who are eligible for support under [section 386A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483) of that Act:
+- (f) set out the steps that the chief executives of the children’s agencies will take to improve the well-being of persons aged under 21 years referred to in paragraph (e).
+
+(3) In this section, **in care** has the same meaning as in [section 7(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149444) of the Oranga Tamariki Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): inserted, on 14 July 2017, by [section 5](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329314) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 9(3): inserted, on 14 July 2017, by [section 5](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329314) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+
+</details>
 
 <a id="DLM5501645"></a>
 
@@ -166,7 +198,7 @@ The vulnerable children’s plan—
 
 (1) Once the vulnerable children’s plan has come into effect, the chief executive of each children’s agency must—
 
-- (a) report (jointly with each of the other chief executives of the children’s agencies) to the responsible Minister, by a date in each year specified by the responsible Minister, on whether the agency has, or on the extent to which the agency has, before that date (and after the periods covered by all earlier reports, if any, under this paragraph), implemented the plan while it has been in force; and
+- (a) report (jointly with each of the other chief executives of the children’s agencies) to the responsible Minister, by a date in each year specified by the responsible Minister, on whether the agency has, or on the extent to which the agency has, before that date (and after the periods covered by all earlier reports, if any, under this paragraph), implemented the plan while it has been in force and the progress that has been made in achieving the outcomes set out in the plan; and
 - (b) ensure that a copy of every implementation report required by paragraph (a) is included in the agency's next annual report (under [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 or another enactment) and is available on an Internet site maintained by or on behalf of the agency.
 
 (2) The vulnerable children’s plan—
@@ -179,6 +211,12 @@ The vulnerable children’s plan—
 - (b) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (3) Subsection (2) overrides [section 13(1)](#DLM5501648).
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(a): amended, on 14 July 2017, by [section 6](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329316) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+
+</details>
 
 <a id="DLM5501647"></a>
 
@@ -241,12 +279,7 @@ The purpose of this Part is to require child protection policies (that must cont
 
 **board**, in relation to a publicly-owned health and disability organisation that is a DHB, means the members of the board of that organisation (who number not less than the required quorum) acting together as a board
 
-**child** means a person who is—
-
-- (a) a child as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (because the person is a boy or girl under the age of 14 years); or
-- (b) a young person as defined in paragraphs (a) and (e) of the definition of young person in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (because the person is,—
-  - (i) for the purposes of [Parts 2 to 3A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act, a person of or over the age of 14 years but under the age of 18 years; and
-  - (ii) not a person who is or has been married or in a civil union)
+**child** means a person who is under the age of 18 years
 
 **children's services** means services that are any of the following:
 
@@ -295,7 +328,7 @@ The purpose of this Part is to require child protection policies (that must cont
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1) **child** paragraph (b): replaced, on 1 April 2017, by [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 15(1) **child**: replaced, on 14 July 2017, by [section 7](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329317) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
 
 </details>
 
@@ -352,7 +385,13 @@ Every school board must—
 Every child protection policy required by this Part must—
 
 - (a) apply to the provision of children's services by the service, board, or independent person that adopts the policy; and
-- (b) be written, and contain provisions (whether or not it contains provisions on any other matter or matters) on the identification and reporting of child abuse and neglect in accordance with [section 15](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of the Children, Young Persons, and Their Families Act 1989.
+- (b) be written, and contain provisions (whether or not it contains provisions on any other matter or matters) on the identification and reporting of child abuse and neglect in accordance with [section 15](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of the Oranga Tamariki Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM5501670"></a>
 
@@ -413,7 +452,8 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 - (a) the Ministry of Social Development:
 - (b) the Ministry of Health:
 - (c) the Ministry of Education:
-- (d) the Ministry of Justice
+- (d) the Ministry of Justice:
+- (e) the department responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **local authority** means a local authority, as defined in [section 2(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122247) of the Local Government Official Information and Meetings Act 1987, to which [Parts 1 to 6](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122284) of that Act apply
 
@@ -448,6 +488,12 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
   - (i) physical contact:
   - (ii) oral communication, whether in person or by telephone:
   - (iii) communication through any electronic medium, including by way of writing or visual images.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1) **key agency** paragraph (e): inserted, on 14 July 2017, by [section 8](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329321) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+
+</details>
 
 <a id="DLM5501704"></a>
 
@@ -796,22 +842,22 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 
 **Welfare, support, and justice services**
 
-- (1) services provided (including the performance or exercise of functions and powers) under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) by the department responsible for the administration of that Act, or by any care and protection co-ordinator or youth justice co-ordinator:
-- (2) services provided at, or in relation to the operation of, any residence within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) or [364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989 (excluding, for the avoidance of doubt, services provided by an individual with whom a child is placed under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act):
-- (3) services provided by any person, organisation, or body approved under [section 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) or [403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Children, Young Persons, and Their Families Act 1989:
-- (4) services provided (including the performance or exercise of functions and powers) under any order, direction, or recommendation of a court made under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) by—
-  - (i) the department responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (1) services provided (including the performance or exercise of functions and powers) under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) by the department responsible for the administration of that Act, or by any care and protection co-ordinator or youth justice co-ordinator:
+- (2) services provided at, or in relation to the operation of, any residence within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) or [364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989 (excluding, for the avoidance of doubt, services provided by an individual with whom a child is placed under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act):
+- (3) services provided by any person, organisation, or body approved under [section 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) or [403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Oranga Tamariki Act 1989:
+- (4) services provided (including the performance or exercise of functions and powers) under any order, direction, or recommendation of a court made under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) by—
+  - (i) the department responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
   - (ii) any other person, organisation, or body:
-- (5) services provided by any person, body, or organisation pursuant to any decision, recommendation, or plan made by a family group conference under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (5) services provided by any person, body, or organisation pursuant to any decision, recommendation, or plan made by a family group conference under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (6) services provided at prisons, secured facilities, and children's health camps:
 - (7) services provided as part of a condition of bail made under the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379):
-- (8) services and facilities of the kind referred to in [sections 4(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438) and [7(2)(b)(i)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149444) of the Children, Young Persons, and Their Families Act 1989:
+- (8) services and facilities of the kind referred to in [sections 4(1)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438) and [7(2)(b)(i)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149444) of the Oranga Tamariki Act 1989:
 - (9) social or support services, including (but not limited to) victim support services, drug and alcohol rehabilitation services, and childcare services:
 - (10) mentoring and counselling services:
 - (11) youth services and youth work:
 - (12) participating in a telephone communication service that is likely to be used wholly or mainly by children:
 - (13) moderating an electronic interactive communication service that is likely to be used wholly or mainly by children (but a person does not moderate a public electronic interactive communication service unless he or she has access to the content of the matter or contact with users of the service):
-- (14) services provided to escort, track, or transport children for the purposes of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (14) services provided to escort, track, or transport children for the purposes of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (15) out-of-school care and recreational services:
 
 **Health services**
@@ -854,6 +900,15 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 <details><summary>Amendment history</summary>
 
 - Schedule 1 heading: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+- Schedule 1 item 1: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 2: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 3: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 4: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 4(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 5: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 8: amended, on 14 July 2017, by [section 9](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329323) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Schedule 1 item 8: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 14: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 item 34: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 - Schedule 1 item 35: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 - Schedule 1 item 36: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
@@ -919,6 +974,14 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 - (2) An offence that is equivalent to an offence against any section of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) referred to in clause 1, but that was committed against a provision of the Crimes Act 1961 that has been repealed, is a specified offence.
 - (3) An attempt to commit any offence referred to in clause 1 or 2, where the offence is not itself specified as an attempt and the provision does not itself provide that the offence may be completed on an attempt, is a specified offence.
 - (4) A conspiracy to commit any offence referred to in clause 1 or 2 is a specified offence.
+- (4A) An accessory after the fact to any offence referred to in clause 1 or 2 is a specified offence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4A: inserted, on 14 July 2017, by [section 10](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329324) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+
+</details>
+
 - (5) An offence against any of the following sections of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) is a specified offence for the purpose of [Part 3](#DLM6157401):
   - (a) [section 124](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) (offences relating to objectionable publications, involving knowledge):
   - (b) [section 127(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) (exhibition to persons under 18):
@@ -941,9 +1004,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Statutes Amendment Act 2016 (2016 No 104): [Part 28](../2016/104-statutes-amendment-act-2016.md#DLM6623915)
+[Vulnerable Children Amendment Act 2017](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329305) (2017 No 32)
 
-Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733)
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 28](../2016/104-statutes-amendment-act-2016.md#DLM6623915)
 
 Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164): [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310)
 
