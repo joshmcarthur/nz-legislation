@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 5 May 2002
 
@@ -1638,7 +1638,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 - (d) *\[Repealed\]*
 - (e) in the case of an offender currently detained in, or on leave from, a hospital, a report from the responsible clinician (or the most suitable other health professional to provide such a report) concerning the offender and any care programmes that the hospital has put, or intends to put, in place for the offender; and
 - (ea) in the case of an offender currently detained in, or on leave from, a secure facility, a report from the compulsory care co-ordinator concerning the offender and the care and rehabilitation plan that has been, or is to be, put in place for the offender; and
-- (f) in the case of an offender currently detained in a social welfare residence (as described in [section 11](#DLM138453)), a report from the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+- (f) in the case of an offender currently detained in a social welfare residence (as described in [section 11](#DLM138453)), a report from the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 (2) The Board must take all reasonable steps to give notice to the following people that a hearing is pending:
 
@@ -1669,6 +1669,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 - Section 43(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 43(1)(d): repealed, on 1 October 2007, by [section 23(1)](../2007/28-parole-amendment-act-2007.md#DLM411086) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 43(1)(ea): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(1)(f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 43(2)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 43(2)(d): repealed, on 1 October 2007, by [section 23(2)](../2007/28-parole-amendment-act-2007.md#DLM411086) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 43(2)(e): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -3031,7 +3032,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 (2) The types of detention that are pre-sentence detention are detention under an order made under [section 24(2)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 and detention on remand pursuant to a court order—
 
 - (a) in a prison (or in a Police station in accordance with [section 35](../2004/50-corrections-act-2004.md#DLM295441) of the Corrections Act 2004):
-- (b) in a residence established under [section 364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989, or detention in Police custody under [section 238(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of that Act:
+- (b) in a residence established under [section 364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989, or detention in Police custody under [section 238(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of that Act:
 - (c) in a hospital or secure facility under any of [sections 23](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888), [35](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224505), [38(2)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), and [44(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003:
 - (d) in a hospital or secure facility pursuant to an order under—
   - (i) [section 171(2)](../1957/87-summary-proceedings-act-1957.md#DLM313552) or [184T(3) or (4)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957; or
@@ -3062,6 +3063,7 @@ Pre-cd sentences do not have non-parole periods under this Act and, except for t
 
 - Section 91(2): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 91(2)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 91(2)(c): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(2)(d): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 91(2)(ea): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -5117,6 +5119,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Parole (Drug and Alcohol Testing) Amendment Act 2016](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017103) (2016 No 84)
 
