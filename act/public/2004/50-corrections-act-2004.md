@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 3 June 2004
 
@@ -65,7 +65,7 @@ This Act is the Corrections Act 2004.
 - (c) any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take evidence on oath:
 - (d) any legal tribunal by which any legal right or liability can be established:
 - (e) any person acting as a court or tribunal having the power to hold a judicial proceeding:
-- (f) any family group conference within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989:
+- (f) any family group conference within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989:
 - (g) *\[Repealed\]*
 - (h) any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury)
 
@@ -145,7 +145,7 @@ This Act is the Corrections Act 2004.
 - (a) means the transport of persons in custody—
   - (i) to or from a prison or Police station; or
   - (ii) to or from any place at which their attendance is or has been required for judicial purposes; or
-  - (iii) to or from a residence (within the meaning of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)); or
+  - (iii) to or from a residence (within the meaning of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)); or
   - (iv) in connection with any temporary removal from custody under [section 62](#DLM295478); or
   - (v) for the purposes of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); and
 - (b) includes their custody, control, and supervision during that transport, and any custody, control, and supervision while they are at any place to or from which they are transported (other than a prison or Police station) that is incidental to that transport
@@ -372,6 +372,7 @@ This Act is the Corrections Act 2004.
 <details><summary>Amendment history</summary>
 
 - Section 3(1): amended, on 15 December 2005, by [section 3](../2005/97-corrections-amendment-act-2005.md#DLM361178) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 3(1) **attendance for judicial purposes** paragraph (f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **attendance for judicial purposes** paragraph (g): repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **authorised property**: replaced, on 4 June 2013, by [section 4(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **authorised property**: amended, on 17 December 2016, by [section 28(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623782) of the Statutes Amendment Act 2016 (2016 No 104).
@@ -379,6 +380,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **contractor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 3(1) **escort duty** paragraph (a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **family** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) **health centre manager**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
@@ -1134,18 +1136,20 @@ The chief executive must appoint as many suitable employees of the department as
 
 (1) Notwithstanding anything in this Act,—
 
-- (a) any young person who is serving a sentence of imprisonment may be detained under that sentence in any residence approved by the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) and the chief executive; and
+- (a) any young person who is serving a sentence of imprisonment may be detained under that sentence in any residence approved by the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) and the chief executive; and
 - (b) any child who is serving a sentence of imprisonment must be detained under that sentence in such a residence.
 
 (2) The provisions of this Act and of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), and regulations made under those Acts, continue to apply, with any necessary modifications, to a child or young person who is detained for the time being in a residence in accordance with subsection (1).
 
-(3) For the purposes of this section, the terms **child**, **young person**, and **residence** have the same meanings as they have in the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+(3) For the purposes of this section, the terms **child**, **young person**, and **residence** have the same meanings as they have in the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 1985 No 120 [s 142A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 1 July 2013, by [section 4](../2011/84-corrections-amendment-act-2011.md#DLM4057607) of the Corrections Amendment Act 2011 (2011 No 84).
+- Section 34A(1)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 34A(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2341,7 +2345,7 @@ SR 2000/81 r 47
 
 (4) The chief executive must—
 
-- (a) consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before deciding whether to approve a child’s placement; and
+- (a) consult the chief executive of the department responsible for administering the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before deciding whether to approve a child’s placement; and
 - (b) seek the advice of a child development specialist before deciding whether to approve or end a child’s placement, unless it is clear from the circumstances that it is not necessary to seek that advice.
 
 (5) The chief executive may end the child’s placement if the chief executive considers that—
@@ -2354,6 +2358,7 @@ SR 2000/81 r 47
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 19 September 2011, by [section 5](../2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131603) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Section 81A(4)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -5102,7 +5107,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 For the purposes of [section 182A](#DLM296579), **specified agency** means—
 
 - (a) the Department of Corrections:
-- (b) the Department of Child, Youth and Family Services:
+- (b) the department responsible for administering the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (c) Housing New Zealand Corporation:
 - (d) the Ministry of Social Development:
 - (e) the New Zealand Police:
@@ -5111,6 +5116,7 @@ For the purposes of [section 182A](#DLM296579), **specified agency** means—
 <details><summary>Amendment history</summary>
 
 - Section 182C: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182C(b): amended, on 14 July 2017, by [section 150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -7063,6 +7069,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [sections 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401), [150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 9](../2016/104-statutes-amendment-act-2016.md#DLM6623779)
 
