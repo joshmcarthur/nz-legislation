@@ -1,5 +1,5 @@
 ---
-title: "Children, Young Persons, and Their Families Rules 1989"
+title: "Oranga Tamariki Rules 1989"
 work: "secondary-legislation/pco-drafted/1989/295"
 number: "SR 1989/295"
 made: "1989-10-09"
@@ -8,11 +8,13 @@ gazetted: "1989-10-12"
 
 <a id="DLM131864"></a>
 
-# Children, Young Persons, and Their Families Rules 1989
+# Oranga Tamariki Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/295/en/2009-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/295/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 August 2009
+**Version as at:** 14 July 2017
+
+**Former title:** Children, Young Persons, and Their Families Rules 1989
 
 Paul Reeves, Governor-General
 
@@ -22,13 +24,13 @@ At Wellington this 9th day of October 1989
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These rules are administered by the Ministry of Social Development.
+These rules are administered by the Ministry for Vulnerable Children, Oranga Tamariki.
 
-Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155085) of the Children, Young Persons, and Their Families Act 1989, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
+Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155085) of the Oranga Tamariki Act 1989, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
 
 **Rules**
 
@@ -40,7 +42,7 @@ Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and
 
 #### 1 Title and commencement
 
-(1) These rules may be cited as the Children, Young Persons, and Their Families Rules 1989.
+(1) These rules may be cited as the Oranga Tamariki Rules 1989.
 
 (2) These rules shall come into force on 1 November 1989.
 
@@ -48,7 +50,7 @@ Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and
 
 #### 2 Application of rules
 
-(1) Subject to this rule and unless the context otherwise requires, these rules shall apply to all proceedings under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+(1) Subject to this rule and unless the context otherwise requires, these rules shall apply to all proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 (2) Subject to [rule 29](#DLM132435), these rules do not apply to—
 
@@ -63,6 +65,7 @@ Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and
 
 <details><summary>Amendment history</summary>
 
+- Rule 2(1): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 2(2)(a): substituted, on 21 October 2002, by [rule 3](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142903) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
 - Rule 2(2)(aa): inserted, on 21 October 2002, by [rule 3](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142903) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
 
@@ -74,7 +77,7 @@ Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**Act** means the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **address for service** means the address of a place in New Zealand where any document may be left for the party giving the address, which address shall not be that of a post office box, a document exchange, or a rural delivery
 
@@ -109,6 +112,7 @@ Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and
 
 <details><summary>Amendment history</summary>
 
+- Rule 3(1) **Act**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 3(1) **court**: substituted, on 21 October 2002, by [rule 4(1)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142904) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
 - Rule 3(1) **District Court Rules**: substituted, on 26 May 1995, by rule 2 of the Children, Young Persons, and Their Families Rules 1989, Amendment No 1 (SR 1995/91).
 - Rule 3(1) **Judge**: substituted, on 21 October 2002, by [rule 4(3)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142904) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
@@ -1331,7 +1335,7 @@ In the District Court at \[*place*\]
 
 <a id="DLM132832"></a>
 
-### CYPF 5 Information sheet to accompany applications under Children, Young Persons, and Their Families Act 1989
+### CYPF 5 Information sheet to accompany applications under Oranga Tamariki Act 1989
 
 [r 16](#DLM132412)
 
@@ -1451,6 +1455,7 @@ Date stamp:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form CYPF 5 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 form CYPF 5: amended, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Schedule 1 form CYPF 5: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -1474,7 +1479,7 @@ Date stamp:
 
 [r 20(2)](#DLM132420)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (General heading—Form CYPF 1)
 
@@ -1526,13 +1531,19 @@ A copy of this notice must be served on—
 - (a) the applicant or the applicant's solicitor; and
 - (b) the barrister or solicitor representing the child or young person the application is about.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 7: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM132841"></a>
 
 ### CYPF 8 Application for fixture
 
 [r 27(2)(a)](#DLM132431)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (General heading—Form CYPF 1)
 
@@ -1589,7 +1600,7 @@ Registrar:
 
 Date:
 
-\*This fixture is made under the authority conferred on me by [rule 27(3)](#DLM132431) of the Children, Young Persons, and Their Families Rules 1989.
+\*This fixture is made under the authority conferred on me by [rule 27(3)](#DLM132431) of the Oranga Tamariki Rules 1989.
 
 |  |
 | --- |
@@ -1608,17 +1619,23 @@ If this application is not signed by all of those persons, a fixture can be made
 - (a) that the persons who have not signed have refused to do so; and
 - (b) that none of those persons has, in the circumstances, a reasonable reason for doing so.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 8: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM132844"></a>
 
 ### CYPF 9 Statement of consent
 
 [r 29(1)](#DLM132435)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (General heading—Form CYPF 1)
 
-I, \[*full name*\], of \[*address*\], \[*occupation*\] consent to the making of the following order (*or* the imposing of the following condition) under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order or condition consented to*\].
+I, \[*full name*\], of \[*address*\], \[*occupation*\] consent to the making of the following order (*or* the imposing of the following condition) under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order or condition consented to*\].
 
 This consent is given subject to the following conditions: \[*state any conditions on which this consent is given*\].
 
@@ -1638,19 +1655,25 @@ Address:
 
 Occupation:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 9: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM132846"></a>
 
 ### CYPF 10 Notice of proposal to make order
 
 [r 29(3)](#DLM132435)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (General heading—Form CYPF 1)
 
 **To**
 
-The court proposes to make the following order under the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order proposed to be made*\].
+The court proposes to make the following order under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order proposed to be made*\].
 
 \*The order may not be made without your consent.
 
@@ -1682,13 +1705,19 @@ Registrar:
 
 Date:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 10: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM132848"></a>
 
 ### CYPF 11 Notice by advertisement
 
 [r 42(3)](#DLM132457)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 In the District Court at \[*place*\]
 
@@ -1706,13 +1735,19 @@ Date:
 
 Any person knowing the whereabouts of the above-named \[*name*\] is asked to bring this notice to his (*or* her) attention.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM132850"></a>
 
 ### CYPF 12 Affidavit of service
 
 [r 43(1)(b)](#DLM132459)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (General heading—Form CYPF 1)
 
@@ -1736,13 +1771,19 @@ Justice of the Peace
 
 Solicitor of the High Court
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 12: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM132852"></a>
 
 ### CYPF 13 Affidavit of advertising
 
 [r 43(4)](#DLM132459)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (General heading—Form CYPF 1)
 
@@ -1760,6 +1801,12 @@ Registrar
 Justice of the Peace
 
 Solicitor of the High Court
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM132854"></a>
 
@@ -1863,20 +1910,20 @@ Solicitor of the High Court
 
 [r 69(1)](#DLM132816)
 
-[Section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) or [377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)), Children, Young Persons, and Their Families Act 1989
+[Section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) or [377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)), Oranga Tamariki Act 1989
 
 ###### (General heading—Form CYPF 1)
 
 I, \[*full name*\], apply—
 
-- (\*(a) under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Children, Young Persons, and Their Families Act 1989 for an approval authorising the continued detention of \[*full name*\] in secure care; or
-- (\*(b) *ex parte* under [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) of the Children, Young Persons, and Their Families Act 1989 for an order authorising the continued detention of \[*full name*\] in secure care; or
-- (\*(c) under [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) of the Children, Young Persons, and Their Families Act 1989 for the renewal of an approval granted under [section 376(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care; or
-- (\*(d) under [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) of the Children, Young Persons, and Their Families Act 1989 for a review of the decision of the Family Court (*or* Youth Court *or* District Court)—
+- (\*(a) under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Oranga Tamariki Act 1989 for an approval authorising the continued detention of \[*full name*\] in secure care; or
+- (\*(b) *ex parte* under [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) of the Oranga Tamariki Act 1989 for an order authorising the continued detention of \[*full name*\] in secure care; or
+- (\*(c) under [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) of the Oranga Tamariki Act 1989 for the renewal of an approval granted under [section 376(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care; or
+- (\*(d) under [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) of the Oranga Tamariki Act 1989 for a review of the decision of the Family Court (*or* Youth Court *or* District Court)—
   - (\*(i) to grant an approval under [section 376](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care; or
   - (\*(ii) to grant a renewal of an approval under [section 376](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) of that Act authorising the continued detention of \[*full name*\] in secure care; or
   - (\*(iii) to impose conditions under [section 376](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154347) (*or* [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352)) of that Act relating to the continued detention of \[*full name*\] in secure care; or
-- (\*(e) on notice (*or* *ex parte*) under [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Children, Young Persons, and Their Families Act 1989 for a review of the decision of the chief executive to place \[*full name*\] in secure care.
+- (\*(e) on notice (*or* *ex parte*) under [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Oranga Tamariki Act 1989 for a review of the decision of the chief executive to place \[*full name*\] in secure care.
 
 I am making this application because \[*state the reasons for the application*\].
 
@@ -1924,6 +1971,7 @@ If this is an application under [section 371](../../../act/public/1989/24-childr
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form CYPF 22: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 form CYPF 22: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Schedule 1 form CYPF 22: amended, on 1 October 1999, pursuant to [section 11(5)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -1935,7 +1983,7 @@ If this is an application under [section 371](../../../act/public/1989/24-childr
 
 [r 69(3)](#DLM132816)
 
-[Section 371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)), Children, Young Persons, and Their Families Act 1989
+[Section 371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)), Oranga Tamariki Act 1989
 
 ###### (General heading—Form CYPF 1)
 
@@ -1953,19 +2001,25 @@ Registrar:
 
 Date:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 23: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM132875"></a>
 
 ### CYPF 24 Declaration (*or* order)
 
 [r 10](#DLM132403)
 
-[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 ###### (General heading—Form CYPF 1)
 
 Upon application made to it the court makes the following order (*or* declaration): \[*state the order or declaration made*\].
 
-This order (*or* declaration) is made pursuant to \[*state the section of the Act under which the order or declaration is made*\] of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+This order (*or* declaration) is made pursuant to \[*state the section of the Act under which the order or declaration is made*\] of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 \*This order (*or* declaration) is made with the consent of each party to the proceedings.
 
@@ -1976,6 +2030,12 @@ This order (*or* declaration) is made pursuant to \[*state the section of the Ac
 Registrar:
 
 Date:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CYPF 24: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM132877"></a>
 
@@ -1993,54 +2053,27 @@ Rules 5, 6, 11, 12, 30–32, 45–51, 69, 74, 83–90 (in respect of minors as p
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 October 1989.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Rules 1989. The reprint incorporates all the amendments to the rules as at 3 August 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Rules 1989 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Children, Young Persons, and Their Families Amendment Rules 2009](../2009/188-children-young-persons-and-their-families-amendment-rules-2009.md#DLM2169004) (SR 2009/188)
 
