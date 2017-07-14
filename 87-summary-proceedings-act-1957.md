@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 24 October 1957
 
@@ -1922,8 +1922,8 @@ Where a document is served on any person who is a Maori within the meaning of Te
 **order of reparation** means—
 
 - (a) an order made under [section 106](../2002/9-sentencing-act-2002.md#DLM136807), [108](../2002/9-sentencing-act-2002.md#DLM136810), or [110](../2002/9-sentencing-act-2002.md#DLM136814) of the Sentencing Act 2002; or
-- (b) an order made in respect of a child, or any parent or guardian of that child, under [section 84(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150084) of the Children, Young Persons, and Their Families Act 1989; or
-- (c) an order made in respect of a young person, or any parent or guardian of that young person, under [section 283(f) or (g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
+- (b) an order made in respect of a child, or any parent or guardian of that child, under [section 84(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150084) of the Oranga Tamariki Act 1989; or
+- (c) an order made in respect of a young person, or any parent or guardian of that young person, under [section 283(f) or (g)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Oranga Tamariki Act 1989; or
 - (d) an order that—
   - (i) requires the payment of any amount as compensation or restitution to the victim of an offence against any enactment; and
   - (ii) is declared by the Governor-General, by Order in Council, to be an order of reparation for the purposes of this Part
@@ -1996,6 +1996,8 @@ Where a document is served on any person who is a Maori within the meaning of Te
 <details><summary>Amendment history</summary>
 
 - Section 79: replaced, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 79(1) **order of reparation** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 79(1) **order of reparation** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 79(1) **traffic offence** paragraph (a): amended, on 26 March 2015, by [section 6](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404904) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 
 </details>
@@ -3037,7 +3039,7 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 
 (4) Despite subsection (1), a period of imprisonment or a sentence of home detention must not be imposed on the defendant for a fine if—
 
-- (a) the fine was imposed for a traffic offence (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) not punishable by imprisonment; and
+- (a) the fine was imposed for a traffic offence (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989) not punishable by imprisonment; and
 - (b) at the date of the commission of the offence, the defendant was a young person within the meaning of that Act.
 
 (5) If a District Court Judge or Community Magistrate exercises any power conferred by subsection (1) and considers it appropriate to do so, he or she may also make an order under [section 88AG](#DLM4290132) for the return of the defendant.
@@ -3050,6 +3052,7 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 - Section 88AE heading: amended, on 26 March 2015, by [section 7(1)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404906) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(1): amended, on 26 March 2015, by [section 7(2)](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404906) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(3): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 88AE(4)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3526,6 +3529,8 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 - Section 93A: repealed, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM312535"></a>
 
@@ -7582,6 +7587,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
