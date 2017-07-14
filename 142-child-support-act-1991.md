@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 18 December 1991
 
@@ -543,15 +543,17 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 (1) Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable in respect of the child.
 
-(2) However, if a qualifying child is a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989, then, despite subsection (1), the only person who may apply for a formula assessment in relation to the child is either of the following:
+(2) However, if a qualifying child is a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, then, despite subsection (1), the only person who may apply for a formula assessment in relation to the child is either of the following:
 
-- (a) the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (a) the chief executive of the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (b) a body or organisation approved under [section 396](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 8(1): replaced, on 25 February 2016, by [section 7](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391521) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 8(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 8(2)(a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -761,11 +763,12 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (a) only 1 of those people may be treated as a carer, and the care provided by the other persons must be treated as part of the care provided by the first person; and
 - (b) if 1 of the people is a parent of the child, that person must be treated as the carer.
 
-(3) The parents of a qualifying child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989 are deemed to provide no ongoing daily care to the child.
+(3) The parents of a qualifying child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989 are deemed to provide no ongoing daily care to the child.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 14(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -987,7 +990,7 @@ that person shall not be a parent of the child for the purposes of this Act.
   - (ii) the day before the date on which a properly completed application for formula assessment is received by the Commissioner from a carer in place of the carer who has died:
 - (b) the day before the date on which the receiving carer ceases to provide at least 35% of ongoing daily care to the child:
 - (c) the day before the date on which the receiving carer starts to live, or resumes living, with the liable parent of the child in a marriage, civil union, or de facto relationship:
-- (d) in any case to which [section 8(2)](#DLM253527) applies, the day before the date on which the carer ceases to be under a duty to make payments under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989 in respect of the child:
+- (d) in any case to which [section 8(2)](#DLM253527) applies, the day before the date on which the carer ceases to be under a duty to make payments under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989 in respect of the child:
 - (e) *\[Repealed\]*
 - (f) in a case where a voluntary agreement made in relation to the child between the liable parent and the carer is accepted by the Commissioner, the day before the date on which that voluntary agreement first applies, in accordance with [section 59](#DLM254096).
 
@@ -1001,6 +1004,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 1 April 2015, by [section 11](../2013/12-child-support-amendment-act-2013.md#DLM4071778) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 25(3)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 25(3)(e): repealed, on 25 February 2016, by [section 10(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 25(4): inserted, on 25 February 2016, by [section 10(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 25(5): inserted, on 25 February 2016, by [section 10(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -10667,6 +10671,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
