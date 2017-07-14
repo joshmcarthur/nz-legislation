@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Education (Hostels) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 July 2017
 
 Silvia Cartwright, Governor-General
 
@@ -782,9 +782,15 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 - (b) advise the authority when, and to whom, the notice required by paragraph (a) was given; and
 - (c) give the authority a copy of that notice.
 
-(4) The persons or bodies referred to in subclause (3)(a) are the parents of the boarder concerned, the Department of Child, Youth and Family Services, and the New Zealand Police.
+(4) The persons or bodies referred to in subclause (3)(a) are the parents of the boarder concerned, the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and the New Zealand Police.
 
 (5) The authority may cancel the licence of a licensed hostel under [regulation 37(1)(b)](#DLM362410) if satisfied that the hostel’s owner has abused, harassed, or seriously neglected a boarder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58(4): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM362436"></a>
 
@@ -985,7 +991,13 @@ The owner of a hostel must ensure that—
 - (c) any procedure the owner has in place to enable consideration of an appeal by the complainant against the owner’s decision on the complaint; and
 - (d) the role of any relevant external agency that may (depending on the nature of the complaint and resources available at the time) be available to assist the complainant or to investigate the complaint if it is not resolved to the complainant’s satisfaction.
 
-(2) Relevant external agencies referred to in subclause (1)(d) may include the authority, the Chief Review Officer (if the complaint relates to the provision of a safe physical and emotional environment that supports learning for students accommodated in the hostel), the Children’s Commissioner, the Department of Child, Youth and Family Services, and the New Zealand Police.
+(2) Relevant external agencies referred to in subclause (1)(d) may include the authority, the Chief Review Officer (if the complaint relates to the provision of a safe physical and emotional environment that supports learning for students accommodated in the hostel), the Children’s Commissioner, the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70(2): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM362449"></a>
 
@@ -1113,6 +1125,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
