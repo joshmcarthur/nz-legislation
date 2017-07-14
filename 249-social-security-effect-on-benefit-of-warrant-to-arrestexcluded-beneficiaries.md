@@ -10,9 +10,9 @@ gazetted: "2013-06-13"
 
 # Social Security (Effect on Benefit of Warrant to Arrest—Excluded Beneficiaries) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/249/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/249-social-security-effect-on-benefit-of-warrant-to-arrestexcluded-beneficiaries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/249/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 14 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -78,8 +78,14 @@ Each class, description, or kind of beneficiary to which one of the rest of thes
 This regulation applies to every beneficiary who—
 
 - (a) has been granted a benefit, or is a person in respect of whom a benefit or part of a benefit has been granted (for example, a benefit that is sole parent support, an orphan’s benefit under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, or an unsupported child’s benefit under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act); and
-- (b) is not a young person as defined in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (and so is not an excluded beneficiary under [section 75B(2)(a)(i) or (b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act); but
+- (b) is not a young person as defined in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989 (and so is not an excluded beneficiary under [section 75B(2)(a)(i) or (b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act); but
 - (c) is of or under the age of 13 years, or is of or over the age of 14 years but under 17 years and is a person who is or has been married or in a civil union.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM5258817"></a>
 
@@ -188,5 +194,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
