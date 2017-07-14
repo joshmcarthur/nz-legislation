@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 July 2017
 
 Silvia Cartwright, Governor-General
 
@@ -297,10 +297,10 @@ SR 2000/81 r 15
 - (a) is not or does not appear to be in good physical or mental health; or
 - (b) is or appears to be depressed, at risk of self-harm, or requiring special attention or care of any kind.
 
-(5) For the purposes of subclause (4), the appropriate person is—
+(5) For the purposes of subclause (4), the appropriate person is,—
 
 - (a) if the prisoner is not detained in any prison and the person who notices the matter in question is a security officer, the person by whom the security officer is employed (the chief executive or the security contractor):
-- (b) in any other case the manager of the prison concerned.
+- (b) in any other case, the manager of the prison concerned.
 
 (6) This regulation does not limit the duties imposed on staff members or security officers by the Act.
 
@@ -2348,7 +2348,7 @@ SR 2000/81 r 80
 
 - (a) when asked under subclause (1), he or she—
   - (i) fails or refuses to provide any information; or
-  - (ii) provides information the person to whom it is provided reasonably believes to be false; or
+  - (ii) provides information that the person to whom it is provided reasonably believes to be false; or
 - (b) when asked under subclause (2), he or she refuses to provide authority to any specified person to have access to information contained in official records.
 
 (4) [Regulation 115](#DLM316273) applies to a private visitor to whom subclause (3) applies.
@@ -2695,7 +2695,7 @@ SR 2000/81 r 146
 
 #### 120 Meaning of baton
 
-In these regulations a **baton** means a blunt object that is designed to be used for law enforcement purposes and that is,—
+In these regulations, a **baton** means a blunt object that is designed to be used for law enforcement purposes and that is—
 
 - (a) made of plastic, aluminium, or similar material; and
 - (b) no more than 1 kg in weight; and
@@ -2913,10 +2913,10 @@ SR 2000/81 r 145
 
 #### 128 Reporting use of force or non-lethal weapon
 
-(1) A staff member or security officer who uses force or a non-lethal weapon on a prisoner in any circumstances must promptly report the use of the force or non-lethal weapon to—
+(1) A staff member or security officer who uses force or a non-lethal weapon on a prisoner in any circumstances must promptly report the use of the force or non-lethal weapon to,—
 
 - (a) in the case of a staff member, the manager of the prison; or
-- (b) in the case of a security officer, to his or her employer.
+- (b) in the case of a security officer, his or her employer.
 
 (2) The person to whom the report is made must ensure that a written record of the report is made, signed, and kept, and a copy of the report is forwarded promptly to the chief executive.
 
@@ -3724,7 +3724,7 @@ The penalty of forfeiture or postponement of privileges that may be imposed on a
 
 #### 159 Information to be provided to persons under control or supervision
 
-(1) Every person under control or supervision must be given the required information—
+(1) Every person under control or supervision must be given the required information,—
 
 - (a) in the case of a prisoner, promptly after the prisoner is received in a prison, and in any case not later than 24 hours after the prisoner is received:
 - (ab) in the case of a person sentenced to a sentence of home detention, as soon as practicable after the sentence commences:
@@ -3733,9 +3733,9 @@ The penalty of forfeiture or postponement of privileges that may be imposed on a
 - (d) in the case of a prisoner who makes a complaint to the manager of a prison and indicates to the manager that he or she is dissatisfied with the outcome of the complaint, promptly after that indication is received by the manager:
 - (e) in the case of a person who makes a complaint to the controlling officer of a community work centre or probation office and indicates to the controlling officer that he or she is dissatisfied with the outcome of the complaint, promptly after that indication is received by the controlling officer.
 
-(2) The required information is—
+(2) The required information is,—
 
-- (a) in the case of a person referred to in subclause (1)(a), (ab), (b), or (c)—
+- (a) in the case of a person referred to in subclause (1)(a), (ab), (b), or (c),—
   - (i) a description of the complaints system operating at the prison, community work centre, or probation office, as the case may be:
   - (ii) contact details for the office of the Ombudsmen and an inspector of corrections, together with a statement that a person under control or supervision may make a complaint to an ombudsman or an inspector of corrections at any time:
 - (b) in the case of a person referred to in subclause (1)(d) or (e), contact details for the Office of the Ombudsmen and an inspector of corrections, together with a statement that a person under control or supervision may make a complaint to an ombudsman or an inspector of corrections at any time.
@@ -3747,7 +3747,7 @@ The penalty of forfeiture or postponement of privileges that may be imposed on a
 - (b) in the case of a person required to attend a community work centre or probation office, the controlling officer of the community work centre or probation office:
 - (c) in the case of a person who is serving a sentence of imprisonment by way of home detention, the controlling officer of the probation office from which the offender on home detention is being supervised.
 
-(4) In this clause **outcome**, in relation to any complaint, includes a refusal to investigate a complaint under [regulation 163](#DLM317041).
+(4) In this regulation **outcome**, in relation to any complaint, includes a refusal to investigate a complaint under [regulation 163](#DLM317041).
 
 <details><summary>Amendment history</summary>
 
@@ -3977,7 +3977,7 @@ The placement of a child in prison does not affect any legal rights of guardians
 - (b) the chief executive approves the child’s caregiver as a person entitled to visit the prisoner under [regulation 99(1)(a)](#DLM316254); and
 - (c) the child’s mother, the child’s caregiver, and the manager enter into a parenting agreement in relation to the child’s daily visits.
 
-(4) If the manager identifies any care and protection issues in relation to the child’s daily visits, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause (3).
+(4) If the manager identifies any care and protection issues in relation to the child’s daily visits, the manager must consult the chief executive of the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause (3).
 
 (5) The manager may end the child’s daily visits to the prison if the manager considers that—
 
@@ -4000,6 +4000,7 @@ The placement of a child in prison does not affect any legal rights of guardians
 - Regulation 175(3)(a)(ii): amended, on 19 September 2011, by [section 7(7)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(3)(b): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(3)(c): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Regulation 175(4): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Regulation 175(4): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 - Regulation 175(5): amended, on 19 September 2011, by [section 7(4)](../../../act/public/2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131612) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 
@@ -4130,7 +4131,7 @@ SR 2000/81 r 135
 - (a) subject to any segregation direction (other than a segregation direction under [section 59(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295474) of the Act); or
 - (b) confined in a cell for a disciplinary offence under [section 133](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [137](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act.
 
-(2) A young prisoner may nominate one of the following persons for the purpose of subclause (3)—
+(2) A young prisoner may nominate one of the following persons for the purpose of subclause (3):
 
 - (a) a parent or guardian of the young prisoner:
 - (b) an adult member of the family, whanau, or family group of the young prisoner:
@@ -4973,6 +4974,10 @@ Spit hoods may only be used by a staff member with specialist training in the co
 - Schedule 5 clause 15C: inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 
 </details>
+
+<a id="DLM7403100"></a>
+
+##### Defined terms
 
 <a id="DLM317561"></a>
 
@@ -5921,6 +5926,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Corrections Amendment Regulations 2017](../2017/113-corrections-amendment-regulations-2017.md#DLM7263600) (LI 2017/113)
 
