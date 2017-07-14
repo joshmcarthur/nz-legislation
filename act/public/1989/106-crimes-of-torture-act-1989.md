@@ -9,9 +9,9 @@ assent: "1989-11-13"
 
 # Crimes of Torture Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 14 July 2017
 
 **Assent:** 13 November 1989
 
@@ -319,7 +319,7 @@ In this Part, unless the context otherwise requires,—
 - (c) a court cell:
 - (d) a hospital:
 - (e) a secure facility as defined in [section 9(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225181) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
-- (f) a residence established under [section 364](24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989:
+- (f) a residence established under [section 364](24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989:
 - (fa) a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014:
 - (g) premises approved under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (h) a service penal establishment as defined in [section 2](../1971/53-armed-forces-discipline-act-1971.md#DLM401069) of the Armed Forces Discipline Act 1971
@@ -331,6 +331,7 @@ In this Part, unless the context otherwise requires,—
 - Section 16: added, on 5 December 2006, by [section 7](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393100) of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 - Section 16  **National Preventive Mechanism** paragraph (b): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 16 **National Preventive Mechanism** paragraph (d): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 16 **place of detention** paragraph (f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 16 **place of detention** paragraph (fa): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 16 **place of detention** paragraph (g): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
@@ -786,7 +787,7 @@ Have agreed as follows:
 #### Article 2
 
 - (1.) Each State Party shall take effective legislative, administrative, judicial or other measures to prevent acts of torture in any territory under its jurisdiction.
-- (2.) No exceptional circumstances whatsoever, whether a state of war or a threat of war, internal political in stability or any other public emergency, may be invoked as a justification of torture.
+- (2.) No exceptional circumstances whatsoever, whether a state of war or a threat of war, internal political instability or any other public emergency, may be invoked as a justification of torture.
 - (3.) An order from a superior officer or a public authority may not be invoked as a justification of torture.
 
 <a id="DLM2902908"></a>
@@ -1439,6 +1440,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277)
 
