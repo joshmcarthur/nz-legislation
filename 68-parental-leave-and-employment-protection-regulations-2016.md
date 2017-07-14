@@ -10,9 +10,9 @@ gazetted: "2016-03-24"
 
 # Parental Leave and Employment Protection Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2017-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2017
+**Version as at:** 14 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -95,7 +95,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM67
 (2) The employee must provide, with his or her notice under [section 33](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120684) of the Act, the following evidence that the employee, or his or her spouse or partner, is or will be the primary carer in respect of the child:
 
 - (a) if a court order has the effect of placing the child in the day-to-day care or custody of the employee, or his or her spouse or partner, a certified copy of that order; or
-- (b) if a court order places the child in the custody of the chief executive of the Ministry of Social Development, or an organisation or body approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Children, Young Persons, and Their Families Act 1989, a copy of a letter from the chief executive of that Ministry or that organisation or body confirming the date that the employee, or his or her spouse or partner, became or will become the primary carer in respect of the child; or
+- (b) if a court order places the child in the custody of the chief executive of the Ministry of Social Development, or an organisation or body approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Oranga Tamariki Act 1989, a copy of a letter from the chief executive of that Ministry or that organisation or body confirming the date that the employee, or his or her spouse or partner, became or will become the primary carer in respect of the child; or
 - (c) if neither paragraph (a) nor (b) applies, a statutory declaration in [form 1](#DLM6781045) of Schedule 2.
 
 <details><summary>Amendment history</summary>
@@ -104,6 +104,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM67
 - Regulation 6(1): amended, on 17 March 2017, by [regulation 4(2)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
 - Regulation 6(2): amended, on 17 March 2017, by [regulation 4(3)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
 - Regulation 6(2)(a): amended, on 17 March 2017, by [regulation 4(4)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
+- Regulation 6(2)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Regulation 6(2)(b): amended, on 17 March 2017, by [regulation 4(5)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
 
 </details>
@@ -201,7 +202,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 (3) An applicant, other than the biological mother, must also provide with the application for a parental leave payment evidence that he or she is the primary carer in respect of the child, as follows:
 
 - (a) if a court order has the effect of placing the child in the day-to-day care or custody of the applicant, a certified copy of that order; or
-- (b) if a court order places the child in the custody of the chief executive of the Ministry of Social Development, or an organisation or body approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Children, Young Persons, and Their Families Act 1989, a copy of a letter from the chief executive of that Ministry or that organisation or body confirming the date that the applicant became or will become the primary carer in respect of the child; or
+- (b) if a court order places the child in the custody of the chief executive of the Ministry of Social Development, or an organisation or body approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Oranga Tamariki Act 1989, a copy of a letter from the chief executive of that Ministry or that organisation or body confirming the date that the applicant became or will become the primary carer in respect of the child; or
 - (c) if neither paragraph (a) nor (b) applies, a statutory declaration in [form 1](#DLM6781045) of Schedule 2.
 
 **Additional information that must be provided**
@@ -210,6 +211,12 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 - (a) [regulation 11](#DLM6781026), if he or she is applying as an employee; or
 - (b) [regulation 12](#DLM6781027), if he or she is applying as a self-employed person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6781026"></a>
 
@@ -450,7 +457,7 @@ The [Parental Leave and Employment Protection Regulations 2002](https://github.c
 This form must accompany an application for parental leave, or for a parental leave payment, by a primary carer who is not the biological mother or her spouse or partner, if that person does not have—
 
 - (a) a court order that has the effect of placing the child in his or her day-to-day care or custody; or
-- (b) a letter from the chief executive of the Ministry of Social Development, or an organisation approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Children, Young Persons, and Their Families Act 1989, confirming the date on which the person became or will become the primary carer in respect of the child.
+- (b) a letter from the chief executive of the Ministry of Social Development, or an organisation approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Oranga Tamariki Act 1989, confirming the date on which the person became or will become the primary carer in respect of the child.
 
 ###### Declaration
 
@@ -471,6 +478,12 @@ Declared at \[*place, date*\]
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6781046"></a>
 
@@ -785,5 +798,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Parental Leave and Employment Protection Amendment Regulations 2017](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099308) (LI 2017/13)
