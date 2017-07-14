@@ -9,11 +9,19 @@ assent: "2017-02-21"
 
 # Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2017-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 July 2017
 
 **Assent:** 21 February 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -73,7 +81,7 @@ In this Act, unless the context otherwise requires,—
 
 **brain injury** means an acquired, enduring neurocognitive impairment
 
-**chief executive** means the chief executive of the department responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+**chief executive** means the chief executive of the department responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
 **child or young person** means a person under 18 years of age
 
@@ -99,7 +107,7 @@ In this Act, unless the context otherwise requires,—
 **drug** means—
 
 - (a) a controlled drug within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
-- (b) a prescription medicine or restricted medicine within the meaning of the [Medicines Act 1981](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
+- (b) a prescription medicine or restricted medicine within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)
 
 **electronic communication** means a communication transmitted to or by a patient by electronic means
 
@@ -156,6 +164,12 @@ In this Act, unless the context otherwise requires,—
 **volatile substance** means any plastic solvent, adhesive cement, cleaning agent, glue, nail polish remover, lighter fluid, petrol or petroleum-based product, paint thinner, lacquer thinner, aerosol propellant, or anaesthetic gas
 
 **welfare guardian** has the same meaning as in [section 2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) of the Protection of Personal and Property Rights Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **chief executive**: amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Preliminary matters
 
@@ -443,8 +457,15 @@ If a person who has been given a notice under [section 19(2)(c)](#DLM6609160) re
 
 An approved specialist may sign a compulsory treatment certificate in respect of a child or young person—
 
-- (a) only after the specialist has confirmed, with the department responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), whether that department has any involvement with the child or young person (and the extent of any involvement); and
-- (b) only if satisfied that appropriate treatment for the severe substance addiction of the child or young person cannot be given in accordance with an order or other determination under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+- (a) only after the specialist has confirmed, with the department responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), whether that department has any involvement with the child or young person (and the extent of any involvement); and
+- (b) only if satisfied that appropriate treatment for the severe substance addiction of the child or young person cannot be given in accordance with an order or other determination under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(a): amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 24(b): amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6609166"></a>
 
@@ -579,7 +600,13 @@ As soon as practicable after a responsible clinician is assigned to a patient, a
 
 #### 33 Restriction on making compulsory treatment order in respect of child or young person
 
-The court may make a compulsory treatment order for a child or young person only if satisfied that appropriate treatment for the severe substance addiction of the child or young person cannot be given pursuant to an order or other determination under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+The court may make a compulsory treatment order for a child or young person only if satisfied that appropriate treatment for the severe substance addiction of the child or young person cannot be given pursuant to an order or other determination under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6609177"></a>
 
@@ -1039,7 +1066,13 @@ Every child or young person who is examined by a medical practitioner under [sec
 - (a) orally and, where practicable, in writing; and
 - (b) where practicable, in a manner and in language that the person understands.
 
-(4) If, at the time the child or young person became subject to compulsory status, the child or young person was in the custody or under the guardianship or in the care of the chief executive or any other person under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the information described in subsection (1) must also be given, in writing, to the chief executive or to that other person.
+(4) If, at the time the child or young person became subject to compulsory status, the child or young person was in the custody or under the guardianship or in the care of the chief executive or any other person under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the information described in subsection (1) must also be given, in writing, to the chief executive or to that other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(4): amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Complaints
 
@@ -1236,7 +1269,7 @@ In this subpart, party, —
 
 (2) However, a report under subsection (1) may address the question of whether, in relation to the patient, the criteria for compulsory treatment is met or continues to be met only if the report is prepared by an approved specialist.
 
-(3) Without limiting the generality of subsection (1), in the case of a child or young person, the court may direct the chief executive to locate the information, if any, that the department responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) holds about the background, circumstances, and needs of the child or young person and to provide that information to the court.
+(3) Without limiting the generality of subsection (1), in the case of a child or young person, the court may direct the chief executive to locate the information, if any, that the department responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) holds about the background, circumstances, and needs of the child or young person and to provide that information to the court.
 
 (4) In deciding whether to request a report under subsection (1), the court may ascertain and have regard to the wishes of the patient and any other party.
 
@@ -1252,6 +1285,12 @@ In this subpart, party, —
 (8) Before making an order under subsection (7)(a), the court must hear the party or parties affected.
 
 1992 No 46 [s 21(1)–(4), (8)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263038)
+
+<details><summary>Amendment history</summary>
+
+- Section 78(3): amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6609231"></a>
 
@@ -1316,13 +1355,13 @@ Despite any other provision of this subpart, the court may determine an applicat
 
 <a id="DLM6609237"></a>
 
-#### 85 Appeals from decisions of Family Courts
+#### 85 Appeals from decisions of Family Court
 
 (1) If, in an application to which this subpart applies, the Family Court has made or has refused to make an order, or has otherwise determined or has dismissed the application, a party may appeal to the High Court.
 
-(2) The [High Court Rules](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 128](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(3) Despite subsection (2), on the appellant's application without notice, the Family Court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(3) Despite subsection (2), on the appellant's application without notice, the Family Court may order that the appellant must not be required under [section 126(1) and (2)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 <a id="DLM6609238"></a>
 
@@ -1334,7 +1373,7 @@ Despite any other provision of this subpart, the court may determine an applicat
 
 #### 86 Director of Addiction Services
 
-(1) The Director-General of Health must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), a Director of Addiction Services.
+(1) The Director-General of Health must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Director of Addiction Services.
 
 (2) The Director is responsible for the general administration of this Act under the direction of the Minister and the Director-General of Health.
 
@@ -1855,7 +1894,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 #### 117 Rules
 
-Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 regulating the practice and procedure of Family Courts in proceedings under this Act.
+Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under this Act.
 
 <a id="DLM6609282"></a>
 
@@ -2047,7 +2086,7 @@ Replace [section 20(3)(d)](../1975/116-misuse-of-drugs-act-1975.md#DLM436441) wi
 
 > - (d) managers of treatment centres within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017:
 
-Replace [section 24(9)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436475) with:
+Replace [section 24(2)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436475) with:
 
 > - (a) the treatment of a patient, within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017, while the patient is in a treatment centre, within the meaning of that Act:
 
@@ -2141,20 +2180,20 @@ In [regulation 4](../../../secondary-legislation/pco-drafted/1996/343-health-ret
 
 In [regulation 5(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md), replace “institutions certified under the Alcoholism and Drug Addiction Act 1966” with “treatment centres under the Substance Addiction (Compulsory Assessment and Treatment) Act 2017”.
 
-**Legislative history**
+**Reprints notes**
 
-2015-12-08 Introduction (Bill 116–1)
+### 1 General
 
-2016-03-15 First reading and referral to Health Committee
+This is a reprint of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-09-15 Reported from Health Committee (Bill 116–2)
+### 2 Legal status
 
-2016-11-01 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-11-15 Committee of the whole House (Bill 116–3)
+### 3 Editorial and format changes
 
-2017-02-15 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-02-21 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Health.
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
