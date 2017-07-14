@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 July 2017
 
 **Assent:** 13 June 1973
 
@@ -47,7 +47,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
   - (i) whose care is primarily the responsibility of the ratepayer or his or her spouse or partner; and
   - (ii) who is being maintained as a member of the ratepayer's family; and
   - (iii) who is financially dependent on the ratepayer or his or her spouse or partner; and
-  - (iv) who is not a person in respect of whom payments were being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989; or
+  - (iv) who is not a person in respect of whom payments were being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989; or
 - (b) a relative of the ratepayer (other than a child to whom paragraph (a) applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 **income**, in relation to any ratepayer and to any preceding tax year,—
@@ -104,6 +104,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **dependant**: replaced, on 1 July 1994, by [section 2(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332317) of the Rates Rebate Amendment Act 1994 (1994 No 58).
 - Section 2(1) **dependant** paragraph (a)(i): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (a)(iii): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **dependant** paragraph (a)(iv): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(3)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -456,6 +457,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Rates Rebate (Specified Amounts) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/110-rates-rebate-specified-amounts-order-2017.md) (LI 2017/110)
 
