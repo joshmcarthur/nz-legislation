@@ -10,9 +10,9 @@ gazetted: "2015-08-20"
 
 # Education (2016 School Staffing) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/190/en/2015-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/190/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2015
+**Version as at:** 14 July 2017
 
 Jerry Mateparae, Governor-General
 
@@ -1182,9 +1182,16 @@ where—
 
 <a id="DLM6555510"></a>
 
-#### 68 Special schools for Child, Youth and Family students
+#### 68 Special schools for Ministry for Vulnerable Children, Oranga Tamariki students
 
-The entitlement staffing, principal’s grade, and salary units of a special school for Child, Youth and Family students specified in the first column of [Schedule 6](#DLM6555544) are as specified opposite its name in the appropriate column of that schedule.
+The entitlement staffing, principal’s grade, and salary units of a special school for Ministry for Vulnerable Children, Oranga Tamariki students specified in the first column of [Schedule 6](#DLM6555544) are as specified opposite its name in the appropriate column of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Clause 68 heading: amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Clause 68: amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6555511"></a>
 
@@ -1473,7 +1480,7 @@ The [Education (2014 School Staffing) Order 2013](https://github.com/joshmcarthu
 
 <a id="DLM6555544"></a>
 
-## Schedule 6 Entitlement staffing, etc, of special schools for Child, Youth and Family students
+## Schedule 6 Entitlement staffing, etc, of special schools for Ministry for Vulnerable Children, Oranga Tamariki students
 
 [cl 68](#DLM6555510)
 
@@ -1481,6 +1488,12 @@ The [Education (2014 School Staffing) Order 2013](https://github.com/joshmcarthu
 | --- | --- | --- | --- |
 | **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
 | Kingslea | 16.8 | U6 | 19 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 heading: amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6555546"></a>
 
@@ -1527,5 +1540,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
 [Education (2016 School Staffing) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/209-education-2016-school-staffing-amendment-order-2015.md) (LI 2015/209)
