@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Social Security (Exemptions under Section 105) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 14 July 2017
 
 **Former title:** Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998
 
@@ -64,7 +64,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 **family violence** includes, but is not limited to, domestic violence as that term is defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
 
-**foster child** means a child (except a dependent child) placed in a person's charge under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Children, Young Persons, and Their Families Act 1989
+**foster child** means a child (except a dependent child) placed in a person's charge under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Oranga Tamariki Act 1989
 
 **reciprocal agreement** means an agreement on social security monetary benefits between the Government of New Zealand and the government of any other country which has been given effect in New Zealand by an Order in Council made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990
 
@@ -82,6 +82,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 - Regulation 2(1) **family violence**: inserted, on 20 August 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
 - Regulation 2(1) **foster child**: inserted, on 27 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 2(1) **foster child**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Regulation 2(1) **special needs** paragraph (e): inserted, on 15 July 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 2(2): inserted, on 20 August 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
 
@@ -444,6 +445,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Social Security (Exemptions under Section 105) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/50-social-security-exemptions-under-section-105-amendment-regulations-2016.md) (LI 2016/50)
 
