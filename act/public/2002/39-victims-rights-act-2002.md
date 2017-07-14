@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 14 July 2017
 
 **Assent:** 17 October 2002
 
@@ -108,7 +108,7 @@ In this Act, unless the context otherwise requires,—
 - (a) a spouse, civil union partner, or de facto partner of the victim:
 - (b) a parent or another close relative or a legal guardian of the victim:
 - (ba) a person whom the victim nominates by notice in writing as his or her support person (not being a person accused of the offence, or the offender):
-- (c) a Social Worker (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) if—
+- (c) a Social Worker (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989) if—
   - (i) the victim is a child or young person who is in the custody or under the guardianship or in the care of the chief executive or another person under that Act; or
   - (ii) the victim is a child who is not married or in a civil union and who is placed under the guardianship of the court by an order under [section 31(1)(a)](../2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004, and the Social Worker is appointed the agent of the court by an order under section 31(1)(b) or [section 33(1)(c)(ii)](../2004/90-care-of-children-act-2004.md#DLM317458) of that Act:
 - (d) a welfare guardian of the victim, or manager of the property of the victim, appointed under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
@@ -151,6 +151,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **specified offence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **support person** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **support person** paragraph (ba): inserted, on 6 December 2014, by [section 4(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **support person** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4 **support person** paragraph (c)(ii): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 4 **support person** paragraph (c)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **victim** paragraph (b)(iii): inserted, on 6 December 2014, by [section 4(4)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
@@ -1097,12 +1098,13 @@ As soon as practicable after receiving a notice under [section 32](#DLM157899) i
 - (a) means detention in a prison (or in a Police station or other place of confinement, in accordance with [section 35](../2004/50-corrections-act-2004.md#DLM295441) of the Corrections Act 2004); and
 - (b) includes, if a child or young person is serving a sentence of imprisonment, detention of the child or young person under that sentence in a residence of the kind referred to in [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004; but
 - (c) does not include—
-  - (i) detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under [section 238(1)(d) or (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Children, Young Persons, and Their Families Act 1989; and
+  - (i) detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under [section 238(1)(d) or (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) of the Oranga Tamariki Act 1989; and
   - (ii) detention of a kind referred to in [section 37(1)(a) or (b)](#DLM158522) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 6 December 2014, by [section 19](../2014/35-victims-rights-amendment-act-2014.md#DLM3942676) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 35(2)(c)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1703,6 +1705,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
