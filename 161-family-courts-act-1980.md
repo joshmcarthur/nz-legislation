@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 July 2017
 
 **Former title:** Family Courts Act 1980
 
@@ -320,7 +320,7 @@ The District Court has a division known as the Family Court.
 - (e) the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
 - (f) the [Family Proceedings Act 1980](94-family-proceedings-act-1980.md#DLM39722):
 - (g) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-- (ga) the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (ga) the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (gb) the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703):
 - (gc) the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745):
 - (gd) the [Wills Act 2007](../2007/36-wills-act-2007.md#DLM413272):
@@ -341,6 +341,7 @@ The District Court has a division known as the Family Court.
 - Section 11(1)(e): replaced, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 11(1)(g): replaced, on 1 July 1992, by [section 247](../1991/142-child-support-act-1991.md#DLM257709) of the Child Support Act 1991 (1991 No 142).
 - Section 11(1)(ga): inserted, on 1 November 1989, by [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 11(1)(ga): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11(1)(gb): inserted, on 1 July 1992, by section 2(1) of the Family Courts Amendment Act 1991 (1991 No 66).
 - Section 11(1)(gc): inserted, on 1 July 1992, by section 2(1) of the Family Courts Amendment Act 1991 (1991 No 66).
 - Section 11(1) first paragraph (gd): inserted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
@@ -416,7 +417,7 @@ The District Court has a division known as the Family Court.
     - (A) any person under the age of 18 years who is the subject of the proceedings, or who is referred to in the proceedings:
     - (B) any vulnerable person who is the subject of the proceedings:
     - (C) any parties or applicants in the proceedings where subsubparagraph (A) or (B) applies:
-    - (D) any school that a person who is the subject of proceedings under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) is or was attending, or any other particulars likely to lead to the identification of that school:
+    - (D) any school that a person who is the subject of proceedings under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) is or was attending, or any other particulars likely to lead to the identification of that school:
 - (b) a publication of statistical information relating to the proceedings.
 
 (5) The court may grant leave under subsection (3) with or without conditions.
@@ -435,6 +436,7 @@ The District Court has a division known as the Family Court.
 - Section 11B: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 11B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11B(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11B(4)(a)(ii)(D): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11B(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -450,11 +452,12 @@ The District Court has a division known as the Family Court.
 - (c) a person who is the subject of the proceedings:
 - (d) a person who is related to, or associated with, a person referred to in paragraphs (a) to (c) or who is, or may be, in any other way concerned in the matter to which the proceedings relate (for example, a support person for a party).
 
-(2) For the purposes of [section 11B](#DLM2061203) in relation to proceedings under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), **identifying information** also includes the name or particulars likely to lead to the identification of any school that a person the subject of the proceedings is or was attending.
+(2) For the purposes of [section 11B](#DLM2061203) in relation to proceedings under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), **identifying information** also includes the name or particulars likely to lead to the identification of any school that a person the subject of the proceedings is or was attending.
 
 <details><summary>Amendment history</summary>
 
 - Section 11C: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11C(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -486,12 +489,13 @@ For the purposes of [section 11B](#DLM2061203), **vulnerable person** means—
 
 #### 12 Proceedings to be brought and dealt with under Family Court Rules
 
-While any Family Court Rules are in force, all proceedings in the Family Court (and all proceedings in the District Court under [section 15](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of this Act or [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989) must be brought and dealt with under those rules, except to the extent that the Act under which the proceedings are brought provides for them to be brought or dealt with under some other enactment.
+While any Family Court Rules are in force, all proceedings in the Family Court (and all proceedings in the District Court under [section 15](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of this Act or [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989) must be brought and dealt with under those rules, except to the extent that the Act under which the proceedings are brought provides for them to be brought or dealt with under some other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: replaced, on 13 September 2002, by [section 4](../2000/65-family-courts-amendment-act-2000.md#DLM76827) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 12 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 12: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 12: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -510,18 +514,18 @@ While any Family Court Rules are in force, all proceedings in the Family Court (
 - (a) [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
 - (b) [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
 - (c) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-- (d) [Children, Young Persons, and Their Families Act 1989:](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+- (d) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
 - (f) [Family Proceedings Act 1980](94-family-proceedings-act-1980.md#DLM39722):
 - (g) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
-- (h) [Protection of Personal and Property Rights Act 1988.](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
+- (h) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
 (3) The courts referred to in subsection (1)(b) are as follows:
 
 - (a) the Family Court:
 - (b) the District Court having concurrent jurisdiction with the Family Court:
 - (c) the District Court acting under [section 15](#DLM42292):
-- (d) the District Court hearing a proceeding under [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989:
+- (d) the District Court hearing a proceeding under [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989:
 - (e) any other court hearing a proceeding that is—
   - (i) under an Act specified in subsection (2); and
   - (ii) not a criminal proceeding; and
@@ -532,7 +536,9 @@ While any Family Court Rules are in force, all proceedings in the Family Court (
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 31 March 2014, by [section 5](../2013/78-family-courts-amendment-act-2013.md#DLM5616612) of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 12A(2)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 12A(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 12A(3)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -585,13 +591,13 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 
 #### 16 Application of District Court Act 2016
 
-(1) Subject to subsections (2) to (4), the [District Court Act 2016](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) applies, with any necessary modifications, to the Family Court and Family Court Judges in the same manner and to the same extent as it applies to the District Court and District Court Judges.
+(1) Subject to subsections (2) to (4), the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) applies, with any necessary modifications, to the Family Court and Family Court Judges in the same manner and to the same extent as it applies to the District Court and District Court Judges.
 
-(2) Where any of the provisions of this Act conflict with any of the provisions of the [District Court Act 2016](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the provisions of this Act prevail.
+(2) Where any of the provisions of this Act conflict with any of the provisions of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the provisions of this Act prevail.
 
-(3) Nothing in [sections 24](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149484) and [72](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150060) of the District Court Act 2016 applies in respect of Family Court Judges or the business of the Family Court.
+(3) Nothing in [sections 24](../2016/49-district-court-act-2016.md#DLM6942302) and [72](../2016/49-district-court-act-2016.md#DLM6942365) of the District Court Act 2016 applies in respect of Family Court Judges or the business of the Family Court.
 
-(4) Nothing in [sections 125 to 130](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the District Court Act 2016 applies to the Family Court, Family Court Judges, or the business of the Family Court, except to the extent that an enactment other than that Act provides.
+(4) Nothing in [sections 125 to 130](../2016/49-district-court-act-2016.md#DLM6942448) of the District Court Act 2016 applies to the Family Court, Family Court Judges, or the business of the Family Court, except to the extent that an enactment other than that Act provides.
 
 <details><summary>Amendment history</summary>
 
@@ -624,7 +630,7 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 - (a) the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
 - (b) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (c) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-- (d) the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (d) the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (da) the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384):
 - (e) the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467):
 - (f) the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
@@ -646,6 +652,7 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 - Section 16A(2)(g): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 16A(2)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 16A(4)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 16A(4)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 16A(4)(da): inserted, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 16A(4)(i): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 16A(4)(l): amended, on 13 September 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
@@ -726,17 +733,17 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 - (a) a lawyer appointed under any of the following provisions to represent a child or young person:
   - (i) [section 7](../2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004:
   - (ii) [section 226](../1991/142-child-support-act-1991.md#DLM257338) of the Child Support Act 1991:
-  - (iii) [section 159](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Children, Young Persons, and Their Families Act 1989:
+  - (iii) [section 159](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Oranga Tamariki Act 1989:
   - (iv) [section 81(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
   - (v) [section 162](94-family-proceedings-act-1980.md#DLM41840) of the Family Proceedings Act 1980:
   - (vi) [section 37A](../1976/166-matrimonial-property-act-1976.md#DLM441685) of the Property (Relationships) Act 1976; or
 - (b) a lawyer appointed under any of the following provisions to assist the court:
   - (i) [section 130](../2004/90-care-of-children-act-2004.md#DLM317960) of the Care of Children Act 2004:
-  - (ii) section 226A of the Child Support Act 1991:
-  - (iii) [section 160](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Children, Young Persons, and Their Families Act 1989:
+  - (ii) [section 226A](../1991/142-child-support-act-1991.md#DLM6026506) of the Child Support Act 1991:
+  - (iii) [section 160](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Oranga Tamariki Act 1989:
   - (iv) [section 81(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
-  - (v) section 162A of the Family Proceedings Act 1980:
-  - (vi) section 65A of the Protection of Personal and Property Rights Act 1988.
+  - (v) [section 162A](94-family-proceedings-act-1980.md#DLM6029205) of the Family Proceedings Act 1980:
+  - (vi) [section 65A](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027518) of the Protection of Personal and Property Rights Act 1988.
 
 (2) The Governor-General may, from time to time, by Order in Council, make regulations for determining—
 
@@ -802,6 +809,8 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 <details><summary>Amendment history</summary>
 
 - Section 16D: inserted, on 31 March 2014, by [section 7](../2013/78-family-courts-amendment-act-2013.md#DLM5616615) of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 16D(1)(a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)(b)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -903,7 +912,7 @@ The following provisions are repealed:
 
 ### 1 General
 
-This is a reprint of the Family Courts Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Family Court Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -914,6 +923,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Family Courts Amendment Act 2016](../2016/63-family-courts-amendment-act-2016.md#DLM6944500) (2016 No 63)
 
