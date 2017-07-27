@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2017-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 27 July 2017
 
 **Assent:** 26 June 1975
 
@@ -1133,6 +1133,8 @@ Gambling Commission
 
 Game Animal Council
 
+Geographical indications committees established under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755)
+
 Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
@@ -1421,6 +1423,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 GCS Limited: repealed, on 29 December 1994, by [section 6(1)](../1994/73-finance-act-1994.md#DLM332898) of the Finance Act 1994 (1994 No 73).
 - Schedule 1 Part 2 Genesis Energy Limited: repealed, on 7 March 2014, by [section 6(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Part 2 Genesis Power Limited: repealed, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Schedule 1 Part 2 Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006: inserted, on 27 July 2017, by [section 64(2)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Schedule 1 Part 2 Government Life Insurance Corporation: repealed, on 20 August 1990, by [section 31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) of the Tower Corporation Act 1990 (1990 No 2 (P)).
 - Schedule 1 Part 2 Government Property Services Limited: repealed, on 1 January 2003, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Part 2 Government Stores Board: repealed, on 1 January 1989, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
@@ -2071,6 +2074,8 @@ State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17): [clause 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
 Crimes of Torture Amendment Act 2006 (2006 No 68): [section 13](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393156)
+
+Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): [section 64(2)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102)
 
 Sports Anti-Doping Act 2006 (2006 No 58): [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404)
 
