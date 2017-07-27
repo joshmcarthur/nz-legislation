@@ -9,9 +9,9 @@ assent: "2006-11-21"
 
 # Geographical Indications (Wine and Spirits) Registration Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2016-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2017-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2016
+**Version as at:** 27 July 2017
 
 **Assent:** 21 November 2006
 
@@ -47,6 +47,7 @@ Commences the remaining provisions of this Act that have not earlier been brough
 
 <details><summary>Amendment history</summary>
 
+- Section 2(3): the remainder of this Act brought into force, on 27 July 2017, by the [Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md#DLM7291048) (LI 2017/145).
 - Section 2(1): section 62 brought into force, on 14 April 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md#DLM1169136) of the Geographical Indications Act 1994 Repeal Order 2008 (SR 2008/64).
 - Section 2(3): inserted, on 26 November 2016, by [section 4](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641920) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 
@@ -1586,6 +1587,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md#DLM7291048) (LI 2017/145)
 
 [Geographical Indications (Wine and Spirits) Registration Amendment Act 2016](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641908) (2016 No 91)
 
