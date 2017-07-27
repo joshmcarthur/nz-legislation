@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2017-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2017
+**Version as at:** 27 July 2017
 
 **Assent:** 20 August 1997
 
@@ -1641,7 +1641,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001)
 
-[Geographical Indications Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md)
+[Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755)
 
 [Layout Designs Act 1994](../1994/116-layout-designs-act-1994.md#DLM341480)
 
@@ -1688,6 +1688,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 27 July 2017, by [section 64(3)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Schedule 1: amended, on 12 November 2014, by [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Schedule 1: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 1: amended, on 16 September 2011, by [section 29(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290135) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -1826,6 +1827,8 @@ Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://githu
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
+
+Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): [section 64(3)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
