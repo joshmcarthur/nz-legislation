@@ -10,9 +10,9 @@ gazetted: "2017-03-30"
 
 # Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 Amendment Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/58/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/58/en/2017-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 27 July 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 Amendment Determination 2017: expired, on the close of 30 June 2017, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Determination 2016 (LI 2016/159).
+- Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 Amendment Determination 2017: revoked (with effect on 1 July 2017), on 27 July 2017 (after expiring on the close of 30 June 2017), pursuant to [clause 15(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Determination 2017 (LI 2017/167).
 
 </details>
 
@@ -104,5 +104,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Members (2017/18) (Local Authorities) Determination 2017 (LI 2017/167): [clause 15(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md)
 
 Local Government Members (2016/17) (Canterbury Regional Council) Determination 2016 (LI 2016/159): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md)
