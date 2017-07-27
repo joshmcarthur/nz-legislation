@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2017-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 27 July 2017
 
 **Assent:** 4 December 2002
 
@@ -168,8 +168,6 @@ In this Act,—
   - (iii) a photograph, film, or negative; and
 - (b) information electronically recorded or stored, and information derived from that information
 
-**geographical indication** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
-
 **infringing goods**, in relation to a registered trade mark, are goods that bear, or goods the packaging of which bears, a sign that is identical with or similar to the registered trade mark and—
 
 - (a) the application of the sign to the goods or their packaging is an infringement of the registered trade mark; or
@@ -213,8 +211,6 @@ In this Act,—
 
 **Paris Convention** means the Convention for the Protection of Industrial Property signed at Paris on 20 March 1883, as revised or amended from time to time
 
-**protected geographical indication** means a geographical indication that is entered on the Register of Protected Geographical Indications established under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
-
 **protected international trade mark (New Zealand)** means a trade mark that is entitled to protection in New Zealand under the Madrid Protocol
 
 **qualified person**, in relation to a deceased owner, means a person who satisfies the Commissioner—
@@ -224,6 +220,8 @@ In this Act,—
 - (c) that the interests of the creditors of the deceased owner, and of all persons beneficially interested under his or her will or on his or her intestacy, will be adequately safeguarded if the Commissioner registers the qualified person as the owner of the trade mark
 
 **register** means the register of trade marks kept under [section 181](#DLM165221)
+
+**registered geographical indication** has the same meaning as in [section 7(1)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390819) of the Geographical Indications (Wine and Spirits) Registration Act 2006
 
 **registered trade mark** means a trade mark that is on the register
 
@@ -244,8 +242,6 @@ In this Act,—
 - (b) any combination of signs
 
 **specification** means the goods or services specified on the application for the registration of the trade mark in relation to which the registered trade mark is to be used or is proposed to be used
-
-**specified goods** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
 
 **trade mark**—
 
@@ -292,6 +288,7 @@ In this Act,—
 - Section 5(1) **court**: replaced, on 16 September 2011, by [section 4(5)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **court** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5(1) **document**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **geographical indication**: repealed, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Section 5(1) **International Bureau**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **licensee**: replaced, on 16 September 2011, by [section 4(6)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **Madrid Protocol**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -300,8 +297,11 @@ In this Act,—
 - Section 5(1) **Nice Classification**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **owner** paragraph (d): amended, on 16 September 2011, by [section 4(7)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **permitted use**: repealed, on 16 September 2011, by [section 4(8)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **protected geographical indication**: repealed, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Section 5(1) **protected international trade mark (New Zealand)**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **registered geographical indication**: inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Section 5(1) **series of trade marks**: replaced, on 16 September 2011, by [section 4(9)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **specified goods**: repealed, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Section 5(1) **trade mark** paragraph (b): replaced, on 16 September 2011, by [section 4(10)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **working day** paragraph (e): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5(1) **working day** paragraph (f): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -392,11 +392,18 @@ This Act binds the Crown.
 Subject to [section 100](#DLM164697), the rights referred to in [section 10](#DLM164449)—
 
 - (a) are subject to any conditions entered on the register in relation to the registered trade mark; and
+- (ab) are subject to any lawful use of a registered geographical indication; and
 - (b) accrue from the deemed date of registration of the trade mark; and
 - (c) are conferred in respect of each of the registered trade mark's component parts that are registered as separate trade marks; and
 - (d) are to be exercised by joint owners, if any, of the registered trade mark as if they were the rights of a single person.
 
 1953 No 66 ss 28(1), 79(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(ab): inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+
+</details>
 
 ### Rights that attach to application
 
@@ -520,14 +527,29 @@ Trade Marks Act 1998 s 7(1)–(3) (Singapore)
 
 <a id="DLM164465"></a>
 
-#### 20 Trade mark that contains protected geographical indication must not be registered
+#### 20 Trade mark that contains geographical indication must not be registered in certain circumstances
 
-The Commissioner must not register a trade mark that—
+(1) The Commissioner must not register a trade mark if—
 
-- (a) contains a protected geographical indication in respect of specified goods; and
-- (b) relates to specified goods that do not originate from the place indicated in the protected geographical indication.
+- (a) a registered geographical indication for a wine or spirit exists under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) and—
+  - (i) the trade mark contains the registered geographical indication for a wine or spirit; and
+  - (ii) the trade mark relates to a wine or spirit that does not originate in the place of geographical origin to which the registered geographical indication relates; and
+  - (iii) the use of the trade mark is likely to deceive or confuse; or
+- (b) an application for registration of a geographical indication for a wine or spirit has been made in good faith under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) and—
+  - (i) the trade mark contains the geographical indication that is the subject of the application for registration; and
+  - (ii) the trade mark relates to a wine or spirit that does not originate in the place of geographical origin to which the geographical indication relates; and
+  - (iii) the use of the trade mark is likely to deceive or confuse; and
+  - (iv) if registered, the deemed date of registration of the geographical indication is earlier than the deemed date of registration of the trade mark (if registered).
 
-Trade Marks Act 1998 s 7(7) (Singapore)
+(2) This section does not apply if the Commissioner or the court, as the case may be, considers that a case of honest concurrent use exists that, in the opinion of the Commissioner or the court, makes it proper for the trade mark to be registered, subject to any conditions that the Commissioner or the court may impose.
+
+2006 No 60 [ss 14–17](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390831)
+
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+
+</details>
 
 <a id="DLM164466"></a>
 
@@ -1082,6 +1104,25 @@ The registration of a trade mark may be renewed in accordance with [section 59](
 
 1953 No 66 s 29(4)
 
+<a id="DLM7389425"></a>
+
+#### 60A Status of geographical indication removed from register for non-payment of renewal fee
+
+(1) A geographical indication that has been removed from the register for non-payment of the renewal fee must be taken into account for a period of 1 year after the date of expiry of the registered geographical indication when determining the registrability of a later trade mark application.
+
+(2) Subsection (1) does not apply if the Commissioner is satisfied that, in the case of a foreign geographical indication,—
+
+- (a) the geographical indication is not, or has ceased to be, protected in its country of origin; or
+- (b) the geographical indication has fallen into disuse in its country of origin.
+
+2006 No 60 [s 47C](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM7051604)
+
+<details><summary>Amendment history</summary>
+
+- Section 60A: inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+
+</details>
+
 ### Voluntary cancellation of registration of trade mark
 
 <a id="DLM164633"></a>
@@ -1491,9 +1532,15 @@ Nothing in this Act affects—
 
 - (a) the law relating to passing off; or
 - (b) rights under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); or
-- (c) rights under the [Geographical Indications Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md).
+- (c) rights under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755).
 
 1953 No 66 s 6; Trade Marks Act 1998 s 4(2) (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(c): amended, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+
+</details>
 
 ### Acts amounting to infringement
 
@@ -1676,6 +1723,18 @@ A trade mark registered in respect of goods is not infringed by its use in relat
 (2) Subsection (1) applies only to the use of a trade mark in relation to a medicine that is imported by the Crown under [section 32A](../1981/118-medicines-act-1981.md#DLM55435) of the Medicines Act 1981.
 
 1953 No 66 s 8(3A)
+
+<a id="DLM7389428"></a>
+
+#### 98A No infringement through use of registered geographical indication
+
+A registered trade mark is not infringed by the lawful use of a registered geographical indication registered under the [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755).
+
+<details><summary>Amendment history</summary>
+
+- Section 98A: inserted, on 27 July 2017, by [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
+
+</details>
 
 ### When infringement proceedings may be brought
 
@@ -4622,6 +4681,8 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Trade Marks Amendment Act 2011](../2011/71-trade-marks-amendment-act-2011.md#DLM2290000) (2011 No 71)
+
+Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): [section 63](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390893)
 
 [Trade Marks Amendment Act 2005](../2005/116-trade-marks-amendment-act-2005.md#DLM362630) (2005 No 116)
 
