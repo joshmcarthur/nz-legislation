@@ -9,11 +9,19 @@ assent: "2016-12-05"
 
 # Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/97/en/2016-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/97/en/2017-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 July 2017
 
 **Assent:** 5 December 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -128,81 +136,89 @@ This subpart applies subject to the limitation set out in [section 18](#DLM70488
 
 ### Subpart 2 Emergency activities undertaken by certain rural landowners and occupiers
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: repealed, on 31 July 2017, by [section 14(1)](#DLM7048841).
+
+</details>
+
 <a id="DLM7048835"></a>
 
 #### 9 Application of this subpart
 
-(1) This subpart applies to activities undertaken on rural land to which 1 or more of the district or regional plans of any of the following local authorities apply:
+<details><summary>Amendment history</summary>
 
-- (a) the Hurunui District Council, the Kaikoura District Council, the Marlborough District Council, and the Canterbury Regional Council:
-- (b) a local authority specified for the purposes of this section in an Order in Council made under [section 23](#DLM7048864).
+- Section 9: repealed, on 31 July 2017, by [section 14(1)](#DLM7048841).
 
-(2) In this subpart, **rural land** means land that—
+</details>
 
-- (a) is within the district of—
-  - (i) the Hurunui District Council, the Kaikoura District Council, or the Marlborough District Council; or
-  - (ii) a local authority referred to in subsection (1)(b); and
-- (b) either—
-  - (i) has rural zoning status (however described) in the relevant district plan; or
-  - (ii) is used for the primary purpose of livestock or horticultural farming.
+*\[Repealed\]*
 
 <a id="DLM7048837"></a>
 
 #### 10 Owner or occupier of rural land may take emergency preventive or remedial actions
 
-(1) Subsection (2) applies if,—
+<details><summary>Amendment history</summary>
 
-- (a) because of or in connection with the Hurunui/Kaikōura earthquakes, a sudden event or an adverse effect on the environment has caused, is causing, or is likely to cause loss of life or injury to humans, loss of life or serious detriment to the health or well-being of animals, or serious damage to land or property; and
-- (b) the owner or occupier of rural land—
-  - (i) considers, on reasonable grounds, that immediate preventive or remedial measures are required on the owner’s or occupier’s rural land to avoid, remedy, or mitigate the loss, injury, detriment, or damage; and
-  - (ii) undertakes an activity to give effect to the measures; and
-- (c) in the circumstances, the activity is proportionate to the loss, injury, detriment, or damage or the risk of the loss, injury, detriment, or damage; and
-- (d) the activity will not cause significant adverse effects beyond the boundaries of the owner’s or occupier’s rural land.
+- Section 10: repealed, on 31 July 2017, by [section 14(1)](#DLM7048841).
 
-(2) The activity is deemed to be a permitted activity for the purposes of the relevant district or regional plan (or both).
+</details>
 
-(3) Subsection (2) applies whether or not the sudden event or adverse effect was foreseeable.
+*\[Repealed\]*
 
 <a id="DLM7048838"></a>
 
 #### 11 Requirement for owner or occupier to give notice
 
-(1) An owner or occupier of rural land who has acted under [section 10](#DLM7048837) must give written notice to the relevant consent authority that the activity has been undertaken.
+<details><summary>Amendment history</summary>
 
-(2) Notice must be given within 60 working days from the start of the undertaking of the activity.
+- Section 11: repealed, on 31 July 2017, by [section 14(1)](#DLM7048841).
 
-(3) If the owner or occupier fails to comply with subsection (2), the permitted activity status of the activity is revoked as from the date on which the notice period ends.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7048839"></a>
 
 #### 12 Duty to gather information, monitor, and keep records
 
-Nothing in this subpart limits or affects a local authority’s duties under [section 35](../1991/69-resource-management-act-1991.md#DLM233009) of the RMA.
+<details><summary>Amendment history</summary>
+
+- Section 12: repealed, on 31 July 2017, by [section 14(1)](#DLM7048841).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7048840"></a>
 
 #### 13 Enforcement proceedings
 
-For the purposes of activities undertaken under this subpart, only the relevant local authority may take enforcement proceedings (including declaratory proceedings) under [Part 12](../1991/69-resource-management-act-1991.md#DLM238504) of the RMA, including in any case where it is alleged that the owner or occupier of rural land has breached [section 16](../1991/69-resource-management-act-1991.md#DLM231995) or [17](../1991/69-resource-management-act-1991.md#DLM232500) of the RMA.
+<details><summary>Amendment history</summary>
+
+- Section 13: repealed, on 31 July 2017, by [section 14(1)](#DLM7048841).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7048841"></a>
 
 #### 14 Repeal of subpart and its effect
-
-(1) This subpart is repealed on 31 July 2017.
-
-(2) The repeal does not affect the permitted activity status conferred on an activity under [section 10(2)](#DLM7048837).
-
-(3) However,—
-
-- (a) subsection (2) does not limit or affect the operation of the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) (including the ability to change the status of the permitted activity in a district or regional plan) after the repeal of this subpart; and
-- (b) [section 13](#DLM7048840) continues to apply, despite its repeal, for the purposes of taking any enforcement proceedings in relation to the permitted activity.
 
 2017-07-31
 
 [Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016](#DLM7048802)
 
 Part 2 subpart 1 to be repealed (see s 14(1)).
+
+<details><summary>Amendment history</summary>
+
+- Section 14: repealed, on 31 July 2017, by section 14(1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7048842"></a>
 
@@ -394,12 +410,20 @@ This Act is repealed on 1 April 2018, with the exception set out in [section 14]
 
 [Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016](#DLM7048802)
 
-**Legislative history**
+**Reprints notes**
 
-2016-11-29 Introduction (Bill 212–1), first reading and referral to Local Government and Environment Committee
+### 1 General
 
-2016-12-01 Reported from Local Government and Environment Committee, second reading, committee of the whole House, third reading
+This is a reprint of the Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-12-05 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry for the Environment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016 (2016 No 97): [section 14(1)](#DLM7048841)
