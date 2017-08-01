@@ -10,9 +10,9 @@ gazetted: "1999-09-23"
 
 # Kiwifruit Export Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/310/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/310/en/2017-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 August 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -59,6 +59,10 @@ In these regulations, unless the context otherwise requires,—
 **core business**—
 
 - (a) means the purchase of New Zealand-grown kiwifruit for export where the point of acquisition of title to fruit is at FOBS and the export of that fruit:
+- (ab) includes the following activities:
+  - (i) the marketing of New Zealand-grown kiwifruit; and
+  - (ii) market development for New Zealand-grown kiwifruit; and
+  - (iii) research and development relating to kiwifruit:
 - (b) excludes the export at FOBS of kiwifruit for consumption in Australia:
 - (c) excludes the sale of kiwifruit in New Zealand
 
@@ -85,12 +89,25 @@ In these regulations, unless the context otherwise requires,—
 - (a) means a person who, whether alone or jointly with any other person, manages, or directs or supervises the management of, the whole or a substantial part of the business and affairs of the person; and
 - (b) includes, for the avoidance of doubt, a director of that person
 
+**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Act
+
 **non-discrimination rule** means the rule in [regulation 9](#DLM294417)
 
 **non-diversification rule** means the rule in [regulation 11](#DLM294420)
 
+**prior notice rule** means the rule in [regulation 10A](#DLM7388834)
+
+**producer** means any of the following:
+
+- (a) an owner of land in New Zealand on which kiwifruit is produced for supply to ZGL:
+- (b) a lessee under a lease of at least 1 year’s duration of land in New Zealand on which kiwifruit is produced for supply to ZGL:
+- (c) a person determined by ZGL to be a producer for the purpose of tradeability of shares
+
 **publicly disclose** means to make information available in the following ways:
 
+- (aa) by making that information available, free of charge, on an Internet site that is—
+  - (i) maintained by or on behalf of ZGL or the Board (as the case may be); and
+  - (ii) publicly accessible at all reasonable times; and
 - (a) by making copies of that information available for inspection, during ordinary office hours, at ZGL's or the Board's (as the case may be) principal office; and
 - (b) at the request of any person, by posting a copy to the person or providing the person with a copy of that information for collection, during ordinary office hours, from ZGL's or the Board's (as the case may be) principal office
 
@@ -102,26 +119,35 @@ In these regulations, unless the context otherwise requires,—
 
 **supplier** means a person from whom ZGL acquires the property in kiwifruit grown in New Zealand
 
-**ZGL** means the company incorporated under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) as at 1 April 2000 with the name **Zespri Group Limited** and its subsidiaries.
+**ZGL**,—
+
+- (a) in [regulations 22 to 23A](#DLM294438), means the company incorporated under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) as at 1 April 2000 with the name Zespri Group Limited; and
+- (b) in the rest of these regulations, means that company and its subsidiaries.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **core business** paragraph (ab): inserted, on 1 August 2017, by [regulation 4(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332742) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 - Regulation 2 **financial statements**: revoked, on 1 April 2014, by [regulation 5(1)](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940830) of the Kiwifruit Export Amendment Regulations 2014 (LI 2014/46).
 - Regulation 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [regulation 5(3)](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940830) of the Kiwifruit Export Amendment Regulations 2014 (LI 2014/46).
 - Regulation 2 **independent auditor**: revoked, on 1 April 2014, by [regulation 5(2)](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940830) of the Kiwifruit Export Amendment Regulations 2014 (LI 2014/46).
+- Regulation 2 **Ministry**: inserted, on 1 August 2017, by [regulation 4(3)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332742) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 2 **prior notice rule**: inserted, on 1 August 2017, by [regulation 4(3)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332742) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 2 **producer**: inserted, on 1 August 2017, by [regulation 4(3)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332742) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 2 **publicly disclose** paragraph (aa): inserted, on 1 August 2017, by [regulation 4(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332742) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 - Regulation 2 **qualified auditor**: inserted, on 1 April 2014, by [regulation 5(3)](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940830) of the Kiwifruit Export Amendment Regulations 2014 (LI 2014/46).
+- Regulation 2 **ZGL**: replaced, on 1 August 2017, by [regulation 4(4)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332742) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
 
 <a id="DLM6077300"></a>
 
-#### 2A Provisions affecting application of amendments to these regulations
+#### 2A Transitional, savings, and related provisions
 
-[Schedule 1](#DLM6077318) contains application, transitional, and savings provisions (relating to amendments to these regulations) that affect other provisions of these regulations (*see* [regulation 49](#DLM294485)).
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM6077318) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2A: inserted, on 1 April 2014, by [regulation 4](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940828) of the Kiwifruit Export Amendment Regulations 2014 (LI 2014/46).
+- Regulation 2A: replaced, on 1 August 2017, by [regulation 5](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332794) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
 
@@ -200,8 +226,9 @@ The export authorisation must—
 - (b) provide for the Board to make determinations on, and administer, the exemptions in respect of the information disclosure requirements under [regulation 21](#DLM294436):
 - (c) provide for ZGL to pay to the Board—
   - (i) the reasonable costs incurred by the Board in administering ZGL's export authorisation, including monitoring and enforcement under [regulation 33(1)(b)](#DLM294466); and
-  - (ii) the reasonable costs of the Board's communications with producers; but
-  - (iii) no other fees:
+  - (ii) the reasonable costs of the Board's communications with producers; and
+  - (iii) the reasonable costs incurred by the Board in considering applications for collaborative marketing arrangements; but
+  - (iv) no other fees:
 - (d) require ZGL to enter into collaborative marketing arrangements approved by the Board:
 - (e) provide for any other matters reasonably necessary for the effective implementation of the requirements in this regulation or [regulation 5](#DLM294410).
 
@@ -221,6 +248,14 @@ The export authorisation must—
 
 (5) This regulation is subject to [regulation 6](#DLM294411).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(c)(ii): amended, on 1 August 2017, by [regulation 6(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332796) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 7(1)(c)(iii): replaced, on 1 August 2017, by [regulation 6(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332796) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 7(1)(c)(iv): inserted, on 1 August 2017, by [regulation 6(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332796) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
 <a id="DLM294414"></a>
 
 ## Part 3 Mitigation measures
@@ -231,10 +266,17 @@ The export authorisation must—
 
 The purpose of this Part is to mitigate the potential costs and risks arising from the monopsony, by—
 
-- (a) encouraging innovation in the kiwifruit industry while requiring that providers of capital agree to the ways in which their capital is used outside the core business; and
+- (a) encouraging innovation in the kiwifruit industry while managing risks associated with activities that are not the core business; and
 - (b) promoting efficient pricing signals to shareholders and suppliers; and
-- (c) providing appropriate protections for ZGL's shareholders and suppliers; and
+- (c) providing appropriate protections for producers and ZGL's shareholders and suppliers; and
 - (d) promoting sustained downward pressure on ZGL's costs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(a): replaced, on 1 August 2017, by [regulation 7(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332797) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 8(c): amended, on 1 August 2017, by [regulation 7(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332797) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 ### Non-discrimination rule
 
@@ -255,32 +297,80 @@ ZGL, and its directors and managers, must not unjustifiably discriminate among s
 
 (2) A commercial ground includes, but is not limited to, matters relating to product features, quality, quantity, timing, location, risk, or potential returns.
 
+### Prior notice rule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2017, by [regulation 8](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332744) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7388834"></a>
+
+#### 10A ZGL must inform Board before carrying out activities that support core business
+
+(1) ZGL must inform the Board before carrying out any activities that are not the core business but do support the core business.
+
+(2) For the purposes of this regulation and [regulation 11](#DLM294420), an activity **supports the core business** if—
+
+- (a) the activity is likely to enhance the performance of the core business; and
+- (b) the activity poses no more than a low risk (if any) to the interests of producers.
+
+(3) A consideration of the nature of any risk under subclause (2)(b) must—
+
+- (a) first take into account any measures that ZGL has put in place to mitigate the effects of any risk event; and
+- (b) then consider—
+  - (i) the likelihood of a risk event occurring; and
+  - (ii) the impact on the interests of producers if a risk event occurred.
+
+(4) In subclause (3), **risk event** means an event identified as a risk to the interests of producers that is posed by the activity.
+
+(5) In this regulation and [regulation 11](#DLM294420),—
+
+**activity** includes, without limitation, the ownership or operation of an asset
+
+**risk** means foreseeable risk.
+
+(6) This regulation and [regulation 11](#DLM294420) do not apply to—
+
+- (a) sales of New Zealand-grown kiwifruit in New Zealand where the level of sales is incidental to the size of the total New Zealand market provided that the incidental sales are not more than 300 000 trays of kiwifruit sold by ZGL in the New Zealand market; and
+- (b) sales of New Zealand-grown kiwifruit in Australia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 August 2017, by [regulation 8](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332744) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
 ### Non-diversification rule
 
 <a id="DLM294420"></a>
 
 #### 11 Non-diversification rule
 
-(1) ZGL must not carry out activities, and must not own or operate assets, that are not necessary for the core business unless—
+(1) ZGL must not carry out any activities that are not the core business and do not support the core business unless—
 
-- (a) the providers of capital used or to be used for those activities have been asked and have agreed to the use of their capital for those activities; and
-- (b) the shareholders and suppliers who have not agreed are not exposed to more than a minimal risk from those activities.
+- (a) ZGL has carried out a process in which all producers have been—
+  - (i) informed of the proposed activities; and
+  - (ii) asked to agree by vote to ZGL carrying out the proposed activities; and
+- (b) the following results were obtained from the process:
+  - (i) at least 75% of the producers voting on the question agree; and
+  - (ii) the production of the producers (who agreed in the voting) was, on average, at least 75% of the kiwifruit supplied to ZGL over the previous 2 consecutive seasons by all producers who voted on the question; and
+- (c) ZGL has minimised, as far as is reasonably practicable, the risks (arising from carrying out the proposed activities) for the producers who have not agreed (whether or not those producers voted).
 
-(2) Subclause (1) does not apply to sales of New Zealand-grown kiwifruit in New Zealand where the level of sales is incidental to the size of the total New Zealand market provided that the incidental sales are not more than 300,000 trays of kiwifruit sold by ZGL in the New Zealand market.
+(2) For the purposes of the voting referred to in subclause (1)(a)(ii), each producer is entitled to 1 vote per producer entity (for example, a partnership with 10 partners is entitled to 1 vote).
 
-(3) Subclause (1) does not apply to sales of New Zealand-grown kiwifruit in Australia.
+(3) For the purposes of subclause (1)(b)(ii), the production of producers who voted must be calculated in accordance with the following:
 
-(3A) Subclause (1) does not apply to procuring the supply and marketing, before 1 April 2001, of non-New Zealand-grown produce that is underwritten by Kiwifruit International Limited (**KIL**) in accordance with the Annual Business Plan for 1 April 2000 to 31 March 2001 agreed to by Zespri International Limited (**ZIL**) and KIL under the agreement relating to the management of KIL and any funding of ZIL made between KIL and ZIL and dated 10 August 1999.
+- (a) kiwifruit that is produced is calculated in kilograms:
+- (b) each kilogram of kiwifruit is only counted once:
+- (c) if the land on which the kiwifruit is produced is under a lease of at least 1 year’s duration, the kiwifruit produced on that land is counted as being from the producer who owns the land unless, before the voting under subclause (1), the producer allocates the production to the lessee.
 
-(4) In this regulation, **use of capital** includes, for the avoidance of doubt,—
-
-- (a) the use of any resources that are or would be represented on ZGL's balance sheet as shareholders funds:
-- (b) the entering into of any arrangements that provide, directly or indirectly, for recourse to shareholders or suppliers funds or that would otherwise expose those funds to risk:
-- (c) the use of any funds that would be available for payment to suppliers or distribution to shareholders.
+(4) *See* [regulation 10A](#DLM7388834).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(3A): inserted, on 11 May 2000, by [regulation 3](../2000/56-kiwifruit-export-amendment-regulations-no-2-2000.md#DLM4109) of the Kiwifruit Export Amendment Regulations (No 2) 2000 (SR 2000/56).
+- Regulation 11: replaced, on 1 August 2017, by [regulation 9](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332746) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
 
@@ -432,27 +522,27 @@ A person required by a provision of these regulations to publicly disclose any i
 
 <a id="DLM294438"></a>
 
-#### 22 Continuing requirements as to ZGL Limited's corporate form
+#### 22 Requirements as to ZGL’s corporate form
 
-(1) ZGL Limited must—
+(1) ZGL—
 
-- (a) remain a company registered only under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569):
-- (b) have no voting shares other than ones that are fully tradeable (not based on any supply criteria) at least among producers, where **producers**—
-  - (i) means producers under the share allocation plan under the Act and persons who became or become producers after 31 March 2000; and
-  - (ii) includes lessees under a lease of at least 1 year's duration of land on which kiwifruit is produced; and
-  - (iii) includes any other person determined by the board of directors of ZGL Limited to be a producer for the purpose of tradeability of shares.
-- (c) *\[Revoked\]*
+- (a) must remain a company registered only under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569):
+- (b) must not have voting shares other than ones that are fully tradeable (not based on any supply criteria) at least among producers.
 
-(2) ZGL Limited must have no rules about maximum shareholding.
+(2) ZGL may determine that a person who is not a producer within the meaning of paragraph (a) or (b) of the definition of producer in [regulation 2](#DLM293958) is a producer for the purpose of tradeability of shares.
 
-(3) This regulation does not prevent ZGL Limited from having shares with voting rights based on supply criteria under [regulation 23(1)(a)(ii)](#DLM294447).
+(3) ZGL’s constitution may not be altered to include rules about maximum shareholding unless—
+
+- (a) the rules are based on the amount of kiwifruit supplied to ZGL; and
+- (b) the rules apply only to producers.
+
+(4) To avoid doubt, any rules about maximum shareholding permitted by subclause (3) may relate to holding or acquiring shares.
+
+(5) This regulation does not prevent ZGL from having shares with voting rights based on supply criteria under [regulation 23(1)(a)](#DLM294447).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 22(1)(b)(i): substituted, on 1 July 2001, by [regulation 3(1)](../2001/8-kiwifruit-export-amendment-regulations-2001.md#DLM20457) of the Kiwifruit Export Amendment Regulations 2001 (SR 2001/8).
-- Regulation 22(1)(c): revoked, on 1 July 2001, by [regulation 3(2)](../2001/8-kiwifruit-export-amendment-regulations-2001.md#DLM20457) of the Kiwifruit Export Amendment Regulations 2001 (SR 2001/8).
-- Regulation 22(2): substituted, on 1 July 2001, by [regulation 3(3)](../2001/8-kiwifruit-export-amendment-regulations-2001.md#DLM20457) of the Kiwifruit Export Amendment Regulations 2001 (SR 2001/8).
-- Regulation 22(3): added, on 9 February 2001, by [regulation 3(4)](../2001/8-kiwifruit-export-amendment-regulations-2001.md#DLM20457) of the Kiwifruit Export Amendment Regulations 2001 (SR 2001/8).
+- Regulation 22: replaced, on 1 August 2017, by [regulation 10](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332748) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
 
@@ -464,10 +554,9 @@ A person required by a provision of these regulations to publicly disclose any i
 
 (1) [Section 36(2)](../../../act/public/1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 applies to the shares issued under the share allocation plan provided for in the Act as follows:
 
-- (a) the rights specified in [section 36(1)(a)](../../../act/public/1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 may be negated or altered by the constitution of the company only—
-  - (i) *\[Revoked\]*
-  - (ii) for the purpose of limiting shareholders' voting rights based on supply of kiwifruit to ZGL Limited:
-- (b) the rights specified in [section 36(1)(b) and (c)](../../../act/public/1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 may not be negated or altered.
+- (a) the rights in [section 36(1)(a)](../../../act/public/1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 may be negated or altered by ZGL’s constitution only for the purpose of limiting shareholder’s voting rights based on supply of kiwifruit to ZGL:
+- (b) the rights in [section 36(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 may be negated or altered by ZGL’s constitution only to the extent that they apply to shareholders who are not producers:
+- (c) the rights in [section 36(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM320143) of the Companies Act 1993 may not be negated or altered by ZGL’s constitution.
 
 (2) [Section 131(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320657) of the Companies Act 1993 applies to the directors of ZGL Limited and, for the purposes of [section 131(4)](../../../act/public/1993/105-companies-act-1993.md#DLM320657), ZGL Limited is not a joint venture company.
 
@@ -480,8 +569,41 @@ A person required by a provision of these regulations to publicly disclose any i
 <details><summary>Amendment history</summary>
 
 - Regulation 23(1): substituted, on 11 May 2000, by [regulation 5](../2000/56-kiwifruit-export-amendment-regulations-no-2-2000.md#DLM4113) of the Kiwifruit Export Amendment Regulations (No 2) 2000 (SR 2000/56).
-- Regulation 23(1)(a): substituted, on 9 February 2001, by [regulation 4](../2001/8-kiwifruit-export-amendment-regulations-2001.md#DLM20458) of the Kiwifruit Export Amendment Regulations 2001 (SR 2001/8).
-- Regulation 23(1)(a)(i): revoked, on 1 July 2001, by [regulation 5](../2001/8-kiwifruit-export-amendment-regulations-2001.md#DLM20459) of the Kiwifruit Export Amendment Regulations 2001 (SR 2001/8).
+- Regulation 23(1)(a): replaced, on 1 August 2017, by [regulation 11](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332750) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 23(1)(b): replaced, on 1 August 2017, by [regulation 11](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332750) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 23(1)(c): inserted, on 1 August 2017, by [regulation 11](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332750) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+### Resolutions for certain alterations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2017, by [regulation 12](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332752) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390518"></a>
+
+#### 23A Additional resolution procedure required for certain alterations to constitution
+
+(1) An alteration permitted by [regulation 22(3)](#DLM294438) or [23(1)(b)](#DLM294447) must not be made to ZGL’s constitution unless the requirements of this regulation are complied with in addition to the requirements of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
+
+(2) The proposed alteration must be the subject of a resolution procedure in which—
+
+- (a) all shareholders are entitled to vote on the question; and
+- (b) each share entitles the shareholder to 1 vote on the question.
+
+(3) Before the resolution procedure is carried out, ZGL must have in place arrangements that give a shareholder who is entitled to vote under subclause (2) the same entitlement as that conferred on a shareholder by [section 118](../../../act/public/1993/105-companies-act-1993.md#DLM320611) of the Companies Act 1993.
+
+(4) The proposed alteration must—
+
+- (a) be approved, as if it were an alteration to which [section 32](../../../act/public/1993/105-companies-act-1993.md#DLM320138) of the Companies Act 1993 applied, by a resolution of a majority of 75% of the votes of all shareholders who are entitled to vote under subclause (2) and are voting on the question; and
+- (b) be approved, as if it were an alteration to which [section 117](../../../act/public/1993/105-companies-act-1993.md#DLM320609) of the Companies Act 1993 applied, by a resolution of each interest group that is passed by a majority of 75% of the votes of all shareholders in the interest group who are entitled to vote under subclause (2) and are voting on the question.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 1 August 2017, by [regulation 12](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332752) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
 
@@ -493,7 +615,13 @@ A person required by a provision of these regulations to publicly disclose any i
 
 #### 24 Purpose of Part
 
-The purpose of this Part is to enable the Board to require ZGL to enter into collaborative marketing arrangements for the purpose of increasing the overall wealth of New Zealand kiwifruit suppliers.
+The purpose of this Part is to enable the Board to require ZGL to enter into collaborative marketing arrangements for the purpose of increasing the overall wealth of New Zealand kiwifruit producers.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: amended, on 1 August 2017, by [regulation 13](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333110) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM294453"></a>
 
@@ -583,18 +711,109 @@ Subject to any requirements in this Part, the Board may regulate its own procedu
 
 - (a) to authorise the export of kiwifruit at FOBS, and to set the terms of the authorisation in accordance with [Parts 1](#DLM294406) and [2](#DLM294408):
 - (b) to monitor and enforce—
-  - (i) the non-discrimination rule, the non-diversification rule, the information disclosure requirements, and the collaborative marketing requirements; and
+  - (i) the non-discrimination rule, the prior notice rule, the non-diversification rule, the information disclosure requirements, and the collaborative marketing requirements; and
   - (ii) the requirement that the point of acquisition of title to kiwifruit purchased for export be in accordance with [regulation 5(c)](#DLM294410); and
   - (iii) any other terms and conditions of the authorisation:
-- (c) to determine collaborative marketing applications in accordance with [Part 4](#DLM294451).
+- (c) to determine collaborative marketing applications in accordance with [Part 4](#DLM294451):
+- (d) to act in accordance with its statement of intent.
 
 (2) The Board must carry out its function under subclause (1)(b) to best achieve the purpose in [regulation 8](#DLM294415).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1)(b)(i): amended, on 1 August 2017, by [regulation 14(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333111) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 33(1)(d): inserted, on 1 August 2017, by [regulation 14(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333111) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390535"></a>
+
+#### 33A Statements of intent
+
+(1) The Board must, once in every 3-year period, prepare a statement of intent for the Board that relates to the next 3-year period.
+
+(2) The statement of intent must be prepared in accordance with this regulation and [regulation 33B](#DLM7390537).
+
+(3) The statement of intent must, for the 3-year period to which it relates,—
+
+- (a) set out the objectives that the Board intends to achieve or contribute to; and
+- (b) explain the nature and scope of the Board’s functions and intended operations; and
+- (c) explain how the Board intends to manage its functions and operations to meet its objectives; and
+- (d) explain how the Board proposes to manage its organisational health and capability; and
+- (e) explain how the Board intends to assess its performance; and
+- (f) set out and explain any other matters that are reasonably necessary to achieve an understanding of the Board’s intentions and capability.
+
+(4) The Board may include in the statement of intent information that is not required by subclause (3) so long as the information can be identified separately.
+
+(5) A statement of intent is in force—
+
+- (a) from the first day of the first financial year to which it relates; and
+- (b) until the close of the final day of the last financial year to which it relates.
+
+(6) In this regulation and [regulation 33B](#DLM7390537), **3-year period** means 3 consecutive financial years.
+
+(7) The first statement of intent must relate to the period set out in clause 7 of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33A: inserted, on 1 August 2017, by [regulation 15](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332754) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390537"></a>
+
+#### 33B Preparation of statement of intent
+
+(1) On or before 1 February of the last financial year to which the current statement of intent relates, the Board must provide a draft of the statement of intent for the next 3-year period to the Minister for comment.
+
+(2) The Board must—
+
+- (a) provide, in accordance with subclause (3), the final statement of intent to the Minister before the commencement of the first financial year to which it relates; and
+- (b) publicly disclose the statement of intent (as soon as practicable after providing the statement of intent to the Minister).
+
+(3) The statement of intent must be in writing and be dated and signed on behalf of the Board by at least 2 members of the Board.
+
+(4) The first statement of intent must comply with [clause 7](#DLM7390813) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33B: inserted, on 1 August 2017, by [regulation 15](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332754) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390538"></a>
+
+#### 33C Amendments to statement of intent
+
+(1) The Board must amend the statement of intent as soon as practicable after the Board becomes aware that—
+
+- (a) the statement of intent contains information that is false or misleading in a material particular; or
+- (b) the intentions and undertakings of the statement of intent are significantly altered by any change to the law or to the Board’s operating environment.
+
+(2) The Board must provide a draft of any amendment to the statement of intent to the Minister for comment, and prepare and publicly disclose the final amendment, in accordance with [regulation 33B(2) and (3)](#DLM7390537) (applied with any necessary modifications).
+
+(3) An amendment to the statement of intent is in force—
+
+- (a) on the date that the final amendment is provided to the Minister; and
+- (b) until the close of the final day of the last financial year to which the original statement of intent relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33C: inserted, on 1 August 2017, by [regulation 15](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332754) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM294467"></a>
 
 #### 34 Cost-effective requirement
 
-The Board must perform its functions in a manner that is as efficient and cost-effective as possible.
+<details><summary>Amendment history</summary>
+
+- Regulation 34: revoked, on 1 August 2017, by [regulation 16](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333116) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM294468"></a>
 
@@ -607,19 +826,64 @@ The Board must not—
 
 <a id="DLM294469"></a>
 
-#### 36 Membership
+#### 36 Appointment of Board members
 
-The Board consists of 5 members of which—
+(1) The Board consists of 6 members of which—
 
-- (a) 3 members are to be elected by producers in accordance with [regulation 37](#DLM294470):
-- (b) 1 member is to be appointed by New Zealand Kiwifruit Growers Incorporated or its successor:
-- (c) 1 member is to be appointed by the other members, who is fully independent of the kiwifruit industry and who is to act as the chairperson of the Board.
+- (a) 3 members are to be elected by producers in accordance with [regulation 37](#DLM294470); and
+- (b) 2 members are to be appointed by the Minister in accordance with subclause (2); and
+- (c) 1 member is to be appointed as chairperson by the Minister in accordance with subclause (3).
+
+(2) An appointment under subclause (1)(b) must be made in the following manner:
+
+- (a) the Board must identify the skills, knowledge, and experience that a member must have:
+- (b) the chief executive of the Ministry must compile a list of people who are fully independent of the kiwifruit industry and suitable for appointment as members:
+- (c) the chief executive of the Ministry must act under paragraph (b)—
+  - (i) in consultation with the chairperson; and
+  - (ii) after taking into account the matters identified under paragraph (a):
+- (d) the Minister must appoint the members from the list.
+
+(3) An appointment under subclause (1)(c) must be made in the following manner:
+
+- (a) the chief executive of the Ministry must compile, in consultation with the Board, a list of people who are fully independent of the kiwifruit industry and suitable for appointment as chairperson; and
+- (b) the Minister must appoint the chairperson from the list.
+
+(4) If the chairperson and 1 or more members are being considered for appointment at the same time, the chairperson must be appointed first.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: replaced, on 1 August 2017, by [regulation 17](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332756) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390552"></a>
+
+#### 36A Vacation of and removal from office
+
+(1) A person vacates office as a member of the Board if the person is, or becomes, a director of ZGL.
+
+(2) The Minister may, at any time for just cause, remove a member of the Board.
+
+(3) The removal must be made by written notice to the member (with a copy provided to the Board).
+
+(4) The notice must—
+
+- (a) state the date on which the removal takes effect, which must not be earlier than the date on which the notice is received; and
+- (b) state the reasons for the removal.
+
+(5) In this regulation, **just cause** includes misconduct, inability to perform the functions of office, or neglect of duty.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36A: inserted, on 1 August 2017, by [regulation 17](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332756) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM294470"></a>
 
 #### 37 Election of producer representatives
 
-(1) The producers who are eligible to vote in an election under [regulation 36(a)](#DLM294469) are—
+(1) The producers who are eligible to vote in an election under [regulation 36(1)(a)](#DLM294469) are—
 
 - (a) the owners of land in New Zealand on which kiwifruit is produced for export sale; or
 - (b) such other persons determined by the Board to be producers of such kiwifruit.
@@ -637,6 +901,12 @@ The Board consists of 5 members of which—
 
 (5) The Board must, however, ensure that the election is held in a way that ensures fairness and that a clear and accurate result can be ascertained and verified.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1): amended, on 1 August 2017, by [regulation 18](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333120) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
 <a id="DLM294471"></a>
 
 #### 38 Powers
@@ -650,16 +920,75 @@ The Board has all the powers necessary to enable it to carry out its functions.
 (1) The Board is to be funded on a cost recovery basis by charging—
 
 - (a) ZGL, in accordance with the export authorisation, for the costs incurred by the Board in administering that authorisation, including monitoring and enforcement under [regulation 33(1)(b)](#DLM294466); and
-- (b) applicants under the collaborative marketing regime; and
+- (b) ZGL and the applicants under the collaborative marketing regime; and
 - (c) ZGL and the applicants for the reasonable costs of the Board's communications with producers.
 
 (2) Any costs so charged are recoverable as a debt due to the Board in any court of competent jurisdiction.
 
+(3) When deciding the kind and level of charges to impose under this regulation, the Board must take the following principles into account, as far as is reasonably practicable:
+
+- (a) equity, in that funding for a particular function, power, or service, or a particular class of function, power, or service, should generally, and to the extent practicable, be sourced from the users or beneficiaries of the relevant functions, powers, or services at a level commensurate with their use or benefit from the function, power, or service:
+- (b) efficiency, in that costs should generally be allocated and recovered in order to ensure that maximum benefits are delivered at minimum cost:
+- (c) justifiability, in that costs should be collected only to meet the actual and reasonable costs (including indirect costs) of the provision or exercise of the relevant function, power, or service:
+- (d) transparency, in that costs should be identified and allocated as closely as practicable in relation to tangible service provision for the recovery period in which the service is provided.
+
+(4) At the same time that the Board publicly discloses the final statement of intent under [regulation 33B(2)](#DLM7390537), the Board must publicly disclose a statement of how funding has been achieved under this regulation. The statement—
+
+- (a) must set out the funding methods or structures that the Board has applied in the last 3-year period; and
+- (b) explain how the Board decided the kind and level of charges to impose in that period; and
+- (c) may include any other information that the Board considers relevant.
+
+(5) In subclause (4), **last 3-year period** means the 3 consecutive financial years immediately before the first financial year to which the final statement of intent relates.
+
+(6) The first statement under subclause (4) must relate to the period set out in [clause 8](#DLM7390814) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(1)(b): amended, on 1 August 2017, by [regulation 19(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332759) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 39(3): inserted, on 1 August 2017, by [regulation 19(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332759) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 39(4): inserted, on 1 August 2017, by [regulation 19(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332759) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 39(5): inserted, on 1 August 2017, by [regulation 19(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332759) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Regulation 39(6): inserted, on 1 August 2017, by [regulation 19(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332759) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
 <a id="DLM294473"></a>
 
-#### 40 Compliance with Financial Reporting Act 1993
+#### 40 Financial statements must be prepared, audited, and publicly disclosed
 
-The Board must comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
+(1) The Board must ensure that, within 3 months after the end of the financial year,—
+
+- (a) financial statements that comply with generally accepted accounting practice are—
+  - (i) completed in relation to the Board and that financial year; and
+  - (ii) dated and signed on behalf of the Board by 2 members of the Board; and
+- (b) the financial statements are audited by a qualified auditor; and
+- (c) the financial statements and the auditor’s report are publicly disclosed.
+
+(2) In this regulation, **financial statements** has the same meaning as in [section 6](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40: replaced, on 1 August 2017, by [regulation 20](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332761) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390575"></a>
+
+#### 40A Board must provide certain information to Ministry
+
+(1) The Board must provide to the Ministry, within 3 months after the end of each financial year,—
+
+- (a) a copy of its most recent audited financial statements and a copy of the auditor’s report; and
+- (b) the information required to be publicly disclosed under [regulation 15](#DLM294429); and
+- (c) a document that compares the performance indicators in the Board’s statement of intent with the actual performance information for the financial year.
+
+(2) In this regulation, **performance indicators** means the information required under [regulation 33A(3)(e)](#DLM7390535).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40A: inserted, on 1 August 2017, by [regulation 20](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332761) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM294474"></a>
 
@@ -727,73 +1056,78 @@ These regulations apply despite anything to the contrary in the constitution of 
 
 ### Transitional provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 August 2017, pursuant to [regulation 21](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333126) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
 <a id="DLM294482"></a>
 
 #### 47 Transitional provisions relating to Board
 
-(1) The members of the New Zealand Kiwifruit Marketing Board established by the Kiwifruit Marketing Regulations 1977 may take all steps that are reasonably necessary or desirable to prepare for the establishment and operation of the Board under these regulations.
-
-(2) In particular, those members must arrange for an election to be held in accordance with [regulation 37](#DLM294470), as soon as practicable, to take account of any expected vacancies on the Board.
-
-(3) Replacement members are to fill any vacancies on the Board that arise on or after 2 April 2000, and that would otherwise result in the number of members falling below 5, in the following order:
-
-- (a) those members elected under subclause (2), in order of votes cast for those members:
-- (b) the member appointed under [regulation 36(b)](#DLM294469):
-- (c) the member appointed under [regulation 36(c)](#DLM294469).
-
-(4) The members may appoint one of their number to be chairperson until a chairperson is appointed under [regulation 36(c)](#DLM294469).
-
-(5) No initial member is entitled to compensation for loss of office by reason of the expiry of his or her term of office.
-
-(6) The Board may consist of up to 8 members until 1 or more replacement members take office under subclause (3).
-
-(7) The directors of the Board who are also directors of ZGL must not participate in discussions or decisions about the enforcement regime to be specified in ZGL's export authorisation as required under [regulation 7(1)(a)](#DLM294413).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 47: substituted, on 3 March 2000, by [regulation 3](../2000/18-kiwifruit-export-amendment-regulations-2000.md#DLM3172) of the Kiwifruit Export Amendment Regulations 2000 (SR 2000/18).
+- Regulation 47: revoked, on 1 August 2017, by [regulation 21](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333126) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM294484"></a>
 
 #### 48 ZGL's authorisation in 2-month interim period
 
-(1) ZGL is deemed to have been granted an interim authorisation to export kiwifruit at FOBS on terms and conditions that are in accordance with these regulations.
+<details><summary>Amendment history</summary>
 
-(2) That interim authorisation commences on 1 April 2000 and expires with the close of 31 May 2000.
+- Regulation 48: revoked, on 1 August 2017, by [regulation 21](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333126) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
-(3) The discretionary terms and conditions that are included in the first authorisation granted by the Board are deemed to have been included in that interim authorisation from its commencement.
+</details>
 
-(4) The discretionary terms and conditions are those referred to in [regulation 7](#DLM294413).
-
-(5) These regulations apply as if the interim authorisation were granted by the Board.
+*\[Revoked\]*
 
 <a id="DLM294485"></a>
 
 #### 49 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
 
-The application, savings, and transitional provisions set out in [Schedule 1](#DLM6077318), which relate to amendments made to these regulations after 1 January 2014, have effect for the purposes of these regulations.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 49: replaced, on 1 April 2014, by [regulation 9](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940815) of the Kiwifruit Export Amendment Regulations 2014 (LI 2014/46).
+- Regulation 49: revoked, on 1 August 2017, by [regulation 21](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333126) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6077318"></a>
 
 ## Schedule 1 Application, savings, and transitional provisions relating to amendments made to these regulations after 1 January 2014
 
-[rr 2A](#DLM6077300), [49](#DLM294485)
+[r 2A](#DLM6077300)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: inserted, on 1 April 2014, by [regulation 10](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940841) of the Kiwifruit Export Amendment Regulations 2014 (LI 2014/46).
+- Schedule 1 heading: amended, on 1 August 2017, by [regulation 22(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332739) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390950"></a>
+
+## Part 1 Provisions relating to Kiwifruit Export Amendment Regulations 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 1 August 2017, by [regulation 22(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332739) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
 
 ### Provisions relating to Kiwifruit Export Amendment Regulations 2014
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 August 2017, by [regulation 22(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332739) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM6077320"></a>
 
@@ -808,6 +1142,130 @@ In [clause 2](#DLM6077322), **amendment regulations** means the [Kiwifruit Expor
 (1) These regulations, as amended by [regulations 5 to 8](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940830) of the amendment regulations, apply in relation to financial years that commence on or after 1 April 2014.
 
 (2) These regulations, as in force before 1 April 2014, continue to apply in relation to financial years that commence before that date as if the amendment regulations had not been made.
+
+<a id="DLM7390804"></a>
+
+## Part 2 Provisions relating to Kiwifruit Export Amendment Regulations 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 August 2017, by [regulation 22(3)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332739) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
+
+<a id="DLM7390805"></a>
+
+#### 3 Interpretation
+
+In [clauses 4 to 11](#DLM7390807), **amendment regulations** means the [Kiwifruit Export Amendment Regulations 2017](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332775).
+
+<a id="DLM7390807"></a>
+
+#### 4 Transitional and saving provision relating to core business activities
+
+(1) This clause applies to any activity that ZGL—
+
+- (a) was permitted to carry out under [regulations 2](#DLM293958) and [11](#DLM294420) before those regulations were amended by the amendment regulations; and
+- (b) had been carrying out before 1 April 2017.
+
+(2) ZGL may, until 1 April 2019, continue to carry out any activity to which this clause applies despite [regulation 11](#DLM294420) and the definition of core business in [regulation 2](#DLM293958).
+
+(3) However, [regulation 10A](#DLM7388834) applies in respect of any activity that ZGL is permitted to continue to carry out under subclause (2) (despite ZGL having carried out that activity before 1 April 2017).
+
+(4) If ZGL decides to expand the scope of any activity that it is permitted to continue carry out under subclause (2), [regulation 11](#DLM294420) and the definition of core business in [regulation 2](#DLM293958) apply to the expanded activity.
+
+(5) This clause does not apply to an activity if—
+
+- (a) ZGL relies on [clause 5](#DLM7390809) (instead of this clause) to continue to carry out the activity; and
+- (b) ZGL complies with [clause 6](#DLM7390812) in relation to the activity.
+
+(6) In this clause and [clause 5](#DLM7390809), an **activity** includes, without limitation, the ownership or operation of an asset.
+
+<a id="DLM7390809"></a>
+
+#### 5 Transitional provision relating to existing contracts and assets
+
+(1) This clause applies to—
+
+- (a) a contract (the **contract**) that was entered into before 1 April 2017 that is still in force immediately before the commencement of the amendment regulations:
+- (b) an asset (the **asset**) that is owned or operated by ZGL immediately before 1 April 2017.
+
+(2) Despite [regulation 11](#DLM294420), ZGL may continue to carry out activities that consist of—
+
+- (a) performing the contract or receiving the benefit of the contract:
+- (b) owning or operating the asset.
+
+(3) [Regulation 10A](#DLM7388834) does not apply to the activities that ZGL is permitted to continue to carry out under subclause (2).
+
+(4) This clause—
+
+- (a) ceases to apply to the contract at the end of its current term (and this clause does not apply to any new or extended term of the contract):
+- (b) does not apply to any variation of the contract that is entered into after the commencement of the amendment regulations:
+- (c) ceases to apply to an asset that is owned by ZGL if the asset is sold to any other person (in whole or in part).
+
+<a id="DLM7390812"></a>
+
+#### 6 ZGL must provide information about existing contracts and assets
+
+(1) If ZGL intends to rely on [clause 5](#DLM7390809) in relation to an existing contract or asset, ZGL must provide information to the Board that is sufficient to—
+
+- (a) clearly identify that contract or asset; and
+- (b) enable the Board to monitor ZGL’s compliance with [regulations 10A](#DLM7388834) and [11](#DLM294420).
+
+(2) [Clause 5](#DLM7390809) ceases to apply to a contract or an asset if the information is not provided to the Board on or before 1 February 2018.
+
+<a id="DLM7390813"></a>
+
+#### 7 Transitional provisions relating to statements of intent
+
+The first statement of intent required by [regulation 33A](#DLM7390535) must,—
+
+- (a) despite [regulation 33A](#DLM7390535), relate to the period commencing on 1 October 2017 and ending on 31 March 2020; and
+- (b) despite [regulation 33B](#DLM7390537), be provided in draft to the Minister by 1 September 2017; and
+- (c) despite [regulation 33B](#DLM7390537), be provided in its final form to the Minister by 1 October 2017.
+
+<a id="DLM7390814"></a>
+
+#### 8 Transitional provision relating to funding and cost-recovery
+
+The first statement required to be publicly disclosed by [regulation 39(4)](#DLM294472) must, despite regulation 39(5), relate to the period commencing on 1 October 2017 and ending on 31 March 2020.
+
+<a id="DLM7390815"></a>
+
+#### 9 Transitional provisions relating to financial statements
+
+(1) These regulations, as amended by [regulation 20](#DLM294435) of the amendment regulations, apply in relation to the financial years that commence on or after the commencement of that regulation.
+
+(2) Despite [regulation 40A(1)(c)](#DLM7390575), the first document that the Board is required to provide under that paragraph must compare the performance indicators in the Board’s statement of intent with the actual performance information for the period commencing on 1 October 2017 and ending on 31 March 2018.
+
+<a id="DLM7390816"></a>
+
+#### 10 Transitional and savings provisions relating to membership of Board
+
+(1) The Minister must appoint the sixth member of the Board as soon as practicable after the commencement of the amendment regulations.
+
+(2) Despite [regulation 36](#DLM294469), a current Board member continues to hold office until the expiry of his or her term.
+
+(3) However, subclause (2) is subject to [regulation 36A](#DLM7390552).
+
+(4) When a current Board member’s term of office expires or the member otherwise vacates, or is removed from, office, the member must be replaced in the following manner:
+
+- (a) a member who was elected by producers must be replaced in accordance with [regulation 37](#DLM294470):
+- (b) a member who was appointed by New Zealand Kiwifruit Growers Incorporated or its successor must be replaced by a member appointed by the Minister in accordance with [regulation 36(2)](#DLM294469):
+- (c) the chairperson must be replaced in accordance with [regulation 36(3)](#DLM294469).
+
+(5) In this clause, **current Board member** means a person whose term as a Board member commenced before the commencement of the amendment regulations and expires—
+
+- (a) within 2 months before that commencement; or
+- (b) after that commencement.
+
+<a id="DLM7390818"></a>
+
+#### 11 Transitional provisions relating to quorum of Board
+
+(1) [Clause 5(4) and (6)](#DLM294492) of Schedule 2 applies only after the sixth member of the Board is appointed.
+
+(2) Until the sixth member of the Board is appointed, [clause 5(4) and (6)](#DLM294492) of Schedule 2, as it was before the amendment regulations came into force, applies.
 
 <a id="DLM294487"></a>
 
@@ -827,24 +1285,54 @@ In [clause 2](#DLM6077322), **amendment regulations** means the [Kiwifruit Expor
 
 <a id="DLM294489"></a>
 
-#### 2 Reappointment
+#### 2 Reappointment of Board members
 
-Every member of the Board is eligible for reappointment or re-election from time to time.
+A member of the Board—
+
+- (a) is eligible for reappointment or re-election; but
+- (b) ceases to be eligible after holding office for 3 terms, whether consecutively or not.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: replaced, on 1 August 2017, by [regulation 23(1)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333128) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM294490"></a>
 
 #### 3 Continuation in office after appointed member's term expires
 
-On expiry of an appointed Board member's term of office, the member continues to hold office, by virtue of the appointment for the term that has expired, until—
+(1) On expiry of an appointed Board member's first or second term of office, the member continues to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) the member is reappointed; or
 - (b) a successor to the member is appointed.
+
+(2) A member ceases to hold office on the expiry of the member’s third term of office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(1): amended, on 1 August 2017, by [regulation 23(2)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333128) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Schedule 2 clause 3(2): inserted, on 1 August 2017, by [regulation 23(3)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333128) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM294491"></a>
 
 #### 4 Vacancies
 
 The powers of the Board are not affected by any vacancy in its membership.
+
+<a id="DLM7390939"></a>
+
+#### 4A No compensation for loss of office
+
+A member of the Board is not entitled to any compensation or other payment or benefit on ceasing, for any reason, to hold office as a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4A: inserted, on 1 August 2017, by [regulation 23(4)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333128) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+
+</details>
 
 <a id="DLM294492"></a>
 
@@ -856,17 +1344,22 @@ The powers of the Board are not affected by any vacancy in its membership.
 
 (3) No business other than that specified in a notice of special meeting may be transacted at that meeting.
 
-(4) The quorum at any meeting of the Board is 3 members.
+(4) The quorum at any meeting of the Board is 4 members.
 
 (5) All questions arising at any meeting of the Board must be decided by a majority of the valid votes recorded on the question.
 
-(6) A resolution signed, or assented to by letter, facsimile transmission, telex, or other method of communication, by no fewer than 3 members has the same effect as a resolution duly passed at a meeting of the Board.
+(6) A resolution signed, or assented to by letter, facsimile transmission, telex, or other method of communication, by no fewer than 4 members has the same effect as a resolution duly passed at a meeting of the Board.
 
 (7) Subject to the provisions of these regulations, the Board may regulate its own procedure.
 
+(8) Subclauses (4) and (6) are subject to [clause 11](#DLM7390818) of Schedule 1.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 5(4): amended, on 1 August 2017, by [regulation 23(5)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333128) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
+- Schedule 2 clause 5(6): amended, on 1 August 2017, by [regulation 23(6)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333128) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 - Schedule 2 clause 5(7): amended, on 3 March 2000, by [regulation 4](../2000/18-kiwifruit-export-amendment-regulations-2000.md#DLM3174) of the Kiwifruit Export Amendment Regulations 2000 (SR 2000/18).
+- Schedule 2 clause 5(8): inserted, on 1 August 2017, by [regulation 23(7)](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7333128) of the Kiwifruit Export Amendment Regulations 2017 (LI 2017/159).
 
 </details>
 
@@ -1035,13 +1528,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Kiwifruit Export Amendment Regulations 2017](../2017/159-kiwifruit-export-amendment-regulations-2017.md#DLM7332775) (LI 2017/159)
+
 [Kiwifruit Export Amendment Regulations 2014](../2014/46-kiwifruit-export-amendment-regulations-2014.md#DLM5940820) (LI 2014/46)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../../../act/public/2004/113-public-finance-amendment-act-2004.md#DLM328867)
-
-Kiwifruit Export Amendment Regulations 2001: (SR 2001/8)
 
 Kiwifruit Export Amendment Regulations (No 2) 2000: (SR 2000/56)
 
