@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 4 August 2017
 
 **Assent:** 1 November 2007
 
@@ -41746,6 +41746,8 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 <details><summary>Amendment history</summary>
 
+- Section EX 55(4)(b): 6.28% is the deemed rate applying for the 2016–17 income year, on 4 August 2017, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178).
+- Section EX 55(6)(c): 6.28% is the deemed rate applying for the 2016–17 income year, on 4 August 2017, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -124919,6 +124921,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [sections 146](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064736), [149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
