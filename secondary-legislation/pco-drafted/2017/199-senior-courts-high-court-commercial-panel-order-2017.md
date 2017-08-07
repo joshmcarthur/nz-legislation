@@ -10,7 +10,7 @@ gazetted: "2017-08-10"
 
 # Senior Courts (High Court Commercial Panel) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/199/en/2017-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/199/en/2017-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +20,7 @@ At Wellington this 7th day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-This order is made under [section 19(2)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759326) of the Senior Courts Act 2016—
+This order is made under [section 19(2)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759326) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Attorney-General after consultation with the Chief Justice and the Chief High Court Judge.
@@ -69,7 +69,7 @@ The commencement date for the operation of the commercial panel is 1 September 2
 - (f) claims or disputes arising out of or relating to intellectual property rights:
 - (g) other proceedings of a commercial character that are of sufficient private or public importance to justify consideration by a panel Judge.
 
-(2) A proceeding that is one of the types of proceedings described in subclause (1) but that does not exhibit a significant commercial element or in which there is no real dispute does not quality for the assignment of a panel Judge.
+(2) A proceeding that is one of the types of proceedings described in subclause (1) but that does not exhibit a significant commercial element or in which there is no real dispute does not qualify for the assignment of a panel Judge.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
