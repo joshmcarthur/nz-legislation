@@ -10,7 +10,7 @@ gazetted: "2017-08-10"
 
 # District Court (Access to Court Documents) Rules 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/186/en/2017-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/186/en/2017-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -20,10 +20,10 @@ At Wellington this 7th day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These rules are made under [section 386(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011 and [section 228](../../../act/public/2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016—
+These rules are made under [section 386(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) and [section 228](../../../act/public/2016/49-district-court-act-2016.md#DLM6942629) of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee continued under [section 155](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016, of whom at least 1 is a District Court Judge.
+- (b) with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee continued under [section 155](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759511) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202), of whom at least 1 is a District Court Judge.
 
 **Rules**
 
@@ -179,7 +179,7 @@ Any right or permission given by or under these rules to access a document, a co
 - (d) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
 - (e) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
 - (f) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384):
-- (g) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+- (g) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
 - (h) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722):
 - (i) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745):
 - (j) [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077):
@@ -315,7 +315,7 @@ Any right or permission given by or under these rules to access a document, a co
 - (b) refuse the request; or
 - (c) refer the request to a Registrar for determination by that Registrar.
 
-(8) Without limiting the powers in subclause (6), the Judge may refuse a request for access under this rule solely for the reason that the request does not comply with subclause (2)(a), (b), (c), or (d).
+(8) Without limiting the powers in subclause (7), the Judge may refuse a request for access under this rule solely for the reason that the request does not comply with subclause (2)(a), (b), (c), or (d).
 
 ### Determining requests for access
 
@@ -352,7 +352,7 @@ In applying [rule 12](#DLM7377645), the Judge must have regard to the following:
 
 #### 14 Procedure for dealing with requests and objections
 
-A Judge may determine a request for access (and any objection received by the Registrar and referred to the Judge under [rule 11(4)](#DLM7377643)) in any manner the Judge considers just (including on the papers or at an oral hearing) and may—
+A Judge may determine a request for access (and any objection received by the Registrar and referred to the Judge under [rule 11(5)](#DLM7377643)) in any manner the Judge considers just (including on the papers or at an oral hearing) and may—
 
 - (a) require the person asking for access to—
   - (i) file an interlocutory application or originating application:
