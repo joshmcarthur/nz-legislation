@@ -10,7 +10,7 @@ gazetted: "2017-08-10"
 
 # High Court Rules 2016 Amendment Rules (No 2) 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/191/en/2017-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/191/en/2017-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +20,7 @@ At Wellington this 7th day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These rules are made under [section 148](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016—
+These rules are made under [section 148](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759504) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee continued under [section 155](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016 (of whom at least 1 was a Judge of the High Court).
@@ -468,7 +468,7 @@ In [Schedule 4](../2016/225-high-court-rules-2016.md#DLM6953324), after clause 2
 >
 > \*\[*Name of registry in English. Select from the table below.*\] Registry
 >
-> I Te Koti Matua O Aotearoa
+> I te Kōti Matua o Aotearoa
 >
 > \[*Name of registry in te reo Māori. Select from the table below.*\] Rohe
 >
@@ -513,7 +513,7 @@ In [Schedule 4](../2016/225-high-court-rules-2016.md#DLM6953324), after clause 2
 > | Hamilton | Kirikiriroa |
 > | Invercargill | Waihōpai |
 > | Masterton | Te Whakaoriori |
-> | Napier | Ahuri |
+> | Napier | Ahuriri |
 > | Nelson | Whakatū |
 > | New Plymouth | Ngāmotu |
 > | Palmerston North | Te Papaiōea |
