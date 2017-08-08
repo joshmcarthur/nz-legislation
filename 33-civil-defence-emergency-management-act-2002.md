@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 8 August 2017
 
 **Assent:** 17 October 2002
 
@@ -2935,7 +2935,7 @@ Unless the context otherwise requires, in any Order in Council, agreement, deed,
 
 <details><summary>Amendment history</summary>
 
-- Section 1AA: inserted, at 9.59 pm on 29 November 2016, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 1AA Part 1: inserted, at 9.59 pm on 29 November 2016, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -3022,6 +3022,22 @@ Repeal of clause 7
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM7399400"></a>
+
+## Part 2 Provision relating to Civil Defence Emergency Management Amendment Act 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 8 August 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/33-civil-defence-emergency-management-amendment-act-2017.md) of the Civil Defence Emergency Management Amendment Act 2017 (2017 No 33).
+
+</details>
+
+<a id="DLM7399401"></a>
+
+#### 8 Continuation of national civil defence emergency management strategy to 2019
+
+Despite [section 34(1)(b)](#DLM150732), the national civil defence emergency management strategy that took effect on 10 January 2008, unless it is earlier amended or replaced, remains current (in effect) until the close of 9 April 2019.
 
 <a id="DLM151443"></a>
 
@@ -3286,6 +3302,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Civil Defence Emergency Management Amendment Act 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/33-civil-defence-emergency-management-amendment-act-2017.md) (2017 No 33)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
