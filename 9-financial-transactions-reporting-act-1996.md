@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 9 August 2017
 
 **Assent:** 1 April 1996
 
@@ -201,7 +201,7 @@ and to provide for matters incidental thereto
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) a real estate agent, but only to the extent that the real estate agent receives funds in the course of that person's business for the purpose of settling real estate transactions:
-- (h) a supervisor or a manager of a registered scheme (within the meanings of those terms in [section 6(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561113) of the Financial Markets Conduct Act 2013):
+- (h) *\[Repealed\]*
 - (ha) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (j) the New Zealand Racing Board established by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003:
@@ -224,7 +224,7 @@ and to provide for matters incidental thereto
 - Section 3(1)(d): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)(e): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)(f): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(h): replaced, on 1 April 2017, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(1)(h): repealed, on 9 August 2017, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70) (as amended by [section 98(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971800) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12)).
 - Section 3(1)(ha): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(1)(i): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)(j): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
@@ -1465,7 +1465,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Financial Transactions Reporting Amendment Act 2015](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603302) (2015 No 103)
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) (as amended by [section 98](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971800) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12))
 
 Search and Surveillance Act 2012 (2012 No 24): [section 246](../2012/24-search-and-surveillance-act-2012.md#DLM2136980)
 
