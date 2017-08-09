@@ -9,11 +9,19 @@ assent: "2017-03-30"
 
 # Regulatory Systems (Commercial Matters) Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/12/en/2017-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/12/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 August 2017
 
 **Assent:** 30 March 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -45,6 +53,12 @@ This Act is the Regulatory Systems (Commercial Matters) Amendment Act 2017.
 (6) However, any provision of [subpart 7](#DLM6971704) of Part 1 that is not already in force on the first anniversary of the date of Royal assent comes into force then.
 
 (7) [Section 10](#DLM6971641) comes into force on 1 July 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(5): Subpart 7 of Part 1 (except for sections 75, 76, 77, 79, 84, 85 and 88) brought into force, on 9 August 2017, by the [Regulatory Systems (Commercial Matters) Amendment Act 2017 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/182-regulatory-systems-commercial-matters-amendment-act-2017-commencement-order-2017.md#DLM7381100) (LI 2017/182).
+
+</details>
 
 <a id="DLM6971631"></a>
 
@@ -2188,20 +2202,20 @@ In section 18I(1)(c) (as inserted by [section 18](../2015/92-construction-contra
 >
 > (2) In this clause, **offer**, **takeover notice**, and **target company** have the same meanings as in the takeovers code.
 
-**Legislative history**
+**Reprints notes**
 
-2016-10-12 Introduction (Bill 183–1)
+### 1 General
 
-2016-10-18 First reading and referral to Commerce Committee
+This is a reprint of the Regulatory Systems (Commercial Matters) Amendment Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-03-03 Reported from Commerce Committee (Bill 183–2)
+### 2 Legal status
 
-2017-03-16 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-03-21 Committee of the whole House
+### 3 Editorial and format changes
 
-2017-03-23 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-03-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+[Regulatory Systems (Commercial Matters) Amendment Act 2017 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/182-regulatory-systems-commercial-matters-amendment-act-2017-commencement-order-2017.md#DLM7381100) (LI 2017/182)
