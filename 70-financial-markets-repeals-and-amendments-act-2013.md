@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets (Repeals and Amendments) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/70/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/70/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 9 August 2017
 
 **Assent:** 13 September 2013
 
@@ -46,7 +46,7 @@ This Act is the Financial Markets (Repeals and Amendments) Act 2013.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): sections 6–9, 10, 11, 13, 35, 37–39, 41, 42(1)–(3), 43–47, 49, 52, 53, 58, 61(2)–(10), 42(4) (other than as far as it relates to new subsection (1A)), 62, 64, 65, 66(1), 67–69, 70(1), (4), and (6), 71, 150 (but only for the purpose of the items that are coming into force under paragraph (f)), and items in the Schedule brought into force, on 1 April 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945616) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
-- Section 2(2): the remaining provisions that have not earlier been brought into force, except the amendment in Part 1 of the Schedule inserting, by substitution, a new section 3(1)(h) of the Financial Transactions Reporting Act 1996, brought into force, on 1 December 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286006) of the Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325).
+- Section 2(2): the remaining provisions that have not earlier been brought into force, except the amendment in Part 1 of the Schedule repealing section 3(1)(h) to (i) of the Financial Transactions Reporting Act 1996, brought into force, on 1 December 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286006) of the Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325).
 
 </details>
 
@@ -242,8 +242,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 
 > - (iia) ensures that appropriate governance arrangements apply to services to allow for effective monitoring and reduce governance risks; and
 
-.
-
 <a id="DLM5561136"></a>
 
 #### 12 Interpretation
@@ -307,8 +305,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 >
 > **related**, in relation to a body corporate, has the same meaning as in section 12(2) of the Financial Markets Conduct Act 2013
 
-.
-
 (3) [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing the definition of **category 1 product** and substituting the following definition:
 
 > **category 1 product** means—
@@ -319,25 +315,17 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 > - (d) any other product specified by the regulations; or
 > - (e) a renewal or variation of the terms or conditions of an existing category 1 product
 
-.
-
 (4) The definition of **category 2 product** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by inserting the following paragraph after paragraph (j):
 
 > - (ja) a DIMS facility, if the investment authority covers only category 2 products; or
-
-.
 
 (5) Paragraph (a) of the definition of **product provider** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is repealed and the following paragraph substituted:
 
 > - (a) the issuer, in the case of an FMCA financial product:
 
-.
-
 (6) The definition of **product provider** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) the person to whom the investment authority is granted, in the case of a DIMS facility:
-
-.
 
 <a id="DLM5561200"></a>
 
@@ -360,8 +348,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 > - (ga) a person who is, in relation to an offer of FMCA financial products, a close business associate of the offeror, or a relative of the offeror or of a director of the offeror, within the meaning of clauses 4 and 5 of Schedule 1 of the Financial Markets Conduct Act 2013 if the service relates to that offer or to FMCA financial products that have been acquired by that person under that offer:
 > - (gb) a person who is, in relation to a DIMS facility provided by a DIMS licensee, a wholesale investor under clause 36(b) of Schedule 1 of the Financial Markets Conduct Act 2013 if the service relates to that DIMS facility:
 
-.
-
 (4) [Section 5C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is repealed and the following subsection substituted:
 
 > (3) The relevant time, for the purposes of applying Schedule 1 of the Financial Markets Conduct Act 2013 under subsection (1)(f), must be treated as the time immediately before the service is received by the client.
@@ -374,8 +360,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 
 > - (i) the client has sufficient knowledge, skills, or experience in financial matters to assess the value and risks of financial products; and
 > - (ia) the client has sufficient knowledge, skills, or experience in financial matters to assess the merits of the service or services to be provided (including to assess its value and the risks involved); and
-
-.
 
 <a id="DLM5561203"></a>
 
@@ -403,19 +387,13 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 >   - (i) covered by a market services licence for discretionary investment management services under the Financial Markets Conduct Act 2013; or
 >   - (ii) exempted, by section 389 (other than by section 389(2)(b)) of that Act or otherwise by or under that Act, from the licensing requirement under section 388(c) of that Act:
 
-.
-
 (2) [Section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing paragraphs (m) and (n) and substituting the following paragraph:
 
 > - (m) any form of communication made by or on behalf of an issuer or offeror to a person that is contained in, or given in connection with, an offer of FMCA financial products to that person that does not require disclosure under Part 3 of the Financial Markets Conduct Act 2013 because of any 1 or more of clauses 3 to 5 of Schedule 1 of that Act:
 
-.
-
 (3) [Section 14(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
 > - (i) a product disclosure statement, a disclosure document under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013, information from a register entry (within the meaning of that Act), information under subpart 4 of Part 3 of that Act, or an advertisement referred to in section 89 of that Act:
-
-.
 
 (4) [Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by inserting the following subsection after subsection (2):
 
@@ -449,8 +427,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 (2) [Section 18(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
 
 > - (ii) a QFE adviser (but only if the QFE or a member of the QFE group is the product provider (or, in the case of an FMCA financial product, a promoter) of the relevant category 1 product):
-
-.
 
 (3) [Section 18(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by omitting “or providing a discretionary investment management service”.
 
@@ -500,8 +476,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 
 > - (ca) information relating to any discretionary investment management service or any broking service provided:
 
-.
-
 <a id="DLM5561218"></a>
 
 #### 26 No compliance with disclosure obligation if disclosure out of date
@@ -532,8 +506,6 @@ The following section is inserted after [section 29](https://github.com/joshmcar
 
 > - (c) sections 37 to 45A apply to an authorised financial adviser:
 
-.
-
 <a id="DLM5561222"></a>
 
 #### 29 Financial adviser must exercise care, diligence, and skill
@@ -559,8 +531,6 @@ The following section is inserted after [section 29](https://github.com/joshmcar
 > (2) A person who contravenes subsection (1) commits an offence (*see* section 121).
 >
 > 1988 No 234 s 41S
-
-.
 
 <a id="DLM5561231"></a>
 
@@ -637,8 +607,6 @@ The following sections are inserted after [section 38](https://github.com/joshmc
 
 > - (iiia) A meets the eligibility criteria (if any) that are prescribed by the regulations for that kind of financial adviser service; and
 
-.
-
 <a id="DLM5561239"></a>
 
 #### 33 FMA must approve or decline application for authorisation
@@ -690,8 +658,6 @@ The following sections are inserted after [section 38](https://github.com/joshmc
 
 > Corporations Act 2001 s 766E(1) (Aust)
 
-.
-
 <a id="DLM5561249"></a>
 
 #### 36 Other exemptions
@@ -700,8 +666,6 @@ The following sections are inserted after [section 38](https://github.com/joshmc
 
 > - (d) a person providing a relevant service in the course of acting as a derivatives issuer under a licence under Part 6 of the Financial Markets Conduct Act 2013:
 
-.
-
 <a id="DLM5561250"></a>
 
 #### 37 What broker must disclose and form of disclosure
@@ -709,8 +673,6 @@ The following sections are inserted after [section 38](https://github.com/joshmc
 [Section 77F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing paragraph (g) and substituting the following paragraph:
 
 > - (g) information relating to the broking service provided:
-
-.
 
 <a id="DLM5561251"></a>
 
@@ -721,8 +683,6 @@ The following sections are inserted after [section 38](https://github.com/joshmc
 > - (a) apply to broking services provided to a retail client; and
 > - (ab) apply to custodial and other broking services provided to every investor under a retail service of a DIMS licensee (as provided by section 446 of the Financial Markets Conduct Act 2013); and
 > - (ac) otherwise apply to broking services provided to a wholesale client only if provided by the regulations; and
-
-.
 
 <a id="DLM5561253"></a>
 
@@ -753,8 +713,6 @@ The following sections are inserted after [section 38](https://github.com/joshmc
 The heading above [section 77P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is repealed and the following heading substituted:
 
 > ### Obligations for handling client money and client property
-
-.
 
 <a id="DLM5561259"></a>
 
@@ -949,8 +907,6 @@ The following section is inserted after [section 149](https://github.com/joshmca
 > - (gc) prescribing circumstances for the purposes of section 44:
 > - (gd) prescribing eligibility criteria for authorisation for a service (including any preconditions or requirements that apply, or could be imposed by regulations, in relation to an application for a licence under subpart 2 of Part 6 of the Financial Markets Conduct Act 2013 if the service was a market service):
 
-.
-
 (3) [Section 154(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by adding “and, for the purposes of section 55(1A), limits on the scope of discretionary investment management services (whether by funds under management, number of clients, nature of services, or other matters) that may be authorised under this Act”.
 
 (4) [Section 154(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing subparagraphs (i) and (ii) and substituting the following subparagraphs:
@@ -959,15 +915,11 @@ The following section is inserted after [section 149](https://github.com/joshmca
 > - (ia) the duties and obligations of brokers in relation to client money and client property, provisions specifying who may be a related person or entity for the purposes of section 77P and what entities are prescribed for the purposes of the trust account, and other provisions regulating the establishment and operation of the trust account and the receipt, handling, and application of client money and client property by a broker (including requirements relating to the investment of money that is held in trust and providing for how interest or other income from that investment is to be paid, retained, or otherwise dealt with):
 > - (ii) provisions regulating the keeping, retention, reconciliation, inspection, and audit or review of trust account records and other records and procedures of brokers:
 
-.
-
 (5) [Section 154(1)(l)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by adding “(including prescribing what confirmation information must be made available and to whom, when, where, and how it must be provided, and any other matters for the purposes of section 77RA)”.
 
 (6) [Section 154(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by adding the following subparagraph:
 
 > - (iv) provisions regulating the delivery of client money or client property to the person on whose behalf they are held, and other steps to be taken or provisions to apply, in connection with the termination of any broking service:
-
-.
 
 (7) [Section 154(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by adding “or (gc)” after “(1)(a)”.
 
@@ -1007,8 +959,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 
 > **dealing**, in relation to financial products, has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 (2) [Section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **financial products** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
@@ -1025,8 +975,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 >
 > **regulated product** has the same meaning as in section 41(2) of the Financial Markets Conduct Act 2013
 
-.
-
 (3) Paragraph (b) of the definition of **financial markets participant** in [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) is amended by repealing subparagraphs (i) to (iii) and substituting the following subparagraphs:
 
 > - (i) a person who participates in a regulated offer as an issuer or offeror:
@@ -1034,13 +982,9 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 > - (iii) a person who acts, in respect of regulated products, as a supervisor, a manager, an investment manager, an administration manager, a custodian, or a qualified auditor (within the meaning of those terms in section 6(1) of the Financial Markets Conduct Act 2013):
 > - (iiia) a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
 
-.
-
 (4) Paragraph (c) of the definition of **financial markets participant** in [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
 > - (i) a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013); or
-
-.
 
 (5) [Section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) is amended by repealing the definition of **securities**.
 
@@ -1051,8 +995,6 @@ See section 4(2),(3): Provisions not brought into force earlier by OIC (see abov
 (1) [Section 9(1)(a)](../2011/5-financial-markets-authority-act-2011.md#DLM3231068) is amended by adding the following subparagraph:
 
 > - (v) stating whether or not, or in what circumstances, the FMA intends to take or not take action over a particular state of affairs or particular conduct (for example, to give a person some level of certainty that the FMA will take no further action in relation to a matter):
-
-.
 
 (2) Section 9(1)(c) is amended by inserting “or an involvement in a contravention” after “contravention”.
 
@@ -1137,8 +1079,6 @@ The following heading and section are inserted after [section 48](../2011/5-fina
 
 > - (b) ensure that every restricted communication of the kind that is specified in the order and that is distributed by or on behalf of the relevant person or any of those associated persons contains a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 
-.
-
 (2) [Section 49(1)(c)](../2011/5-financial-markets-authority-act-2011.md#DLM3231734) is amended by inserting “disclosure document or other” after “ensure that any”.
 
 (3) [Section 49(7)(a)(ii)](../2011/5-financial-markets-authority-act-2011.md#DLM3231734) is amended by omitting “securities” and substituting “financial products”.
@@ -1148,8 +1088,6 @@ The following heading and section are inserted after [section 48](../2011/5-fina
 > - (b) **disclosure document**—
 >   - (i) has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013; and
 >   - (ii) includes a register entry (within the meaning of that Act):
-
-.
 
 (5) [Section 49(7)(c)](../2011/5-financial-markets-authority-act-2011.md#DLM3231734) is amended by omitting “securities” and substituting “financial products”.
 
@@ -1192,13 +1130,9 @@ The following heading and section are inserted after [section 48](../2011/5-fina
 >
 > Sections 45U and 45V of the Public Finance Act 1989
 
-.
-
 (2) Part 2 of [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) is amended by inserting the following item in its appropriate alphabetical order:
 
 > Trustee Companies Management Act 1975
-
-.
 
 ### Amendments to KiwiSaver Act 2006
 
@@ -1394,8 +1328,6 @@ See section 4(2),(3): If brought into force earlier by OIC then change the above
 > - (ba) a scheme winds up, if that winding up is after the Commissioner receives notice under that section; or
 > - (c) the Commissioner receives notice under section 131(1); or
 
-.
-
 <a id="DLM5561381"></a>
 
 #### 85 New section 52 substituted
@@ -1439,8 +1371,6 @@ See section 4(2),(3): If brought into force earlier by OIC then change the above
 > - (b) the Commissioner receives notice under section 212(1)(b) of the Financial Markets Conduct Act 2013 (which relates to transfers to another scheme on a scheme’s winding-up) and paragraph (ba) of this section does not apply; or
 > - (ba) a scheme winds up, if that winding-up is after the Commissioner receives notice under section 212(1)(b) of the Financial Markets Conduct Act 2013; or
 > - (c) the Commissioner receives notice under section 131(1); or
-
-.
 
 (2) [Section 57(2)](../2006/40-kiwisaver-act-2006.md#DLM379023) is amended by omitting “if section 119G applies” and substituting “to a transfer to which section 181 of the Financial Markets Conduct Act 2013 applies”.
 
@@ -2214,8 +2144,6 @@ See section 4(2),(3): If brought into force earlier by OIC then change the above
 >
 > 2006 No 40 s 206 as at October 2011
 
-.
-
 <a id="DLM5561460"></a>
 
 #### 93 Sections 205 to 206 repealed
@@ -2323,8 +2251,6 @@ See section 4(2),(3): If brought into force earlier by OIC then change the above
 > - (ba) providing for the following matters in relation to all or any class of default members of a scheme that is subject to a terminating event under section 185:
 >   - (i) requiring those default members to be reallocated and transferred to a default KiwiSaver scheme and providing the method of determining, terms of, and procedures for the reallocation and the transfer (or providing for the Minister to require or determine any of those matters by direction to the scheme provider or providing for another person or method to determine any of those matters):
 >   - (ii) requiring the reallocation and transfer to be carried out in accordance with that method, those terms, and those procedures:
-
-.
 
 (4) [Section 230(1)(ba)](../2006/40-kiwisaver-act-2006.md#DLM379481) (as inserted by subsection (3)) is amended by omitting “section 185”, and substituting “section 138”.
 
@@ -2611,15 +2537,11 @@ See section 4(2),(3): If brought into force earlier by OIC then change the above
 > - (a) in relation to a debt security or registered scheme, a supervisor within the meaning of section 6(1) of the Financial Markets Conduct Act 2013:
 > - (b) in relation to a retirement village, a statutory supervisor as defined in section 5 of the Retirement Villages Act 2003
 
-.
-
 (3) Paragraph (a) of the definition of **material change of circumstances** in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) is amended by omitting “trustee or statutory supervisor in respect of a security” and substituting “supervisor in respect of a debt security or registered scheme”.
 
 (4) The definition of **supervised interest** in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) in relation to a supervisor of a debt security or registered scheme (**S**), a debt security or scheme in respect of which S is the supervisor:
-
-.
 
 (5) [Section 4(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) is amended by omitting “Securities Act 1978 (in relation to securities)” and substituting “Financial Markets Conduct Act 2013 (in relation to financial products)”.
 
@@ -2719,14 +2641,10 @@ The heading to [subpart 1](../2011/10-securities-trustees-and-statutory-supervis
 > - (i) supervisor in respect of a particular debt security or class of debt security; or
 > - (ia) supervisor in respect of a particular registered scheme or class of registered scheme; or
 
-.
-
 (2) Section 11(4) is amended by repealing paragraphs (a) and (b) and substituting the following paragraphs:
 
 > - (a) limiting the number of appointments as supervisor that may be held by the licensee:
 > - (b) setting a maximum value for supervised interests that are debt securities or registered schemes:
-
-.
 
 <a id="DLM5561554"></a>
 
@@ -2737,8 +2655,6 @@ The heading to [subpart 1](../2011/10-securities-trustees-and-statutory-supervis
 > - (b) in the case of debt securities, the debt security or debt securities the supervision of which is covered by the licence:
 > - (c) in the case of registered schemes, the scheme or schemes the supervision of which is covered by the licence:
 > - (ca) in the case of retirement villages, the retirement village or villages the supervision of which is covered by the licence:
-
-.
 
 (2) [Section 13(d)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651175) is amended by inserting “by the FMA under section 11” after “licence”.
 
@@ -2765,21 +2681,15 @@ The heading to [subpart 1](../2011/10-securities-trustees-and-statutory-supervis
 
 > - (c) in the case of an applicant for a licence that covers supervision of a debt security or a registered scheme, the applicant is, or will be, registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 on and from commencing to perform the functions of a supervisor:
 
-.
-
 (3) [Section 16(2)(d)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651179) is amended by inserting “supervision of” after “covers”.
 
 (4) [Section 16(3)(e)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651179) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
 > - (i) in the case of a licence relating to debt securities or registered schemes, issuers of those debt securities or of managed investment products in those schemes comply with the issuer obligations; and
 
-.
-
 (5) [Section 16(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651179) is amended by repealing paragraph (i) and substituting the following paragraph:
 
 > - (i) other prescribed matters that relate to the applicant, to debt securities, registered schemes, or retirement villages the supervision of which is covered by the licence, and to issuers or operators covered by the licence:
-
-.
 
 <a id="DLM5561557"></a>
 
@@ -2929,8 +2839,6 @@ The heading above [section 20](../2011/10-securities-trustees-and-statutory-supe
 > - (a) has the meaning given in section 22(1)(a) or 23(1)(a); and
 > - (b) includes, in relation to an FMA appointee who is appointed in the circumstances referred to in section 22(1)(c), the person who held the position of supervisor of the debt security, registered scheme, or retirement village before the FMA appointee was appointed
 
-.
-
 <a id="DLM5561573"></a>
 
 #### 134 FMA may vary licence because of material change of circumstances, etc
@@ -2940,8 +2848,6 @@ The heading above [section 20](../2011/10-securities-trustees-and-statutory-supe
 (2) [Section 30(1)(c)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651216) is amended by inserting the following subparagraph after subparagraph (iii):
 
 > - (iiia) fails to comply with a direction of the FMA under section 205 of the Financial Markets Conduct Act 2013 by the date specified in the direction; or
-
-.
 
 (3) [Section 30(3)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651216) is amended by omitting “a trustee or statutory supervisor in respect of securities” and substituting “a supervisor in respect of debt securities or registered schemes”.
 
@@ -2954,8 +2860,6 @@ The heading above [section 20](../2011/10-securities-trustees-and-statutory-supe
 (2) [Section 32(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651221) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) fails to comply with a direction of the FMA under section 205 of the Financial Markets Conduct Act 2013 by the date specified in the direction; or
-
-.
 
 <a id="DLM5561575"></a>
 
@@ -2972,13 +2876,9 @@ The heading above [section 20](../2011/10-securities-trustees-and-statutory-supe
 > - (a) the issuer in respect of an affected debt security or scheme:
 > - (b) the operator of an affected retirement village
 
-.
-
 (3) [Section 33(5)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651225) is amended by repealing the definition of **affected security** and inserting in its appropriate alphabetical order the following definition:
 
 > **affected debt security or scheme** means a debt security or registered scheme to which a removal notice applies
-
-.
 
 <a id="DLM5561582"></a>
 
@@ -3131,8 +3031,6 @@ The following heading and section are inserted after [section 40](../2011/10-sec
 >
 > 1989 No 157 s 157ZH
 
-.
-
 <a id="DLM5566308"></a>
 
 #### 147 Regulations
@@ -3140,8 +3038,6 @@ The following heading and section are inserted after [section 40](../2011/10-sec
 [Section 53(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651282) is amended by inserting the following paragraph before paragraph (a):
 
 > - (aa) prescribing conditions that licences are subject to, including (without limitation) providing for conditions that require a licensee to accept an appointment as an FMA appointee under section 22 or 37:
-
-.
 
 ### Transitional provisions
 
@@ -3226,8 +3122,6 @@ Financial Transactions Reporting Act 1996, insertion of new section 3(1)(h) is n
 
 > - (g) any pension from a superannuation scheme, or pension fund, that is not a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) nor a superannuation scheme registered under the Superannuation Schemes Act 1989; or
 
-.
-
 [Section 321(5)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103479): omit “registered superannuation scheme” and substitute “retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013)”.
 
 <a id="DLM5561607"></a>
@@ -3239,8 +3133,6 @@ Definitions of **debt security** and **equity security** in [section 2](../1966/
 > **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 >
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 <a id="DLM5561614"></a>
 
@@ -3254,25 +3146,17 @@ Definitions of **debt security** and **equity security** in [section 2](../1966/
 >
 > **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Paragraph (b)(ii) of the definition of **facility** in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727): repeal and substitute:
 
 > - (ii) membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
-
-.
 
 Paragraph (c) of the definition of **facility holder** in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727): repeal and substitute:
 
 > - (c) if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
 
-.
-
 [Section 18(2)(a)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612): repeal and substitute:
 
 > - (a) a listed issuer (within the meaning of the Financial Markets Conduct Act 2013) that is the issuer of quoted voting products (within the meaning of that Act):
-
-.
 
 [Section 48(b)(vi) and (vii)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140902): repeal and substitute:
 
@@ -3281,8 +3165,6 @@ Paragraph (c) of the definition of **facility holder** in [section 5](../2009/35
 [Section 130(1)(b)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141036): repeal and substitute:
 
 > - (b) for persons referred to in subsection (1A) (other than banks, life insurers, and non-bank deposit takers), the Financial Markets Authority is the relevant AML/CFT supervisor:
-
-.
 
 [Section 130](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141036): insert after subsection (1):
 
@@ -3298,8 +3180,6 @@ Paragraph (c) of the definition of **facility holder** in [section 5](../2009/35
 [Section 140(2)(k) and (l)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044): repeal and substitute:
 
 > - (k) the Financial Markets Conduct Act 2013:
-
-.
 
 <a id="DLM5561622"></a>
 
@@ -3352,8 +3232,6 @@ Definition of **debt security** in [section 2(1)](../1965/22-building-societies-
 
 > **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **participatory security** in [section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774): repeal.
 
 [Section 113I(1) and (2)](../1965/22-building-societies-act-1965.md#DLM372331): omit “debt or participatory securities” and substitute in each case “debt securities”.
@@ -3403,8 +3281,6 @@ Definition of **securities** in [section 2(1)](../1993/105-companies-act-1993.md
 > - (a) a licensed market; or
 > - (b) a financial product market that is authorised to operate in an overseas jurisdiction in accordance with the laws of that jurisdiction
 
-.
-
 [Section 40](../1993/105-companies-act-1993.md#DLM320151): omit “securities” and substitute “financial products”.
 
 [Section 46](../1993/105-companies-act-1993.md#DLM320161): omit “securities” and substitute “financial products”.
@@ -3441,8 +3317,6 @@ Heading to [section 49](../1993/105-companies-act-1993.md#DLM320166): omit “**
 
 > - (b) that person is authorised to undertake trading activities on a licensed market and has the relevant interest by reason only of acting for another person to acquire or dispose of that share on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
 
-.
-
 [Section 149(1), (2), (4), and (5)](../1993/105-companies-act-1993.md#DLM320686): omit “securities” in each place where it appears and substitute in each case “financial products”.
 
 [Section 149(3)](../1993/105-companies-act-1993.md#DLM320686): omit “security” and substitute “financial product”.
@@ -3463,8 +3337,6 @@ Heading to [section 49](../1993/105-companies-act-1993.md#DLM320166): omit “**
 
 > - (ii) the Financial Markets Conduct Act 2013:
 
-.
-
 Definition of **promoter** in [section 239AM(3)](../1993/105-companies-act-1993.md#DLM321536): repeal.
 
 Definition of **promoter** in [section 245A(3)](../1993/105-companies-act-1993.md#DLM321693): repeal.
@@ -3472,8 +3344,6 @@ Definition of **promoter** in [section 245A(3)](../1993/105-companies-act-1993.m
 [Section 258A(1)(b) and (c)](../1993/105-companies-act-1993.md#DLM321916): repeal and substitute:
 
 > - (b) the Financial Markets Conduct Act 2013:
-
-.
 
 [Section 266(4)](../1993/105-companies-act-1993.md#DLM321929): omit “section 60A of the Securities Act 1978, section 43F of the Securities Markets Act 1988” and substitute “subpart 6 of Part 8 of the Financial Markets Conduct Act 2013”.
 
@@ -3508,8 +3378,6 @@ Paragraph (i) of [Schedule 4](../1993/105-companies-act-1993.md#DLM323519): omit
 > - (ja) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products under a regulated offer (as defined in section 41 of the Financial Markets Conduct Act 2013):
 > - (jb) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
 > - (jc) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under clause 3(2)(b) or (3), 4(3), 8, 10, 11, 12, 15, 16, or 19 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
-
-.
 
 <a id="DLM5561652"></a>
 
@@ -3553,8 +3421,6 @@ Heading above [section 29](../1996/24-co-operative-companies-act-1996.md#DLM3768
 
 > - (a) to induce any person, whether ascertained or not, to acquire any financial product within the meaning of the Financial Markets Conduct Act 2013; or
 
-.
-
 <a id="DLM5561656"></a>
 
 #### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
@@ -3564,8 +3430,6 @@ Heading above [section 29](../1996/24-co-operative-companies-act-1996.md#DLM3768
 Paragraph (b)(i) and (ii) of the definition of **natural person act** in [section 24](../2004/115-crown-entities-act-2004.md#DLM329939): repeal and substitute:
 
 > - (i) acquisition of financial products or borrowing:
-
-.
 
 [Section 30(2)(b)](../2004/115-crown-entities-act-2004.md#DLM329956): omit “Securities Act 1978, or the Securities Markets Act 1988” and substitute “Financial Markets Conduct Act 2013”.
 
@@ -3586,8 +3450,6 @@ Definitions of **debt security**, **derivative transaction**, and **security** i
 > - (b) a debt security:
 > - (c) a managed investment product within the meaning of that Act (except a managed investment product in a superannuation scheme, a workplace savings scheme, or a KiwiSaver scheme):
 > - (d) a derivative
-
-.
 
 Heading above [section 159](../2004/115-crown-entities-act-2004.md#DLM330564): omit “*securities, borrowing, guarantees, indemnities, and derivative transactions*” and substitute “*financial products, borrowing, guarantees, indemnities, and derivatives*”.
 
@@ -3615,8 +3477,6 @@ Heading to [section 161](../2004/115-crown-entities-act-2004.md#DLM330566): omit
 
 > - (c) prescribing the nature and extent of the acquisition of financial products that may be undertaken by Crown entities, the financial products that Crown entities may acquire, the persons with whom a Crown entity may enter into agreements that constitute financial products, and any other matters relating to the acquisition of financial products or entering into those agreements:
 
-.
-
 [Section 173(1)(f)](../2004/115-crown-entities-act-2004.md#DLM330580): repeal.
 
 [Section 173(1)(i)](../2004/115-crown-entities-act-2004.md#DLM330580): omit “securities” and substitute “financial products”.
@@ -3643,8 +3503,6 @@ Definition of **debt security** in [section 3](../2009/30-crown-retail-deposit-g
 
 > **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 <a id="DLM5561673"></a>
 
 #### [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) (2001 No 51)
@@ -3657,13 +3515,9 @@ Definition of **listed** in [section 5(1)](../2001/51-dairy-industry-restructuri
 >
 > **quoted** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **market maker in co-operative shares** in [section 5(1)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106759): repeal and substitute:
 
 > **market maker in co-operative shares** means a person who is continuously active in making bids and offers on co-operative shares on the licensed market on which those shares are quoted during the periods that the licensed market is in operation
-
-.
 
 Definition of **registered market** in [section 5(1)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106759): repeal.
 
@@ -3671,13 +3525,9 @@ Definition of **relevant interest** in [section 5(1)](../2001/51-dairy-industry-
 
 > **relevant interest** has the same meaning as in sections 235 to 238 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **trade** in [section 5(1)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106759): repeal and substitute:
 
 > **trade** has the same meaning as in section 241(3) of the Financial Markets Conduct Act 2013, and for the avoidance of doubt includes exchange
-
-.
 
 [Section 5(2)(b)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106759): omit “voting securities” and substitute “voting products (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013)”.
 
@@ -3724,8 +3574,6 @@ Definition of **trade** in [section 5(1)](../2001/51-dairy-industry-restructurin
 
 > - (n) the reference in section 65(2) to each stock exchange on which the shares of the company are listed were a reference to each licensed market on which co-operative shares are quoted and each licensed market on which new co-op fund securities are quoted:
 
-.
-
 [Section 161B(8)(q)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM4642782): omit “registered market” and substitute “licensed market”.
 
 [Section 161D(1)(a)(i)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM4642784): omit “registered market” and substitute “licensed market”.
@@ -3754,8 +3602,6 @@ Paragraph (b)(i) and (ii) of the definition of **natural person act** in [clause
 
 > - (i) acquisition of financial products (within the meaning of section 7 of the Financial Markets Conduct Act 2013) or borrowing of money; or
 
-.
-
 <a id="DLM5561689"></a>
 
 #### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
@@ -3769,8 +3615,6 @@ Paragraph (b)(i) and (ii) of the definition of **natural person act** in [clause
 [Clause 4(1)(c)](../2010/116-electricity-industry-act-2010.md#DLM2510080) of Schedule 2: repeal and substitute:
 
 > - (c) that person is authorised to undertake trading activities on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) and has the involvement by reason only of acting for another person to acquire or dispose of a financial product on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
-
-.
 
 [Clause 5(1)](../2010/116-electricity-industry-act-2010.md#DLM2510081) of Schedule 2: omit “voting security” and substitute “voting product”.
 
@@ -3793,13 +3637,9 @@ Definition of **debt security** in [section 2(1)](../1992/56-energy-companies-ac
 
 > **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **equity security** in [section 2(1)](../1992/56-energy-companies-act-1992.md#DLM267128): repeal and substitute:
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 <a id="DLM5561699"></a>
 
@@ -3810,8 +3650,6 @@ Paragraph (c) of the definition of **group superannuation scheme** in [section 2
 > - (c) any registered scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013 that—
 >   - (i) is a superannuation scheme, workplace savings scheme, or KiwiSaver scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013; and
 >   - (ii) is established for the benefit of contributors to the scheme otherwise than as employees of any employer
-
-.
 
 <a id="DLM5561701"></a>
 
@@ -3839,8 +3677,6 @@ Definition of **director** in [section 4](../2008/97-financial-service-providers
 
 > **director** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 [Section 5(ab)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499): add “(including a custodial service)”.
 
 [Section 5(i) and (ia)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499): repeal and substitute:
@@ -3854,13 +3690,9 @@ Definition of **director** in [section 4](../2008/97-financial-service-providers
 > - (ic) acting as a custodian in respect of a registered scheme or a discretionary investment management service provided by a DIMS licensee:
 > - (id) operating a financial product market:
 
-.
-
 [Section 5(k)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499): repeal and substitute:
 
 > - (k) trading financial products or foreign exchange on behalf of other persons:
-
-.
 
 [Section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499): add as subsections (2) and (3):
 
@@ -3877,8 +3709,6 @@ Definition of **director** in [section 4](../2008/97-financial-service-providers
 
 > - (j) an employer while providing services to enable employees of the employer to obtain rights or benefits under a retirement scheme (as defined in section 6(1) of the Financial Markets Conduct Act 2013), being a scheme in which that employer participates for the benefit of its employees:
 
-.
-
 [Section 8A](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM3079667): add “; or” and also add the following paragraph:
 
 > - (c) is required to be registered under this Act by any other enactment.
@@ -3891,8 +3721,6 @@ Definition of **director** in [section 4](../2008/97-financial-service-providers
 >   - (i) being a director of a body corporate incorporated outside New Zealand (an **overseas company**):
 >   - (ii) being a promoter of an overseas company:
 >   - (iii) being concerned in or taking part in the management of an overseas company:
-
-.
 
 [Section 44(1)(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552): omit “5(n)” and substitute “5(1)(n)”.
 
@@ -3913,8 +3741,6 @@ Definition of **director** in [section 4](../2008/97-financial-service-providers
 > - (f) a person who is, in relation to an offer of financial products, a wholesale investor (within the meaning of clause 3 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
 > - (fa) a person who is, in relation to an offer of financial products, a close business associate of the offeror (within the meaning of clause 4 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
 > - (fb) a person who is, in relation to an offer of financial products, a relative of the offeror or of a director of the offeror (within the meaning of clause 5 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
-
-.
 
 Definition of **private offer of securities** in [section 49(4)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1633910): repeal.
 
@@ -3940,31 +3766,19 @@ Definition of **private offer of securities** in [section 49(4)](../2008/97-fina
 >
 > **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Paragraph (b)(ii) of the definition of **facility** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal and substitute:
 
 > - (ii) membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
-
-.
 
 Paragraph (d) of the definition of **facility holder** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal and substitute:
 
 > - (d) if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
 
-.
-
 Definition of **superannuation scheme** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal and substitute:
 
 > **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
-[Section 3(1)(h) to (i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal and substitute:
-
-> - (h) a supervisor or a manager of a registered scheme (within the meanings of those terms in section 6(1) of the Financial Markets Conduct Act 2013):
-
-.
+[Section 3(1)(h) to (i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal.
 
 [Section 55A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal.
 
@@ -3976,8 +3790,6 @@ Definition of **superannuation scheme** in [section 2(1)](https://github.com/jos
 
 > - (a) a member, or a person claiming through a member (unless that member or person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013) or under the rules of a registered society or branch, and the society or branch or an officer of the society or branch; or
 > - (b) any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013), and the society or branch or an officer of the society or branch; or
-
-.
 
 [Section 99(1)(d)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60283): repeal.
 
@@ -4014,15 +3826,11 @@ Definition of **superannuation scheme** in [section 2(1)](https://github.com/jos
 >   - (ii) that interest or right will or may be, under the terms of investment, used or exercised in conjunction with any other interest in or right in respect of property acquired in similar circumstances, whether at the same time or not; but
 > - (b) does not include a scheme or arrangement described in paragraph (a) that has 5 or fewer investors, provided that neither the manager of the scheme nor any associated person of the manager is the manager of another such scheme or arrangement
 
-.
-
 Definition of **participatory security** in [section 3(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823): omit “(as defined in section 2 of the Securities Act 1978); and includes an interest in a unit trust within the meaning of the Unit Trusts Act 1960;” and substitute “; and includes an interest in a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007);”.
 
 Definition of **superannuation scheme** in [section 3(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823): repeal and substitute:
 
 > **retirement scheme** has the meaning given in section 6(1) of the Financial Markets Conduct Act 2013
-
-.
 
 [Section 3(3)(d)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823): omit “superannuation scheme” and substitute “retirement scheme”.
 
@@ -4116,19 +3924,13 @@ Definition of **complying superannuation fund** in section YA 1: repeal and subs
 
 > **complying superannuation fund** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **defined benefit fund** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575): repeal and substitute:
 
 > **defined benefit fund** means a superannuation scheme or workplace savings scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that operates on the principle of unallocated funding
 
-.
-
 Definition of **KiwiSaver scheme** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575): repeal and substitute:
 
 > **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
-
-.
 
 Paragraph (a) of the definition of **public unit trust** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575): omit “that offers securities to the public under the Securities Act 1978” and substitute “in respect of which regulated offers are made under the Financial Markets Conduct Act 2013”.
 
@@ -4142,8 +3944,6 @@ Definition of **superannuation fund** in [section YA 1](../2007/97-income-tax-ac
 >
 > - (a) a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013); and
 > - (b) for a retirement scheme that is a trust, the trustees of the retirement scheme
-
-.
 
 Clause 1(a) of [Schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106): omit “196” and substitute “127”.
 
@@ -4181,8 +3981,6 @@ Paragraph (w)(v) of [Schedule 1](../2006/55-insolvency-act-2006.md#DLM387876): r
 > - (b) a transaction that is similar to any transaction referred to in paragraph (a) that—
 >   - (i) is currently, or in the future becomes, recurrently entered into in the financial markets; and
 >   - (ii) is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variables, or other benchmarks against which payments or deliveries are to be made
-
-.
 
 [Section 7(3)(a)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259): omit “(within the meaning of section 136(1) of the Crown Entities Act 2004)”.
 
@@ -4224,8 +4022,6 @@ Paragraph (c) of the definition of **company** in [section 322(6)](../2006/1-law
 Definition of **equity security** in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881): repeal and substitute:
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 [Section 71A(1)](../2002/84-local-government-act-2002.md#DLM172303): omit “listed on a stock exchange” and substitute “quoted on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013)”.
 
@@ -4273,8 +4069,6 @@ Heading above [section 8](../2011/77-local-government-borrowing-act-2011.md#DLM3
 
 > (4) In this section, **quoted**, **financial products**, **listed issuer**, and **licensed market** have the same meanings as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 <a id="DLM5561813"></a>
 
 #### [Māori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) (1987 No 176)
@@ -4290,8 +4084,6 @@ Heading above [section 8](../2011/77-local-government-borrowing-act-2011.md#DLM3
 Section 8(5)(a): repeal and substitute:
 
 > - (a) **company** includes any body corporate with voting products; but does not include a company that is a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
-
-.
 
 [Section 8(5)(c)](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418657): omit “sections 5 to 5B of the Securities Markets Act 1988” and substitute “sections 235 to 238 of the Financial Markets Conduct Act 2013”.
 
@@ -4359,21 +4151,15 @@ Definition of **debt security** in [section 2](../1990/126-national-provident-fu
 
 > **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **equity security** in [section 2](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225569): repeal and substitute:
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 [Section 2](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225569): insert in their appropriate alphabetical order:
 
 > **managed investment product** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 >
 > **registered scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
-
-.
 
 Paragraph (b) of the definition of **market value** in [section 2](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225569): omit “under section 14 of the Superannuation Schemes Act 1989”.
 
@@ -4388,8 +4174,6 @@ Definition of **superannuation scheme** in [section 2](../1990/126-national-prov
 [Section 25(1)(a)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225894): repeal and substitute:
 
 > - (a) be treated as a registered scheme under section 59A; and
-
-.
 
 [Section 41(2)(c)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226040): repeal.
 
@@ -4529,13 +4313,9 @@ Definition of **debt security** in [section 2(1)](../1988/91-port-companies-act-
 
 > **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **equity security** in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688): repeal and substitute:
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 [Section 13](../1988/91-port-companies-act-1988.md#DLM132155): omit “listing of the shares of a port company on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988)” and substitute “quotation of the shares of a port company on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013)”.
 
@@ -4578,15 +4358,11 @@ Definition of **derivative transaction** in [section 2(1)](../1989/44-public-fin
 > - (a) has the same meaning as in section 8 of the Financial Markets Conduct Act 2013; and
 > - (b) includes a foreign exchange transaction
 
-.
-
 Definitions of **relevant interest** and **security** in [section 45P(2)](../1989/44-public-finance-act-1989.md#DLM4576341): repeal and substitute:
 
 > **relevant interest** has the meaning given to it by sections 235 to 238 of the Financial Markets Conduct Act 2013
 >
 > **security** means a financial product within the meaning of section 7 of the Financial Markets Conduct Act 2013
-
-.
 
 [Section 45U(1)(a)(ii)](../1989/44-public-finance-act-1989.md#DLM4576397): omit “section 31(1)(b) of the Securities Markets Act 1988” and substitute “section 285(1)(b) of the Financial Markets Conduct Act 2013”.
 
@@ -4623,8 +4399,6 @@ Heading to [section 65H](../1989/44-public-finance-act-1989.md#DLM162916): omit 
 [Section 71(2)](../2001/100-public-trust-act-2001.md#DLM123788): insert after paragraph (b):
 
 > - (ba) a product disclosure statement in relation to the investment of that money in the fund has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
-
-.
 
 New section 72C: insert after [section 72B](../2001/100-public-trust-act-2001.md#DLM123791):
 
@@ -4705,8 +4479,6 @@ Heading above section 166 and [section 166](../2001/100-public-trust-act-2001.md
 >
 > **managed investment scheme** has the same meaning as in section 9 of the Financial Markets Conduct Act 2013
 
-.
-
 Paragraph (e) of the definition of **foreign exchange** in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370): omit “security” and substitute “debt security”.
 
 Definition of **security** in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370): repeal.
@@ -4737,8 +4509,6 @@ Definition of **Minister responsible for the Securities Act 1978** in [section 1
 
 > **Minister responsible for the Financial Markets Conduct Act 2013** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Financial Markets Conduct Act 2013
 
-.
-
 [Section 156N(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025): omit “Securities Act 1978” and substitute “Financial Markets Conduct Act 2013”.
 
 [Section 156P(1)(g)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202030): omit “Securities Act 1978” and substitute “Financial Markets Conduct Act 2013”.
@@ -4765,13 +4535,9 @@ Definitions of **collective investment scheme**, **debt security**, **trust deed
 
 > **financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **security interest** in [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373): repeal and substitute:
 
 > **security interest**, in relation to a retirement village, means an interest that a person has in all or any part of the retirement village as a consequence of a mortgage (within the meaning of the Property Law Act 2007) over that part of the retirement village
-
-.
 
 [Section 38(1)](../2003/112-retirement-villages-act-2003.md#DLM220884): omit “Securities Trustees and Statutory Supervisors Act 2011 that covers” and substitute “Financial Markets Supervisors Act 2011 that covers supervision of”.
 
@@ -4857,13 +4623,9 @@ Paragraph (ea)(ii) of the definition of **exempt assets** in [clause 4](https://
 
 > - (i) was under a regulated offer for the purposes of the Financial Markets Conduct Act 2013, an offer referred to in clause 19 of Schedule 1 of that Act, or an offer to the public for the purposes of the Securities Act 1978; and
 
-.
-
 [Section 86IB(1)(e)(i)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM4460402): repeal and substitute:
 
 > - (i) is quoted on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
-
-.
 
 <a id="DLM5561932"></a>
 
@@ -4909,8 +4671,6 @@ Definition of **infringement notice** in [section 2(1)](../1957/87-summary-proce
 
 > - (baa) section 514 of the Financial Markets Conduct Act 2013; or
 
-.
-
 <a id="DLM5561943"></a>
 
 #### [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) (1993 No 107)
@@ -4935,15 +4695,11 @@ Definitions of **quoted**, **registered exchange**, **registered exchange's secu
 >
 > **quoted**, in relation to financial products of a person, means financial products of the person that are approved for trading on a licensed market (and, to avoid doubt, financial products do not cease to be quoted merely because trading in those financial products is suspended)
 
-.
-
 Paragraphs (a) and (b) of the definition of **voting right** in [section 2(1)](../1993/107-takeovers-act-1993.md#DLM325516): omit “security” and substitute in each case “financial product”.
 
 [Section 2A(1)(a)](../1993/107-takeovers-act-1993.md#DLM4721602): repeal and substitute:
 
 > - (a) is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
-
-.
 
 [Section 2A(3)](../1993/107-takeovers-act-1993.md#DLM4721602): omit “security” and substitute “financial product”.
 
@@ -4990,8 +4746,6 @@ New section 15C: insert after [section 15B](../1993/107-takeovers-act-1993.md#DL
 
 > - (b) if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 
-.
-
 [Section 35(1)(d) and (e)](../1993/107-takeovers-act-1993.md#DLM326349): omit “security” and substitute in each case “financial product”.
 
 [Section 35(1)(f)](../1993/107-takeovers-act-1993.md#DLM326349): omit “securities” and substitute “financial products”.
@@ -4999,8 +4753,6 @@ New section 15C: insert after [section 15B](../1993/107-takeovers-act-1993.md#DL
 [Section 35(3)(a)](../1993/107-takeovers-act-1993.md#DLM326349): repeal and substitute:
 
 > - (a) if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
-
-.
 
 [Section 35(3)(c) and (d)](../1993/107-takeovers-act-1993.md#DLM326349): omit “security” and substitute in each case “financial product”.
 
@@ -5030,8 +4782,6 @@ Definition of **associated persons** in [section 44L(3)](../1993/107-takeovers-a
 
 > **associated person** has the same meaning as in section 12(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **liable** in [section 44L(3)](../1993/107-takeovers-act-1993.md#DLM326716): omit “securities” and substitute “financial products”.
 
 [Section 44M(1)(a), (c), (e), and (f)](../1993/107-takeovers-act-1993.md#DLM326726): omit “securities” in each place where it appears and substitute in each case “financial products”.
@@ -5039,8 +4789,6 @@ Definition of **liable** in [section 44L(3)](../1993/107-takeovers-act-1993.md#D
 [Section 44V(c)](../1993/107-takeovers-act-1993.md#DLM326746): repeal and substitute:
 
 > - (c) if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
-
-.
 
 [Section 44V(f)](../1993/107-takeovers-act-1993.md#DLM326746): omit “security” and substitute “financial product”.
 
@@ -5080,8 +4828,6 @@ Definition of **liable** in [section 44L(3)](../1993/107-takeovers-act-1993.md#D
 
 > - (p) supervisor (as defined in section 4(1) of the Financial Markets Supervisors Act 2011) in respect of a financial product or scheme the supervision of which is covered by the trustee company's licence under that Act:
 
-.
-
 [Section 31](../1967/35-trustee-companies-act-1967.md#DLM381495): add:
 
 > (4) In this section, **stock exchange** has the same meaning as in section 2(1) of the Companies Act 1993.
@@ -5089,8 +4835,6 @@ Definition of **liable** in [section 44L(3)](../1993/107-takeovers-act-1993.md#D
 [Section 32A(2)](../1967/35-trustee-companies-act-1967.md#DLM381702): insert after paragraph (b):
 
 > - (ba) a product disclosure statement in relation to the investment of that money in the fund has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
-
-.
 
 New section 33C: insert after [section 33B](../1967/35-trustee-companies-act-1967.md#DLM1096111):
 
@@ -5128,6 +4872,7 @@ New section 33C: insert after [section 33B](../1967/35-trustee-companies-act-196
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 1 Financial Transactions Reporting Act 1996: amended, on 9 August 2017, by [section 98(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971800) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule Part 1 Reserve Bank of New Zealand Act 1989: amended, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
 </details>
@@ -5156,13 +4901,9 @@ Definition of **equity security** in [regulation 17(1)](../../../secondary-legis
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **security** in [regulation 17(1)](../../../secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md#DLM128341): revoke and substitute:
 
 > **security** means any financial product within the meaning of section 7 of the Financial Markets Conduct Act 2013
-
-.
 
 [Regulation 31(b)(v)](../../../secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md#DLM128399): omit “other bodies corporate that are parties to listing agreements with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988)” and substitute “listed issuers (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013)”.
 
@@ -5186,8 +4927,6 @@ Definition of **equity security** in [regulation 2(1)](../../../secondary-legisl
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 <a id="DLM5561995"></a>
 
 #### [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (SR 2011/50)
@@ -5200,8 +4939,6 @@ Definition of **equity security** in [regulation 2(1)](../../../secondary-legisl
 
 > - (a) associated persons within the meaning of section 12(1) of the Financial Markets Conduct Act 2013 (whether or not that Act otherwise applies to those persons); or
 > - (b) related bodies corporate within the meaning of section 12(2) of the Financial Markets Conduct Act 2013 (whether or not that Act otherwise applies to those bodies corporate); or
-
-.
 
 [Regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md): revoke.
 
@@ -5225,8 +4962,6 @@ Definition of **equity security** in [regulation 2(1)](https://github.com/joshmc
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **security** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/127-gas-information-disclosure-regulations-1997.md): revoke and substitute:
 
 > **security** means any of the following within the meanings given in section 8 of the Financial Markets Conduct Act 2013:
@@ -5235,8 +4970,6 @@ Definition of **security** in [regulation 2(1)](https://github.com/joshmcarthur/
 > - (b) a debt security:
 > - (c) a managed investment product
 
-.
-
 <a id="DLM5562005"></a>
 
 #### [Gas (Statistics) Regulations 1997](../../../secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md#DLM235058) (SR 1997/128)
@@ -5244,8 +4977,6 @@ Definition of **security** in [regulation 2(1)](https://github.com/joshmcarthur/
 Definition of **equity security** in [regulation 2(1)](../../../secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md#DLM235063): revoke and substitute:
 
 > **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 <a id="DLM5562009"></a>
 
@@ -5269,8 +5000,6 @@ Paragraphs (e) and (f) of the definition of **lawyer attorney** and **lawyer tru
 
 > **listed issuer** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 <a id="DLM5562015"></a>
 
 #### [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341365) (SR 2005/220)
@@ -5284,8 +5013,6 @@ Paragraphs (e) and (f) of the definition of **lawyer attorney** and **lawyer tru
 Paragraph (a) of the definition of **continuing investment** in [regulation 13(2)](../../../secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md#DLM135750): insert after subparagraph (i):
 
 > - (ia) a product disclosure statement has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
-
-.
 
 [Regulation 15](../../../secondary-legislation/pco-drafted/2002/198-public-trust-regulations-2002.md#DLM135758): revoke and substitute:
 
@@ -5334,8 +5061,6 @@ Heading to [clause 4](../../../secondary-legislation/pco-drafted/2010/4-securiti
 
 > **security** means a financial product to which subpart 9 of Part 5 of the Financial Markets Conduct Act 2013 applies
 
-.
-
 [Clause 2(o)(iii)](../../../secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md#DLM2643336) of the Schedule: omit “conduct rules of an exchange registered under Part 2B of the Securities Markets Act 1988” and substitute “market rules of a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013)”.
 
 <a id="DLM5562028"></a>
@@ -5370,13 +5095,9 @@ Definition of **non-KiwiSaver scheme** in [regulation 32](https://github.com/jos
 
 > **non-KiwiSaver scheme** means a scheme that is registered as a superannuation scheme under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **scheme** in [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md): revoke and substitute:
 
 > **scheme** means a retirement scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013 (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
-
-.
 
 <a id="DLM5562038"></a>
 
@@ -5388,13 +5109,9 @@ Definition of **scheme** in [regulation 32](https://github.com/joshmcarthur/nz-l
 
 > **benefit** means any lump sum, annuity, pension, allowance, refund, or other payment arising from membership of a superannuation scheme
 
-.
-
 Paragraph (a) of the definition of **specified non-KiwiSaver scheme** or **scheme** in [regulation 10(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md): revoke and substitute:
 
 > - (a) is registered as a superannuation scheme under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013; and
-
-.
 
 Paragraph (a) of the definition of **withdrawal** in [regulation 10(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md): omit “(as defined in section 2(1) of the Superannuation Schemes Act 1989)”.
 
@@ -5406,13 +5123,9 @@ Definition of **non-KiwiSaver scheme** in [regulation 8B(5)](https://github.com/
 
 > **non-KiwiSaver scheme** means a scheme that is registered as a superannuation scheme under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **scheme** in [regulation 8B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md): revoke and substitute:
 
 > **scheme** means a retirement scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013 (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
-
-.
 
 <a id="DLM5562065"></a>
 
@@ -5421,8 +5134,6 @@ Definition of **scheme** in [regulation 8B(5)](https://github.com/joshmcarthur/n
 Paragraph (a) of the definition of **continuing investment** in [regulation 13(2)](../../../secondary-legislation/pco-drafted/2003/121-trustee-companies-group-investment-funds-disclosure-of-expenses-and-management.md#DLM191812): insert after subparagraph (i):
 
 > - (ia) a product disclosure statement has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
-
-.
 
 [Regulation 15](../../../secondary-legislation/pco-drafted/2003/121-trustee-companies-group-investment-funds-disclosure-of-expenses-and-management.md#DLM191820): revoke and substitute:
 
@@ -5441,8 +5152,6 @@ Paragraph (a) of the definition of **continuing investment** in [regulation 13(2
 >
 > </details>
 
-.
-
 **Reprints notes**
 
 ### 1 General
@@ -5458,6 +5167,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 98](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971800)
 
 Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): [clause 3](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286006)
 
