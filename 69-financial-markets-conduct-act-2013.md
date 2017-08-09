@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 9 August 2017
 
 **Assent:** 13 September 2013
 
@@ -268,7 +268,7 @@ This Act has the following additional purposes:
 **disclosure document** means any of the following:
 
 - (a) a PDS:
-- (b) a disclosure document under [clause 26](#DLM4092435) of Schedule 1:
+- (b) a limited disclosure document under [clause 26](#DLM4092435) of Schedule 1:
 - (c) information made available under [subpart 4](#DLM4091060) of Part 3:
 - (d) a disclosure statement or other information made available under [subpart 4](#DLM4091610) of Part 6
 
@@ -439,6 +439,8 @@ This Act has the following additional purposes:
 - (a) that are required to be licensed under [Part 6](#DLM4091561); or
 - (b) for which a person holds a licence under [Part 6](#DLM4091561) (whether or not required to do so)
 
+**limited disclosure document** or **LDD**, in relation to an offer referred to in [clause 26(1)](#DLM4092435) of Schedule 1, means a limited disclosure document for the offer required by regulations made for the purposes of that clause
+
 **listed issuer** means—
 
 - (a) a person that is a party to a listing agreement with a licensed market operator in relation to a licensed market (and includes a licensed market operator that has financial products quoted on its own licensed market):
@@ -561,7 +563,10 @@ This Act has the following additional purposes:
 
 **redeemable** has the meaning set out in subsection (5)
 
-**register entry**, in relation to a regulated offer, means the entry for the offer in the register of offers of financial products
+**register entry**,—
+
+- (a) in relation to a regulated offer, means the entry for the offer in the register of offers of financial products:
+- (b) in relation to an offer referred to in [clause 26(1)](#DLM4092435) of Schedule 1, means the entry for the offer in the register of offers of financial products that is required by regulations made for the purposes of that clause
 
 **register of managed investment schemes** means the register of managed investment schemes kept under [Schedule 2](#DLM4092497)
 
@@ -742,6 +747,7 @@ This Act has the following additional purposes:
 - Section 6(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **balance date**: replaced, on 1 April 2014, by [section 46(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) **disclosure document** paragraph (b): amended, on 9 August 2017, by [section 47(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -749,10 +755,12 @@ This Act has the following additional purposes:
 - Section 6(1) **group financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **licensed insurer**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **limited disclosure document**: inserted, on 9 August 2017, by [section 47(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) **NBDT**: inserted, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **Part 7 financial reporting provision**: replaced, on 1 April 2014, by [section 46(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) **register entry**: replaced, on 9 August 2017, by [section 47(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -958,7 +966,7 @@ If both A and B hold a market services licence, both A and B will be wholesale i
 
 #### 13 Miscellaneous interpretation provisions relating to statements and information
 
-(1) In this Act, a reference to a statement or other information that is false, misleading, deceptive, or confusing includes a reference to a statement or information that is false, misleading, deceptive, or confusing (as the case may be) by reason of—
+(1) In this Act and the regulations, a reference to a statement or other information that is false, misleading, deceptive, or confusing includes a reference to a statement or information that is false, misleading, deceptive, or confusing (as the case may be) by reason of—
 
 - (a) the form or context in which the statement or information is made, published, or provided; or
 - (b) the omission of any other information that is material in the form and context in which it is made, published, or provided.
@@ -972,6 +980,12 @@ If both A and B hold a market services licence, both A and B will be wholesale i
 (3) For the purposes of this section, if a PDS, a register entry, or any other document or communication specifically identifies a particular page or section of an Internet site or of another document, only that page or section is incorporated by reference or referred to in the PDS, register entry, or other document or communication (except in the prescribed circumstances).
 
 (4) If this Act or the regulations require information or any other matter to be contained or included in a PDS, register entry, or document or communication, the information or other matter may be incorporated by reference only if this is authorised by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 9 August 2017, by [section 48](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971715) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4090942"></a>
 
@@ -2208,12 +2222,19 @@ In any proceeding against a person (**A**) for a contravention of [section 89](#
 
 #### 95 Duty to notify changes to Registrar
 
-(1) An issuer of regulated products must notify the Registrar of a prescribed change within 5 working days after becoming aware of the change.
+(1) An issuer of regulated products must notify the Registrar of a prescribed change within the prescribed period.
 
-(2) In this section, **prescribed change**, in respect of regulated products,—
+(2) In this section,—
+
+**prescribed change**, in respect of regulated products,—
 
 - (a) means a prescribed change that relates to the issuer, any offeror of those products, the regulated products, or any registered scheme to which those products relate; but
-- (b) does not include a change in respect of which the FMA is required to notify the Registrar (for example, an order made under [subpart 1](#DLM4091666) of Part 8).
+- (b) does not include a change in respect of which the FMA is required to notify the Registrar (for example, an order made under [subpart 1](#DLM4091666) of Part 8)
+
+**prescribed period**, in respect of a prescribed change, means—
+
+- (a) the period (if any) that is prescribed in respect of the change; or
+- (b) 5 working days after the issuer becomes aware of the change (if paragraph (a) does not apply).
 
 (3) An issuer that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
@@ -2221,11 +2242,18 @@ In any proceeding against a person (**A**) for a contravention of [section 89](#
 
 1978 No 103 [s 43Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 95(1): replaced, on 9 August 2017, by [section 49](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971716) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 95(2): replaced, on 9 August 2017, by [section 49](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971716) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 ### Disclosure to particular persons
 
 <a id="DLM4091065"></a>
 
-#### 96 Information to be made available to investors or other prescribed persons
+#### 96 Information to be made available to investors, FMA, Registrar, or other prescribed persons
 
 (1) Every issuer of regulated products must, at the request of a prescribed person or at the prescribed times or on the occurrence of the prescribed events, make available to a prescribed person the information that is required to be made available under this section by the regulations.
 
@@ -2237,15 +2265,35 @@ In any proceeding against a person (**A**) for a contravention of [section 89](#
 
 (5) To avoid doubt, information may be required to be made available to a person under this section even though [Schedule 1](#DLM4092365) specifies that an offer to the person would not require disclosure under this Part (for example, a wholesale investor who acquires financial products under a regulated offer is not required to be given a PDS for the offer but ongoing disclosure to the investor may be required under the regulations).
 
+<details><summary>Amendment history</summary>
+
+- Section 96 heading: amended, on 9 August 2017, by [section 50](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971721) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 ### Public disclosure
 
 <a id="DLM4091067"></a>
 
 #### 97 Information to be made publicly available
 
-Every issuer of regulated products must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, make publicly available the information that is required to be made publicly available by the regulations.
+(1) Every issuer of regulated products must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, make publicly available the information that is required to be made publicly available by the regulations.
+
+(2) An issuer commits an offence and is liable on conviction to a fine not exceeding $50,000 if—
+
+- (a) the regulations made for the purposes of this section require the issuer to make information publicly available by lodging that information with the Registrar; and
+- (b) the issuer contravenes this section by failing to lodge that information with the Registrar in accordance with subsection (1).
+
+(3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
 1978 No 103 [s 54C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2): inserted, on 9 August 2017, by [section 51](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971723) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 97(3): inserted, on 9 August 2017, by [section 51](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971723) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4702195"></a>
 
@@ -2328,7 +2376,7 @@ Every issuer of regulated products must, at the prescribed times or on the occur
 - (i) [section 89](#DLM4091052) (advertising for regulated offers):
 - (j) [sections 97](#DLM4091067) and [99](#DLM4091069) (ongoing disclosure):
 - (k) [clauses 13](#DLM4092412) and [17](#DLM4092418) of Schedule 1 (restrictions on advertising for small offers and small schemes):
-- (l) [clause 26](#DLM4092435) of Schedule 1 (offeror must comply with disclosure and other requirements):
+- (l) any provision of regulations made for the purposes of [clause 26](#DLM4092435) of Schedule 1 that is prescribed by the regulations to be a Part 3 offer provision and stated to give rise to civil liability under this subsection:
 - (m) [clause 27](#DLM4092438) of Schedule 1 (false or misleading statements and omissions).
 
 (4) A contravention of any of the following may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case:
@@ -2340,7 +2388,16 @@ Every issuer of regulated products must, at the prescribed times or on the occur
 - (e) [section 85](#DLM4091038) (dealing with applications on expiry):
 - (f) [section 87(3)](#DLM4091040) (money for financial products must be dealt with in prescribed manner and repaid as soon as practicable if required):
 - (g) [section 88](#DLM4091043) (offering financial products in entity that does not exist):
-- (h) [clause 28](#DLM5155381) of Schedule 1 (certain persons must inform offeror about deficiencies in disclosure document under [clause 26](#DLM4092435)).
+- (ga) any provision of regulations made for the purposes of [clause 26](#DLM4092435) of Schedule 1 that is prescribed by the regulations to be a Part 3 offer provision and stated to give rise to civil liability under this subsection:
+- (h) [clause 28](#DLM5155381) of Schedule 1 (certain persons must inform offeror about disclosure deficiencies).
+
+<details><summary>Amendment history</summary>
+
+- Section 101(3)(l): replaced, on 9 August 2017, by [section 52(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971724) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 101(4)(ga): inserted, on 9 August 2017, by [section 52(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971724) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 101(4)(h): amended, on 9 August 2017, by [section 52(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971724) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091073"></a>
 
@@ -2835,7 +2892,7 @@ SR 2009/230 Schedule 15 [cl 3(3)](https://github.com/joshmcarthur/nz-legislation
 
 - (a) it must be—
   - (i) a KiwiSaver scheme; or
-  - (ii) a superannuation scheme or workplace scheme or both (in respect of all sections of the scheme); and
+  - (ii) a superannuation scheme or workplace savings scheme or both (in respect of all sections of the scheme); and
 - (b) it must—
   - (i) admit as members (both in its conditions of entry of scheme participants and in the way in which those conditions are applied on entry) only 1 or more of the classes of persons referred to in subsection (2); or
   - (ii) be closed to new members; and
@@ -2869,6 +2926,12 @@ SR 2009/230 Schedule 15 [cl 3(3)](https://github.com/joshmcarthur/nz-legislation
 
 2006 No 40 [s 116A](../2006/40-kiwisaver-act-2006.md#DLM3708800)
 
+<details><summary>Amendment history</summary>
+
+- Section 131(1)(a)(ii): amended, on 9 August 2017, by [section 53](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971725) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM4091122"></a>
 
 #### 132 Additional prescribed registration requirements for other particular prescribed types of schemes
@@ -2891,7 +2954,7 @@ The manager of a registered scheme must ensure that, until all of the managed in
 (1) The FMA may direct the removal of the registration of a registered scheme as a particular type of scheme—
 
 - (a) if the FMA is satisfied that the scheme does not meet the registration requirements for that type of scheme that apply to it under [sections 128 to 132](#DLM4091113); or
-- (b) on the written request of the manager of the scheme, if the supervisor certifies, or the trustees of a restricted scheme certify, that—
+- (b) on the written request of the manager of the scheme, if the supervisor certifies or, if there is no supervisor, the manager certifies that—
   - (i) the removal has been approved by a special resolution of the scheme participants (subject to any restrictions in the governing document); or
   - (ii) there is no material adverse effect on scheme participants from the removal.
 
@@ -2912,6 +2975,12 @@ The manager of a registered scheme must ensure that, until all of the managed in
 - (b) as soon as practicable after being notified of the direction, the manager must notify the scheme participants of the direction.
 
 2006 No 40 [s 168A](../2006/40-kiwisaver-act-2006.md#DLM3723710)
+
+<details><summary>Amendment history</summary>
+
+- Section 134(1)(b): amended, on 9 August 2017, by [section 54](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971726) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 ### Governing document requirements
 
@@ -3115,7 +3184,13 @@ Corporations Act 2001 s 601FE (Aust); 1960 No 99 [s 26](https://github.com/joshm
 
 #### 147 Duty of manager to provide reports to supervisor or FMA
 
-The manager of a registered scheme must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, prepare and provide to the supervisor (or, in the case of a restricted scheme, the FMA) reports that contain the information that is required to be provided by the regulations.
+The manager of a registered scheme must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, prepare and provide to the supervisor (or, if there is no supervisor, the FMA) reports that contain the information that is required to be provided by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 147: amended, on 9 August 2017, by [section 55](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971727) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091141"></a>
 
@@ -3141,8 +3216,15 @@ The manager of a registered scheme must, at the prescribed times or on the occur
 
 If a manager of a registered scheme has reasonable grounds to believe that it has contravened, may have contravened, or is likely to contravene any of its issuer obligations in a material respect, the manager must, as soon as practicable,—
 
-- (a) report the contravention or possible contravention to the supervisor (or, in the case of a restricted scheme, the FMA); and
-- (b) advise the supervisor (or, in the case of a restricted scheme, the FMA) of the steps (if any) that the manager has taken or intends to take in light of the contravention or possible contravention and the date by which the steps were taken or are to be taken.
+- (a) report the contravention or possible contravention to the supervisor (or, if there is no supervisor, the FMA); and
+- (b) advise the supervisor (or, if there is no supervisor, the FMA) of the steps (if any) that the manager has taken or intends to take in light of the contravention or possible contravention and the date by which the steps were taken or are to be taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 149(a): amended, on 9 August 2017, by [section 56](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971728) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 149(b): amended, on 9 August 2017, by [section 56](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971728) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM5155253"></a>
 
@@ -3405,7 +3487,13 @@ Corporations Act 2001 ss 253A(2), 253E (Aust)
 
 (1) The manager of a registered scheme may amend or replace a statement of investment policy and objectives only after giving prior written notice to the supervisor.
 
-(2) This section does not apply to a restricted scheme.
+(2) This section does not apply if the scheme does not have a supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Section 165(2): amended, on 9 August 2017, by [section 57](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971729) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091162"></a>
 
@@ -3441,7 +3529,7 @@ Corporations Act 2001 ss 253A(2), 253E (Aust)
 
 - (a) the managed investment products under the scheme are transferable or redeemable; and
 - (b) the manager (or any person to whom the manager has contracted some or all of its functions as a manager)—
-  - (i) makes or includes an error in the calculation of the price at which the managed investment products are transferred or redeemed; or
+  - (i) makes or includes an error in the calculation of the price at which the managed investment products are issued or redeemed; or
   - (ii) fails to comply with the methodology for pricing the managed investment products as set out in the governing document or notices issued by the FMA under [subpart 4](#DLM4091832) of Part 9; and
 - (c) the pricing error or non-compliance is material.
 
@@ -3452,6 +3540,12 @@ Corporations Act 2001 ss 253A(2), 253E (Aust)
 - (c) the prescribed steps are taken (which may include steps to remedy the pricing error or non-compliance and to inform current or former scheme participants).
 
 (3) Whether or not a pricing error or non-compliance is material must be determined in accordance with the frameworks and methodologies specified in notices issued by the FMA under [subpart 4](#DLM4091832) of Part 9 (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 168(1)(b)(i): amended, on 9 August 2017, by [section 58](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971730) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091166"></a>
 
@@ -3540,7 +3634,7 @@ Corporations Act 2001 ss 601LA–601LE (Aust)
 - (a) the supervisor considers that the transaction or transactions are in the best interests of the scheme participants; or
 - (b) the transaction or transactions are approved by, or contingent on approval by, a special resolution of the class of scheme participants affected, or potentially affected, by the transaction or transactions.
 
-(4) However, in the case of a restricted scheme, subsection (1) does not apply to a transaction or series of transactions if 1 of the following applies and the manager certifies to that effect:
+(4) However, if the registered scheme does not have a supervisor, subsection (1) does not apply to a transaction or series of transactions if 1 of the following applies and the manager certifies to that effect:
 
 - (a) the transaction or transactions are in the best interests of the scheme participants; or
 - (b) [section 174](#DLM4091176) applies to the transaction or transactions or all related party benefits to be given; or
@@ -3553,6 +3647,12 @@ Corporations Act 2001 ss 601LA–601LE (Aust)
 (7) *See* also [section 126](../2006/40-kiwisaver-act-2006.md#DLM379138) of the KiwiSaver Act 2006 for an additional prohibition on loans and financial assistance to members of KiwiSaver schemes that have fewer than 20 members.
 
 Corporations Act 2001 ss 601LA–601LE (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 173(4): amended, on 9 August 2017, by [section 59](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971731) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091176"></a>
 
@@ -3643,7 +3743,7 @@ Corporations Act 2001 s 230 (Aust)
 
 - (a) the transfer of a scheme participant from one KiwiSaver scheme or superannuation scheme or workplace savings scheme to another KiwiSaver scheme or superannuation scheme or workplace savings scheme:
 - (b) the transfer of a scheme participant from one section of a KiwiSaver scheme to another section of the same scheme:
-- (c) the transfer of a scheme participant from one section of a superannuation scheme or workplace savings scheme to another section of the same scheme (but only the scheme is registered as a superannuation scheme or workplace savings scheme in respect of both sections).
+- (c) the transfer of a scheme participant from one section of a superannuation scheme or workplace savings scheme to another section of the same scheme (but only if the scheme is registered as a superannuation scheme or workplace savings scheme in respect of both sections).
 
 (2) In [sections 179 to 182](#DLM4091184),—
 
@@ -3654,6 +3754,12 @@ Corporations Act 2001 s 230 (Aust)
 (3) [Sections 179 to 182](#DLM4091184) do not apply to transfers to which [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379004) of Part 2 of the KiwiSaver Act 2006, or any other power to transfer scheme participants under an enactment, applies.
 
 1989 No 10 [s 9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 2006 No 40 [ss 119B](../2006/40-kiwisaver-act-2006.md#DLM3718005), [119D(6)](../2006/40-kiwisaver-act-2006.md#DLM3718007)
+
+<details><summary>Amendment history</summary>
+
+- Section 178(1)(c): amended, on 9 August 2017, by [section 60](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971732) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091184"></a>
 
@@ -3946,7 +4052,7 @@ Corporations Act 2001 s 230 (Aust)
 
 - (a) if satisfied on reasonable grounds that the scheme does not meet the registration requirements under [section 127](#DLM4091112); or
 - (b) if the FMA has reasonable cause to believe that the scheme has no scheme participants; or
-- (c) on the written request of the manager of the scheme (subject to subsection (4)), if the supervisor certifies, or the trustees of a restricted scheme certify, that—
+- (c) on the written request of the manager of the scheme (subject to subsection (4)), if the supervisor certifies or, if there is no supervisor, the manager certifies that—
   - (i) the cancellation has been approved by a special resolution of the scheme participants (subject to any restriction in the governing document); or
   - (ii) there is no material adverse effect on the scheme participants from the cancellation; or
 - (d) if the scheme has been wound up or dissolved or has otherwise ceased to exist.
@@ -3966,6 +4072,12 @@ Corporations Act 2001 s 230 (Aust)
 (4) The FMA may, instead of cancelling a scheme's registration on the request of the manager under this section, exercise its rights to apply for an order winding up the scheme under [section 211](#DLM4091231) (power to order winding up).
 
 1989 No 10 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 2006 No 40 [s 168](../2006/40-kiwisaver-act-2006.md#DLM379195)
+
+<details><summary>Amendment history</summary>
+
+- Section 195(1)(c): amended, on 9 August 2017, by [section 61](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971733) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091213"></a>
 
@@ -4263,7 +4375,7 @@ This subpart applies in relation to debt securities offered under a regulated of
 
 #### 212 Initial steps in winding up of registered scheme
 
-(1) If a registered scheme is to be wound up, the supervisor or (in the case of a restricted scheme) the trustees must, within 10 working days after a winding-up resolution or an order by the court that the scheme be wound up is made,—
+(1) If a registered scheme is to be wound up, the supervisor or (if there is no supervisor) the manager must, within 10 working days after a winding-up resolution or an order by the court that the scheme be wound up is made,—
 
 - (a) give a copy of any order or resolution to the FMA; and
 - (b) in the case of a KiwiSaver scheme or a complying superannuation fund,—
@@ -4272,17 +4384,24 @@ This subpart applies in relation to debt securities offered under a regulated of
 
 (2) *See* [sections 50 to 52](../2006/40-kiwisaver-act-2006.md#DLM378898) of the KiwiSaver Act 2006 (which set out the effect of notice to the Commissioner of Inland Revenue in relation to members of a KiwiSaver scheme) and [subpart 3](../2006/40-kiwisaver-act-2006.md#DLM379004) of Part 2 of that Act (which relates to the transfer of members’ interests to another KiwiSaver scheme).
 
-(3) A supervisor or trustee that contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $50,000.
+(3) A supervisor or manager that contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 (4) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
 2006 No 40 [s 173](../2006/40-kiwisaver-act-2006.md#DLM379403)
 
+<details><summary>Amendment history</summary>
+
+- Section 212(1): amended, on 9 August 2017, by [section 62(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971734) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 212(3): amended, on 9 August 2017, by [section 62(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971734) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM4091233"></a>
 
 #### 213 Winding-up report
 
-(1) The person who was the supervisor of the relevant registered scheme or, in the case of a restricted scheme, the persons who were the trustees immediately before the scheme was wound up—
+(1) The person who was the supervisor of the relevant registered scheme or, if there was no supervisor, the person who was the manager of the relevant registered scheme immediately before the scheme was wound up—
 
 - (a) must, within 4 months after the date on which the winding up takes effect, ensure that final financial statements of the scheme, showing the financial position of the scheme as at the date on which the winding up takes effect, are prepared in accordance with generally accepted accounting practice and audited; and
 - (b) must, within 20 working days after the final financial statements have been audited, ensure that—
@@ -4304,6 +4423,12 @@ This subpart applies in relation to debt securities offered under a regulated of
 (5) Each offence in subsection (3) is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
 1989 No 10 [s 21(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md); 2006 No 40 [ss 174](../2006/40-kiwisaver-act-2006.md#DLM379404), [175](../2006/40-kiwisaver-act-2006.md#DLM379405)
+
+<details><summary>Amendment history</summary>
+
+- Section 213(1): amended, on 9 August 2017, by [section 63](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971735) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 ### Miscellaneous
 
@@ -4374,6 +4499,8 @@ This subpart applies in relation to debt securities offered under a regulated of
 - (e) the due date of the product (if any); and
 - (f) all other prescribed particulars (if any).
 
+(1A) However, a register is not required to contain the information specified in a paragraph in subsection (1) if the circumstances prescribed in respect of that paragraph apply.
+
 (2) No notice of any trust, expressed, implied, or constructive, may be entered on a register kept under this subpart (except in the prescribed circumstances).
 
 (3) Every register kept under this subpart is prima facie evidence of the matters required by this Act to be entered in it.
@@ -4383,6 +4510,12 @@ This subpart applies in relation to debt securities offered under a regulated of
 (5) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
 1978 No 103 [s 51(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 217(1A): inserted, on 9 August 2017, by [section 64](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971736) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091242"></a>
 
@@ -4588,7 +4721,14 @@ If a provision of [sections 221 to 225](#DLM4091246) is inconsistent with a prov
 - (u) [section 195(3)(b)](#DLM4091212) (manager must notify scheme participants of direction):
 - (v) [sections 198 to 200](#DLM4091216), and [202 to 204](#DLM4091221) (duties to report problems):
 - (w) [section 206(2)](#DLM4091225) (FMA’s directions to supervisor):
+- (wa) [section 219](#DLM4091244) (auditor must advise if auditor considers that subpart is not being complied with):
 - (x) [section 225](#DLM4091250) (restriction on use of information in registers).
+
+<details><summary>Amendment history</summary>
+
+- Section 228(4)(wa): inserted, on 9 August 2017, by [section 65](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971737) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091279"></a>
 
@@ -4889,9 +5029,16 @@ A person (**A**) has a relevant interest in a financial product that another per
 
 <a id="DLM4091330"></a>
 
-#### 247 Exception for disclosure in connection with preparing PDS or disclosure document
+#### 247 Exception for disclosure in connection with preparing PDS or limited disclosure document
 
-[Section 242](#DLM4091312) does not apply to disclosure that is necessary, in connection with an offer of financial products for sale, in order to assist in the preparation of a PDS, a register entry, or a disclosure document under [clause 26](#DLM4092435) of Schedule 1 for that offer.
+[Section 242](#DLM4091312) does not apply to disclosure that is necessary, in connection with an offer of financial products for sale, in order to assist in the preparation of a PDS, a register entry, or a limited disclosure document for that offer.
+
+<details><summary>Amendment history</summary>
+
+- Section 247 heading: amended, on 9 August 2017, by [section 66(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971738) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 247: amended, on 9 August 2017, by [section 66(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971738) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091331"></a>
 
@@ -5581,7 +5728,7 @@ No listed issuer is liable for any false or misleading information made availabl
 
 (3) This section does not apply to specified derivatives.
 
-(4) This section is subject to [sections 299 to 303](#DLM4091443).
+(4) This section is subject to [sections 299 to 303A](#DLM4091443).
 
 (5) In this section,—
 
@@ -5590,6 +5737,12 @@ No listed issuer is liable for any false or misleading information made availabl
 **share top-up plan** means a plan established by an issuer under which previously issued shares of the issuer are offered, whether by the issuer or another person, only to some or all existing holders of the same class of shares, and those shares are sold in consideration for a direction made to the issuer to apply amounts that are payable to each existing holder from dividends declared by the issuer to the purchase of the shares.
 
 1988 No 234 [s 19T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 297(4): amended, on 9 August 2017, by [section 67](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138510) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091441"></a>
 
@@ -5607,7 +5760,13 @@ No listed issuer is liable for any false or misleading information made availabl
 - (a) a quoted derivative where the underlying is a financial product of the listed issuer or a related body corporate; or
 - (b) a derivative that is treated as being a quoted financial product of the listed issuer under [section 233](#DLM4091291).
 
-(4) This section is subject to [sections 299 to 303](#DLM4091443).
+(4) This section is subject to [sections 299 to 303A](#DLM4091443).
+
+<details><summary>Amendment history</summary>
+
+- Section 298(4): amended, on 9 August 2017, by [section 68](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138511) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091443"></a>
 
@@ -5677,6 +5836,26 @@ SR 2003/382 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) in relation to which no licensed market has primary jurisdiction for the listing requirements for the listed issuer and the quotation of its financial products.
 
 SR 2004/105 [cl 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md)
+
+<a id="DLM7398476"></a>
+
+#### 303A Extended time for disclosure for trustees, executors, and administrators
+
+(1) This section applies if—
+
+- (a) a person (**A**) is a director or senior manager of a listed issuer; and
+- (b) A acquires a relevant interest in—
+  - (i) a quoted financial product of the listed issuer or a related body corporate; or
+  - (ii) a specified derivative; and
+- (c) the relevant interest is acquired merely because A is the trustee of a testamentary trust or the executor or administrator of the estate of a deceased person.
+
+(2) The time limit for disclosure in [section 297](#DLM4091436) or [298](#DLM4091441) in respect of the acquisition of the relevant interest does not apply and the disclosure must instead be given before the expiry of 14 days after the grant of administration under the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629).
+
+<details><summary>Amendment history</summary>
+
+- Section 303A: inserted, on 9 August 2017, by [section 69](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138512) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091449"></a>
 
@@ -5833,18 +6012,31 @@ Corporations Act 2001 s 791D (Aust)
 
 #### 314 General obligations in respect of licensed markets
 
-A licensed market operator must,—
+(1) A licensed market operator must,—
 
 - (a) to the extent that is reasonably practicable, do all things necessary to ensure that each of its licensed markets is a fair, orderly, and transparent market; and
 - (b) have adequate arrangements for operating its licensed markets, including arrangements—
-  - (i) for notifying disclosures made to it under [subparts 4](#DLM4091386), [5](#DLM4091392), and [6](#DLM4091434) and under an alternative disclosure obligation and for continuing to make those disclosures available; and
+  - (i) for notifying disclosures made to it under a disclosure obligation and for continuing to make those disclosures available; and
   - (ii) for handling conflicts between the commercial interests of the licensed market operator and the need for the licensed market operator to ensure that the markets operate in the way referred to in paragraph (a); and
   - (iii) for monitoring the conduct of participants on or in relation to the markets; and
   - (iv) for enforcing compliance with the relevant market rules (for example, by having a sufficiently independent adjudicative body to adjudicate on contraventions of market rules that are referred to it); and
 - (c) have sufficient resources (including financial, technological, and human resources) to operate its licensed markets properly; and
 - (d) have adequate arrangements for ensuring that the criteria specified in [section 316(c)](#DLM4091466) or [317(1)(d)](#DLM4091467), as the case may be, continue to be met.
 
+(2) In subsection (1)(b)(i), **disclosure obligation** means—
+
+- (a) any provision of [subpart 4](#DLM4091386), [5](#DLM4091392), or [6](#DLM4091434) that requires information to be notified or disclosed to a licensed market operator:
+- (b) an alternative disclosure obligation:
+- (c) a provision of this Act, the regulations, or another enactment that requires information to be notified or disclosed to a licensed market operator for the purpose of the information being made available to participants in a licensed market.
+
 1988 No 234 [s 36Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md); Corporations Act 2001 s 792A (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 314(1)(b)(i): replaced, on 9 August 2017, by [section 70(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971739) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 314(2): inserted, on 9 August 2017, by [section 70(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971739) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 ### Issue of licence
 
@@ -6445,19 +6637,26 @@ To avoid doubt, market rules are not—
 - (ab) providing that [section 451(d](#DLM4702241)) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to accounting records and financial reporting:
 - (b) providing for replacement or modified provisions to apply in respect of the licensed market or class of licensed markets (for example, instead of having continuous disclosure provisions in the listing rules and requiring listed issuers to comply with those provisions, having periodic or event-based disclosure or some other way of dealing with any information asymmetries in the market):
 - (c) stating which provisions of the regulations (if any) are Part 5 market provisions for the purposes of this Act and, if so, whether the provisions give rise to civil liability under [section 385(3) or (4)](#DLM4091560) (*see* [Part 8](#DLM4091662), in which Part 5 market provisions are specified to be civil liability provisions), including which provisions are alternative disclosure obligations for the purposes of [section 314](#DLM4091463):
-- (d) providing that a financial product market must not be treated as a licensed market for the purposes of any provision or provisions of this Act or any other specified enactment.
+- (d) providing that a financial product market must not be treated as a licensed market for the purposes of any provision or provisions of this Act or any other specified enactment:
+- (e) providing that issuers of a specified class must not be treated as listed issuers for the purposes of any provision or provisions of this Act or any other specified enactment:
+- (f) providing that, in specified circumstances, financial products must not be treated as quoted financial products for the purposes of any provision or provisions of this Act or any other specified enactment.
 
 (2) Any regulations made under subsection (1) must specify the licensed market or class of licensed market to which they apply.
 
 (3) The Minister must, in relation to a recommendation under this section,—
 
 - (a) have regard to the matters set out in [section 308](#DLM4091454); and
-- (b) be satisfied, in relation to any recommendation relating to subsection (1)(a) or (d), that the extent to which the regulations disapply any enactment to a licensed market is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+- (b) be satisfied, in relation to any recommendation relating to subsection (1)(a) or (d), that the extent to which the regulations disapply any enactment to a licensed market is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
+- (c) be satisfied, in relation to any recommendation relating to subsection (1)(e) or (f), that the extent to which the regulations disapply any enactment to issuers or financial products is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 351 heading: amended, on 1 April 2014, by [section 47(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 351(1)(ab): inserted, on 1 April 2014, by [section 47(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 351(1)(e): inserted, on 9 August 2017, by [section 71(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 351(1)(f): inserted, on 9 August 2017, by [section 71(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 351(3)(b): amended, on 9 August 2017, by [section 71(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 351(3)(c): inserted, on 9 August 2017, by [section 71(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -6747,6 +6946,8 @@ A licensed market operator that refuses or fails, without reasonable excuse, to 
 
 (2) However, subsection (1) does not apply if the specified financial products impose a liability to the issuer on the transferee.
 
+(2A) An indemnity given by the product holder of a financial product to the issuer in respect of any liability of the issuer for the acts, omissions, or obligations of the holder is not a liability for the purpose of subsection (2).
+
 (3) In this subpart, **authorised transaction** means an acquisition or disposal of financial products in which each of the parties is, or is acting through the agency of, any of the following persons (who are acting in the ordinary course of business):
 
 - (a) a person authorised to undertake trading activities on a licensed market:
@@ -6760,6 +6961,7 @@ A licensed market operator that refuses or fails, without reasonable excuse, to 
 
 <details><summary>Amendment history</summary>
 
+- Section 372(2A): inserted, on 9 August 2017, by [section 72](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971742) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 372(3)(c): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
@@ -7146,7 +7348,9 @@ The FMA must, after receiving an application under section 395, issue a licence 
 - (c) have regard to whether the provision of the market service to which the application relates is merely incidental to the provision of another market service that is or will be covered by a licence; and
 - (d) consult all prescribed persons or classes of prescribed persons (if any).
 
-(2) The FMA must not refuse to issue a licence, or include limits or restrictions under section 403(3)(a) that are materially more restrictive than those requested in the application, unless—
+(1A) The FMA must make a decision under [section 396](#DLM4091574) in the prescribed manner (if any).
+
+(2) The FMA must not refuse to issue a licence, or include limits or restrictions under [section 403(3)(a)](#DLM4091583) that are materially more restrictive than those requested in the application, unless—
 
 - (a) the FMA gives the applicant no less than 10 working days' written notice of the following matters before it exercises the power:
   - (i) that the FMA may refuse to issue the licence or impose the limits or restrictions; and
@@ -7154,6 +7358,12 @@ The FMA must, after receiving an application under section 395, issue a licence 
 - (b) the FMA gives the applicant or the applicant's representative an opportunity to make written submissions on the matter within that notice period.
 
 (3) In this section, **member of a QFE group** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 397(1A): inserted, on 9 August 2017, by [section 73](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971743) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091577"></a>
 
@@ -7188,7 +7398,7 @@ The FMA must, after receiving an application under section 395, issue a licence 
 
 - (a) arrangements are or will be in place to ensure that the licensee will maintain appropriate control or supervision over the provision of that service by the related body corporate under the licence; and
 - (b) the related body corporate is capable of effectively performing that service (having regard to the proposed conditions of licence); and
-- (c) there is no reason to believe that the related body corporate will not comply with the market services licensee obligations; and
+- (c) there is no reason to believe that the related body corporate is likely to contravene the market services licensee obligations; and
 - (d) the related body corporate is, or will be, registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) on and from commencing to provide that service; and
 - (e) the related body corporate meets the eligibility criteria and other requirements prescribed by the regulations for the purposes of this section (if any).
 
@@ -7198,6 +7408,12 @@ The FMA must, after receiving an application under section 395, issue a licence 
 - (b) 1 or more bodies authorised under subsection (1) (and in this case the relevant action must be treated, for that purpose, as being given to or by, or exercised or performed by, the licensee).
 
 (3) If an authorised body contravenes any market services licensee obligation, the licensee must be treated as also having contravened that market services licensee obligation.
+
+<details><summary>Amendment history</summary>
+
+- Section 400(1)(c): replaced, on 9 August 2017, by [section 74](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971744) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091580"></a>
 
@@ -7846,7 +8062,7 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with subsection (2), make regulations for the purposes of—
 
-- (a) regulating the receipt of money and property from investors by derivatives issuers and the application of that money and property:
+- (a) regulating the receipt of money and property from, or on account of, investors by derivatives issuers and the application of that money and property:
 - (b) prescribing requirements relating to the deposit of that money and property in separate investors' funds accounts or safe custody:
 - (c) specifying the duties and obligations of derivatives issuers in relation to investors' funds accounts, including obligations to make payments into those accounts:
 - (d) providing for the protection of money deposited into investors' funds accounts and property deposited in safe custody from claims against derivatives issuers:
@@ -7855,6 +8071,12 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 - (g) stating which provisions are [Part 6](#DLM4091561) services provisions for the purposes of this Act.
 
 (2) The Minister must consult the FMA before making a recommendation under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 448(1)(a): amended, on 9 August 2017, by [section 78](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971753) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091659"></a>
 
@@ -8198,12 +8420,12 @@ Accounting records kept under this subpart, or copies of them, must be retained 
 
 (1) This section applies to every manager of a registered scheme.
 
-(2) If the liabilities of the manager and the scheme are not limited to a particular group of assets (a **separate fund**), the manager must ensure that, within 4 months after the balance date of the manager, financial statements that comply with generally accepted accounting practice are—
+(2) If the liabilities of the manager and the scheme are not limited to a particular group of assets (a **separate fund**), the manager must ensure that, within 4 months after the balance date of the scheme, financial statements that comply with generally accepted accounting practice are—
 
 - (a) completed in relation to the scheme and that balance date; and
 - (b) dated and signed on behalf of the manager by 2 directors of the manager or, if the manager has only 1 director, by that director.
 
-(3) If the liabilities of the manager or the scheme are limited to a separate fund, the manager must ensure that, within 4 months after the balance date of the manager, financial statements that comply with generally accepted accounting practice are—
+(3) If the liabilities of the manager or the scheme are limited to a separate fund, the manager must ensure that, within 4 months after the balance date of the scheme, financial statements that comply with generally accepted accounting practice are—
 
 - (a) completed in relation to the scheme and that balance date; and
 - (b) completed in relation to the separate fund and that balance date; and
@@ -8219,6 +8441,8 @@ Accounting records kept under this subpart, or copies of them, must be retained 
 <details><summary>Amendment history</summary>
 
 - Section 461A: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461A(2): amended, on 9 August 2017, by [section 80](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971755) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 461A(3): amended, on 9 August 2017, by [section 80](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971755) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -8354,7 +8578,9 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 #### 461H Lodgement of financial statements
 
-(1) Every FMC reporting entity must ensure that, within 4 months after the balance date of the entity, copies of the financial statements or group financial statements that are required to be prepared under this subpart, together with a copy of the auditor's report on those statements, are delivered to the Registrar for lodgement.
+(1) Every FMC reporting entity must ensure that, within 4 months after the balance date of the entity, copies of the financial statements or group financial statements that are required to be prepared under any of [sections 460](#DLM4702253), [461](#DLM4702255), and [461B](#DLM6027068), together with a copy of the auditor's report on those statements, are delivered to the Registrar for lodgement.
+
+(1A) Every manager of a registered scheme must ensure that, within 4 months after the balance date of the scheme, copies of the financial statements that are required to be prepared under [section 461A](#DLM6027067), together with a copy of the auditor's report on those statements, are delivered to the Registrar for lodgement.
 
 (2) An FMC reporting entity that contravenes this section commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
@@ -8365,6 +8591,8 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 <details><summary>Amendment history</summary>
 
 - Section 461H: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461H(1): amended, on 9 August 2017, by [section 81(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971756) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 461H(1A): inserted, on 9 August 2017, by [section 81(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971756) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -8426,7 +8654,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 <a id="DLM6027086"></a>
 
-#### 461K FMA reporting entities considered to have higher level of public accountability
+#### 461K FMC reporting entities considered to have higher level of public accountability
 
 (1) The following FMC reporting entities are considered to have a higher level of public accountability than other FMC reporting entities:
 
@@ -8446,6 +8674,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 <details><summary>Amendment history</summary>
 
 - Section 461K: inserted, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461K heading: amended, on 9 August 2017, by [section 82](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971757) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -8517,7 +8746,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 (1) The FMA may make a stop order if it is satisfied that—
 
-- (a) a PDS, a register entry, or a disclosure document under [clause 26](#DLM4092435) of Schedule 1 for an offer of financial products—
+- (a) a PDS, a register entry, or a limited disclosure document for an offer of financial products—
   - (i) is false or misleading, or is likely to mislead or confuse, in a material particular; or
   - (ii) contains any material misdescription or material error or any material matter that is not clearly legible; or
   - (iii) does not comply with this Act or the regulations; or
@@ -8543,6 +8772,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 <details><summary>Amendment history</summary>
 
+- Section 462(1)(a): amended, on 9 August 2017, by [section 83](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971758) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 462(1)(ga): inserted, on 1 April 2014, by [section 49](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740375) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -9189,12 +9419,32 @@ Corporations Act 2001 ss 731, 733(4) (Aust)
 
 (2) In any proceeding under this subpart against B, it is a defence if B proves that B took all reasonable and proper steps to ensure that A complied with the provision referred to in subsection (1)(a).
 
-(3) Subsection (2) does not limit any defence that B may have under [section 499(1)(a)](#DLM4702260) or [500](#DLM4702261) (as a person who is treated as contravening a provision referred to in subsection (1)(a)).
+(3) Subsection (2) does not limit any defence that B may have under [section 499](#DLM4702260) or [500](#DLM4702261) (as a person who is treated as contravening a provision referred to in subsection (1)(a)).
 
 <details><summary>Amendment history</summary>
 
 - Section 501 heading: amended, on 1 April 2014, by [section 52(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 501(1)(a): amended, on 1 April 2014, by [section 52(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 501(3): amended, on 9 August 2017, by [section 86](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971761) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7398728"></a>
+
+#### 501A Additional defence for licensees who are treated as contravening
+
+(1) This section applies if—
+
+- (a) an authorised body (**A**) contravenes any market services licensee obligation; and
+- (b) a person (**B**) is the licensee who is treated as being in contravention under [section 400(3)](#DLM4702235).
+
+(2) In any proceeding under this subpart against B, it is a defence if B proves that B took all reasonable and proper steps to ensure that A complied with the market services licensee obligation.
+
+(3) Subsection (2) does not limit any defence that B may have under [section 499](#DLM4702260) or [500](#DLM4702261) (as a person who is treated as contravening a market services licensee obligation).
+
+<details><summary>Amendment history</summary>
+
+- Section 501A: inserted, on 9 August 2017, by [section 87](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971762) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -9770,7 +10020,7 @@ Corporations Act 2001 s 79 (Aust)
 - (b) an issuer has contravened [section 99](#DLM4091069) (defective ongoing disclosure); or
 - (c) a licensee or an authorised body has contravened [section 427](#DLM4091616) (defective disclosure statement); or
 - (ca) an FMC reporting entity has contravened any of [sections 460 to 461B](#DLM4702253), [461D](#DLM6027073), and [461H](#DLM6027081) (financial reporting obligations); or
-- (d) an entity that provided a disclosure document under [clause 26](#DLM4092435) of Schedule 1 has contravened [clause 27](#DLM4092438) of that schedule (defective disclosure document).
+- (d) an entity that provided a limited disclosure document under [clause 26](#DLM4092435) of Schedule 1 has contravened [clause 27](#DLM4092438) of that schedule (defective disclosure).
 
 (2) However, this section does not apply in the prescribed circumstances.
 
@@ -9786,6 +10036,7 @@ Corporations Act 2001 s 79 (Aust)
 
 - Section 534 heading: amended, on 1 April 2014, by [section 53(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(1)(ca): inserted, on 1 April 2014, by [section 53(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(1)(d): replaced, on 9 August 2017, by [section 89](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971767) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 534(3): amended, on 1 April 2014, by [section 53(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(3): amended, on 1 April 2014, by [section 53(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(5): amended, on 1 April 2014, by [section 53(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740379) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -9913,17 +10164,23 @@ Nothing in this Act limits or diminishes any liability that any person may incur
   - (xii) prescribing provisions for the purposes of [section 474(1)(c)](#DLM4702258):
 - (b) amending any of the dollar amounts specified in [Schedule 1](#DLM4092365) (other than the amounts in [clause 12](#DLM4092407) of that schedule (small offers)) by increasing those amounts:
 - (c) providing for the matters referred to in [clause 26](#DLM4092435) of Schedule 1, including prescribing—
-  - (i) the circumstances in which a disclosure document is required:
-  - (ii) the information to be contained in, or to accompany, a disclosure document, who must prepare the disclosure document, and requirements as to the layout or method of presentation of a disclosure document:
-  - (iii) the period within which the disclosure document must be provided, the person or persons to whom it must be provided, and other matters relating to the manner in which it is provided:
+  - (i) the circumstances in which a limited disclosure document is required:
+  - (ii) the information to be contained in, or to accompany, a limited disclosure document, who must prepare the disclosure document, and requirements as to the layout or method of presentation of a disclosure document:
+  - (iii) the period within which the limited disclosure document must be provided, the person or persons to whom it must be provided, and other matters relating to the manner in which it is provided:
+  - (iiia) requirements relating to an entry for the offer in the register of offers of financial products:
+  - (iiib) information that must be provided, the person or persons to whom it must be provided, and other matters relating to the manner in which it is provided:
+  - (iiic) limits or restrictions that apply in connection with an offer, financial products, or investors:
   - (iv) requirements and other matters relating to certificates, acknowledgements, consents, approvals, and governance:
   - (v) other conditions that must be complied with:
-  - (vi) the circumstances in which the requirements, conditions, and other matters referred to in subparagraphs (iv) and (v) apply:
+  - (vi) the circumstances in which the requirements, conditions, and other matters referred to in subparagraphs (iiia) to (v) apply:
+  - (vii) matters for the purposes of [clause 26(6)](#DLM4092435) of Schedule 1 (including requirements, conditions, or other matters that an issuer must comply with or ensure are met):
+  - (viii) which provisions of the regulations made for the purposes of [clause 26](#DLM4092435) of Schedule 1 (if any) are Part 3 offer provisions for the purposes of this Act and, if a provision is so prescribed, stating whether the provision gives rise to civil liability under [section 101(3) or (4)](#DLM4091072) (*see* [Part 8](#DLM4091662), in which Part 3 offer provisions are specified to be civil liability provisions):
 
 **Ongoing disclosure and updating of registers**
 
-- (d) prescribing changes that must be notified under [section 95](#DLM4091062):
-- (e) prescribing the information that must be made available under [section 96](#DLM4091065) or [97](#DLM4091067), the times or events referred to in either of those sections, the persons who may make a request under [section 96](#DLM4091065), the persons to whom information must be made available under [section 96](#DLM4091065), and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+- (d) prescribing changes that must be notified under [section 95](#DLM4091062) and a period or periods within which those changes must be notified:
+- (e) prescribing the information that must be made available under [section 96](#DLM4091065) or [97](#DLM4091067), the times or events referred to in either of those sections,  and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+- (ea) prescribing the persons who may make a request under [section 96](#DLM4091065) and the persons to whom information must be made available under section 96 (for example, investors, a supervisor, the FMA, or the Registrar):
 - (f) prescribing circumstances for the purposes of [section 98(2)(b)](#DLM4702195):
 - (g) prescribing matters for the purposes of [section 100](#DLM4702197), including prescribing circumstances, prescribing the manner of providing the product or confirmation information, and prescribing information as confirmation information:
 
@@ -9942,10 +10199,25 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 
 (2) Subsection (1)(a)(v) and (x) and (f) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those provisions).
 
+(3) A time or an event prescribed under subsection (1)(e) in respect of regulated products may be any time, or any event that occurs, on or after the time at which the products are first offered under a regulated offer or otherwise become regulated products (regardless of whether or not the products have been issued).
+
 <details><summary>Amendment history</summary>
 
+- Section 543(1)(c)(i): amended, on 9 August 2017, by [section 90(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(ii): amended, on 9 August 2017, by [section 90(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(iii): amended, on 9 August 2017, by [section 90(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(iiia): inserted, on 9 August 2017, by [section 90(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(iiib): inserted, on 9 August 2017, by [section 90(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(iiic): inserted, on 9 August 2017, by [section 90(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(vi): amended, on 9 August 2017, by [section 90(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(vii): inserted, on 9 August 2017, by [section 90(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(c)(viii): inserted, on 9 August 2017, by [section 90(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(d): amended, on 9 August 2017, by [section 90(5)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(e): amended, on 9 August 2017, by [section 90(6)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)(ea): inserted, on 9 August 2017, by [section 90(7)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 543(1)(la): inserted, on 1 April 2014, by [section 54](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740380) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 543(1)(lb): inserted, on 1 April 2014, by [section 54](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740380) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 543(3): inserted, on 9 August 2017, by [section 90(8)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971768) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -10003,6 +10275,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
   - (iv) circumstances for the purposes of [section 215(2)(c)](#DLM4091239):
   - (v) requirements for the purposes of [section 215(3)](#DLM4091239), including requirements relating to the keeping of records in respect of derivatives, the audit or review of those records, the inspection of those records, and making copies of, or extracts from, those records available:
   - (vi) particulars for the purposes of [section 217(1)(f)](#DLM4091241):
+  - (via) circumstances in which information specified in a paragraph in [section 217(1)](#DLM4091241) is not required to be contained in a register:
   - (vii) circumstances for the purposes of [section 217(2)](#DLM4091241):
   - (viii) requirements for the purposes of [section 218](#DLM4091242), including when an audit or a review must be carried out, the prescribed manner in which the audit or review must be carried out, and the required scope or extent of the audit or review:
   - (ix) circumstances for the purposes of [section 221(2)(c)](#DLM4091246):
@@ -10018,7 +10291,14 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - (a) specify the duties and powers of the supervisor of the debt security or the scheme:
 - (b) specify the duties of the issuer of the debt security or the manager of the scheme.
 
-(3) Subsection (1)(k), (o), (r), (s), and (v)(iii), (iv), and (ix) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+(3) Subsection (1)(k), (o), (r), (s), and (v)(iii), (iv), (via), and (ix) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+
+<details><summary>Amendment history</summary>
+
+- Section 544(1)(v)(via): inserted, on 9 August 2017, by [section 91(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971769) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 544(3): amended, on 9 August 2017, by [section 91(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971769) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091806"></a>
 
@@ -10116,6 +10396,9 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - (i) prescribing requirements as to the form, layout, or method of presentation of those disclosure statements (including the length of the whole or any part of the statement, the size of type used, and when information may be incorporated by reference):
 - (j) determining when disclosure is required, and when minimum disclosure may be given, under that subpart (including by requiring disclosure only on request) and what minimum disclosure must be given:
 - (k) prohibiting or restricting the combining of disclosure statements:
+- (ka) prescribing the information that must be made available under section 426A, the times or events referred to in that section, the persons who may make a request, the persons to whom information must be made available, and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+- (kb) prescribing circumstances for the purposes of [section 427(3)(a)](#DLM4091616):
+- (kc) prescribing conditions for the purposes of [section 427(3)(b)](#DLM4091616) (for example, requiring a corrective statement or a warning notice to be provided to an investor or requiring some other specified action to be taken to avoid or mitigate any actual or potential adverse effects of making the defective disclosure as referred to in section 427(1)):
 
 **Client agreements**
 
@@ -10137,6 +10420,14 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 (2) Subsection (1)(b), (c), and (o) is subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under that paragraph).
 
 (3) A provision prescribed for the purposes of subsection (1)(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 546(1)(ka): inserted, on 9 August 2017, by [section 92](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971770) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 546(1)(kb): inserted, on 9 August 2017, by [section 92](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971770) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 546(1)(kc): inserted, on 9 August 2017, by [section 92](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971770) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091808"></a>
 
@@ -10323,7 +10614,7 @@ The Minister must consult the FMA before making a recommendation under this subp
 (2) The provisions are—
 
 - (a) [sections 543(1)(a)(v) and (x), and (f)](#DLM4091804), and [548(1)(b)](#DLM4091810) (regulations may prescribe circumstances in which requirements do not apply):
-- (b) [section 544(1)(k), (o), (r), (s), and (v)(iii), (iv), and (ix)](#DLM4091805) (regulations may prescribe circumstances in which requirements do not apply):
+- (b) [section 544(1)(k), (o), (r), (s), and (v)(iii), (iv), (via), and (ix)](#DLM4091805) (regulations may prescribe circumstances in which requirements do not apply):
 - (c) [section 545(1)(a), (g), (j), and (m)](#DLM4091806) (regulations may provide for exemptions from certain requirements):
 - (d) [section 546(1)(b) and (c)](#DLM4091807) (regulations may prescribe exemptions relating to requirement to be licensed):
 - (e) [section 546(1)(o)](#DLM4091807) (regulations may prescribe circumstances in which requirements do not apply):
@@ -10331,6 +10622,12 @@ The Minister must consult the FMA before making a recommendation under this subp
 - (g) [section 548(1)(h)](#DLM4091810) (regulations may prescribe circumstances in which [section 534](#DLM4702285) does not apply).
 
 (3) The Minister must, before making a recommendation in relation to [section 548(1)(d)(iii)](#DLM4091810) (regulations relating to definition of retirement scheme) in relation to any enactment, have regard to the purposes of that enactment and be satisfied that the extent of the exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 550(2)(b): amended, on 9 August 2017, by [section 93](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971771) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091812"></a>
 
@@ -10410,7 +10707,7 @@ Different matters may be prescribed, prohibited, restricted, specified, or requi
 
 (1) The FMA may, on the terms and conditions (if any) that it thinks fit, exempt any person or class of persons or any transaction or class of transactions from compliance with any provision or provisions of—
 
-- (a) [Parts 2 to 7](#DLM4090947) and any of the schedules; or
+- (a) [Parts 2 to 7](#DLM4090947), [subpart 8](#DLM4091771) of Part 8, and any of the schedules; or
 - (b) any regulations.
 
 (2) To avoid doubt, an exemption may extend to exempt from compliance with any provision that is implied into a deed or an agreement by or under any other provision referred to in subsection (1).
@@ -10418,6 +10715,12 @@ Different matters may be prescribed, prohibited, restricted, specified, or requi
 (3) Nothing in [subpart 6](#DLM4091843) or [7](#DLM4091856) limits subsection (1).
 
 (4) [Subpart 5](#DLM4091835) (general provisions relating to certain FMA instruments) applies to an exemption granted under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 556(1)(a): amended, on 9 August 2017, by [section 94](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971772) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091822"></a>
 
@@ -11108,7 +11411,7 @@ This Part is subject to a declaration under [section 562(1)(d)](#DLM4091827) (FM
 
 (3) A person is also a **wholesale investor**, in relation to an offer of financial products, if—
 
-- (a) the person is an eligible investor (*see* clause 41); or
+- (a) the person is an eligible investor (*see* [clause 41](#DLM4092479)); or
 - (b) in relation to an offer of financial products for issue or sale,—
   - (i) the minimum amount payable by the person on acceptance of the offer is at least $750,000; or
   - (ii) the amount payable by the person on acceptance of the offer plus the amounts previously paid by the person for financial products of the issuer of the same class that are held by the person add up to at least $750,000; or
@@ -11166,7 +11469,7 @@ This Part is subject to a declaration under [section 562(1)(d)](#DLM4091827) (FM
 
 #### 6 Offers of financial products through licensed intermediaries
 
-(1) An offer of financial products to a person (**A**) does not require disclosure under Part 3 of this Act if—
+(1) An offer of financial products to a person (**A**) does not require disclosure under [Part 3](#DLM4090967) of this Act if—
 
 - (a) the offer is by or through a licensed intermediary in the course of supplying prescribed intermediary services to A; and
 - (b) the prescribed intermediary services supplied to A by the licensed intermediary in relation to the offer are covered by the market services licence held by the licensed intermediary.
@@ -11177,7 +11480,7 @@ This Part is subject to a declaration under [section 562(1)(d)](#DLM4091827) (FM
 
 #### 7 Offers of financial products through DIMS licensees
 
-An offer of financial products to a person (**A**) does not require disclosure under Part 3 of this Act if—
+An offer of financial products to a person (**A**) does not require disclosure under [Part 3](#DLM4090967) of this Act if—
 
 - (a) the offer is through a DIMS licensee; and
 - (b) the DIMS licensee decides whether to acquire the financial products on behalf of A in the course of supplying a discretionary investment management service to A.
@@ -11188,11 +11491,11 @@ An offer of financial products to a person (**A**) does not require disclosure u
 
 #### 8 Offers under employee share purchase schemes
 
-(1) An offer of specified financial products to an eligible person under an employee share purchase scheme does not require disclosure under Part 3 of this Act if—
+(1) An offer of specified financial products to an eligible person under an employee share purchase scheme does not require disclosure under [Part 3](#DLM4090967) of this Act if—
 
 - (a) the offer is made as part of the remuneration arrangements for the eligible person or is otherwise made in connection with the employment or engagement of the eligible person; and
 - (b) raising funds for the issuer is not the primary purpose of the offer to the eligible person; and
-- (c) the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes to eligible persons in any 12-month period does not exceed,—
+- (c) the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes in any 12-month period does not exceed,—
   - (i) in the case of an offer of voting products or options over voting products, 10% of the voting products of the issuer as at the start of the 12-month period:
   - (ii) in the case of any other offer of specified financial products, 10% of the specified financial products of the issuer that are of the same class as at the start of the 12-month period.
 
@@ -11208,11 +11511,19 @@ An offer of financial products to a person (**A**) does not require disclosure u
 - (a) equity securities; or
 - (b) prescribed financial products.
 
-(3) In calculating the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes to eligible persons for the purposes of subclause (1)(c), an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
+(3) In calculating the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes for the purposes of subclause (1)(c), an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
 
-- (a) does not require disclosure under [Part 3](#DLM4090967) of this Act because of any other exclusion under this schedule; or
+- (a) does not require disclosure under [Part 3](#DLM4090967) of this Act for any reason other than as a result of the application of this clause; or
 - (b) is not received in New Zealand; or
 - (c) is a regulated offer that is separate from the offer under the employee share purchase scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8(1)(c): amended, on 9 August 2017, by [section 95(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 8(3): amended, on 9 August 2017, by [section 95(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 8(3)(a): replaced, on 9 August 2017, by [section 95(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 ### Exclusion for persons under control
 
@@ -11237,8 +11548,8 @@ If, under any of [clauses 3 to 8](#DLM4092370), an offer of financial products t
   - (i) at the time the price of the specified financial products is set, the issuer has no information that is not publicly available that would, or would be likely to, have a material adverse effect on the realisable price of the financial products if the information were publicly available; and
   - (ii) the right to acquire, or require the issuer to issue, specified financial products is offered to all holders of financial products of the issuer of the same class, other than product holders who are resident outside New Zealand and who are excluded by the issuer to avoid a risk of breaching the laws of the relevant overseas country; and
   - (iii) every product holder to whom the right is offered is given a reasonable opportunity to accept it; and
-  - (iv) the specified financial products issued to a product holder are issued on the terms disclosed to the holder; and
-  - (v) the specified financial products issued to a product holder are subject to the same rights as the financial products issued to all holders of financial products of the same class who agree to receive the financial products.
+  - (iv) the specified financial products issued or transferred to a product holder are issued on the terms disclosed to the holder; and
+  - (v) the specified financial products issued or transferred to a product holder are subject to the same rights as the financial products issued to all holders of financial products of the same class who agree to receive the financial products.
 
 (2) In this clause,—
 
@@ -11252,6 +11563,13 @@ If, under any of [clauses 3 to 8](#DLM4092370), an offer of financial products t
 
 - (a) equity securities in a company:
 - (b) managed investment products.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10(1)(b)(iv): amended, on 9 August 2017, by [section 95(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 10(1)(b)(v): amended, on 9 August 2017, by [section 95(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 ### Exclusion for financial products for no consideration
 
@@ -11408,7 +11726,24 @@ An offer of managed investment products does not require disclosure under [Part 
 - (e) in the case of an offer by way of sale, the financial products are quoted at the time of the offer and the offeror has reasonable grounds to believe that the financial products will, immediately after the sale, remain quoted; and
 - (f) the market rules of the licensed market on which the financial products are quoted contain continuous disclosure provisions.
 
+(1A) An offer of options to acquire, by way of issue, financial products (and the offer of those option underlyings) does not require disclosure under [Part 3](#DLM4090967) of this Act if—
+
+- (a) the options and option underlyings are equity securities, debt securities, or managed investment products; and
+- (b) the option underlyings are of the same class as quoted financial products that have been quoted on a licensed market at all times during the 3-month period before the time of the offer; and
+- (c) trading in those quoted financial products on the licensed market on which they are quoted was not suspended for more than a total of 5 trading days during the 3-month period referred to in paragraph (b); and
+- (d) it is a term of the offer that the issuer will take any necessary steps to ensure that, immediately after the option underlyings are issued, the option underlyings are quoted; and
+- (e) the market rules of the licensed market on which the option underlyings are quoted contain continuous disclosure provisions.
+
+(1B) In this clause, **option underlyings**, in relation to an offer of options, means the underlying financial products to which the options relate.
+
 (2) However, this clause does not apply to the financial products of an issuer if the FMA has made an order under [section 474](#DLM4702258) in respect of the issuer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19(1A): inserted, on 9 August 2017, by [section 95(5)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 19(1B): inserted, on 9 August 2017, by [section 95(5)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 ### Exclusions for derivatives
 
@@ -11492,7 +11827,10 @@ The purposes of [clauses 26 to 29](#DLM4092435) are to—
 
 (2) A must ensure that—
 
-- (a) B or a prescribed person or both are provided with a disclosure document that complies with subclause (4); and
+- (a) B or a prescribed person or both are provided with a limited disclosure document (an **LDD**) that complies with subclause (4); and
+- (aa) the prescribed requirements (if any) relating to an entry for the offer in the register of offers of financial products (a **register entry**) are complied with; and
+- (ab) B or a prescribed person or both are provided with any other prescribed information in the prescribed manner; and
+- (ac) all prescribed limits or restrictions (if any) applying in connection with the offer, the financial products, or the investors are met; and
 - (b) B or a prescribed person or both have, in the prescribed manner, given a certificate or an acknowledgement that is required by the regulations (if any); and
 - (c) the directors of A or a prescribed person or both have, in the prescribed manner, given any consents or approvals that are required by the regulations (if any); and
 - (d) all governance requirements (for example, relating to governing documents and supervision) that are required by the regulations (if any) are complied with; and
@@ -11500,24 +11838,42 @@ The purposes of [clauses 26 to 29](#DLM4092435) are to—
 
 (3) A must perform the duty under subclause (2)(a) in the prescribed manner.
 
-(4) The disclosure document under subclause (2)(a) must—
+(4) The LDD must—
 
 - (a) contain, or be accompanied by, the prescribed information (if any); and
 - (b) comply with all requirements of the regulations relating to the form and presentation of the document.
 
-(5) Subclauses (2)(a) and (3) apply only if the regulations require a disclosure document to be provided.
+(5) Subclauses (2)(a) and (3) apply only if the regulations require an LDD to be provided.
 
-(6) A contravention of this clause does not prevent the exclusion referred to in subclause (1) from continuing to apply (but may give rise to consequences under [Part 8](#DLM4091662) of this Act).
+(6) The following apply if A is not the issuer of the financial products:
+
+- (a) the issuer must, if required by the regulations, ensure that a requirement, a condition, or any other matter of a kind referred to in any of paragraphs (a) to (e) of subclause (2) is complied with (and the issuer must perform that duty in the prescribed manner):
+- (b) the regulations may provide for a requirement, a condition, or any other matter of a kind referred to in any of paragraphs (a) to (e) of subclause (2) to be complied with by A or the issuer or both (and, accordingly, A or the issuer or both must so comply).
+
+(7) A contravention of a requirement prescribed for the purposes of this clause does not prevent the exclusion referred to in subclause (1) from continuing to apply (but may give rise to consequences under [Part 8](#DLM4091662) of this Act or an offence under [clause 28A](#DLM7398840)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 26(2)(a): replaced, on 9 August 2017, by [section 95(6)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 26(2)(aa): inserted, on 9 August 2017, by [section 95(6)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 26(2)(ab): inserted, on 9 August 2017, by [section 95(6)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 26(2)(ac): inserted, on 9 August 2017, by [section 95(6)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 26(4): amended, on 9 August 2017, by [section 95(7)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 26(5): amended, on 9 August 2017, by [section 95(8)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 26(6): replaced, on 9 August 2017, by [section 95(9)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 26(7): inserted, on 9 August 2017, by [section 95(9)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4092438"></a>
 
 #### 27 False or misleading statements and omissions
 
-(1) A person must not provide a disclosure document to a person under [clause 26](#DLM4092435) if—
+(1) A person must not provide an LDD to a person if—
 
 - (a) there is—
-  - (i) a statement in the disclosure document that is false or misleading or is likely to mislead; or
-  - (ii) an omission from the disclosure document of information that is required to be contained in the disclosure document by the regulations; and
+  - (i) a statement in the LDD, any application form that accompanies the LDD, or the register entry that is false or misleading or is likely to mislead; or
+  - (ii) an omission from the LDD or the register entry of information that is required to be contained in the LDD or the register entry by this Act or the regulations; and
 - (b) the matter referred to in paragraph (a) is materially adverse from the point of view of an investor.
 
 (2) For the purposes of this clause, a statement about a future matter (including the doing of, or refusing to do, an act) must be taken to be misleading if the person making the statement does not have reasonable grounds for making it.
@@ -11527,6 +11883,12 @@ The purposes of [clauses 26 to 29](#DLM4092435) are to—
 (4) This clause does not limit [clause 26(2) to (4)](#DLM4092435).
 
 (5) *See* [section 511](#DLM4091741) (offence to knowingly or recklessly contravene this clause) and [section 496](#DLM4091721) (which provides that a person may be treated as suffering loss or damage in the case of a contravention of this clause).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27(1): replaced, on 9 August 2017, by [section 95(10)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM6028715"></a>
 
@@ -11542,12 +11904,12 @@ A person to whom [clause 26](#DLM4092435) applies is an FMC reporting entity in 
 
 <a id="DLM5155381"></a>
 
-#### 28 Persons who must inform offeror about deficiencies in disclosure document under clause 26
+#### 28 Persons who must inform offeror about deficiencies in limited disclosure document
 
 (1) A person referred to in subclause (2) must, in relation to an offer of financial products made without disclosure under [Part 3](#DLM4090967) of this Act in reliance upon any of [clauses 3 to 24](#DLM4092370), notify the offeror in writing as soon as practicable if the person becomes aware at any time before the end of the application period that—
 
-- (a) a material statement in the disclosure document is false or misleading or is likely to mislead; or
-- (b) there is a material omission from the disclosure document of information that is required to be contained in the disclosure document by this Act or the regulations.
+- (a) a material statement in the LDD or the register entry is false or misleading or is likely to mislead; or
+- (b) there is a material omission from the LDD or the register entry of information that is required to be contained in the LDD or the register entry by this Act or the regulations.
 
 (2) The persons are—
 
@@ -11557,11 +11919,30 @@ A person to whom [clause 26](#DLM4092435) applies is an FMC reporting entity in 
 
 (3) A person referred to in subclause (2)(c) is required to notify the offeror of matters under this clause only if the matters relate to the matter to which the person's consent or approval relates.
 
-(4) In this clause,—
+(4) In this clause, **application period** means the period in which applications for financial products under the LDD may be made.
 
-**application period** means the period in which applications for financial products under the disclosure document may be made
+<details><summary>Amendment history</summary>
 
-**disclosure document** means a disclosure document under clause 26.
+- Schedule 1 clause 28 heading: amended, on 9 August 2017, by [section 95(11)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 28(1)(a): replaced, on 9 August 2017, by [section 95(12)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 28(1)(b): replaced, on 9 August 2017, by [section 95(12)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 28(4): replaced, on 9 August 2017, by [section 95(13)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7398840"></a>
+
+#### 28A Failure to lodge or give information to Registrar or FMA
+
+(1) A person who fails to comply with a requirement under [clause 26](#DLM4092435) to lodge or otherwise give any information or other document to the Registrar or the FMA commits an offence and is liable on conviction to a fine not exceeding $50,000.
+
+(2) The offence in this clause is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28A: inserted, on 9 August 2017, by [section 95(14)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971773) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4092439"></a>
 
@@ -12138,9 +12519,15 @@ Each register established under this schedule (the **register**) must be kept by
 
 #### 13 Lodging or giving documents or otherwise notifying Registrar
 
-(1) If this Act requires a document or notification to be lodged with or given to the Registrar, the document or notification must be lodged or given in the manner specified by the Registrar (who, for example, may specify a form to be used or require notification by electronic means, or may specify any of the matters referred to in [section 548(1)(p)(i) to (iv)](#DLM4091810)).
+(1) If a document or notification required by or for the purposes of this Act must or may be lodged with or given to the Registrar, the document or notification must be lodged or given in the manner specified by the Registrar (who, for example, may specify a form to be used or require notification by electronic means, or may specify any of the matters referred to in [section 548(1)(p)(i) to (iv)](#DLM4091810)).
 
 (2) The Registrar may refuse to perform or exercise a function, power, or duty in relation to the document or notification if subclause (1) is not complied with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13(1): amended, on 9 August 2017, by [section 96](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971779) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4092517"></a>
 
@@ -12294,9 +12681,18 @@ The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescr
 
 - (a) [Part 1](#DLM4702350) provides for whether the former law (in particular, the Securities Act 1978) or the new law (this Act) applies to an offer of financial products:
 - (b) [Part 2](#DLM4702371) provides for the former law to continue to apply to securities allotted under the Securities Act 1978 until an effective date, at which point ongoing requirements of this Act may apply:
-- (c) [Part 3](#DLM4702416) provides for miscellaneous transitional provisions relating to the enactment of this Act (for example, provisions relating to the licensing of financial product markets).
+- (c) [Part 3](#DLM4702416) provides for miscellaneous transitional provisions relating to the enactment of this Act (for example, provisions relating to the licensing of financial product markets):
+- (d) [Part 4](#DLM7398868) provides for a transitional provision relating to the [Regulatory Systems (Commercial Matters) Amendment Act 2017](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971601):
+- (e) [Part 5](#DLM7398870) provides for transitional provisions relating to the [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900).
 
 (2) Subclause (1) is only a guide to the general scheme and effect of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1(1)(d): inserted, on 9 August 2017, by [section 97(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971780) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 4 clause 1(1)(e): inserted, on 9 August 2017, by [section 97(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971780) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4702347"></a>
 
@@ -12404,6 +12800,31 @@ Despite [clauses 4 to 8](#DLM4702351), no offer or allotment of managed investme
 #### 10 All offers and allotments under old law must cease within 2 years of commencement
 
 Despite [clauses 4 to 8](#DLM4702351), no offer or allotment of securities may be made under the former enactments after the 2-year date (and this Act applies to all offers and acquisitions of financial products made after that date).
+
+<a id="DLM7398855"></a>
+
+#### 10A Banks’ regulatory capital
+
+(1) This clause applies in respect of convertible securities offered and allotted before the close of the 2-year date (unless the issuer makes an election as referred to in [clause 7(3)](#DLM4702365)).
+
+(2) Despite [clauses 7](#DLM4702365) and [10](#DLM4702368),—
+
+- (a) the former enactments apply, as if this Act had not been enacted, to any offer and allotment of the convertible securities and the specified equity securities to which the convertible securities relate; and
+- (b) an allotment of those specified equity securities may be made before, on, or after the 2-year date; and
+- (c) in the case of a specified equity security that is allotted after the 2-year date, [clause 20](#DLM4702400) applies to the security on and after its allotment.
+
+(3) In this clause, **convertible security** and **specified equity security** have the same meanings as in the [Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) (as in force before its revocation).
+
+(4) In this clause, **former enactments**—
+
+- (a) has the same meaning as in [clause 4(2)](#DLM4702351); and
+- (b) includes the [Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) and the Securities Act (Heartland Bank Regulatory Capital) Exemption Notice (No 3) 2016 as in force on 30 November 2016 (as if those notices continued in force after their revocation).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 10A: inserted, on 9 August 2017, by [section 97(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971780) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4702369"></a>
 
@@ -13176,6 +13597,104 @@ The reference to regulations in [section 471(1)(a)](#DLM5566406) must be treated
 
 Nothing in the amendment made to [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 by [section 150](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) and the [Schedule](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561604) of the Financial Markets (Repeals and Amendments) Act 2013 affects any proceeding commenced before that amendment comes into force, and any such proceeding must be decided as if the amendment had not been made.
 
+<a id="DLM7398868"></a>
+
+## Part 4 Transitional provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 4: inserted, on 9 August 2017, by [section 97(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971780) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7398869"></a>
+
+#### 63 Financial reporting for registered schemes and funds
+
+[Sections 461A](#DLM6027067) and [461H](#DLM6027081) of this Act, as amended by [sections 80](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971755) and [81](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971756) of the Regulatory Systems (Commercial Matters) Amendment Act 2017, apply to a registered scheme (and any separate fund) in relation to the following accounting periods of the scheme:
+
+- (a) an accounting period that commenced before, but ends on or after, the commencement of this clause:
+- (b) accounting periods that commence on or after the commencement of this clause.
+
+<a id="DLM7398870"></a>
+
+## Part 5 Transitional provisions relating to Financial Markets Conduct Regulations 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 5: inserted, on 9 August 2017, by [section 97(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971780) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7398871"></a>
+
+#### 64 Definition
+
+In [clauses 65 to 70](#DLM7398873), **Regulations** means the [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900).
+
+<a id="DLM7398873"></a>
+
+#### 65 Certification as to eligible investors under Financial Advisers Act 2008
+
+(1) This clause applies to a certification that is referred to in [clause 3(4)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293784) of Schedule 1 of the Regulations and that is in effect immediately before that subclause is revoked.
+
+(2) The certification remains in effect after the revocation (subject to any revocation under [section 5F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008).
+
+<a id="DLM7398874"></a>
+
+#### 66 Service disclosure statement and investment proposal for existing DIMS
+
+(1) This clause applies in relation to a DIMS provided by a person (**A**) to an investor (**B**) if, immediately before the commencement of this clause, [clause 6](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293793) of Schedule 1 of the Regulations (**clause 6**) applies in relation to the DIMS.
+
+(2) The following apply after the revocation of clause 6:
+
+- (a) A is not required to provide an SDS under [sections 423](#DLM4091612) and [424](#DLM4091613) to B if A, under clause 6, was not required to do so before the revocation:
+- (b) A is not required to provide an investment proposal under [regulation 206](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293580) of the Regulations to B if A, under clause 6, was not required to do so before the revocation:
+- (c) [regulation 226(1)(a)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293630) of the Regulations does not apply to a client agreement if, under clause 6, that paragraph did not apply to the client agreement before the revocation:
+- (d) [section 437(2) to (4)](#DLM4091641) does not apply to an investment authority if, under clause 6, those subsections did not apply to the investment authority before the revocation.
+
+(3) In this clause,—
+
+**investment proposal** has the same meaning as in [regulation 206(2)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293580) of the Regulations
+
+**SDS** has the same meaning as in the Regulations.
+
+<a id="DLM7398882"></a>
+
+#### 67 Existing licences continue and cover supervision
+
+(1) If, immediately before the revocation of [clause 8](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293809) of Schedule 1 of the Regulations, that clause applies to a licence,—
+
+- (a) the licence continues in effect on and after that revocation; and
+- (b) if the licence is treated as covering certain matters under [clause 8(2)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293809) of that schedule, the licence must be treated as continuing to cover those matters.
+
+(2) This clause applies despite [clause 8(4)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293809) of Schedule 1 of the Regulations, but nothing in this clause affects the duration of the licence under [section 12](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651174) of the Financial Markets Supervisors Act 2011 or prevents the FMA from exercising any power in relation to the licence.
+
+<a id="DLM7398883"></a>
+
+#### 68 Extension of licences to cover substantially the same matters under new law
+
+(1) If, immediately before the revocation of [clause 9](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293810) of Schedule 1 of the Regulations, that clause applies to a licence, the following apply on and after that revocation:
+
+- (a) if, immediately before that revocation, the licence is subject to a variation under [clause 9(3)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293810) of that schedule, the licence continues to be subject to the variation; and
+- (b) if the licence continues to be subject to conditions, limitations, or restrictions under [clause 9(4)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293810) of that schedule, the licence must be treated as continuing to be subject to the conditions, limitations, or restrictions.
+
+(2) This clause applies despite [clause 9(7)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293810) of Schedule 1 of the Regulations, but nothing in this clause prevents the FMA from exercising any power in relation to the licence.
+
+<a id="DLM7398884"></a>
+
+#### 69 Governance requirements for PIE call fund units, PIE term fund units, and bank notice products that are specified units
+
+(1) This clause applies to a security if, immediately before the commencement of this clause, [clause 19](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293865) of Schedule 1 of the Regulations applies to the security.
+
+(2) [Clauses 20(1)](#DLM4702400), [21](#DLM4702401), [22](#DLM4702402), and [30](#DLM4702411) of this schedule do not apply to the security if [clause 28](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6294648) of Schedule 8 of the Regulations applies in respect of the managed investment scheme to which the security relates.
+
+<a id="DLM7398885"></a>
+
+#### 70 Certain superannuation schemes that elect to be treated as registered
+
+If, immediately before the revocation of [clause 30A](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6889533) of Schedule 1 of the Regulations, that clause applies to a scheme and to the interests in the scheme, that clause continues to apply to the scheme and the interests on and after that revocation.
+
 **Reprints notes**
 
 ### 1 General
@@ -13191,6 +13710,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 7](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971704)
 
 [Financial Markets Legislation (Phase 3) Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md#DLM6626527) (LI 2015/252)
 
