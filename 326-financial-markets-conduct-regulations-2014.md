@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2017
+**Version as at:** 9 August 2017
 
 Jerry Mateparae, Governor-General
 
@@ -130,9 +130,9 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **closed for applications status**, in relation to a PDS, means that the PDS has, or should have, a closed for applications status under [regulation 280](#DLM6293759)
 
-**closed to all investment status**, in relation to a specified fund, means the fund has, or should have, a closed to all investment status under [clause 51(1)(ea) and (2)](#DLM6294267) of Schedule 4
+**closed to all investment status**, in relation to a specified fund, multi-fund investment option, or life cycle investment option, means that the fund or option has, or should have, a closed to all investment status under [clause 51(1)(ea), (ga)(iv), or (h)(iv) and (2)](#DLM6294267) of Schedule 4
 
-**closed to new investors status**, in relation to a specified fund, means the fund has, or should have, a closed to new investors status under [clause 51(1)(ea) and (2)](#DLM6294267) of Schedule 4
+**closed to new investors status**, in relation to a specified fund, multi-fund investment option, or life cycle investment option, means that the fund or option has, or should have, a closed to new investors status under [clause 51(1)(ea), (ga)(iv), or (h)(iv) and (2)](#DLM6294267) of Schedule 4
 
 **continuous issue PDS** means a PDS that relates to financial products that the issuer, in the ordinary course of its business, continuously offers
 
@@ -228,6 +228,10 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - (a) means a person who holds, or is treated as holding, a licence that covers the service referred to in [section 388(d)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act; and
 - (b) includes an authorised body in respect of that licence
 
+**life cycle investment option** has the meaning set out in [clause 1(1)](#DLM6294145) of Schedule 4
+
+**life cycle stage** has the meaning set out in [clause 1(1)](#DLM6294145) of Schedule 4
+
 **limit break** has the meaning set out in [section 167](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091163) or [438](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091642) of the Act (as the case may be)
 
 **managed fund**—
@@ -244,6 +248,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **moratorium** means a variation of the terms or conditions of a debt security that extends the time for payment of the principal or interest, or reduces or cancels the principal or interest, under the debt security
 
+**multi-fund investment option** has the meaning set out in [clause 1(1)](#DLM6294145) of Schedule 4
+
 **NBDT category 2 debt securities** means category 2 products issued by an NBDT that are debt securities
 
 **net asset value** means,—
@@ -259,7 +265,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **open for applications status**, in relation to a PDS, means that the PDS has, or should have, an open for applications status under [regulation 280](#DLM6293759)
 
-**open status**, in relation to a specified fund, means the fund has, or should have, an open status under [clause 51(1)(ea) and (2)](#DLM6294267) of Schedule 4
+**open status**, in relation to a specified fund, multi-fund investment option, or life cycle investment option, means that the fund or option has, or should have, an open status under [clause 51(1)(ea), (ga)(iv), or (h)(iv) and (2)](#DLM6294267) of Schedule 4
 
 **overseas market** means a financial product market that is authorised to operate in an overseas jurisdiction
 
@@ -338,9 +344,9 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **specified fund** means a fund that may be, or previously has been, selected as an investment option by holders of a managed investment product
 
-**specified life cycle stage** means a life cycle stage (as defined in [clause 1(1)](#DLM6294145) of Schedule 4) for a life cycle investment option that may be, or previously has been, selected as an investment option by holders of a managed investment product
+**specified life cycle stage** means a life cycle stage for a life cycle investment option that may be, or previously has been, selected as an investment option by holders of a managed investment product
 
-**specified multi-fund investment option** means a multi-fund investment option (as defined in [clause 1(1)](#DLM6294145) of Schedule 4) that may be, or previously has been, selected as an investment option by holders of a managed investment product
+**specified multi-fund investment option** means a multi-fund investment option that may be, or previously has been, selected as an investment option by holders of a managed investment product
 
 **subsidiary**—
 
@@ -412,21 +418,26 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1) **closed for applications status**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
-- Regulation 5(1) **closed to all investment status**: inserted, on 1 June 2016, by [regulation 4(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
-- Regulation 5(1) **closed to new investors status**: inserted, on 1 June 2016, by [regulation 4(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **closed to all investment status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 5(1) **closed to new investors status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **convertible**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (a): replaced, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (ab): inserted, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **existence**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **life cycle investment option**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 5(1) **life cycle stage**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 5(1) **multi-fund investment option**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
-- Regulation 5(1) **open status**: inserted, on 1 June 2016, by [regulation 4(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **open status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **quarter** paragraph (b): amended, on 28 October 2016, by [regulation 4](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984953) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 5(1) **retail investor**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure offer**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure PDS**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **specified life cycle stage**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **specified life cycle stage**: amended, on 9 August 2017, by [regulation 4(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **specified multi-fund investment option**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **specified multi-fund investment option**: amended, on 9 August 2017, by [regulation 4(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **unique identifying information** paragraph (ba): inserted, on 1 June 2016, by [regulation 4(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **unique identifying information** paragraph (d): replaced, on 1 June 2016, by [regulation 4(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(5A): inserted, on 1 December 2015, by [regulation 4(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -667,8 +678,17 @@ For the purposes of [section 51(1)(c)](../../../act/public/2013/69-financial-mar
 
 (6) An NBDT has an **investment-grade credit rating** if the NBDT has a current rating of its creditworthiness or, if required by regulations made under the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), the creditworthiness of its borrowing group that is—
 
-- (a) BBB– or better by Standard & Poor's or by Fitch Ratings; or
+- (a) BBB– or better by any of the following:
+  - (i) Standard & Poor’s:
+  - (ii) Fitch Ratings:
+  - (iii) Equifax Australasia Credit Ratings Pty Limited; or
 - (b) Baa3 or better by Moody's Investors Service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(6)(a): replaced, on 9 August 2017, by [regulation 5](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383626) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
 
 ### Information at start of product disclosure statement
 
@@ -1585,21 +1605,28 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 
 <a id="DLM6858104"></a>
 
-#### 52B Supplementary confirmation notice if PDS or fund opens after being closed
+#### 52B Supplementary confirmation notice if PDS, fund, or option opens after being closed
 
 (1) This regulation applies if—
 
-- (a) a PDS has a closed for applications status or a specified fund in a managed fund that is covered by a PDS has a closed to all investment status; and
-- (b) at the time of the most recent confirmation date, the PDS had a closed for applications status or the specified fund had a closed to all investment status.
+- (a) a PDS—
+  - (i) has a closed for applications status; and
+  - (ii) at the most recent confirmation date, had a closed for applications status; or
+- (b) a specified fund in a managed fund, a multi-fund investment option, or a life cycle investment option that is covered by a PDS—
+  - (i) has a closed to all investment status; and
+  - (ii) at the most recent confirmation date, had a closed to all investment status.
 
 (2) A confirmation notice and evidence under [regulation 52](#DLM6293164) must be lodged with the Registrar before—
 
 - (a) the status of the PDS changes to an open for applications status; or
-- (b) the status of the specified fund changes to an open status or a closed to new investors status.
+- (b) the status of the specified fund or option changes to an open status or a closed to new investors status.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52B: inserted, on 1 June 2016, by [regulation 14](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649028) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 52B heading: amended, on 9 August 2017, by [regulation 6(1)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383627) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 52B(1): replaced, on 9 August 2017, by [regulation 6(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383627) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 52B(2)(b): amended, on 9 August 2017, by [regulation 6(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383627) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 
 </details>
 
@@ -1934,6 +1961,141 @@ The manager of a registered scheme must—
 <details><summary>Amendment history</summary>
 
 - Regulation 61A: inserted, on 17 December 2015, by [regulation 21](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650022) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+### Annual reports to be made available by e-reporting entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
+
+<a id="DLM7401455"></a>
+
+#### 61B Interpretation
+
+In this regulation and [regulations 61C to 61F](#DLM7399342),—
+
+**annual report** has the same meaning as in [section 209C](../../../act/public/1993/105-companies-act-1993.md#DLM7077722) of the Companies Act 1993
+
+**e-reporting entity** has the meaning set out in [regulation 61C](#DLM7399342)
+
+**shareholder** has the same meaning as in [section 96](../../../act/public/1993/105-companies-act-1993.md#DLM320461) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61B: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
+
+<a id="DLM7399342"></a>
+
+#### 61C What is an e-reporting entity
+
+(1) An FMC reporting entity is an **e-reporting entity** for an accounting period if the entity—
+
+- (a) is a company that is required by [section 208](../../../act/public/1993/105-companies-act-1993.md#DLM321105) of the Companies Act 1993 to prepare an annual report for that period; and
+- (b) is an issuer of equity securities that are regulated products.
+
+(2) Any other FMC reporting entity is an **e-reporting entity** for an accounting period if the entity—
+
+- (a) is a company that is required by [section 208](../../../act/public/1993/105-companies-act-1993.md#DLM321105) of the Companies Act 1993 to prepare an annual report for that period; and
+- (b) has elected under [section 209C(3)](../../../act/public/1993/105-companies-act-1993.md#DLM7077722) of the Companies Act 1993 to comply with [regulations 61D to 61F](#DLM7399345) in relation to that annual report.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61C: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
+
+<a id="DLM7399345"></a>
+
+#### 61D Annual report to be publicly available
+
+(1) An e-reporting entity for an accounting period must make its annual report for that period available in accordance with this regulation.
+
+(2) The report must be available, free of charge, on an Internet site maintained by, or on behalf of, the entity in a way that ensures that—
+
+- (a) the report is prominently displayed on the site; and
+- (b) members of the public can easily access the report at all reasonable times.
+
+(3) The report must—
+
+- (a) be made available on the site as soon as practicable after it is prepared (but in any event not later than 20 working days after it is prepared); and
+- (b) remain available for at least 5 years after it is first made available.
+
+(4) This regulation applies for the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61D: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
+
+<a id="DLM7401459"></a>
+
+#### 61E Notice to shareholders
+
+(1) An e-reporting entity for an accounting period must send a notice to every notifiable shareholder of the entity.
+
+(2) A person is a **notifiable shareholder** for an accounting period if—
+
+- (a) the person is a shareholder of the entity on the last date by which the notice for that period must be sent under subclause (4); and
+- (b) either—
+  - (i) the entity has not previously sent the shareholder a notice under this regulation; or
+  - (ii) the entity was not an e-reporting entity for 1 or more accounting periods since the shareholder was last sent a notice under this regulation.
+
+(3) The notice must set out the following:
+
+- (a) a statement to the effect that the entity’s annual report for the accounting period is or will be publicly available on an Internet site maintained by, or on behalf of, the entity:
+- (b) the URL of that site:
+- (c) a statement to the effect that the entity’s annual reports for all future accounting periods for which it is an e-reporting entity will be publicly available on that site as required by [regulation 61D](#DLM7399345):
+- (d) a statement to the effect that the shareholder may, at any time, request a free copy (as a hard copy or an electronic copy) of the most recent and future annual reports.
+
+(4) The notice must be sent—
+
+- (a) not less than 20 working days before the date fixed for the entity’s annual meeting of shareholders for the accounting period; or
+- (b) if the entity is not required to hold an annual meeting of shareholders for that period, not more than 20 working days after the annual report for the period is prepared.
+
+(5) The notice may be—
+
+- (a) sent on behalf of the entity by another person (such as the person who maintains the entity’s share register); and
+- (b) combined with a notice given under this regulation by 1 or more other e-reporting entities.
+
+(6) The notice may be sent electronically if [section 391(3A)](../../../act/public/1993/105-companies-act-1993.md#DLM323276) of the Companies Act 1993 allows the entity to send notices to the shareholder by electronic means.
+
+(7) This regulation applies for the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61E: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
+
+<a id="DLM7401461"></a>
+
+#### 61F Copies of annual report to be provided to shareholders on request
+
+(1) If a shareholder of an e-reporting entity requests an annual report from the entity, the entity must—
+
+- (a) send its most recent annual report to the shareholder as soon as practicable after receiving the request; and
+- (b) send its annual report for each future accounting period to the shareholder as soon as practicable after the report is prepared.
+
+(2) The annual reports must be sent to the shareholder as a hard copy or an electronic copy as requested by the shareholder.
+
+(3) Subclause (1)(b) ceases to apply if any of the following occurs:
+
+- (a) the shareholder revokes the request:
+- (b) the person ceases to be a shareholder:
+- (c) the entity is not an e-reporting entity for 1 or more accounting periods.
+
+(4) This regulation applies for the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61F: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 
 </details>
 
@@ -2323,6 +2485,47 @@ The confirmation information must, not later than 10 working days after the expi
 - (b) other matters for the purposes of [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act.
 
 (2) The provisions in [Schedule 9](#DLM6294691) have effect for the purpose of prescribing matters for the purposes of [clauses 25](#DLM6294641) and [31](#DLM6294654) of Schedule 8.
+
+<a id="DLM7401463"></a>
+
+#### 72AA Civil liability for contravention of certain provisions in Schedule 8
+
+(1) The following provisions in [Schedule 8](#DLM6294561) of these regulations are prescribed to be Part 3 offer provisions and to give rise to civil liability under [section 101(3)(l)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091072) of the Act:
+
+- (a) [clause 7](#DLM6294590) (offeror must not breach $2 million aggregate limit):
+- (b) [clause 20](#DLM6294622) (issuer must give notice to licensed market operator and be in compliance with continuous disclosure and financial reporting obligations):
+- (c) [clause 21](#DLM6294633) (obligation to correct defective notice):
+- (d) [clause 22](#DLM6294635) (further requirements for offers of debt securities):
+- (e) [clause 24(1) and (3)(a)](#DLM6294640) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
+- (f) [clause 25(1)(a) and (2)](#DLM6294641) (limited disclosure document must comply with [Schedule 9](#DLM6294691) and requirements that apply to equivalent PDS):
+- (g) [clause 30(1) and (3)(a)](#DLM6294653) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
+- (h) [clause 31(1)(a) and (2)](#DLM6294654) (limited disclosure document and register entry):
+- (i) [clause 33](#DLM6294660) (offeror must provide limited disclosure document for variations):
+- (j) [clause 34(2)(a) and (b)(i)](#DLM6294661) (content of limited disclosure document for moratorium or change of issuer):
+- (k) [clause 35](#DLM6294664) (content of limited disclosure document for other variations):
+- (l) [clause 36](#DLM6294666) (supplementary disclosure to correct deficiency for renewal offers):
+- (m) [clause 38](#DLM6294672) (limited disclosure document and register entry requirements):
+- (n) [clause 42](#DLM6294678) (offeror must comply with [section 80](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091031) of Act).
+
+(2) The following provisions in [Schedule 8](#DLM6294561) of these regulations are prescribed to be Part 3 offer provisions and to give rise to civil liability under [section 101(4)(ga)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091072) of the Act:
+
+- (a) [clause 4](#DLM6294596) (offeror must provide warning statement):
+- (b) [clause 5](#DLM6294585) (offeror must obtain acknowledgement):
+- (c) [clause 10](#DLM6294601) (offeror must provide description of scheme, warning, and access to annual report and financial statements):
+- (d) [clause 14](#DLM6294608) (offeror must provide description of plan and access to annual report and financial statements):
+- (e) [clause 18](#DLM6294617) (small offer warning):
+- (f) [clause 24(3)(b)](#DLM6294640) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
+- (g) [clause 25(1)(b)](#DLM6294641) (limited disclosure document must comply with [Schedule 9](#DLM6294691) and requirements that apply to equivalent PDS):
+- (h) [clause 30(3)(b)](#DLM6294653) (offeror must provide limited disclosure document and comply with ongoing disclosure duties):
+- (i) [clause 31(1)(b)](#DLM6294654) (limited disclosure document and register entry):
+- (j) [clause 34(2)(b)(ii)](#DLM6294661) (content of limited disclosure document for moratorium or change of issuer):
+- (k) [clause 43](#DLM6294679) (limited disclosure document must be provided on request).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72AA: inserted, on 9 August 2017, by [regulation 8](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383644) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
 
 <a id="DLM7021382"></a>
 
@@ -7146,6 +7349,22 @@ In this Part, **regulations 64A, 70, and 70A** means [regulations 64A](#DLM72428
 
 </details>
 
+<a id="DLM7401465"></a>
+
+## Part 4 Provisions relating to Financial Markets Conduct Amendment Regulations 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 9 August 2017, by [regulation 9](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383646) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
+
+<a id="DLM7399394"></a>
+
+#### 35 Transitional arrangement for e-reporting until 2018
+
+An FMC reporting entity that is an e-reporting entity under [regulation 61C(1)](#DLM7399342) may elect not to comply with [regulations 61D to 61F](#DLM7399345) in relation to the annual report for an accounting period that ends on or before 31 December 2017.
+
 <a id="DLM6293903"></a>
 
 ## Schedule 2 Debt securities
@@ -11129,30 +11348,45 @@ The PDS—
 - (ga) if the offer includes a multi-fund investment option,—
   - (i) confirmation of that fact; and
   - (ii) the name of the option; and
-  - (iii) a brief description of the option, including a list of the funds to which the option relates:
+  - (iii) a brief description of the option, including a list of the funds to which the option relates; and
+  - (iv) the status of the option (*see* subclause (2)):
 - (h) if the offer includes a life cycle investment option,—
   - (i) confirmation of that fact; and
   - (ii) the name of the option; and
-  - (iii) a brief description of the option, including a list of the life cycle stages:
+  - (iii) a brief description of the option, including a list of the life cycle stages; and
+  - (iv) the status of the option (*see* subclause (2)):
 - (i) if the offer is made in reliance on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act, confirmation of that fact and the name of the exemption notice:
 - (j) if a declaration under [subpart 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091826) of Part 9 of the Act applies to the managed investment products, confirmation of that fact:
 - (k) if the offer is made under [subpart 3](#DLM6293753) of Part 9 of these regulations (mutual recognition), confirmation of that fact.
 
-(2) For the purposes of subclause (1)(ea), the status of a fund must be described as—
+(2) For the purposes of subclause (1)(ea), (ga)(iv), and (h)(iv), the status of a fund or option must be described as—
 
-- (a) registered if the name of the fund has been entered on the register entry under [clause 53(1)(a)](#DLM6294273) and the offeror intends to make a regulated offer in respect of the fund but is not yet accepting contributions to, or investments in, the fund; or
+- (a) registered if the name of the fund or option has been entered on the register entry under [clause 53(1)(a)](#DLM6294273) or [52(1)(ga)(ii) or (h)(ii)](#DLM6294268) and the offeror intends to make a regulated offer in respect of the fund or option but is not yet accepting contributions to, or investments in, the fund or option; or
 - (b) open if—
-  - (i) the offeror is accepting contributions to, or investments in, the fund; and
-  - (ii) the fund does not have a status under paragraph (c); or
-- (c) closed to new investors if the offeror is still accepting contributions to, or investments in, the fund, but only from or on behalf of existing scheme participants; or
-- (d) closed to all investment if the offeror has previously accepted contributions to, or investments in, the fund, but has ceased to accept further contributions or investments; or
-- (e) disestablished if the fund has previously had a status under any of paragraphs (a) to (d) but is no longer established as a separate fund under the scheme (for example, because the fund has been wound up).
+  - (i) the offeror is accepting contributions to, or investments in, the fund or option; and
+  - (ii) the fund or option does not have a status under paragraph (c); or
+- (c) closed to new investors if the offeror is still accepting contributions to, or investments in, the fund or option, but only from or on behalf of existing scheme participants; or
+- (d) closed to all investment if the offeror has previously accepted contributions to, or investments in, the fund or option, but has ceased to accept further contributions or investments; or
+- (e) disestablished if the fund or option has previously had a status under any of paragraphs (a) to (d) but is no longer established as a separate fund or option under the scheme (for example, because the fund has been wound up).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 51(1)(ea): inserted, on 1 June 2016, by [regulation 41(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 51(1)(ga): inserted, on 1 June 2016, by [regulation 41(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 51(1)(ga)(iii): amended, on 9 August 2017, by [regulation 10(1)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(1)(ga)(iv): inserted, on 9 August 2017, by [regulation 10(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(1)(h)(iii): amended, on 9 August 2017, by [regulation 10(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(1)(h)(iv): inserted, on 9 August 2017, by [regulation 10(4)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Schedule 4 clause 51(2): inserted, on 1 June 2016, by [regulation 41(16)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 51(2): amended, on 9 August 2017, by [regulation 10(5)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(a): amended, on 9 August 2017, by [regulation 10(6)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(a): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(b)(i): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(b)(ii): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(c): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(d): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 4 clause 51(2)(e): amended, on 9 August 2017, by [regulation 10(7)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 
 </details>
 
@@ -11327,6 +11561,25 @@ where—
 
 </details>
 
+<a id="DLM7400421"></a>
+
+#### 53AA Limited fund information for certain defined benefit schemes
+
+(1) Despite [clause 53](#DLM6294273), the register entry for a limited information scheme—
+
+- (a) is required to contain the information set out in [clause 53(1)(a), (b), (c)(i) and (ii), and (d) to (h)](#DLM6294273), to the extent that it is applicable for the scheme; but
+- (b) is not required to contain the other information referred to in [clause 53](#DLM6294273).
+
+(2) For the purposes of subclause (1)(a), [clause 53(1)(d)](#DLM6294273) applies as if the scheme were a fund for which a fund update that complies with [clause 63](#DLM6294302) is required.
+
+(3) In this clause, **limited information scheme** means a defined benefit scheme to which [regulation 56(1) and (2)](#DLM6294285) does not apply because of regulation 56(2A).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 53AA: inserted, on 9 August 2017, by [regulation 10(8)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
+
 <a id="DLM6857628"></a>
 
 #### 53A Information for specified multi-fund investment option or specified life cycle stage
@@ -11371,6 +11624,8 @@ where—
 - (a) applies to the register entry information for the open section; and
 - (b) does not apply to the register entry information for the closed section.
 
+(2B) Subclause (1)(d) does not apply to a limited information scheme (as defined in [clause 53AA](#DLM7400421)).
+
 (3) The manager must comply with [regulation 51](#DLM6293163),—
 
 - (a) in the case of subclause (1)(a) to (c), at the same time as or before each fund update is lodged with the Registrar:
@@ -11392,6 +11647,7 @@ where—
 - Schedule 4 clause 54(1)(c): amended, on 28 October 2016, by [regulation 16(10)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 54(2): replaced, on 28 October 2016, by [regulation 16(11)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 54(2A): inserted, on 28 October 2016, by [regulation 16(11)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 54(2B): inserted, on 9 August 2017, by [regulation 10(9)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Schedule 4 clause 54(3)(b): amended, on 17 December 2015, by [regulation 41(18)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 54(4): replaced, on 28 October 2016, by [regulation 16(12)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
@@ -14459,19 +14715,42 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (2) The limited disclosure document must be provided by giving it to B or delivering or sending it to B’s address.
 
-(3) A must comply with [sections 95 to 98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act and [subpart 2](#DLM6293159) of Part 3 of these regulations in respect of the financial products issued or transferred to B (and, for that purpose, those provisions apply with all necessary modifications as if the financial products were regulated products).
+(3) A must comply with the following provisions (including any regulations relating to those provisions) in respect of the financial products issued or transferred to B:
+
+- (a) [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act:
+- (b) [sections 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (other than for a breach of [regulation 51](#DLM6293163)) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act:
+- (c) [sections 95](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062), [96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (for a breach of [regulation 51](#DLM6293163)), and [98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act.
+
+(3A) For the purposes of subclause (3), the provisions referred to in that subclause apply with all necessary modifications as if the financial products were regulated products.
 
 (4) *See* [clauses 37 to 43](#DLM6294671) (which provide for other disclosure requirements).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 24(3): replaced, on 9 August 2017, by [regulation 11(1)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 8 clause 24(3A): inserted, on 9 August 2017, by [regulation 11(1)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
 
 <a id="DLM6294641"></a>
 
 #### 25 Limited disclosure document must comply with Schedule 9 and requirements that apply to equivalent PDS
 
-(1) The limited disclosure document must comply with [sections 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090983), [57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996), [60](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999), [61(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008), and [62](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091009) of the Act (including the regulations relating to those provisions) as if the limited disclosure document were an equivalent PDS and the offer were a regulated offer.
+(1) The limited disclosure document must comply with the following provisions (including any regulations relating to those provisions) as if the limited disclosure document were an equivalent PDS and the offer were a regulated offer:
+
+- (a) [sections 57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) and [60](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999) of the Act:
+- (b) [section 62](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091009) of the Act:
+- (c) [sections 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090983) and [61(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008) of the Act.
 
 (2) However, the limited disclosure document must contain all of the information specified in [Schedule 9](#DLM6294691) that is applicable (rather than the information specified in [Part 1](#DLM6293922) of Schedule 2).
 
 (3) For the purposes of [regulation 34](#DLM6293127), the **relevant section**, in relation to the limited disclosure document, is section 7 of that document.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 25(1): replaced, on 9 August 2017, by [regulation 11(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
 
 <a id="DLM6294643"></a>
 
@@ -14575,15 +14854,32 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (2) The limited disclosure document must be provided by giving it to B or delivering or sending it to B’s address.
 
-(3) A must comply with [sections 95 to 98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act and [subpart 2](#DLM6293159) of Part 3 of these regulations in respect of the financial products issued or transferred to B (and, for that purpose, those provisions apply with all necessary modifications as if the financial products were regulated products).
+(3) A must comply with the following provisions (including any regulations relating to those provisions) in respect of the financial products issued or transferred to B:
+
+- (a) [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act:
+- (b) [sections 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (other than for a breach of [regulation 51](#DLM6293163)) and [100](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197):
+- (c) [sections 95](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091062), [96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) (for a breach of [regulation 51](#DLM6293163)), and [98](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act.
+
+(3A) For the purposes of subclause (3), the provisions referred to in that subclause apply with all necessary modifications as if the financial products were regulated products.
 
 (4) *See* [clauses 37 to 43](#DLM6294671) (which provide for other disclosure requirements).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 30(3): replaced, on 9 August 2017, by [regulation 11(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Schedule 8 clause 30(3A): inserted, on 9 August 2017, by [regulation 11(3)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
 
 <a id="DLM6294654"></a>
 
 #### 31 Limited disclosure document and register entry
 
-(1) The limited disclosure document must comply with [sections 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090983), [57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996), [60](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999), [61(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008), and [62](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091009) of the Act (including the regulations relating to those provisions) as if the limited disclosure document were an equivalent PDS and the offer were a regulated offer.
+(1) The limited disclosure document must comply with the following provisions (including any regulations relating to those provisions) as if the limited disclosure document were an equivalent PDS and the offer were a regulated offer:
+
+- (a) [sections 57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) and [60](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999) of the Act:
+- (b) [section 62](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091009) of the Act:
+- (c) [sections 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090983) and [61(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008) of the Act.
 
 (2) However, in the case of an offer of debt securities issued by the Crown (whether those securities are offered by way of issue or sale), the limited disclosure document must contain all of the information specified in [Schedule 9](#DLM6294691) that is applicable (rather than the information specified in [Part 1](#DLM6293922) of Schedule 2).
 
@@ -14595,6 +14891,7 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 31(1): replaced, on 9 August 2017, by [regulation 11(4)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Schedule 8 clause 31(5): inserted, on 1 December 2015, by [regulation 44(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -14641,7 +14938,10 @@ Ask questions, read all documents carefully, and seek independent financial advi
   - (ii) the purpose and effect of the proposed variation; and
   - (iii) the steps necessary to bring the proposed variation into effect; and
   - (iv) particulars of any other matters relating to the proposed variation that are material information; and
-- (b) comply with [sections 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090983), [57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996), [60](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999), [61(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008), and [62](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091009) of the Act (including the regulations relating to those provisions) as if the limited disclosure document were an equivalent PDS and the offer were a regulated offer.
+- (b) comply with the following provisions (including any regulations relating to those provisions) as if the limited disclosure document were an equivalent PDS and the offer were a regulated offer:
+  - (i) [sections 57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) and [60](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090999) of the Act:
+  - (ii) [section 62](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091009) of the Act:
+  - (iii) [sections 49](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090983) and [61(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008) of the Act.
 
 (3) In this clause and [clause 35](#DLM6294664), **material information**, in relation to a proposed variation, means information—
 
@@ -14652,6 +14952,12 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 - (a) information about the specific terms of a financial product that have been customised for a particular investor; or
 - (b) information about an identifiable investor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 34(2)(b): replaced, on 9 August 2017, by [regulation 11(5)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383652) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+
+</details>
 
 <a id="DLM6294664"></a>
 
@@ -18912,6 +19218,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct Amendment Regulations 2017](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383600) (LI 2017/181)
 
 [Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213288) (LI 2017/77)
 
