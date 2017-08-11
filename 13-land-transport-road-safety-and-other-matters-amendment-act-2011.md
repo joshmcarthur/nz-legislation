@@ -9,17 +9,17 @@ assent: "2011-05-09"
 
 # Land Transport (Road Safety and Other Matters) Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/13/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/13/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 11 August 2017
 
 **Assent:** 9 May 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Transport.
 
@@ -79,13 +79,13 @@ OIC SR 2012/203 2012-09-10
 
 [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
-Sections 5, 6(2), 18, 23, 24, 26, 30, 38, 48(2), 50, 55, 59(1), 63, 64, and 100(2) and Schedule 2 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 come into force on 10 September 2012. Note: \[From Section 2(4) above\] sections 53(2) and section 54 havent commenced.
+Sections 5, 6(2), 18, 23, 24, 26, 30, 38, 48(2), 50, 55, 59(1), 63, 64, and 100(2) and Schedule 2 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 come into force on 10 September 2012. Note: \[From Section 2(4) above\] sections 53(2) and section 54 haven’t commenced; section 53(2) repealed on 11 August 2017.
 
 OIC
 
 [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
-sections 53(2) and section 54 havent commenced.
+section 54 hasn’t commenced; section 53(2) repealed on 11 August 2017.
 
 2011-05-10
 
@@ -1183,41 +1183,13 @@ The following section is inserted after [section 79U](../1998/110-land-transport
 >
 > (6) A suspension or disqualification under this section begins on the date specified in the notice, which may not be earlier than the date on which the notice is served on the person.
 
-(2) The following section is inserted in its appropriate order:
+(2) *\[Repealed\]*
 
-> #### 90A Calculation of demerit points
->
-> (1) The period of suspension or disqualification under section 90(3) or (5) must be calculated in accordance with the following formula:
->
-> A = B × C
->
-> where—
->
-> *A* is the total period of suspension in months
->
-> *B* is 3 months
->
-> *C* is the number of lots of 100 demerit points that a person has accumulated.
->
-> **Example**
->
-> **Example**
->
-> A person commits 4 infringements in the following order: 1) the first infringement attracts 20 demerit points; 2) the second infringement attracts 50 demerit points; 3) the third infringement attracts 35 demerit points; and 4) the fourth infringement attracts 35 demerit points. The person's total is 140 demerit points. The person has accumulated enough demerit points for the first 3 infringements to exceed the 100-demerit-point threshold (20 + 50 + 35 = 105). In accordance with the formula, the person is suspended for 3 months (A = B × C = 3 × 1 = 3). After the person has served the suspension, the 105 demerit points accumulated by the person for the first 3 infringements are cancelled, leaving the 35 demerit points of the fourth infringement recorded against the person (140 – 105 = 35). If the person subsequently commits 2 more infringements, each attracting 50 demerit points, the person would have a total of 135 demerit points (35 + 50 + 50 = 135), which would exceed the 100-demerit-point threshold and result in another 3-month suspension (A = B × C = 3 × 1 = 3), leaving no demerit points recorded against the person (135 – 135 = 0).
->
-> (2) For the purposes of the formula in subsection (1),—
->
-> - (a) C must be determined as follows:
->   - (i) the demerit points recorded against a person for an infringement must be treated as indivisible; and
->   - (ii) the demerit points recorded against a person for each infringement must be added together in the order in which the person committed the infringements until a total of 100 demerit points is reached or exceeded; and
-> - (b) if the total of demerit points in the group of infringements used to determine a lot of 100 demerit points exceeds 100 demerit points, the excess demerit points from that group of infringements may not be used to determine a subsequent lot of 100 demerit points.
->
-> (3) If a person accumulates additional demerit points that have not been included when calculating the period of suspension under subsection (1), and the additional demerit points would result in an additional period of suspension or disqualification, the Agency must, by another notice in writing given to the person, inform that person of the additional period of suspension or disqualification.
->
-> (4) The additional period of suspension or disqualification takes effect from whichever is the later of—
->
-> - (a) the end of the existing period of suspension or disqualification; or
-> - (b) the date the additional notice is served.
+<details><summary>Amendment history</summary>
+
+- Section 53(2): repealed, on 11 August 2017, by [section 103(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158321) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM3231226"></a>
 
@@ -2001,7 +1973,7 @@ Item relating to section 32(4) of the Land Transport Act 1998 in Part 2 of [Sche
 > | --- | --- |
 > | 32(4) | Driving while disqualified or contrary to alcohol interlock licence, zero alcohol licence, or limited licence or while licence suspended or revoked |
 
-[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1: insert after the item relating to section 56(4) of the Land Transport Act 1998:
+Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307): insert after the item relating to section 56(4) of the Land Transport Act 1998:
 
 > |  |  |
 > | --- | --- |
@@ -2934,50 +2906,23 @@ Paragraph (a) of the item relating to Class 6 in [clause 19](../../../secondary-
 
 [Schedule 7](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM282603): revoke.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport (Road Safety and Other Matters) Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transport Amendment Act 2017 (2017 No 34): [section 103(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158321)
 
 [Land Transport (Road Safety and Other Matters) Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/203-land-transport-road-safety-and-other-matters-amendment-act-2011-commencement.md#DLM4628600) (SR 2012/203)
 
