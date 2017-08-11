@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2017
+**Version as at:** 11 August 2017
 
 **Assent:** 26 July 1989
 
@@ -6039,7 +6039,6 @@ This Part is repealed 4 years after the commencement date.
 | Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
 | Crown Fibre Holdings Limited |  |  |  |  |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
-| Fairway Resolution Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Ōtākaro Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Predator Free 2050 Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -6050,6 +6049,7 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A: amended, on 11 August 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355606) of the Public Finance (Fairway Resolution Limited) Order 2017 (LI 2017/183).
 - Schedule 4A: amended, on 1 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/109-public-finance-city-rail-link-limited-order-2017.md#DLM7241721) of the Public Finance (City Rail Link Limited) Order 2017 (LI 2017/109).
 - Schedule 4A: amended, on 9 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042217) of the Public Finance (Predator Free 2050 Limited) Order 2016 (LI 2016/291).
 - Schedule 4A: amended, on 4 March 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md#DLM6739473) of the Public Finance (Ōtākaro Limited) Order 2016 (LI 2016/37).
@@ -6198,6 +6198,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (Fairway Resolution Limited) Order 2017](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355600) (LI 2017/183)
 
 [Public Finance (National Pacific Radio Trust) Order 2017](../../../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md#DLM7298050) (LI 2017/129)
 
