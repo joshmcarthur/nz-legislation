@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 11 August 2017
 
 **Assent:** 8 December 1998
 
@@ -97,7 +97,7 @@ An Act—
 
 **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
-**assessment centre** means an establishment for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
+**assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
 **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules:
 
@@ -205,8 +205,8 @@ An Act—
 
 **goods service**—
 
-- (a) means the carriage of goods on any road, whether or not for hire or reward, by means of a motor vehicle whose gross laden weight is 6 000 kg or more; and
-- (b) includes the letting on hire of a motor vehicle whose gross laden weight is 6 000 kg or more by a person who drives the vehicle or provides a driver for the vehicle, where the motor vehicle is used for the carriage of goods; but
+- (a) means the carriage of goods on any road, whether or not for hire or reward, by means of a motor vehicle whose gross vehicle mass is 6 000 kg or more; and
+- (b) includes the letting on hire of a motor vehicle whose gross vehicle mass is 6 000 kg or more by a person who drives the vehicle or provides a driver for the vehicle, where the motor vehicle is used for the carriage of goods; but
 - (c) does not include—
   - (i) a vehicle recovery service; or
   - (ii) a service involving the carriage of goods for personal domestic purposes where the service is not operated for more than a total of 7 days in any 12-month period; or
@@ -223,20 +223,19 @@ An Act—
 - (a) means a motor vehicle used or capable of being used in a goods service for the carriage of goods; but
 - (b) does not include a vehicle specified as an exempt goods service vehicle in the regulations or the rules
 
-**gross laden weight**, in relation to a motor vehicle, means—
+**gross vehicle mass** means the maximum safe operating mass for a vehicle (including the mass of any accessories, crew, passengers, or load) that is derived from the design, capabilities, and capacities of the vehicle’s construction, systems, and components, and that—
 
-- (a) the greatest of the following weights:
-  - (i) a weight specified (subsequent to the latest modification specified, if any) as the gross laden weight of the vehicle by the manufacturer of the vehicle:
-  - (ii) a weight specified as the gross laden weight of the vehicle, or of a vehicle of that kind, by or under the regulations or the rules:
-  - (iii) the weight of the vehicle, together with the load that the vehicle is for the time being carrying, including equipment and accessories:
-- (b) if evidence is adduced in respect of any but not all of the 3 weights referred to in paragraph (a), the greater of the weights, or (as the case may be) the only weight, in respect of which evidence is adduced:
-- (c) if evidence is not adduced in respect of any of the weights referred to in paragraph (a), the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry
+- (a) is determined by—
+  - (i) the Agency; or
+  - (ii) the manufacturer of the vehicle; or
+  - (iii) if the vehicle is modified after manufacture, a certifier approved by the Agency; and
+- (b) may be recorded in kilograms on the register of motor vehicles
 
 **gross weight**, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles
 
 **health practitioner** has the same meaning as in [section 5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
-**heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3 500 kg
+**heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross vehicle mass exceeding 3 500 kg
 
 **heavy traffic** means—
 
@@ -251,7 +250,7 @@ An Act—
 
 - (a) a moving vehicle offence:
 - (ab) a stationary vehicle offence:
-- (b) an overloading offence:
+- (b) an overloading or over-dimension offence:
 - (ba) an offence against this Act concerning logbooks that is committed by a transport service driver:
 - (c) an infringement offence specified in regulations made under this Act:
 - (ca) a toll offence:
@@ -277,7 +276,7 @@ An Act—
 
 **light rail vehicle** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
-**light rental service vehicle** means a rental service vehicle having a gross laden weight of not more than 3 500 kg
+**light rental service vehicle** means a rental service vehicle having a gross vehicle mass of not more than 3 500 kg
 
 **load**—
 
@@ -318,17 +317,13 @@ An Act—
   - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
 - (b) a vehicle that the Agency has declared under [section 168A(1)](#DLM435415) to be a mobility device
 
-**moped**—
+**moped** means a motor vehicle (other than a power-assisted pedal cycle) that has—
 
-- (a) means a motor vehicle (other than a power-assisted pedal cycle) that has—
-  - (i) 2 wheels; and
-  - (ii) a maximum speed not exceeding 50 kilometres per hour; and
-  - (iii) either—
-    - (A) an engine cylinder capacity not exceeding 50 cc; or
-    - (B) a power source other than a piston engine; and
-- (b) includes a motor vehicle running on 3 wheels if the vehicle—
-  - (i) was registered before paragraph (a) came into force; and
-  - (ii) falls within the definition of moped in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+- (a) 2 or 3 wheels; and
+- (b) a maximum speed not exceeding 50 kilometres per hour; and
+- (c) either—
+  - (i) an engine cylinder capacity not exceeding 50 cc; or
+  - (ii) a power source other than a piston engine
 
 **motor vehicle**—
 
@@ -353,7 +348,7 @@ An Act—
 **moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
 
 - (a) a speeding offence; or
-- (b) an offence in respect of the failure to comply with the directions given by a traffic signal; or
+- (b) an offence in respect of the failure to comply with the directions given by a traffic signal or a traffic sign that is a variable traffic or lane control sign; or
 - (c) any offence against regulations made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
 - (d) a toll offence
 
@@ -374,6 +369,8 @@ An Act—
 
 **outputs** means the goods and services that are produced by the Agency
 
+**over-dimension offence** means an offence against any enactment that is specified as an over-dimension offence by the regulations
+
 **overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
 
 **owner**, in relation to a motor vehicle, means the person lawfully entitled to possession of the vehicle, except where—
@@ -391,8 +388,6 @@ in which case **owner** means the person who, but for the bailment or letting on
 **parking offence** means an offence described in paragraph (a) of the definition of stationary vehicle offence
 
 **parking warden** means a person appointed to hold the office of parking warden under [section 128D](#DLM3816751)
-
-**parking warden** means a parking warden appointed under [section 128D](#DLM3816751)
 
 **participant**, in relation to the land transport system, means a person who does anything for which a land transport document is required
 
@@ -512,7 +507,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 **rental service** means the letting of a motor vehicle on hire for the carriage of passengers (including the driver) or of goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include—
 
 - (a) the letting of a motor vehicle under a hire purchase agreement or a bailment that is for a period exceeding 6 months; or
-- (b) the hiring of trailers with a gross laden weight not exceeding 3 500 kg; or
+- (b) the hiring of trailers with a gross vehicle mass not exceeding 3 500 kg; or
 - (c) any service specified as an exempt rental service in the regulations or the rules
 
 **rental service licence** means a licence granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A that authorises its holder to carry on a rental service
@@ -729,6 +724,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **approved provider**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **approved taxi organisation**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **approved taxi organisation**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **assessment centre**: amended, on 11 August 2017, by [section 89(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **blood specimen collecting instrument**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **blood specimen collecting procedure**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -759,12 +755,18 @@ used on a road for the purpose of traffic control
 - Section 2(1) **financial year**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **fire brigade**: replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) **goods service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **goods service** paragraph (a): amended, on 11 August 2017, by [section 46(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **goods service** paragraph (b): amended, on 11 August 2017, by [section 46(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **goods service licence**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **goods service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **gross laden weight**: repealed, on 11 August 2017, by [section 46(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **gross vehicle mass**: inserted, on 11 August 2017, by [section 46(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **health practitioner**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) **heavy motor vehicle**: amended, on 11 August 2017, by [section 46(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **heavy traffic**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **hospital**: substituted, on 10 May 2011, by [section 4(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement offence** paragraph (ab): inserted, on 10 May 2011, by [section 4(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **infringement offence** paragraph (b): amended, on 11 August 2017, by [section 46(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **infringement offence** paragraph (ba): inserted, on 1 October 2007, by [section 4(6)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **infringement offence** paragraph (c): amended, on 10 May 2011, by [section 4(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement offence** paragraph (ca): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -779,6 +781,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **large passenger service vehicle**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **licensed** paragraph (b): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) **light rental service vehicle**: amended, on 11 August 2017, by [section 46(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **logbook**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **logbook**: amended, on 1 October 2007, by [section 4(8)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -792,13 +795,14 @@ used on a road for the purpose of traffic control
 - Section 2(1) **Minister**: substituted, on 1 December 2004, by [section 3(2)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **mobility device**: inserted, on 22 June 2005, by [section 4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) **moped**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **moped**: replaced, on 11 August 2017, by [section 89(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **motor vehicle** paragraph (c)(ii): repealed, on 22 June 2005, by [section 4(9)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **motor vehicle** paragraph (c)(vi): amended, on 22 June 2005, by [section 4(10)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **motor vehicle** paragraph (c)(vii): added, on 22 June 2005, by [section 4(10)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **motor vehicle** paragraph (c)(vii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **motor vehicle** paragraph (c)(viii): added, on 22 June 2005, by [section 4(10)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **motorcycle**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **moving vehicle offence** paragraph (b): amended, on 11 August 2017, by [section 89(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **moving vehicle offence** paragraph (c): amended, on 10 May 2011, by [section 4(6)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **moving vehicle offence** paragraph (c): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **moving vehicle offence** paragraph (d): added, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -807,11 +811,12 @@ used on a road for the purpose of traffic control
 - Section 2(1) **optometrist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **organised criminal activity**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **outputs**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **over-dimension offence**: inserted, on 11 August 2017, by [section 46(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **parking**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **parking offence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **parking warden**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **parking warden**: amended, on 10 May 2011, by [section 4(7)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **parking warden** second definition: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **parking warden** second definition: repealed, on 11 August 2017, by [section 89(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **passenger service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **passenger service** paragraph (b)(iii): amended, on 10 May 2011, by [section 4(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **passenger service licence**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -843,6 +848,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **Registrar**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **rental service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **rental service** paragraph (b): amended, on 11 August 2017, by [section 46(8)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **rental service licence**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rental service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rest time**: inserted, on 1 October 2007, by [section 4(5)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -890,6 +896,18 @@ used on a road for the purpose of traffic control
 - Section 2(2): amended, on 29 December 2001, by [section 4(4)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(3): amended, on 10 May 2011, by [section 4(21)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(5): added, on 10 May 2011, by [section 4(22)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="DLM7417119"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM435679) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 11 August 2017, by [section 4](../2017/34-land-transport-amendment-act-2017.md#DLM6960725) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -981,7 +999,15 @@ This Act binds the Crown.
 
 (4) Evidence of vehicle inspection must be displayed on the vehicle to which it applies.
 
+(5) A certificate of loading must be displayed on the vehicle to which it applies if required by the rules.
+
 1986 No 6 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(5): inserted, on 11 August 2017, by [section 47](../2017/34-land-transport-amendment-act-2017.md#DLM6960804) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM434511"></a>
 
@@ -1156,27 +1182,43 @@ A person who is required by or under this Act to give any specified information,
 
 <a id="DLM434532"></a>
 
-#### 16 Heavy motor vehicles not to be overloaded
+#### 16 Heavy motor vehicles not to be overloaded or in breach of dimension requirements
 
-A person operating a heavy motor vehicle or combination of vehicles may not operate the vehicle or vehicles in breach of the prescribed maximum gross weight limits for motor vehicles or prescribed maximum weight limits for axles or groups of axles of motor vehicles.
+(1) A person operating a heavy motor vehicle or combination of vehicles must not operate the vehicle or combination of vehicles in breach of any of the following:
 
-1962 No 135 [s 69B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+- (a) the prescribed maximum mass limits for axles:
+- (b) the prescribed maximum mass limits for axle sets:
+- (c) the prescribed maximum mass limits for groups of axles:
+- (d) the prescribed maximum gross mass limits for motor vehicles.
 
-<a id="DLM3820233"></a>
+(2) A person must not operate a heavy motor vehicle or combination of vehicles if the vehicle or combination of vehicles exceeds the gross vehicle mass for that vehicle or vehicles.
 
-#### 16A Restriction of heavy traffic on roads
-
-(1) The Agency (in relation to a State highway, the control of which has not been delegated to a territorial authority under [Part 4](../1989/75-transit-new-zealand-act-1989.md#DLM175231) of the Government Roading Powers Act 1989) or another road controlling authority (in relation to any road under its control) may, by public notice, direct that any heavy traffic, or any specified kind of heavy traffic defined in the notice, may not proceed between any 2 places by way of any road or roads specified in the notice.
-
-(2) A copy of every notice under this section must be displayed in at least 1 prominent position on every road to which the notice applies.
-
-(3) Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who contravenes the requirements of any notice under this section unless the person proves that there was no other way reasonably available for the traffic concerned to proceed.
-
-1962 No 135 [s 70AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+(3) A person must not operate a heavy motor vehicle or combination of vehicles if the vehicle or combination of vehicles breaches prescribed requirements in relation to dimensions.
 
 <details><summary>Amendment history</summary>
 
-- Section 16A: inserted, on 10 May 2011, by [section 8](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231149) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 16: replaced, on 11 August 2017, by [section 48](../2017/34-land-transport-amendment-act-2017.md#DLM6960805) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM3820233"></a>
+
+#### 16A Temporary restriction of heavy traffic on roads
+
+(1) This section applies if a road controlling authority decides on reasonable grounds that there is an urgent risk of either or both of the following:
+
+- (a) damage to a road:
+- (b) danger to the safety of road users.
+
+(2) The road controlling authority may, for a specified period of no more than 6 months, by a road closure sign, direct that any heavy traffic, or any specified kind of heavy traffic, may not proceed between any 2 places by way of any specified road or roads.
+
+(3) A sign referred to in subsection (2) must be displayed in at least 1 prominent position on every road to which the sign applies.
+
+(4) A person commits an offence, and is liable on conviction to a fine not exceeding $1,000, if the person contravenes the requirements of any sign described in subsection (2) unless the person proves that there was no other way reasonably available for the traffic concerned to proceed.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: replaced, on 11 August 2017, by [section 49](../2017/34-land-transport-amendment-act-2017.md#DLM6960807) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -1396,7 +1438,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - (a) controlling, restricting, or prohibiting cruising, including (but not limited to)—
   - (i) specifying the section of road or roads on which cruising is controlled, restricted, or prohibited:
   - (ii) prescribing the period of time that must elapse between each time a driver drives on a specified section of road for the driver to avoid being regarded as cruising:
-- (b) prescribing fines, not exceeding $500, for the breach of any bylaw made under this section.
+- (b) prescribing fines, not exceeding $1,000, for the breach of any bylaw made under this section.
 
 **Vehicle and road use**
 
@@ -1518,6 +1560,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 <details><summary>Amendment history</summary>
 
 - Section 22AB: inserted, on 1 December 2009, by [section 8](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095527) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 22AB(1)(b): amended, on 11 August 2017, by [section 90](../2017/34-land-transport-amendment-act-2017.md#DLM6960896) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 22AB(1)(c) heading: added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(c): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(d): replaced, on 22 July 2015, by [section 11](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542738) of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).
@@ -2488,7 +2531,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 (4) No transport service licence for a transport service operated by any of the following may be suspended or revoked for any reason:
 
-- (a) the Armed Forces; or
+- (a) the New Zealand Defence Force; or
 - (b) Fire and Emergency New Zealand; or
 - (c) the Police; or
 - (d) any emergency service organisation approved by the Agency for the purposes of this section.
@@ -2499,6 +2542,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 - Section 30O: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30O(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30O(4)(a): amended, on 11 August 2017, by [section 50](../2017/34-land-transport-amendment-act-2017.md#DLM6960809) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30O(4)(b): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 30O(4)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -3313,13 +3357,13 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 #### 36AB Contravention of sections 7 and 114
 
-If a person commits an offence specified under [section 35](#DLM434650) or [36](#DLM434651) in a manner that contravenes [sections 7](#DLM434511) and [114](#DLM435105), a court, in sentencing or otherwise dealing with the person for the offence, must treat the contravention of section 114 as an aggravating factor.
-
 <details><summary>Amendment history</summary>
 
-- Section 36AB: inserted, on 1 December 2009, by [section 11](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095538) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 36AB: repealed, on 11 August 2017, by [section 39](../2017/34-land-transport-amendment-act-2017.md#DLM6960784) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM434655"></a>
 
@@ -3454,19 +3498,26 @@ If a person commits an offence specified under [section 35](#DLM434650) or [36](
 
 <a id="DLM434669"></a>
 
-#### 43 Overloading offences
+#### 43 Overloading and over-dimension offences
 
-(1) A person operating a heavy motor vehicle or combination of vehicles commits an infringement offence if the person operates the vehicle or combination of vehicles in breach of the applicable prescribed maximum gross weight limits for motor vehicles or prescribed maximum weight limits for axles or groups of axles of motor vehicles.
+(1) A person operating a heavy motor vehicle or combination of vehicles commits an infringement offence if the vehicle or combination of vehicles breaches any of the following:
 
-(2) Separate offences are committed in respect of every axle, every group of axles, and the total number of axles of a heavy motor vehicle or combination of vehicles, if the weight on that axle or axles exceeds the relevant prescribed maximum gross weight limit or prescribed maximum weight limit.
+- (a) the prescribed maximum mass limits for axles:
+- (b) the prescribed maximum mass limits for axle sets:
+- (c) the prescribed maximum mass limits for groups of axles:
+- (d) the prescribed maximum gross mass limits for motor vehicles.
 
-(3) If a person commits an infringement offence against this section, the person must pay the penalty prescribed by the regulations.
+(2) Separate offences are committed in respect of every axle, axle set, group of axles, and the total number of axles of a heavy motor vehicle or combination of vehicles if the mass on that axle or those axles exceeds the relevant prescribed maximum gross mass limit or prescribed maximum mass limit.
 
-1962 No 135 [s 69B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+(3) A person operating a heavy motor vehicle or combination of vehicles commits an infringement offence if the vehicle or combination of vehicles breaches the prescribed requirements in relation to dimensions.
+
+(4) A person operating a heavy motor vehicle or combination of vehicles commits an infringement offence if the vehicle or combination of vehicles exceeds the gross vehicle mass for that vehicle or vehicles.
+
+(5) If a person commits an infringement offence against this section, the person must pay the penalty prescribed by the regulations.
 
 <details><summary>Amendment history</summary>
 
-- Section 43(3): amended, on 10 May 2011, by [section 22](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231183) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 43: replaced, on 11 August 2017, by [section 51](../2017/34-land-transport-amendment-act-2017.md#DLM6960810) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3603,24 +3654,24 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (1) A person commits an offence if the person—
 
-- (aa) is the driver of a vehicle that is stopped and fails to remain stopped in accordance with [section 114(2A)](#DLM435105); or
+- (aa) *\[Repealed\]*
 - (a) removes, obscures, or renders indistinguishable a notice affixed to a vehicle under [section 115](#DLM435107), unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under [section 96(1B)](#DLM435033)) the direction requiring the vehicle not to be driven on a road has been cancelled under [section 102(3)(b)](#DLM435070) or [section 110(3)(a)(ii)](#DLM435089) or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
 - (b) drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under [section 96(1D)](#DLM435033)) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
-- (c) fails or refuses to comply with any lawful requirement, direction, notice, request, or prohibition given to or imposed on him or her under this Act by an enforcement officer or a dangerous goods enforcement officer; or
+- (c) fails or refuses to comply with any lawful requirement, direction, notice, request, or prohibition given to or imposed on him or her under this Act by an enforcement officer or a dangerous goods enforcement officer (except for any described in [section 52A](#DLM7413508)); or
 - (d) whether or not he or she is the person to whom the direction was given, knowingly drives a heavy motor vehicle on a road in breach of a direction given by an enforcement officer under [section 128](#DLM435128).
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 
-(3) If a person is convicted of an offence against [section 114](#DLM435105) and has previously been convicted of an offence against section 114 or, while failing to comply with section 114, exceeded the applicable speed limit or operated a motor vehicle in an otherwise dangerous manner, a court must order the person to be disqualified from holding or obtaining a driver licence for 3 months.
+(3) *\[Repealed\]*
 
-(4) If a person is convicted for a third or subsequent offence against [section 114](#DLM435105),—
+(4) *\[Repealed\]*
 
-- (a) the maximum penalty is imprisonment for a term not exceeding 3 months; and
-- (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year.
+(5) *\[Repealed\]*
 
-(5) A disqualification ordered under subsection (3) or (4) is cumulative on, and not concurrent with, any other disqualification that a court may order in respect of the incident that gave rise to the person's conviction under [section 114](#DLM435105).
+(6) A person commits an offence if the person, in response to any request for information by an enforcement officer under [section 118](#DLM435112) and without reasonable excuse,—
 
-(6) A person commits an offence if the person fails or refuses to provide information or provides false information with respect to any request for information made by an enforcement officer under [section 118](#DLM435112).
+- (a) fails or refuses to provide information; or
+- (b) provides false or misleading information.
 
 (7) The maximum penalty on conviction for an offence against subsection (6) is a fine not exceeding $20,000.
 
@@ -3630,16 +3681,55 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
-- Section 52(1)(aa): inserted, on 22 June 2005, by [section 30(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352563) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 52(1)(aa): repealed, on 11 August 2017, by [section 40(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(1)(a): amended, on 16 January 2006, by [section 30(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352563) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 52(1)(a): amended, on 2 May 2003, by [section 7(a)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187885) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 52(1)(b): amended, on 2 May 2003, by [section 7(b)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187885) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 52(3): added, on 1 December 2009, by [section 12](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095540) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 52(4): added, on 1 December 2009, by [section 12](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095540) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 52(5): added, on 1 December 2009, by [section 12](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095540) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 52(6): added, on 1 December 2009, by [section 12](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095540) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 52(1)(c): amended, on 11 August 2017, by [section 40(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 52(3): repealed, on 11 August 2017, by [section 40(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 52(4): repealed, on 11 August 2017, by [section 40(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 52(5): repealed, on 11 August 2017, by [section 40(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 52(6): replaced, on 11 August 2017, by [section 40(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960785) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 52(7): added, on 1 December 2009, by [section 12](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095540) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 52(8): added, on 1 December 2009, by [section 12](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095540) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+
+</details>
+
+<a id="DLM7413508"></a>
+
+#### 52A Contravention of section 114
+
+(1) A person commits an offence if the person—
+
+- (a) is the driver of a vehicle that fails to stop—
+  - (i) as soon as practicable when signalled or requested to stop under [section 114(1)](#DLM435105); or
+  - (ii) when required to stop under [section 114(2)](#DLM435105); or
+- (b) is the driver of a vehicle that is stopped and fails to remain stopped in accordance with [section 114(2A) or (3)(a)](#DLM435105); or
+- (c) fails or refuses to provide information or provides false or misleading information in response to a demand for information made by an enforcement officer under [section 114(3)(b)](#DLM435105).
+
+(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
+
+(3) If a person is convicted of a first offence against subsection (1)(a) or (b) and committed the offence while exceeding the applicable speed limit or operating a motor vehicle in an otherwise dangerous manner, a court must order the person to be disqualified from holding or obtaining a driver licence for 6 months.
+
+(4) If a person is convicted of a second offence against subsection (1), a court must order the person to be disqualified from holding or obtaining a driver licence for 1 year.
+
+(5) If a person is convicted for a third or subsequent offence against subsection (1),—
+
+- (a) the maximum penalty is imprisonment for a term not exceeding 3 months; and
+- (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 2 years.
+
+(6) A disqualification ordered under subsection (3), (4), or (5) is cumulative on, and not concurrent with, any other disqualification that a court may order in respect of the facts that gave rise to the person’s conviction for an offence described in subsection (1).
+
+(7) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then in relation to that alcohol interlock sentence—
+
+- (a) section 65AH(3) does not apply; and
+- (b) the mandatory disqualification in subsection (3), (4), or (5) is the period of disqualification for the purposes of section 65AE(d).
+
+(8) Subsection (6) does not apply to offending that occurs after the facts that gave rise to the person’s conviction for an offence described in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 52A: inserted, on 11 August 2017, by [section 41](../2017/34-land-transport-amendment-act-2017.md#DLM6960786) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5142,21 +5232,31 @@ The court may require a transport service licence holder to sit, or re-sit, the 
 
 <a id="DLM434870"></a>
 
-#### 79M Penalties for failure to pay passenger service fares
+#### 79M Penalties for failure to pay service fares, etc
 
-(1) A person who fails to pay a passenger service or public transport service fare that he or she is liable to pay commits an infringement offence.
+(1) A person who fails to pay a passenger service fare that the person is liable to pay commits an infringement offence.
 
-(2) The maximum penalty, on conviction for an offence against subsection (1), is a fine not exceeding $500.
+(2) A person commits an infringement offence if, in relation to a public transport service fare that the person is liable to pay, the person—
 
-(3) For the purposes of this section, **public transport service** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003.
+- (a) fails to pay the fare; or
+- (b) fails to provide (in response to an enforcement officer’s direction given in accordance with [section 128F(1)](#DLM7417194)) evidence of having paid the fare.
+
+(3) A person commits an offence if, in relation to a public transport service fare that the person is liable to pay, the person—
+
+- (a) fails to provide (in response to an enforcement officer’s direction given in accordance with [section 128F(2)(a)](#DLM7417194)) the identifying particulars referred to in section 128F(2)(a); or
+- (b) boards, or fails or refuses to disembark, the public transport service in contravention of an enforcement officer’s direction given in accordance with [section 128F(2)(b)](#DLM7417194).
+
+(4) It is a defence to an offence against subsection (1) or (2)(a) or (b) if a person made reasonable attempts to pay the fare and there were no available means of paying.
+
+(5) The maximum penalty on conviction for an offence against subsection (1) or (2)(a) or (b) is a fine not exceeding $500.
+
+(6) The maximum penalty on conviction for an offence against subsection (3)(a) or (b) is a fine not exceeding $1,000.
+
+(7) For the purposes of this section, **public transport service** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 79M: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 79M(1): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 79M(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 79M(3): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 79M(3): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 79M: replaced, on 11 August 2017, by [section 37](../2017/34-land-transport-amendment-act-2017.md#DLM6960777) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5896,26 +5996,34 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - (a) the person has accumulated 100 or more demerit points; and
 - (b) the penalty specified in subsection (3) or (5) has been imposed and takes effect immediately.
 
-(2) The notice given under subsection (1) may be served by—
+(1A) An enforcement officer may also give a notice described in subsection (1) in the circumstances described in that subsection (whether or not the person has received a notice from the Agency).
+
+(2) The notice given under subsection (1) or (1A) may be served, including at the roadside, by—
 
 - (a) the Agency; or
 - (b) a person approved for the purpose by the Agency; or
 - (c) an enforcement officer.
 
-(3) If the person holds a current driver licence, the effect of a notice given under subsection (1) is that the licence—
+(3) If the person holds a current driver licence, the effect of a notice given under subsection (1) or (1A) is that the licence—
 
-- (a) is suspended for a period of 3 months or, if longer than 3 months, the period calculated under section 90A; and
+- (a) is suspended for a period of 3 months; and
 - (b) remains of no effect when the period of suspension ends until the person applies to the Agency to have the licence reinstated and the Agency reinstates the licence.
 
 (4) A person whose driver licence has been suspended under subsection (3) may not hold or obtain a driver licence while the suspension is in force.
 
-(5) If the person does not hold a current driver licence, the person is disqualified from holding or obtaining a driver licence for a period of 3 months or, if longer than 3 months, the period calculated under section 90A.
+(5) If the person does not hold a current driver licence, the person is disqualified from holding or obtaining a driver licence for a period of 3 months.
 
 (6) A suspension or disqualification under this section begins on the date specified in the notice, which may not be earlier than the date on which the notice is served on the person.
 
 <details><summary>Amendment history</summary>
 
 - Section 90: substituted, on 10 May 2011, by [section 53(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231222) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 90(1A): inserted, on 11 August 2017, by [section 91(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(2): amended, on 11 August 2017, by [section 91(2)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(2): amended, on 11 August 2017, by [section 91(2)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(3): amended, on 11 August 2017, by [section 91(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(3)(a): amended, on 11 August 2017, by [section 91(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 90(5): amended, on 11 August 2017, by [section 91(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960897) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -6291,8 +6399,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 (2) A notice under this section must—
 
 - (a) be in a form prescribed by regulations made under this Act or in a form to the same effect; and
-- (b) tell the person to whom it is given that his or her driver licence is suspended for 28 days; and
-- (c) require the person to immediately surrender his or her driver licence to the enforcement officer; and
+- (b) tell the person to whom it is given that the person is suspended from holding or obtaining a driver licence for 28 days; and
+- (c) require the person to immediately surrender any driver licence that the person has to the enforcement officer; and
 - (d) outline the person's rights of appeal under [sections 101](#DLM435069) and [109](#DLM435088).
 
 (3) A suspension under this section starts immediately after the notice is given to the person to whom it applies.
@@ -6328,6 +6436,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 95(1A): inserted, on 29 December 2001, by [section 10(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128664) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by [section 49(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)(b): amended, on 16 January 2006, by [section 49(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(2)(b): amended, on 11 August 2017, by [section 92(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960898) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 95(2)(c): amended, on 11 August 2017, by [section 92(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960898) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 95(6)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 95(8): added, on 29 December 2001, by [section 10(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128664) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(8)(a): amended, on 16 January 2006, by [section 49(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -6377,7 +6487,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
     - (A) breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
     - (B) blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood; or
     - (C) failed or refused to undergo a blood test, after having been required or requested to do so under [section 72](#DLM434833) or [section 73](#DLM434836); and
-  - (ii) had received convictions for 2 or more previous offences against any of [sections 56(1) or (2)](#DLM434692), [57](#DLM434696), 57AA, [57A](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1) or (2)](#DLM434807) within the last 4 years.
+  - (ii) had received convictions for 2 or more previous offences against any of [sections 56(1) or (2)](#DLM434692), [57](#DLM434696), [57AA](#DLM4738719), [57A](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1) or (2)](#DLM434807) within the last 4 years.
 
 (1AA) An enforcement officer must, if practicable, seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that—
 
@@ -6389,7 +6499,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (a) operated the vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of [section 22A(1)](#DLM434542); or
 - (b) without reasonable excuse, operated the vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](#DLM434542).
 
-(1AB) An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person driving the vehicle has failed to stop as signalled, requested, or required under [section 114(1) or (2)](#DLM435105).
+(1AB) An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person driving the vehicle has failed to stop (or remain stopped) as signalled, requested, or required under [section 114](#DLM435105).
 
 (1B) An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under subsection (1A) must, by means of a notice in the form approved for the purposes of [section 115(1)](#DLM435107), direct that the vehicle is not to be driven on a road.
 
@@ -6445,7 +6555,11 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (6) A vehicle to which a notice under this section relates must be released to the owner if—
 
-- (a) the Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A) or (1AA) or failed to stop in the circumstances referred to in subsection (1AB), or such proceedings have been taken and the person is acquitted; and
+- (a) the Police have decided not to take any of the following proceedings (or if proceedings have been taken and the person is acquitted):
+  - (i) proceedings against a person who drove the vehicle in circumstances referred to in subsection (1):
+  - (ii) proceedings against a person who operated the vehicle in circumstances referred to in subsection (1AA) or (1A):
+  - (iii) in relation to a vehicle driven by a person who failed to stop (or remain stopped) in the circumstances referred to in subsection (1AB), proceedings against that person:
+  - (iv) in relation to a vehicle driven by a person who failed to stop (or remain stopped) in the circumstances referred to in subsection (1AB), proceedings against a person (if any) who has not provided the information requested under [section 118(4)](#DLM435112); and
 - (b) the vehicle has not been—
   - (i) released; or
   - (ii) seized under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
@@ -6455,6 +6569,11 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 - (a) the blood test shows that he or she had a blood alcohol concentration of, or less than, 80 milligrams of alcohol per 100 millilitres of blood; and
 - (b) the vehicle has not already been released.
+
+(6B) A vehicle to which subsection (1AB) applies may be released to the owner if the owner—
+
+- (a) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
+- (b) has provided the information requested under [section 118(4)](#DLM435112).
 
 (7) Nothing in this section authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
@@ -6478,6 +6597,8 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 96(1A): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by [section 22(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1AB): inserted, on 1 December 2009, by [section 22(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(1AB): amended, on 11 August 2017, by [section 42(1)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 96(1AB): amended, on 11 August 2017, by [section 42(1)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 96(1B): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1C): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1D): inserted, on 2 May 2003, by [section 8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
@@ -6488,10 +6609,10 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 96(2A): inserted, on 1 December 2009, by [section 22(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4): substituted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4A): inserted, on 1 December 2009, by [section 22(6)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96(6)(a): amended, on 1 December 2009, by [section 22(7)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095544) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96(6)(a): amended, on 2 May 2003, by [section 8(4)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(6)(a): replaced, on 11 August 2017, by [section 42(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 96(6)(b): substituted, on 23 July 2011, by [section 8](../2011/31-land-transport-amendment-act-2011.md#DLM3556234) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 96(6A): inserted, on 16 January 2006, by [section 50(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(6B): inserted, on 11 August 2017, by [section 42(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960788) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 96(8)(a): amended, on 16 January 2006, by [section 50(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b): amended, on 16 January 2006, by [section 50(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -6939,8 +7060,13 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (c) the owner did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
 - (d) the owner took all reasonable steps to prevent the driver from driving the vehicle; or
 - (e) the driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
-- (f) if [section 96(1A), (1AA), or (1AB)](#DLM435033) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), or [114(1) or (2)](#DLM435105) (whichever applies); or
-- (g) if [section 96(1A), (1AA), or (1AB)](#DLM435033) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), or [114(1) or (2)](#DLM435105) (whichever applies); or
+- (f) if [section 96(1A), (1AA), or (1AB)](#DLM435033) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), or [114](#DLM435105) (whichever applies); or
+- (g) if [section 96(1A), (1AA), or (1AB)](#DLM435033) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](#DLM434542), [22AF](#DLM2609710), or [114](#DLM435105) (whichever applies); or
+- (ga) if [section 96(1AB)](#DLM435033) applies, the owner—
+  - (i) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
+  - (ii) either—
+    - (A) did not know, and could not reasonably have been expected to know, the identity of the driver; or
+    - (B) has otherwise provided the information requested under [section 118(4)](#DLM435105); or
 - (h) if [section 96A](#DLM435045) applies, the owner did not know, and could not reasonably have been expected to know, that the operator of the transport service in which the vehicle was being used—
   - (i) was disqualified from holding a transport service licence; or
   - (ii) had the relevant transport service licence suspended or revoked; or
@@ -6967,7 +7093,10 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 102(1)(b): amended, on 1 October 2007, by [section 56(2)(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(1)(e): amended, on 2 May 2003, by [section 9(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 102(1)(f): substituted, on 1 December 2009, by [section 27(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475708) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 102(1)(f): amended, on 11 August 2017, by [section 43(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960789) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 102(1)(g): substituted, on 1 December 2009, by [section 27(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475708) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 102(1)(g): amended, on 11 August 2017, by [section 43(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960789) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 102(1)(ga): inserted, on 11 August 2017, by [section 43(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960789) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 102(1)(h): added, on 1 October 2007, by [section 56(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352941) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(2): amended, on 1 December 2009, by [section 27(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475708) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 102(3): substituted, on 2 May 2003, by [section 9(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
@@ -7407,7 +7536,7 @@ that person may appeal to the District Court against the refusal of the Agency t
 
 #### 113A Power to inspect records
 
-(1) For the purpose of ascertaining whether this Act has been or is being complied with by any person to whom this Act applies, any enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may require that person to produce without delay for inspection all relevant books or records in that person's possession or over which that person has control, including (but not limited to) logbooks, records associated with logbooks, financial records relating to expenditure on fuel, invoices, vehicle maintenance records, depreciation records for vehicles, time and wage records, and waybills.
+(1) For the purpose of ascertaining whether this Act has been or is being complied with by any person to whom this Act applies, any enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may require that person to produce without delay for inspection all relevant books or records in that person's possession or over which that person has control, including (but not limited to) records kept under [section 65](../2012/1-road-user-charges-act-2012.md#DLM3395034) of the Road User Charges Act 2012, logbooks, records associated with logbooks, financial records relating to expenditure on fuel, invoices, vehicle maintenance records, depreciation records for vehicles, time and wage records, and waybills.
 
 (2) The enforcement officer may take extracts from or make copies of any books or records so produced.
 
@@ -7416,6 +7545,7 @@ that person may appeal to the District Court against the refusal of the Agency t
 <details><summary>Amendment history</summary>
 
 - Section 113A: inserted, on 1 October 2007, by [section 63](../2005/77-land-transport-amendment-act-2005.md#DLM352951) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 113A(1): amended, on 11 August 2017, by [section 52](../2017/34-land-transport-amendment-act-2017.md#DLM6960812) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -7547,7 +7677,7 @@ must release the vehicle to that person immediately.
 
 <a id="DLM435112"></a>
 
-#### 118 Owner or hirer or licence holder to give information as to identity of driver or passenger
+#### 118 Requirement to give information as to identity of driver or passenger
 
 (1) If an enforcement officer has reasonable cause to believe that the driver of a vehicle has committed an offence while in charge of the vehicle, the officer may request the owner or hirer of the vehicle to give all information in his or her possession or obtainable by him or her which may lead to the identification and apprehension of the driver of the vehicle.
 
@@ -7555,9 +7685,9 @@ must release the vehicle to that person immediately.
 
 (3) A request under subsection (1) or subsection (2) or subsection (6) may be made orally or in writing and the owner or hirer or licence holder (as the case may be) must comply with the request within 14 days.
 
-(4) If a vehicle has been used to flee a Police pursuit, an enforcement officer may request the owner of the vehicle to give all information in his or her possession or obtainable by him or her which may lead to the identification and apprehension of the driver, and the owner must give the officer that information immediately.
+(4) If a vehicle failed to stop or remain stopped in contravention of [section 114](#DLM435105), an enforcement officer may request the owner or hirer of the vehicle to give all information in his or her possession or obtainable by him or her which may lead to the identification and apprehension of the driver, and the owner or hirer must give the officer that information immediately.
 
-(5) Subsection (4) does not apply if the owner has been arrested or detained in relation to the suspected offence.
+(5) Subsection (4) does not apply if the owner or hirer has been arrested or detained in relation to the suspected offence.
 
 (6) If the holder of a transport service licence employs any person to drive a vehicle under that licence, the licence holder, on being informed of any offence alleged to have been committed by that person or by a person driving a vehicle being used under the licence, and on being requested to do so by an enforcement officer, must supply in writing the full name and address of the driver.
 
@@ -7565,9 +7695,12 @@ must release the vehicle to that person immediately.
 
 <details><summary>Amendment history</summary>
 
-- Section 118 heading: amended, on 1 October 2007, by [section 66(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 118 heading: replaced, on 11 August 2017, by [section 44(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 118(3): amended, on 1 October 2007, by [section 66(2)(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 118(3): amended, on 1 October 2007, by [section 66(2)(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 118(4): amended, on 11 August 2017, by [section 44(2)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 118(4): amended, on 11 August 2017, by [section 44(2)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 118(5): amended, on 11 August 2017, by [section 44(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960790) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 118(6): added, on 1 October 2007, by [section 66(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 118 compare note: substituted, on 1 October 2007, by [section 66(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352955) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -7659,10 +7792,10 @@ must release the vehicle to that person immediately.
 (1) An enforcement officer may exercise all or any of the powers conferred by subsection (2) if he or she believes on reasonable grounds that—
 
 - (a) either—
-  - (i) a person who is for the time being in charge of a motor vehicle, because of his or her physical or mental condition (however arising),—
-    - (A) is incapable of having proper control of the vehicle; or
-    - (B) does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under [section 71A](#DLM2507824); or
-    - (C) fails or refuses to undergo a compulsory impairment test when required to do so under [section 71A](#DLM2507824); or
+  - (i) a person who is for the time being in charge of a motor vehicle,—
+    - (A) because of his or her physical or mental condition (however arising), is incapable of having proper control of the vehicle; or
+    - (B) has not completed a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under [section 71A](#DLM2507824); or
+    - (C) has failed or refused to undergo a compulsory impairment test when required to do so under [section 71A](#DLM2507824); or
   - (ii) the requirements of any enactment concerning work time or rest time are not being complied with; and
 - (b) in all the circumstances, the direction or prohibition or action is necessary in the interests of that person or of any other person or of the public.
 
@@ -7682,7 +7815,7 @@ must release the vehicle to that person immediately.
 <details><summary>Amendment history</summary>
 
 - Section 121 heading: amended, on 10 May 2011, by [section 70](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231246) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 121(1)(a)(i): substituted, on 1 November 2009, by [section 23](../2009/17-land-transport-amendment-act-2009.md#DLM2014947) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 121(1)(a)(i): replaced, on 11 August 2017, by [section 93](../2017/34-land-transport-amendment-act-2017.md#DLM6960900) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 121(1)(a)(ii): amended, on 1 October 2007, by [section 68](../2005/77-land-transport-amendment-act-2005.md#DLM352957) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 121(3): amended, on 1 December 2014, by [section 14](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735723) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 
@@ -7728,12 +7861,12 @@ must release the vehicle to that person immediately.
 
 <a id="DLM435118"></a>
 
-#### 123 Enforcement officer may seize and impound vehicle for up to 7 days where serious accident or hit and run offence or for failure to stop
+#### 123 Enforcement officer may seize and impound vehicle for up to 7 days in relation to certain offences
 
 (1) An enforcement officer may seize and impound a motor vehicle for such period (which may not exceed 7 days) as is necessary to preserve evidence (or to enable a scientific examination of evidence) or to establish the cause of a serious traffic accident, if the officer believes on reasonable grounds that—
 
 - (a) the vehicle has been involved in a serious traffic accident or a hit and run offence; or
-- (b) the driver has failed to stop in contravention of a signal or request made under [section 114(1) or (2)](#DLM435105).
+- (b) a driver has failed to stop (or remain stopped) as signalled, requested, or required under [section 114](#DLM435105).
 
 (2) [Section 96(4)](#DLM435033) and [section 97](#DLM435046) (other than subsections (2) to (4)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
 
@@ -7747,6 +7880,8 @@ must release the vehicle to that person immediately.
 
 <details><summary>Amendment history</summary>
 
+- Section 123 heading: amended, on 11 August 2017, by [section 45(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960791) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 123(1)(b): replaced, on 11 August 2017, by [section 45(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960791) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 123(3): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 123(3): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -7782,46 +7917,67 @@ An enforcement officer may, at a reasonable time, exercise all or any of the fol
 (3) Except where the driver has failed to stop when directed under subsection (4), nothing in subsection (1) authorises an enforcement officer to direct the driver or person in charge, in order to drive the vehicle to a site or weighing device, to travel a distance that would increase the total length of the journey by—
 
 - (a) more than 5 km; or
-- (b) more than 20 km, if the officer has good cause to suspect that the driver has detoured from the normal route for the purpose of avoiding being required to have the weight of the vehicle or on any axle of the vehicle measured.
+- (b) more than 10 km, if the site where the vehicle has been brought to a stop is unsuitable for weighing the vehicle because—
+  - (i) doing so may pose a safety risk to other road users or to the enforcement officer; or
+  - (ii) the site is not level enough for accurate weighing.
 
-(4) The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words “ALL TRUCKS STOP” or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
+(4) The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign specifying that that particular vehicle or vehicles of that vehicle’s class must stop or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 125(1)(c): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 125(3)(b): replaced, on 11 August 2017, by [section 53(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960813) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 125(4): amended, on 11 August 2017, by [section 53(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960813) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
 <a id="DLM435126"></a>
 
-#### 126 Off-loading of overweight vehicle
+#### 126 Off-loading of overloaded vehicle
 
 (1) An enforcement officer must direct the driver of a heavy motor vehicle or transport service vehicle on a road to keep the vehicle stopped or remove it to a place of safety approved by the officer and remain stopped there, if—
 
-- (a) the weight of a heavy motor vehicle or transport service vehicle on a road is measured by, or at the direction of, an enforcement officer; and
-- (b) the gross weight of the vehicle, or the weight on a wheel, axle, or group of axles of the motor vehicle, exceeds by 10% or more—
-  - (i) a prescribed weight restriction applicable to that motor vehicle; or
-  - (ii) a weight or loading restriction specified in the vehicle's certificate of loading.
+- (a) the mass of a heavy motor vehicle or transport service vehicle on a road is measured by, or at the direction of, an enforcement officer; and
+- (b) the gross mass of the vehicle, or the mass on a wheel, axle, or group of axles of the motor vehicle, exceeds by at least 10% or by 2 000 kg (whichever is the lesser)—
+  - (i) a prescribed mass restriction applicable to that motor vehicle; or
+  - (ii) a mass or loading restriction specified in the vehicle's certificate of loading.
 
 (2) The vehicle must remain at the place to which it is directed under subsection (1) until either—
 
-- (a) part of the load is removed or the load rearranged so as to reduce the gross weight and the weight on every wheel, every axle, and every group of axles of the motor vehicle to not more than—
-  - (i) the maximum prescribed weight applicable to that motor vehicle; and
-  - (ii) a weight or loading restriction specified in the vehicle's certificate of loading; or
+- (a) part of the load is removed or the load rearranged so as to reduce the gross mass and the mass on every wheel, every axle, and every group of axles of the motor vehicle to not more than—
+  - (i) the maximum prescribed mass applicable to that motor vehicle; and
+  - (ii) a mass or loading restriction specified in the vehicle's certificate of loading; or
 - (b) a permit in writing is issued under this Act to permit the motor vehicle to proceed along a road with its load.
 
 (3) If a motor vehicle stopped under subsection (1) is a passenger service vehicle, and a suitable alternative vehicle is available within a reasonable time, the passengers must be transferred to that alternative vehicle; but, if a suitable alternative vehicle is not available within a reasonable time, the passenger service vehicle must be permitted to proceed at a low speed, under the escort of an enforcement officer, to a safe location that is suitable for handling the passengers and has adequate communications facilities.
 
 (4) If—
 
-- (a) the weight of a heavy motor vehicle approaching a bridge for which a weight restriction has been prescribed is measured by or at the direction of an enforcement officer; and
-- (b) the gross weight of the motor vehicle, or the weight on any wheel, axle, or group of axles of the motor vehicle, exceeds by 10% or more any weight restriction for that bridge,—
+- (a) the mass of a heavy motor vehicle approaching a bridge for which a mass restriction has been prescribed is measured by or at the direction of an enforcement officer; and
+- (b) the gross mass of the motor vehicle, or the mass on any wheel, axle, or group of axles of the motor vehicle, exceeds by at least 10% or by 2 000 kg (whichever is the lesser) any mass restriction for that bridge,—
 
-the enforcement officer must, by direction given to the driver or person in charge of the motor vehicle, direct that the motor vehicle may not be driven on to the bridge until the load or part of the load is removed so as to reduce the gross weight and the weight on every wheel, every axle, and every group of axles to not more than the maximum prescribed for that bridge, or until a permit in writing has been issued under this Act permitting that motor vehicle to proceed on to that bridge with its load.
+the enforcement officer must, by direction given to the driver or person in charge of the motor vehicle, direct that the motor vehicle may not be driven on to the bridge until the load or part of the load is removed so as to reduce the gross mass and the mass on every wheel, every axle, and every group of axles to not more than the maximum prescribed for that bridge, or until a permit in writing has been issued under this Act permitting that motor vehicle to proceed on to that bridge with its load.
 
 (5) Subsection (4) overrides subsection (3).
 
 1962 No 135 [s 69A(2), (2AA), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 126 heading: amended, on 11 August 2017, by [section 54(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(1)(a): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(1)(b): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(1)(b): amended, on 11 August 2017, by [section 54(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(1)(b)(i): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(1)(b)(ii): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(2)(a): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(2)(a)(i): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(2)(a)(ii): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(4)(a): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(4)(b): amended, on 11 August 2017, by [section 54(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 126(4)(b): amended, on 11 August 2017, by [section 54(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960814) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM435127"></a>
 
@@ -7973,6 +8129,23 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 </details>
 
+<a id="DLM7417194"></a>
+
+#### 128F Powers of enforcement officers in relation to public transport service fares
+
+(1) An enforcement officer may direct a person to provide evidence that the person has paid a public transport service fare that the person is liable to pay.
+
+(2) If a person fails to provide evidence of payment after a direction is given under subsection (1), the enforcement officer may—
+
+- (a) direct the person to provide the person’s full name, full address, telephone number, and date of birth; and
+- (b) direct the person not to board, or direct the person to disembark, the public transport service concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 128F: inserted, on 11 August 2017, by [section 38](../2017/34-land-transport-amendment-act-2017.md#DLM6960780) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
 ### Dangerous goods
 
 <a id="DLM435132"></a>
@@ -7991,6 +8164,15 @@ Any enforcement officer who is in uniform or who produces evidence of identity a
 
 until the officer is satisfied that the breach has been rectified.
 
+(2A) An enforcement officer or a dangerous goods enforcement officer may give such reasonable directions as are necessary in relation to the loading or unloading of the vehicle or the packing or unpacking of any thing to ensure compliance with the rules or otherwise to ensure safety in relation to the transportation of dangerous goods.
+
+(2B) Every enforcement officer or dangerous goods enforcement officer exercising any of the powers conferred under this section must, at the time of exercising that power, and thereafter on request, produce—
+
+- (a) evidence of that person's appointment as an officer; and
+- (b) evidence of that person's identity.
+
+(2C) An enforcement officer or a dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or an animal to assist the officer with an inspection, and a person assisting the officer has the powers conferred on an officer by this section.
+
 (3) Nothing in this section limits or affects the privilege against self incrimination.
 
 1962 No 135 [s 70I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
@@ -7998,6 +8180,9 @@ until the officer is satisfied that the breach has been rectified.
 <details><summary>Amendment history</summary>
 
 - Section 129(1): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 129(2A): inserted, on 11 August 2017, by [section 94](../2017/34-land-transport-amendment-act-2017.md#DLM6960901) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 129(2B): inserted, on 11 August 2017, by [section 94](../2017/34-land-transport-amendment-act-2017.md#DLM6960901) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 129(2C): inserted, on 11 August 2017, by [section 94](../2017/34-land-transport-amendment-act-2017.md#DLM6960901) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -8084,7 +8269,7 @@ until the enforcement officer is satisfied that the breach has been rectified.
 
 #### 132 Inspection powers concerning dangerous goods
 
-For the purposes of [sections 129(1)](#DLM435132), [130(1)](#DLM435134), and [131(1)](#DLM435139), any enforcement officer or dangerous goods enforcement officer, and any person assisting the officer under section 130(5) or section 131(4), may—
+For the purposes of [sections 129(1)](#DLM435132), [130(1)](#DLM435134), and [131(1)](#DLM435139), any enforcement officer or dangerous goods enforcement officer, and any person assisting the officer under [section 129(2C)](#DLM435132), [130(5)](#DLM435134), or [131(4)](#DLM435139), may—
 
 - (a) take samples of a substance; and
 - (b) open containers or packages (including secured or sealed containers or packages) to inspect the contents; and
@@ -8094,6 +8279,12 @@ For the purposes of [sections 129(1)](#DLM435132), [130(1)](#DLM435134), and [13
 - (f) take copies of the documents or information or extracts from those documents or information.
 
 1962 No 135 [ss 70IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [70IB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 132: amended, on 11 August 2017, by [section 95](../2017/34-land-transport-amendment-act-2017.md#DLM6960902) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM435144"></a>
 
@@ -8321,12 +8512,13 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 - (a) by attaching it, or a copy of it, to the vehicle to which the notice relates; or
 - (b) by delivering it, or a copy of it, personally to the person who appears to have committed the infringement offence; or
-- (c) by sending it, or a copy of it, by post addressed to him or her at his or her last known place of residence or business or postal address; or
+- (ba) by delivering it, or a copy of it, personally to the person who appears to be in charge of the vehicle to which the notice relates; or
+- (c) by sending it, or a copy of it, by post addressed to the person who appears to have committed the infringement offence at the person’s last known place of residence or business or postal address; or
 - (d) if the person is a holder of a land transport document, by serving it, or a copy of it, by post on that person at his or her last address for service provided for the purposes of that document.
 
 (3) An infringement notice that—
 
-- (a) is attached to a vehicle under subsection (2)(a) must be treated as having been served when it is attached to the vehicle:
+- (a) is attached to a vehicle under subsection (2)(a) or personally delivered under subsection (2)(ba) must be treated as having been served on every person liable in respect of the alleged offence when it is attached to the vehicle or personally delivered:
 - (b) is sent to a person by post under subsection (2)(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
 
 (4) *\[Repealed\]*
@@ -8344,7 +8536,10 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <details><summary>Amendment history</summary>
 
+- Section 139(2)(ba): inserted, on 11 August 2017, by [section 96(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 139(2)(c): amended, on 11 August 2017, by [section 96(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 139(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139(3)(a): replaced, on 11 August 2017, by [section 96(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960903) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 139(4): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by [section 15](../2011/31-land-transport-amendment-act-2011.md#DLM3850902) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by [section 75](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231254) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -8386,6 +8581,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (f) the time within which the infringement fee may be paid; and
 - (g) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
 - (h) in the case of an alleged infringement offence that is a moving vehicle offence, a summary of the provisions of [section 133](#DLM435145) of this Act; and
+- (ha) in the case of an alleged infringement offence that is a stationary vehicle offence, an outline of the process under [section 133A](#DLM3820350) for transferring liability in relation to the alleged offence; and
 - (i) a statement of the right of the person served with the notice to request a hearing; and
 - (j) a statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
 - (k) any other particulars as are prescribed.
@@ -8402,6 +8598,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 <details><summary>Amendment history</summary>
 
 - Section 140: replaced, on 1 August 2012, by [section 16](../2011/31-land-transport-amendment-act-2011.md#DLM3556239) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 140(1)(ha): inserted, on 11 August 2017, by [section 97](../2017/34-land-transport-amendment-act-2017.md#DLM6960904) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 140(2)(c): amended, on 26 March 2015, by [section 7(1)](../2015/17-land-transport-amendment-act-2015.md#DLM6402935) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Section 140(2)(d): inserted, on 26 March 2015, by [section 7(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402935) of the Land Transport Amendment Act 2015 (2015 No 17).
 
@@ -8602,7 +8799,7 @@ In any proceedings for an offence against [Part 6A](#DLM434857),—
   - (ii) a constable or Police employee who is not a constable; or
   - (iii) an employee or contractor of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*.
 
-(3) A notice given by the Science Minister or the Minister in the *Gazette* for the purposes of subsection (2) may be in like manner amended or revoked at any time.
+(3) *\[Repealed\]*
 
 (4) A certificate issued under subsection (1) sufficiently identifies the weighing device to which it refers if (in the case of a portable wheel weigher) it contains the serial number of the wheel weigher or if (in the case of a weighbridge or site) it refers to the location of the weighbridge or site.
 
@@ -8617,6 +8814,8 @@ In any proceedings for an offence against [Part 6A](#DLM434857),—
 
 is, in the absence of evidence to the contrary, sufficient evidence that the weighing device was accurate on the date of the alleged offence.
 
+(8) In this section, **site** does not include weigh-in-motion technology.
+
 1962 No 135 [s 197](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
@@ -8628,8 +8827,39 @@ is, in the absence of evidence to the contrary, sufficient evidence that the wei
 - Section 147(2)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 147(2)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 147(2)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 147(3): repealed, on 11 August 2017, by [section 55(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960815) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 147(7): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 147(7): amended, on 19 December 2001, by [section 12](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128666) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 147(8): inserted, on 11 August 2017, by [section 55(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960815) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7417406"></a>
+
+#### 147A Certification of accuracy of alternative weighing technology
+
+(1) Alternative weighing technology may be certified as having been tested and found to be accurate if, on a specified date, it was tested and found to be accurate by—
+
+- (a) an Inspector of Weights and Measures; or
+- (b) an accredited person (within the meaning of the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241)); or
+- (c) an employee of a laboratory for the time being approved for the purpose by the Science Minister by notice in the *Gazette*; or
+- (d) any other person who is approved for the purpose by the Minister by notice in the *Gazette*.
+
+(2) A certificate issued under subsection (1) sufficiently identifies the alternative weighing technology to which it refers if it contains the serial number of the technology or if it refers to the location of the technology.
+
+(3) For the purposes of this section, **alternative weighing technology** means technology that—
+
+- (a) is capable of measuring the mass of a vehicle or the mass on each axle of a vehicle; and
+- (b) is not described in [section 147(4)](#DLM435170).
+
+(4) If alternative weighing technology has been certified under subsection (1) on a date not more than 12 months earlier than the date of the use of the technology, the technology—
+
+- (a) may be used to assess whether to investigate a possible offence against this Act or an offence against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) (or any regulations made under those Acts); or
+- (b) may be used to assess whether such an offence has been committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 147A: inserted, on 11 August 2017, by [section 56](../2017/34-land-transport-amendment-act-2017.md#DLM6960817) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -8736,6 +8966,7 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 
 - (a) safety and licensing for any form of transport within the land transport system, including (but not limited to) technical requirements and standards:
 - (b) assisting land transport safety and security, including (but not limited to) personal security:
+- (ba) providing for the appropriate management of infrastructure:
 - (c) assisting economic development:
 - (d) improving access and mobility:
 - (e) protecting and promoting public health:
@@ -8750,6 +8981,7 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 <details><summary>Amendment history</summary>
 
 - Section 152: substituted, on 1 December 2004, by [section 4](../2004/96-land-transport-amendment-act-2004.md#DLM321264) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 152(ba): inserted, on 11 August 2017, by [section 57](../2017/34-land-transport-amendment-act-2017.md#DLM6960820) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 152(g): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -9132,6 +9364,9 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (b) the nature of the particular activity or service for which the rule is being established:
 - (c) the level of risk existing to land transport safety in New Zealand in general:
 - (d) the need to maintain and improve land transport safety and security, including (but not limited to) personal security:
+- (da) the appropriate management of infrastructure, including (but not limited to)—
+  - (i) the impact of vehicles on infrastructure; and
+  - (ii) whether the costs of the use of the infrastructure are greater than the economic value generated by its use:
 - (e) whether the proposed rule—
   - (i) assists economic development:
   - (ii) improves access and mobility:
@@ -9150,6 +9385,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 164(1): repealed, on 10 May 2011, by [section 85(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231269) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 164(2): amended, on 10 May 2011, by [section 85(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231269) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 164(2)(d): substituted, on 1 December 2004, by [section 5](../2004/96-land-transport-amendment-act-2004.md#DLM321267) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 164(2)(da): inserted, on 11 August 2017, by [section 58](../2017/34-land-transport-amendment-act-2017.md#DLM6960821) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 164(2)(e): substituted, on 1 December 2004, by [section 5](../2004/96-land-transport-amendment-act-2004.md#DLM321267) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 164(2)(ea): inserted, on 1 December 2004, by [section 5](../2004/96-land-transport-amendment-act-2004.md#DLM321267) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 164(2)(eb): inserted, on 10 May 2011, by [section 85(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231269) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -9223,6 +9459,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (c) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
 - (d) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case.
 
+(2A) In addition to the factors that must be considered under subsection (2), if the exemption relates to a heavy vehicle, the Agency must have regard to the potential impact on infrastructure (including, for example, potential damage to infrastructure such as roads and the cost of repairing the infrastructure).
+
 (3) The number and nature of exemptions granted under subsection (1) must be notified in the *Gazette* at intervals not longer than 3 months.
 
 (4) Nothing in this section applies in a case where a rule specifically provides that no exemptions are to be granted, but in other cases nothing in the rules limits or affects the Agency’s powers under this section.
@@ -9235,7 +9473,22 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 166(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 166(1): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 166(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 166(2A): inserted, on 11 August 2017, by [section 59](../2017/34-land-transport-amendment-act-2017.md#DLM6960822) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 166(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+<a id="DLM7417411"></a>
+
+#### 166A Agency may grant exemptions to New Zealand Defence Force
+
+(1) The Agency may, if the Agency considers it appropriate and on the conditions the Agency considers appropriate, exempt the New Zealand Defence Force from a specified requirement in a rule made under this Part in relation to a vehicle, a group of vehicles, or a type of vehicle belonging to the Defence Force.
+
+(2) [Section 166(2) to (4)](#DLM435404) applies to an exemption made under this section in the same way as section 166(2) to (4) applies to an exemption made under section 166(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 166A: inserted, on 11 August 2017, by [section 98](../2017/34-land-transport-amendment-act-2017.md#DLM7158319) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -9257,8 +9510,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (i) in the case of an individual, may not exceed $2,000; or
   - (ii) in the case of a body corporate, may not exceed $10,000; or
   - (iii) *\[Repealed\]*
-  - (iv) in the case of an overloading offence, may not exceed $10,000:
-- (f) setting the penalty for each overloading infringement offence against [section 43](#DLM434669):
+  - (iv) in the case of an overloading or over-dimension offence, may not exceed $15,000:
+- (f) setting the penalty for each overloading or over-dimension infringement offence against [section 43](#DLM434669):
 - (fa) setting the infringement fee for a toll offence:
 - (g) setting the number of demerit points to be recorded in relation to offences against this Act or any regulations (which offences are in connection with the driving of a motor vehicle), including regulations—
   - (i) providing for a greater number of demerit points to be recorded in respect of a second or subsequent conviction for an offence:
@@ -9304,6 +9557,9 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - Section 167(1)(e)(iii): repealed, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 167(1)(e)(iv): added, on 22 June 2005, by [section 78(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)(e)(iv): amended, on 11 August 2017, by [section 60(1)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 167(1)(e)(iv): amended, on 11 August 2017, by [section 60(1)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 167(1)(f): amended, on 11 August 2017, by [section 60(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)(fa): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)(i): substituted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ia): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -9336,6 +9592,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 (4) Any regulation under [section 167(1)(j)](#DLM435407) may—
 
 - (a) specify the persons by whom, and to whom, any fees or charges, or both, are payable:
+- (aa) prescribe fees and charges payable, or provide for their fixing (including a means by which they may be calculated and ascertained, or a rate at which they may be calculated or ascertained):
+- (ab) provide for the imposition by the person to whom the fees are payable of reasonable charges in connection with the administration of any payment:
 - (b) prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
 - (c) prescribe, or provide for the fixing of, charges for reimbursement of travelling time, accommodation, and other expenses:
 - (d) provide for the refund, waiver, or rebate or enabling the refund, waiver, or rebate, of any fee or charge, or both:
@@ -9360,6 +9618,8 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 168(1)(c): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 168(1)(c): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 168(2): amended, on 1 October 2007, by [section 79(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352973) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 168(4)(aa): inserted, on 11 August 2017, by [section 99](../2017/34-land-transport-amendment-act-2017.md#DLM6960905) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 168(4)(ab): inserted, on 11 August 2017, by [section 99](../2017/34-land-transport-amendment-act-2017.md#DLM6960905) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 168(5): repealed, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 168(6): repealed, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 
@@ -11013,9 +11273,8 @@ The purposes of the register are to facilitate—
 (1) A motor vehicle must not be operated on a road unless the motor vehicle—
 
 - (a) is registered and licensed in accordance with this Part; and
-- (b) has affixed to it and displayed in the manner prescribed by regulations made under this Part—
-  - (i) the registration plates issued for it; and
-  - (ii) a current licence issued for it and appropriate for its use under [section 244](#DLM3701424).
+- (b) has affixed to it and displayed in the manner prescribed by regulations made under this Part the registration plates issued for it; and
+- (c) has displayed in the manner prescribed by regulations made under this Part a current licence issued for it and appropriate for its use under [section 244](#DLM3701424).
 
 (2) The person registered in respect of a motor vehicle in accordance with this Part must—
 
@@ -11031,6 +11290,8 @@ The purposes of the register are to facilitate—
 <details><summary>Amendment history</summary>
 
 - Section 242: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 242(1)(b): replaced, on 11 August 2017, by [section 100](../2017/34-land-transport-amendment-act-2017.md#DLM6960906) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 242(1)(c): inserted, on 11 August 2017, by [section 100](../2017/34-land-transport-amendment-act-2017.md#DLM6960906) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -11656,7 +11917,8 @@ An enforcement authority may, in relation to infringement offences against regul
     - (D) a statutory declaration by an appropriate person explaining the circumstances in which a certificate, licence, or plate was lost, stolen, damaged, or destroyed:
     - (E) a statutory declaration by the person applying for supplementary plates that states the intended use of the supplementary plates:
     - (F) evidence, from a person authorised by the Registrar, that a vehicle subject to a registration application belongs to a particular class of vehicle and that it complies with the standards applicable to that class:
-  - (iii) the manufacture, issuing, cancellation, refusal to issue, or surrender of licences and registration plates:
+  - (iii) the manufacture, issuing, cancellation, refusal to issue, or surrender of registration plates:
+  - (iiia) the manufacture or production (including electronic production), issuing, cancellation, refusal to issue, or surrender of licences:
   - (iv) the refusal to allocate numbers, letters, or combinations of numbers or letters for use on personalised plates:
 - (b) exempting, or authorising the Registrar to exempt, a motor vehicle or person, or a specified category or class of motor vehicles or persons, from—
   - (i) any specified requirements of this Part or of regulations made under this Part:
@@ -11669,13 +11931,20 @@ An enforcement authority may, in relation to infringement offences against regul
 - (e) prescribing the registration requirements and particulars that the seller and acquirer of a motor vehicle must meet and supply, and the functions of the Registrar if there is a change in the ownership of a registered motor vehicle:
 - (f) permitting, or authorising the Registrar to permit, a change of registered person in a case where more than 1 person owns a motor vehicle and the joint owners wish to change which of them is the registered person:
 - (g) prescribing, or authorising the Registrar to prescribe, the form of certificates of registration or other forms required for the purposes of this Part:
-- (h) prescribing, or authorising the Registrar to prescribe,—
-  - (i) the form, colour, and material of licences and registration plates; and
-  - (ii) the size, shape, and character of the numbers, letters, messages, symbols, distinguishing marks, or slogans to be shown on licences and registration plates; and
-  - (iii) the means to make licences and registration plates easily visible; and
-  - (iv) the number of licences and registration plates to be displayed and the position and manner in which they are to be displayed; and
-  - (v) the eligibility requirements for licences, licence labels, and registration plates; and
-  - (vi) the duration of licences and registration plates:
+- (h) prescribing, or authorising the Registrar to prescribe, in relation to registration plates,—
+  - (i) the form, colour, and material of registration plates; and
+  - (ii) the size, shape, and character of the numbers, letters, messages, symbols, distinguishing marks, or slogans to be shown on registration plates; and
+  - (iii) the means to make registration plates easily visible; and
+  - (iv) the number of registration plates to be displayed and the position and manner in which they are to be displayed; and
+  - (v) the eligibility requirements for registration plates; and
+  - (vi) the duration of registration plates:
+- (ha) prescribing, or authorising the Registrar to prescribe, in relation to licences,—
+  - (i) the form (including electronic form), colour, and material and design of licences; and
+  - (ii) the size, shape, and character of the numbers, letters, messages, symbols, distinguishing marks, or slogans to be shown on licences; and
+  - (iii) the means to make licences easily visible or electronically accessible; and
+  - (iv) the number of licences to be displayed and the position and manner (which may include electronic manner) in which licences are to be displayed; and
+  - (v) the eligibility requirements for licences and licence labels; and
+  - (vi) the duration of licences:
 - (i) specifying the circumstances and conditions in which personalised plates may be sold or otherwise transferred:
 - (j) authorising the Registrar to enter the particulars of a change of ownership of a motor vehicle under section 247 or of personalised plates or of trade plates on the register, even if a party has failed to comply with the requirements of [section 247](#DLM3701446) or any regulations made under this Part, and prescribing the circumstances in which such particulars may be entered:
 - (k) specifying offences for the purposes of this Part:
@@ -11728,6 +11997,10 @@ An enforcement authority may, in relation to infringement offences against regul
 <details><summary>Amendment history</summary>
 
 - Section 269: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 269(1)(a)(iii): replaced, on 11 August 2017, by [section 101(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960907) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 269(1)(a)(iiia): inserted, on 11 August 2017, by [section 101(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960907) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 269(1)(h): replaced, on 11 August 2017, by [section 101(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960907) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 269(1)(ha): inserted, on 11 August 2017, by [section 101(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960907) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)(sa): inserted, on 1 December 2009, by [section 36](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2353707) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
 </details>
@@ -11932,6 +12205,38 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 - Section 275: inserted, on 1 May 2011, by [section 32(18)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
+
+<a id="DLM7417424"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#DLM7417119)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 11 August 2017, by [section 109(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7417426"></a>
+
+## Part 1 Provisions relating to Land Transport Amendment Act 2017
+
+<a id="DLM7417427"></a>
+
+#### 1 Interpretation
+
+In this Part, **amendment Act** means the [Land Transport Amendment Act 2017](../2017/34-land-transport-amendment-act-2017.md#DLM6960703).
+
+### Heavy vehicles
+
+<a id="DLM7417429"></a>
+
+#### 6 Existing notices given under section 16A to have continuing effect
+
+(1) Notices given under [section 16A](../2017/34-land-transport-amendment-act-2017.md#DLM6960808) before [subpart 4](../2017/34-land-transport-amendment-act-2017.md#DLM6960792) of Part 1 of the amendment Act comes into force continue to have effect as if that subpart had not come into force.
+
+(2) Subclause (1) applies until the close of the day that is 12 months after [subpart 4](../2017/34-land-transport-amendment-act-2017.md#DLM6960792) of Part 1 of the amendment Act comes into force.
 
 <a id="DLM435679"></a>
 
@@ -12305,6 +12610,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport Amendment Act 2017](../2017/34-land-transport-amendment-act-2017.md#DLM6960703) (2017 No 34)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
