@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 11 August 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -2792,6 +2792,18 @@ A pedestrian or rider of a mobility device or wheeled recreational device must n
 
 SR 1976/227 [r 55](../1976/227-traffic-regulations-1976.md#DLM51520)
 
+<a id="DLM7410600"></a>
+
+#### 11.6A Washing of vehicles
+
+A pedestrian must not wash or offer to wash a vehicle, or part of a vehicle, on a road unless the vehicle is legally parked.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.6A: inserted, on 11 August 2017, by [section 108(2)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7387503) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
 ### Cyclists and moped drivers
 
 <a id="DLM303674"></a>
@@ -3099,6 +3111,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 108](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7387503)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
