@@ -10,9 +10,9 @@ gazetted: "1974-08-29"
 
 # Heavy Motor Vehicle Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 11 August 2017
 
 Denis Blundell, Governor-General
 
@@ -54,7 +54,7 @@ Pursuant to [sections 77](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **controlling authority**, in relation to any road, means the authority, body, or person or persons having control of the road; and includes any person acting under and within the terms of any delegation or authorisation given by a controlling authority
 
-**heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) the gross laden weight of which exceeds 3 500 kg; but does not include a traction engine or vehicle designed solely or principally for the use of fire brigades in attendance at fires
+**heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) the gross vehicle mass of which exceeds 3 500 kg; but does not include a traction engine or vehicle designed solely or principally for the use of fire brigades in attendance at fires
 
 **to operate** means to use or drive, or cause or permit to be used or driven, on any road, or permit to be on any road, whether the person operating is present in person or not
 
@@ -76,6 +76,7 @@ provided that in the case of a heavy motor vehicle used for the carriage of scho
 - Regulation 2(1) **axle set**: revoked, on 27 February 2005, by [regulation 3](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305385) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Regulation 2(1) **Board**: amended, on 1 November 1989, by regulation 2(1) of the Heavy Motor Vehicle Regulations 1974, Amendment No 7 (SR 1989/309).
 - Regulation 2(1) **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 2(1) **heavy motor vehicle**: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 2(1) **heavy motor vehicle**: amended, on 1 November 1989, by regulation 2(2) of the Heavy Motor Vehicle Regulations 1974, Amendment No 7 (SR 1989/309).
 - Regulation 2(1) **longitudinal walking beam**: revoked, on 27 February 2005, by [regulation 3](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305385) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Regulation 2(1) **metal tyre**: revoked, on 27 February 2005, by [regulation 3](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305385) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
@@ -320,35 +321,35 @@ provided that in special circumstances, such as an emergency arising from rain, 
 
 #### 11 Protection of bridges
 
-(1) *\[Revoked\]*
+(1) A person operating a heavy motor vehicle or combination of vehicles must comply with a mass limit or a speed limit fixed in accordance with this regulation (*see also* [regulations 2A](../1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280124), [3(4)](../1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280128), and [4(6)](../1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280135) of the Land Transport (Offences and Penalties) Regulations 1999).
 
 (2) *\[Revoked\]*
 
-(3) For the purposes of this regulation, a controlling authority may with respect to any bridge under its control fix weight limits or a speed limit or both weight limits and a speed limit for heavy motor vehicles, and combinations of vehicles including a heavy motor vehicle, using that bridge.
+(3) For the purposes of this regulation, a controlling authority may with respect to any bridge under its control fix mass limits or a speed limit or both mass limits and a speed limit for heavy motor vehicles, and combinations of vehicles including a heavy motor vehicle, using that bridge.
 
-(4) Before a controlling authority proceeds to fix any weight limits or speed limit with respect to any bridge under this regulation, it shall obtain from a chartered professional engineer a certificate that he has made a detailed inspection of the bridge and that as a result he is of the opinion that the use of the bridge by vehicles exceeding in weight the weight limits, or travelling at a speed exceeding the speed limit, proposed to be fixed would so overstrain the bridge as to be likely to cause its ultimate failure.
+(4) Before a controlling authority proceeds to fix any mass limits or speed limit with respect to any bridge under this regulation, it shall obtain from a chartered professional engineer a certificate that he has made a detailed inspection of the bridge and that as a result he is of the opinion that the use of the bridge by vehicles exceeding in mass the mass limits, or travelling at a speed exceeding the speed limit, proposed to be fixed would so overstrain the bridge as to be likely to cause its ultimate failure.
 
-(5) Any controlling authority that has fixed weight or speed limits with respect to any bridge as aforesaid shall cause notification thereof in [form D](#DLM44778) of Schedule 1 to be published in some newspaper circulating in the district in which the bridge is situated, and shall erect and maintain near each end of the bridge a sign indicating any weight and speed limits so fixed in the form prescribed by Land Transport Rule: Traffic Control Devices 2004 (54002).
+(5) Any controlling authority that has fixed mass or speed limits with respect to any bridge as aforesaid shall cause notification thereof in [form D](#DLM44778) of Schedule 1 to be published in some newspaper circulating in the district in which the bridge is situated, and shall erect and maintain near each end of the bridge a sign indicating any mass and speed limits so fixed in the form prescribed by Land Transport Rule: Traffic Control Devices 2004 (54002).
 
 (6) *\[Revoked\]*
 
 (7) Any controlling authority that has fixed a speed limit with respect to any bridge as aforesaid shall cause notification thereof in [form D](#DLM44778) of Schedule 1 to be published in some newspaper circulating in the district in which the bridge is situated. Any such notice may be combined with a notice under subclause (5), as indicated in the said form D.
 
-(8) The weight limits or speed limit fixed with respect to any bridge shall become effective for the purpose of this regulation so soon as subclause (5) or subclause (7) has been complied with and no sooner.
+(8) The mass limits or speed limit fixed with respect to any bridge shall become effective for the purpose of this regulation so soon as subclause (5) or subclause (7) has been complied with and no sooner.
 
 (9) Within 7 days of the publication or first publication (if more than 1) of a notification, the controlling authority shall forward to the Agency a copy of the newspaper containing the notification, together with advice that an engineer's certificate has been obtained in accordance with subclause (4).
 
-(10) The controlling authority shall remove any weight limits or speed limit which it has fixed with respect to any bridge under this regulation, or under the corresponding provisions of the Heavy Motor Vehicle Regulations 1969, upon being satisfied that the same are no longer necessary by reason of repairs to the bridge having been effected or for any other sufficient reason, and shall cause notification of the removal to be published in some newspaper circulating in the district in which the bridge is situated and shall forthwith remove the signs erected under subclause (5), or, as the case may be, the corresponding provisions of the Heavy Motor Vehicle Regulations 1969.
+(10) The controlling authority shall remove any mass limits or speed limit which it has fixed with respect to any bridge under this regulation, or under the corresponding provisions of the Heavy Motor Vehicle Regulations 1969, upon being satisfied that the same are no longer necessary by reason of repairs to the bridge having been effected or for any other sufficient reason, and shall cause notification of the removal to be published in some newspaper circulating in the district in which the bridge is situated and shall forthwith remove the signs erected under subclause (5), or, as the case may be, the corresponding provisions of the Heavy Motor Vehicle Regulations 1969.
 
-(11) The controlling authority shall forthwith notify the Agency of the removal of any weight limits or speed limit as aforesaid, and shall forward to him a copy of the newspaper containing notification thereof.
+(11) The controlling authority shall forthwith notify the Agency of the removal of any mass limits or speed limit as aforesaid, and shall forward to him a copy of the newspaper containing notification thereof.
 
-(12) Any weight limits or speed limit removed under this regulation shall be ineffective as from the time of removal of the signs by the controlling authority, or as from the date of publication or first publication (if more than 1) of the notification of that removal.
+(12) Any mass limits or speed limit removed under this regulation shall be ineffective as from the time of removal of the signs by the controlling authority, or as from the date of publication or first publication (if more than 1) of the notification of that removal.
 
-(13) Any weight limits or speed limit fixed by the controlling authority under the provisions of this regulation shall remain in force, unless sooner revoked or amended, for a period of 12 months and no longer, but any such weight limits or speed limit, and any weight limits or speed limit fixed under the corresponding provisions of the Heavy Motor Vehicle Regulations 1969 and in force at the commencement of these regulations, may be reimposed from time to time under the provisions of this regulation for further periods not exceeding 12 months at any one time.
+(13) Any mass limits or speed limit fixed by the controlling authority under the provisions of this regulation shall remain in force, unless sooner revoked or amended, for a period of 12 months and no longer, but any such mass limits or speed limit, and any mass limits or speed limit fixed under the corresponding provisions of the Heavy Motor Vehicle Regulations 1969 and in force at the commencement of these regulations, may be reimposed from time to time under the provisions of this regulation for further periods not exceeding 12 months at any one time.
 
-(14) In any prosecution for a breach of this regulation, it shall be sufficient evidence that the weight limits or speed limit with respect to any bridge had been fixed and were in force in accordance with this regulation, if the prosecution proves that at the time when the offence was committed the signs indicating weight or speed limits, or both, were in position near each end of the bridge, and that those limits had been fixed by the controlling authority not more than 12 months before the date of the alleged offence.
+(14) In any prosecution for a breach of this regulation, it shall be sufficient evidence that the mass limits or speed limit with respect to any bridge had been fixed and were in force in accordance with this regulation, if the prosecution proves that at the time when the offence was committed the signs indicating mass or speed limits, or both, were in position near each end of the bridge, and that those limits had been fixed by the controlling authority not more than 12 months before the date of the alleged offence.
 
-(15) In the case of any weight limit or speed limit in force for any bridge at the commencement of these regulations, the limit shall remain in force until it would have been due to expire under the Heavy Motor Vehicle Regulations 1969, and the signs indicating such limits may continue to be used for this purpose until the limits are altered or revoked under these regulations.
+(15) In the case of any mass limit or speed limit in force for any bridge at the commencement of these regulations, the limit shall remain in force until it would have been due to expire under the Heavy Motor Vehicle Regulations 1969, and the signs indicating such limits may continue to be used for this purpose until the limits are altered or revoked under these regulations.
 
 (16) *\[Revoked\]*
 
@@ -364,14 +365,24 @@ provided that in special circumstances, such as an emergency arising from rain, 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(1): revoked, on 27 February 2005, by [regulation 8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
+- Regulation 11(1): replaced, on 11 August 2017, by [section 106(2)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158323) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 11(2): revoked, on 27 February 2005, by [regulation 8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
+- Regulation 11(3): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Regulation 11(4): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 11(4): amended, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Regulation 11(5): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 11(5): amended, on 27 February 2005, by [regulation 6(1)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305388) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Regulation 11(6): revoked, on 27 February 2005, by [regulation 8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
+- Regulation 11(8): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 11(8): amended, on 27 February 2005, by [regulation 6(2)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305388) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Regulation 11(9): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 11(10): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Regulation 11(11): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 11(11): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Regulation 11(12): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Regulation 11(13): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Regulation 11(14): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Regulation 11(15): amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 11(16): revoked, on 27 February 2005, by [regulation 8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Regulation 11(16A): revoked, on 27 February 2005, by [regulation 8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Regulation 11(16B): revoked, on 27 February 2005, by [regulation 8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
@@ -670,17 +681,17 @@ Signature:
 
 <a id="DLM44778"></a>
 
-### D Notification of weight (and/or speed) limits on bridge(s)
+### D Notification of mass (and/or speed) limits on bridge(s)
 
 [Regulation 11](#DLM44715), Heavy Motor Vehicle Regulations 1974
 
-Notice is hereby given that pursuant to [regulation 11(3)](#DLM44715) of the Heavy Motor Vehicle Regulations 1974, the \[*name of controlling authority*\] has fixed the following maximum weight (speed) (weight and speed) limits for heavy motor vehicles and combinations including a heavy motor vehicle on the bridge(s) described hereunder:
+Notice is hereby given that pursuant to [regulation 11(3)](#DLM44715) of the Heavy Motor Vehicle Regulations 1974, the \[*name of controlling authority*\] has fixed the following maximum mass (speed) (mass and speed) limits for heavy motor vehicles and combinations including a heavy motor vehicle on the bridge(s) described hereunder:
 
-| **Name of**<br>**road** | **Name of**<br>**bridge** | **Weight limits**<br>**Maximum weight on any 1 axle** | **Gross weight (maximum sum of axle weights)** | **Maximum speed limit**<br>**(km/h)** |
+| **Name of**<br>**road** | **Name of**<br>**bridge** | **Mass limits**<br>**Maximum mass on any 1 axle** | **Gross mass (maximum sum of axle mass)** | **Maximum speed limit**<br>**(km/h)** |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-Attention is drawn to the applicable infringement fees set out in [Schedule 1](../1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280158) of the Land Transport (Offences and Penalties) Regulations 1999, which apply to infringements of these limits.
+Attention is drawn to the applicable penalties and infringement fees set out in [Schedule 1A](../1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280187) or Part 3 of [Schedule 1B](../1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280197) of the Land Transport (Offences and Penalties) Regulations 1999, which apply to infringements of these limits.
 
 Date issued:
 
@@ -698,6 +709,11 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form D heading: amended, on 11 August 2017, by [section 106(3)(a)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158323) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1 form D: amended, on 11 August 2017, by [section 106(3)(a)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158323) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1 form D: amended, on 11 August 2017, by [section 106(3)(b)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158323) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1 form D: amended, on 11 August 2017, by [section 106(3)(c)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158323) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1 form D: amended, on 11 August 2017, by [section 106(3)(d)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158323) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 1 form D: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1 form D: amended, on 16 April 1998, by [regulation 3](../1998/44-heavy-motor-vehicle-amendment-regulations-1998.md#DLM245494) of the Heavy Motor Vehicle Amendment Regulations 1998 (SR 1998/44).
 
@@ -831,6 +847,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [sections 106](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158323), [110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 [Heavy Motor Vehicle Amendment Regulations 2016](../2016/280-heavy-motor-vehicle-amendment-regulations-2016.md#DLM7037918) (LI 2016/280)
 
