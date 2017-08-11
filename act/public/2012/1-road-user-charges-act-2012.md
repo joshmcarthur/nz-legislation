@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 11 August 2017
 
 **Assent:** 20 February 2012
 
@@ -150,7 +150,7 @@ The purpose of this Act is to—
 
 **former Act** means the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
 
-**gross vehicle mass**, in relation to a RUC vehicle, has the same meaning as in Part 2 of the VDAM Rule 2002
+**gross vehicle mass**, in relation to a RUC vehicle, has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **GST** means goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
@@ -291,6 +291,7 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **exempt vehicle** paragraph (b)(ia): inserted, on 1 July 2017, by [section 21(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) **gross vehicle mass**: amended, on 11 August 2017, by [section 110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) **heavy electric RUC vehicle**: inserted, on 1 July 2017, by [section 21(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) **permit**: amended, on 5 December 2013, by [section 4](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624208) of the Road User Charges Amendment Act 2013 (2013 No 130).
 
@@ -1502,7 +1503,10 @@ Following a vehicle inspection of a RUC vehicle, the vehicle inspector must repo
   - (v) in the case of invoices relating to cartage by, or use of, the RUC vehicle or RUC vehicles, 6 years from the date of the invoice; and
 - (c) produce the records for inspection if required by the RUC collector under [section 66](#DLM3395035).
 
-(3) Records required to be kept under subsection (2) may not be used as evidence in a prosecution for a work time or logbook offence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), except as provided for under [Part 4B](../1998/110-land-transport-act-1998.md#DLM434620) of the Land Transport Act 1998.
+(3) Records required to be kept under subsection (2)—
+
+- (a) may be used as evidence in a prosecution relating to compliance with requirements in relation to heavy vehicles or heavy traffic in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) or in regulations or rules made under that Act; but
+- (b) may not be used as evidence in a prosecution for a work time or logbook offence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), except as provided for under [Part 4B](../1998/110-land-transport-act-1998.md#DLM434620) of that Act.
 
 (4) A person commits an offence if the person, without reasonable excuse, fails to comply with subsection (2).
 
@@ -1510,6 +1514,12 @@ Following a vehicle inspection of a RUC vehicle, the vehicle inspector must repo
 
 - (a) in the case of an individual, to a fine not exceeding $25,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3): replaced, on 11 August 2017, by [section 110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM3395035"></a>
 
@@ -1933,10 +1943,19 @@ The Governor-General may, by Order in Council, appoint the Agency as the RUC col
 
 (4) Regulations made under subsection (1) may—
 
+- (aaa) provide for the fixing of fees (including a means by which they may be calculated and ascertained, or a rate at which they may be calculated or ascertained):
+- (aab) provide for the imposition by the person to whom the fees are payable of reasonable charges in connection with the administration of any payment:
 - (a) authorise the RUC collector to refund or waive administration fees in any particular case or class of case:
 - (b) prescribe the recipient to whom administration fees are payable under this Act.
 
 (5) However, if there is no prescribed recipient to whom administration fees are to be paid, administration fees must be paid into a Crown bank account.
+
+<details><summary>Amendment history</summary>
+
+- Section 88(4)(aaa): inserted, on 11 August 2017, by [section 104(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960912) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 88(4)(aab): inserted, on 11 August 2017, by [section 104(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960912) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM3758337"></a>
 
@@ -2479,6 +2498,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [sections 104](../2017/34-land-transport-amendment-act-2017.md#DLM6960912), [110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 4](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005047)
 
