@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 11 August 2017
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -2865,7 +2865,7 @@ The Secretary, the Agency and every local authority shall upon request by any of
 
 #### 109 Penalty for breach of bylaws
 
-(1) Every person who commits a breach of any bylaw made or deemed to have been made under this Act is liable to a fine not exceeding $500.
+(1) Every person who commits a breach of any bylaw made or deemed to have been made under this Act is liable to a fine not exceeding $1,000.
 
 (2) Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, the District Court, on application by the Agency or by a territorial authority where the bylaw was made by the territorial authority acting pursuant to a delegation under [section 62](#DLM175425), may grant an injunction restraining the further continuance of the breach by that person.
 
@@ -2878,6 +2878,7 @@ The Secretary, the Agency and every local authority shall upon request by any of
 
 <details><summary>Amendment history</summary>
 
+- Section 109(1): amended, on 11 August 2017, by [section 102(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960910) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 109(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 109(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -3324,6 +3325,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 102](../2017/34-land-transport-amendment-act-2017.md#DLM6960910)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
