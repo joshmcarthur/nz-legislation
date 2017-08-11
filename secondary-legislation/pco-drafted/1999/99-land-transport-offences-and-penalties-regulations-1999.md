@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 11 August 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -78,13 +78,14 @@ Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.m
 
 For the purposes of the definition of the term overloading offence in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act, an **overloading offence** is an offence—
 
-- (a) referred to in [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Act; or
-- (b) specified in [Schedule 1A](#DLM280187) or [Part 3](#DLM2093802) of Schedule 1B.
+- (a) referred to in [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Act; and
+- (b) for which a penalty is set in [Schedule 1A](#DLM280187) or in [Part 3](#DLM2093802) of Schedule 1B.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2A: inserted, on 25 January 2001, by [regulation 3](../2000/285-land-transport-offences-and-penalties-amendment-regulations-2000.md#DLM18265) of the Land Transport (Offences and Penalties) Amendment Regulations 2000 (SR 2000/285).
-- Regulation 2A(b): substituted, on 27 February 2005, by [regulation 4](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306117) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 2A(a): amended, on 11 August 2017, by [section 107(2)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Regulation 2A(b): replaced, on 11 August 2017, by [section 107(3)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -137,7 +138,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (5) The infringement fee for a breach of section 2.6(8) of Land Transport Rule: Tyres and Wheels 2001 is specified by the scale in [Part 2](#DLM2093801) of Schedule 1B.
 
-(6) The infringement fee for a breach of [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Land Transport Act 1998 or section 2 of Land Transport Rule: Vehicle Dimensions and Mass 2016, if that breach is an overloading offence, is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
+(6) The infringement fee for a breach of [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Act, and for a breach of section 2 of Land Transport Rule: Vehicle Dimensions and Mass 2016 that is an overloading offence, is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
 
 (7) If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of—
 
@@ -151,11 +152,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 - Regulation 4(4): revoked, on 27 February 2005, by [regulation 6(3)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(5): added, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 4(5): amended, on 27 February 2005, by [regulation 6(4)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 4(6): added, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
-- Regulation 4(6): amended, on 1 February 2017, by [regulation 4](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037323) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
-- Regulation 4(6): amended, on 8 July 2015, by [regulation 5](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481650) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
-- Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(a)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
-- Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(b)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
+- Regulation 4(6): replaced, on 11 August 2017, by [section 107(4)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 4(7): added, on 27 February 2005, by [regulation 6(6)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(7): amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Regulation 4(7)(a): amended, on 1 August 2011, by [regulation 4](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825824) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
@@ -333,8 +330,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | *Government Roading Powers Act 1989:* |  |  |  |  |  |
 | [87(1)(a)](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175462) | Acts in contravention of or fails to comply in any respect with any provision of [section 82](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM175457) of the Government Roading Powers Act 1989 (restrictions on use of motorways) | — | — | 250 | — |
 | *Land Transport Act 1998:* |  |  |  |  |  |
-| 16B(a) | Using equipment in a motor vehicle that interferes with operation of speed measuring device | — | — | 50 | — |
-| 16B(b) | Possessing equipment in a motor vehicle that is designed to interfere with operation of speed measuring device | — | — | 50 | — |
+| [16B(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820235) | Using equipment in a motor vehicle that interferes with operation of speed measuring device | — | — | 50 | — |
+| [16B(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820235) | Possessing equipment in a motor vehicle that is designed to interfere with operation of speed measuring device | — | — | 50 | — |
 | [22A(3A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) | Contravention, without reasonable excuse, of a bylaw made under [section 22AB](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609705) or [22AC](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609707) | 1,000 | — | 150 | — |
 | [31(1)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving without appropriate current driver licence | — | — | 400 | — |
 | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Driving contrary to conditions of driver licence | — | — | 400 | — |
@@ -359,7 +356,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [56(2B)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood, and failing or refusing to undergo evidential breath test when required | — | — | 700 | — |
 | [57(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her breath contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath | — | — | 200 | — |
 | [57(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her blood contains alcohol but the proportion of alcohol does not exceed 30 milligrams of alcohol per 100 millilitres of blood | — | — | 200 | — |
-| [79M](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failure to pay passenger service fares | — | — | 150 | — |
+| [79M(1) or (2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to pay passenger service fare or public transport service fare | — | — | 150 | — |
+| [79M(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to provide evidence of having paid public transport service fare (in response to enforcement officer’s direction made in accordance with section 128F(1)) | — | — | 150 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1 to 5 omissions | — | — | 150 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 6 to 10 omissions | — | — | 300 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 11 or more omissions | — | — | 500 | — |
@@ -716,6 +714,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [11.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303670) | Pedestrian/rider of mobility device/wheeled recreational device fails to cross road at right angle to roadway | 35 | — | — | — |
 | [11.5](../2004/427-land-transport-road-user-rule-2004.md#DLM303671) | Pedestrian/rider of mobility device/wheeled recreational device on pedestrian crossing fails to give vehicle time to give way | 35 | — | — | — |
 | [11.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303672) | Pedestrian/rider of mobility device/wheeled recreational device loiters on pedestrian crossing, etc | 35 | — | — | — |
+| [11.6A](../2004/427-land-transport-road-user-rule-2004.md#DLM303672) | Pedestrian washes or offers to wash vehicle when vehicle not legally parked | 1,000 | — | 150 | — |
 | [11.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303674) | Carry passenger on cycle or moped if not on pillion or infant seat | 1,000 | — | 55 | — |
 | [11.8(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303675) | Ride bicycle without securely fastened approved helmet | 1,000 | — | 55 | — |
 | [11.8(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303675) | Cyclist fails to ensure person carried on trailer being towed wearing securely fastened approved helmet | 1,000 | — | 55 | — |
@@ -1023,6 +1022,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 11 August 2017, by [section 107(5)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1: amended, on 11 August 2017, by [section 110(5)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 1: amended, on 1 February 2017, by [regulation 6](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037312) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
 - Schedule 1: amended, on 1 October 2016, by [regulation 4](../2016/197-land-transport-offences-and-penalties-amendment-regulations-2016.md#DLM6917713) of the Land Transport (Offences and Penalties) Amendment Regulations 2016 (LI 2016/197).
 - Schedule 1: amended, on 8 July 2015, by [regulation 7(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
@@ -1100,11 +1101,11 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 </details>
 
-**Individual axles (table 1)**
+**Overloading individual axles (table 1)**
 
 | **Offence** | **Penalty for that axle**<br>**($)** |
 | --- | --- |
-| If the axle weight recorded or calculated, reduced by the appropriate amount specified in clause 5 of this schedule, exceeds the maximum permitted weight on the axle by— |  |
+| If the axle mass recorded or calculated, reduced by the appropriate amount specified in clause 5 of this schedule, exceeds the maximum permitted mass on the axle by— |  |
 | – not more than 500 kg | 350 |
 | – more than 500 kg but not more than 1 000 kg | 600 |
 | – more than 1 000 kg but not more than 1 500 kg | 900 |
@@ -1123,15 +1124,17 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 <details><summary>Amendment history</summary>
 
 - Schedule 1A table 1: replaced, on 8 July 2015, by [regulation 8(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481813) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+- Schedule 1A table 1 heading: replaced, on 11 August 2017, by [section 107(6)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1A table 1: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 1A table 1: amended, on 1 February 2017, by [regulation 7(2)](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037325) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
 
 </details>
 
-**Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**
+**Other overloading (table 2)**
 
-| **Offence** | **Penalty for sum of axle weights**<br>**($)** |
+| **Offence** | **Penalty for sum of axle mass**<br>**($)** |
 | --- | --- |
-| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in clause 5 of this schedule, exceeds the maximum permitted weight by— |  |
+| If the total of the recorded or calculated mass on the axles, reduced by the appropriate amount specified in clause 5 of this schedule, exceeds the maximum permitted mass by— |  |
 | – not more than 1 000 kg | 350 |
 | – more than 1 000 kg but not more than 2 000 kg | 600 |
 | – more than 2 000 kg but not more than 3 000 kg | 900 |
@@ -1150,50 +1153,104 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 <details><summary>Amendment history</summary>
 
 - Schedule 1A table 2: replaced, on 8 July 2015, by [regulation 8(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481813) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+- Schedule 1A table 2 heading: replaced, on 11 August 2017, by [section 107(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1A table 2: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 1A table 2: amended, on 1 February 2017, by [regulation 7(3)](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037325) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
 
 </details>
 
 <a id="DLM280192"></a>
 
-#### 1 Each axle weight
+#### 1 Mass on individual axles
 
-For each axle the weight on which exceeds the maximum permitted weight for such an axle, the appropriate overloading infringement fee shown in table 1 is payable.
+For each axle the mass on which exceeds the maximum permitted mass for such an axle, the appropriate overloading infringement fee shown in table 1 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 1 heading: replaced, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1A clause 1: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280193"></a>
 
-#### 2 Two or more consecutive axle weights
+#### 2 Sum of axle mass on 2 or more consecutive axles
 
-For each group of 2 or more consecutive axles of a vehicle or combination of vehicles the total of the weights of which exceeds the total of the weights permitted on a group of 2 or more consecutive axles with the recorded distance between the centres of the first and the last axle of the group, the appropriate overloading infringement fee shown in table 2 is payable.
+For each group of 2 or more consecutive axles of a vehicle or combination of vehicles the sum of the mass of which exceeds the sum of the mass permitted on a group of 2 or more consecutive axles with the recorded distance between the centres of the first and the last axle of the group, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 2 heading: replaced, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1A clause 2: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280194"></a>
 
-#### 3 Total axle weight of vehicle
+#### 3 Total axle mass of vehicle
 
-For each vehicle the total of the axle weight of which exceeds the permitted total of axle weights for a vehicle with the recorded distance between the centres of the first and last axle of the vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+For each vehicle the total of the axle mass of which exceeds the permitted total axle mass for a vehicle with the recorded distance between the centres of the first and last axle of the vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 3 heading: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1A clause 3: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280195"></a>
 
-#### 4 Total axle weight of combination of vehicles
+#### 4 Total axle mass of combination of vehicles
 
-For each combination of vehicles the total of the axle weight of which exceeds the permitted total of axle weights for a combination of vehicles with the recorded distance between the centre of the first axle of the first vehicle and the centre of the last axle of the last vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+For each combination of vehicles the total of the axle mass of which exceeds the permitted total of axle mass for a combination of vehicles with the recorded distance between the centre of the first axle of the first vehicle and the centre of the last axle of the last vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 4 heading: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1A clause 4: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7414413"></a>
+
+#### 4A Gross vehicle mass
+
+For each vehicle, or combination of vehicles, the gross vehicle mass of which exceeds either the prescribed maximum gross mass limit or the gross vehicle mass, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 4A: inserted, on 11 August 2017, by [section 107(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7414414"></a>
+
+#### 4B Mass on bridges
+
+For each vehicle, or combination of vehicles, the gross vehicle mass or any other mass of which exceeds the gross vehicle mass or any other mass limit fixed in relation to a particular bridge by a notice under [regulation 11](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44715) of the Heavy Motor Vehicle Regulations 1974, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A clause 4B: inserted, on 11 August 2017, by [section 107(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280196"></a>
 
 #### 5 Weighing tolerances
 
-The axle weight recorded or calculated or, in the case of an offence referred to in table 2, the total of the recorded or calculated weights on the axles, is to be reduced by the following amounts:
+The axle mass measured (or, in the case of an offence referred to in table 2, the total of the mass measured on the axles) is to be reduced by the following amounts:
 
-- (a) 0.5 tonnes for any weight recorded or calculated on any axle:
-- (b) 0.5 tonnes for any weight recorded or calculated on any twin-steer axle set:
-- (c) 1.0 tonne for any weight recorded or calculated on 2 or more consecutive axles (except in a case to which paragraph (b) or (d) applies):
+- (a) 0.5 tonnes for any mass measured on any axle:
+- (b) 0.5 tonnes for any mass measured on any twin-steer axle set:
+- (c) 1.0 tonne for any mass measured on any other axle set (except in a case to which paragraph (d) applies):
 - (d) 0.5 tonnes,—
-  - (i) in the case of a single vehicle that is not part of a combination vehicle, for any weight recorded or calculated on all axles of that vehicle:
-  - (ii) in the case of a combination vehicle, for any weight recorded or calculated on all axles of that combination vehicle.
+  - (i) in the case of a single vehicle that is not part of a combination vehicle, for any mass measured on all axles of that vehicle:
+  - (ii) in the case of a combination vehicle, for any mass measured on all axles of that combination vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A clause 5: replaced, on 1 February 2017, by [regulation 7(4)](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037325) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
+- Schedule 1A clause 5: replaced, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -1260,11 +1317,11 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 ## Part 3 Overloading
 
-**Individual axles (table 1)**
+**Overloading individual axles (table 1)**
 
 | **Offence** | **Infringement fee for that axle**<br>**($)** |
 | --- | --- |
-| If the axle weight recorded or calculated, reduced by the appropriate amount specified in clause 5 of this Part, exceeds the maximum permitted weight on the axle by— |  |
+| If the axle mass recorded or calculated, reduced by the appropriate amount specified in clause 5 of this Part, exceeds the maximum permitted mass on the axle by— |  |
 | – not more than 500 kg | 350 |
 | – more than 500 kg but not more than 1 000 kg | 600 |
 | – more than 1 000 kg but not more than 1 500 kg | 900 |
@@ -1283,14 +1340,16 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 <details><summary>Amendment history</summary>
 
 - Schedule 1B Part 3 table 1: replaced, on 8 July 2015, by [regulation 9(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481815) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+- Schedule 1B Part 3 table 1 heading: replaced, on 11 August 2017, by [section 107(9)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1B Part 3 table 1: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
-**Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**
+**Other overloading (table 2)**
 
-| **Offence** | **Infringement fee for sum of axle weights**<br>**($)** |
+| **Offence** | **Infringement fee for sum of axle mass**<br>**($)** |
 | --- | --- |
-| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in clause 5 of this Part, exceeds the maximum permitted weight by— |  |
+| If the total of the recorded or calculated mass on the axles, reduced by the appropriate amount specified in clause 5 of this Part, exceeds the maximum permitted mass by— |  |
 | – not more than 1 000 kg | 350 |
 | – more than 1 000 kg but not more than 2 000 kg | 600 |
 | – more than 2 000 kg but not more than 3 000 kg | 900 |
@@ -1309,49 +1368,103 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 <details><summary>Amendment history</summary>
 
 - Schedule 1B Part 3 table 2: replaced, on 8 July 2015, by [regulation 9(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481815) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+- Schedule 1B Part 3 table 2 heading: replaced, on 11 August 2017, by [section 107(10)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1B Part 3 table 2: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
 <a id="DLM280507"></a>
 
-#### 1 Each axle weight
+#### 1 Mass on individual axles
 
-For each axle the weight on which exceeds the maximum permitted weight for such an axle, the appropriate overloading infringement fee shown in table 1 is payable.
+For each axle the mass on which exceeds the maximum permitted mass for such an axle, the appropriate overloading infringement fee shown in table 1 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 clause 1 heading: replaced, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1B Part 3 clause 1: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280508"></a>
 
-#### 2 Two or more consecutive axle weights
+#### 2 Sum of axle mass on 2 or more consecutive axles
 
-For each group of 2 or more consecutive axles of a vehicle or combination of vehicles the total of the weights of which exceeds the total of the weights permitted on a group of 2 or more consecutive axles with the recorded distance between the centres of the first and the last axle of the group, the appropriate overloading infringement fee shown in table 2 is payable.
+For each group of 2 or more consecutive axles of a vehicle or combination of vehicles the sum of the mass of which exceeds the sum of the mass permitted on a group of 2 or more consecutive axles with the recorded distance between the centres of the first and the last axle of the group, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 clause 2 heading: replaced, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1B Part 3 clause 2: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280509"></a>
 
-#### 3 Total axle weight of vehicle
+#### 3 Total axle mass of vehicle
 
-For each vehicle the total of the axle weight of which exceeds the permitted total of axle weights for a vehicle with the recorded distance between the centres of the first and last axle of the vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+For each vehicle the total of the axle mass of which exceeds the permitted total axle mass for a vehicle with the recorded distance between the centres of the first and last axle of the vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 clause 3 heading: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1B Part 3 clause 3: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280510"></a>
 
-#### 4 Total axle weight of combination of vehicles
+#### 4 Total axle mass of combination of vehicles
 
-For each combination of vehicles the total of the axle weight of which exceeds the permitted total of axle weights for a combination of vehicles with the recorded distance between the centre of the first axle of the first vehicle and the centre of the last axle of the last vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+For each combination of vehicles the total of the axle mass of which exceeds the permitted total of axle mass for a combination of vehicles with the recorded distance between the centre of the first axle of the first vehicle and the centre of the last axle of the last vehicle, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 clause 4 heading: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Schedule 1B Part 3 clause 4: amended, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7414420"></a>
+
+#### 4A Gross vehicle mass
+
+For each vehicle, or combination of vehicles, the gross vehicle mass of which exceeds either the prescribed maximum gross mass limit or the gross vehicle mass, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 clause 4A: inserted, on 11 August 2017, by [section 107(11)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7414421"></a>
+
+#### 4B Mass on bridges
+
+For each vehicle, or combination of vehicles, the gross vehicle mass or any other mass of which exceeds the gross vehicle mass or any other mass limit fixed in relation to a particular bridge by a notice under [regulation 11](../1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44715) of the Heavy Motor Vehicle Regulations 1974, the appropriate overloading infringement fee shown in table 2 is payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 clause 4B: inserted, on 11 August 2017, by [section 107(11)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM280511"></a>
 
 #### 5 Weighing tolerances
 
-The axle weight recorded or calculated or, in the case of an offence referred to in table 2, the total of the recorded or calculated weights on the axles, is to be reduced by the following amounts:
+The axle mass measured (or, in the case of an offence referred to in table 2, the total of the mass measured on the axles) is to be reduced by the following amounts:
 
-- (a) 0.5 tonnes for any weight recorded or calculated on any axle:
-- (b) 0.5 tonnes for any weight recorded or calculated on any twin-steer axle set:
-- (c) 1.0 tonne for any weight recorded or calculated on 2 or more consecutive axles (except in a case to which paragraph (b) or (d) applies):
+- (a) 0.5 tonnes for any mass measured on any axle:
+- (b) 0.5 tonnes for any mass measured on any twin-steer axle set:
+- (c) 1.0 tonne for any mass measured on any other axle set (except in a case to which paragraph (d) applies):
 - (d) 0.5 tonnes,—
-  - (i) in the case of a single vehicle that is not part of a combination vehicle, for any weight recorded or calculated on all axles of that vehicle:
-  - (ii) in the case of a combination vehicle, for any weight recorded or calculated on all axles of that combination vehicle.
+  - (i) in the case of a single vehicle that is not part of a combination vehicle, for any mass measured on all axles of that vehicle:
+  - (ii) in the case of a combination vehicle, for any mass measured on all axles of that combination vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1B Part 3 clause 5: replaced, on 1 February 2016, by [regulation 8(2)](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037327) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
+- Schedule 1B Part 3 clause 5: replaced, on 11 August 2017, by [section 110(7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -1372,8 +1485,6 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 |  | [31(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Drives a motor vehicle contrary to the conditions of his or her driver licence | 25 |  |
 |  | [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) |  | Person fails to produce zero alcohol licence | 25 |  |
 |  | [37(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434658) |  | Careless or inconsiderate use of motor vehicle | 35 |  |
-|  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to stop on request or signal of an enforcement officer, or on being followed by motor vehicle displaying flashing blue, or blue and red, lights or sounding a siren, as required by [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
-|  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Failure to remain stopped for an enforcement officer, as required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998 | 35 |
 |  |  | [52(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434682) |  | Driving or attempting to drive when forbidden by an enforcement officer under [section 121](../../../act/public/1998/110-land-transport-act-1998.md#DLM435116) of the Land Transport Act 1998 | 35 |
 |  |  | [56(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) |  | Driving or attempting to drive with breath-alcohol concentration exceeding 250 micrograms but not exceeding 400 micrograms of alcohol per litre of breath | 50 |
 |  |  | [56(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692) |  | Driving or attempting to drive with blood-alcohol concentration exceeding 50 milligrams but not exceeding 80 milligrams of alcohol per 100 millilitres of blood | 50 |
@@ -1439,6 +1550,7 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 item 1: amended, on 11 August 2017, by [section 110(6)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 2 Part 1 item 1: amended, on 1 December 2014, by [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Schedule 2 Part 1 item 1: amended, on 1 October 2012, by [regulation 5(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678908) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 2 Part 1 item 1: amended, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1666,18 +1778,18 @@ Date of seizure:
 
 Time of seizure:
 
-###### Advice to driver (*or* operator)
+###### **Advice to driver or operator or owner or registered person**
 
-I am seizing and impounding, or seizing and authorising the impoundment of, the motor vehicle described below for 28 days because I believe, on reasonable grounds, that you drove the vehicle on a road while—
+I am seizing and impounding, or seizing and authorising the impoundment of, the motor vehicle described below for 28 days because I believe, on reasonable grounds, the vehicle was driven on a road while—
 
 \[*Tick appropriate paragraph*\]
 
 - (\_\_(a) you operated that vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of [section 22A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Land Transport Act 1998 (the **Act**).
 - (\_\_(b) without reasonable excuse, you operated that vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act.
 - (\_\_(c) you operated that vehicle in circumstances referred to in [section 96(1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
-- (\_\_(d) you failed to stop in the circumstances referred to in [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
+- (\_\_(d) the driver failed to stop or to remain stopped in the circumstances referred to in [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act.
 
-###### The vehicle driven (*or* operated) by you is seized and impounded for 28 days.
+###### The vehicle is seized and impounded for 28 days.
 
 Registration number or VIN:
 
@@ -1693,7 +1805,7 @@ Enforcement officer ID:
 
 Station:
 
-Part 2 of this form outlines your rights (including an outline of the rights of appeal given to the registered person of an impounded vehicle under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act).
+Part 2 of this form outlines rights (including an outline of the rights of appeal given to the registered person of an impounded vehicle under [sections 102](../../../act/public/1998/110-land-transport-act-1998.md#DLM435070) and [110](../../../act/public/1998/110-land-transport-act-1998.md#DLM435089) of the Act).
 
 ###### Part 2
 
@@ -1719,10 +1831,13 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
     - (i) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the operator operated the motor vehicle in a race, or in an unnecessary exhibition of speed or acceleration, in contravention of [section 22A(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
     - (ii) if [section 96(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the operator operated the motor vehicle without reasonable excuse in a manner that caused the vehicle to undergo sustained loss of traction in contravention of [section 22A(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542) of the Act; or
     - (iii) if [section 96(1AA)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the driver operated the vehicle in a manner that breached a qualifying bylaw and the vehicle was subject to a warning notice issued under [section 22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710) of the Act; or
-    - (iv) if [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, a person driving the vehicle had failed to stop as signalled, requested, or required under [section 114(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
+    - (iv) if [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, a person driving the vehicle had failed to stop (or remain stopped) as signalled, requested, or required under [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act; or
   - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
-  - (d) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person did not know and could not reasonably have been expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [114(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
-  - (e) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [114(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies).
+  - (d) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person did not know and could not reasonably have been expected to know that the operator of the vehicle would contravene [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
+  - (e) if [section 96(1A), (1AA), or (1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person took all reasonable steps to prevent the operator of the vehicle from contravening [section 22A(1) or (3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434542), [22AF](../../../act/public/1998/110-land-transport-act-1998.md#DLM2609710), or [section 114](../../../act/public/1998/110-land-transport-act-1998.md#DLM435105) of the Act (whichever applies); or
+  - (f) if [section 96(1AB)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act applies, the registered person (not being the driver who failed to stop (or remain stopped)) either—
+    - (i) did not know, and could not reasonably have been expected to know, the identity of the driver; or
+    - (ii) has otherwise provided the information requested under [section 118(4)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435112) of the Act.
 
 ###### How do I lodge an appeal?
 
@@ -1771,6 +1886,7 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 form: amended, on 11 August 2017, by [section 110(6)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 4 form: amended, on 1 November 2013, by [regulation 5](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635125) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 
 </details>
@@ -2296,6 +2412,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [sections 107](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325), [110(5), (6), (7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037315) (LI 2016/277)
 
