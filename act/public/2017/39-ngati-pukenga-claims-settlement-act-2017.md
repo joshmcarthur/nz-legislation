@@ -1,0 +1,2213 @@
+---
+title: "Ngāti Pūkenga Claims Settlement Act 2017"
+work: "act/public/2017/39"
+number: "2017 No 39"
+assent: "2017-08-14"
+---
+
+<a id="DLM6745601"></a>
+
+# Ngāti Pūkenga Claims Settlement Act 2017
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/39/en/2017-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 14 August 2017
+
+**Commencement:** see section 2
+
+The Parliament of New Zealand enacts as follows:
+
+<a id="DLM6745616"></a>
+
+#### 1 Title
+
+This Act is the Ngāti Pūkenga Claims Settlement Act 2017.
+
+<a id="DLM6745617"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM6745618"></a>
+
+## Part 1 Preliminary matters, acknowledgements and apology, and settlement of historical claims
+
+### Preliminary matters
+
+<a id="DLM6745620"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is—
+
+- (a) to record the acknowledgements and apology given by the Crown to Ngāti Pūkenga in the deed of settlement; and
+- (b) to give effect to certain provisions of the deed of settlement that settles the historical claims of Ngāti Pūkenga.
+
+<a id="DLM6745621"></a>
+
+#### 4 Provisions to take effect on settlement date
+
+(1) The provisions of this Act take effect on the settlement date unless stated otherwise.
+
+(2) Before the date on which a provision takes effect, a person may prepare or sign a document or do anything else that is required for—
+
+- (a) the provision to have full effect on that date; or
+- (b) a power to be exercised under the provision on that date; or
+- (c) a duty to be performed under the provision on that date.
+
+<a id="DLM6745622"></a>
+
+#### 5 Act binds the Crown
+
+This Act binds the Crown.
+
+<a id="DLM6745623"></a>
+
+#### 6 Outline
+
+(1) This section is a guide to the overall scheme and effect of this Act, but does not affect the interpretation or application of the other provisions of this Act or of the deed of settlement.
+
+(2) This Part—
+
+- (a) sets out the purpose of this Act; and
+- (b) provides that the provisions of this Act take effect on the settlement date unless a provision states otherwise; and
+- (c) specifies that the Act binds the Crown; and
+- (d) records the text of the acknowledgements and apology given by the Crown to Ngāti Pūkenga, as recorded in the deed of settlement; and
+- (e) defines terms used in this Act, including key terms such as Ngāti Pūkenga and historical claims; and
+- (f) provides that the settlement of the historical claims is final except as to the matters provided for in [section 13(3)](#DLM6745706); and
+- (g) provides for—
+  - (i) the effect of the settlement of the historical claims on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
+  - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
+  - (iii) the effect of the settlement on certain memorials; and
+  - (iv) the exclusion of the law against perpetuities; and
+  - (v) access to the deed of settlement.
+
+(3) [Part 2](#DLM6745723) provides for cultural redress, including—
+
+- (a) cultural redress that does not involve the vesting of land, namely,—
+  - (i) 2 protocols, on the terms set out in the documents schedule; and
+  - (ii) a statutory acknowledgement by the Crown of the statements made by Ngāti Pūkenga of their cultural, historical, spiritual, and traditional association with certain statutory and coastal statutory areas; and
+- (b) cultural redress requiring vesting in the trustees, and in the case of 1 property in certain circumstances jointly with the trustees of the settlement trusts of 2 other iwi, of the fee simple estate in certain cultural redress properties, including provisions relating to certain minerals in specified cultural redress properties; and
+- (c) the joint vesting in the trustees, and in the trustees of the settlement trusts of 5 other iwi, of 2 properties (ngā pae maunga) to be administered as reserves by a joint management body appointed by the new owners.
+
+(4) [Part 3](#DLM6745864) provides for commercial redress, including the power to transfer the commercial redress property, and the right of first refusal over RFR land.
+
+(5) There are 4 schedules, as follows:
+
+- (a) [Schedule 1](#DLM6745940) describes the statutory areas to which the statutory acknowledgement relates:
+- (b) [Schedule 2](#DLM6745943) describes the cultural redress properties:
+- (c) [Schedule 3](#DLM6745950) describes 2 properties (ngā pae maunga) jointly vested in fee simple to be administered as reserves:
+- (d) [Schedule 4](#DLM6745952) sets out provisions that apply to notices given in relation to RFR land.
+
+### Acknowledgements and apology of the Crown
+
+<a id="DLM6745625"></a>
+
+#### 7 Acknowledgements and apology
+
+(1) [Sections 8](#DLM6745626) and [9](#DLM6745627) record the text of the acknowledgements and apology given by the Crown to Ngāti Pūkenga in the deed of settlement.
+
+(2) The acknowledgements and apology are to be read together with the historical account recorded in part 3 of the deed of settlement.
+
+<a id="DLM6745626"></a>
+
+#### 8 Acknowledgements
+
+**General acknowledgements**
+
+(1) The Crown acknowledges that the Ngāti Pūkenga rangatira Te Kou o Rehua made a commitment to te Tiriti o Waitangi/the Treaty of Waitangi and the relationship with the Crown that flowed from it. The Crown further acknowledges that Ngāti Pūkenga have always maintained this commitment through to the present day.
+
+(2) The Crown acknowledges—
+
+- (a) that, despite the promise of te Tiriti o Waitangi/the Treaty of Waitangi, many Crown actions created long-standing grievances for Ngāti Pūkenga; and
+- (b) that the Crown failed to deal in an appropriate way with grievances raised by successive generations of Ngāti Pūkenga; and
+- (c) that recognition of Ngāti Pūkenga grievances is long overdue.
+
+**War in Tauranga**
+
+(3) The Crown acknowledges that—
+
+- (a) Ngāti Pūkenga, as an iwi, did not take part in the war in Tauranga because they were committed to upholding te Tiriti o Waitangi/the Treaty of Waitangi; and
+- (b) the Crown was ultimately responsible for the outbreak of war in Tauranga in 1864 and its actions were a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+
+**Tauranga confiscation/raupatu**
+
+(4) The Crown acknowledges that, despite leading Te Tāwera and Ngāti Pūkenga to believe their interests would be scrupulously respected, the confiscation/raupatu at Tauranga Moana and the Tauranga District Lands Acts 1867 and 1868 unjustly extinguished the customary title of Te Tāwera and Ngāti Pūkenga in the land within the confiscation district, and breached Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+
+(5) The Crown acknowledges that its confiscation/raupatu at Tauranga Moana left Ngāti Pūkenga increasingly dependent on tuku whenua lands (lands received through customary transfer) outside of Tauranga for their support, and that the wish Te Kou o Rehua expressed in his ōhākī for all Ngāti Pūkenga at Manaia to return to Tauranga Moana has not been realised.
+
+(6) The Crown also acknowledges that—
+
+- (a) it returned just 98.5 acres of the Tauranga confiscation block to 3 Ngāti Pūkenga individuals; and
+- (b) it did not offer the same opportunity to Ngāti Pūkenga to pursue their ancestral claim to the greater Otawa block, which included the Otawa, Ngāpeke, Pāpāmoa, and Mangatawa blocks, that it offered others, and in so doing it failed to acknowledge the ancestral claim of Ngāti Pūkenga at Tauranga Moana; and
+- (c) it returned land to Ngāti Pūkenga in the form of individualised title rather than Māori customary title.
+
+(7) The Crown further acknowledges that the confiscation/raupatu and the subsequent enactment of the Tauranga District Lands Acts 1867 and 1868—
+
+- (a) deprived Ngāti Pūkenga of wāhi tapu, access to natural resources, and opportunities for development at Tauranga Moana; and
+- (b) prevented Ngāti Pūkenga from exercising mana and rangatiratanga over land and resources within Tauranga Moana; and
+- (c) severed the ability of Ngāti Pūkenga to nurture the traditions associated with their long connections with their customary lands, including wāhi tapu, natural resources, and other sites in Tauranga Moana and marginalised Ngāti Pūkenga, as an iwi in Tauranga Moana.
+
+**Te Puna-Katikati purchase**
+
+(8) The Crown acknowledges that it failed to actively protect Ngāti Pūkenga interests in lands that Ngāti Pūkenga wished to retain when the Crown initiated the purchase of Te Puna and Katikati blocks in 1864 without investigating the rights of Ngāti Pūkenga or involving Ngāti Pūkenga in purchase negotiations and completed the purchase despite Ngāti Pūkenga opposition, and this failure was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+
+**Native land laws**
+
+(9) The Crown acknowledges that—
+
+- (a) the operation and impact of the native land laws at Tauranga Moana, Manaia, Maketū, and Pakikaikutu, in particular, the awarding of land to individual Ngāti Pūkenga rather than to iwi or hapū, made those lands more susceptible to partition, fragmentation, and alienation. This contributed to the further erosion of the traditional tribal structures of Ngāti Pūkenga, which were based on collective tribal and hapū custodianship of land. This had a prejudicial effect on Ngāti Pūkenga and was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles; and
+- (b) it did not, until 1894, provide any means in the native land law legislation for a form of collective title enabling Ngāti Pūkenga to administer and utilise their lands, but by that time title to much Ngāti Pūkenga land had been awarded to individual Ngāti Pūkenga; and
+- (c) the failure to provide a legal means for the collective administration of Ngāti Pūkenga land was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+
+(10) The Crown acknowledges that—
+
+- (a) Ngāti Pūkenga reasonably believed that the 8 individuals to whom the Native Land Court awarded title of Manaia 1 and 2 in 1871 were representatives of the hapū of Ngāti Pūkenga; and
+- (b) the Native Land Court awarded the lands of Ngāti Whakina at Manaia 1 and 2 in 1889 to a successor of one of the individual owners despite the opposition to this award by Ngāti Pūkenga; and
+- (c) the Crown purchased Manaia 1 and 2 in 1891 from the individual owner recognised under the native land laws, leaving Ngāti Whakina landless; and
+- (d) by allowing that individual owner to sell hapū lands, the native land legislation did not reflect the Crown's obligation to actively protect the interests of Ngāti Whakina in Manaia 1 and 2, and this was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+
+(11) The Crown acknowledges that between 1921 and 1932 it purchased a large area of land at Manaia from individual owners despite 2 meetings of the assembled owners of that land refusing to even consider the Crown's offer.
+
+**Pakikaikutu coastal road**
+
+(12) The Crown acknowledges that its taking of land for the coastal road at Pakikaikutu severed the Ngāti Pūkenga kāinga at Pakikaikutu from the sea, and that this has caused great distress for Ngāti Pūkenga.
+
+**Surveys at Manaia**
+
+(13) The Crown acknowledges that Ngāti Pūkenga were deprived of nearly 320 acres of their land at Manaia when the Crown took this land to pay for surveys. The Crown further acknowledges that the 320 acres included approximately 35 acres for surveys that were never carried out, and this was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+
+**Maketū consolidation scheme**
+
+(14) The Crown acknowledges that the Maketū consolidation scheme carried out by the Crown resulted in Ngāti Pūkenga losing interests in some of the land to which they had customary connections and acquiring interests in land to which they had lesser connections.
+
+**Tauranga development scheme**
+
+(15) The Crown acknowledges that its administration of the Tauranga development scheme deprived Ngāti Pūkenga of effective control of a significant part of their land for many years. The Crown also acknowledges that Ngāti Pūkenga did not receive all the benefits they were led to expect from the development scheme and many owners effectively lost the opportunity to live on and use their land under the development scheme.
+
+**Uneconomic interests**
+
+(16) The Crown acknowledges that, between 1953 and 1974, legislation empowered the Māori Trustee to compulsorily acquire Ngāti Pūkenga land interests that the Crown considered uneconomic. The Crown acknowledges that this was in breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles and deprived Ngāti Pūkenga of a direct link to their turangawaewae.
+
+**Land status changes**
+
+(17) The Crown acknowledges that the compulsory status changes to Maori land titles carried out under the Māori Affairs Amendment Act 1967 weakened the connection of many Ngāti Pūkenga to their turangawaewae.
+
+**Insufficiency of land**
+
+(18) The Crown acknowledges that it failed to ensure that Ngāti Pūkenga were left with sufficient land at Tauranga for their present and future needs and that this failure was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+
+**Environment**
+
+(19) The Crown acknowledges—
+
+- (a) that Ngāti Pūkenga describe Tauranga Moana and the Maketū and Little Waihi estuaries as significant taonga and sources of spiritual and material well-being; and
+- (b) that Ngāti Pūkenga also describe Whangarei Harbour as of great importance to them; and
+- (c) the significance of the land, awa, and harbour at Manaia to Ngāti Pūkenga as a pataka kai; and
+- (d) that environmental degradation has been a source of distress to Ngāti Pūkenga because of adverse impacts on—
+  - (i) Tauranga Moana, especially the Waitao awa and Rangataua arm of the harbour and the Maketū and Little Waihi estuaries; and
+  - (ii) the land, awa, and harbour at Manaia; and
+  - (iii) the quantity and quality of species at those locations that were important to Ngāti Pūkenga.
+
+<a id="DLM6745627"></a>
+
+#### 9 Apology
+
+The text of the apology offered by the Crown to Ngāti Pūkenga, as set out in the deed of settlement, is as follows:
+
+- (“(a) The Crown makes this apology to Ngāti Pūkenga and their ancestors and descendants.
+- (b) The Crown unreservedly apologises for bringing war to Tauranga Moana and unjustly extinguishing all customary title to land within the Tauranga Moana confiscation district. The Crown is sorry that Ngāti Pūkenga did not receive the same opportunity as others to protect and nurture their interests in Tauranga Moana after the raupatu, and that Ngāti Pūkenga were left increasingly dependent on lands outside Tauranga Moana for their support. For the Crown, the marginalisation of Ngāti Pūkenga in Tauranga Moana, and the harm this caused, are sources of profound regret.
+- (c) The Crown apologises for exacerbating this harm by consistently failing to respect the rangatiratanga of Ngāti Pūkenga in their remaining lands.
+- (d) The Crown acknowledges the suffering it caused Ngāti Pūkenga through its breaches of te Tiriti o Waitangi/the Treaty of Waitangi. This settlement will, the Crown sincerely hopes, mark the beginning of a new relationship between the Crown and Ngāti Pūkenga that is founded on respect for te Tiriti o Waitangi/the Treaty of Waitangi and its principles.”
+
+### Interpretation provisions
+
+<a id="DLM6745629"></a>
+
+#### 10 Interpretation of Act generally
+
+It is the intention of Parliament that the provisions of this Act are interpreted in a manner that best furthers the agreements expressed in the deed of settlement.
+
+<a id="DLM6745630"></a>
+
+#### 11 Interpretation
+
+(1) In this Act, unless the context otherwise requires,—
+
+**administering body** has the meaning given in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
+
+**attachments** means the attachments to the deed of settlement
+
+**commercial redress property** has the meaning given in [section 82](#DLM6745866)
+
+**computer register** has the meaning given in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
+
+**consent authority** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**conservation area** has the meaning given in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
+
+**Crown** has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
+
+**cultural redress property** has the meaning given in [section 42](#DLM6745776)
+
+**deed of settlement**—
+
+- (a) means the deed of settlement dated 7 April 2013 and signed by—
+  - (i) the Honourable Christopher Finlayson, Minister for Treaty of Waitangi Negotiations, and the Honourable Simon William English, Minister of Finance, for and on behalf of the Crown; and
+  - (ii) Rahera Ohia, Harry Haerengarangi Mikaere, Hori Parata, Rehua Smallman, and Regina Berghan, for and on behalf of Ngāti Pūkenga and as the trustees of the Te Tāwharau o Ngāti Pūkenga Trust; and
+- (b) includes—
+  - (i) the schedules of, and attachments to, the deed; and
+  - (ii) any amendments to the deed or its schedules and attachments
+
+**Director-General** means the Director-General of Conservation
+
+**documents schedule** means the documents schedule of the deed of settlement
+
+**effective date** means the date that is 6 months after the settlement date
+
+**historical claims** has the meaning given in [section 13](#DLM6745706)
+
+**interest** means a covenant, easement, lease, licence, licence to occupy, tenancy, or other right or obligation affecting a property
+
+**joint cultural redress property** has the meaning given in [section 65](#DLM6745829)
+
+**LINZ** means Land Information New Zealand
+
+**member of Ngāti Pūkenga** means an individual referred to in [section 12(1)(a)](#DLM6745696)
+
+**property redress schedule** means the property redress schedule of the deed of settlement
+
+**record of title** has the meaning given in [section 5(1)](30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
+
+**regional council** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**Registrar-General** has the meaning given to Registrar in [section 5(1)](30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
+
+**representative entity** means—
+
+- (a) the trustees; and
+- (b) any person (including any trustee) acting for or on behalf of—
+  - (i) the collective group referred to in [section 12(1)(a)](#DLM6745696); or
+  - (ii) 1 or more members of Ngāti Pūkenga; or
+  - (iii) 1 or more of the whānau, hapū, or groups referred to in [section 12(1)(c)](#DLM6745696)
+
+**reserve** has the meaning given in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
+
+**reserve property** has the meaning given in [section 42](#DLM6745776)
+
+**resource consent** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+**RFR** means the right of first refusal provided for by [subpart 2](#DLM6745873) of Part 3
+
+**RFR land** has the meaning given in [section 88](#DLM6745898)
+
+**settlement date** means the date that is 20 working days after the date on which this Act comes into force
+
+**statutory acknowledgement** has the meaning given in [section 28](#DLM6745744)
+
+**Te Tāwharau o Ngāti Pūkenga Trust** means the trust of that name established by a trust deed dated 24 March 2013
+
+**tikanga** means customary values and practices
+
+**trustees of the Te Tāwharau o Ngāti Pūkenga Trust** and **trustees** mean the trustees, acting in their capacity as trustees, of the Te Tāwharau o Ngāti Pūkenga Trust
+
+**working day** means a day other than—
+
+- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
+- (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
+- (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+(2) In this Act, unless the context otherwise requires, until the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is repealed by the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002),—
+
+- (a) a reference to the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002) is a reference to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- (b) a reference to a record of title is a reference to a computer register or, as appropriate, to a computer freehold register, computer interest register, or certificate of title:
+- (c) a reference to a provision of the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002) is a reference to the provision of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that is replaced by, or corresponds to, that provision of the Land Transfer Act 2017.
+
+(3) This subsection and subsection (2) are repealed on the date on which the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is repealed.
+
+OIC LI 2018/192 2018-11-12
+
+[Ngāti Pūkenga Claims Settlement Act 2017](#DLM6745601)
+
+Section 11(2), (3) of this Act is repealed on the date in which the Land Transfer Act 1952 is repealed (section 248(1) of the Land Transfer Act 2017). pco 21478 LI 2018/192 brought the Land Transfer Act 2017 into force on 12 November 2018. (Doreen 11/10/18)
+
+<a id="DLM6745696"></a>
+
+#### 12 Meaning of Ngāti Pūkenga
+
+(1) In this Act, **Ngāti Pūkenga**—
+
+- (a) means the collective group composed of individuals who are descended from 1 or more Ngāti Pūkenga tūpuna; and
+- (b) includes those individuals; and
+- (c) includes any whānau, hapū, or group to the extent that it is composed of those individuals, including the following:
+  - (i) Ngāti Pūkenga, Te Tawera, and Ngāti Hā; and
+  - (ii) Ngāti Kiorekino, Ngāti Hinemotu, Ngāti Pūkenga, Ngāti Rakau, Ngāti Te Matau, Ngai Towhare, and Ngāti Whakina.
+
+(2) In this section and [section 13](#DLM6745706),—
+
+**areas of interest** means the areas shown as the kāinga areas of interest in part 1 of the attachments
+
+**customary rights** means rights exercised according to tikanga Māori, including—
+
+- (a) rights to occupy land; and
+- (b) rights in relation to the use of land or other natural or physical resources
+
+**descended** means that a person is descended from another person by—
+
+- (a) birth; or
+- (b) legal adoption; or
+- (c) Māori customary adoption in accordance with Ngāti Pūkenga tikanga
+
+**Ngāti Pūkenga tupuna** means an individual who—
+
+- (a) exercised customary rights as Ngāti Pūkenga by virtue of being descended from—
+  - (i) Pūkenga, Kumaramaoa, and Rongopopoia; or
+  - (ii) a recognised ancestor of a group referred to in subsection (1)(c)(i) or (ii); and
+- (b) exercised the customary rights as Ngāti Pūkenga predominantly in relation to the areas of interest at any time after 6 February 1840.
+
+<a id="DLM6745706"></a>
+
+#### 13 Meaning of historical claims
+
+(1) In this Act, **historical claims**—
+
+- (a) means the claims described in subsection (2); and
+- (b) includes the claims described in subsection (4); but
+- (c) does not include the claims described in subsection (5).
+
+(2) The historical claims are every claim that Ngāti Pūkenga or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
+
+- (a) is founded on a right arising—
+  - (i) from the Treaty of Waitangi or its principles; or
+  - (ii) under legislation; or
+  - (iii) at common law (including aboriginal title or customary law); or
+  - (iv) from a fiduciary duty; or
+  - (v) otherwise; and
+- (b) arises from, or relates to, acts or omissions before 21 September 1992—
+  - (i) by or on behalf of the Crown; or
+  - (ii) by or under legislation.
+
+(3) However, subsection (2) does not apply to a historical claim to the extent that the claim relates to—
+
+- (a) the use, management, or governance of Tauranga Moana:
+- (b) the effects of that use, management, or governance on the health and well-being of the people of Ngāti Pūkenga:
+- (c) the deterioration of the health and well-being of Tauranga Moana:
+- (d) any failure to recognise or provide for a right of Ngāti Pūkenga in relation to Tauranga Moana that arises from Te Tiriti o Waitangi/the Treaty of Waitangi:
+- (e) any failure to recognise or provide for the rangatiratanga and kaitiakitanga of Ngāti Pūkenga in relation to Tauranga Moana.
+
+(4) The historical claims include—
+
+- (a) a claim to the Waitangi Tribunal that relates exclusively to Ngāti Pūkenga or a representative entity, including each of the following claims, to the extent that subsection (2) applies to the claim:
+  - (i) Wai 148 (Manaia 1C School Site claim); and
+  - (ii) Wai 162 (Kopukairoa Telecom Site claim); and
+  - (iii) Wai 210 (Ngāti Pūkenga claim); and
+  - (iv) Wai 285 (Manaia Blocks claim); and
+  - (v) Wai 637 (Tauranga Raupatu claim); and
+  - (vi) Wai 751 (Ngapeke Block (Tauranga) claim); and
+  - (vii) Wai 815 (Pukaingataru Block claim); and
+  - (viii) Wai 1441 (Ngāti Pūkenga of Pakikaikutu Kainga claim); and
+  - (ix) Wai 1703 (Ngāti Pūkenga Lands (Ashby) claim); and
+- (b) every other claim to the Waitangi Tribunal, including each of the following claims, to the extent that subsection (2) applies to the claim and the claim relates to Ngāti Pūkenga or a representative entity:
+  - (i) Wai 3 (Welcome Bay Sewerage Scheme claim); and
+  - (ii) Wai 47 (Pūkenga Land claim); and
+  - (iii) Wai 100 (Hauraki claim); and
+  - (iv) Wai 728 (Tikapa Moana (Hauraki Gulf) National Marine Park claim).
+
+(5) However, the historical claims do not include—
+
+- (a) a claim that a member of Ngāti Pūkenga, or a whānau, hapū, or group referred to in [section 12(1)(c)(i) or (ii)](#DLM6745696), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not an ancestor of Ngāti Pūkenga; or
+- (b) a claim that a representative entity had or may have that is based on a claim referred to in paragraph (a).
+
+(6) A claim may be a historical claim whether or not the claim has arisen or been considered, researched, registered, notified, or made on or before the settlement date.
+
+(7) In this section, a reference to subsection (2) is a reference to that subsection as modified by subsection (3).
+
+<a id="DLM7397704"></a>
+
+#### 14 Meaning of Tauranga Moana
+
+(1) In [section 13(3)](#DLM6745706), **Tauranga Moana**—
+
+- (a) means—
+  - (i) the waters (including internal waters and tidal lagoons) and other natural resources and the geographic features (including Tauranga Harbour) comprising the coastal marine area marked “A” on the Tauranga Moana plan in the attachments; and
+  - (ii) the waters and other natural resources and the geographic features comprising the rivers, streams, creeks, and natural watercourses within the catchment that flow into—
+    - (A) Tauranga Harbour; or
+    - (B) the sea at any point within the area marked “A” on the Tauranga Moana plan; and
+  - (iii) the waters and other natural resources and the geographic features comprising wetlands, swamps, and lagoons within the catchment; and
+  - (iv) the beds and aquatic margins of the water bodies referred to in subparagraphs (i) to (iii); and
+  - (v) the ecosystems associated with the waters and natural features referred to in subparagraphs (i) to (iv); but
+- (b) does not include—
+  - (i) the waters and other natural resources situated on offshore islands for which the Minister of Local Government is the territorial authority under [section 22](../2002/84-local-government-act-2002.md#DLM171830) of the Local Government Act 2002, including Tūhua (current recorded name Mayor Island (Tuhua)) and Motītī Island (current recorded name Motiti Island):
+  - (ii) the waters and other natural resources and the geographic features comprising the rivers, streams, creeks, and natural watercourses within the catchment that do not flow into—
+    - (A) Tauranga Harbour:
+    - (B) the sea at any point within the area marked “A” on the Tauranga Moana plan.
+
+(2) In this section, **Tauranga Moana plan** means the plan with that title included in the fifth deed to amend the deed of settlement, dated 9 August 2017.
+
+### Historical claims settled and jurisdiction of courts, etc, removed
+
+<a id="DLM6745709"></a>
+
+#### 15 Settlement of historical claims final
+
+(1) The historical claims are settled.
+
+(2) The settlement of the historical claims is final, and, on and from the settlement date, the Crown is released and discharged from all obligations and liabilities in respect of those claims.
+
+(3) Subsections (1) and (2) do not limit the deed of settlement.
+
+(4) Despite any other enactment or rule of law, on and from the settlement date, no court, tribunal, or other judicial body has jurisdiction (including the jurisdiction to inquire or further inquire, or to make a finding or recommendation) in respect of—
+
+- (a) the historical claims; or
+- (b) the deed of settlement; or
+- (c) this Act; or
+- (d) the redress provided under the deed of settlement or this Act.
+
+(5) Subsection (4) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or implementation of the deed of settlement or this Act.
+
+### Amendment to Treaty of Waitangi Act 1975
+
+<a id="DLM6745715"></a>
+
+#### 16 Amendment to Treaty of Waitangi Act 1975
+
+(1) This section amends the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
+
+(2) In [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539), insert in its appropriate alphabetical order “Ngāti Pūkenga Claims Settlement Act 2017, section 15(4) and (5)”.
+
+2017-08-15
+
+[Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367)
+
+### Resumptive memorials no longer to apply
+
+<a id="DLM6745717"></a>
+
+#### 17 Certain enactments do not apply
+
+(1) The enactments listed in subsection (2) do not apply—
+
+- (a) to a cultural redress property (other than Te Tihi o Hauturu); or
+- (b) to Te Tihi o Hauturu on and from the date of its vesting in accordance with [section 47](#DLM6745789); or
+- (c) to the commercial redress property; or
+- (d) to a joint cultural redress property on and from its vesting date under [subpart 4](#DLM6745828) of Part 2; or
+- (e) to the RFR land; or
+- (f) for the benefit of Ngāti Pūkenga or a representative entity.
+
+(2) The enactments are—
+
+- (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
+- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
+- (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
+- (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+<a id="DLM6745718"></a>
+
+#### 18 Resumptive memorials to be cancelled
+
+(1) The chief executive of LINZ must issue to the Registrar-General 1 or more certificates that specify the legal description of, and identify the record of title for, each allotment that—
+
+- (a) is all or part of—
+  - (i) a cultural redress property:
+  - (ii) the commercial redress property:
+  - (iii) a joint cultural redress property:
+  - (iv) the RFR land; and
+- (b) is subject to a resumptive memorial recorded under any enactment listed in [section 17(2)](#DLM6745717).
+
+(2) The chief executive of LINZ must issue a certificate as soon as is reasonably practicable after—
+
+- (a) the settlement date, for a cultural redress property (other than Te Tihi o Hauturu), the commercial redress property, or the RFR land; or
+- (b) the date of the vesting of the property in accordance with [section 47](#DLM6745789) for Te Tihi o Hauturu; or
+- (c) the vesting date of the property under [subpart 4](#DLM6745828) of Part 2, for a joint cultural redress property.
+
+(3) Each certificate must state that it is issued under this section.
+
+(4) As soon as is reasonably practicable after receiving a certificate, the Registrar-General must—
+
+- (a) register the certificate against each record of title identified in the certificate; and
+- (b) cancel each memorial recorded under an enactment listed in [section 17(2)](#DLM6745717) on a record of title identified in the certificate, but only in respect of each allotment described in the certificate.
+
+### Miscellaneous matters
+
+<a id="DLM6745720"></a>
+
+#### 19 Rule against perpetuities does not apply
+
+(1) The rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+
+- (a) do not prescribe or restrict the period during which—
+  - (i) the Te Tāwharau o Ngāti Pūkenga Trust may exist in law; or
+  - (ii) the trustees may hold or deal with property or income derived from property; and
+- (b) do not apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+
+(2) However, if the Te Tāwharau o Ngāti Pūkenga Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or of any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to that trust must be determined under the general law.
+
+<a id="DLM6745721"></a>
+
+#### 20 Access to deed of settlement
+
+The chief executive of the Ministry of Justice must make copies of the deed of settlement available—
+
+- (a) for inspection free of charge, and for purchase at a reasonable price, at the head office of the Ministry of Justice in Wellington between 9 am and 5 pm on any working day; and
+- (b) free of charge on an Internet site maintained by or on behalf of the Ministry of Justice.
+
+<a id="DLM6745722"></a>
+
+#### 21 Provisions that have same effect
+
+If a provision in this Act has the same effect as a provision in another Act, the provisions must be given effect to only once, as if they were 1 provision.
+
+<a id="DLM6745723"></a>
+
+## Part 2 Cultural redress
+
+<a id="DLM6745724"></a>
+
+### Subpart 1 Protocols
+
+<a id="DLM6745725"></a>
+
+#### 22 Interpretation
+
+In this subpart,—
+
+**protocol**—
+
+- (a) means each of the following protocols issued under [section 23(1)(a)](#DLM6745731):
+  - (i) primary industries protocol:
+  - (ii) taonga tūturu protocol; and
+- (b) includes any amendments made under [section 23(1)(b)](#DLM6745731)
+
+**responsible Minister** means,—
+
+- (a) for the primary industries protocol, the Minister for Primary Industries:
+- (b) for the taonga tūturu protocol, the Minister for Arts, Culture and Heritage:
+- (c) for either of those protocols, any other Minister of the Crown authorised by the Prime Minister to exercise powers and perform functions and duties in relation to a protocol.
+
+### General provisions applying to protocols
+
+<a id="DLM6745731"></a>
+
+#### 23 Issuing, amending, and cancelling protocols
+
+(1) The responsible Minister—
+
+- (a) must issue a protocol to the trustees on the terms set out in part 3 of the documents schedule; and
+- (b) may amend or cancel that protocol.
+
+(2) The responsible Minister may amend or cancel a protocol at the initiative of—
+
+- (a) the trustees; or
+- (b) the responsible Minister.
+
+(3) The responsible Minister may amend or cancel a protocol only after consulting, and having particular regard to the views of, the trustees.
+
+<a id="DLM6745732"></a>
+
+#### 24 Protocols subject to rights, functions, and duties
+
+Protocols do not restrict—
+
+- (a) the ability of the Crown to exercise its powers and perform its functions and duties in accordance with the law and Government policy, for example, the ability—
+  - (i) to introduce legislation and change Government policy; and
+  - (ii) to interact with or consult a person the Crown considers appropriate, including any iwi, hapū, marae, whānau, or other representative of tangata whenua; or
+- (b) the responsibilities of a responsible Minister or a department of State; or
+- (c) the legal rights of Ngāti Pūkenga or a representative entity.
+
+<a id="DLM6745733"></a>
+
+#### 25 Enforcement of protocols
+
+(1) The Crown must comply with a protocol while it is in force.
+
+(2) If the Crown fails to comply with a protocol without good cause, the trustees may enforce the protocol, subject to the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466).
+
+(3) Despite subsection (2), damages or other forms of monetary compensation are not available as a remedy for a failure by the Crown to comply with a protocol.
+
+(4) To avoid doubt,—
+
+- (a) subsections (1) and (2) do not apply to guidelines developed for the implementation of a protocol; and
+- (b) subsection (3) does not affect the ability of a court to award costs incurred by the trustees in enforcing a protocol under subsection (2).
+
+### Primary industries
+
+<a id="DLM6745735"></a>
+
+#### 26 Primary industries protocol
+
+(1) The chief executive of the Ministry for Primary Industries must note a summary of the primary industries protocol on any fisheries plan that affects the primary industries protocol area.
+
+(2) The noting of the summary is—
+
+- (a) for the purpose of public notice only; and
+- (b) not an amendment to a fisheries plan for the purposes of [section 11A](../1996/88-fisheries-act-1996.md#DLM395502) of the Fisheries Act 1996.
+
+(3) The primary industries protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, assets or other property rights (including in respect of fish, aquatic life, or seaweed) that are held, managed, or administered under any of the following Acts:
+
+- (a) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
+- (b) the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348):
+- (c) the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
+- (d) the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432).
+
+(4) In this section,—
+
+**fisheries plan** means a plan approved or amended under [section 11A](../1996/88-fisheries-act-1996.md#DLM395502) of the Fisheries Act 1996
+
+**primary industries protocol area** means the area shown on the map attached to the primary industries protocol, together with the adjacent waters.
+
+### Taonga tūturu
+
+<a id="DLM6745741"></a>
+
+#### 27 Taonga tūturu protocol
+
+(1) The taonga tūturu protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, taonga tūturu.
+
+(2) In this section, **taonga tūturu**—
+
+- (a) has the meaning given in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of the Protected Objects Act 1975; and
+- (b) includes ngā taonga tūturu, as defined in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of that Act.
+
+<a id="DLM6745743"></a>
+
+### Subpart 2 Statutory acknowledgement
+
+<a id="DLM6745744"></a>
+
+#### 28 Interpretation
+
+In this subpart,—
+
+**coastal statement of association** means a statement of association for a coastal statutory area
+
+**coastal statutory area** means a statutory area described in [Schedule 1](#DLM6745940) as—
+
+- (a) the Pakikaikutu coastal statutory area; or
+- (b) the Te Tumu to Waihi Estuary coastal statutory area
+
+**relevant consent authority**, for a statutory area, means a consent authority of a region or district that contains, or is adjacent to, the statutory area
+
+**statement of association**, for a statutory area, means the statement—
+
+- (a) made by Ngāti Pūkenga of their particular cultural, historical, spiritual, and traditional association with the statutory area; and
+- (b) set out in part 1 of the documents schedule
+
+**statutory acknowledgement** means the acknowledgement made by the Crown in [section 29](#DLM6745760) in respect of the statutory areas, on the terms set out in this subpart
+
+**statutory area** means an area described in [Schedule 1](#DLM6745940), the general location of which is indicated on the deed plan for that area
+
+**statutory plan**—
+
+- (a) means a district plan, regional coastal plan, regional plan, regional policy statement, or proposed policy statement as defined in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991; and
+- (b) includes a proposed plan, as defined in [section 43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of that Act.
+
+### Statutory acknowledgement
+
+<a id="DLM6745760"></a>
+
+#### 29 Statutory acknowledgement by the Crown
+
+The Crown acknowledges the statements of association for the statutory areas.
+
+<a id="DLM6745761"></a>
+
+#### 30 Purposes of statutory acknowledgement
+
+The only purposes of the statutory acknowledgement are—
+
+- (a) to require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, in accordance with [sections 31 to 33](#DLM6745762); and
+- (b) to require relevant consent authorities to record the statutory acknowledgement on statutory plans that relate to the statutory areas and to provide summaries of resource consent applications or copies of notices of applications to the trustees in accordance with [sections 34](#DLM6745766) and [35](#DLM6745767); and
+- (c) to enable the trustees and any member of Ngāti Pūkenga to cite the statutory acknowledgement as evidence of the association of Ngāti Pūkenga with a statutory area, in accordance with [section 36](#DLM6745768).
+
+<a id="DLM6745762"></a>
+
+#### 31 Relevant consent authorities to have regard to statutory acknowledgement
+
+(1) This section applies in relation to an application for a resource consent for an activity within, adjacent to, or directly affecting a statutory area.
+
+(2) On and from the effective date, a relevant consent authority must have regard to the statutory acknowledgement relating to the statutory area in deciding, under [section 95E](../1991/69-resource-management-act-1991.md#DLM2416413) of the Resource Management Act 1991, whether the trustees are affected persons in relation to the activity.
+
+(3) Subsection (2) does not limit the obligations of a relevant consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+<a id="DLM6745763"></a>
+
+#### 32 Environment Court to have regard to statutory acknowledgement
+
+(1) This section applies to proceedings in the Environment Court in relation to an application for a resource consent for an activity within, adjacent to, or directly affecting a statutory area.
+
+(2) On and from the effective date, the Environment Court must have regard to the statutory acknowledgement relating to the statutory area in deciding, under [section 274](../1991/69-resource-management-act-1991.md#DLM237755) of the Resource Management Act 1991, whether the trustees are persons with an interest in the proceedings greater than that of the general public.
+
+(3) Subsection (2) does not limit the obligations of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+<a id="DLM6745764"></a>
+
+#### 33 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement
+
+(1) This section applies to an application made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area.
+
+(2) On and from the effective date, Heritage New Zealand Pouhere Taonga must have regard to the statutory acknowledgement relating to the statutory area in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of the Heritage New Zealand Pouhere Taonga Act 2014 in relation to the application.
+
+(3) On and from the effective date, the Environment Court must have regard to the statutory acknowledgement relating to the statutory area—
+
+- (a) in determining whether the trustees are persons directly affected by the decision; and
+- (b) in determining, under [section 59(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005584) or [64(1)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of the Heritage New Zealand Pouhere Taonga Act 2014, an appeal against a decision of Heritage New Zealand Pouhere Taonga in relation to the application.
+
+(4) In this section, **archaeological site** has the meaning given in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014.
+
+<a id="DLM6745766"></a>
+
+#### 34 Recording statutory acknowledgement on statutory plans
+
+(1) On and from the effective date, each relevant consent authority must attach information recording the statutory acknowledgement to all statutory plans that wholly or partly cover a statutory area.
+
+(2) The information attached to a statutory plan must include—
+
+- (a) a copy of [sections 29 to 33](#DLM6745760), [35](#DLM6745767), and [36](#DLM6745768); and
+- (b) descriptions of the statutory areas wholly or partly covered by the plan; and
+- (c) the statement of association for each statutory area.
+
+(3) The attachment of information to a statutory plan under this section is for the purpose of public information only and, unless adopted by the relevant consent authority as part of the statutory plan, the information is not—
+
+- (a) part of the statutory plan; or
+- (b) subject to the provisions of [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991.
+
+<a id="DLM6745767"></a>
+
+#### 35 Provision of summary or notice to trustees
+
+(1) Each relevant consent authority must, for a period of 20 years on and from the effective date, provide the following to the trustees for each resource consent application for an activity within, adjacent to, or directly affecting a statutory area:
+
+- (a) if the application is received by the consent authority, a summary of the application; or
+- (b) if notice of the application is served on the consent authority under [section 145(10)](../1991/69-resource-management-act-1991.md#DLM235409) of the Resource Management Act 1991, a copy of the notice.
+
+(2) A summary provided under subsection (1)(a) must be the same as would be given to an affected person by limited notification under [section 95B](../1991/69-resource-management-act-1991.md#DLM2416410) of the Resource Management Act 1991 or as may be agreed between the trustees and the relevant consent authority.
+
+(3) The summary must be provided—
+
+- (a) as soon as is reasonably practicable after the relevant consent authority receives the application; but
+- (b) before the relevant consent authority decides under [section 95](../1991/69-resource-management-act-1991.md#DLM234326) of the Resource Management Act 1991 whether to notify the application.
+
+(4) A copy of a notice must be provided under subsection (1)(b) no later than 10 working days after the day on which the consent authority receives the notice.
+
+(5) The trustees may, by written notice to a relevant consent authority,—
+
+- (a) waive the right to be provided with a summary or copy of a notice under this section; and
+- (b) state the scope of that waiver and the period it applies for.
+
+(6) This section does not affect the obligation of a relevant consent authority to decide,—
+
+- (a) under [section 95](../1991/69-resource-management-act-1991.md#DLM234326) of the Resource Management Act 1991, whether to notify an application:
+- (b) under [section 95E](../1991/69-resource-management-act-1991.md#DLM2416413) of that Act, whether the trustees are affected persons in relation to an activity.
+
+<a id="DLM6745768"></a>
+
+#### 36 Use of statutory acknowledgement
+
+(1) The trustees and any member of Ngāti Pūkenga may, as evidence of the association of Ngāti Pūkenga with a statutory area, cite the statutory acknowledgement that relates to that area in submissions concerning activities within, adjacent to, or directly affecting the statutory area that are made to or before—
+
+- (a) the relevant consent authorities; or
+- (b) the Environment Court; or
+- (c) Heritage New Zealand Pouhere Taonga; or
+- (d) the Environmental Protection Authority or a board of inquiry under [Part 6AA](../1991/69-resource-management-act-1991.md#DLM2418625) of the Resource Management Act 1991.
+
+(2) The content of a statement of association is not, by virtue of the statutory acknowledgement, binding as fact on—
+
+- (a) the bodies referred to in subsection (1); or
+- (b) parties to proceedings before those bodies; or
+- (c) any other person who is entitled to participate in those proceedings.
+
+(3) However, the bodies and persons specified in subsection (2) may take the statutory acknowledgement into account.
+
+(4) The content of a coastal statement of association is not, by virtue of the statutory acknowledgement, binding as fact on—
+
+- (a) Te Ohu Kai Moana Trustee Limited for the purposes of determining coastline entitlements under [section 11](../2004/78-maori-fisheries-act-2004.md#DLM312049) and [Schedule 6](../2004/78-maori-fisheries-act-2004.md#DLM313659) of the Maori Fisheries Act 2004; or
+- (b) the Maori Land Court or any person or body in the determination of a dispute under [Part 5](../2004/78-maori-fisheries-act-2004.md#DLM313060) of the Maori Fisheries Act 2004.
+
+(5) To avoid doubt, the content and existence of the statutory acknowledgement do not—
+
+- (a) imply, and should not be treated as implying, that the association Ngāti Pūkenga has with a statutory area is exclusive; or
+- (b) preclude any iwi other than Ngāti Pūkenga from stating that they have, or from being treated as having, an association with, or an interest in, a statutory area; or
+- (c) preclude either the trustees or members of Ngāti Pūkenga from stating that Ngāti Pūkenga has an association with a statutory area that is not described in the statutory acknowledgement; or
+- (d) limit any statement made by Ngāti Pūkenga, other iwi, or their members.
+
+<a id="DLM6745769"></a>
+
+#### 37 Application of statutory acknowledgement to river or stream
+
+If any part of the statutory acknowledgement applies to a river or stream, including a tributary, that part of the acknowledgement—
+
+- (a) applies only to—
+  - (i) the continuously or intermittently flowing body of fresh water, including a modified watercourse, that comprises the river or stream; and
+  - (ii) the bed of the river or stream, which is the land that the waters of the river or stream cover at their fullest flow without flowing over the banks of the river or stream; but
+- (b) does not apply to—
+  - (i) a part of the bed of the river or stream that is not owned by the Crown; or
+  - (ii) an artificial watercourse.
+
+<a id="DLM6745770"></a>
+
+#### 38 Application of statutory acknowledgement to coastal statutory areas
+
+(1) In relation to the Pakikaikutu coastal statutory area, the statutory acknowledgement—
+
+- (a) applies, and is limited, to an area 100 metres wide on the seaward side of, and adjoining, the line of mean high-water springs; but
+- (b) does not of itself constitute, and may not be relied upon as, evidence that Ngāti Pūkenga is an iwi whose territory abuts Whangarei Harbour for the purposes of [section 143](../2004/78-maori-fisheries-act-2004.md#DLM312795) of the Maori Fisheries Act 2004.
+
+(2) In relation to the Te Tumu to Waihi Estuary coastal statutory area, the statutory acknowledgment applies, and is limited, to the area between mean high-water springs and mean low-water springs.
+
+<a id="DLM6745771"></a>
+
+#### 39 Exercise of powers and performance of functions and duties
+
+(1) The statutory acknowledgement does not affect, and must not be taken into account by, a person exercising a power or performing a function or duty under an enactment or a bylaw.
+
+(2) A person, in considering a matter or making a decision or recommendation under an enactment or a bylaw, must not give greater or lesser weight to the association of Ngāti Pūkenga with a statutory area than that person would give if there were no statutory acknowledgement for the statutory area.
+
+(3) Subsection (2) does not limit subsection (1).
+
+(4) This section is subject to the other provisions of this subpart.
+
+<a id="DLM6745772"></a>
+
+#### 40 Rights not affected
+
+(1) The statutory acknowledgement—
+
+- (a) does not affect the lawful rights or interests of a person who is not a party to the deed of settlement; and
+- (b) does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, a statutory area.
+
+(2) This section is subject to the other provisions of this subpart.
+
+### Consequential amendment to Resource Management Act 1991
+
+<a id="DLM6745774"></a>
+
+#### 41 Amendment to Resource Management Act 1991
+
+(1) This section amends the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+(2) In [Schedule 11](../1991/69-resource-management-act-1991.md#DLM242504), insert in its appropriate alphabetical order “Ngāti Pūkenga Claims Settlement Act 2017”.
+
+2017-08-15
+
+[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+<a id="DLM6745775"></a>
+
+### Subpart 3 Vesting of cultural redress properties
+
+<a id="DLM6745776"></a>
+
+#### 42 Interpretation
+
+In this subpart,—
+
+**cultural redress property** means each of the following properties, and each property means the land of that name described in [Schedule 2](#DLM6745943):
+
+**Property vested in fee simple**
+
+- (a) Liens Block:
+
+**Property vested in fee simple with parts to be administered as reserve**
+
+- (b) Ōtūkōpiri:
+
+**Properties vested in fee simple subject to conservation covenant**
+
+- (c) Pae ki Hauraki:
+- (d) Te Tihi o Hauturu
+
+**reserve property** means the parts of Ōtūkōpiri that are Sections 2, 3, and 4 SO 483376.
+
+### Property vested in fee simple
+
+<a id="DLM6745782"></a>
+
+#### 43 Liens Block
+
+(1) Liens Block ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+
+(2) The fee simple estate in Liens Block vests in the trustees.
+
+### Property vested in fee simple with parts to be administered as reserve
+
+<a id="DLM6745784"></a>
+
+#### 44 Ōtūkōpiri
+
+(1) Any part of Ōtūkōpiri that is a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) ceases to be a conservation area.
+
+(2) The fee simple estate in Ōtūkōpiri vests in the trustees.
+
+(3) The parts of Ōtūkōpiri that are Sections 2, 3, and 4 SO 483376 are declared a reserve and classified as a recreation reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977.
+
+(4) The reserve referred to in subsection (3) is named Ōtūkōpiri Recreation Reserve.
+
+(5) The lease is varied so that the area subject to the lease is only the part of Ōtūkōpiri that is Section 1 SO 483376.
+
+(6) The Registrar-General must note the variation on record of title SA23D/203.
+
+(7) In this section and [section 45](#DLM6745786), **lease** means the lease held in record of title SA23D/203 as renewed by instrument 9979180.1.
+
+<a id="DLM6745786"></a>
+
+#### 45 Modification of Conservation Act 1987 for Ōtūkōpiri
+
+[Section 64(2)(b)](../1987/65-conservation-act-1987.md#DLM106983) of the Conservation Act 1987 continues to apply to the part of Ōtūkōpiri that is Section 1 SO 483376 and the lease as if—
+
+- (a) the reference to the Director-General were a reference to the lessor under the lease, except in clause 13 of the lease where the reference to the lessor must be read as a reference to the Crown; and
+- (b) the provisions of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) specified in [section 64(3)](../1987/65-conservation-act-1987.md#DLM106983) of the Conservation Act 1987 were [sections 130 to 151](../1948/64-land-act-1948.md#DLM252479) (except [143(1)](../1948/64-land-act-1948.md#DLM252719)) and [sections 170 to 170B](../1948/64-land-act-1948.md#DLM253201) of the Land Act 1948; and
+- (c) the reference to the Crown and Her Majesty in [sections 136(4)](../1948/64-land-act-1948.md#DLM252701), [139(1)](../1948/64-land-act-1948.md#DLM252709), and [146(3)](../1948/64-land-act-1948.md#DLM252723) of the Land Act 1948 were a reference to the lessor under the lease; and
+- (d) “with the approval of the Minister,” were omitted from [section 146(1)](../1948/64-land-act-1948.md#DLM252723) of the Land Act 1948.
+
+### Property vested in fee simple subject to conservation covenant
+
+<a id="DLM6745788"></a>
+
+#### 46 Pae ki Hauraki
+
+(1) Pae ki Hauraki (being part of Coromandel Forest Park) ceases to be part of the Park and a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+
+(2) The fee simple estate in Pae ki Hauraki vests in the trustees.
+
+(3) Subsections (1) and (2) do not take effect until the trustees have provided the Crown with a registrable covenant in relation to Pae ki Hauraki on the terms and conditions set out in part 6 of the documents schedule.
+
+(4) The covenant is to be treated as a conservation covenant for the purposes of—
+
+- (a) [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977; and
+- (b) [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987.
+
+<a id="DLM6745789"></a>
+
+#### 47 Te Tihi o Hauturu
+
+(1) This section takes effect on the latest of the following dates:
+
+- (a) the settlement date under this Act:
+- (b) the settlement date under Ngāti Maru settlement legislation:
+- (c) the settlement date under Ngāti Tamaterā settlement legislation.
+
+(2) Te Tihi o Hauturu (being part of the Coromandel Forest Park) ceases to be part of the Park and a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+
+(3) The fee simple estate in Te Tihi o Hauturu vests as undivided one-third shares in the specified groups of trustees as tenants in common as follows:
+
+- (a) a share vests in the trustees under this paragraph; and
+- (b) a share vests in the trustees of the Ngāti Maru Rūnanga Trust under the Ngāti Maru settlement legislation; and
+- (c) a share vests in the trustees of the Ngāti Tamaterā Treaty Settlement Trust under the Ngāti Tamaterā settlement legislation.
+
+(4) Subsections (2) and (3) do not take effect until the trustees referred to in subsection (3) have jointly provided the Crown with a registrable covenant in relation to Te Tihi o Hauturu on the terms and conditions set out in part 7 of the documents schedule.
+
+(5) The covenant is to be treated as a conservation covenant for the purposes of—
+
+- (a) [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977; and
+- (b) [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987.
+
+(6) In this section,—
+
+**Ngāti Maru Rūnanga Trust** means the trust of that name established by a trust deed dated 15 October 2013
+
+**Ngāti Maru settlement legislation** means legislation that—
+
+- (a) settles the historical claims of Ngāti Maru; and
+- (b) provides for the vesting of an undivided one-third share of the fee simple estate in Te Tihi o Hauturu in the trustees of the Ngāti Maru Rūnanga Trust
+
+**Ngāti Tamaterā settlement legislation** means legislation that—
+
+- (a) settles the historical claims of Ngāti Tamaterā; and
+- (b) provides for the vesting of an undivided one-third share of the fee simple estate in Te Tihi o Hauturu in the trustees of the Ngāti Tamaterā Treaty Settlement Trust
+
+**Ngāti Tamaterā Treaty Settlement Trust** means the trust of that name established by a trust deed dated 22 October 2013.
+
+### General provisions applying to vesting of cultural redress properties
+
+<a id="DLM6745800"></a>
+
+#### 48 Properties vest subject to or together with interests
+
+Each cultural redress property vested under this subpart is subject to, or has the benefit of, any interests listed for the property in the third column of the table in [Schedule 2](#DLM6745943).
+
+<a id="DLM6745801"></a>
+
+#### 49 Vesting of share of fee simple estate in property
+
+In [sections 50 to 55](#DLM6745802), [62](#DLM6745825), and [63](#DLM6745826), a reference to the vesting of a cultural redress property, or the vesting of the fee simple estate in a cultural redress property, includes the vesting of an undivided share of the fee simple estate in Te Tihi o Hauturu, if [section 47(3)](#DLM6745789) applies.
+
+<a id="DLM6745802"></a>
+
+#### 50 Registration of ownership
+
+(1) This section applies to a cultural redress property vested under this subpart.
+
+(2) Subsection (3) applies to a cultural redress property (other than Te Tihi o Hauturu), but only to the extent that the property is all of the land contained in a record of title.
+
+(3) The Registrar-General must, on written application by an authorised person,—
+
+- (a) register the trustees as the proprietors of the fee simple estate in the property; and
+- (b) record any entry on the record of title and do anything else necessary to give effect to this subpart and to the deed of settlement.
+
+(4) Subsection (5) applies to a cultural redress property (other than Te Tihi o Hauturu), but only to the extent that subsection (2) does not apply to the property.
+
+(5) The Registrar-General must, in accordance with a written application by an authorised person,—
+
+- (a) create 1 or more records of title for the fee simple estate in the property in the name of the trustees; and
+- (b) record on the records of title any interests that are registered, notified, or notifiable and that are described in the application.
+
+(6) For Te Tihi o Hauturu, the Registrar-General must, in accordance with a written application by an authorised person,—
+
+- (a) create a record of title for an undivided one-third share of the fee simple estate in the property in the names of the trustees; and
+- (b) record on the record of title any interests that are registered, notified, or notifiable and that are described in the application.
+
+(7) Subsections (5) and (6) are subject to the completion of any survey necessary to create a record of title.
+
+(8) A record of title must be created under this section as soon as is reasonably practicable after,—
+
+- (a) in the case of Te Tihi o Hauturu, the date on which Te Tihi o Hauturu vests in accordance with [section 47](#DLM6745789); or
+- (b) in any other case, the settlement date.
+
+(9) A record of title must be created under this section no later than—
+
+- (a) 24 months after the relevant date under subsection (8); or
+- (b) any later date that may be agreed in writing—
+  - (i) by the Crown and the trustees; or
+  - (ii) in the case of Te Tihi o Hauturu, by the Crown, the trustees, and the trustees of the other trusts in which the property is jointly vested.
+
+(10) In this section, **authorised person** means a person authorised by the Director-General.
+
+<a id="DLM6745804"></a>
+
+#### 51 Application of Part 4A of Conservation Act 1987
+
+(1) The vesting of the fee simple estate in a cultural redress property under this subpart is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
+
+(2) [Section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the vesting of the reserve property.
+
+(3) If the reservation of the reserve property under this subpart is revoked for all or part of the property, the vesting of the property is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of the Conservation Act 1987 for all or that part of the property.
+
+(4) Subsections (2) and (3) do not limit subsection (1).
+
+<a id="DLM6745805"></a>
+
+#### 52 Matters to be recorded on record of title
+
+(1) The Registrar-General must record on the record of title,—
+
+- (a) for the reserve property (*see* [section 44(3)](#DLM6745784)),—
+  - (i) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply; and
+  - (ii) that the land is subject to [sections 51(3)](#DLM6745804) and [57](#DLM6745817); and
+- (b) for the part of Ōtūkōpiri that is Section 1 SO 483376 (*see* [section 44(5)](#DLM6745784)), that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987; and
+- (c) for any other cultural redress property, that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987.
+
+(2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
+
+(3) For the reserve property, if the reservation of the property under this subpart is revoked for—
+
+- (a) all of the property, the Director-General must apply in writing to the Registrar-General to remove from the record of title for the property the notifications that—
+  - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the property; and
+  - (ii) the property is subject to [sections 51(3)](#DLM6745804) and [57](#DLM6745817); or
+- (b) part of the property, the Registrar-General must ensure that the notifications referred to in paragraph (a) remain only on the record of title for the part of the property that remains a reserve.
+
+(4) The Registrar-General must comply with an application received in accordance with subsection (3)(a).
+
+<a id="DLM6745806"></a>
+
+#### 53 Application of other enactments
+
+(1) The vesting of the fee simple estate in Ōtūkōpiri under this subpart does not—
+
+- (a) limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
+- (b) affect other rights to subsurface minerals.
+
+(2) The [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) applies, subject to [sections 54](#DLM6745807) and [62 to 64](#DLM6745825), in relation to the vesting of the fee simple estate in Liens Block, Pae ki Hauraki, and Te Tihi o Hauturu under this subpart.
+
+(3) The permission of a council under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way required to fulfil the terms of the deed of settlement in relation to a cultural redress property.
+
+(4) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
+
+- (a) the vesting of the fee simple estate in a cultural redress property under this subpart; or
+- (b) any matter incidental to, or required for the purpose of, the vesting.
+
+<a id="DLM6745807"></a>
+
+#### 54 Further application of Crown Minerals Act 1991
+
+(1) This section applies to each of the following properties (the **relevant properties**) on and from the date the property vests in the trustees:
+
+- (a) Liens Block:
+- (b) Pae ki Hauraki:
+- (c) Te Tihi o Hauturu.
+
+(2) Each relevant property must be treated as if the land were included in [Schedule 4](../1991/70-crown-minerals-act-1991.md#DLM247378) of the Crown Minerals Act 1991.
+
+(3) To the extent relevant, [section 61(1A) and (2)](../1991/70-crown-minerals-act-1991.md#DLM246714) (except paragraph (db)) of the Crown Minerals Act 1991 applies to each relevant property, but the rest of section 61 does not apply, except as provided for in subsection (7)(b).
+
+(4) [Section 61(1A) and (2)](../1991/70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991 (except paragraph (db)) must be read in light of—
+
+- (a) the relevant properties being no longer owned, held, or managed by the Crown by virtue of the vestings referred to in subsection (1); and
+- (b) certain minerals being owned by the trustees by virtue of [section 63](#DLM6745826).
+
+(5) A reference in [section 61(1A) and (2)](../1991/70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991—
+
+- (a) to a Minister or Ministers or to the Crown (but not the reference to a Crown owned mineral) must be read as a reference to the trustees:
+- (b) to a Crown owned mineral must be read as including a reference to the minerals owned by the trustees by virtue of [section 63](#DLM6745826).
+
+(6) The Governor-General may, by Order in Council, declare that any or all of the relevant properties are no longer to be treated as if the land were included in [Schedule 4](../1991/70-crown-minerals-act-1991.md#DLM247378) of the Crown Minerals Act 1991.
+
+(7) The power conferred by subsection (6)—
+
+- (a) may be exercised only on the recommendation of the Minister of Energy and Resources and the Minister of Conservation, after those Ministers have consulted with the trustees to the extent that is reasonably practicable, having regard to all circumstances of the particular case; and
+- (b) is subject to [section 61(5), (6), (7), and (9)](../1991/70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991.
+
+(8) In subsections (4)(b), (5), and (7)(a), **trustees** includes, if relevant, a subsequent owner of a relevant property.
+
+<a id="DLM6745810"></a>
+
+#### 55 Names of Crown protected areas discontinued
+
+(1) Subsection (2) applies to the land, or the part of the land, in a cultural redress property that, immediately before the date on which the property vests under this subpart, was all or part of a Crown protected area.
+
+(2) The official geographic name of the Crown protected area is discontinued in respect of the land, or the part of the land, and the Board must amend the Gazetteer accordingly.
+
+(3) In this section, **Board**, **Crown protected area**, **Gazetteer**, and **official geographic name** have the meanings given in [section 4](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065420) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
+
+### Further provisions applying to reserve property
+
+<a id="DLM6745816"></a>
+
+#### 56 Application of other enactments to reserve property
+
+(1) The trustees are the administering body of the reserve property.
+
+(2) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to the reserve property.
+
+(3) If the reservation of the reserve property under this subpart is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 for all or part of the property, [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies to the revocation, but not the rest of section 25 of that Act.
+
+(4) The reserve property is not a Crown protected area under the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400), despite anything in that Act.
+
+(5) The reserve property must not have a name assigned to it or have its name changed under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the owners of the property, and section 16(10A) of that Act does not apply to the proposed name.
+
+<a id="DLM6745817"></a>
+
+#### 57 Subsequent transfer of reserve land
+
+(1) This section applies to all or the part of the reserve property that remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) after the property has vested in the trustees under this subpart.
+
+(2) The fee simple estate in the reserve land may be transferred only in accordance with [section 58](#DLM6745819) or [59](#DLM6745821).
+
+(3) In this section and [sections 58 to 60](#DLM6745819), **reserve land** means the land that remains a reserve as described in subsection (1).
+
+<a id="DLM6745819"></a>
+
+#### 58 Transfer of reserve land to new administering body
+
+(1) The registered proprietors of the reserve land may apply in writing to the Minister of Conservation for consent to transfer the fee simple estate in the reserve land to 1 or more persons (the **new owners**).
+
+(2) The Minister of Conservation must give written consent to the transfer if the registered proprietors satisfy the Minister that the new owners are able to—
+
+- (a) comply with the requirements of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
+- (b) perform the duties of an administering body under that Act.
+
+(3) The Registrar-General must, upon receiving the required documents, register the new owners as the proprietors of the fee simple estate in the reserve land.
+
+(4) The required documents are—
+
+- (a) a transfer instrument to transfer the fee simple estate in the reserve land to the new owners, including a notification that the new owners are to hold the reserve land for the same reserve purposes as those for which it was held by the administering body immediately before the transfer; and
+- (b) the written consent of the Minister of Conservation to the transfer of the reserve land; and
+- (c) any other document required for the registration of the transfer instrument.
+
+(5) The new owners, from the time of their registration under this section,—
+
+- (a) are the administering body of the reserve land; and
+- (b) hold the reserve land for the same reserve purposes as those for which it was held by the administering body immediately before the transfer.
+
+(6) A transfer that complies with this section need not comply with any other requirements.
+
+<a id="DLM6745821"></a>
+
+#### 59 Transfer of reserve land to trustees of existing administering body if trustees change
+
+The registered proprietors of the reserve land may transfer the fee simple estate in the reserve land if—
+
+- (a) the transferors of the reserve land are or were the trustees of a trust; and
+- (b) the transferees are the trustees of the same trust, after any new trustee has been appointed to the trust or any transferor has ceased to be a trustee of the trust; and
+- (c) the instrument to transfer the reserve land is accompanied by a certificate given by the transferees, or the transferees' solicitor, verifying that paragraphs (a) and (b) apply.
+
+<a id="DLM6745822"></a>
+
+#### 60 Reserve land not to be mortgaged
+
+The owners of reserve land must not mortgage, or give a security interest in, the reserve land.
+
+<a id="DLM6745823"></a>
+
+#### 61 Saving of bylaws, etc, in relation to reserve property
+
+(1) This section applies to any bylaw, or any prohibition or restriction on use or access, that an administering body or the Minister of Conservation made or imposed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to the reserve property before the property was vested in the trustees under this subpart.
+
+(2) The bylaw, prohibition, or restriction remains in force until it expires or is revoked under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+
+### Minerals
+
+<a id="DLM6745825"></a>
+
+#### 62 Application
+
+[Sections 63](#DLM6745826) and [64](#DLM6745827) apply to the land vested in the trustees by the following sections:
+
+- (a) [section 43](#DLM6745782) (Liens Block):
+- (b) [section 46](#DLM6745788) (Pae ki Hauraki):
+- (c) [section 47](#DLM6745789) (Te Tihi o Hauturu).
+
+<a id="DLM6745826"></a>
+
+#### 63 Certain minerals no longer to be reserved to the Crown
+
+(1) Despite [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991, when land to which [section 62](#DLM6745825) refers is vested in the trustees, any Crown owned minerals in that land vest with, and form part of, the land.
+
+(2) However, if a share in land is vested in the trustees, the trustees own a share in any Crown owned minerals in that land in the same proportion as that in which they own the land.
+
+(3) Nothing in this section and [section 64](#DLM6745827)—
+
+- (a) limits [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) of the Crown Minerals Act 1991; or
+- (b) affects other lawful rights to subsurface minerals.
+
+(4) To avoid doubt, the vesting of land referred to in [section 62](#DLM6745825) is subject to any mineral interests or rights to which any person other than the Crown was entitled under the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002) or any other Act, before the commencement of this Act, whether or not such interests or rights are recorded on the record of title for the land.
+
+<a id="DLM6745827"></a>
+
+#### 64 Notation of mineral ownership on records of title
+
+(1) This section applies instead of [section 86](../1991/70-crown-minerals-act-1991.md#DLM246761) of the Crown Minerals Act 1991 to land referred to in [section 62](#DLM6745825) at the point in time of its vesting.
+
+(2) A written application lodged under [section 50](#DLM6745802) in respect of that land must include a request to the Registrar-General to record on any record of title for the land that the land is subject to [section 63](#DLM6745826) of the Ngāti Pūkenga Claims Settlement Act 2017.
+
+(3) The Registrar-General must comply with a request received under subsection (2).
+
+<a id="DLM6745828"></a>
+
+### Subpart 4 Ngā pae maunga: properties jointly vested in fee simple to be administered as reserves
+
+<a id="DLM6745829"></a>
+
+#### 65 Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**joint cultural redress property** means each of the following properties, and each property means the land described by that name in [Schedule 3](#DLM6745950):
+
+- (a) Ōtanewainuku:
+- (b) Pūwhenua
+
+**Ngā Hapū o Ngāti Ranginui Settlement Trust** means the trust of that name established by a trust deed dated 19 June 2012
+
+**Ngāi Te Rangi Settlement Trust** means the trust of that name established by a trust deed dated 5 July 2013
+
+**Tapuika Iwi Authority Trust** has the meaning given in [section 12](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5993413) of the Tapuika Claims Settlement Act 2014
+
+**Te Kapu o Waitaha** has the meaning given in [section 9](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732325) of the Waitaha Claims Settlement Act 2013
+
+**Te Tāhuhu o Tawakeheimoa Trust** has the meaning given in [section 13](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992420) of the Ngāti Rangiwewehi Claims Settlement Act 2014
+
+**vesting date** means the date specified under [section 66](#DLM6745844).
+
+<a id="DLM6745844"></a>
+
+#### 66 Application of this subpart
+
+(1) This subpart takes effect on and from a date specified by Order in Council made on the recommendation of the Minister of Conservation.
+
+(2) The Minister must not make a recommendation unless and until—
+
+- (a) legislation is enacted to settle the historical claims of the iwi described in subsection (3); and
+- (b) that legislation, in each case, provides for the vesting, on a date specified by Order in Council, of the fee simple estate in Ōtanewainuku and Pūwhenua as undivided equal shares in the persons described in [sections 67(2)](#DLM6745845) and [68(2)](#DLM6745846) as tenants in common.
+
+(3) The iwi are—
+
+- (a) Ngā Hapū o Ngāti Ranginui:
+- (b) Ngāi Te Rangi.
+
+<a id="DLM6745845"></a>
+
+#### 67 Ōtanewainuku
+
+(1) Ōtanewainuku ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+
+(2) The fee simple estate in Ōtanewainuku vests as undivided one-sixth shares in the following as tenants in common:
+
+- (a) the trustees of the Ngā Hapū o Ngāti Ranginui Settlement Trust; and
+- (b) the trustees of the Ngāi Te Rangi Settlement Trust; and
+- (c) the trustees of the Tapuika Iwi Authority Trust; and
+- (d) the trustees of Te Kapu o Waitaha; and
+- (e) the trustees of the Te Tāhuhu o Tawakeheimoa Trust; and
+- (f) the trustees of the Te Tāwharau o Ngāti Pūkenga Trust.
+
+(3) Ōtanewainuku is declared a reserve and classified as a scenic reserve for the purposes specified in [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.
+
+(4) The reserve is named Ōtanewainuku Scenic Reserve.
+
+(5) The joint management body established by [section 69](#DLM6745847) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+
+(6) Subsections (1) to (5) do not take effect until the persons described in subsection (2) have provided the Crown with a registrable easement in gross for a right of way over Ōtanewainuku on the terms and conditions set out in part 5 of the documents schedule.
+
+(7) Despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the easement—
+
+- (a) is enforceable in accordance with its terms; and
+- (b) is to be treated as having been granted in accordance with that Act.
+
+<a id="DLM6745846"></a>
+
+#### 68 Pūwhenua
+
+(1) Pūwhenua ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+
+(2) The fee simple estate in Pūwhenua vests as undivided one-sixth shares in the following as tenants in common:
+
+- (a) the trustees of the Ngā Hapū o Ngāti Ranginui Settlement Trust; and
+- (b) the trustees of the Ngāi Te Rangi Settlement Trust; and
+- (c) the trustees of the Tapuika Iwi Authority Trust; and
+- (d) the trustees of Te Kapu o Waitaha; and
+- (e) the trustees of the Te Tāhuhu o Tawakeheimoa Trust; and
+- (f) the trustees of the Te Tāwharau o Ngāti Pūkenga Trust.
+
+(3) Pūwhenua is declared a reserve and classified as a scenic reserve for the purposes specified in [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.
+
+(4) The reserve is named Pūwhenua Scenic Reserve.
+
+(5) The joint management body established by [section 69](#DLM6745847) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+
+<a id="DLM6745847"></a>
+
+#### 69 Joint management body for Ōtanewainuku and Pūwhenua Scenic Reserves
+
+(1) A joint management body is established for Ōtanewainuku Scenic Reserve and Pūwhenua Scenic Reserve.
+
+(2) The following are appointers for the purposes of this section:
+
+- (a) the trustees of the Ngā Hapū o Ngāti Ranginui Settlement Trust; and
+- (b) the trustees of the Ngāi Te Rangi Settlement Trust; and
+- (c) the trustees of the Tapuika Iwi Authority Trust; and
+- (d) the trustees of Te Kapu o Waitaha; and
+- (e) the trustees of the Te Tāhuhu o Tawakeheimoa Trust; and
+- (f) the trustees of the Te Tāwharau o Ngāti Pūkenga Trust.
+
+(3) Each appointer may appoint 1 member to the joint management body.
+
+(4) A member is appointed only if the appointer gives written notice with the following details to the other appointers:
+
+- (a) the full name, address, and other contact details of the member; and
+- (b) the date on which the appointment takes effect, which must be no earlier than the date of the notice.
+
+(5) An appointment ends after 5 years or when the appointer replaces the member by making another appointment.
+
+(6) A member may be appointed, reappointed, or discharged at the discretion of the appointer.
+
+(7) [Sections 32 to 34](../1977/66-reserves-act-1977.md#DLM444659) of the Reserves Act 1977 apply to the joint management body as if it were a board.
+
+(8) However, the first meeting of the body must be held no later than 2 months after the vesting date.
+
+<a id="DLM6745848"></a>
+
+#### 70 Restriction on transfer of joint cultural redress property
+
+(1) The registered proprietors of an undivided share in the fee simple estate in a joint cultural redress property must not transfer the undivided share.
+
+(2) However, the registered proprietors may transfer the undivided share if—
+
+- (a) the transferors of the share are or were the trustees of a trust; and
+- (b) the transferees are the trustees of the same trust after any new trustee has been appointed to the trust or any transferor has ceased to be a trustee of the trust; and
+- (c) the instrument to transfer the share is accompanied by a certificate given by the transferees, or the transferees’ solicitor, verifying that paragraphs (a) and (b) apply.
+
+### General provisions applying to vesting of joint cultural redress properties
+
+<a id="DLM6745850"></a>
+
+#### 71 Properties vest subject to or together with interests
+
+Each joint cultural redress property vests under this subpart subject to, or together with, any interests listed for the property in [Schedule 3](#DLM6745950) or granted in relation to the property before the vesting date.
+
+<a id="DLM6745851"></a>
+
+#### 72 Interests in land for joint cultural redress properties
+
+(1) This section applies to a joint cultural redress property while all or part of the property remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (the **reserve land**).
+
+(2) If the property is affected by an interest that is an interest in land and the interest is listed for the property in [Schedule 3](#DLM6745950) or granted in relation to the property before the vesting date, the interest applies as if the administering body were the grantor, or the grantee, as the case may be, of the interest in respect of the reserve land.
+
+(3) Any interest that is an interest in land that affects the reserve land must be dealt with for the purposes of registration as if the administering body were the registered proprietor of the land.
+
+(4) However, subsections (2) and (3) do not affect the registration of the easement referred to in [section 67(6)](#DLM6745845).
+
+<a id="DLM6745853"></a>
+
+#### 73 Interests that are not interests in land
+
+(1) This section applies if a joint cultural redress property is subject to an interest (other than an interest in land) that is listed for the property in [Schedule 3](#DLM6745950), or that is granted in relation to the property before the vesting date, and for which there is a grantor, whether or not the interest also applies to land outside the joint cultural redress property.
+
+(2) The interest applies as if the owners of the joint cultural redress property were the grantor of the interest in respect of the property, except to the extent that subsection (3) applies.
+
+(3) If all or part of the joint cultural redress property is reserve land to which [section 72](#DLM6745851) applies, the interest applies as if the administering body of the reserve land were the grantor of the interest in respect of the reserve land.
+
+(4) The interest applies—
+
+- (a) until the interest expires or is terminated; and
+- (b) with any other necessary modifications; and
+- (c) despite any change in status of the land in the property.
+
+<a id="DLM6745854"></a>
+
+#### 74 Registration of ownership
+
+(1) This section applies in relation to the fee simple estate in a joint cultural redress property vested under this subpart.
+
+(2) The Registrar-General must, in accordance with an application received from an authorised person,—
+
+- (a) create a record of title for each undivided one-sixth share of the fee simple estate in the property in the name of each of—
+  - (i) the trustees of the Ngā Hapū o Ngāti Ranginui Settlement Trust; and
+  - (ii) the trustees of the Ngāi Te Rangi Settlement Trust; and
+  - (iii) the trustees of the Tapuika Iwi Authority Trust; and
+  - (iv) the trustees of Te Kapu o Waitaha; and
+  - (v) the trustees of the Te Tāhuhu o Tawakeheimoa Trust; and
+  - (vi) the trustees of the Te Tāwharau o Ngāti Pūkenga Trust; and
+- (b) record on each record of title any interests that are registered, notified, or notifiable and that are described in the application.
+
+(3) Subsection (2) is subject to the completion of any survey necessary to create a record of title.
+
+(4) A record of title must be created under this section as soon as is reasonably practicable after the vesting date, but no later than—
+
+- (a) 24 months after the vesting date; or
+- (b) any later date that may be agreed in writing by the Crown and the persons in whose names the register is to be created.
+
+(5) In this section, **authorised person** means a person authorised by the Director-General.
+
+<a id="DLM6745856"></a>
+
+#### 75 Application of Part 4A of Conservation Act 1987
+
+(1) The vesting of the fee simple estate in a joint cultural redress property under this subpart is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
+
+(2) If the reservation of a joint cultural redress property under [section 67(3)](#DLM6745845) or [68(3)](#DLM6745846) is revoked in relation to all or part of the property, then the vesting is no longer exempt from section 24 (except subsection (2A)) of the Conservation Act 1987 in relation to all or that part of the property.
+
+<a id="DLM6745857"></a>
+
+#### 76 Recording application of Part 4A of Conservation Act 1987 and sections of this subpart
+
+(1) The Registrar-General must record on a record of title for a joint cultural redress property that—
+
+- (a) the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply; and
+- (b) the land is subject to [sections 70](#DLM6745848), [72(3)](#DLM6745851), and [75(2)](#DLM6745856) of this Act.
+
+(2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
+
+(3) If the reservation under [section 67(3)](#DLM6745845) or [68(3)](#DLM6745846) is revoked for—
+
+- (a) all of the property, then the Director-General must apply in writing to the Registrar-General to remove from the records of title for the property the notifications that—
+  - (i) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply; and
+  - (ii) the property is subject to [sections 70](#DLM6745848), [72(3)](#DLM6745851), and [75(2)](#DLM6745856) of this Act; or
+- (b) part of the property, then the Registrar-General must ensure that the notifications referred to in paragraph (a) remain only on the records of title for the part of the property that remains a reserve.
+
+(4) The Registrar-General must comply with an application received in accordance with subsection (3)(a).
+
+<a id="DLM6745858"></a>
+
+#### 77 Application of other enactments to joint cultural redress properties
+
+(1) The vesting of the fee simple estate in a joint cultural redress property under this subpart does not—
+
+- (a) limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
+- (b) affect other rights to subsurface minerals.
+
+(2) The permission of a council under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way required to fulfil the terms of the deed of settlement in relation to a joint cultural redress property.
+
+(3) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to—
+
+- (a) the vesting of the fee simple estate in a joint cultural redress property under this subpart; or
+- (b) any matter incidental to, or required for the purpose of, the vesting.
+
+<a id="DLM6745859"></a>
+
+#### 78 Application of Reserves Act 1977 to joint cultural redress properties
+
+(1) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a joint cultural redress property.
+
+(2) If the reservation under [section 67(3)](#DLM6745845) or [68(3)](#DLM6745846) of a joint cultural redress property as a reserve is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 in relation to all or part of the property, [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies to the revocation, but not the rest of section 25 of that Act.
+
+<a id="DLM6745860"></a>
+
+#### 79 Joint cultural redress property that is reserve must not be mortgaged
+
+The registered proprietors of a joint cultural redress property must not mortgage, or give a security interest in, all or any part of the property that, at any time after vesting under [section 67](#DLM6745845) or [68](#DLM6745846), remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+
+<a id="DLM6745861"></a>
+
+#### 80 Saving of bylaws, etc, in relation to joint cultural redress properties
+
+(1) This section applies to any bylaw, or any prohibition or restriction on use or access, that an administering body or the Minister of Conservation made or imposed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to a joint cultural redress property before the property vested under [section 67](#DLM6745845) or [68](#DLM6745846).
+
+(2) The bylaw, prohibition, or restriction remains in force until it expires or is revoked under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+
+<a id="DLM6745862"></a>
+
+#### 81 Scenic reserve not to become Crown protected area
+
+(1) A joint cultural redress property is not a Crown protected area.
+
+(2) The Minister must not change the name of a joint cultural redress property under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the administering body of the property, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed change.
+
+(3) In this section, **Crown protected area** has the meaning given in [section 4](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065420) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
+
+<a id="DLM6745864"></a>
+
+## Part 3 Commercial redress
+
+<a id="DLM6745865"></a>
+
+### Subpart 1 Transfer of commercial redress property
+
+<a id="DLM6745866"></a>
+
+#### 82 Interpretation
+
+In this subpart, **commercial redress property** means the property described as 447–479 Welcome Bay Road, Tauranga in part 3 of the property redress schedule.
+
+<a id="DLM6745868"></a>
+
+#### 83 The Crown may transfer commercial redress property
+
+To give effect to part 7 of the deed of settlement, the Crown (acting by and through the chief executive of the Ministry of Justice) is authorised—
+
+- (a) to transfer the fee simple estate in the commercial redress property to the trustees; and
+- (b) to sign a transfer instrument or other document, or do anything else, as necessary to effect the transfer.
+
+<a id="DLM6745869"></a>
+
+#### 84 Record of title for commercial redress property
+
+(1) This section applies to the commercial redress property that is to be transferred to the trustees under [section 83](#DLM6745868).
+
+(2) However, this section applies only to the extent that—
+
+- (a) the property is not all of the land contained in a record of title; or
+- (b) there is no record of title for all or part of the property.
+
+(3) The Registrar-General must, in accordance with a written application by an authorised person,—
+
+- (a) create a record of title for the fee simple estate in the property in the name of the Crown; and
+- (b) record on the record of title any interests that are registered, notified, or notifiable and that are described in the application; but
+- (c) omit any statement of purpose from the record of title.
+
+(4) Subsection (3) is subject to the completion of any survey necessary to create a record of title.
+
+(5) In this section and [section 85](#DLM6745871), **authorised person** means a person authorised by the chief executive of the Ministry of Justice.
+
+<a id="DLM6745871"></a>
+
+#### 85 Authorised person may grant covenant for later creation of record of title
+
+(1) For the purposes of [section 84](#DLM6745869), the authorised person may grant a covenant for the later creation of a record of title for the commercial redress property.
+
+(2) Despite the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002),—
+
+- (a) the authorised person may request the Registrar-General to register the covenant under that Act by creating a record of title; and
+- (b) the Registrar-General must comply with the request.
+
+<a id="DLM6745872"></a>
+
+#### 86 Application of other enactments
+
+(1) This section applies to the transfer to the trustees of the fee simple estate in the commercial redress property.
+
+(2) The transfer is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
+
+(3) The transfer does not—
+
+- (a) limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
+- (b) affect other rights to subsurface minerals.
+
+(4) The permission of a council under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way required to fulfil the terms of the deed of settlement in relation to the transfer.
+
+(5) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to the transfer or to any matter incidental to, or required for the purpose of, the transfer.
+
+(6) In exercising the powers conferred by [section 83](#DLM6745868), the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer.
+
+(7) Subsection (6) is subject to subsections (2) and (3).
+
+<a id="DLM6745873"></a>
+
+### Subpart 2 Right of first refusal over RFR land
+
+### Interpretation
+
+<a id="DLM6745875"></a>
+
+#### 87 Interpretation
+
+In this subpart and [Schedule 4](#DLM6745952),—
+
+**control**, for the purposes of paragraph (d) of the definition of Crown body, means,—
+
+- (a) for a company, control of the composition of its board of directors; and
+- (b) for another body, control of the composition of the group that would be its board of directors if the body were a company
+
+**Crown body** means—
+
+- (a) a Crown entity, as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
+- (b) a State enterprise, as defined in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986; and
+- (c) the New Zealand Railways Corporation; and
+- (d) a company or body that is wholly owned or controlled by 1 or more of the following:
+  - (i) the Crown:
+  - (ii) a Crown entity:
+  - (iii) a State enterprise:
+  - (iv) the New Zealand Railways Corporation; and
+- (e) a subsidiary or related company of a company or body referred to in paragraph (d)
+
+**dispose of**, in relation to RFR land,—
+
+- (a) means—
+  - (i) to transfer or vest the fee simple estate in the land; or
+  - (ii) to grant a lease of the land for a term that is, or will be (if any rights of renewal or extension are exercised under the lease), 50 years or longer; but
+- (b) to avoid doubt, does not include—
+  - (i) to mortgage, or give a security interest in, the land; or
+  - (ii) to grant an easement over the land; or
+  - (iii) to consent to an assignment of a lease, or to a sublease, of the land; or
+  - (iv) to remove an improvement, a fixture, or a fitting from the land
+
+**expiry date**, in relation to an offer, means its expiry date under [sections 90(2)(a)](#DLM6745903) and [91](#DLM6745904)
+
+**notice** means a notice given under this subpart
+
+**offer** means an offer by an RFR landowner, made in accordance with [section 90](#DLM6745903), to dispose of RFR land to the trustees
+
+**public work** has the meaning given in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981
+
+**related company** has the meaning given in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
+
+**RFR landowner**, in relation to RFR land,—
+
+- (a) means the Crown, if the land is vested in the Crown or the Crown holds the fee simple estate in the land; and
+- (b) means a Crown body, if the body holds the fee simple estate in the land; and
+- (c) includes a local authority to which RFR land has been disposed of under [section 96(1)](#DLM6745911); but
+- (d) to avoid doubt, does not include an administering body in which RFR land is vested after the settlement date, under [section 97(1)](#DLM6745912)
+
+**RFR period** means the period of 174 years on and from the settlement date
+
+**subsidiary** has the meaning given in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
+
+<a id="DLM6745898"></a>
+
+#### 88 Meaning of RFR land
+
+(1) In this subpart, **RFR land** means—
+
+- (a) the land described in part 2A of the attachments that, on the settlement date,—
+  - (i) is vested in the Crown; or
+  - (ii) is held in fee simple by the Crown; and
+- (b) any land obtained in exchange for a disposal of RFR land under [section 101(1)(c)](#DLM6745917) or [102](#DLM6745918).
+
+(2) Land ceases to be RFR land if—
+
+- (a) the fee simple estate in the land transfers from the RFR landowner to—
+  - (i) the trustees or their nominee (for example, under a contract formed under [section 94](#DLM6745907)); or
+  - (ii) any other person (including the Crown or a Crown body) under [section 89(d)](#DLM6745901); or
+- (b) the fee simple estate in the land transfers or vests from the RFR landowner to or in a person other than the Crown or a Crown body—
+  - (i) under any of [sections 98 to 104](#DLM6745914) (which relate to permitted disposals of RFR land); or
+  - (ii) under any matter referred to in [section 105(1)](#DLM6745922) (which specifies matters that may override the obligations of an RFR landowner under this subpart); or
+- (c) the fee simple estate in the land transfers or vests from the RFR landowner in accordance with a waiver or variation given under [section 113](#DLM6745933); or
+- (d) the RFR period for the land ends.
+
+### Restrictions on disposal of RFR land
+
+<a id="DLM6745901"></a>
+
+#### 89 Restrictions on disposal of RFR land
+
+An RFR landowner must not dispose of RFR land to a person other than the trustees or their nominee unless the land is disposed of—
+
+- (a) under any of [sections 95 to 104](#DLM6745910); or
+- (b) under any matter referred to in [section 105(1)](#DLM6745922); or
+- (c) in accordance with a waiver or variation given under [section 113](#DLM6745933); or
+- (d) within 2 years after the expiry date of an offer by the RFR landowner to dispose of the land to the trustees if the offer to the trustees was—
+  - (i) made in accordance with [section 90](#DLM6745903); and
+  - (ii) made on terms that were the same as, or more favourable to the trustees than, the terms of the disposal to the person; and
+  - (iii) not withdrawn under [section 92](#DLM6745905); and
+  - (iv) not accepted under [section 93](#DLM6745906).
+
+### Trustees’ right of first refusal
+
+<a id="DLM6745903"></a>
+
+#### 90 Requirements for offer
+
+(1) An offer by an RFR landowner to dispose of RFR land to the trustees must be by notice to the trustees.
+
+(2) The notice must include—
+
+- (a) the terms of the offer, including its expiry date; and
+- (b) the legal description of the land, including any interests affecting it, and the reference for any record of title for the land; and
+- (c) a street address for the land (if applicable); and
+- (d) a street address, postal address, and fax number or electronic address for the trustees to give notices to the RFR landowner in relation to the offer.
+
+<a id="DLM6745904"></a>
+
+#### 91 Expiry date of offer
+
+(1) The expiry date of an offer must be on or after the date that is 20 working days after the date on which the trustees receive notice of the offer.
+
+(2) However, the expiry date of an offer may be on or after the date that is 10 working days after the date on which the trustees receive notice of the offer if—
+
+- (a) the trustees received an earlier offer to dispose of the land; and
+- (b) the expiry date of the earlier offer was not more than 6 months before the expiry date of the later offer; and
+- (c) the earlier offer was not withdrawn.
+
+<a id="DLM6745905"></a>
+
+#### 92 Withdrawal of offer
+
+The RFR landowner may, by notice to the trustees, withdraw an offer at any time before it is accepted.
+
+<a id="DLM6745906"></a>
+
+#### 93 Acceptance of offer
+
+(1) The trustees may, by notice to the RFR landowner who made an offer, accept the offer if—
+
+- (a) it has not been withdrawn; and
+- (b) its expiry date has not passed.
+
+(2) The trustees must accept all the RFR land offered, unless the offer permits them to accept less.
+
+<a id="DLM6745907"></a>
+
+#### 94 Formation of contract
+
+(1) If the trustees accept an offer by an RFR landowner to dispose of RFR land, a contract for the disposal of the land is formed between the RFR landowner and the trustees on the terms in the offer.
+
+(2) The terms of the contract may be varied by written agreement between the RFR landowner and the trustees.
+
+(3) Under the contract, the trustees may nominate any person (the **nominee**) to receive the transfer of the RFR land.
+
+(4) The trustees may nominate a nominee only if—
+
+- (a) the nominee is lawfully able to hold the RFR land; and
+- (b) notice is given to the RFR landowner on or before the day that is 10 working days before the day on which the transfer is to settle.
+
+(5) The notice must specify—
+
+- (a) the full name of the nominee; and
+- (b) any other details about the nominee that the RFR landowner needs in order to transfer the RFR land to the nominee.
+
+(6) If the trustees nominate a nominee, the trustees remain liable for the obligations of the transferee under the contract.
+
+### Disposals to others but land remains RFR land
+
+<a id="DLM6745910"></a>
+
+#### 95 Disposal to the Crown or Crown bodies
+
+(1) An RFR landowner may dispose of RFR land to—
+
+- (a) the Crown; or
+- (b) a Crown body.
+
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+
+<a id="DLM6745911"></a>
+
+#### 96 Disposal of existing public works to local authorities
+
+(1) An RFR landowner may dispose of RFR land that is a public work, or part of a public work, in accordance with [section 50](../1981/35-public-works-act-1981.md#DLM46305) of the Public Works Act 1981 to a local authority, as defined in [section 2](../1981/35-public-works-act-1981.md#DLM45433) of that Act.
+
+(2) To avoid doubt, if RFR land is disposed of to a local authority under subsection (1), the local authority becomes—
+
+- (a) the RFR landowner of the land; and
+- (b) subject to the obligations of an RFR landowner under this subpart.
+
+<a id="DLM6745912"></a>
+
+#### 97 Disposal of reserves to administering bodies
+
+(1) An RFR landowner may dispose of RFR land in accordance with [section 26](../1977/66-reserves-act-1977.md#DLM444650) or [26A](../1977/66-reserves-act-1977.md#DLM444652) of the Reserves Act 1977.
+
+(2) To avoid doubt, if RFR land that is a reserve is vested in an administering body under subsection (1), the administering body does not become—
+
+- (a) the RFR landowner of the land; or
+- (b) subject to the obligations of an RFR landowner under this subpart.
+
+(3) However, if RFR land vests back in the Crown under [section 25](../1977/66-reserves-act-1977.md#DLM444648) or [27](../1977/66-reserves-act-1977.md#DLM444654) of the Reserves Act 1977, the Crown becomes—
+
+- (a) the RFR landowner of the land; and
+- (b) subject to the obligations of an RFR landowner under this subpart.
+
+### Disposals to others where land may cease to be RFR land
+
+<a id="DLM6745914"></a>
+
+#### 98 Disposal in accordance with obligations under enactment or rule of law
+
+An RFR landowner may dispose of RFR land in accordance with an obligation under any enactment or rule of law.
+
+<a id="DLM6745915"></a>
+
+#### 99 Disposal in accordance with legal or equitable obligations
+
+An RFR landowner may dispose of RFR land in accordance with—
+
+- (a) a legal or an equitable obligation that—
+  - (i) was unconditional before the settlement date; or
+  - (ii) was conditional before the settlement date but became unconditional on or after the settlement date; or
+  - (iii) arose after the exercise (whether before, on, or after the settlement date) of an option existing before the settlement date; or
+- (b) the requirements, existing before the settlement date, of a gift, an endowment, or a trust relating to the land.
+
+<a id="DLM6745916"></a>
+
+#### 100 Disposal under certain legislation
+
+An RFR landowner may dispose of RFR land in accordance with—
+
+- (a) [section 54(1)(d)](../1948/64-land-act-1948.md#DLM251706) of the Land Act 1948; or
+- (b) [section 34](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213333), [43](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213341), or [44](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213343) of the Marine and Coastal Area (Takutai Moana) Act 2011; or
+- (c) [section 355(3)](../1991/69-resource-management-act-1991.md#DLM239322) of the Resource Management Act 1991; or
+- (d) an Act that—
+  - (i) excludes the land from a national park within the meaning of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962); and
+  - (ii) authorises that land to be disposed of in consideration or part consideration for other land to be held or administered under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+
+<a id="DLM6745917"></a>
+
+#### 101 Disposal of land held for public works
+
+(1) An RFR landowner may dispose of RFR land in accordance with—
+
+- (a) [section 40(2) or (4)](../1981/35-public-works-act-1981.md#DLM46055) or [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 (including as applied by another enactment); or
+- (b) [section 52](../1981/35-public-works-act-1981.md#DLM46307), [105(1)](../1981/35-public-works-act-1981.md#DLM46966), [106](../1981/35-public-works-act-1981.md#DLM46968), [114(3)](../1981/35-public-works-act-1981.md#DLM47315), [117(7)](../1981/35-public-works-act-1981.md#DLM47324), or [119](../1981/35-public-works-act-1981.md#DLM47332) of the Public Works Act 1981; or
+- (c) [section 117(3)(a)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981; or
+- (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 if the land is disposed of to the owner of adjoining land; or
+- (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993, after an application by an RFR landowner under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
+
+<a id="DLM6745918"></a>
+
+#### 102 Disposal for reserve or conservation purposes
+
+An RFR landowner may dispose of RFR land in accordance with—
+
+- (a) [section 15](../1977/66-reserves-act-1977.md#DLM444484) of the Reserves Act 1977; or
+- (b) [section 16A](../1987/65-conservation-act-1987.md#DLM104281) or [24E](../1987/65-conservation-act-1987.md#DLM104933) of the Conservation Act 1987.
+
+<a id="DLM6745919"></a>
+
+#### 103 Disposal for charitable purposes
+
+An RFR landowner may dispose of RFR land as a gift for charitable purposes.
+
+<a id="DLM6745920"></a>
+
+#### 104 Disposal to tenants
+
+The Crown may dispose of RFR land—
+
+- (a) that was held on the settlement date for education purposes to a person who, immediately before the disposal, is a tenant of the land or all or part of a building on the land; or
+- (b) under [section 67](../1948/64-land-act-1948.md#DLM251778) of the Land Act 1948, if the disposal is to a lessee under a lease of the land granted—
+  - (i) before the settlement date; or
+  - (ii) on or after the settlement date under a right of renewal in a lease granted before the settlement date; or
+- (c) under [section 93(4)](../1948/64-land-act-1948.md#DLM252152) of the Land Act 1948.
+
+### RFR landowner obligations
+
+<a id="DLM6745922"></a>
+
+#### 105 RFR landowner’s obligations subject to other matters
+
+(1) An RFR landowner’s obligations under this subpart in relation to RFR land are subject to—
+
+- (a) any other enactment or rule of law except that, in the case of a Crown body, the obligations apply despite the purpose, functions, or objectives of the Crown body; and
+- (b) any interest or legal or equitable obligation—
+  - (i) that prevents or limits an RFR landowner’s disposal of RFR land to the trustees; and
+  - (ii) that the RFR landowner cannot satisfy by taking reasonable steps; and
+- (c) the terms of a mortgage over, or security interest in, RFR land.
+
+(2) Reasonable steps, for the purposes of subsection (1)(b)(ii), do not include steps to promote the passing of an enactment.
+
+### Notices about RFR land
+
+<a id="DLM6745924"></a>
+
+#### 106 Notice to LINZ of RFR land with record of title after settlement date
+
+(1) If a record of title is first created for RFR land after the settlement date, the RFR landowner must give the chief executive of LINZ notice that the record of title has been created.
+
+(2) If land for which there is a record of title becomes RFR land after the settlement date, the RFR landowner must give the chief executive of LINZ notice that the land has become RFR land.
+
+(3) The notice must be given as soon as is reasonably practicable after a record of title is first created for the RFR land or after the land becomes RFR land.
+
+(4) The notice must include the legal description of the land and the reference for the record of title.
+
+<a id="DLM6745925"></a>
+
+#### 107 Notice to trustees of disposal of RFR land to others
+
+(1) An RFR landowner must give the trustees notice of the disposal of RFR land by the landowner to a person other than the trustees or their nominee.
+
+(2) The notice must be given on or before the date that is 20 working days before the day of the disposal.
+
+(3) The notice must include—
+
+- (a) the legal description of the land, including any interests affecting it; and
+- (b) the reference for any record of title for the land; and
+- (c) the street address for the land (if applicable); and
+- (d) the name of the person to whom the land is being disposed of; and
+- (e) an explanation of how the disposal complies with [section 89](#DLM6745901); and
+- (f) if the disposal is to be made under [section 89(d)](#DLM6745901), a copy of any written contract for the disposal.
+
+<a id="DLM6745926"></a>
+
+#### 108 Notice to LINZ of land ceasing to be RFR land
+
+(1) This section applies if land contained in a record of title is to cease being RFR land because—
+
+- (a) the fee simple estate in the land is to transfer from the RFR landowner to—
+  - (i) the trustees or their nominee (for example, under a contract formed under [section 94](#DLM6745907)); or
+  - (ii) any other person (including the Crown or a Crown body) under [section 89(d)](#DLM6745901); or
+- (b) the fee simple estate in the land is to transfer or vest from the RFR landowner to or in a person other than the Crown or a Crown body—
+  - (i) under any of [sections 98 to 104](#DLM6745914); or
+  - (ii) under any matter referred to in [section 105(1)](#DLM6745922); or
+- (c) the fee simple estate in the land is to transfer or vest from the RFR landowner in accordance with a waiver or variation given under [section 113](#DLM6745933).
+
+(2) The RFR landowner must, as early as practicable before the transfer or vesting, give the chief executive of LINZ notice that the land is to cease being RFR land.
+
+(3) The notice must include—
+
+- (a) the legal description of the land; and
+- (b) the reference for the record of title for the land; and
+- (c) the details of the transfer or vesting of the land.
+
+<a id="DLM6745927"></a>
+
+#### 109 Notice requirements
+
+[Schedule 4](#DLM6745952) applies to notices given under this subpart by or to—
+
+- (a) an RFR landowner; or
+- (b) the trustees.
+
+### Right of first refusal recorded on records of title
+
+<a id="DLM6745929"></a>
+
+#### 110 Right of first refusal to be recorded on records of title for RFR land
+
+(1) The chief executive of LINZ must issue to the Registrar-General 1 or more certificates that specify the legal descriptions of, and identify the records of title for,—
+
+- (a) the RFR land for which there is a record of title on the settlement date; and
+- (b) the RFR land for which a record of title is first created after the settlement date; and
+- (c) land for which there is a record of title that becomes RFR land after the settlement date.
+
+(2) The chief executive must issue a certificate as soon as is reasonably practicable—
+
+- (a) after the settlement date, for RFR land for which there is a record of title on the settlement date; or
+- (b) after receiving a notice under [section 106](#DLM6745924) that a record of title has been created for the RFR land or that the land has become RFR land, for any other land.
+
+(3) Each certificate must state that it is issued under this section.
+
+(4) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
+
+(5) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, record on each record of title for the RFR land identified in the certificate that the land is—
+
+- (a) RFR land, as defined in [section 88](#DLM6745898); and
+- (b) subject to this subpart (which restricts disposal, including leasing, of the land).
+
+<a id="DLM6745930"></a>
+
+#### 111 Removal of notifications when land to be transferred or vested
+
+(1) The chief executive of LINZ must, before registration of the transfer or vesting of land described in a notice received under [section 108](#DLM6745926), issue to the Registrar-General a certificate that includes—
+
+- (a) the legal description of the land; and
+- (b) the reference for the record of title for the land; and
+- (c) the details of the transfer or vesting of the land; and
+- (d) a statement that the certificate is issued under this section.
+
+(2) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
+
+(3) If the Registrar-General receives a certificate issued under this section, he or she must, immediately before registering the transfer or vesting described in the certificate, remove from the record of title identified in the certificate any notification recorded under [section 110](#DLM6745929) for the land described in the certificate.
+
+<a id="DLM6745931"></a>
+
+#### 112 Removal of notifications when RFR period ends
+
+(1) The chief executive of LINZ must, as soon as is reasonably practicable after the RFR period ends in respect of any RFR land, issue to the Registrar-General a certificate that includes—
+
+- (a) the reference for each record of title for that RFR land that still has a notification recorded under [section 110](#DLM6745929); and
+- (b) a statement that the certificate is issued under this section.
+
+(2) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
+
+(3) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, remove any notification recorded under [section 110](#DLM6745929) from any record of title identified in the certificate.
+
+### General provisions applying to right of first refusal
+
+<a id="DLM6745933"></a>
+
+#### 113 Waiver and variation
+
+(1) The trustees may, by notice to an RFR landowner, waive any or all of the rights the trustees have in relation to the landowner under this subpart.
+
+(2) The trustees and an RFR landowner may agree in writing to vary or waive any of the rights each has in relation to the other under this subpart.
+
+(3) A waiver or an agreement under this section is on the terms, and applies for the period, specified in it.
+
+<a id="DLM6745934"></a>
+
+#### 114 Disposal of Crown bodies not affected
+
+This subpart does not limit the ability of the Crown, or a Crown body, to sell or dispose of a Crown body.
+
+<a id="DLM6745935"></a>
+
+#### 115 Assignment of rights and obligations under this subpart
+
+(1) Subsection (3) applies if the RFR holder—
+
+- (a) assigns the RFR holder's rights and obligations under this subpart to 1 or more persons in accordance with the RFR holder's constitutional document; and
+- (b) has given the notices required by subsection (2).
+
+(2) The RFR holder must give notices to each RFR landowner that—
+
+- (a) state that the RFR holder's rights and obligations under this subpart are being assigned under this section; and
+- (b) specify the date of the assignment; and
+- (c) specify the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
+- (d) specify the street address, postal address, and fax number or electronic address for notices to the assignees.
+
+(3) This subpart and [Schedule 4](#DLM6745952) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+
+(4) In this section,—
+
+**constitutional document** means the trust deed or other instrument adopted for the governance of the RFR holder
+
+**RFR holder** means the 1 or more persons who have the rights and obligations of the trustees under this subpart, because—
+
+- (a) they are the trustees; or
+- (b) they have previously been assigned those rights and obligations under this section.
+
+<a id="DLM6745940"></a>
+
+## Schedule 1 Statutory areas
+
+[s 28](#DLM6745744)
+
+<a id="DLM6745941"></a>
+
+### Areas subject to statutory acknowledgement
+
+| **Statutory area** | **Location** |
+| --- | --- |
+| Hauturu Block | As shown on OTS-060-005 |
+| Manaia Harbour statutory area | As shown on OTS-060-006 |
+| Manaia River statutory area | As shown on OTS-060-011 |
+| Pakikaikutu coastal statutory area | As shown on OTS-060-009 |
+| Te Tumu to Waihi Estuary coastal statutory area | As shown on OTS-060-007 |
+
+<a id="DLM6745943"></a>
+
+## Schedule 2 Cultural redress properties
+
+[ss 42](#DLM6745776), [48](#DLM6745800)
+
+<a id="DLM6745944"></a>
+
+##### Property vested in fee simple
+
+| **Name of property** | **Description** | **Interests** |
+| --- | --- | --- |
+| Liens Block | *South Auckland Land District—Thames–Coromandel District*<br>106.3564 hectares, more or less, being Manaia (1B & 2B) E1. All Proclamation S582198. |  |
+
+<a id="DLM6745946"></a>
+
+##### Property vested in fee simple with parts to be administered as reserve
+
+| **Name of property** | **Description** | **Interests** |
+| --- | --- | --- |
+| Ōtūkōpiri | *South Auckland Land District—Tauranga City*<br>5.1172 hectares, more or less, being Section 1 SO 483376. Part Proclamation S363330. | Subject to a roadway created by court order H403957 (affects Sections 1 and 3 SO 483376).<br>Subject to a lease to Tauranga District Group Riding for the Disabled Association Incorporated held in record of title SA23D/203 as renewed by instrument 9979180.1, as varied by [section 44(5)](#DLM6745784) (affects Section 1 SO 483376). |
+|  | 0.9120 hectares, more or less, being Sections 2, 3, and 4 SO 483376. Balance Proclamation S363330. | Subject to being a recreation reserve, as referred to in [section 44(3)](#DLM6745784) (affects Sections 2, 3, and 4 SO 483376). |
+
+<a id="DLM6745948"></a>
+
+##### Properties to be vested in fee simple subject to conservation covenant
+
+| **Name of property** | **Description** | **Interests** |
+| --- | --- | --- |
+| Pae ki Hauraki | *South Auckland Land District—Thames–Coromandel District*<br>301.8358 hectares, more or less, being Section 2 SO 497491. Part *Gazette* 1971, p 847. | Subject to the conservation covenant referred to in [section 46(3)](#DLM6745788). |
+| Te Tihi o Hauturu | *South Auckland Land District—Thames–Coromandel District*<br>10.0000 hectares, more or less, being Section 1 SO 497491. Part *Gazette* notice H986951.2. | Subject to the conservation covenant referred to in [section 47(4)](#DLM6745789). |
+
+<a id="DLM6745950"></a>
+
+## Schedule 3 Ngā pae maunga: properties jointly vested in fee simple to be administered as reserves
+
+[ss 65](#DLM6745829), [71](#DLM6745850), [72](#DLM6745851), [73](#DLM6745853)
+
+| **Name of property** | **Description** | **Interests** |
+| --- | --- | --- |
+| Ōtanewainuku | *South Auckland Land District—Western Bay of Plenty*<br>123.8969 hectares, more or less, being Section 1 SO 468244. Part *Gazette* 1947, p 481, 1920, p 2119, 1879, p 781, and 1884, p 238. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Subject to the right of way easement in gross referred to in [section 67(6)](#DLM6745845).<br>Subject to an unregistered guiding permit with concession number BP-23723-GUI to Golden Fern Trust.<br>Subject to an unregistered guiding permit with concession number NM-34405-GUI to Black Sheep Touring Company Limited. |
+| Pūwhenua | *South Auckland Land District—Western Bay of Plenty*<br>66.6000 hectares, more or less, being Section 1 SO 466075. Part record of title SA68A/371 and part *Gazette* 1940, p 1059. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Together with a right of way easement created by easement instrument 9415471.1.<br>Together with a right of way easement created by easement instrument 9415486.1.<br>Together with a right of way easement created by easement instrument 9418923.1.<br>Together with a right of way easement created by easement instrument 9419109.1.<br>Together with a right of way easement created by easement instrument 9420594.1.<br>Together with a right of way easement created by easement instrument 9420663.1.<br>Together with a right of way easement created by easement instrument 9505068.1. |
+
+<a id="DLM6745952"></a>
+
+## Schedule 4 Notices in relation to RFR land
+
+[ss 87](#DLM6745875), [109](#DLM6745927), [115(3)](#DLM6745935)
+
+<a id="DLM6745953"></a>
+
+#### 1 Requirements for giving notice
+
+A notice by or to an RFR landowner or the trustees under [subpart 2](#DLM6745873) of Part 3 must be—
+
+- (a) in writing and signed by—
+  - (i) the person giving it; or
+  - (ii) at least 2 of the trustees, for a notice given by the trustees; and
+- (b) addressed to the recipient at the street address, postal address, fax number, or electronic address,—
+  - (i) for a notice to the trustees, specified for the trustees in accordance with the deed of settlement, or in a later notice given by the trustees to the RFR landowner, or identified by the RFR landowner as the current address, fax number, or electronic address of the trustees; or
+  - (ii) for a notice to an RFR landowner, specified by the RFR landowner in an offer made under [section 90](#DLM6745903), or in a later notice given to the trustees, or identified by the trustees as the current address, fax number, or electronic address of the RFR landowner; and
+- (c) for a notice given under [section 106](#DLM6745924) or [108](#DLM6745926), addressed to the chief executive of LINZ at the Wellington office of LINZ; and
+- (d) given by—
+  - (i) delivering it by hand to the recipient’s street address; or
+  - (ii) posting it to the recipient’s postal address; or
+  - (iii) faxing it to the recipient’s fax number; or
+  - (iv) sending it by electronic means such as email.
+
+<a id="DLM6745954"></a>
+
+#### 2 Use of electronic transmission
+
+Despite [clause 1](#DLM6745953), a notice given in accordance with clause 1(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 22(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+
+<a id="DLM6745955"></a>
+
+#### 3 Time when notice received
+
+(1) A notice is to be treated as having been received—
+
+- (a) at the time of delivery, if delivered by hand; or
+- (b) on the fourth day after posting, if posted; or
+- (c) at the time of transmission, if faxed or sent by other electronic means.
+
+(2) However, a notice is to be treated as having been received on the next working day if, under subclause (1), it would be treated as having been received—
+
+- (a) after 5 pm on a working day; or
+- (b) on a day that is not a working day.
+
+**Legislative history**
+
+2016-02-29 Introduction (Bill 119–1)
+
+2016-04-13 First reading and referral to Māori Affairs Committee
+
+2017-03-03 Reported from Māori Affairs Committee (Bill 119–2)
+
+2017-07-05 Second reading
+
+2017-08-09 Committee of the whole House, third reading
+
+2017-08-14 Royal assent
+
+This Act is administered by the Ministry of Justice.
