@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2017-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 15 August 2017
 
 **Assent:** 8 August 1990
 
@@ -6228,7 +6228,7 @@ and shall ensure that the granting of such authorisation will not prejudice comp
 
 #### 91 Application of Commerce Act 1986
 
-(1) Nothing in [sections 27 to 29](../1986/5-commerce-act-1986.md#DLM88263) of the Commerce Act 1986 shall apply to or in respect of—
+(1) Nothing in [sections 27 to 30](../1986/5-commerce-act-1986.md#DLM88263) of the Commerce Act 1986 shall apply to or in respect of—
 
 - (a) the negotiation or conclusion of any contract, arrangement, or understanding so far as it contains a provision relating to international carriage by air, so long as that provision is not given effect to before its authorisation under [section 88](#DLM218002); or
 - (b) any provision of a contract, arrangement, or understanding relating to international carriage by air so long as it is not given effect to before its authorisation under [section 88](#DLM218002).
@@ -6236,6 +6236,12 @@ and shall ensure that the granting of such authorisation will not prejudice comp
 (2) Every authorisation by the Minister under [section 88](#DLM218002) or [section 90](#DLM218012) and every issue or amendment of a commission regime under [section 89](#DLM218011) is hereby declared to be a specific authorisation by an enactment for the purposes of [section 43](../1986/5-commerce-act-1986.md#DLM88405) of the Commerce Act 1986.
 
 1964 No 68 s 29D; 1987 No 12 s 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 91(1): amended, on 15 August 2017, by [section 35](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090098) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+
+</details>
 
 <a id="DLM218014"></a>
 
@@ -12746,6 +12752,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40): [section 35](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090098)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
