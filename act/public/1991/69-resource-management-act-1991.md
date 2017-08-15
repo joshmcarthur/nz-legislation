@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 15 August 2017
 
 **Assent:** 22 July 1991
 
@@ -8936,7 +8936,7 @@ commences on the date on which the decision on the application is notified under
 
 </details>
 
-<a id="DLM7446542"></a>
+<a id="DLM7444741"></a>
 
 #### 116B When resource consent commences if subject to grant of application to exchange recreation reserve land
 
@@ -28042,6 +28042,8 @@ Ngāti Pāhauwera Treaty Claims Settlement Act 2012
 
 Ngati Porou Claims Settlement Act 2012
 
+Ngāti Pūkenga Claims Settlement Act 2017
+
 Ngāti Rangiteaorere Claims Settlement Act 2014
 
 Ngāti Rangiwewehi Claims Settlement Act 2014
@@ -28065,6 +28067,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 Pouakani Claims Settlement Act 2000
 
 Rangitāne o Manawatu Claims Settlement Act 2016
+
+Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017
 
 Raukawa Claims Settlement Act 2014
 
@@ -28113,6 +28117,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Mutunga Claims Settlement Act 2006: inserted, on 22 November 2006, by [section 62](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391771) of the Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61).
 - Schedule 11 Ngāti Pāhauwera Treaty Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
 - Schedule 11 Ngati Porou Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+- Schedule 11 Ngāti Pūkenga Claims Settlement Act 2017: inserted, on 15 August 2017, by [section 41(2)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745774) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
 - Schedule 11 Ngāti Rangiteaorere Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 44](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324314) of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
 - Schedule 11 Ngāti Rangiwewehi Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 46](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992605) of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
 - Schedule 11 Ngati Ruanui Claims Settlement Act 2003: inserted, on 6 May 2003, by [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390) of the Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
@@ -28125,6 +28130,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 - Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
 - Schedule 11 Rangitāne o Manawatu Claims Settlement Act 2016: inserted, on 13 December 2016, by [section 41(2)](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680095) of the Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100).
+- Schedule 11 Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017: inserted, on 15 August 2017, by [section 40(2)](../2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md#DLM6929886) of the Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38).
 - Schedule 11 Raukawa Claims Settlement Act 2014: inserted, on 20 March 2014, by [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Schedule 11 Rongowhakaata Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 43](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 - Schedule 11 Tapuika Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 45](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5992974) of the Tapuika Claims Settlement Act 2014 (2014 No 15).
@@ -28899,6 +28905,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): [section 41](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745774)
+
+Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38): [section 40](../2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md#DLM6929886)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
