@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2017-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2017-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2017
+**Version as at:** 18 August 2017
 
 **Assent:** 19 December 2001
 
@@ -7464,7 +7464,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) in [subparts 2](#DLM3878036) and [3](#DLM3878060), means a wholesale telecommunications service that is provided using, or that provides access to unbundled elements of, an LFC fibre network; and
 - (b) in [subpart 4](#DLM3878065), means a wholesale telecommunications service that is provided using, or that provides access to, unbundled elements of a network that is constructed with funding provided, in whole or in part, by the Crown as part of the Rural Broadband Initiative; and
-- (c) in subpart 7, has the same meaning as in section 156AZE
+- (c) in [subpart 7](#DLM7415600), has the same meaning as in [section 156AZE](#DLM7415601)
 
 **Rural Broadband Initiative** means the programme to develop enhanced broadband infrastructure in non-urban areas of New Zealand with the support of Crown grant funding
 
@@ -8176,6 +8176,61 @@ In this subpart, unless the context otherwise requires,—
 - Section 156AZD(2): amended, on 3 May 2017, by [section 17(1)](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879937) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 156AZD(2A): inserted, on 3 May 2017, by [section 17(2)](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879937) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 156AZD(3A): inserted, on 3 May 2017, by [section 17(3)](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879937) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+</details>
+
+<a id="DLM7415600"></a>
+
+### Subpart 7 Commerce Act 1986 authorisations in respect of Rural Broadband Initiative 2 and Mobile Black Spot Fund
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7: inserted, on 18 August 2017, by [section 18](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7066665) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+</details>
+
+<a id="DLM7415601"></a>
+
+#### 156AZE Interpretation for this subpart
+
+In this subpart, unless the context otherwise requires,—
+
+**MBSF** means the Mobile Black Spot Fund announced by the Minister on 12 March 2015
+
+**RBI2** means the extension of the Rural Broadband Initiative announced by the Minister on 12 March 2015
+
+**relevant service** means,—
+
+- (a) in relation to RBI2, a wholesale telecommunications service that is provided using, or that provides access to, infrastructure forming part of a broadband network where infrastructure was constructed with funding provided, in whole or in part, by the Crown as part of RBI2; and
+- (b) in relation to MBSF, a wholesale service that is provided using, or that provides access to, a cellular mobile telephone network constructed, in whole or in part, with money provided by the Crown as part of the MBSF
+
+**service provider** means a provider of a relevant service.
+
+<details><summary>Amendment history</summary>
+
+- Section 156AZE: inserted, on 18 August 2017, by [section 18](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7066665) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+</details>
+
+<a id="DLM7415610"></a>
+
+#### 156AZF Restrictive trade practices authorisations in respect of transactional arrangements for RBI2 and MBSF
+
+(1) Any contract, arrangement, or understanding between the Crown and 1 or more service providers to provide funding for those service providers, in accordance with RBI2 or the MBSF, is authorised.
+
+(2) The authorisation applies to any contract, arrangement, or understanding that is entered into before the date on which this section comes into force as if the authorisation were in force at the time that it was entered into.
+
+(3) The authorisation does not apply to a contract, arrangement, or understanding that is entered into later than 6 months after the date on which this section comes into force.
+
+(4) The authorisation must be treated as if it were an authorisation granted by the Commission under [section 58(1), (2), (5), and (6)](../1986/5-commerce-act-1986.md#DLM89031) of the Commerce Act 1986.
+
+(5) [Sections 65](../1986/5-commerce-act-1986.md#DLM89056) and [91 to 97](../1986/5-commerce-act-1986.md#DLM89498) of the Commerce Act 1986 do not apply to the authorisation.
+
+(6) The effect of the authorisation is the same as the effect stated in [section 58A(1) and (2)](../1986/5-commerce-act-1986.md#DLM89033) of the Commerce Act 1986.
+
+<details><summary>Amendment history</summary>
+
+- Section 156AZF: inserted, on 18 August 2017, by [section 18](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7066665) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 
 </details>
 
