@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Community Magistrates (Remuneration and Allowances) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/465/en/2013-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/465-community-magistrates-remuneration-and-allowances-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/465/en/2017-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 November 2013
+**Version as at:** 18 August 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 18th day of December 1998
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -44,13 +44,13 @@ Pursuant to [section 11G](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 2 Remuneration of Community Magistrates (other than Chief Community Magistrate)
 
-A Community Magistrate (other than the Chief Community Magistrate) is to be paid, for every day on which he or she attends the court in his or her capacity as a Community Magistrate, remuneration by way of a fee of $13.93 for each quarter hour or part of a quarter hour, but no more than $446 per day.
+A Community Magistrate (other than the Chief Community Magistrate) is to be paid, for every day on which he or she attends the court in his or her capacity as a Community Magistrate, remuneration by way of a fee of $14.21 for each quarter hour or part of a quarter hour, but no more than $455 per day.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2: replaced (with effect on 10 October 2011), on 18 May 2012, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/83-community-magistrates-remuneration-and-allowances-amendment-order-2012.md) of the Community Magistrates (Remuneration and Allowances) Amendment Order 2012 (SR 2012/83).
-- Clause 2: amended, on 22 November 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/458-community-magistrates-remuneration-and-allowances-amendment-order-2013.md) of the Community Magistrates (Remuneration and Allowances) Amendment Order 2013 (SR 2013/458).
-- Clause 2: amended, on 22 November 2013, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/458-community-magistrates-remuneration-and-allowances-amendment-order-2013.md) of the Community Magistrates (Remuneration and Allowances) Amendment Order 2013 (SR 2013/458).
+- Clause 2: amended, on 18 August 2017, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/217-community-magistrates-remuneration-and-allowances-amendment-order-2017.md) of the Community Magistrates (Remuneration and Allowances) Amendment Order 2017  (LI 2017/217).
+- Clause 2: amended, on 18 August 2017, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/217-community-magistrates-remuneration-and-allowances-amendment-order-2017.md) of the Community Magistrates (Remuneration and Allowances) Amendment Order 2017  (LI 2017/217).
 
 </details>
 
@@ -78,7 +78,7 @@ Where a Community Magistrate, for the purpose of attending a sitting of the cour
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 December 1998.
 
@@ -90,7 +90,7 @@ This is a reprint of the Community Magistrates (Remuneration and Allowances) Ord
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -98,6 +98,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Community Magistrates (Remuneration and Allowances) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/458-community-magistrates-remuneration-and-allowances-amendment-order-2013.md) (SR 2013/458)
+[Community Magistrates (Remuneration and Allowances) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/217-community-magistrates-remuneration-and-allowances-amendment-order-2017.md) (LI 2017/217)
 
 [Community Magistrates (Remuneration and Allowances) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/83-community-magistrates-remuneration-and-allowances-amendment-order-2012.md) (SR 2012/83)
