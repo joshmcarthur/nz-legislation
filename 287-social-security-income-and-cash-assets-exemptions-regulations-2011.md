@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2017-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 18 August 2017
 
 Anand Satyanand, Governor-General
 
@@ -296,6 +296,59 @@ Any lump sum payment made under the Employment and Work Readiness Assistance Pro
 
 </details>
 
+<a id="DLM7416800"></a>
+
+## Part 1B Payments of energy trust dividends
+
+<details><summary>Amendment history</summary>
+
+- Part 1B: inserted, on 18 August 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
+<a id="DLM7416801"></a>
+
+#### 7D Interpretation
+
+In this Part, unless the context otherwise requires, **energy trust dividend** means a payment that—
+
+- (a) is received by a person as a discount on a power bill, or as a distribution, from a lines company or an energy trust; but
+- (b) is not made because the person has bought or owns shares in the company or the trust.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7D: inserted, on 18 August 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
+<a id="DLM7416803"></a>
+
+#### 7E Application
+
+The exemption in [regulation 7F](#DLM7416804)—
+
+- (a) applies to an energy trust dividend received on or after 18 August 2017; and
+- (b) has effect, in respect of the income specified in [regulation 7F](#DLM7416804), on and after 18 August 2017; but
+- (c) applies only for the first 12 months after the payment concerned is received.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7E: inserted, on 18 August 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
+<a id="DLM7416804"></a>
+
+#### 7F Payments declared not to be income
+
+An energy trust dividend is not income for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7F: inserted, on 18 August 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
 <a id="DLM3923677"></a>
 
 ## Part 2 EVSA (Neville Wallace Memorial) Children's & Grandchildren's Trust payments
@@ -442,17 +495,24 @@ SR 2007/167 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 17 Application
 
-The exemption in [regulation 18](#DLM3923056) applies at any time after the person receives the item or payment concerned.
+The exemptions in [regulation 18](#DLM3923056)—
 
-SR 2007/167 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/167-social-security-income-exemption-health-services-and-disability-support.md)
+- (a) apply to a service provided, or a payment made, on or after 18 August 2017; and
+- (b) have effect, in respect of the income or cash assets specified in [regulation 18(4)](#DLM3923056), on and after 18 August 2017.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: replaced, on 18 August 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
 
 <a id="DLM3923056"></a>
 
-#### 18 Items and payments declared not to be income
+#### 18 Items and payments declared not to be income or cash assets
 
 (1) This subclause applies to the value of any health services or disability support services, or both,—
 
-- (a) provided on or after 19 July 2007 to all or any of the following:
+- (a) provided on or after 18 August 2017 to all or any of the following:
   - (i) a person (**A**):
   - (ii) a dependent child of A:
   - (iii) a health or disability dependant of A; and
@@ -460,20 +520,28 @@ SR 2007/167 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) This subclause applies to any payment—
 
-- (a) made on or after 19 July 2007 to a person (**B**) and used by the person for purchasing health services or disability support services, or both, for all or any of the following:
+- (a) made on or after 18 August 2017 to a person (**B**) and used by the person for purchasing health services or disability support services, or both, for all or any of the following:
   - (i) B:
   - (ii) a dependent child of B:
   - (iii) a health or disability dependant of B; and
 - (b) made (in whole or in part) by or on behalf of the Crown.
 
-(3) Despite subclauses (1) and (2), nothing in those subclauses applies to services provided, or to any payment made, for the following reason or the following purpose, or both:
+(3) Despite subclauses (1) and (2), nothing in those subclauses applies to—
 
-- (a) because of an employment relationship to which A or B is or was a party:
-- (b) to enable A or B to meet his or her ordinary living expenses.
+- (a) services provided, or payments made, because of an employment relationship to which A or B is or was a party as the employee; or
+- (b) any payment received by a person (**C**) from B in the course of an employment relationship, if B has purchased the services by employing C to provide them; or
+- (c) any part of any payment used by B to meet B’s ordinary living expenses.
 
-(4) Any item or payment to which subclause (1) or (2) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to A or, as the case requires, B.
+(4) For the purposes of the Act, in relation to A or, as the case requires, B, any service or payment to which subclause (1) or (2) applies is not—
 
-SR 2007/167 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/167-social-security-income-exemption-health-services-and-disability-support.md)
+- (a) income; or
+- (b) cash assets.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: replaced, on 18 August 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
 
 <a id="DLM3923699"></a>
 
@@ -792,6 +860,86 @@ SR 2008/68 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 (2) A qualifying lock-in clause must, for the purposes of [regulations 33(2)](#DLM3923092) and [34(2)](#DLM3923094), be treated as not preventing the person, as a member of the scheme, from making or receiving a withdrawal from the scheme.
 
 SR 2008/68 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/68-social-security-income-and-cash-assets-exemptions-superannuation-schemes.md)
+
+<a id="DLM7416826"></a>
+
+## Part 9A Temporary additional support arrears payments
+
+<details><summary>Amendment history</summary>
+
+- Part 9A: inserted, on 18 August 2017, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
+<a id="DLM7416827"></a>
+
+#### 35A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**lump sum eligibility requirements**, for a person (**A**), means that,—
+
+- (a) on 1 April 2006, A was entitled to continue receiving the special benefit; and
+- (b) during any period on or after 1 April 2006, A would have received more assistance from temporary additional support than the special benefit but was not advised by the department that A could apply for temporary additional support (**lump sum eligibility period**); and
+- (c) in response to advice by the department on or after 18 August 2017, A cancels the special benefit and applies for temporary additional support in respect of any lump sum eligibility period
+
+**lump sum payment of arrears of temporary additional support** means a lump sum payment of arrears of temporary additional support—
+
+- (a) made as a result of an application of [section 80AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (Minister may allow back-dating of benefit where earlier failure to grant it based on error); and
+- (b) made to—
+  - (i) a person (**A**) who meets the lump sum eligibility requirements; or
+  - (ii) a person (**B**) who, during any lump sum eligibility period, is or was the spouse or partner of A and is or was entitled, under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, to an apportionment of any other benefit payable to A; and
+- (c) calculated after the deduction of the amount of the special benefit that was paid to A or B during any lump sum eligibility period
+
+**special benefit** means the special benefit as continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004
+
+**temporary additional support** means the benefit described in [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35A: inserted, on 18 August 2017, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
+<a id="DLM7416840"></a>
+
+#### 35B Application
+
+The exemptions in [regulations 35C](#DLM7416841) and [35D](#DLM7416842)—
+
+- (a) apply to a lump sum payment of arrears of temporary additional support made to a person on or after 18 August 2017; and
+- (b) have effect, in respect of the income or cash assets specified in [regulations 35C](#DLM7416841) and [35D](#DLM7416842), on and after 18 August 2017; but
+- (c) apply only for the first 12 months after the payment concerned is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35B: inserted, on 18 August 2017, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
+<a id="DLM7416841"></a>
+
+#### 35C Items declared not to be income
+
+Any income derived by the person from a payment specified in [regulation 35B(a)](#DLM7416840) is not income for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35C: inserted, on 18 August 2017, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
+
+<a id="DLM7416842"></a>
+
+#### 35D Payments declared not to be cash assets
+
+A payment specified in [regulation 35B(a)](#DLM7416840) is not cash assets for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35D: inserted, on 18 August 2017, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+
+</details>
 
 <a id="DLM3923864"></a>
 
@@ -1124,6 +1272,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) (LI 2017/224)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/32-social-security-income-and-cash-assets-exemptions-amendment-regulations-2017.md) (LI 2017/32)
 
