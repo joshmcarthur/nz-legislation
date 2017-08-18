@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2017-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 18 August 2017
 
 Silvia Cartwright, Governor-General
 
@@ -239,6 +239,7 @@ In these regulations, unless the context otherwise requires,—
   - (ii) used by the person or a member of his or her family for day-to-day accommodation; or
 - (d) the personal effects of the person; or
 - (da) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of the department correcting a specified processing error (as defined in [regulation 8(4A)](#DLM363239)); or
+- (db) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of temporary additional support (as defined in [regulation 15(3)](#DLM363281)) made to a person on or after 18 August 2017; or
 - (e) any *ex gratia* payment—
   - (i) made to the person, on or after 27 April 2007, by the Crown; and
   - (ii) made in accordance with the MoU on measures related to veterans; or
@@ -289,6 +290,7 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 8(3)(d): amended, on 27 April 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
 - Regulation 8(3)(da): inserted, on 31 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2016 (LI 2016/233).
+- Regulation 8(3)(db): inserted, on 18 August 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017 (LI 2017/225).
 - Regulation 8(3)(e): added, on 27 April 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
 - Regulation 8(3)(e)(ii): amended, on 29 June 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
 - Regulation 8(3)(f): added, on 29 June 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
@@ -735,7 +737,34 @@ If X is eligible for temporary additional support under regulations 6 to 8, and 
 
 #### 15 No lump sums payable
 
-No payment of temporary additional support may be made by way of a lump sum payment.
+(1) No payment of temporary additional support may be made by way of a lump sum payment.
+
+(2) Subclause (1) does not apply to any lump sum payment of arrears of temporary additional support made to a person on or after 18 August 2017.
+
+(3) For the purpose of this subclause, subclause (2), [regulation 8(3)(db)](#DLM363239), and [clause 5AB](#DLM7417918) in Schedule 1,—
+
+**lump sum eligibility requirements**, for a person (**A**), means that,—
+
+- (a) on 1 April 2006, A was entitled to continue receiving the special benefit; and
+- (b) during any period on or after 1 April 2006, A would have received more assistance from temporary additional support than the special benefit but was not advised by the department that A could apply for temporary additional support (**lump sum eligibility period**); and
+- (c) in response to advice by the department on or after 18 August 2017, A cancels the special benefit and applies for temporary additional support in respect of any lump sum eligibility period
+
+**lump sum payment of arrears of temporary additional support** means a lump sum payment of arrears of temporary additional support—
+
+- (a) made as a result of an application of [section 80AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (Minister may allow back-dating of benefit where earlier failure to grant it based on error); and
+- (b) made to—
+  - (i) a person (**A**) who meets the lump sum eligibility requirements; or
+  - (ii) a person (**B**) who, during any lump sum eligibility period, is or was the spouse or partner of A and is or was entitled, under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, to an apportionment of any other benefit payable to A; and
+- (c) calculated after the deduction of the amount of the special benefit that was paid to A or B during any lump sum eligibility period
+
+**special benefit** means the special benefit as continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): inserted, on 18 August 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017 (LI 2017/225).
+- Regulation 15(3): inserted, on 18 August 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017 (LI 2017/225).
+
+</details>
 
 <a id="DLM363282"></a>
 
@@ -842,6 +871,18 @@ For the first 12 months after the payment concerned is made, the items referred 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 5AA: inserted, on 31 October 2016, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2016 (LI 2016/233).
+
+</details>
+
+<a id="DLM7417918"></a>
+
+#### 5AB
+
+For the first 12 months after the payment concerned is made, the items referred to in [clause 1](#DLM1794700) do not include any income derived from a lump sum payment of arrears of temporary additional support (as defined in [regulation 15(3)](#DLM363281)) that is made to a person on or after 18 August 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5AB: inserted, on 18 August 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017 (LI 2017/225).
 
 </details>
 
@@ -1113,6 +1154,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) (LI 2017/225)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) (LI 2017/33)
 
