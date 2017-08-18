@@ -9,9 +9,9 @@ assent: "2017-04-18"
 
 # Telecommunications (Property Access and Other Matters) Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/16/en/2017-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/16/en/2017-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2017
+**Version as at:** 18 August 2017
 
 **Assent:** 18 April 2017
 
@@ -41,6 +41,7 @@ This Act is the Telecommunications (Property Access and Other Matters) Amendment
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1): section 18 brought into force, on 18 August 2017, by the [Telecommunications (Property Access and Other Matters) Amendment Act 2017 Commencement Order (No 2) 2017](../../../secondary-legislation/pco-drafted/2017/215-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7394005) (LI 2017/215).
 - Section 2(1): section 4 (so far as it inserts new section 4(gaaa)) and section 13 (so far as it replaces subpart 3 of Part 4) brought into force, on 9 June 2017, by the [Telecommunications (Property Access and Other Matters) Amendment Act 2017 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/81-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7241710) (LI 2017/81).
 
 </details>
@@ -1594,5 +1595,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Telecommunications (Property Access and Other Matters) Amendment Act 2017 Commencement Order (No 2) 2017](../../../secondary-legislation/pco-drafted/2017/215-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7394005) (LI 2017/215)
 
 [Telecommunications (Property Access and Other Matters) Amendment Act 2017 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/81-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7241710) (LI 2017/81)
