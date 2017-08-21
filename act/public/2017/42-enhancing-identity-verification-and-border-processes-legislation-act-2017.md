@@ -9,7 +9,7 @@ assent: "2017-08-21"
 
 # Enhancing Identity Verification and Border Processes Legislation Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/42/en/2017-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/42/en/2017-08-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 August 2017
 
@@ -935,11 +935,11 @@ After [section 80O(e)](../2002/9-sentencing-act-2002.md#DLM136415), insert:
 
 <a id="DLM6887984"></a>
 
-#### 65 New subpart 2C of Part 2 inserted
+#### 65 New subpart 2BA of Part 2 inserted
 
 After [section 80ZM](../2002/9-sentencing-act-2002.md#DLM136440), insert:
 
-> ### Subpart 2C Biometric information
+> ### Subpart 2BA Biometric information
 >
 > #### 80ZMA Purpose of collecting biometric information
 >
