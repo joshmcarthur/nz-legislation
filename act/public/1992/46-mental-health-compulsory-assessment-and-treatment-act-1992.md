@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 15 June 1992
 
@@ -38,6 +38,8 @@ An Act to redefine the circumstances in which and the conditions under which per
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**biometric information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **clinician** means a person who holds a professional qualification relevant to the assessment, treatment, and care of patients with mental disorder
 
@@ -152,6 +154,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **biometric information**: inserted, on 22 August 2017, by [section 43](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887950) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2(1) **Board**: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **court**: replaced, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 2(1) **court** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1316,6 +1319,38 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 </details>
 
+### Collection of biometric information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 August 2017, by [section 44](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887953) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7423606"></a>
+
+#### 43A Collection of biometric information
+
+(1) This section provides for the collection of biometric information to—
+
+- (a) strengthen the management of special patients and restricted patients in hospitals; and
+- (b) ensure the safety and security of special patients and restricted patients; and
+- (c) better manage the risk of special patients and restricted patients breaching [section 52A](#DLM7423703).
+
+(2) A person who is a special patient or a restricted patient must allow the collection of biometric information if directed by—
+
+- (a) the Director of Mental Health; or
+- (b) the Director of Area Mental Health Services; or
+- (c) the person in charge of the hospital in which the patient is detained.
+
+(3) This section is subject to any regulations made under [section 135(1)(f)](#DLM264248).
+
+<details><summary>Amendment history</summary>
+
+- Section 43A: inserted, on 22 August 2017, by [section 44](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887953) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
 ### Special patients
 
 <a id="DLM263089"></a>
@@ -1600,14 +1635,43 @@ If it appears to the chief executive of the Department of Corrections that any p
 
 </details>
 
+<a id="DLM7423703"></a>
+
+#### 52A Special patients not to leave hospital or depart from New Zealand without permission
+
+(1) A special patient may not leave the hospital in which the special patient is detained unless—
+
+- (a) granted leave of absence by the Minister under [section 50](#DLM263431); or
+- (b) granted leave of absence by the Director under [section 52](#DLM263435).
+
+(2) A special patient may not depart from New Zealand unless—
+
+- (a) the special patient has been granted leave of absence under [section 50](#DLM263431) or [52](#DLM263435); and
+- (b) the special patient is permitted by the Minister, on terms and conditions specified by the Minister, to be absent from New Zealand during that leave; and
+- (c) the special patient’s departure from New Zealand is in accordance with the terms and conditions of the Minister’s permission given under paragraph (b).
+
+(3) A special patient who contravenes subsection (2) must be treated as having escaped.
+
+(4) In subsection (2), **depart** includes—
+
+- (a) attempt to depart:
+- (b) prepare to depart.
+
+<details><summary>Amendment history</summary>
+
+- Section 52A: inserted, on 22 August 2017, by [section 45](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887956) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
 <a id="DLM263438"></a>
 
 #### 53 Escape and absence without leave
 
-Any special patient who escapes, or who fails to return on the expiry or cancellation of any period of leave may be retaken at any time by the Director, or by the Director of Area Mental Health Services, or by a duly authorised officer, or by any constable, or by any person to whom the charge of the patient had been entrusted during the period of leave, and taken to the hospital from which the patient escaped or was on leave or to any other hospital specified by the Director.
+Any special patient who escapes, or who breaches any condition of leave, or who fails to return on the expiry or cancellation of any period of leave may be retaken at any time by the Director, or by the Director of Area Mental Health Services, or by a duly authorised officer, or by any constable, or by any person to whom the charge of the patient had been entrusted during the period of leave, and taken to the hospital from which the patient escaped or was on leave or to any other hospital specified by the Director.
 
 <details><summary>Amendment history</summary>
 
+- Section 53: amended, on 22 August 2017, by [section 46](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887959) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 53: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 53: amended, on 1 April 2000, by [section 34](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49341) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
@@ -2663,7 +2727,13 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 (3) No patient shall be transferred to or from any psychiatric security institution otherwise than at the direction or with the authority of the Director.
 
-(4) Subject to any regulations made under this Act, any patient in a psychiatric security institution shall, if so required by the Director, be photographed.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 100(4): repealed, on 22 August 2017, by [section 47](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887960) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 ### Review Tribunals
 
@@ -3559,7 +3629,7 @@ The responsible clinician shall send to the Director-General of Health, or to su
 - (c) regulating the employment of patients and prescribing the terms and conditions of any such employment, the remuneration to be paid to or in respect of patients in consideration of any work performed by them, the method of such payment, and the persons to whom such remuneration is to be paid:
 - (d) regulating the carrying on of agricultural, industrial, or commercial pursuits or workshops in or in connection with hospitals:
 - (e) regulating the conduct of psychiatric security institutions:
-- (f) regulating the photographing of special patients contained in psychiatric security institutions:
+- (f) restricting or otherwise regulating the collection under [section 43A](#DLM7423606) of biometric information from special patients and restricted patients:
 - (g) prescribing fees for any of the purposes of this Act:
 - (h) prescribing offences in respect of the contravention of or non-compliance with any regulation made under this Act or any requirement or direction made or given pursuant to any such regulation:
 - (i) prescribing fines not exceeding in respect of any such offence $500 and, in the case of a continuing offence, $50 for every day on which the offence has continued:
@@ -3570,6 +3640,12 @@ The responsible clinician shall send to the Director-General of Health, or to su
 (3) The operation of any regulations made under this section may, if so provided in the regulations, be wholly suspended until they are applied by the Minister by notice pursuant to subsection (2).
 
 1969 No 16 ss 126, 127
+
+<details><summary>Amendment history</summary>
+
+- Section 135(1)(f): replaced, on 22 August 2017, by [section 48](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887961) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 <a id="DLM264249"></a>
 
@@ -3957,6 +4033,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 8](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887948)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
