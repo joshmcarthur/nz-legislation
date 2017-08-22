@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 22 August 2017
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -84,6 +84,8 @@ In this Act, unless the context otherwise requires,—
 **adopted person** means a person information (not being information derived from an adoption order that has been discharged) relating to whom has been recorded under [section 24](#DLM364143) or [section 25](#DLM364145), or under a corresponding provision of a former Act or a former Adoption Act
 
 **adoption information** means information relating to an adoption; and, in relation to any adoption, means information relating to that adoption
+
+**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by [section 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
 **birth** includes a still-birth; but does not include a miscarriage
 
@@ -191,6 +193,8 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **New Zealand** includes the Ross Dependency
 
+**non-disclosure direction** means a direction made by the Registrar-General on a request under [section 75A(2)(b)](#DLM1806039) that a person's birth information, marriage information, civil union information, or name change information not be disclosed to the public
+
 **occupier**, in relation to any premises, means the person for the time being in charge of them
 
 **prescribed fee** includes a fee calculated or ascertained in accordance with regulations made under this Act
@@ -233,6 +237,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **approved information sharing agreement** and **information sharing agreement**: inserted, on 22 August 2017, by [section 11](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887860) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 **celebrant**: substituted, on 26 April 2005, by [section 38(1)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **Chief Archivist**: amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 - Section 2 **civil union certificate**: inserted, on 26 April 2005, by [section 38(2)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
@@ -252,6 +257,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **name change certificate**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **name change information**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **non-disclosure direction**: inserted, on 22 August 2017, by [section 11](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887860) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 **Privacy Commissioner**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **record**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **register**: substituted, on 24 January 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -2468,15 +2474,57 @@ In [sections 74 to 75G](#DLM364734),—
 
 (4) Subsection (1) applies whether or not a non-disclosure direction is in force in respect of any or all of the personal information about an identifiable individual referred to in that subsection.
 
-(5) In this section,—
-
-**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by [section 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
-
-**non-disclosure direction** means a direction made by the Registrar-General on a request under [section 75A(2)(b)](#DLM1806039) that a person's birth information, marriage information, civil union information, or name change information not be disclosed to the public.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 78AA: inserted, on 27 February 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013 (2013 No 3).
+- Section 78AA(5): repealed, on 22 August 2017, by [section 12](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887866) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422613"></a>
+
+#### 78AB Disclosure of birth information, death information, marriage information, civil union information, and name change information for law enforcement purposes
+
+(1) This section applies if a specified agency has reason to suspect that a particular individual—
+
+- (a) is, or is liable to be, detained under an enactment:
+- (b) is, or is liable to be, arrested under a warrant issued by a court or any Registrar:
+- (c) is contravening, or is about to contravene, an enactment or a court order:
+- (d) is liable to be prosecuted for an offence punishable by imprisonment:
+- (e) is, or is liable to be, detained or arrested in respect of a traffic offence:
+- (f) is endangering, or is threatening to endanger, the life, health, or safety of a person or group of persons:
+- (g) is injured or dead.
+
+(2) If this section applies, the Registrar-General may, despite the existence or absence of an approved information sharing agreement, share the following personal information about the particular individual with the specified agency:
+
+- (a) birth information:
+- (b) death information:
+- (c) marriage information:
+- (d) civil union information:
+- (e) name change information.
+
+(3) This section does not limit [section 74](#DLM364734), [78A](#DLM364750), or [78AA](#DLM5048002).
+
+(4) Subsection (1) applies whether or not a non-disclosure direction is in force in respect of any or all of the personal information about an identifiable individual referred to in that subsection.
+
+(5) For the purposes of this section, **specified agency** means any of the following:
+
+- (a) the Department of Corrections:
+- (b) the Department of Internal Affairs:
+- (c) the part of the Ministry of Business, Innovation, and Employment that administers the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
+- (d) the Ministry of Justice:
+- (e) the Ministry of Transport:
+- (f) the New Zealand Customs Service:
+- (g) the New Zealand Police:
+- (h) the New Zealand Transport Agency.
+
+1993 No 28 [s 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); 1996 No 27 [s 32C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); 2009 No 51 [s 4](../2009/51-immigration-act-2009.md#DLM1440311)
+
+<details><summary>Amendment history</summary>
+
+- Section 78AB: inserted, on 22 August 2017, by [section 13](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887867) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -3438,6 +3486,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887858)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
