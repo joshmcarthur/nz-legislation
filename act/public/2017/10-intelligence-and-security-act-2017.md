@@ -9,11 +9,19 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2017-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 August 2017
 
 **Assent:** 28 March 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of the Prime Minister and Cabinet.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2081,7 +2089,7 @@ The functions of a Commissioner of Intelligence Warrants are—
 - (e) to consider with the authorising Minister applications made under [section 136](#DLM6921159) seeking permission to access restricted information:
 - (f) to consider with the responsible Minister applications made under [section 145](#DLM7119006) for an approval to obtain business records:
 - (g) to conduct reviews under [section 56](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5678502) of the Telecommunications (Interception Capability and Security) Act 2013 relating to significant network security risks:
-- (h) to conduct reviews under section 27GF of the Passports Act 1992 relating to decisions to refuse to issue, or to cancel or retain possession of, a New Zealand travel document:
+- (h) to conduct reviews under [section 27GF](../1992/92-passports-act-1992.md#DLM7208373) of the Passports Act 1992 relating to decisions to refuse to issue, or to cancel or retain possession of, a New Zealand travel document:
 - (i) to perform any other functions conferred or imposed on a Commissioner of Intelligence Warrants by or under this Act or any other enactment.
 
 1969 No 24 [s 5A(5)(a)–(d), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
@@ -4983,8 +4991,15 @@ Replace [section 200(1)](../1998/110-land-transport-act-1998.md#DLM435611) with:
 >
 > (1A) Subsection (1) is subject to—
 >
-> - (a) subsections (2) and (2A):
-> - (b) section 141 of the Intelligence and Security Act 2017.
+> - (a) subsections (2), (3), and (4):
+> - (b) section 141 of the Intelligence and Security Act 2017:
+> - (c) Part 10A of the Privacy Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 282: amended, on 22 August 2017, by [section 38](42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7336404) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 ### Amendments to Passports Act 1992
 
@@ -6169,7 +6184,7 @@ In [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terr
 
 In [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), repeal the definition of **security**.
 
-Repeal [section 18(2)(e)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612).
+Repeal [section 18(2)(g)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612).
 
 Replace [section 140(2)(h)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044) with:
 
@@ -6509,20 +6524,20 @@ Replace [regulation 6D(1)(d)](../../../secondary-legislation/pco-drafted/2001/12
 
 > - (d) the licence holder is the subject of, or is referred to in, advice and information given to the Authority by the Director-General of the New Zealand Security Intelligence Service under section 11 or 104 of the Intelligence and Security Act 2017; or
 
-**Legislative history**
+**Reprints notes**
 
-2016-08-15 Introduction (Bill 158–1)
+### 1 General
 
-2016-08-18 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a reprint of the Intelligence and Security Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-02-24 Reported from Foreign Affairs, Defence and Trade Committee (Bill 158–2)
+### 2 Legal status
 
-2017-03-09 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-03-16 Committee of the whole House (Bill 158–3)
+### 3 Editorial and format changes
 
-2017-03-21 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-03-28 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of the Prime Minister and Cabinet.
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 6](42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7336402)
