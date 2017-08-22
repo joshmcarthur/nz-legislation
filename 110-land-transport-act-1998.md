@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 8 December 1998
 
@@ -1947,7 +1947,10 @@ The Agency may suspend or revoke a driver licence in accordance with the regulat
 
 (4C) Subsection (4B)(c) does not apply if the learner licence or the restricted licence adds a class to an existing licence.
 
-(5) The Agency must store the photographic image used for each licence until the licence expires.
+(5) The agency—
+
+- (a) must store the photographic image used for each licence until the licence expires; and
+- (b) may store the photographic image used for each licence after the licence has expired.
 
 <details><summary>Amendment history</summary>
 
@@ -1956,7 +1959,7 @@ The Agency may suspend or revoke a driver licence in accordance with the regulat
 - Section 28(4A): inserted, on 16 January 2006, by [section 14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4B): inserted, on 16 January 2006, by [section 14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4C): inserted, on 16 January 2006, by [section 14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 28(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 28(5): replaced, on 22 August 2017, by [section 40](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7336405) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -10266,35 +10269,34 @@ The functions of the Minister under this Act are—
 
 #### 200 Restrictions on access to photographic images of driver licence holders
 
-(1) Except as provided in this section, no person, other than a person acting in the course of the person's official duties as an employee of the Agency, may access any photographic image stored under [section 28(5)](#DLM434559).
+(1) Except as provided in this section or [Part 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, no person other than a person acting in the course of the person’s official duties as an employee of the agency may access or use any photographic image stored under [section 28(5)](#DLM434559).
 
-(2) A constable may, for the purpose of enforcing any enactment referred to in [section 113(1)](#DLM435099), access any photographic image stored under [section 28(5)](#DLM434559) on production to the Agency of—
+(2) A person who is acting in the course of the person’s official duties as an employee of the Department of Internal Affairs may access or use any photographic image stored under [section 28(5)](#DLM434559) to verify the identity of a particular individual.
 
-- (a) written consent to such access given by the individual to whom the image relates; or
-- (b) an appropriate warrant issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957.
-
-(2A) A person who is the next of kin of a deceased individual to whom a photographic image stored under [section 28(5)](#DLM434559) relates may access the photographic image—
+(3) A person who is the next of kin of a deceased individual to whom a photographic image stored under [section 28(5)](#DLM434559) relates may access the photographic image—
 
 - (a) on production to the Agency of—
   - (i) a death certificate (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the death of the individual; or
-  - (ii) the grant of probate of the will of the individual or of letters of administration to the individual's estate; and
-- (b) only if the person who is seeking access to the photographic image satisfies the Agency that the person is the individual's next of kin.
+  - (ii) the grant of probate of the will of the individual or of letters of administration to the individual’s estate; and
+- (b) only if the person who is seeking access to the photographic image satisfies the Agency that the person is the individual’s next of kin.
 
-(3) A person who has lawful access to a photographic image stored under [section 28(5)](#DLM434559) may use that image only in the course, and for the purposes, of the person's official duties.
+(4) A person who is acting in the course of the person’s official duties as an employee of a specified agency may access or use any photographic image stored under [section 28(5)](#DLM434559) to verify the identity of a particular individual for the purpose of law enforcement.
 
-(4) For the purposes of this section, **next of kin** includes a spouse, a civil union partner, and a de facto partner.
+(5) For the purposes of this section,—
+
+**next of kin** includes a spouse, a civil union partner, and a de facto partner
+
+**specified agency** means any of the following:
+
+- (a) the Department of Corrections:
+- (b) the part of the Ministry of Business, Innovation, and Employment that administers the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
+- (c) the Ministry of Justice:
+- (d) the New Zealand Customs Service:
+- (e) the New Zealand Police.
 
 <details><summary>Amendment history</summary>
 
-- Section 200(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 200(1): amended, on 16 January 2006, by [section 84(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352981) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 200(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 200(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 200(2A): inserted, on 16 January 2006, by [section 84(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352981) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 200(2A)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 200(2A)(a)(i): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 200(2A)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 200(4): added, on 16 January 2006, by [section 84(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352981) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 200: replaced, on 22 August 2017, by [section 41](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887942) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -12611,6 +12613,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887940)
+
 [Land Transport Amendment Act 2017](../2017/34-land-transport-amendment-act-2017.md#DLM6960703) (2017 No 34)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
@@ -12666,8 +12670,6 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/
 Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (vii), (b), (d)](../2008/72-policing-act-2008.md#DLM1102349), [124](../2008/72-policing-act-2008.md#DLM1102363), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622), [clause 40(2) Schedule 2](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313731)
 
