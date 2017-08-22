@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 22 August 2017
 
 Silvia Cartwright, Governor-General
 
@@ -204,6 +204,7 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 - (d) if consent is given under paragraph (c), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender’s arrival in the new area:
 - (e) if the offender intends to change his or her residential address within a probation area, the offender must give a probation officer reasonable notice before moving from his or her residential address (unless notification is impossible in the circumstances) and must advise the probation officer of the new address:
 - (f) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (fa) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (g) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage:
 - (h) the offender must not associate with any specified person, or with persons of any specified class, with whom a probation officer has, in writing, directed the offender not to associate:
 - (i) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -216,6 +217,7 @@ The conditions in paragraphs (c) to (f) do not apply to the extent that they are
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 1: amended, on 22 August 2017, by [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 1: amended, on 22 January 2014, by [regulation 4](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776134) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 
 </details>
@@ -273,6 +275,8 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 - (e) if consent is given under paragraph (d), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender’s arrival in the new area:
 - (f) if an offender intends to change his or her residential address within a probation area, the offender must give a probation officer reasonable notice before moving from his or her residential address (unless notification is impossible in the circumstances) and must advise the probation officer of the new address:
 - (g) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (ga) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (gb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (h) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage:
 - (i) the offender must not associate with any specified person, or with persons of any specified class, with whom a probation officer has, in writing, directed the offender not to associate:
 - (j) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -285,6 +289,7 @@ The conditions in paragraphs (d) to (g) do not apply if, and to the extent that,
 <details><summary>Amendment history</summary>
 
 - Schedule form 2: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 2: amended, on 22 August 2017, by [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 2: amended, on 22 January 2014, by [regulation 5](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776136) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 
 </details>
@@ -338,6 +343,7 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 - in accordance with [section 58(1) and (2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136048) of the Sentencing Act 2002,—
   - if your sentence requires you to perform community work of 100 hours or less, that sentence must be served within 6 months of the date that it commences:
   - if your sentence requires you to perform community work of more than 100 hours you must serve at least 100 hours in every 6-month period until the number of hours imposed under the sentence has been served:
+- in accordance with section 59A of the Sentencing Act 2002, you are required to allow the collection of biometric information if so directed by a probation officer:
 - in accordance with [section 60](../../../act/public/2002/9-sentencing-act-2002.md#DLM136050) of the Sentencing Act 2002, if you move to a new residential address, you must, within 72 hours, notify a probation officer of your new residential address:
 - in accordance with [section 64(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136054) of the Sentencing Act 2002, you are not required to work for more than 10 hours in succession, nor more than 40 hours in a week:
 - in accordance with [section 66A](../../../act/public/2002/9-sentencing-act-2002.md#DLM136057) of the Sentencing Act 2002, a probation officer may direct that up to 20% of your community work hours be converted to basic work and living skills training. If you fail, without reasonable excuse, to complete the number of hours training in basic work and living skills directed, no hours spent in training are to be treated as hours of community work, and you will have to complete all of the hours of community work ordered:
@@ -347,6 +353,7 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 <details><summary>Amendment history</summary>
 
 - Schedule form 3: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 3: amended, on 22 August 2017, by [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 3: amended, on 22 January 2014, by [regulation 6](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776138) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 
 </details>
@@ -419,6 +426,8 @@ Under [section 69E](../../../act/public/2002/9-sentencing-act-2002.md#DLM136072)
 - (b) during the curfew period the offender is under the supervision of a probation officer and must co-operate with the probation officer and comply with any lawful direction given by that probation officer:
 - (c) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 24 hours, after the start date of the sentence, unless the 24 hours elapses on a weekend or public holiday, in which case the offender must report on the next working day:
 - (d) the offender must report to a probation officer as and when required to do so by the probation officer, and must notify the probation officer of his or her residential address, any change to that address, and the nature and place of his or her employment when asked to do so:
+- (da) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (db) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (e) the offender must keep in his or her possession this curfew order and, if requested to do so by a constable or a probation officer, must produce the order for inspection:
 - (ea) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain during the curfew period within the area defined by the probation officer:
 - (f) the offender must, when required to do so by a probation officer, submit to the electronic monitoring of compliance with the conditions of his or her sentence, which may require the offender to be connected to electronic monitoring equipment throughout the sentence term and not just throughout the curfew period.
@@ -426,6 +435,7 @@ Under [section 69E](../../../act/public/2002/9-sentencing-act-2002.md#DLM136072)
 <details><summary>Amendment history</summary>
 
 - Schedule form 4: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 4: amended, on 22 August 2017, by [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 4: amended, on 22 January 2014, by [regulation 7](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776139) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 - Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -539,6 +549,8 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 - (a) the offender is under the supervision of a probation officer and must co-operate with the probation officer and comply with any lawful direction given by that probation officer:
 - (b) the offender must not leave the home detention residence at any time except in the circumstances set out in [section 80C(3), (4), and (5)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403) of the Sentencing Act 2002 (see below):
 - (c) the offender must keep in his or her possession this order and, if requested to do so by a constable or a probation officer, must produce the order for inspection:
+- (ca) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (cb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (d) the offender must, when required by a probation officer, submit to the electronic monitoring of compliance with his or her detention conditions:
 - (da) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain within the area defined by the probation officer:
 - (e) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage:
@@ -563,13 +575,15 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 
 ###### **Standard post-detention conditions of sentence of home detention**
 
-[Section 80N](../../../act/public/2002/9-sentencing-act-2002.md#DLM136414) of the Sentencing Act 2002 provides that the following conditions apply to every offender subject to post-detention conditions:
+[Section 80O](../../../act/public/2002/9-sentencing-act-2002.md#DLM136415) of the Sentencing Act 2002 provides that the following conditions apply to every offender subject to post-detention conditions:
 
 - (a) the offender must report to a probation officer as and when required to do so by a probation officer and must notify the probation officer of his or her residential address and the nature and place of his or her employment when asked to do so:
 - (b) the offender must not move to a new residential address in another probation area without the prior written consent of the probation officer:
 - (c) if consent is given under paragraph (b), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender’s arrival in the new area:
 - (d) if an offender intends to change his or her residential address within a probation area, the offender must give the probation officer reasonable notice before moving from his or her residential address (unless notification is impossible in the circumstances) and must advise the probation officer of the new address:
 - (e) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (ea) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (eb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (f) the offender must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed the offender not to engage or continue to engage:
 - (g) the offender must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed the offender not to associate:
 - (h) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -577,6 +591,7 @@ Under [section 80C](../../../act/public/2002/9-sentencing-act-2002.md#DLM136403)
 <details><summary>Amendment history</summary>
 
 - Schedule form 6: substituted, on 1 October 2007, by [regulation 4](../2007/255-sentencing-amendment-regulations-2007.md#DLM972212) of the Sentencing Amendment Regulations 2007 (SR 2007/255).
+- Schedule form 6: amended, on 22 August 2017, by [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 6: amended, on 22 January 2014, by [regulation 8](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776141) of the Sentencing Amendment Regulations 2013 (SR 2013/491).
 - Schedule form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -2361,6 +2376,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
