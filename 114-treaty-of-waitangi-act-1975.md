@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2017-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 August 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 10 October 1975
 
@@ -1471,9 +1471,9 @@ Ngāi Tahu Claims Settlement Act 1998, [section 461(3) and (4)](../1998/97-ngai-
 
 Ngai Tāmanuhiri Claims Settlement Act 2012, [section 13(4) and (5)](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947196)
 
-Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014, [section 22(4) and (5)](../2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214601)
-
 Ngāruahine Claims Settlement Act 2016, [section 15(4) and (5)](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536843)
+
+Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014, [section 22(4) and (5)](../2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214601)
 
 Ngāti Apa (North Island) Claims Settlement Act 2010, [section 13(3) and (4)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274872)
 
@@ -1521,6 +1521,8 @@ Ngāti Whātua o Kaipara Claims Settlement Act 2013, [section 14(4) and (5)](../
 
 Ngāti Whātua Ōrākei Claims Settlement Act 2012, [section 13(4) and (5)](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326111)
 
+Ngatikahu ki Whangaroa Claims Settlement Act 2017, [section 15(4) to (6)](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774914)
+
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, [section 10(4) and (5)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525860)
 
 Pouakani Claims Settlement Act 2000, [section 12(3) and (4)](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79840)
@@ -1563,6 +1565,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 22 August 2017, by [section 16(2)](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774916) of the Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41).
 - Schedule 3: amended, on 15 August 2017, by [section 16(2)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745715) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
 - Schedule 3: amended, on 15 August 2017, by [section 16(2)](../2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md#DLM6929828) of the Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38).
 - Schedule 3: amended, on 21 March 2017, by [section 88(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831663) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
@@ -1623,6 +1626,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): [section 16](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774916)
 
 Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): [section 16](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745715)
 
