@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 30 October 2003
 
@@ -120,6 +120,8 @@ Every care and rehabilitation plan must be preceded by a needs assessment of the
 
 (1) In this Act, unless the context otherwise requires,—
 
+**biometric information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+
 **care and rehabilitation plan**, in relation to a care recipient, means the care and rehabilitation plan prepared for the care recipient, under [section 24](#DLM225403), as varied from time to time under this Act
 
 **care manager** means a person designated under [section 141](#DLM225993)
@@ -211,6 +213,7 @@ Every care and rehabilitation plan must be preceded by a needs assessment of the
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **biometric information**: inserted, on 22 August 2017, by [section 32](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887927) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 5(1) **child**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 5(1) **inmate**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 5(1) **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
@@ -1151,6 +1154,30 @@ Every care recipient is entitled to medical treatment and other health care appr
 - (b) in accordance with guidelines issued under [section 148](#DLM226203); and
 - (c) with the support of a second opinion given by a medical consultant designated by the Director-General of Health under [section 146](#DLM225998).
 
+<a id="DLM7422908"></a>
+
+#### 62A Collection of biometric information from special care recipients
+
+(1) This section provides for the collection of biometric information to—
+
+- (a) strengthen the management of special care recipients; and
+- (b) ensure the safety and security of special care recipients; and
+- (c) better manage the risk of special care recipients breaching [section 67A](#DLM7422911).
+
+(2) A special care recipient must allow the collection of biometric information if directed by—
+
+- (a) the Director-General of Health; or
+- (b) the care manager for the special care recipient; or
+- (c) a compulsory care co-ordinator.
+
+(3) This section is subject to any regulations made under [section 150(ca)](#DLM226205).
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 22 August 2017, by [section 33](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887930) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
 <a id="DLM225479"></a>
 
 ### Subpart 3 Requirement to stay in designated facilities or places
@@ -1243,6 +1270,36 @@ Every care recipient is entitled to medical treatment and other health care appr
 <details><summary>Amendment history</summary>
 
 - Section 67(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
+
+<a id="DLM7422911"></a>
+
+#### 67A Special care recipients not to leave secure facility or depart from New Zealand without permission
+
+(1) A special care recipient may not leave the secure facility in which the special care recipient is detained unless—
+
+- (a) authorised by the Minister under [section 66](#DLM225486); or
+- (b) authorised by the Director-General under [section 67](#DLM225487).
+
+(2) A special care recipient may not depart from New Zealand unless—
+
+- (a) the special care recipient is on authorised leave; and
+- (b) the special care recipient is permitted by the Minister, on terms and conditions specified by the Minister, to be absent from New Zealand during that authorised leave; and
+- (c) the special care recipient’s departure from New Zealand is in accordance with the terms and conditions of the Minister’s permission given under paragraph (b).
+
+(3) In subsection (2),—
+
+**authorised leave**, in relation to a special care recipient, means leave from the secure facility in which the special care recipient is detained that is authorised under [section 66](#DLM225486) or [67](#DLM225487)
+
+**depart** includes—
+
+- (a) attempt to depart:
+- (b) prepare to depart.
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 22 August 2017, by [section 34](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887932) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -1831,8 +1888,18 @@ A care manager has authority—
 In [sections 111 to 113](#DLM225953), **care recipient who has escaped** means a care recipient—
 
 - (a) who has left the care recipient's facility without authority; or
+- (ab) who has breached any terms or conditions of authorised leave; or
 - (b) who has failed to return to the care recipient's facility after the expiry of authorised leave; or
-- (c) who has failed to return to the care recipient's facility after the cancellation of previously authorised leave.
+- (c) who has failed to return to the care recipient's facility after the cancellation of previously authorised leave; or
+- (d) who has departed from New Zealand in contravention of [section 67A(2)](#DLM7422911).
+
+<details><summary>Amendment history</summary>
+
+- Section 110(ab): inserted, on 22 August 2017, by [section 35(1)](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887938) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 110(c): amended, on 22 August 2017, by [section 35(2)](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887938) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 110(d): inserted, on 22 August 2017, by [section 35(3)](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887938) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 <a id="DLM225953"></a>
 
@@ -2470,10 +2537,17 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (a) prescribing forms for the purposes of this Act:
 - (b) prescribing the powers and duties of district inspectors, and regulating the exercise of such powers and the performance of such duties:
 - (c) regulating the management of secure care facilities:
+- (ca) restricting or otherwise regulating the collection under [section 62A](#DLM7422908) of biometric information from special care recipients:
 - (d) making provision for determining the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 124](#DLM225972) or qualified persons appointed under [section 125](#DLM225973), and those fees and expenses may differ according to—
   - (i) the complexity of the proceeding and the time spent; and
   - (ii) whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (e) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 150(ca): inserted, on 22 August 2017, by [section 36](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887939) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 **Reprints notes**
 
@@ -2490,6 +2564,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 5](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887925)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
