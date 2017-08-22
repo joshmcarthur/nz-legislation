@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Parole Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 22 August 2017
 
 Silvia Cartwright, Governor-General
 
@@ -219,6 +219,8 @@ You must comply with the following standard release conditions:
 - (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
 - (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
 - (f) you must not reside at any address at which a probation officer has directed you not to reside; and
+- (fa) you must not leave or attempt to leave New Zealand without the prior written consent of a probation officer; and
+- (fb) you must, if a probation officer directs, allow the collection of biometric information; and
 - (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
 - (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
 - (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -227,6 +229,7 @@ You must comply with the following standard release conditions:
 
 - Schedule form 1: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Schedule form 1 heading: amended, on 14 December 2007, by [regulation 5(1)](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094390) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+- Schedule form 1: amended, on 22 August 2017, by [section 55](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887973) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 1: amended, on 14 December 2007, by [regulation 5(2)](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094390) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
 
 </details>
@@ -318,6 +321,8 @@ You must comply with the following standard release conditions:
 - (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
 - (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
 - (f) you must not reside at any address at which a probation officer has directed you not to reside; and
+- (fa) you must not leave or attempt to leave New Zealand without the prior written consent of a probation officer; and
+- (fb) you must, if a probation officer directs, allow the collection of biometric information; and
 - (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
 - (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
 - (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -325,6 +330,7 @@ You must comply with the following standard release conditions:
 <details><summary>Amendment history</summary>
 
 - Schedule form 2: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
+- Schedule form 2: amended, on 22 August 2017, by [section 55](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887973) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 2: amended, on 22 January 2014, by [regulation 4(1)](../2013/490-parole-amendment-regulations-2013.md#DLM5776423) of the Parole Amendment Regulations 2013 (SR 2013/490).
 - Schedule form 2: amended, on 22 January 2014, by [regulation 4(2)](../2013/490-parole-amendment-regulations-2013.md#DLM5776423) of the Parole Amendment Regulations 2013 (SR 2013/490).
 - Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -418,6 +424,8 @@ You must comply with the following standard release conditions:
 - (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
 - (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
 - (f) you must not reside at any address at which a probation officer has directed you not to reside; and
+- (fa) you must not leave or attempt to leave New Zealand without the prior written consent of a probation officer; and
+- (fb) you must, if a probation officer directs, allow the collection of biometric information; and
 - (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
 - (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
 - (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -425,6 +433,7 @@ You must comply with the following standard release conditions:
 <details><summary>Amendment history</summary>
 
 - Schedule form 3: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
+- Schedule form 3: amended, on 22 August 2017, by [section 55](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887973) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 3: amended, on 22 January 2014, by [regulation 5(1)](../2013/490-parole-amendment-regulations-2013.md#DLM5776424) of the Parole Amendment Regulations 2013 (SR 2013/490).
 - Schedule form 3: amended, on 22 January 2014, by [regulation 5(2)](../2013/490-parole-amendment-regulations-2013.md#DLM5776424) of the Parole Amendment Regulations 2013 (SR 2013/490).
 - Schedule form 3: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -490,6 +499,8 @@ You must comply with the following standard release conditions:
 - (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
 - (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
 - (f) you must not reside at any address at which a probation officer has directed you not to reside; and
+- (fa) you must not leave or attempt to leave New Zealand without the prior written consent of a probation officer; and
+- (fb) you must, if a probation officer directs, allow the collection of biometric information; and
 - (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
 - (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
 - (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -497,6 +508,7 @@ You must comply with the following standard release conditions:
 <details><summary>Amendment history</summary>
 
 - Schedule form 4: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
+- Schedule form 4: amended, on 22 August 2017, by [section 55](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887973) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Schedule form 4: amended, on 22 January 2014, by [regulation 6(1)](../2013/490-parole-amendment-regulations-2013.md#DLM5776425) of the Parole Amendment Regulations 2013 (SR 2013/490).
 - Schedule form 4: amended, on 22 January 2014, by [regulation 6(2)](../2013/490-parole-amendment-regulations-2013.md#DLM5776425) of the Parole Amendment Regulations 2013 (SR 2013/490).
 - Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1068,6 +1080,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [section 55](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887973)
 
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): [section 31](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010253)
 
