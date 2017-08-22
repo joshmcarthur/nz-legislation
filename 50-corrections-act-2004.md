@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 3 June 2004
 
@@ -70,6 +70,8 @@ This Act is the Corrections Act 2004.
 - (h) any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury)
 
 **authorised property** means property that is declared by rules made under [section 45A](#DLM5265634) as property that prisoners may be issued with or allowed to keep
+
+**biometric information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -376,6 +378,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **attendance for judicial purposes** paragraph (g): repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **authorised property**: replaced, on 4 June 2013, by [section 4(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **authorised property**: amended, on 17 December 2016, by [section 28(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623782) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 3(1) **biometric information**: inserted, on 22 August 2017, by [section 15](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151404) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 3(1) **contract prison**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **contractor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -1272,27 +1275,33 @@ SR 2000/81 r 142
 
 <a id="DLM295448"></a>
 
-#### 41 Photographing and measuring of prisoner
+#### 41 Collection of biometric information, etc, from prisoner
 
-(1) A prisoner may, if an officer directs,—
+(1) An officer may direct that a prisoner submit to—
 
-- (a) be photographed:
-- (b) have his or her measurements taken:
-- (c) have his or her fingerprints taken:
-- (d) be required to undergo any other prescribed procedure designed to create a record to enable the subsequent identification of the prisoner.
+- (a) photographs being taken of the prisoner:
+- (b) biometric information being collected from the prisoner:
+- (c) measurements being taken from the prisoner:
+- (d) any other prescribed procedure designed to create a record to enable the subsequent identification of the prisoner.
 
 (2) No procedure that purports to authorise the taking of a bodily sample from a prisoner may be prescribed for the purposes of subsection (1)(d).
 
 (3) The powers conferred by subsection (1)—
 
-- (a) may be exercised only for the purpose of facilitating the management and security of the prison; and
+- (a) may be exercised only for the purpose of—
+  - (i) facilitating the management and security of the prison; and
+  - (ii) verifying the identity of prisoners upon release into the community to ensure public safety; and
 - (b) must be exercised subject to the provisions of this Act and any other enactment.
 
-(4) If necessary, reasonable force may be used by an officer to compel the prisoner to submit to the taking of photographs, measurements, fingerprints, or other prescribed procedures.
+(4) If necessary, reasonable force may be used by an officer to compel the prisoner to submit to the taking of photographs, the collection of biometric information, the taking of measurements, or other prescribed procedures.
 
-(5) The chief executive must ensure that, if the prisoner is a person accused of an offence and is subsequently acquitted, all photographs (including any negatives or digital or other records of the photographs) and fingerprints taken during the prisoner's detention in respect of the charge, and any record of identifying information created in reliance on subsection (1) during that period, are immediately destroyed.
+(5) The chief executive must ensure that, if the prisoner is a person accused of an offence and subsequently acquitted, all information collected or taken from the prisoner under this section during the prisoner’s detention in respect of the charge, and any record of identifying information created in reliance on subsection (1) during that period, are immediately destroyed.
 
-1954 No 51 s 17
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 22 August 2017, by [section 16](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151407) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 <a id="DLM295449"></a>
 
@@ -3587,7 +3596,11 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
 - (j) makes an allegation against any staff member, security officer, prisoner, or any other person lawfully in the prison, knowing that the allegation is false:
 - (k) combines with other prisoners for a purpose that is likely to endanger the security or good order of the prison:
 - (l) escapes from any prison or from lawful custody:
-- (m) contrary to a direction given under [section 41](#DLM295448), refuses to submit to being photographed or to having his or her measurements or fingerprints taken, or to undergo a prescribed identification procedure:
+- (m) contrary to a direction given under [section 41](#DLM295448), refuses to submit to—
+  - (i) photographs being taken of the prisoner:
+  - (ii) biometric information being collected from the prisoner:
+  - (iii) measurements being taken from the prisoner:
+  - (iv) any other prescribed procedure designed to create a record to enable the subsequent identification of the prisoner.
 - (n) being a prisoner who is temporarily removed from prison under [section 62](#DLM295478), is in breach of any condition imposed under [section 64](#DLM295480).
 
 (2) If an allegation referred to in subsection (1)(j) is against a staff member of a prison or a security officer,—
@@ -3605,6 +3618,7 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
 <details><summary>Amendment history</summary>
 
 - Section 128(1)(d): amended, on 3 April 2009, by [section 21](../2009/3-corrections-amendment-act-2009.md#DLM1098343) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 128(1)(m): replaced, on 22 August 2017, by [section 17](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151409) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -6084,7 +6098,11 @@ Regulations made under [section 200(1)(c)](#DLM297121) may include (without limi
   - (ii) accused and convicted persons who are under a specified age from persons of that kind who are of or over that age, except in circumstances specified in the regulations:
   - (iii) male and female prisoners:
 - (b) regulating communication with, and the visual recording of, prisoners:
-- (c) regulating the photographing of prisoners and the taking of measurements and fingerprints, and prescribing other identification procedures:
+- (c) regulating—
+  - (i) the photographing of prisoners:
+  - (ii) the collection of biometric information from prisoners:
+  - (iii) the taking of measurements from prisoners:
+- (ca) prescribing procedures to enable the identification of prisoners other than those that may be regulated under paragraph (c):
 - (d) regulating the holding of prisoners' property in prisons generally and, in particular, liability in respect of the loss of, damage to, or destruction of such property, and the seizure, disposal, or return of—
   - (i) property found in the possession of a prisoner on his or her admission to a prison, or brought into a prison after a prisoner's admission:
   - (ii) any thing discovered as a result of any search conducted under this Act:
@@ -6113,6 +6131,8 @@ Regulations made under [section 200(1)(c)](#DLM297121) may include (without limi
 
 <details><summary>Amendment history</summary>
 
+- Section 202(c): replaced, on 22 August 2017, by [section 18](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151410) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 202(ca): inserted, on 22 August 2017, by [section 18](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151410) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 202(ma): inserted, on 5 March 2013, by [section 46](../2013/5-corrections-amendment-act-2013.md#DLM4777720) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
@@ -7069,6 +7089,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 2](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151402)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [sections 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401), [150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
