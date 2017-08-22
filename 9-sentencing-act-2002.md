@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 5 May 2002
 
@@ -63,6 +63,8 @@ The purposes of this Act are—
 #### 4 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**biometric information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **bodily sample**, for a person, means—
 
@@ -232,10 +234,11 @@ The purposes of this Act are—
 - (a) means dealing with the offender in relation to an offence following a finding of guilt or a plea of guilty, instead of imposing a sentence; and
 - (b) to avoid doubt, does not include dealing with a person for non-payment of a sum of money, disobedience of a court order, or contempt of court.
 
-(4) For the purposes of this Act, the offender, in the case of a Crown organisation that is charged with, or convicted of, an offence against the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), the[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Vulnerable Children Act 2014, is that Crown organisation and not the Crown.
+(4) For the purposes of this Act, the offender, in the case of a Crown organisation that is charged with, or convicted of, an offence against the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Vulnerable Children Act 2014, is that Crown organisation and not the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1)  **biometric information**: inserted, on 22 August 2017, by [section 57](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887976) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **community work centre**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
@@ -1583,6 +1586,7 @@ An offender who is sentenced to supervision is subject to—
 - (d) if consent is given under paragraph (c), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender's arrival in the new area:
 - (e) if an offender intends to change his or her residential address within a probation area, the offender must give a probation officer reasonable notice before moving from his or her residential address (unless notification is impossible in the circumstances) and must advise the probation officer of the new address:
 - (f) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (fa) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (g) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage:
 - (h) the offender must not associate with any specified person, or with persons of any specified class, with whom a probation officer has, in writing, directed the offender not to associate:
 - (i) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -1597,6 +1601,7 @@ An offender who is sentenced to supervision is subject to—
 <details><summary>Amendment history</summary>
 
 - Section 49(1)(a): replaced, on 22 January 2014, by [section 17](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088231) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 49(1)(fa): inserted, on 22 August 2017, by [section 58](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887979) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 49(2): replaced, on 1 October 2007, by [section 19](../2007/27-sentencing-amendment-act-2007.md#DLM410286) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -1850,6 +1855,8 @@ An offender who is sentenced to intensive supervision is subject to—
 - (e) if consent is given under paragraph (d), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender's arrival in the new area:
 - (f) if an offender intends to change his or her residential address within a probation area, the offender must give a probation officer reasonable notice before moving from his or her residential address (unless notification is impossible in the circumstances) and must advise the probation officer of the new address:
 - (g) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (ga) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (gb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (h) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage:
 - (i) the offender must not associate with any specified person, or with persons of any specified class, with whom a probation officer has, in writing, directed the offender not to associate:
 - (j) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -1863,6 +1870,8 @@ An offender who is sentenced to intensive supervision is subject to—
 
 - Section 54F: inserted, on 1 October 2007, by [section 24](../2007/27-sentencing-amendment-act-2007.md#DLM410291) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 54F(1)(a): replaced, on 22 January 2014, by [section 19](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088234) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 54F(1)(ga): inserted, on 22 August 2017, by [section 59](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887980) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 54F(1)(gb): inserted, on 22 August 2017, by [section 59](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887980) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -2187,6 +2196,18 @@ An offender who is subject to a sentence of community work must report in person
 <details><summary>Amendment history</summary>
 
 - Section 59(a): amended, on 22 January 2014, by [section 22](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088238) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
+<a id="DLM7423817"></a>
+
+#### 59A Offender must allow collection of biometric information
+
+An offender who is subject to a sentence of community work must, if a probation officer directs, allow the collection of biometric information.
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 22 August 2017, by [section 60](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151411) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -2521,6 +2542,8 @@ If a probation officer is satisfied that the offender has a good record of compl
   - (ii) not later than 24 hours after the start date of the sentence if the sentence has been deferred under [section 20A(2)(b)](#DLM5886800) unless the 24 hours elapses on a weekend or a public holiday, in which case the offender must report on the next working day:
 - (c) the offender must report to a probation officer as and when required to do so by the probation officer, and must notify the probation officer of his or her residential address, any change to that address, and the nature and place of his or her employment when asked to do so:
 - (d) the offender must keep in his or her possession the curfew order drawn up under [section 74](#DLM136090) and, if requested to do so by a constable or a probation officer, must produce the order for inspection:
+- (da) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (db) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (e) the offender must, when required to do so by a probation officer, submit to the electronic monitoring of compliance with the conditions of his or her sentence, which may require the offender to be connected to electronic monitoring equipment throughout the sentence term and not just throughout the curfew period:
 - (f) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain during the curfew period within the area defined by the probation officer.
 
@@ -2546,6 +2569,8 @@ If a probation officer is satisfied that the offender has a good record of compl
 - Section 69E: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 69E(1)(b): replaced, on 22 January 2014, by [section 26(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088240) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 69E(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 69E(1)(da): inserted, on 22 August 2017, by [section 61](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887981) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 69E(1)(db): inserted, on 22 August 2017, by [section 61](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887981) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 69E(1)(f): inserted, on 22 January 2014, by [section 26(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088240) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 69E(3A): inserted, on 22 January 2014, by [section 26(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088240) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
@@ -2827,7 +2852,7 @@ An offender who is subject to a sentence of intensive supervision with a drug or
   - (ii) to submit to continuous monitoring when required to do so under [section 80ZO(2)(b)](#DLM7267475); or
   - (iii) to comply with instructions specified in a notice given under [section 80ZO(2)(b)](#DLM7267475) that are reasonably necessary for the effective administration of the continuous monitoring; or
   - (iv) to accompany an authorised person, when required to do so under [section 80ZQ(4)](#DLM7267478), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
-  - (v) to contact a specified automated system when required to do so under [section80ZO(2)(c)](#DLM7267475); or
+  - (v) to contact a specified automated system when required to do so under [section 80ZO(2)(c)](#DLM7267475); or
   - (vi) to report, at any time or times when required to do so under [section 80ZQ(5)](#DLM7267478), to a specified testing facility to undergo testing; or
   - (vii) to undergo a testing procedure when required to do so under [sections 80ZO(2)(c)](#DLM7267475) and [80ZQ](#DLM7267478); or
 - (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 80ZO(2)(a) or (c)](#DLM7267475) for the purposes of a prescribed testing procedure; or
@@ -2846,6 +2871,7 @@ An offender who is subject to a sentence of intensive supervision with a drug or
 (1) An offender who is sentenced to community work commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, who—
 
 - (a) fails, without reasonable excuse, to report to a probation officer in accordance with [section 59](#DLM136049) or [section 78](#DLM136097) or [section 80](#DLM136099); or
+- (ab) fails, without reasonable excuse, to allow the collection of biometric information in accordance with [section 59A](#DLM7423817); or
 - (b) fails, without reasonable excuse, to notify a probation officer of any new residential address in accordance with [section 60](#DLM136050); or
 - (c) fails, without reasonable excuse, to—
   - (i) do any work satisfactorily in accordance with the sentence; or
@@ -2865,6 +2891,7 @@ An offender who is subject to a sentence of intensive supervision with a drug or
 <details><summary>Amendment history</summary>
 
 - Section 71(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 71(1)(ab): inserted, on 22 August 2017, by [section 62](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151413) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 71(1)(d): amended, on 1 October 2007, by [section 35](../2007/27-sentencing-amendment-act-2007.md#DLM410635) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 71(2): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 71(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -3317,6 +3344,8 @@ When an offender performs any service or does any work or attends any course or 
 - (a) the offender is under the supervision of a probation officer and must co-operate with the probation officer and comply with any lawful direction given by that probation officer; and
 - (b) the offender must not leave the home detention residence at any time except in the circumstances set out in subsections (3), (4), and (5); and
 - (c) the offender must keep in his or her possession the order drawn up under [section 80ZC](#DLM136429) and, if requested to do so by a constable or a probation officer, must produce the order for inspection; and
+- (ca) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (cb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (d) the offender must, when required by a probation officer, submit to the electronic monitoring of compliance with his or her detention conditions; and
 - (da) the offender must, if required to submit to the electronic monitoring of his or her sentence, remain within the area defined by the probation officer; and
 - (e) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage; and
@@ -3350,6 +3379,8 @@ When an offender performs any service or does any work or attends any course or 
 
 - Section 80C: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 80C(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 80C(2)(ca): inserted, on 22 August 2017, by [section 63](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887982) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 80C(2)(cb): inserted, on 22 August 2017, by [section 63](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887982) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 80C(2)(da): inserted, on 22 January 2014, by [section 34(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088247) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 80C(5A): inserted, on 22 January 2014, by [section 34(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088247) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
@@ -3691,6 +3722,8 @@ The standard post-detention conditions of a sentence of home detention are the f
 - (c) if consent is given under paragraph (b), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender's arrival in the new area:
 - (d) if an offender intends to change his or her residential address within a probation area, the offender must give the probation officer reasonable notice before moving from his or her residential address (unless notification is impossible in the circumstances) and must advise the probation officer of the new address:
 - (e) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (ea) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (eb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (f) the offender must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed the offender not to engage or continue to engage:
 - (g) the offender must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed the offender not to associate:
 - (h) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -3698,6 +3731,8 @@ The standard post-detention conditions of a sentence of home detention are the f
 <details><summary>Amendment history</summary>
 
 - Section 80O: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80O(ea): inserted, on 22 August 2017, by [section 64](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887983) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 80O(eb): inserted, on 22 August 2017, by [section 64](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887983) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -4358,6 +4393,34 @@ After considering a progress report, the Judge may order that the offender atten
 
 </details>
 
+<a id="DLM7434200"></a>
+
+### Subpart 2BA Biometric information
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2BA: inserted, on 22 August 2017, by [section 65](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887984) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7434201"></a>
+
+#### 80ZMA Purpose of collecting biometric information
+
+(1) Biometric information collected under [section 49(1)(fa)](#DLM136022), [54F(1)(gb)](#DLM136036), [59A](#DLM7423817), [69E(1)(db)](#DLM136072), [80C(2)(cb)](#DLM136403), or [80O(eb)](#DLM136415) may only be used for the purpose of helping—
+
+- (a) to manage offenders to ensure public safety; and
+- (b) to identify offenders before they leave New Zealand; and
+- (c) to enforce the conditions specified in [sections 54F(1)(ga)](#DLM136036), [69E(1)(da)](#DLM136072), [80C(2)(ca)](#DLM136403), and [80O(ea)](#DLM136415).
+
+(2) Biometric information may be used only for the purpose referred to in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZMA: inserted, on 22 August 2017, by [section 65](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887984) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
 <a id="DLM7267473"></a>
 
 ### Subpart 2C Drug or alcohol conditions
@@ -4372,7 +4435,7 @@ After considering a progress report, the Judge may order that the offender atten
 
 #### 80ZN Imposition, and effect, of drug or alcohol condition
 
-(1) This section applies if a court imposes a drug or alcohol condition on an offender under section [52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM7267474), or [93(1) or (2)(b)](#DLM136469).
+(1) This section applies if a court imposes a drug or alcohol condition on an offender under section [52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM136414), or [93(1) or (2)(b)](#DLM136469).
 
 (2) The court cannot direct, indicate, or require that the offender undergo or submit to drug or alcohol testing or continuous monitoring, but the condition requires the offender to comply with all requirements arising from an authorised person giving the offender notice under [section 80ZO(2)](#DLM7267475).
 
@@ -4436,7 +4499,7 @@ After considering a progress report, the Judge may order that the offender atten
 
 - (a) by giving the notice personally and in writing to the offender:
 - (b) by giving the notice personally and orally to the offender, then, unless the notice requires the offender only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the offender:
-- (c) if the notice is given under [section 80ZO(2)(a)](#DLM7267475), by giving the notice to the offender by telephone or other means of electronic communication (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
+- (c) if the notice is given under [section 80ZO(2)(a)](#DLM7267475), by giving the notice to the offender by telephone or other means of electronic communication (as defined in [section 209](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844433) of the Contract and Commercial Law Act 2017), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
 
 (2) An automated system must, in response to an offender contacting it as required by a notice given under [section 80ZO(2)(c)](#DLM7267475) and subsection (1), give the offender a spoken or written response notice specifying whether the offender is required to undergo testing.
 
@@ -4550,7 +4613,7 @@ After considering a progress report, the Judge may order that the offender atten
   - (ii) psychoactive substances:
   - (iii) alcohol.
 
-(2) In this section and in [sections 80ZU](#DLM7267484) and [80ZV](#DLM7267484), **chief executive** means the chief executive of the Department of Corrections.
+(2) In this section and in [sections 80ZU](#DLM7267484) and [80ZV](#DLM7267485), **chief executive** means the chief executive of the Department of Corrections.
 
 <details><summary>Amendment history</summary>
 
@@ -4743,7 +4806,7 @@ In this section and in [sections 86B to 86I](#DLM3023015), unless the context ot
 
 **serious violent offence** means an offence against any of the following provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 
-- (1) [section 128B](../1961/43-crimes-act-1961.md#DLM327381) (sexual violation):
+- (1) [section 128B](../1961/43-crimes-act-1961.md#DLM329064) (sexual violation):
 - (2) [section 129](../1961/43-crimes-act-1961.md#DLM329070) (attempted sexual violation and assault with intent to commit sexual violation):
 - (3) [section 129A(1)](../1961/43-crimes-act-1961.md#DLM329075) (sexual connection with consent induced by threat):
 - (4) [section 131(1)](../1961/43-crimes-act-1961.md#DLM329085) (sexual connection with dependent family member under 18 years):
@@ -5905,7 +5968,7 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 (2) If the court imposes a non-association order on an offender who is already detained under a sentence of imprisonment of 24 months or less, the non-association order is cumulative on the other sentence.
 
-[1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) [s 28B(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+1985 No 120 [s 28B(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <a id="DLM136821"></a>
 
@@ -6353,7 +6416,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 (1) This section applies if a person is convicted of any of the following offences:
 
 - (a) an offence punishable by imprisonment for a term of more than 12 months, or by imprisonment for life:
-- (b) an offence against any of the provisions of [sections 35(1)(a)](../1998/110-land-transport-act-1998.md#DLM434650), 35(1)(b), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), 52A(1), or [56 to 60](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998 (which relate to driving offences).
+- (b) an offence against any of the provisions of [sections 35(1)(a)](../1998/110-land-transport-act-1998.md#DLM434650), 35(1)(b), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [38(1)](../1998/110-land-transport-act-1998.md#DLM434659), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)](../1998/110-land-transport-act-1998.md#DLM7413508), or [56 to 60](../1998/110-land-transport-act-1998.md#DLM434692) of the Land Transport Act 1998 (which relate to driving offences).
 
 (2) A court may exercise the power in subsection (3) if a person is convicted of an offence referred to in subsection (1) and the court by or before which the offender is convicted is satisfied—
 
@@ -6399,7 +6462,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (1) This section applies if,—
 
-- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), 52A(1), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434807), or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
+- (a) on or after 26 July 1996, a person commits an offence (the **first offence**) against any of [sections 32(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434641), [35(1)(a) or (b)](../1998/110-land-transport-act-1998.md#DLM434650), [36(1)](../1998/110-land-transport-act-1998.md#DLM434651), [36AA](../1998/110-land-transport-act-1998.md#DLM3820293), [36A(1)(a) or (c)](../1998/110-land-transport-act-1998.md#DLM434653), [39(1)](../1998/110-land-transport-act-1998.md#DLM434662), [52(6)](../1998/110-land-transport-act-1998.md#DLM434682), [52A(1)](../1998/110-land-transport-act-1998.md#DLM7413508), [56(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434692), [57A(1)](../1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../1998/110-land-transport-act-1998.md#DLM434802), [61(1) or (2)](../1998/110-land-transport-act-1998.md#DLM434807), or [62(1)](../1998/110-land-transport-act-1998.md#DLM434811) of the Land Transport Act 1998 (which relate to driving offences) or [section 171](../1961/43-crimes-act-1961.md#DLM329319) of the Crimes Act 1961 (but only where the manslaughter involved the use of a motor vehicle); and
 - (b) within 4 years after the date of the commission of that offence, the person commits a subsequent offence against any of those provisions of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) For the purpose of subsection (1), it does not matter whether or not the subsequent offence is of the same kind as the first offence, but it must be an offence that arises from a different incident from the one that gave rise to the first offence.
@@ -8645,9 +8708,13 @@ In this Part,—
 
 see section 2
 
+<a id="LMS21898"></a>
+
 #### 1 Title
 
 This Act is the [Sentencing Amendment Act 2007](../2007/27-sentencing-amendment-act-2007.md#DLM410228).
+
+<a id="LMS21899"></a>
 
 #### 2 Commencement
 
@@ -8659,11 +8726,15 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 </details>
 
+<a id="LMS21900"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Sentencing Act 2002.
 
 ### Transitional provisions
+
+<a id="LMS21902"></a>
 
 #### 55 Transitional arrangements for intensive supervision
 
@@ -8673,6 +8744,8 @@ If an offender is convicted of an offence committed before the commencement of s
 - (b) the requirements of sections 54B and 54C are satisfied; and
 - (c) the offender consents to the imposition of intensive supervision.
 
+<a id="LMS21903"></a>
+
 #### 56 Transitional arrangements for community detention
 
 If an offender is convicted of an offence committed before the commencement of section 69B, the court may sentence the offender to community detention if—
@@ -8680,6 +8753,8 @@ If an offender is convicted of an offence committed before the commencement of s
 - (a) the court would have had the power to sentence the offender to a community-based sentence if it were dealing with the offence immediately before that date; and
 - (b) the requirements of sections 69B and 69C are satisfied; and
 - (c) the offender consents to the imposition of community detention.
+
+<a id="LMS21904"></a>
 
 #### 57 Transitional arrangements for home detention
 
@@ -8695,17 +8770,25 @@ If an offender is convicted of an offence committed before the commencement of s
 
 see section 2
 
+<a id="LMS21905"></a>
+
 #### 1 Title
 
 This Act is the [Sentencing Amendment Act 2009](../2009/10-sentencing-amendment-act-2009.md#DLM1936302).
+
+<a id="LMS21906"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 December 2009.
 
+<a id="LMS21907"></a>
+
 #### 4 Purpose
 
 The purpose of this Act is to establish a regime for the forfeiture of instruments of crime as part of the sentencing process.
+
+<a id="LMS21908"></a>
 
 #### 5 Application
 
@@ -8717,13 +8800,19 @@ The amendments made to the Sentencing Act 2002 by this Act apply in respect of q
 
 see section 2
 
+<a id="LMS21909"></a>
+
 #### 1 Title
 
 This Act is the [Sentencing (Vehicle Confiscation) Amendment Act 2009](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2095700).
 
+<a id="LMS21910"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 1 December 2009.
+
+<a id="LMS21911"></a>
 
 #### 4 Purpose
 
@@ -8731,6 +8820,8 @@ The purpose of this Act is to reduce traffic offending by—
 
 - (a) strengthening the powers of the courts to order the confiscation of motor vehicles:
 - (b) empowering the courts to order the destruction of motor vehicles used by persistent illegal street racing offenders.
+
+<a id="LMS21912"></a>
 
 #### 21 Transitional provisions
 
@@ -8749,15 +8840,21 @@ The purpose of this Act is to reduce traffic offending by—
 
 see section 2
 
+<a id="LMS21913"></a>
+
 #### 1 Title
 
 This Act is the [Sentencing and Parole Reform Act 2010](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM1845300).
+
+<a id="LMS21914"></a>
 
 #### 2 Commencement
 
 (1) This Act comes into force on the day after the date on which it receives the Royal assent.
 
 (2) Despite subsection (1), section 17(2) comes into force on the commencement of section 49 of the Parole Amendment Act 2007.
+
+<a id="LMS21915"></a>
 
 #### 3 Purpose
 
@@ -8766,7 +8863,11 @@ The purpose of this Act is to—
 - (a) deny parole to certain repeat offenders and to offenders guilty of the worst murders:
 - (b) impose maximum terms of imprisonment on persistent repeat offenders who continue to commit serious violent offences.
 
+<a id="LMS21917"></a>
+
 ## Part 1 Amendments to Sentencing Act 2002
+
+<a id="LMS21916"></a>
 
 #### 12 Transitional provision
 
@@ -8789,6 +8890,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [sections 57–65](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887976)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 105](../2017/34-land-transport-amendment-act-2017.md#DLM6960914)
 
