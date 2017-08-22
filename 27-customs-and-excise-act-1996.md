@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 4 June 1996
 
@@ -74,6 +74,14 @@ and **arriving** and **arrived** have corresponding meanings
 **biofuel** means any gaseous or liquid fuel produced from biomass that can be used as a fuel for engines
 
 **biofuel blend** means a product that results from blending biofuel with petrol, diesel, or other substances
+
+**biometric information**, in relation to a person, means information that comprises—
+
+- (a) 1 or more of the following kinds of information:
+  - (i) a photograph of all or any part of the person’s head and shoulders:
+  - (ii) impressions of the person’s fingerprints:
+  - (iii) a scan of the person’s irises; and
+- (b) an electronic record of the information that is capable of being used for biometric matching
 
 **boat** means a vessel other than a ship
 
@@ -310,6 +318,8 @@ are within that Customs controlled area or are being carried on such a craft fro
 
 **package** includes any means used or capable of being used to pack, cover, enclose, contain, or encase goods for carriage, a bulk cargo container, a pallet, or a similar device
 
+**personal information** means information about an identifiable person (including, without limitation, biometric information)
+
 **prescribed** means,—
 
 - (a) in respect of the matters described in [section 288](#DLM380176), prescribed by the chief executive; and
@@ -373,6 +383,7 @@ are within that Customs controlled area or are being carried on such a craft fro
 - Section 2(1) **authorised person**: amended, on 8 December 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **biofuel**: inserted, on 6 April 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) **biofuel blend**: inserted, on 6 April 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 2(1) **biometric information**: inserted, on 22 August 2017, by [section 20](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887872) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2(1) **cargo aggregator**: inserted, on 24 June 2014, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 2(1) **computer system**: inserted, on 24 June 2014, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 2(1) **Customs-approved area for storing exports** or **CASE**: inserted, on 2 July 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
@@ -409,6 +420,7 @@ are within that Customs controlled area or are being carried on such a craft fro
 - Section 2(1) **New Zealand** paragraph (b)(ii): amended (with effect on 9 October 2002), on 2 July 2004, by [section 47(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **New Zealand** paragraph (b)(iii): amended (with effect on 9 October 2002), on 2 July 2004, by [section 47(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) **New Zealand** paragraph (b)(iv): amended, on 2 July 2004, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) **personal information**: inserted, on 22 August 2017, by [section 20](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887872) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2(1) **prohibited exports**: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) **prohibited exports**: amended, on 6 March 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 2(1) **prohibited imports**: substituted, on 22 February 2005, by [section 39](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333740) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -1358,6 +1370,97 @@ A person preparing to board a craft for departure from New Zealand must comply w
 
 </details>
 
+### Information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 August 2017, by [section 21](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887877) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422599"></a>
+
+#### 32D Arrival and departure information
+
+The Customs may, for the purposes of monitoring the movement of craft and persons, passenger and crew processing, and border security, collect and use the following information about craft and persons arriving in or departing from New Zealand:
+
+- (a) details of craft movements including the craft name and registration number or identifier, estimated date and time of arrival or departure, and place of origin and destination; and
+- (b) personal information including the person’s name, date of birth, gender, biometric information, passport number, nationality, and travel movements.
+
+1996 No 27 s 279
+
+<details><summary>Amendment history</summary>
+
+- Section 32D: inserted, on 22 August 2017, by [section 21](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887877) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422803"></a>
+
+#### 32E Verification of identity using biometric information
+
+(1) A Customs officer may, during the processing of a person’s arrival in or departure from New Zealand, request that person to provide biometric information for the purpose of verifying the person’s identity using biometric matching.
+
+(2) A person who fails to comply with a request made under subsection (1) may be directed by a Customs officer to remain in a designated place for either or both of the following purposes:
+
+- (a) to enable the officer to make any inquiries necessary to establish the identity of the person:
+- (b) to enable the officer to obtain the attendance of, or make inquiries of, another officer who is authorised, in respect of a matter specified in [section 32C(1)](#DLM378233), to do 1 or more of the following:
+  - (i) question the person:
+  - (ii) ascertain or determine the status of the person:
+  - (iii) detain the person:
+  - (iv) arrest the person.
+
+(3) A person must comply with a direction given to the person under subsection (2).
+
+(4) A direction given to a person under subsection (2) ceases to have effect 4 hours after it is given.
+
+(5) In this section,—
+
+**another officer** means—
+
+- (a) a constable; or
+- (b) a bailiff; or
+- (c) an employee or agent of a department of State
+
+**designated place** means—
+
+- (a) a Customs controlled area; or
+- (b) a Customs place; or
+- (c) a place approved by the chief executive for the purposes of—
+  - (i) the arrival of a craft in New Zealand; or
+  - (ii) the departure of a craft from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 32E: inserted, on 22 August 2017, by [section 21](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887877) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422810"></a>
+
+#### 32F Detention of persons failing to comply with a direction under section 32E
+
+(1) A Customs officer may detain a person who fails to comply with a direction given under [section 32E(2)](#DLM7422803).
+
+(2) A Customs officer may detain a person under this section only for either or both of the purposes specified in [section 32E(2)](#DLM7422803).
+
+(3) A person must not be detained under this section for a period exceeding 4 hours.
+
+(4) Reasonable force may be used, if necessary, to detain a person under this section.
+
+(5) Nothing in this section prevents a person from—
+
+- (a) being detained or further detained under another provision of this Act or under any other enactment if there are lawful grounds for that detention; or
+- (b) being arrested under [section 174](#DLM379279).
+
+(6) In this section, to **detain a person** includes to deliver the person to a Police station or into the custody of a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 32F: inserted, on 22 August 2017, by [section 21](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887877) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
 ### Departure of craft
 
 <a id="DLM378240"></a>
@@ -1989,11 +2092,12 @@ Nothing in this Part—
 - (b) prevents the Customs from using otherwise than as provided in this Part information to which Customs is given access otherwise than as required by or under this Part:
 - (c) affects any obligation a person may have to give the Customs advance notice of matters under [section 21](#DLM378199):
 - (d) affects any obligation a person may have under this Act to make an entry in respect of goods that are imported or that are to be imported:
-- (e) affects any powers the Customs has to collect and use information under [section 279](#DLM379988).
+- (e) affects any powers the Customs has to collect and use information under [section 32D](#DLM7422599).
 
 <details><summary>Amendment history</summary>
 
 - Section 38Q: inserted, on 1 October 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38Q(e): amended, on 22 August 2017, by [section 22](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887887) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -9240,10 +9344,13 @@ The chief executive may, from time to time, determine any seal, stamp, mark, mar
 
 #### 279 Arrival and departure information
 
-The Customs may, for the purposes of monitoring the movement of craft and persons, passenger and crew processing and border security, collect and use the following information about craft and persons arriving in or departing from New Zealand:
+<details><summary>Amendment history</summary>
 
-- (a) details of craft movements including the craft name, and registration number or identifier, estimated date and time of arrival or departure and place of origin and destination; and
-- (b) personal information including the person's name, date of birth, gender, passport number, nationality, and travel movements.
+- Section 279: repealed, on 22 August 2017, by [section 23](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887888) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM379989"></a>
 
@@ -9304,7 +9411,7 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 **department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-**identifying information** means personal information that identifies an individual, which may include the individual's passport number
+**identifying information** means information that identifies, or relates to the identity of, a person, but does not include biometric information
 
 **social security agreement** means an agreement or convention, or alteration to an agreement or convention, in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
@@ -9313,6 +9420,7 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 280A: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280A **identifying information**: replaced, on 22 August 2017, by [section 24](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887889) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 280A **social security agreement**: amended, on 5 December 2013, by [section 11(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
@@ -9381,7 +9489,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole, or of any part, of any fine
 
-**identifying information** means personal information that identifies an individual, which may include the individual's passport number
+**identifying information** means information that identifies, or relates to the identity of, a person, but does not include biometric information
 
 **serious default**, in relation to a person, means that—
 
@@ -9398,6 +9506,7 @@ In [sections 280D](#DLM380121) and [280E](#DLM380123), unless the context otherw
 - Section 280C **authorised officer** paragraph (b): amended, on 8 December 2009, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 280C **fine**: replaced, on 13 February 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 - Section 280C **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 280C **identifying information**: replaced, on 22 August 2017, by [section 25](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887893) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 280C **reparation**: repealed, on 13 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/36-customs-and-excise-amendment-act-2011.md) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 
 </details>
@@ -9622,7 +9731,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 - (a) financial support as defined in [section 2](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991:
 - (b) a penalty or interest under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
-**identifying information** means personal information that identifies an individual
+**identifying information** means information that identifies, or relates to the identity of, a person, but does not include biometric information
 
 **officer of the Department** has the meaning given to it by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -9631,6 +9740,7 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 <details><summary>Amendment history</summary>
 
 - Section 280J: inserted, on 8 August 2008, by [section 293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 280J **identifying information**: replaced, on 22 August 2017, by [section 26](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887897) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -9800,6 +9910,8 @@ Applies to section 280M only
 - (d) the enforcement of a law imposing a pecuniary penalty; or
 - (e) the protection of public revenue.
 
+(1A) Despite subsection (1), the chief executive may not disclose biometric information relating to any person to an overseas agency, body, or person for the purpose of assisting the overseas agency, body, or person to perform the function specified in subsection (1)(d).
+
 (2) The disclosure of information under subsection (1) must be—
 
 - (a) in accordance with an agreement between the chief executive and the agency, body, or person concerned that complies with subsections (3) and (4); or
@@ -9857,6 +9969,7 @@ Applies to section 280M only
 <details><summary>Amendment history</summary>
 
 - Section 281: substituted, on 2 July 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 281(1A): inserted, on 22 August 2017, by [section 27](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887915) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -9875,7 +9988,7 @@ Applies to section 280M only
 - (g) known currency and other financial transactions of relevant interest, including involvement in money laundering:
 - (h) intelligence analysis assessments and reports:
 - (i) details of mail interceptions:
-- (j) personal identification details (which may include photographs, distinguishing features, and details of identity or travel documents):
+- (j) personal information:
 - (k) names and details of Customs personnel, freight forwarding and transport personnel, and personnel in the trade and travel business:
 - (l) details of known or suspected involvement of persons in illicit activities.
 
@@ -9884,6 +9997,7 @@ Applies to section 280M only
 <details><summary>Amendment history</summary>
 
 - Section 282: substituted, on 2 July 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 282(1)(j): replaced, on 22 August 2017, by [section 28](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887916) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -12945,6 +13059,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 3](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887870)
 
 Intelligence and Security Act 2017 (2017 No 10): [sections 257](../2017/10-intelligence-and-security-act-2017.md#DLM7119066), [258](../2017/10-intelligence-and-security-act-2017.md#DLM7119080)
 
