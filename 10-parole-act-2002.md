@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 5 May 2002
 
@@ -62,6 +62,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 #### 4 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**biometric information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **Board** means the New Zealand Parole Board established under [section 108](#DLM139684); and includes a panel of the Board, a panel convenor, and the chairperson acting within their respective jurisdictions
 
@@ -197,6 +199,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **biometric information**: inserted, on 22 August 2017, by [section 50](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887964)of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **detention conditions**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
@@ -582,6 +585,8 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - (d) if consent is given under paragraph (c), the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender's arrival in the new area:
 - (e) if an offender intends to change his or her residential address within a probation area, the offender must give the probation officer reasonable notice before moving from his or her residential address (unless notification is impossible in the circumstances) and must advise the probation officer of the new address:
 - (f) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (fa) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (fb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (g) the offender must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed the offender not to engage or continue to engage:
 - (h) the offender must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed the offender not to associate:
 - (i) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
@@ -596,9 +601,27 @@ The chairperson or a panel convenor may, on the application of the person who ap
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1)(fa): inserted, on 22 August 2017, by [section 51](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887967) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 14(1)(fb): inserted, on 22 August 2017, by [section 51](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887967) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 14(2): repealed, on 1 October 2007, by [section 10(1)](../2007/28-parole-amendment-act-2007.md#DLM411062) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 14(3): amended, on 1 October 2007, by [section 10(2)](../2007/28-parole-amendment-act-2007.md#DLM411062) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 14(4): inserted, on 2 September 2015, by [section 6](../2015/4-parole-amendment-act-2015.md#DLM6112003) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
+<a id="DLM7422952"></a>
+
+#### 14A Purpose of collecting biometric information under section 14(1)(fb)
+
+Biometric information collected under [section 14(1)(fb)](#DLM138469) may only be used for the purpose of helping—
+
+- (a) to manage offenders to ensure public safety; and
+- (b) to identify offenders before they leave New Zealand; and
+- (c) to enforce the condition specified in [section 14(1)(fa)](#DLM138469).
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 22 August 2017, by [section 52](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887968) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -792,7 +815,7 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 - (a) by giving the notice personally and in writing to the offender:
 - (b) by giving the notice personally and orally to the offender, then, unless the notice requires the offender only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the offender:
-- (c) if the notice is given under [section 16B(2)(a)](#DLM7254351), by giving the notice to the offender by telephone or other means of electronic communication (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
+- (c) if the notice is given under [section 16B(2)(a)](#DLM7254351), by giving the notice to the offender by telephone or other means of electronic communication (as defined in [section 209](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844433) of the Contract and Commercial Law Act 2017), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
 
 (2) An automated system must, in response to an offender contacting it as required by a notice given under [section 16B(2)(c)](#DLM7254351) and subsection (1), give the offender a spoken or written response notice specifying whether the offender is required to undergo testing.
 
@@ -3932,6 +3955,8 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 - (c) the offender must obtain the prior written consent of a probation officer before moving to a new residential address:
 - (d) if consent is given under paragraph (c) and the offender is moving to a new probation area, the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender's arrival in the new area:
 - (e) the offender must not reside at any address at which a probation officer has directed the offender not to reside:
+- (ea) the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+- (eb) the offender must, if a probation officer directs, allow the collection of biometric information:
 - (f) the offender must obtain the prior written consent of a probation officer before changing his or her employment:
 - (g) the offender must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed the offender not to engage or continue to engage:
 - (h) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer:
@@ -3950,8 +3975,26 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 <details><summary>Amendment history</summary>
 
 - Section 107JA: inserted, on 1 October 2007, by [section 61](../2007/28-parole-amendment-act-2007.md#DLM411430) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107JA(1)(ea): inserted, on 22 August 2017, by [section 53](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887970) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 107JA(1)(eb): inserted, on 22 August 2017, by [section 53](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887970) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 107JA(1)(i): replaced, on 12 December 2014, by [section 17(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323709) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107JA(3): inserted, on 12 December 2014, by [section 17(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323709) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+
+</details>
+
+<a id="DLM7422958"></a>
+
+#### 107JB Purpose of collecting biometric information under section 107JA(1)(eb)
+
+Biometric information collected under [section 107JA(1)(eb)](#DLM139637) may only be used for the purpose of helping—
+
+- (a) to manage offenders to ensure public safety; and
+- (b) to identify offenders before they leave New Zealand; and
+- (c) to enforce the condition specified in [section 107JA(1)(ea)](#DLM139637).
+
+<details><summary>Amendment history</summary>
+
+- Section 107JB: inserted, on 22 August 2017, by [section 54](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887971) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -5119,6 +5162,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [sections 50–54](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887964)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
