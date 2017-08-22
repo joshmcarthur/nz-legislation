@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 17 May 1993
 
@@ -2219,7 +2219,7 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 
 <a id="DLM5060403"></a>
 
-#### 96B Relationship between this Part and other law relating to information sharing
+#### 96B Relationship between Part 9A and other law relating to information disclosure
 
 (1) To avoid doubt, nothing in this Part—
 
@@ -2231,7 +2231,7 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 (2) Without limiting subsection (1)(a),—
 
 - (a) this Part does not limit [section 7](#DLM297046), [54](#DLM297419) or [57](#DLM297422); and
-- (b) this Part and [Parts 10](#DLM297914) and [11](#DLM297990) do not limit one another.
+- (b) this Part does not limit [Part 10](#DLM297914), [10A](#DLM7422513), or [11](#DLM297990).
 
 (3) An information sharing agreement may—
 
@@ -2258,6 +2258,8 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 <details><summary>Amendment history</summary>
 
 - Section 96B: inserted, on 27 February 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 96B heading: replaced, on 22 August 2017, by [section 4(1)](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887831) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 96B(2)(b): replaced, on 22 August 2017, by [section 4(2)](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887831) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -3036,6 +3038,23 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM7422505"></a>
+
+#### 97A Relationship between Part 10 and other law relating to information disclosure
+
+This Part does not—
+
+- (a) limit the collection, use, or disclosure of personal information that—
+  - (i) is authorised or required by or under any enactment; or
+  - (ii) is permitted by the information privacy principles:
+- (b) limit [Part 9A](#DLM5060400), [10A](#DLM7422513), or [11](#DLM297990).
+
+<details><summary>Amendment history</summary>
+
+- Section 97A: inserted, on 22 August 2017, by [section 5](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887832) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
 ### Information matching guidelines
 
 <a id="DLM297956"></a>
@@ -3288,16 +3307,158 @@ and the other adverse action must not be taken until expiration of those 5 worki
 
 #### 108 Avoidance of controls on information matching through use of exceptions to information privacy principles
 
-Where the collection or disclosure of information is authorised by an information matching provision, nothing in subclause (2)(d)(i) of [principle 2](#DLM297038) or paragraph (e)(i) of principle 11 authorises or permits the collection or disclosure of that information for the purposes of—
+Despite [section 97A](#DLM7422505), if the collection or disclosure of information is authorised by an information matching provision, nothing in subclause (2)(d)(i) of [principle 2](#DLM297038) or paragraph (e)(i) of principle 11 authorises or permits the collection or disclosure of that information for the purposes of—
 
 - (a) any authorised information matching programme; or
 - (b) any information matching programme the objective of which is similar in nature to any authorised information matching programme.
+
+<details><summary>Amendment history</summary>
+
+- Section 108: amended, on 22 August 2017, by [section 6](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7336401) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 <a id="DLM297989"></a>
 
 #### 109 Avoidance of controls on information matching through use of official information statutes
 
 Notwithstanding anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), no public sector agency shall disclose pursuant to either of those enactments, to any other public sector agency, any personal information if the sole or principal purpose for which that information is sought is for use in an information matching programme.
+
+<a id="DLM7422513"></a>
+
+## Part 10A Identity information
+
+<details><summary>Amendment history</summary>
+
+- Part 10A: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422514"></a>
+
+#### 109A Purpose of Part
+
+The purpose of this Part is to authorise accessing agencies, when carrying out specified functions, to verify the identity of an individual by accessing identity information held about that individual by a holder agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422515"></a>
+
+#### 109B Relationship between Part 10A and other law relating to information disclosure
+
+This Part does not—
+
+- (a) limit the collection, use, or disclosure of personal information that—
+  - (i) is authorised or required by or under any enactment; or
+  - (ii) is permitted by the information privacy principles:
+- (b) limit [Part 9A](#DLM5060400), [10](#DLM297914), or [11](#DLM297990).
+
+<details><summary>Amendment history</summary>
+
+- Section 109B: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422516"></a>
+
+#### 109C Interpretation
+
+In this Part,—
+
+**access**, in relation to a database, includes remote access to that database
+
+**accessing agency** means an agency specified in the first column of [Schedule 4A](#DLM7422552)
+
+**biometric information**, in relation to a person, means information that comprises—
+
+- (a) 1 or more of the following kinds of personal information:
+  - (i) a photograph of all or any part of the person’s head and shoulders:
+  - (ii) impressions of the person’s fingerprints:
+  - (iii) a scan of the person’s irises; and
+- (b) an electronic record of the personal information that is capable of being used for biometric matching
+
+**database** means any information recording system or facility used by an agency to store information
+
+**holder agency** means an agency specified in the third column of [Schedule 4A](#DLM7422552)
+
+**identity information**, in relation to an individual, means any information that identifies, or relates to the identity of, the individual, and includes (without limitation) the following information:
+
+- (a) the individual’s biographical details (for example, the individual’s name, address, date of birth, place of birth, and gender):
+- (b) the individual’s biometric information:
+- (c) a photograph or visual image of the individual:
+- (d) details of the individual’s—
+  - (i) New Zealand travel document; or
+  - (ii) certificate of identity:
+- (e) details of any distinguishing features (including tattoos and birthmarks).
+
+<details><summary>Amendment history</summary>
+
+- Section 109C: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422529"></a>
+
+#### 109D Access by agencies to identity information
+
+An accessing agency may, for the purpose specified in the second column of [Schedule 4A](#DLM7422552) opposite the name of the accessing agency, have access to an individual’s identity information held by a holder agency specified in the third column of that schedule opposite the name of the accessing agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 109D: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422530"></a>
+
+#### 109E Manner and form of access
+
+(1) Access to identity information permitted under [section 109D](#DLM7422529) may be facilitated between a holder agency and an accessing agency in the manner agreed by the agencies (for example, by direct access to information stored in a holder agency’s database, or by exchange of information between the agencies).
+
+(2) Identity information that is held by a holder agency and accessed by an accessing agency under [section 109D](#DLM7422529) may be made available to the accessing agency in the form agreed by the agencies.
+
+<details><summary>Amendment history</summary>
+
+- Section 109E: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422531"></a>
+
+#### 109F Annual reporting requirement
+
+The chief executive of an accessing agency must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament, details of the operation of this Part and [Schedule 4A](#DLM7422552).
+
+<details><summary>Amendment history</summary>
+
+- Section 109F: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+<a id="DLM7422532"></a>
+
+#### 109G Amendment of Schedule 4A
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the responsible Minister given after consultation with the Privacy Commissioner,—
+
+- (a) add, remove, amend, or replace any item in [Schedule 4A](#DLM7422552); or
+- (b) repeal [Schedule 4A](#DLM7422552) and substitute a new schedule.
+
+(2) Before recommending the making of an Order in Council facilitating access by an accessing agency to identity information held by a holder agency, the responsible Minister must be satisfied that—
+
+- (a) the purpose for which the identity information is to be accessed relates to a specified function of the accessing agency; and
+- (b) the identity information to be accessed is no more than is reasonably necessary to enable the accessing agency to achieve that purpose; and
+- (c) any potential conflicts or inconsistencies between the sharing of personal information under [Schedule 4A](#DLM7422552) and any other enactment have been identified and appropriately addressed.
+
+<details><summary>Amendment history</summary>
+
+- Section 109G: inserted, on 22 August 2017, by [section 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887834) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 <a id="DLM297990"></a>
 
@@ -3319,6 +3480,23 @@ In this Part, unless the context otherwise requires,—
 - (b) is specified in [Schedule 5](#DLM298798)
 
 **local authority** means a local authority or public body named or specified in [Schedule 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) or [Schedule 2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123633) of the Local Government Official Information and Meetings Act 1987.
+
+<a id="DLM7422547"></a>
+
+#### 110A Relationship between Part 11 and other law relating to information disclosure
+
+This Part does not—
+
+- (a) limit the collection, use, or disclosure of personal information that—
+  - (i) is authorised or required by or under any enactment; or
+  - (ii) is permitted by the information privacy principles:
+- (b) limit [Part 9A](#DLM5060400), [10](#DLM297914), or [10A](#DLM7422513).
+
+<details><summary>Amendment history</summary>
+
+- Section 110A: inserted, on 22 August 2017, by [section 8](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887854) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
 
 <a id="DLM298400"></a>
 
@@ -4428,6 +4606,34 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 (3) The limits established in accordance with subclause (1) may be varied from time to time by the agencies involved in the programme.
 
+<a id="DLM7422552"></a>
+
+## Schedule 4A Identity information
+
+[ss 109D](#DLM7422529), [109G](#DLM7422532)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 22 August 2017, by [section 9](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887856) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
+| **Accessing agency** | **Purpose of access** | **Holder agency** |
+| --- | --- | --- |
+| Department of Corrections | To verify the identity of—<br>- (a) a person under control or supervision (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004):<br>- (b) a person who under [section 30B](../2000/38-bail-act-2000.md#DLM5598937) of the Bail Act 2000 has been granted bail with an electronic monitoring condition | Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and District Health Boards (only in relation to special patients, restricted patients, and special care recipients)<br>Ministry of Justice<br>New Zealand Police<br>New Zealand Transport Agency |
+|  |  |  |
+| Department of Internal Affairs | To verify the identity of a person who has applied for—<br>- (a) the issue of—<br>- (i) a New Zealand travel document:<br>- (ii) a certificate of New Zealand citizenship:<br>- (iii) an electronic identity credential:<br>- (b) the registration of a name change | Department of Corrections<br>MBIE (Immigration)<br>Ministry of Health and District Health Boards (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Police<br>New Zealand Transport Agency |
+|  |  |  |
+| MBIE (Immigration) | To verify the identity of a person—<br>- (a) who is seeking to travel to New Zealand:<br>- (b) who is arriving in or departing from New Zealand:<br>- (c) who is applying for a visa:<br>- (d) who an immigration officer has good cause to suspect—<br>- (i) has committed an offence against the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):<br>- (ii) has obtained a visa under a fraudulent identity:<br>- (iii) is liable for deportation or turnaround:<br>- (iv) is unlawfully in New Zealand | Department of Corrections<br>Department of Internal Affairs<br>Ministry of Health and District Health Boards (only in relation to special patients, restricted patients, and special care recipients)<br>Ministry of Justice<br>New Zealand Customs Service<br>New Zealand Police<br>New Zealand Transport Agency |
+|  |  |  |
+| Ministry of Health and District Health Boards | To verify the identity of a person who—<br>- (a) is being admitted, or returned, to a hospital as a special patient or restricted patient; or<br>- (b) is being admitted, or returned, to a secure facility as a special care recipient | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>New Zealand Police |
+|  |  |  |
+| New Zealand Customs Service | To verify the identity of a person who—<br>- (a) is in a Customs controlled area; and<br>- (b) is departing, or attempting to depart, from New Zealand | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and District Health Boards (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Transport Agency |
+|  |  |  |
+| New Zealand Police | To verify the identity of a person—<br>- (a) whose identifying particulars have been taken under [section 32](../2008/72-policing-act-2008.md#DLM1351201) or [33](../2008/72-policing-act-2008.md#DLM1351206) of the Policing Act 2008:<br>- (b) whose identifying particulars have been taken under [section 11](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660066) of the Returning Offenders (Management and Information) Act 2015:<br>- (c) who has breached, has attempted to breach, or is preparing to breach a condition of any sentence, or order imposed under any enactment, that the person not leave New Zealand | Department of Corrections<br>Department of Internal Affairs<br>MBIE (Immigration)<br>Ministry of Health and District Health Boards (only in relation to special patients, restricted patients, and special care recipients)<br>New Zealand Customs Service<br>New Zealand Transport Agency |
+|  |  |  |
+| **Note:** A reference in this schedule to MBIE (Immigration) is a reference to the part of the Ministry of Business, Innovation, and Employment that administers the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300). |  |  |
+
 <a id="DLM298798"></a>
 
 ## Schedule 5 Law enforcement information
@@ -4809,6 +5015,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [Part 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887829)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
