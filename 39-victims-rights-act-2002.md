@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 17 October 2002
 
@@ -1126,6 +1126,18 @@ The chief executive of the Department of Corrections must give a victim to whom 
 
 </details>
 
+<a id="DLM7422970"></a>
+
+#### 35B Notice of offender on temporary release escaping from lawful custody
+
+If the accused or offender is temporarily released from custody under [section 62(1)(a)](../2004/50-corrections-act-2004.md#DLM295478) of the Corrections Act 2004, the chief executive of the Department of Corrections must give a victim to whom this section applies notice, as soon as practicable, of every instance the accused or offender is deemed to be unlawfully at large under [section 63(3)](../2004/50-corrections-act-2004.md#DLM295479) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 35B: inserted, on 22 August 2017, by [section 68](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151417) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+</details>
+
 <a id="DLM158520"></a>
 
 #### 36 Notice of convictions and sentences for breaching release or detention conditions
@@ -1290,15 +1302,21 @@ A victim to whom this section applies may, for any reason he or she thinks fit, 
 
 #### 41 Effect of appointment of representative
 
-If a representative of a victim is appointed, then, unless the appointment is terminated under [section 44](#DLM158541),—
+(1) If a representative of a victim is appointed, then, unless the appointment is terminated under [section 44](#DLM158541),—
 
 - (a) *\[Repealed\]*
 - (b) the information to which the appointment relates must be given to the representative, rather than to the victim; and
 - (c) the representative must make all reasonable efforts to receive on the victim's behalf, and ensure that the victim is given and understands, the information to which the appointment relates.
 
+(2) However, despite subsection (1)(b), if the information to which the appointment relates is a notice to be given to the victim under [section 35(1)(b)(i)](#DLM158514), [35A(b)(i)](#DLM6361334), [35B](#DLM7422970), or [37(2)(c)](#DLM158522), that notice may be given to the victim directly in any case where the person giving the notice reasonably believes—
+
+- (a) there is a risk to the victim’s safety; and
+- (b) that risk cannot in the circumstances be sufficiently managed by giving the notice to the representative.
+
 <details><summary>Amendment history</summary>
 
-- Section 41(a): repealed, on 6 December 2014, by [section 24](../2014/35-victims-rights-amendment-act-2014.md#DLM3942684) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 41(1)(a): repealed, on 6 December 2014, by [section 24](../2014/35-victims-rights-amendment-act-2014.md#DLM3942684) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 41(2): inserted, on 22 August 2017, by [section 69](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151419) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 
 </details>
 
@@ -1354,7 +1372,7 @@ A notice appointing, or terminating the appointment of, a representative, takes 
 - (c) by sending it by fax machine to a fax number given by the victim as part of his or her address; or
 - (d) by sending it by email to the victim at the email address he or she gave as part of his or her address.
 
-(2) If, as required by [section 41(b)](#DLM158537), information is to be given to the representative of a victim, it is sufficient compliance with that requirement to give the information by any of the means set out in subsection (1)(a) to (d) and all references in those paragraphs to the victim are to be read as references to the representative.
+(2) If, as required by [section 41(1)(b)](#DLM158537), information is to be given to the representative of a victim, it is sufficient compliance with that requirement to give the information by any of the means set out in subsection (1)(a) to (d) and all references in those paragraphs to the victim are to be read as references to the representative.
 
 (3) Nothing in subsection (1) or (2) prevents notice from being given by any other means.
 
@@ -1705,6 +1723,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 11](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151414)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
