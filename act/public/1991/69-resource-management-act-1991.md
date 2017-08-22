@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 August 2017
+**Version as at:** 22 August 2017
 
 **Assent:** 22 July 1991
 
@@ -8936,7 +8936,7 @@ commences on the date on which the decision on the application is notified under
 
 </details>
 
-<a id="DLM7444741"></a>
+<a id="DLM7443647"></a>
 
 #### 116B When resource consent commences if subject to grant of application to exchange recreation reserve land
 
@@ -28062,6 +28062,8 @@ Ngāti Whātua o Kaipara Claims Settlement Act 2013
 
 Ngāti Whātua Ōrākei Claims Settlement Act 2012
 
+Ngatikahu ki Whangaroa Claims Settlement Act 2017
+
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009
 
 Pouakani Claims Settlement Act 2000
@@ -28127,6 +28129,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Whare Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 62](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340130) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 - Schedule 11 Ngāti Whātua o Kaipara Claims Settlement Act 2013: inserted, on 13 June 2013, by [section 71](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653276) of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37).
 - Schedule 11 Ngāti Whātua Ōrākei Claims Settlement Act 2012: inserted, on 1 February 2013, by [section 41](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326157) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
+- Schedule 11 Ngatikahu ki Whangaroa Claims Settlement Act 2017: inserted, on 22 August 2017, by [section 40(2)](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774972) of the Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41).
 - Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 - Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
 - Schedule 11 Rangitāne o Manawatu Claims Settlement Act 2016: inserted, on 13 December 2016, by [section 41(2)](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680095) of the Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100).
@@ -28905,6 +28908,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): [section 40](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774972)
 
 Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): [section 41](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745774)
 
