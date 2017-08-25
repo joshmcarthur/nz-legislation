@@ -10,9 +10,9 @@ gazetted: "1990-12-20"
 
 # Commerce Act (Fees) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/356/en/2012-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/356/en/2017-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 August 2012
+**Version as at:** 25 August 2017
 
 Catherine A Tizard, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 17th day of December 1990
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This order is administered by the Ministry of Economic Development.
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 108](../../../act/public/1986/5-commerce-act-1986.md#DLM89978) of the Commerce Act 1986, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -40,6 +40,18 @@ Pursuant to [section 108](../../../act/public/1986/5-commerce-act-1986.md#DLM899
 
 (2) These regulations shall come into force on 1 January 1991.
 
+<a id="DLM7421602"></a>
+
+#### 1A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7421619) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1A: inserted, on 25 August 2017, by [regulation 4](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405138) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+
+</details>
+
 <a id="DLM143451"></a>
 
 #### 2 Fees prescribed for purposes of Commerce Act 1986
@@ -48,13 +60,16 @@ Subject to [regulation 3](#DLM143452), for the purposes of the [Commerce Act 198
 
 - (aa) for a proposal for a customised price-quality path under [section 53Q](../../../act/public/1986/5-commerce-act-1986.md#DLM1685624) of the Act, a standard application fee of $23,000:
 - (a) for an application under [section 58](../../../act/public/1986/5-commerce-act-1986.md#DLM89031) of the Act, a fee of $11,250:
+- (ab) for an application under [section 65A](../../../act/public/1986/5-commerce-act-1986.md#DLM7415570) of the Act, a fee of $3,680:
 - (b) for giving a notice under [section 66(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89059) of the Act, a fee of $2,250:
-- (c) for giving a notice under [section 67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of the Act, a fee of $22,500:
-- (d) for an application under [section 70(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89078) of the Act, a fee of $22,500.
+- (c) for giving a notice under [section 67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of the Act, a fee of $22,500.
+- (d) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(aa): inserted, on 2 August 2012, by [regulation 4](../2012/166-commerce-act-fees-amendment-regulations-2012.md#DLM4530915) of the Commerce Act (Fees) Amendment Regulations 2012 (SR 2012/166).
+- Regulation 2(ab): inserted, on 25 August 2017, by [regulation 5(2)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405101) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+- Regulation 2(d): revoked, on 25 August 2017, by [regulation 5(5)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405101) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
 
 </details>
 
@@ -62,9 +77,25 @@ Subject to [regulation 3](#DLM143452), for the purposes of the [Commerce Act 198
 
 #### 3 Refunds
 
-(1) The Commerce Commission is authorised in its discretion, to refund $20,250 of the prescribed fee paid by a person who gives a notice under [section 67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of the Commerce Act 1986 in any case where the Commission gives a clearance under that section.
+(1) *\[Revoked\]*
 
-(2) The Commerce Commission is authorised to refund $20,250 of the prescribed fee paid by a person who applies under [section 70(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89078) of the Commerce Act 1986 in any case where a written undertaking is obtained or accepted from that person in accordance with [section 72](../../../act/public/1986/5-commerce-act-1986.md#DLM89095) of the Act.
+(2) *\[Revoked\]*
+
+(3) If the prescribed fee paid under these regulations in respect of an application under [section 58](../../../act/public/1986/5-commerce-act-1986.md#DLM89031) or [65A](../../../act/public/1986/5-commerce-act-1986.md#DLM7415570) of the Act or a notice under [section 66(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89059) or [67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of the Act is more than the cost to the Commerce Commission of determining that application or notice, the Commerce Commission must refund that part of the fee paid that is more than the cost.
+
+(4) A refund under subclause (3) must be paid—
+
+- (a) within 60 working days after the date on which the application or notice is determined; or
+- (b) in the case of an application under [section 58](../../../act/public/1986/5-commerce-act-1986.md#DLM89031) or [65A](../../../act/public/1986/5-commerce-act-1986.md#DLM7415570) that is withdrawn under [section 60(8)](../../../act/public/1986/5-commerce-act-1986.md#DLM89044) of the Act before it is determined, within 60 working days after the date on which the Commerce Commission receives the notice in writing withdrawing the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): revoked, on 25 August 2017, by [regulation 6(1)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405140) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+- Regulation 3(2): revoked, on 25 August 2017, by [regulation 6(2)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405140) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+- Regulation 3(3): inserted, on 25 August 2017, by [regulation 6(3)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405140) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+- Regulation 3(4): inserted, on 25 August 2017, by [regulation 6(3)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405140) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+
+</details>
 
 <a id="DLM143453"></a>
 
@@ -78,55 +109,60 @@ The fees prescribed by these regulations are inclusive of goods and services tax
 
 The Commerce Act (Fees) Regulations 1989 (SR 1989/168) are hereby consequentially revoked.
 
+<a id="DLM7421619"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 1A](#DLM7421602)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 25 August 2017, by [regulation 7](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405116) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+
+</details>
+
+<a id="DLM7421620"></a>
+
+## Part 1 Provisions relating to Commerce Act (Fees) Amendment Regulations 2017
+
+<a id="DLM7421621"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**2017 amendment regulations** means the [Commerce Act (Fees) Amendment Regulations 2017](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405130)
+
+**relevant amendment date** means the date on which [regulation 3(1)](#DLM143452) is revoked by [regulation 6(1)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405140) of the 2017 amendment regulations.
+
+<a id="DLM7421626"></a>
+
+#### 2 Amendments to regulation 3 (refunds) do not apply to fees paid before amendments commence
+
+[Regulation 3](#DLM143452), as in force immediately before the relevant amendment date, continues to apply in relation to prescribed fees that are paid before the relevant amendment date as if [regulation 6](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405140) of the 2017 amendment regulations had not been made.
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 December 1990.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Commerce Act (Fees) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 2 August 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce Act (Fees) Regulations 1990 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Commerce Act (Fees) Amendment Regulations 2017](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405130) (LI 2017/260)
 
 [Commerce Act (Fees) Amendment Regulations 2012](../2012/166-commerce-act-fees-amendment-regulations-2012.md#DLM4530908) (SR 2012/166)
