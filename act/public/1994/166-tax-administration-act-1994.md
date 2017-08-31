@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 31 August 2017
 
 **Assent:** 20 December 1994
 
@@ -116,9 +116,9 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 **authorised officer**—
 
 - (a) is defined in [section 82(9)](#DLM352455) for the purposes of that section:
-- (b) is defined in [section 83(7)](#DLM352494) for the purposes of that section:
-- (c) is defined in section 84(6) for the purposes of that section:
-- (d) is defined in section 85(6) for the purposes of that section:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) is defined in [section 81(8)(aa)](#DLM352409) for the purposes of section 81(4)(y):
 - (f) is defined in [section 82AA(3)](#DLM6842034) for the purposes of that section
 
@@ -135,20 +135,9 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 **basis of exemption**, in [section 208(1)(f)](#DLM359063), is the basis of exemption referred to in [section 32E(2)](#DLM1258114)
 
-**beneficiary**—
+**beneficiary** is defined in [section 82(9)](#DLM352455) for the purposes of that section
 
-- (a) is defined in [section 82(9)](#DLM352455) for the purposes of that section:
-- (b) is defined in [section 84(6)](#DLM352639) for the purposes of that section
-
-**beneficiary information**—
-
-- (a) is defined in section 82(9) for the purposes of that section:
-- (b) is defined in section 84(6) for the purposes of that section
-
-**benefit**, in [sections 82](#DLM352455), [82A](#DLM352494), [84](#DLM352639), and [85](#DLM352681), has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—
-
-- (a) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under paragraph (d) or paragraph (da) of [section 124(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+**beneficiary information** is defined in [section 82(9)](#DLM352455) for the purposes of that section
 
 **bill of exchange**, in [section 144](#DLM356913), means a bill of exchange within the meaning of the [Bills of Exchange Act 1908](../1908/15-bills-of-exchange-act-1908.md#DLM137810); and includes a promissory note within the meaning of that Act, other than a bank note
 
@@ -162,10 +151,6 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 **business** is defined in [section 152(18)](#DLM356959) for the purposes of that section
 
 **business group amnesty** means an amnesty declared by the Commissioner under [section 226B](#DLM1191253)
-
-**cardholder** is defined in section 83(7) for the purposes of that section
-
-**cardholder information** is defined in section 83(7) for the purposes of that section
 
 **challenge** means—
 
@@ -264,10 +249,6 @@ as the context requires
   - (iv) if a challenge is determined by a court, whether or not by way of appeal, the day on which the challenge is finally determined, whether in those proceedings or in a subsequent appeal:
   - (v) to the extent the Commissioner concedes a challenge, the day on which the Commissioner notifies the disputant of the concession
 
-**debtor** is defined in section 85(6) for the purposes of that section
-
-**debtor information** is defined in section 85(6) for the purposes of that section
-
 **decision**, for the purposes of the definition of disputable decision, includes the making, giving, or exercising of a discretion, judgment, direction, opinion, approval, consent, or determination by the Commissioner
 
 **deferrable tax**, for a person who is a taxpayer or disputant, means—
@@ -335,8 +316,6 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **employer**, in [section 47](#DLM351529), has the same meaning as in paragraphs (c) and (d) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **encumbrance**, in respect of an estate or interest in land, means any trust, contract, easement, condition, or contingency affecting the same, and any restriction, however imposed, on the owner's power of user, alienation, or disposition
-
-**entitlement card** is defined in section 83(7) for the purposes of that section
 
 **exceptional circumstance**—
 
@@ -594,8 +573,6 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **provisional taxpayer** means a person who is liable to pay provisional tax under [section RC 3](../2007/97-income-tax-act-2007.md#DLM1519805) of the Income Tax Act 2007
 
-**qualifying person** is defined in [sections 83(7)](#DLM352608), [84(6)](#DLM352639), and [85G(6)](#DLM352853) for the purposes of those sections
-
 **ratio instalment date** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **reconciliation statement** means a reconciliation statement under [section 49](#DLM351544)
@@ -638,13 +615,6 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (b) for the purposes of any other provision of this Act, has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **response period** is defined in [section 89AB](#DLM2467684)
-
-**responsible department**—
-
-- (a) in [sections 81(4)(f) and (o)](#DLM352409), [82](#DLM352455), and [85](#DLM352681), means—
-  - (i) in relation to a benefit that is not a student allowance, the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-  - (ii) in relation to a student allowance, the department for the time being responsible for the administration of [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-- (b) in [sections 24F](#DLM1253917) and [24IB](#DLM6866692), means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 **restricted information**, in [sections 87](#DLM353116) and [205](#DLM359057), means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
 
@@ -877,6 +847,9 @@ under the tax law
 - Section 3(1) **assessment**: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 82(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **assessment** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **assessment** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **authorised officer** paragraph (b): repealed, on 31 August 2017, by [section 299(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **authorised officer** paragraph (c): repealed, on 31 August 2017, by [section 299(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **authorised officer** paragraph (d): repealed, on 31 August 2017, by [section 299(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **authorised officer** paragraph (e): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 3(1) **authorised officer** paragraph (f): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 3(1) **authorised savings institution**: repealed, on 2 June 2016, by [section 76(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -884,14 +857,18 @@ under the tax law
 - Section 3(1) **base amount**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **base amount**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **basis of exemption**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **benefit**: amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 3(1)(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 3(1) **benefit** paragraph (b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 3(1) **beneficiary**: replaced, on 31 August 2017, by [section 299(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **beneficiary information**: replaced, on 31 August 2017, by [section 299(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **benefit**: repealed, on 31 August 2017, by [section 299(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **benefit**: amended, on 31 August 2017, by [section 299(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **bill of exchange**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(4)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **binding ruling**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **binding ruling** paragraph (d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **book and document** and **book or document**: repealed, on 29 August 2011, by [section 142(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **business**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(5)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **business group amnesty**: inserted, on 19 December 2007, by [section 188(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **cardholder**: repealed, on 31 August 2017, by [section 299(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **cardholder information**: repealed, on 31 August 2017, by [section 299(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **certificate of exemption**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **challenge**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by[section 3(6)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **challenge** paragraph (ab): inserted, on 29 August 2011, by [section 142(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -934,6 +911,8 @@ under the tax law
 - Section 3(1) **day of determination of final liability** paragraph (b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **day of determination of final liability** paragraph (b)(ii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 142(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **decision**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(12)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **debtor**: repealed, on 31 August 2017, by [section 299(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **debtor information**: repealed, on 31 August 2017, by [section 299(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **deferrable tax**: replaced, on 24 February 2016, by [section 245(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) **deficient tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(14)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **Deputy Commissioner of Inland Revenue** or **Deputy Commissioner**: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -965,6 +944,7 @@ under the tax law
 - Section 3(1) **employer**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **employer**: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by [section 34(1)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68328) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 3(1) **encumbrance**: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **entitlement card**: repealed, on 31 August 2017, by [section 299(12)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **exceptional circumstance**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(20)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **excess tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(21)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **exploratory well**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1092,7 +1072,7 @@ under the tax law
 - Section 3(1) **provisional tax paid**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional tax payable**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **qualifying person**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **qualifying person**: repealed, on 31 August 2017, by [section 299(13)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **qualifying resident foreign trustee**: repealed, on 21 February 2017, by [section 9(8)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **qualifying tax in dispute**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(48)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **ratio instalment date**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1116,7 +1096,8 @@ under the tax law
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **response period**: replaced (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 6 October 2009, by [section 596(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 3(1) **responsible department**: replaced, on 2 June 2016, by [section 76(9)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **responsible department**: repealed, on 31 August 2017, by [section 299(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **responsible department**: amended, on 31 August 2017, by [section 299(14)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **return period**: replaced, on 20 May 1999 (applying on and after 1 April 1999), by [section 62(1)(f)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **RWT exemption certificate**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3547,7 +3528,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (1B) When a special tax code is issued for an employee under subsection (1), the Commissioner must—
 
-- (a) notify the responsible department under [section 24IB](#DLM6866692), if the employee asks under subsection (1AB)(a) for the special tax code to apply to their New Zealand superannuation income or veteran’s pension income; or
+- (a) notify the department that is for the time being responsible for administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **responsible department**) under [section 24IB](#DLM6866692), if the employee asks under subsection (1AB)(a) for the special tax code to apply to their New Zealand superannuation income or veteran’s pension income; or
 - (b) give the employee a special tax code certificate that includes the information required under [section 24F(2) and (3)](#DLM1253917), if the employee asks under subsection (1AB)(b) for the special tax code to apply to their other employment income from 1 or more employers.
 
 (2) The special tax code may—
@@ -3587,6 +3568,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 - Section 24F(1): amended, on 2 June 2016, by [section 89(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(1): amended, on 2 June 2016, by [section 89(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(1B): inserted, on 2 June 2016, by [section 89(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1B)(a): amended, on 31 August 2017, by [section 304](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24F(2)(a): amended, on 2 June 2016, by [section 89(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(3): amended, on 2 June 2016, by [section 89(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(4): replaced, on 2 June 2016, by [section 89(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -3685,7 +3667,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 - (a) an employee asks under [section 24F(1AB)(a)](#DLM1253917) for a special tax code to apply to their New Zealand Superannuation income or veteran’s pension income; and
 - (b) the Commissioner issues a special tax code for the employee under [section 24F(1)](#DLM1253917).
 
-(2) The Commissioner must provide as soon as practicable a special tax code notification that includes the information required under [section 24F(2) and (3)](#DLM1253917) to an officer, employee, or agent of the responsible department whom the chief executive of the department authorises to receive the information.
+(2) The Commissioner must provide as soon as practicable a special tax code notification that includes the information required under [section 24F(2) and (3)](#DLM1253917) to an officer, employee, or agent of the department that is for the time being responsible for administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **responsible department**) whom the chief executive of the department authorises to receive the information.
 
 (3) Subject to [section 24F(4)](#DLM1253917), the responsible department must apply the special tax code notification in relation to a PAYE income payment of New Zealand superannuation income or veteran’s pension (a **payment**) made to the employee after the date the notification is provided to the responsible department.
 
@@ -3694,6 +3676,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 <details><summary>Amendment history</summary>
 
 - Section 24IB: inserted, on 2 June 2016, by [section 92](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516139) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24IB(2): amended, on 31 August 2017, by [section 305](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -8361,7 +8344,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 - (a) is notified under [section 80KG](#DLM1258198); or
 - (b) considers that a notice of entitlement given to a person no longer applies; or
-- (c) is advised by the chief executive of the administering department, under [sections 84](#DLM352639) or [85G](#DLM352853), that the person is also receiving a tax credit from the chief executive or will receive a tax credit from the chief executive.
+- (c) is advised by the chief executive of the administering department, under an information sharing agreement referred to in [section 81A](#DLM5047800), that the person is also receiving a tax credit from the chief executive or will receive a tax credit from the chief executive.
 
 (2) The Commissioner may, on notifying the person,—
 
@@ -8373,6 +8356,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 <details><summary>Amendment history</summary>
 
 - Section 80KH: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KH(1)(c): amended, on 31 August 2017, by [section 323](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030613) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -8429,7 +8413,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 #### 80KK Payment by instalment of family tax credit (without abatement)
 
-(1) This section applies when the Commissioner considers, on the basis of information provided under [section 85G](#DLM352853) by the chief executive, that a person is entitled to family tax credit.
+(1) This section applies when the Commissioner considers, on the basis of information provided under an information sharing agreement referred to in [section 81A](#DLM5047800) by the chief executive, that a person is entitled to family tax credit.
 
 (2) In the period described in subsection (3), the Commissioner must pay to the person the family tax credit by instalment and without abatement.
 
@@ -8452,6 +8436,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 - Section 80KK: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80KK heading: amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(1): amended, on 31 August 2017, by [section 324](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030614) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 80KK(1): amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(2): amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(3)(a)(ii): amended, on 1 April 2008, by [section 212(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -8883,9 +8868,9 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (ec) communicating to a person who is an officer or employee of the Ministry of Business, Innovation, and Employment, WorkSafe New Zealand, or an agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015, information that—
   - (i) the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
   - (ii) the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation:
-- (f) communicating to any person, being an officer, employee, or agent of the responsible department or of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
-  - (i) which the person is authorised by the chief executive of Social Welfare or the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
-  - (ii) which is communicated to that person for the purposes of [section 82](#DLM352455) or [section 83](#DLM352608) or [section 84](#DLM352639) or [section 85](#DLM352681) or [section 85A](#DLM352698) or [section 85K](#DLM352885):
+- (f) communicating to any person, being an officer, employee, or agent of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
+  - (i) which the person is authorised by the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
+  - (ii) which is communicated to that person for the purposes of [section 82](#DLM352455) or [section 85A](#DLM352698) or [section 85K](#DLM352885):
 - (fa) communicating to any person, being an officer, employee, or agent of the Regulator for the purposes of the Accident Insurance Act 1998 any information, being information—
   - (i) which the person is authorised by the Regulator to receive; and
   - (ii) which is communicated to that person for the purposes of section 370 or section 371 of the Accident Insurance Act 1998:
@@ -8896,7 +8881,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (i) the person is authorised by the New Zealand Customs Service to receive; and
   - (ii) relates to a person who is liable to pay financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
   - (iii) the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in [sections 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
-- (g) communicating to an authorised person under [section 207](../2011/62-student-loan-scheme-act-2011.md#DLM3180418) of the Student Loan Scheme Act 2011 any information specified in subsection (1) or (2) of that section in accordance with subsection (1) of that section:
+- (g) communicating to an authorised person under [section 207](../2011/62-student-loan-scheme-act-2011.md#DLM3180418) of the Student Loan Scheme Act 2011 any information specified in subsection (1) of that section in accordance with subsection (1) of that section:
 - (gb) communicating to the chief executive of the New Zealand Customs Service under [section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 - (gba) communicating to a contact person (within the meaning of [section 193A](../2011/62-student-loan-scheme-act-2011.md#DLM4428926) of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
 - (gbb) communicating to a person referred to in [section 209A(2)](../2011/62-student-loan-scheme-act-2011.md#DLM6847758) of the Student Loan Scheme Act 2011 any information specified in subsection (3) of that section for the purposes set out in subsection (1) of that section:
@@ -8934,7 +8919,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (iii) the information is obtained, held, and communicated by the Commissioner for a purpose relating to verifying the identity of the client; and
   - (iv) the public sector agency is authorised by the client to receive the information; and
   - (v) the Minister of Revenue has been notified by the Commissioner that such information will be communicated to the public sector agency:
-- (o) communicating, for the purpose of [section 82A](#DLM352494), information to a person who is an officer, employee, or agent of the responsible department and who is authorised to receive the information by the chief executive of that department:
+- (o) *\[Repealed\]*
 - (ob) communicating to a relevant professional body appropriate details of a failure by 1 of its members to satisfy, as agent, a person’s liability to pay RLWT in accordance with the RLWT rules:
 - (p) communicating, for the purpose of [section 85F](#DLM352842), information to a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive the information by the chief executive of the New Zealand Film Commission:
 - (q) communicating, for the purpose of [section 85H](#DLM352871), information to a person who is an officer, employee, or agent of the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) and who is authorised to receive the information by the chief executive of that department:
@@ -9023,14 +9008,14 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(eb): inserted, on 25 November 2003, by [section 117(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)(ec): inserted, on 2 June 2016, by [section 122(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)(ec): amended (with effect on 2 June 2016), on 30 March 2017, by [section 325(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)(f): amended (with effect on 21 December 2004), on 3 April 2006, by [section 230(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 81(4)(f)(ii): amended, on 26 September 2006, by [section 51(1)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 81(4)(f): replaced, on 31 August 2017, by [section 325(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 81(4)(f)(i): amended, on 31 August 2017, by [section 325(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 81(4)(f)(ii): amended, on 31 August 2017, by [section 325(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(fb): replaced, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 81(4)(fc): inserted, on 8 August 2008, by [section 220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)(g): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 81(4)(g): amended, on 31 August 2017, by [section 325(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)(gb): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 81(4)(gbb): inserted, on 14 May 2016, by [section 81(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656308) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -9048,8 +9033,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(mc): inserted, on 1 April 2007, by [section 189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 81(4)(n): inserted, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 81(4)(nb): inserted, on 2 June 2016, by [section 122(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(4)(o): inserted, on 25 November 2003, by [section 117(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(o): amended, on 21 December 2004, by [section 91(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326263) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)(o): repealed, on 31 August 2017, by [section 325(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)(ob): inserted, on 1 July 2016, by [section 81(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656308) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)(p): replaced, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(q): inserted, on 21 June 2005, by [section 133](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -9165,64 +9149,47 @@ Despite any other enactment in the Inland Revenue Acts, the Commissioner may sup
 
 #### 82 Disclosure of information for matching purposes
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the responsible department and the Corporation for the purposes of verifying—
+(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Corporation for the purposes of verifying—
 
-- (a) the entitlement or eligibility of any person to or for any benefit or to or for earnings related compensation; or
-- (b) the amount of any benefit or of earnings related compensation to which any person is or was entitled or for which any person is or was eligible; or
+- (a) the entitlement or eligibility of any person to or for any earnings related compensation; or
+- (b) the amount of any earnings related compensation to which any person is or was entitled or for which any person is or was eligible; or
 - (c) whether any premium or levy is payable or the amount of any premium or levy payable by any person.
 
-(2) For the purpose of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may from time to time supply to the Commissioner any beneficiary information held by that department.
+(2) *\[Repealed\]*
 
 (3) For the purpose of this section, any officer or employee or agent of the Corporation authorised in that behalf by the Managing Director or chief executive of the Corporation may from time to time supply to the Commissioner any beneficiary information held by the Corporation.
 
-(4) Where, in relation to any person, beneficiary information is supplied to the Commissioner under subsection (2) or subsection (3), the Commissioner may cause a comparison of that information to be made with any information held by the department and which relates to that person.
+(4) Where, in relation to any person, beneficiary information is supplied to the Commissioner under subsection (3), the Commissioner may cause a comparison of that information to be made with any information held by the department and which relates to that person.
 
-(5) Where the result of any comparison carried out under subsection (4) indicates that any person—
+(5) Where the result of any comparison carried out under subsection (4) indicates that any person who is receiving, or has received, earnings related compensation is or was, while receiving that compensation, receiving income from employment (including self-employment) the Commissioner may take action under subsection (6).
 
-- (a) who is receiving, or has received, a benefit is or was, while receiving that benefit, also receiving any other income; or
-- (b) who is receiving, or has received, earnings related compensation is or was, while receiving that compensation, receiving income from employment (including self-employment),—
+(6) Where, in relation to any person, the circumstances referred to in subsection (5) apply, the Commissioner may, for the purpose of this section, supply to any authorised officer of the Corporation, all or any of the following information that is held by the department and that relates to the person:
 
-the Commissioner may take action under subsection (6).
-
-(6) Where, in relation to any person, either of the circumstances referred to in subsection (5) applies, the Commissioner may, for the purpose of this section, supply to any authorised officer of the responsible department or, as the case may require, the Corporation, all or any of the following information that is held by the department and that relates to the person:
-
-- (a) where the person is, or was, in employment while receiving any benefit, or any earnings related compensation,—
+- (a) where the person is, or was, in employment while receiving any earnings related compensation,—
   - (i) the date or dates on which that employment commenced:
   - (ii) where applicable, the date or dates on which that employment ceased:
   - (iii) the name and business address of each employer so employing that person:
-- (b) where the person is, or was, receiving any other income during any period in which he or she is receiving, or has received, any benefit or any earnings related compensation, in circumstances where that other income may be taken into account in determining the person's entitlement to or eligibility for that benefit or compensation, or in determining the amount of that benefit or compensation, the amount of that other income so received during that period.
+- (b) where the person is, or was, receiving any other income during any period in which they are receiving, or have received, any earnings related compensation, in circumstances where that other income may be taken into account in determining the person’s entitlement to or eligibility for that compensation, or in determining the amount of that compensation, the amount of that other income so received during that period.
 
-(7) Where the result of any comparison carried out under subsection (4) indicates that any person who is an applicant for any benefit or for earnings related compensation is receiving any income from any source, and that income may be taken into account in determining the person's entitlement to or eligibility for that benefit or compensation, or in determining the amount of that benefit or compensation, the Commissioner may, for the purpose of this section, supply details of that income to any authorised officer of the responsible department or, as the case may be, the Corporation.
+(7) Where the result of any comparison carried out under subsection (4) indicates that any person who is an applicant for earnings related compensation is receiving any income from any source, and that income may be taken into account in determining the person’s entitlement to or eligibility for that compensation, or in determining the amount of that compensation, the Commissioner may, for the purpose of this section, supply details of that income to any authorised officer of the Corporation.
 
-(7B) If the Commissioner supplies under subsection (6) or (7) information about a person to the responsible department, the Commissioner may also supply to that department the following additional information that is held by the department and that relates to the person:
-
-- (a) the full name and date of birth of the person:
-- (b) if the information held by the department includes information about the person's employment—
-  - (i) the telephone number of each employer of the person:
-  - (ii) the email address of each employer of the person:
-  - (iii) the tax code or codes applicable to the person during each period for which the person received a benefit.
+(7B) *\[Repealed\]*
 
 (8) The provisions of this section shall apply notwithstanding any other provision of this Act.
 
 (9) In this section, unless the context otherwise requires,—
 
-**authorised officer**,—
-
-- (a) in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section:
-- (b) in relation to the Corporation, means any officer, employee, or agent of the Corporation who is authorised by the Managing Director or chief executive of the Corporation to receive information supplied by the Commissioner under this section
+**authorised officer** means any officer, employee, or agent of the Corporation who is authorised by the Managing Director or chief executive of the Corporation to receive information supplied by the Commissioner under this section
 
 **beneficiary** means—
 
-- (a) a person who is receiving, or has received, a benefit or earnings related compensation:
-- (b) an applicant for a benefit or earnings related compensation:
-- (c) in the case of a benefit that is a student allowance, a person who is a spouse of the recipient of the benefit under [regulation 2](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355) of the Student Allowances Regulations 1998
+- (a) a person who is receiving, or has received, earnings related compensation:
+- (b) an applicant for earnings related compensation
 
 **beneficiary information**, in relation to a beneficiary, means information that—
 
-- (a) identifies the beneficiary, which may include the beneficiary's tax file number; and
-- (b) identifies any benefit or earnings related compensation that the beneficiary is receiving, or has received, or for which the beneficiary has applied, including, in the case of any benefit or earnings related compensation that the beneficiary is receiving or has received, the dates on which payment of the benefit or compensation commenced and (where applicable) the date on which that payment ceased
-
-**benefit** includes a benefit payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and a student allowance payable under [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (a) identifies the beneficiary, which may include the beneficiary’s tax file number; and
+- (b) identifies any earnings related compensation that the beneficiary is receiving, or has received, or for which the beneficiary has applied, including, in the case of any earnings related compensation that the beneficiary is receiving or has received, the dates on which payment of the compensation commenced, and, where applicable, the date on which that payment ceased
 
 **Corporation** means the Accident Compensation Corporation or the Accident Rehabilitation and Compensation Insurance Corporation
 
@@ -9236,22 +9203,23 @@ the Commissioner may take action under subsection (6).
 
 <details><summary>Amendment history</summary>
 
+- Section 82(1): amended, on 31 August 2017, by [section 327(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 82(1): amended, on 21 December 2004, by [section 92(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 82(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 82(1)(a): amended, on 31 August 2017, by [section 327(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(1)(b): amended, on 31 August 2017, by [section 327(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 82(1)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 82(2): amended, on 21 December 2004, by [section 92(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 82(2): repealed, on 31 August 2017, by [section 327(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 82(3): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 82(5)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 82(6): amended, on 21 December 2004, by [section 92(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(6)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 82(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 82(7): amended, on 21 December 2004, by [section 92(4)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(7B): inserted, on 21 December 2004, by [section 92(5)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(9) **authorised officer** paragraph (a): amended, on 21 December 2004, by [section 92(6)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(9) **authorised officer** paragraph (a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 82(9) **authorised officer** paragraph (b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 82(9) **beneficiary**: replaced, on 21 December 2004, by [section 92(6)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(9) **benefit**: inserted, on 21 December 2004, by [section 92(6)(c)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 82(4): amended, on 31 August 2017, by [section 327(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(5): replaced, on 31 August 2017, by [section 327(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(6): replaced, on 31 August 2017, by [section 327(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(7): replaced, on 31 August 2017, by [section 327(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(7B): repealed, on 31 August 2017, by [section 327(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(9) **authorised officer**: replaced, on 31 August 2017, by [section 327(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(9) **beneficiary**: replaced, on 31 August 2017, by [section 327(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(9) **beneficiary information**: replaced, on 31 August 2017, by [section 327(12)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 82(9) **benefit**: repealed, on 31 August 2017, by [section 327(13)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 82(9) **earnings related compensation** paragraph (c): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 82(9) **earnings related compensation** paragraph (c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 82(9) **earnings related compensation** paragraph (c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -9278,233 +9246,49 @@ the Commissioner may take action under subsection (6).
 
 #### 82A Disclosure of information to prevent cessation of benefit payments
 
-(1) This section authorises the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to ensure the provision of correct tax file numbers of beneficiaries so as to prevent the cessation of benefit payments.
-
-(2) For the purpose of subsection (1), an authorised officer or agent of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may give to the Commissioner any information about a beneficiary that is held by that department if the information may assist in identifying the beneficiary to the Inland Revenue Department.
-
-(3) A disclosure of information must not be made under subsection (2) until 10 working days after the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) requests a beneficiary to supply the beneficiary's tax file number and the beneficiary does not provide it to the department.
-
-(4) The Commissioner may compare the information referred to in subsection (2) with other information held by the Inland Revenue Department.
-
-(5) If, as a result of a comparison under this section, the beneficiary is identified, the Commissioner may supply the tax file number of the beneficiary to a person authorised under [section 81(4)(o)](#DLM352409) to receive that information.
-
-(6) A tax file number provided by the Commissioner under subsection (5) may be used by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as if it were supplied by the beneficiary.
-
-(7) In this section, **authorised officer** (in relation to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) has the same meaning as in [section 82(9)](#DLM352455).
-
-(8) In this section—
-
-**beneficiary** means a person who is receiving, or who has received, a benefit, and includes an applicant for a benefit
-
-**benefit** includes an allowance paid pursuant to regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
-
-**information about a beneficiary** means information that—
-
-- (a) identifies the beneficiary; and
-- (b) identifies the benefit that the beneficiary is receiving, has received, or for which the beneficiary has applied.
-
-(9) A secrecy obligation or other restriction imposed does not prevent the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or an authorised officer of that department from receiving information disclosed by the Commissioner.
-
 <details><summary>Amendment history</summary>
 
-- Section 82A: inserted, on 7 October 1998 (applying on 7 October 1998), by [section 24(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431965) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 82A(3): amended, on 2 June 2016, by [section 123](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516172) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 82A(5): amended (with effect on 25 November 2003), on 3 April 2006, by [section 231](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370406) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 82A(8) **beneficiary information**: repealed, on 20 May 1999 (applying on and after 7 October 1998), by [section 71(1)(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28945) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 82A(8) **information about a beneficiary**: inserted, on 20 May 1999 (applying on and after 7 October 1998), by [section 71(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28945) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 82A: repealed, on 31 August 2017, by [section 328](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030627) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352608"></a>
 
 #### 83 Disclosure of information for purposes of entitlement card
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)—
-
-- (a) for the purpose of enabling the chief executive of that department to issue entitlement cards; and
-- (b) for the purpose of verifying the entitlement or eligibility of any cardholder to or for an entitlement card.
-
-(2) For the purpose of subsection (1)(a), on application by the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Commissioner may, at any time, supply to any authorised officer of the department all or any of the following information that is held by the department in relation to a WFF tax credit for the year commencing on 1 April 1990 or any subsequent year:
-
-- (a) the names and addresses of persons in receipt of that credit of tax; and
-- (b) the tax file number of each person in receipt of that credit of tax; and
-- (c) the number of children to which that credit of tax relates; and
-- (d) whether that credit of tax is a full credit or a partial credit; and
-- (e) the expected family scheme income of the qualifying person, or the combined expected family scheme income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
-- (f) the family scheme income of the qualifying person, or the combined family scheme income of the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship, which is used to determine that credit of tax; and
-- (g) the amounts of all credits of tax by instalments payable to the qualifying person, or the combined amounts of all credits of tax by instalments payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
-- (h) the amounts of the credits of tax for the income year that are payable to the qualifying person, or the combined amounts of the credits of tax for the income year that are payable to the qualifying person and the person with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
-- (i) the birth date of each child to which that credit of tax relates.
-
-(3) For the purpose of subsection (1)(b), any officer or employee or agent of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) authorised in that behalf by the chief executive of that department may from time to time supply to the Commissioner any cardholder information held by that department.
-
-(4) Where, in relation to any person, cardholder information is supplied to the Commissioner under subsection (3), the Commissioner may cause a comparison of the information to be made with any information held by the department and which relates to that person.
-
-(5) Where the result of any comparison carried out under subsection (4) indicates that a cardholder is receiving, or has, during the previous income year, received, any income from any source, and that income may be, or might have been, taken into account in determining the cardholder's entitlement to or eligibility for an entitlement card, the Commissioner may, for the purpose of subsection (1)(b), supply details of that income to any authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-
-(6) The provisions of this section shall apply notwithstanding any other provision of this Act.
-
-(7) In this section, unless the context otherwise requires,—
-
-**authorised officer**, in relation to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section
-
-**cardholder** means an individual who holds an entitlement card; and includes an applicant for an entitlement card
-
-**cardholder information**, in relation to a cardholder, means information that identifies the cardholder, which may include the cardholder's tax file number
-
-**entitlement card** means a card issued under regulations made under [section 132A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
-
-**qualifying person** means a person qualifying for an entitlement under [section MC 2](../2007/97-income-tax-act-2007.md#DLM1518477) of the Income Tax Act 2007.
-
-1974 No 133 s 13B
-
 <details><summary>Amendment history</summary>
 
-- Section 83(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(2): amended, on 2 June 2016, by [section 124](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516173) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 83(2): amended, on 1 April 2008, by [section 222](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172190) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 83(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 83(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(2)(e): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 83(2)(e): amended, on 1 April 2014, by [section 137(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747977) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 83(2)(e): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(e): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(f): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 83(2)(f): amended, on 1 April 2014, by [section 137(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747977) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 83(2)(f): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(f): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(g): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(g): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(h): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)(h): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(5): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 83(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 83(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(7) **authorised officer**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(7) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 83(7) **qualifying person**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 83: repealed, on 31 August 2017, by [section 329](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030628) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352639"></a>
 
 #### 84 Disclosure of information for WFF tax credit double payment identification
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purposes of—
-
-- (a) identifying a qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship who are in receipt of a WFF tax credit from both the Commissioner and the chief executive of that department; and
-- (b) verifying whether a qualifying person is or was entitled to any benefit.
-
-(2) For the purpose of subsection (1), the Commissioner may, at any time, supply to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) all or any of the following information that is held by the Inland Revenue Department in relation to a qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship:
-
-- (a) the name and address of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
-- (b) the tax file number of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship; and
-- (c) the date of birth of the qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship.
-
-(3) Where, in relation to any qualifying person and the person (if any) with whom the qualifying person lives in a marriage, civil union, or de facto relationship, information is supplied by the Commissioner to any authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the chief executive of that department may compare that information with any beneficiary information held by the department which relates to that qualifying person and person (if any).
-
-(4) Where the results of any comparison carried out under subsection (3) indicate that a qualifying person (and any person with whom the qualifying person lives in a marriage, civil union, or de facto relationship) is in receipt of a WFF tax credit from both the Commissioner and the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the chief executive shall—
-
-- (a) transfer the results of that comparison to the Commissioner; and
-- (b) retain a copy of the results for the purposes of verifying a person's current or previous entitlement to a benefit.
-
-(5) The provisions of this section shall apply notwithstanding any other provision of this Act.
-
-(6) In this section, unless the context otherwise requires,—
-
-**authorised officer**, in relation to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section
-
-**beneficiary** means any person who is in receipt of any benefit
-
-**beneficiary information**, in relation to a beneficiary, means information that identifies the beneficiary, which may include the beneficiary's tax file number
-
-**qualifying person** means a person who meets the requirements of [sections MC 3 to MC 6(a)](../2007/97-income-tax-act-2007.md#DLM1518479) of the Income Tax Act 2007, and includes a person entitled to a tax credit under [section MD 10](../2007/97-income-tax-act-2007.md#DLM1518534) or [ME 1](../2007/97-income-tax-act-2007.md#DLM1518564) of that Act
-
-**WFF tax credit** means an interim instalment of WFF tax credit.
-
-1974 No 133 s 13C
-
 <details><summary>Amendment history</summary>
 
-- Section 84 heading: amended (with effect on 1 April 2008), on 27 February 2014, by [section 138](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747978) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 84(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 84(1)(a): amended, on 1 April 2008, by [section 223(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 84(1)(a): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 84(2): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(2): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 84(2)(a): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(2)(a): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(2)(b): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(2)(b): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(2)(c): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(2)(c): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(3): replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 84(3): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(3): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(4): amended, on 1 April 2008, by [section 223(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 84(4): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(4): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 84(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 84(6) **authorised officer**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 84(6) **family assistance credit**: repealed (without coming into force), on 1 April 2008, by [section 223(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 84(6) **Part KD credit**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 84(6) **qualifying person**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 84(6) **subpart KD credit**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 84(6) **WFF tax credit**: inserted, on 1 April 2008, by [section 223(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 84: repealed, on 31 August 2017, by [section 330](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030629) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352681"></a>
 
 #### 85 Disclosure of address information in relation to debtors
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the responsible department for the purpose of assisting the responsible department to recover money owed by debtors to the responsible department, acting in the name of the Crown.
-
-(2) For the purpose of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may from time to time supply to the Commissioner any debtor information held by that department.
-
-(3) Where, in relation to any debtor, information is supplied by any authorised officer of the responsible department to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the debtor.
-
-(4) For the purpose of subsection (3), where the Commissioner has information relating to the debtor, the Commissioner may supply to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) all or any of the following information that is held by the Commissioner in relation to that debtor:
-
-- (a) the street address of the debtor; and
-- (b) the name and street address of the last known employer of the debtor.
-
-(5) The provisions of this section shall apply notwithstanding any other provision of this Act.
-
-(6) In this section, unless the context otherwise requires,—
-
-**authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section
-
-**debtor** means—
-
-- (a) any person in respect of whom liable parent contributions assessed under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) remain unpaid; or
-- (b) any person who is not currently receiving a benefit and from whom any amount of money may be recovered under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-- (c) any person liable to pay any maintenance under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) that remains unpaid and that may be enforced against the person pursuant to [section 259](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991:
-- (d) a person who is not currently receiving a student allowance and from whom a debt relating to an allowance (as defined in [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) is recoverable under [section 307B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act
-
-**debtor information** means information that identifies the debtor, which may include the debtor's tax file number.
-
-1974 No 133 s 13D
-
 <details><summary>Amendment history</summary>
 
-- Section 85(1): replaced, on 21 December 2004, by [section 93(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(2): amended, on 21 December 2004, by [section 93(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(3): amended, on 21 December 2004, by [section 93(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(6) **authorised officer**: amended, on 21 December 2004, by [section 93(4)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(6) **authorised officer**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(6) **debtor** paragraph (b): amended, on 17 September 1997, by [section 2(a)](../1997/70-tax-administration-amendment-act-1997.md#DLM412311) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) **debtor** paragraph (c): inserted, on 17 September 1997, by [section 2(b)](../1997/70-tax-administration-amendment-act-1997.md#DLM412311) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) **debtor** paragraph (d): inserted, on 21 December 2004, by [section 93(4)(b)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326269) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85: repealed, on 31 August 2017, by [section 331](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030630) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352698"></a>
 
@@ -9721,57 +9505,13 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 #### 85G Disclosure of information in relation to Working for Families tax credits
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purpose of providing to the Commissioner information that the chief executive of that department considers necessary to enable the Commissioner to—
-
-- (a) commence paying family tax credit payments to a qualifying person who has ceased to be entitled to be paid a WFF tax credit under [section 80KN](#DLM1258192):
-- (b) contact a person in order to invite the person to—
-  - (i) apply for a credit of tax under [section MD 1](../2007/97-income-tax-act-2007.md#DLM1518504), or [sections MD 1](../2007/97-income-tax-act-2007.md#DLM1518504) and [ME 1](../2007/97-income-tax-act-2007.md#DLM1518564), of the Income Tax Act 2007; or
-  - (ii) provide additional information so that the Commissioner may calculate the credit of tax:
-- (c) withdraw or replace a certificate of entitlement under [section 80KH](#DLM1258194).
-
-(2) For the purpose of subsection (1), any authorised officer may from time to time supply to the Commissioner all or any beneficiary information that is held by the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to a beneficiary and a spouse (if any) of the beneficiary.
-
-(3) If information is supplied under subsection (2), the Commissioner may compare that information with any qualifying person information held by the Commissioner.
-
-(4) The Commissioner may take action under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 if the results of a comparison under subsection (3) indicate that—
-
-- (a) the qualifying person will be in receipt of a WFF tax credit from both of the Commissioner and the chief executive of the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-- (b) the Commissioner may be required to commence paying a WFF tax credit to a qualifying person.
-
-(5) The provisions of this section apply notwithstanding any other provisions of this Act.
-
-(6) In this section, unless the context otherwise requires,—
-
-**authorised officer**, in relation to the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), means any officer, employee, or agent of that department who is authorised by the chief executive of that department to supply information to the Commissioner under this section
-
-**beneficiary** means any person who is or was in receipt of any benefit
-
-**beneficiary information**, in relation to a beneficiary, means information that identifies the beneficiary, the beneficiary's spouse (if any) and any dependent child of that beneficiary (including their dates of birth and tax file numbers), and any other information of a kind specified by the Minister by notice published in the *Gazette*, being information that may assist the Commissioner to achieve the purpose in subsection (1)
-
-**qualifying person** means a person who meets the requirements in [sections MC 3 to MC 6(a)](../2007/97-income-tax-act-2007.md#DLM1518479) of the Income Tax Act 2007, and includes a person entitled to a tax credit under [section MD 10 or ME 1](../2007/97-income-tax-act-2007.md#DLM1518534) of that Act
-
-**WFF tax credit** means an interim instalment of WFF tax credit.
-
 <details><summary>Amendment history</summary>
 
-- Section 85G: inserted, on 1 April 2005, by [section 27(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299813) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 85G heading: amended (with effect on 1 April 2007), on 19 December 2007 (applying for 2007–08 and later income years), by [section 224(1)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(1)(a): amended, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(1)(a): amended (with effect on 1 April 2007), on 19 December 2007 (applying for 2007–08 and later income years), by [section 224(1)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(1)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 640(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401642) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85G(1)(c): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 640(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401642) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85G(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(4)(a): amended, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(4)(b): amended, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(6) **family assistance credit**: repealed (without coming into force), on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(6) **qualifying person**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) **specified benefit**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) **subpart KD credit**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) **WFF tax credit**: inserted, on 1 April 2008 (applying for 2008–09 and later income years), by [section 224(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G: repealed, on 31 August 2017, by [section 332](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030631) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352867"></a>
 
@@ -10111,7 +9851,9 @@ and who by reason of that membership, appointment, or employment, or in the cour
 (1) Any person with access to restricted information shall—
 
 - (a) before he or she acquires or has access to or is given any restricted information, certify in the manner prescribed in subsection (3) that he or she has been shown, has read, and has understood the provisions of this section; and
-- (b) subsequently be bound to maintain and aid in maintaining the secrecy of all restricted information that comes to his or her knowledge, and shall not at any time communicate such information to any person, except for any purpose for which, and to the extent to which, the Commissioner authorises such disclosure.
+- (b) subsequently be bound to maintain and aid in maintaining the secrecy of all restricted information that comes to his or her knowledge, and shall not at any time communicate such information to any person, except—
+  - (i) for any purpose for which, and to the extent to which, the Commissioner authorises such disclosure; or
+  - (ii) in circumstances described in an information sharing agreement referred to in [section 81A](#DLM5047800).
 
 (2) Without limiting the generality of subsection (1), no person shall be required to produce in any court or tribunal any document, or to divulge or communicate to any court or tribunal any restricted information.
 
@@ -10120,18 +9862,20 @@ and who by reason of that membership, appointment, or employment, or in the cour
 (4) The certificate shall—
 
 - (a) where it is given by any person referred to in [section 81(4)(d)](#DLM352409), be kept by Statistics New Zealand as a permanent record:
-- (b) where it is given by any person referred to in [section 81(4)(f)](#DLM352409) who is an officer or employee or agent of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), be kept by that department as a permanent record:
+- (b) *\[Repealed\]*
 - (c) where it is given by any person referred to in [section 81(4)(f)](#DLM352409) who is an officer or employee or agent of the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation, be kept by that Corporation as a permanent record:
 - (d) where it is given by any person referred to in [section 81(4)(g)](#DLM352409) (being an employee of the loan manager under the Student Loan Scheme or an employee of any tertiary institution or the Secretary of Education or any employee of the Ministry of Education), be kept by the Secretary of Education as a permanent record:
 - (db) where it is given by any person referred to in [section 81(4)(gb)](#DLM352409), be kept by the New Zealand Customs Service as a permanent record:
 - (dc) where it is given to any authorised person (as defined in [section 98(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451274) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
+- (dd) where it is given by any person or agency referred to in an information sharing agreement, be kept by that person or agency as a permanent record:
 - (e) in any other case be kept by the Inland Revenue Department as a permanent record.
 
 (5) In this section, **person with access to restricted information** means any person who—
 
 - (a) acquires or has access to or is given restricted information—
-  - (i) through the agency of the Commissioner under any of paragraphs (d), (e), (eb), (f), (g), (gb), (gc), (h), (i) and (q) of section 81(4); or
+  - (i) through the agency of the Commissioner under any of paragraphs (d), (e), (eb), (f), (g), (gb), (gc), (h), (i) and (q) of [section 81(4)](#DLM352409); or
   - (ii) by virtue of the person's access to the information processing and storage systems of the department; or
+  - (iii) under an information sharing agreement referred to in [section 81A](#DLM5047800); or
 - (ab) being a person, other than an Inland Revenue officer, who is employed by, or provides services to, a government agency and is required by the agency to perform their duties in a place, and with facilities, shared with Inland Revenue officers who are expected by the Commissioner to perform their duties in the place and with the facilities; or
 - (b) being a person who, by the nature of his or her physical access to the premises or the information processing and storage systems of the department may or is likely to have access to restricted information, has been required by the Commissioner to certify in the manner prescribed by subsection (3); or
 - (c) accompanies the Commissioner or an authorised officer, as permitted by [section 16(2A)](#DLM350182), to a place where the person may or is likely to have access to restricted information; or
@@ -10142,16 +9886,19 @@ and who by reason of that membership, appointment, or employment, or in the cour
 
 <details><summary>Amendment history</summary>
 
+- Section 87(1)(b): replaced, on 31 August 2017, by [section 333(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(2): amended, on 29 August 2011, by [section 165](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389016) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 87(4)(a): amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
-- Section 87(4)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 87(4)(b): repealed, on 31 August 2017, by [section 333(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(4)(c): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 87(4)(db): inserted, on 28 March 2007, by [section 44(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(4)(dc): inserted, on 1 December 2009, by [section 217(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 87(4)(dd): inserted, on 31 August 2017, by [section 333(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(5)(a)(i): amended, on 1 December 2009, by [section 217(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 87(5)(a)(i): amended, on 28 March 2007, by [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(5)(a)(i): amended, on 21 June 2005, by [section 136](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356068) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 87(5)(a)(i): amended, on 21 December 2004 (applying for secrecy certificates that are signed on or after 21 December 2004), by [section 94(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326270) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 87(5)(a)(iii): inserted, on 31 August 2017, by [section 333(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(5)(ab): inserted, on 2 June 2016, by [section 127](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516176) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 87(5)(b): amended, on 26 March 2003, by [section 107(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)(c): inserted, on 26 March 2003, by [section 107(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -23511,13 +23258,9 @@ Charities Act 2005 (2005 No 39): [sections 70](../2005/39-charities-act-2005.md#
 
 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): [Part 2](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326242)
 
-Taxation (Working for Families) Act 2004 (2004 No 52): [section 27](../2004/52-taxation-working-for-families-act-2004.md#DLM299813)
-
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122): [Part 2](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232666)
-
-State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5): [Part 2](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186583)
 
@@ -23566,8 +23309,6 @@ Taxation (Remedial Provisions) Act 1998 (1998 No 7): [sections 41](../1998/7-tax
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
 
 Taxation (Remedial Provisions) Act 1997 (1997 No 74): [Part 2](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412673), [sections 143](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413115), [144](../1997/74-taxation-remedial-provisions-act-1997.md#DLM413118)
-
-[Tax Administration Amendment Act 1997](../1997/70-tax-administration-amendment-act-1997.md#DLM412305) (1997 No 70)
 
 Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59): [Part 2](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410784)
 
