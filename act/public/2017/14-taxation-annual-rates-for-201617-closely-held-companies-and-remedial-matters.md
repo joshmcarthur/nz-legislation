@@ -9,11 +9,19 @@ assent: "2017-03-30"
 
 # Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/14/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/14/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 August 2017
 
 **Assent:** 30 March 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -108,6 +116,12 @@ This Act is the Taxation (Annual Rates for 2016–17, Closely Held Companies, an
 2017-04-01
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(36): sections 299, 304, 305, 323, 324, 325(2) to (6), 327, 328, 329, 330, 331, 332, 333, 379, 383, 396, and 397 brought into force, on 31 August 2017, by the [Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/177-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7359339) (LI 2017/177).
+
+</details>
 
 <a id="DLM6832310"></a>
 
@@ -6830,20 +6844,20 @@ In the [Goods and Services Tax (Grants and Subsidies) Order 1992](https://github
 
 [Goods and Services Tax (Grants and Subsidies) Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md)
 
-**Legislative history**
+**Reprints notes**
 
-2016-05-03 Introduction (Bill 130–1)
+### 1 General
 
-2016-06-15 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-11-24 Reported from Finance and Expenditure Committee (Bill 130–2)
+### 2 Legal status
 
-2017-03-09 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-03-14 Committee of the whole House (Bill 130–3)
+### 3 Editorial and format changes
 
-2017-03-23 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-03-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+[Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/177-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7359339) (LI 2017/177)
