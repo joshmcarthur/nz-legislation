@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 31 August 2017
 
 **Assent:** 17 May 1993
 
@@ -3151,19 +3151,14 @@ the agency cannot reasonably be required to meet the time limit.
 
 and the adverse action shall not be taken until the expiration of those 5 working days.
 
-(1B) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately suspending payment to an individual of all or part of an interim instalment of a credit of tax under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 when a discrepancy is identified in information supplied to the Commissioner under [section 85G](../1994/166-tax-administration-act-1994.md#DLM352853) of the Tax Administration Act 1994 if, before or immediately after the decision to suspend, the Commissioner gives a written notice to the individual that—
-
-- (a) provides details of the discrepancy and the suspension of payment of the credit of tax and any other adverse action which the Commissioner proposes to take; and
-- (b) states that the individual has 5 working days from the receipt of the notice to show cause why payment of the credit of tax ought not to have been suspended or why the adverse action should not be taken, or both—
-
-and the other adverse action must not be taken until expiration of those 5 working days.
+(1B) *\[Repealed\]*
 
 (1C) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to—
 
 - (a) unpaid amounts owed to the Commissioner by an individual who is in serious default identified in information supplied to the Commissioner under [section 280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
 - (b) financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under [section 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-(2) Nothing in subsection (1) or subsection (1A) or subsection (1B) prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
+(2) Nothing in subsection (1) or subsection (1A) prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
 (2A) Nothing in subsection (1) prevents any constable or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under [section 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and if, before executing the warrant, the individual concerned is—
 
@@ -3174,7 +3169,7 @@ and the other adverse action must not be taken until expiration of those 5 worki
     - (A) the fine has been paid:
     - (B) an arrangement to pay the fine over time has been entered into.
 
-(3) Every notice required to be given to any individual under subsection (1) or subsection (1A) or subsection (1B) may be given by delivering it to that individual, and may be delivered—
+(3) Every notice required to be given to any individual under subsection (1) or subsection (1A) may be given by delivering it to that individual, and may be delivered—
 
 - (a) personally; or
 - (b) by leaving it at that individual's usual or last known place of residence or business or at the address specified by that individual in any application or other document received from that individual; or
@@ -3206,14 +3201,13 @@ and the other adverse action must not be taken until expiration of those 5 worki
 - Section 103(1A): amended, on 15 July 2013, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 103(1A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 103(1A): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 103(1B): inserted, on 1 April 2005, by [section 24(2)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 103(1B): repealed, on 31 August 2017, by [section 396(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(1C): replaced, on 30 March 2013, by [section 50](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683027) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 103(2): amended, on 1 April 2005, by [section 24(3)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(2): amended, on 31 August 2017, by [section 396(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(2): amended, on 30 June 1993, by section 2(3)(a) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(2A): inserted, on 10 April 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(2A): amended, on 1 October 2008, pursuant to[section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 103(3): amended, on 1 April 2005, by [section 24(4)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(3): amended, on 31 August 2017, by [section 396(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(3): amended, on 30 June 1993, by section 2(3)(b) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(5): inserted, on 10 April 2006, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(5) **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) of the Privacy Amendment Act 2011 (2011 No 44).
@@ -4424,9 +4418,11 @@ Documents held by local authorities and containing authorities for the carrying 
 |  |  |  |  | - (m) information about a person who may pose a risk to a child and information about that risk:<br>- (n) any assessments of a child for the purposes of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087). |
 | Information sharing to support services for disengaged youth: information sharing agreement between the Ministry of Education and the Ministry of Social Development made on 8 August 2012 | To provide services to encourage and help young persons who have ceased to be enrolled at a registered school or a tertiary education organisation to move into, or remain in, education, training, and employment rather than to receiving financial support under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | http://www.youthservice.govt.nz/for-providers/provider-guide/neet-clients/information-sharing.html | Ministry of Social Development | - (a) student name (and any alternative names):<br>- (b) gender:<br>- (c) ethnicity:<br>- (d) date of birth:<br>- (e) residency information (if known):<br>- (f) address:<br>- (g) home and mobile phone numbers (if known):<br>- (h) email address:<br>- (i) schools attended (including geographical regions and deciles):<br>- (j) number of schools attended:<br>- (k) date left school and year level:<br>- (l) leaving reason (for each school):<br>- (m) qualification information at time of leaving school:<br>- (n) details of any interventions that student may have participated in:<br>- (o) any information on student’s participation in tertiary education. |
 | Information Sharing Agreement for Sharing Permitted Information with Statistics New Zealand | Bona fide research in relation to matters of public interest<br>Production of official statistics by Statistics New Zealand | http://www.justice.govt.nz | Ministry of Justice | Permitted information, being permitted information that is specified in [Part B](../2016/48-senior-courts-act-2016.md#DLM6926032) of the items relating to court information in Schedule 2 of the Senior Courts Act 2016, but not including any permitted information suppressed by or under a court order or any enactment<br>Permitted information, being permitted information that is specified in [Part B](../2016/49-district-court-act-2016.md#DLM6942688) of the items relating to court information in of the District Court Act 2016, but not including any permitted information suppressed by or under a court order or any enactment |
+| Information Sharing Agreement Between Ministry of Social Development And Inland Revenue Department made in July 2017 | The accurate and efficient assessment of eligibility for, and entitlement to, benefits and subsidies<br>The accurate and efficient assessment and enforcement of tax obligations, including recovering any associated debt<br>The accurate and efficient assessment and enforcement of obligations relating to benefits and subsidies, including recovering any associated debt | http://www.msd.govt.nz<br>http://www.ird.govt.nz | Inland Revenue | - (a) contact information:<br>- (b) identifying information:<br>- (c) information about domestic relationships, including—<br>- (i) the current and previous names, aliases, contact details, and dates of birth of persons with whom an identifiable individual has or had a domestic relationship; and<br>- (ii) in relation to any of those persons, information about employment, information about finances and income, information about social assistance, and information about tax:<br>- (d) information about employment:<br>- (e) information about finances and income:<br>- (f) information about social assistance:<br>- (g) information about tax. |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 31 August 2017, by [clause 15(2)](../../../secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#DLM7358735) of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017 (LI 2017/176).
 - Schedule 2A: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 2A: amended, on 27 April 2017, by [clause 12(2)](../../../secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md#DLM7182133) of the Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 (LI 2017/51).
 - Schedule 2A: amended, on 8 July 2016, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
@@ -4461,10 +4457,12 @@ Documents held by local authorities and containing authorities for the carrying 
 | Social Security Act 1964 | [Sections 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [126AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | Social Welfare (Transitional Provisions) Act 1990 | [Section 19D(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) |
 | Student Loan Scheme Act 2011 | [Section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) |
-| Tax Administration Act 1994 | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [83](../1994/166-tax-administration-act-1994.md#DLM352608), [84](../1994/166-tax-administration-act-1994.md#DLM352639), [85](../1994/166-tax-administration-act-1994.md#DLM352681), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830), [85G](../1994/166-tax-administration-act-1994.md#DLM352853), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
+| Tax Administration Act 1994 | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 31 August 2017, by [section 397(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 3: amended, on 31 August 2017, by [section 397(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 3: amended, on 15 July 2013, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 3: amended, on 2 April 2013, by [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
 - Schedule 3: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -5018,7 +5016,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [Part 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887829)
 
+Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017 (LI 2017/176): [clause 15](../../../secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#DLM7358735)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 396](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668), [397](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669)
 
 Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 (LI 2017/51): [clause 12](../../../secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md#DLM7182133)
 
@@ -5196,7 +5198,7 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 
 Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677)
 
-Taxation (Working for Families) Act 2004 (2004 No 52): [sections 24(2)–(4)](../2004/52-taxation-working-for-families-act-2004.md#DLM299809), [25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810)
+Taxation (Working for Families) Act 2004 (2004 No 52): [section 25(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299810)
 
 Corrections Act 2004 (2004 No 50): [sections 205(2)(a), (3)](../2004/50-corrections-act-2004.md#DLM297131), [206](../2004/50-corrections-act-2004.md#DLM297136)
 
