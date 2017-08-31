@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 31 August 2017
 
 **Assent:** 18 December 1991
 
@@ -9119,11 +9119,8 @@ Every question of fact arising in any proceeding under this Act (not being crimi
   - (iii) any threat made by a liable person against the welfare of an officer of the Inland Revenue Department:
 - (b) the communication, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person of the amount of any such financial support that is in arrear and unpaid by the liable person and the enforcement actions that have been taken or are proposed for the purpose of securing payment of that amount:
 - (ba) the communication from time to time, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person, in relation to any period, of the amount of any such financial support that has been paid by the liable person for or during that period, and the date or dates on which the payment or payments have been made:
-- (c) the communication, to the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or any officer of that department authorised in that behalf, of information for the purpose of—
-  - (i) carrying into effect the provisions of this Act; or
-  - (ii) carrying into effect the provisions of [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
-  - (iii) *\[Repealed\]*
-- (d) the communication, to the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or any officer of that department authorised in that behalf or the General Manager of Veterans’ Affairs New Zealand, of information relating to the amount of financial support paid by the Commissioner pursuant to [Part 9](#DLM256501) of this Act to any person whose income is required to be determined for the purposes of the Social Security Act 1964 or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
+- (c) *\[Repealed\]*
+- (d) the communication, to the General Manager of Veterans’ Affairs New Zealand or any member of the Defence Force authorised in that behalf, of information relating to the amount of financial support paid by the Commissioner pursuant to [Part 9](#DLM256501) of this Act to any person whose income is required to be determined for the purposes of the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014:
 - (db) the communication, to the Chief Executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purpose of carrying into effect [subpart 4](#DLM254798) of Part 5A:
 - (dc) the communication, to the Commissioner of Police or any Police employee authorised in that behalf, of information for the purpose of carrying into effect [subpart 4](#DLM254798) of Part 5A:
 - (e) the communication, to the Chief Executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purposes of—
@@ -9147,7 +9144,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 (6) The certificate referred to in subsection (3) and subsection (5) shall,—
 
-- (a) where it is given by any persons referred to in paragraph (c) or paragraph (d) of subsection (2), be kept by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as a permanent record; and
+- (a) where it is given by any persons referred to in subsection (2)(d), be kept by Veterans’ Affairs New Zealand as a permanent record; or
 - (b) where it is given by any persons referred to in subsection (2)(db) or (e), be kept by the Ministry of Justice as a permanent record; or
 - (bb) if it is given by any persons referred to in subsection (2)(dc), be kept by the New Zealand Police as a permanent record; or
 - (c) where it is given by any other person referred to in subsection (2), be kept by the Inland Revenue Department as a permanent record.
@@ -9161,16 +9158,9 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 (9) [Sections 81 to 87](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 shall not prevent officers of the Inland Revenue Department from advising persons who potentially are liable persons of the amount of child support that is likely to be payable by that person, based on the income of that person.
 
-(10) No obligation as to secrecy or other restriction upon the disclosure of information imposed by any enactment or otherwise shall prevent the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or any officer of that department authorised in that behalf from disclosing to the Commissioner—
+(10) *\[Repealed\]*
 
-- (a) information obtained for any purpose and which is required to be disclosed by the persons authorised by this subsection for the purposes of carrying into effect the provisions of this Act:
-- (b) information held in relation to any person who is required to make liable parent contributions assessed under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-- (c) the name and address of any person who is in receipt of a benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and who is a liable person or a payee under this Act.
-
-(11) Information obtained pursuant to subsection (10) shall not be disclosed except—
-
-- (a) to the Commissioner or any officer of the Inland Revenue Department authorised in that behalf; or
-- (b) for the purposes of any proceeding connected with a matter in relation to which those persons so authorised perform their duties.
+(11) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -9183,29 +9173,23 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - Section 240(2)(a)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(2)(a)(ii): amended, of 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 240(2)(ba): inserted, on 1 February 1999, by [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 240(2)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 240(2)(c)(ii): amended, on 1 June 1994, by section 2(2)(a) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
-- Section 240(2)(c)(iii): repealed, on 1 June 1994, by section 2(2)(b) of the Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134).
-- Section 240(2)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 240(2)(d): amended, on 5 December 2013, by [section 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 240(2)(d): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 240(2)(d): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 240(2)(d): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 240(2)(d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 240(2)(c): repealed, on 31 August 2017, by [section 383(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 240(2)(d): replaced, on 31 August 2017, by [section 383(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 240(2)(db): inserted, on 26 September 2006, by [section 45(1)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(2)(dc): inserted, on 26 September 2006, by [section 45(1)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(2)(dc): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 240(2)(e): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(2)(e): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(2)(e): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 240(6)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 240(6)(a): replaced, on 31 August 2017, by [section 383(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 240(6)(b): amended, on 26 September 2006, by [section 45(2)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(6)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(6)(bb): inserted, on 26 September 2006, by [section 45(3)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 240(9): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
-- Section 240(10): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 240(10): repealed, on 31 August 2017, by [section 383(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 240(11): repealed, on 31 August 2017, by [section 383(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -10674,6 +10658,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [section 383](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -10791,8 +10777,6 @@ Income Tax Act 1994 (1994 No 164): section YB 1
 Statistics Amendment Act 1994 (1994 No 159): [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md)
 
 [Child Support Amendment Act 1994](../1994/74-child-support-amendment-act-1994.md#DLM332905) (1994 No 74)
-
-Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134): section 2(2)
 
 [Child Support Amendment Act 1993](../1993/15-child-support-amendment-act-1993.md#DLM293093) (1993 No 15)
 
