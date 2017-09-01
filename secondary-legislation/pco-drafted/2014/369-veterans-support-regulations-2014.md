@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2017-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 June 2017
+**Version as at:** 1 September 2017
 
 Jerry Mateparae, Governor-General
 
@@ -1569,7 +1569,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | aplastic anaemia | 50/2012 | 51/2012 |
 | arachnoid cyst | 91/2015 | 92/2015 |
 | asbestosis | 55/2013 | 56/2013 |
-| ascariasis | 62/2008 | 63/2008 |
+| ascariasis | 9/2017 | 10/2017 |
 | asthma | 60/2012 | 61/2012 |
 | atherosclerotic peripheral vascular disease | 23/2012 | 24/2012 |
 | atrial fibrillation and atrial flutter | 49/2014 | 50/2014 |
@@ -1605,7 +1605,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | chronic pruritus ani | 75/2010 | 76/2010 |
 | chronic solvent encephalopathy | 71/2013 | 72/2013 |
 | chronic venous insufficiency of the lower limb | 29/2012 | 30/2012 |
-| cirrhosis of the liver | 107/2007 | 108/2007 |
+| cirrhosis of the liver | 1/2017 | 2/2017 |
 | clonorchiasis | 47/2016 | 48/2016 |
 | cluster headache | 20/2010 | 21/2010 |
 | coeliac disease | 1/2011 | 2/2011 |
@@ -1662,22 +1662,22 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | Guillain-Barre syndrome | 59/2013 | 60/2013 |
 | haemochromatosis | 21/2012 | 22/2012 |
 | haemophilia | 23/2015 | 24/2015 |
-| haemorrhoids | 41/2008 | 42/2008 |
+| haemorrhoids | 3/2017 | 4/2017 |
 | hallux valgus | 98/2015 | 99/2015 |
 | Hashimoto's thyroiditis | 31/2013 | 32/2013 |
 | heart block | 1/2014 | 2/2014 |
 | heel bursitis | 77/2010 | 78/2010 |
 | hepatitis A | 63/2015 | 64/2015 |
-| hepatitis B | 52/2008 | 53/2008 |
+| hepatitis B | 13/2017 | 14/2017 |
 | hepatitis C | 54/2008 | 55/2008 |
-| hepatitis D | 56/2008 | 57/2008 |
+| hepatitis D | 11/2017 | 12/2017 |
 | hepatitis E | 112/2015 | 113/2015 |
 | hereditary spherocytosis | 67/2015 | 68/2015 |
 | herpes simplex | 3/2010 | 4/2010 |
 | herpes zoster | 47/2015 | 48/2015 |
 | hiatus hernia | 68/2014 | 69/2014 |
 | Hodgkin's lymphoma | 35/2014 | 36/2014 |
-| hookworm disease | 64/2008 | 65/2008 |
+| hookworm disease | 7/2017 | 8/2017 |
 | horseshoe kidney | 31/2015 | 32/2015 |
 | human immunodeficiency virus | 5/2010 | 6/2010 |
 | human T-cell lymphotropic virus type 1 | 7/2010 | 8/2010 |
@@ -1799,7 +1799,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | polymyalgia rheumatica | 19/2016 | 20/2016 |
 | porphyria cutanea tarda | 43/2012 | 44/2012 |
 | posttraumatic stress disorder | 82/2014 | 83/2014 |
-| presbyopia | 117/2007 | 118/2007 |
+| presbyopia | 22/2017 | 23/2017 |
 | primary myelofibrosis | 17/2013 | 18/2013 |
 | psoriasis | 31/2012 | 32/2012 |
 | psoriatic arthropathy | 5/2012 | 6/2012 |
@@ -1808,7 +1808,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | pulmonary thromboembolism | 56/2012 | 57/2012 |
 | rapidly progressive crescentic glomerulonephritis | 81/2010 | 82/2010 |
 | reactive arthritis | 26/2010 | 27/2010 |
-| relapsing polychondritis | 45/2008 | 46/2008 |
+| relapsing polychondritis | 5/2017 | 6/2017 |
 | renal artery atherosclerotic disease | 102/2011 | 103/2011 |
 | renal stone disease | 65/2010 | 66/2010 |
 | restless legs syndrome | 20/2014 | 21/2014 |
@@ -1837,7 +1837,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | somatic symptom disorder | 24/2014 | 25/2014 |
 | spasmodic torticollis | 63/2016 | 64/2016 |
 | spinal adhesive arachnoiditis | 116/2011 | 117/2011 |
-| spondylolisthesis and spondylolysis | 59/2015 | 60/2015 |
+| spondylolisthesis and spondylolysis | 24/2017 | 25/2017 |
 | sprain and strain | 94/2011 | 95/2011 |
 | steatohepatitis | 79/2013 | 80/2013 |
 | strongyloidiasis | 88/2010 | 89/2010 |
@@ -1868,6 +1868,15 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(1)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(2)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(3)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(4)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(5)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(6)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(7)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(8)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
+- Schedule 1: amended, on 1 September 2017, by [regulation 4(9)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
 - Schedule 1: amended, on 8 June 2017, by [regulation 4(1)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
 - Schedule 1: amended, on 8 June 2017, by [regulation 4(2)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
 - Schedule 1: amended, on 8 June 2017, by [regulation 4(3)](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239619) of the Veterans’ Support Amendment Regulations (No 2) 2017 (LI 2017/87).
@@ -2325,6 +2334,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans’ Support Amendment Regulations (No 3) 2017](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359388) (LI 2017/179)
 
 [Veterans’ Support Amendment Regulations (No 2) 2017](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239611) (LI 2017/87)
 
