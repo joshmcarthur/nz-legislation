@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 26 August 1993
 
@@ -2867,7 +2867,7 @@ the Director-General may approve the place as a transitional facility for the pu
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Heading: repealed, on 1 September 2017, by [section 41GAA(3)](#DLM6173638).
 
 </details>
 
@@ -2875,90 +2875,53 @@ the Director-General may approve the place as a transitional facility for the pu
 
 #### 41B Purpose of sections 41C to 41E
 
-The purpose of [sections 41C to 41E](#DLM4417028) is to support certain interim information-sharing measures (relating to joint border management initiatives between the Ministry and the Customs) that are required to be in place until the JBMS becomes operational by allowing—
-
-- (a) the Ministry or an agency appointed under [section 41C](#DLM4417028) to collect or store any border information:
-- (b) the Customs to access that border information for a customs-related border management function.
-
 <details><summary>Amendment history</summary>
 
-- Section 41B: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41B: repealed, on 1 September 2017, by [section 41GAA(3)](#DLM6173638).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4417028"></a>
 
 #### 41C Interim collection of border information
 
-(1) The Ministry may—
-
-- (a) collect any border information:
-- (b) store any border information.
-
-(2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 2 or 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
-
-(3) The Minister may appoint any agency (in addition to, or instead of, the Customs) to exercise any of the powers conferred on the Ministry by subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 41C: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41C: repealed, on 1 September 2017, by [section 41GAA(3)](#DLM6173638).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4417029"></a>
 
 #### 41D Requirement by or under this Act to supply border information is complied with if information is supplied to Customs or other agency
 
-(1) A person must be taken to have complied with a requirement by or under this Act to supply any border information to the Ministry if, instead of to the Ministry, the person supplies the border information to—
-
-- (a) the Customs, for the purposes of, and in accordance with, [section 282F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
-- (b) an agency appointed under [section 41C(3)](#DLM4417028), for the purposes of, and in accordance with, section 41C(1) of this Act or [section 282F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
-
-(2) However, subsection (1) does not apply if the Director-General has given the person a written notice requiring the border information to be supplied to the Ministry instead of to the Customs or an agency appointed under [section 41C(3)](#DLM4417028).
-
 <details><summary>Amendment history</summary>
 
-- Section 41D: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41D: repealed, on 1 September 2017, by [section 41GAA(3)](#DLM6173638).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4417030"></a>
 
 #### 41E Interim access to border information
 
-(1) The Director-General may, in accordance with a written agreement entered into by the Director-General and the chief executive, allow the Customs to access any border information that was or is collected or stored before, on, or after the commencement of this section.
-
-(2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 10 or 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
-
-(3) An agreement must state—
-
-- (a) the purpose of the agreement; and
-- (b) the border information that can be accessed; and
-- (c) the conditions subject to which the border information will be accessed; and
-- (d) how the Customs will use the border information (including the limits on any further disclosure by the Customs); and
-- (e) the method and form of access.
-
-(4) An agreement may be varied by the Director-General and the chief executive in writing.
-
-(5) The Director-General and the chief executive must consult the Privacy Commissioner before entering into or varying an agreement.
-
-(6) To avoid doubt, nothing in subsection (1) limits or prevents the Customs from carrying out an analysis of any border information to which it has access under that subsection for the purpose of examining risk patterns or risk profiles in relation to any or all of the following:
-
-- (a) goods, persons, or craft:
-- (b) import or export transactions:
-- (c) importers or exporters.
-
 <details><summary>Amendment history</summary>
 
-- Section 41E: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41E: repealed, on 1 September 2017, by [section 41GAA(3)](#DLM6173638).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4417031"></a>
 
 #### 41F Expiry of sections 41B to 41E and agreements made under section 41E
-
-[Sections 41B to 41E](#DLM4417027) and any agreement made under [section 41E](#DLM4417030) expire, or must be taken to have expired, on the date of expiry of [sections 282E to 282H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (as provided for in [section 282I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act).
 
 OIC LI 2016/148 2017-09-01
 
@@ -2968,9 +2931,11 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 
 <details><summary>Amendment history</summary>
 
-- Section 41F: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41F: repealed, on 1 September 2017, by [section 41GAA(3)](#DLM6173638).
 
 </details>
+
+*\[Repealed\]*
 
 ### Information sharing for joint border management
 
@@ -11773,3 +11738,5 @@ Chatham Islands Council Act 1995 (1995 No 41): [section 36](../1995/41-chatham-i
 [Biosecurity Amendment Act 1994](../1994/24-biosecurity-amendment-act-1994.md#DLM331019) (1994 No 24)
 
 Biosecurity Amendment Act 1993 (1993 No 129)
+
+Biosecurity Act 1993 (1993 No 95): [section 41GAA(3)](#DLM6173638)
