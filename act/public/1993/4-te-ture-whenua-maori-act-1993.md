@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2017
+**Version as at:** 1 September 2017
 
 **Other title:** Maori Land Act 1993
 
@@ -793,18 +793,18 @@ The court may exercise with respect to Māori freehold land all of the powers co
 
 <a id="DLM290558"></a>
 
-#### 24A Powers of court under Contracts (Privity) Act 1982 and Contractual Remedies Act 1979
+#### 24A Powers of court relating to contracts privity and contractual remedies
 
-(1) Subject to subsection (2), the court may exercise any power conferred on the High Court—
+(1) The court may exercise any power conferred on the High Court—
 
-- (a) by the [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md); or
-- (b) by any of the provisions of [sections 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), [7(6), 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the Contractual Remedies Act 1979.
+- (a) by [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844051) of Part 2 of the Contract and Commercial Law Act 2017; or
+- (b) by any of the provisions of [sections 39](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844106), [43 to 48](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844111), and [50 to 52](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844123) of that Act.
 
-(2) A power conferred on the court by subsection (1) may be exercised only if the occasion for the exercise of that power arises in the course of proceedings (other than an application made for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md) of the Contracts (Privity) Act 1982 or [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) or [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the Contractual Remedies Act 1979) properly before the court under [section 18(1)(d)](#DLM290548) of this Act.
+(2) However, a power conferred on the court by subsection (1) may be exercised only if the occasion for the exercise of that power arises in the course of proceedings (other than an application made for the purposes of [section 16(2)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844068), [39](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844106), or any of [sections 43 to 48](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844111) of the Contract and Commercial Law Act 2017) properly before the court under [section 18(1)(d)](#DLM290548) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 24A: inserted, on 11 April 2001, by [section 4](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89685) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 24A: replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -9327,6 +9327,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Māori Purposes Act 2017 (2017 No 18): [Part 5](../2017/18-maori-purposes-act-2017.md#DLM6982918)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 [Te Ture Whenua Maori Amendment Act 2016](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944802) (2016 No 69)
 
