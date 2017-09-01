@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2017-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 28 April 1986
 
@@ -6823,7 +6823,7 @@ Trade Practices Act 1974 s 80(3), (4), (5) (Aust)
 
 (4) Nothing in subsection (2) or subsection (3) shall prevent any proceedings being instituted or commenced under this Part.
 
-(5) Nothing in the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) applies to any contract entered into in contravention of this Act or to any contract which contains a provision the giving effect to of which would constitute a contravention of this Act.
+(5) Nothing in [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 applies to any contract entered into in contravention of this Act or to any contract which contains a provision the giving effect to of which would constitute a contravention of this Act.
 
 (6) Notwithstanding any enactment or rule of law, where a contract is entered into in contravention of this Act by reason that the contract contains a particular provision, or the contract contains a provision which if given effect to would contravene this Act, the enforceability of any other provision of the contract shall not be affected by the existence of that provision.
 
@@ -6833,6 +6833,7 @@ Trade Practices Act 1974 s 87(1)(a) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 89(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(7): added, on 14 October 2008, by [section 16](../2008/70-commerce-amendment-act-2008.md#DLM1432033) of the Commerce Amendment Act 2008 (2008 No 70).
 
 </details>
@@ -8477,6 +8478,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Commerce (Cartels and Other Matters) Amendment Act 2017](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090002) (2017 No 40)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 2](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971637)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
