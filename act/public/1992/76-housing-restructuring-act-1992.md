@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -23,7 +23,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment and the Ministry of Social Development.
 
 <details><summary>Amendment history</summary>
 
@@ -57,7 +57,7 @@ An Act to—
 
 <details><summary>Amendment history</summary>
 
-- Section 1(4): section 41 brought into force, on 4 June 1999, by the [Housing Restructuring Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286186) (SR 1999/161).
+- Section 1(4): section 41 brought into force, on 4 June 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286191) of the Housing Restructuring Act Commencement Order 1999 (SR 1999/161).
 - Section 1(1): amended, on 1 July 2006, by [section 5(2)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 
 </details>
@@ -2657,11 +2657,12 @@ The functions of the agency include the following:
 
 (4) A social housing provider is entitled to rely on a notification given under this section.
 
-(5) A notification under this section may be given by electronic means in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(5) A notification under this section may be given by electronic means in accordance with [subpart 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844451) of Part 4 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 103: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 103(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -2684,7 +2685,7 @@ The functions of the agency include the following:
 
 (3) However, if the agency is not satisfied that it has had all information reasonably needed to calculate or review an income-related rent for long enough to be able to do so or that the information is accurate, the agency must provide notification to the social housing provider under [section 106](#DLM6090028) that, as applicable,—
 
-- (a) the rent for the housing must be its market rent for the time being, in accordance with [section 72(3)](#DLM6089246); or
+- (a) the rent for the housing must be its market rent for the time being, in accordance with [section 72(3)](#DLM6089245); or
 - (b) the rent for the housing may be determined by the registered community housing provider, but must not exceed its market rent for the time being, in accordance with [section 92(3)](#DLM6089281).
 
 (4) The agency must update a notification following any change to the income-related rent calculated or determined for the tenant.
@@ -2739,11 +2740,12 @@ The functions of the agency include the following:
 
 (4) A social housing provider is entitled to rely on a notification given under this section.
 
-(5) A notification under this section may be given by electronic means in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(5) A notification under this section may be given by electronic means in accordance with [subpart 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844451) of Part 4 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 106: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 106(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -3840,11 +3842,12 @@ In this section and in [sections 146 to 155](#DLM6091149), unless the context ot
 
 (5) Every deduction notice is subject to [sections 148 to 155](#DLM6091151).
 
-(6) A notice under this section may be given by electronic means in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(6) A notice under this section may be given by electronic means in accordance with [subpart 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844451) of Part 4 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 147: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 147(6): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -4003,13 +4006,14 @@ In any case where a third party deducts, under a deduction notice, any money pay
 
 (2) If any such notice is sent to any person by post, then, in the absence of evidence to the contrary, the notice is deemed to have been received by that person on the fourth day after the day on which it is posted, and, in proving the delivery, it is sufficient to prove the letter was properly addressed and posted.
 
-(3) A notice to a person under any of [sections 146 to 154](#DLM6091149) may be given by electronic means in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(3) A notice to a person under any of [sections 146 to 154](#DLM6091149) may be given by electronic means in accordance with [subpart 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844451) of Part 4 of the Contract and Commercial Law Act 2017.
 
 1964 No 136 [s 86J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 155: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 155(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -4927,18 +4931,20 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
   - (i) personally; or
   - (ii) by leaving it at that person's usual or last known place of residence or business or at the address specified by that person in any application or other document received from that person; or
   - (iii) by posting it in a letter addressed to that person at that place of residence or business or at that address; or
-  - (iv) by an electronic means of communication to that person that complies with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002:
+  - (iv) by an electronic means of communication to that person that complies with [subpart 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844451) of Part 4 of the Contract and Commercial Law Act 2017:
 - (b) in the case of any other person, including an officer or employee in the service of the Crown in his or her official capacity,—
   - (i) where applicable, personally; or
   - (ii) by leaving it at that person's place of business; or
   - (iii) by posting it in a letter addressed to that person at that place of business; or
-  - (iv) by an electronic means of communication to that person that complies with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+  - (iv) by an electronic means of communication to that person that complies with [subpart 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844451) of Part 4 of the Contract and Commercial Law Act 2017.
 
 (2) If any such notice is sent to any person by post, then, in the absence of evidence to the contrary, the notice is deemed to have been received by that person on the fourth day after the day on which it is posted, and, in proving the delivery, it is sufficient to prove the letter was properly addressed and posted.
 
 <details><summary>Amendment history</summary>
 
 - Section 192: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 192(1)(a)(iv): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 192(1)(b)(iv): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -5034,7 +5040,7 @@ The proportion of 50% is prescribed for the purposes of [section 107(2)(b)](#DLM
 
 #### 4 Proportion of family tax credit
 
-The proportion of 25% is prescribed for the purposes of [sections 107(2)(c) and 107(3)(b)](#DLM6090030).
+The proportion of 25% is prescribed for the purposes of [sections 107(2)(c)](#DLM6090030) and 107(3)(b).
 
 <details><summary>Amendment history</summary>
 
@@ -5047,7 +5053,7 @@ The proportion of 25% is prescribed for the purposes of [sections 107(2)(c) and 
 
 #### 5 Prescribed amount of family tax credit
 
-The maximum rate of family tax credit payable under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of [sections 107(2)(c)(ii) and 107(3)(b)(ii)](#DLM6090030).
+The maximum rate of family tax credit payable under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of [sections 107(2)(c)(ii)](#DLM6090030) and 107(3)(b)(ii).
 
 <details><summary>Amendment history</summary>
 
@@ -5385,7 +5391,7 @@ In this Part, unless the context otherwise requires,—
 
 **Royal assent commencement date** means the date on which [Part 1](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200615) of the 2013 Amendment Act (other than [section 12](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200642) so far as it relates to new [section 56(2)](#DLM269854)) comes into force
 
-**transfer date** means the date on which Part 7 of this Act comes into force.
+**transfer date** means the date on which [Part 7](#DLM6089236) of this Act comes into force.
 
 <a id="DLM5772980"></a>
 
@@ -5408,10 +5414,10 @@ A delegation made under old [section 64](#DLM269872) before the Royal assent com
 
 (1) This clause applies if a tenant was required to pay an income-related rent under new [Part 5](#DLM269658) immediately before the transfer date.
 
-(2) That rent as it was last calculated by HNZ for the tenant under old or new [Part 5](#DLM269658) must be treated for the purposes of Parts 7 to 9—
+(2) That rent as it was last calculated by HNZ for the tenant under old or new [Part 5](#DLM269658) must be treated for the purposes of [Parts 7 to 9](#DLM6089236)—
 
 - (a) as if it had been calculated by the agency as the income-related rent for the tenant; and
-- (b) as if it had been notified by the agency to HNZ under section 106.
+- (b) as if it had been notified by the agency to HNZ under [section 106](#DLM6090028).
 
 <a id="DLM5772983"></a>
 
@@ -5426,7 +5432,7 @@ To avoid doubt, [sections 56 to 57D](#DLM269854) (which relate to duty to advise
 
 #### 6 Application of sections 72, 73, 74, and 75 to existing and prospective tenants
 
-To avoid doubt, sections 72, 73, 74, and 75 (which relate to income-related rent, change in rent, increase in rent, and review of placement)—
+To avoid doubt, [sections 72](#DLM6089245), [73](#DLM6089246), [74](#DLM6089247), and [75](#DLM6089248) (which relate to income-related rent, change in rent, increase in rent, and review of placement)—
 
 - (a) apply to a tenant regardless of whether the tenant was let HNZ housing before or after the Royal assent commencement date or the transfer date; and
 - (b) apply to a tenancy agreement for HNZ housing regardless of whether the agreement was entered into before or after either of those dates.
@@ -5435,12 +5441,12 @@ To avoid doubt, sections 72, 73, 74, and 75 (which relate to income-related rent
 
 #### 7 Application of sections 115 to 121 to existing, prospective, and community housing tenants
 
-(1) To avoid doubt, sections 115 to 121 (which relate to administrative matters, reviews, investigations, and information-gathering powers)—
+(1) To avoid doubt, [sections 115 to 121](#DLM6091001) (which relate to administrative matters, reviews, investigations, and information-gathering powers)—
 
 - (a) apply to a tenant regardless of whether the tenant was let HNZ housing before or after the Royal assent commencement date or the transfer date; and
 - (b) apply to a prospective tenant regardless of whether the person has applied for HNZ housing before or after either of those dates.
 
-(2) However, sections 115 to 121 do not apply to a tenant of community housing unless the tenant—
+(2) However, [sections 115 to 121](#DLM6091001) do not apply to a tenant of community housing unless the tenant—
 
 - (a) has been referred or allocated to the provider by the agency as being eligible for social housing; or
 - (b) is a tenant to whom subclause (1) refers.
@@ -5458,8 +5464,8 @@ The definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-le
 (1) For the purposes of the administration and recovery, after the transfer date, of [section 60](#DLM269862) debt calculated by HNZ before the transfer date,—
 
 - (a) new [Part 5](#DLM269658) continues in force despite its repeal by [section 22](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200968) of the 2013 Amendment Act; and
-- (b) [Schedules 2](#DLM270302) and [3](#DLM270335) (as they were before Part 7 came into force) continue in force for the purpose of any recalculation of that debt; and
-- (c) any delegations made under [section 64](#DLM269872) (whether before or after its replacement by the [2013 Amendment Act](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602)), and any delegations continued by [clause 3](#DLM5772981), continue in force until replaced or revoked.
+- (b) [Schedules 2](#DLM270302) and [3](#DLM270335) (as they were before [Part 7](#DLM6089236) came into force) continue in force for the purpose of any recalculation of that debt; and
+- (c) any delegations made under [section 64](#DLM269872) (whether before or after its replacement by the 2013 Amendment Act), and any delegations continued by [clause 3](#DLM5772981), continue in force until replaced or revoked.
 
 (2) In this clause, **section 60 debt** means debt calculated before the transfer date under [section 60](#DLM269862) (whether before or after the commencement of [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the 2013 Amendment Act).
 
@@ -5485,7 +5491,7 @@ The definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-le
 
 (1) This clause applies only if the agency is the Ministry.
 
-(2) The agency must comply with section 128, and may exercise its powers under [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, in respect of pre-transfer debt.
+(2) The agency must comply with [section 128](#DLM6091020), and may exercise its powers under [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, in respect of pre-transfer debt.
 
 <a id="DLM5772995"></a>
 
@@ -5535,7 +5541,7 @@ may be commenced (after completion of the review process referred to in [clause 
 
 #### 15 Continuation of prosecutions started before transfer date
 
-(1) HNZ may continue any prosecution started by HNZ before the transfer date as if the [2013 Amendment Act](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602) had not been passed.
+(1) HNZ may continue any prosecution started by HNZ before the transfer date as if the 2013 Amendment Act had not been passed.
 
 (2) For the purpose of any such prosecution, the functions, powers, and duties of HNZ immediately before the transfer date continue to apply.
 
@@ -5589,16 +5595,16 @@ may be commenced (after completion of the review process referred to in [clause 
 
 #### 18 Consequences of transfer of functions to agency
 
-(1) On the date that Part 7 commences,—
+(1) On the date that [Part 7](#DLM6089236) commences,—
 
 - (a) all relevant information held by HNZ or the Corporation is held by the agency; and
 - (b) any relevant thing done, or omitted to be done, or that is to be done, by or in relation to HNZ or the Corporation is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to the agency.
 
 (2) In this clause,—
 
-**relevant information** means all information that relates to the exercise of a function or power of HNZ or the Corporation that is, on the commencement of Part 7, a function or power of the agency
+**relevant information** means all information that relates to the exercise of a function or power of HNZ or the Corporation that is, on the commencement of [Part 7](#DLM6089236), a function or power of the agency
 
-**relevant thing** means any thing that relates to a function or power of HNZ or the Corporation that, on the commencement of Part 7, is a function or power of the agency.
+**relevant thing** means any thing that relates to a function or power of HNZ or the Corporation that, on the commencement of [Part 7](#DLM6089236), is a function or power of the agency.
 
 (3) The transfer of information from HNZ or the Corporation to the agency under subclause (1)(a) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
@@ -5648,9 +5654,13 @@ Pursuant to section 24 of the Housing Restructuring Act 1992, Her Excellency the
 
 **Order**
 
+<a id="LMS42579"></a>
+
 #### 1 Title
 
 This order may be cited as the [Housing New Zealand Limited Vesting Order 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/179-housing-new-zealand-limited-vesting-order-1993.md).
+
+<a id="LMS42580"></a>
 
 #### 3 Appointment of date for vesting of State housing assets and liabilities and Corporation assets and liabilities in Housing New Zealand Limited
 
@@ -5675,6 +5685,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
