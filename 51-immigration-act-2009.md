@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 16 November 2009
 
@@ -9151,12 +9151,13 @@ An immigration officer may, by written notice served on the person to whom the i
 
 (3) Subsection (2) applies despite anything in [section 24](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the Summary Proceedings Act 1957, and,—
 
-- (a) if service is effected in accordance with subsection (2), the recipient is deemed to have consented to service in that way (despite [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002); and
+- (a) if service is effected in accordance with subsection (2), the recipient is deemed to have consented to service in that way (despite [sections 220](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844466) and [224(1)(b)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844471) of the Contract and Commercial Law Act 2017); and
 - (b) in any case, for the purpose of [sections 387](../1993/105-companies-act-1993.md#DLM323270) and [389](../1993/105-companies-act-1993.md#DLM323274) of the Companies Act 1993, the service is deemed to have been service by way of leaving the notice at the recipient's address for service.
 
 <details><summary>Amendment history</summary>
 
 - Section 365A: inserted, on 7 May 2015, by [section 92](../2015/48-immigration-amendment-act-2015.md#DLM5655175) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 365A(3)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -13374,6 +13375,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
