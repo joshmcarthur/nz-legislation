@@ -10,9 +10,9 @@ gazetted: "2008-08-07"
 
 # Armed Forces Discipline Rules of Procedure 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/237/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/237/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 September 2017
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 4th day of August 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the New Zealand Defence Force.
 
-Pursuant to [section 150](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403659) of the Armed Forces Discipline Act 1971, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+Pursuant to [section 150](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403659) of the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
 
@@ -54,19 +54,19 @@ These rules come into force on 1 July 2009.
 
 (1) In these rules, unless the context otherwise requires,—
 
-**1971 Act** means the Armed Forces Discipline Act 1971
+**1971 Act** means the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062)
 
-**2007 Act** means the Court Martial Act 2007
+**2007 Act** means the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889)
 
 **allegation** means an allegation that a person who is subject to the 1971 Act has committed an offence against that Act
 
-**appeal on the papers** means an appeal to be disposed of by way of a hearing on the papers under [section 140](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403617) of the 1971 Act
+**appeal on the papers** means an appeal to be disposed of by way of a hearing on the papers under [section 140](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098445) of the 1971 Act
 
 **charge** means an allegation that is recorded in writing in the form of a charge in accordance with these rules
 
 **civil offence** has the same meaning as in [section 74](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM402781) of the 1971 Act
 
-**court of inquiry** means a court of inquiry assembled under [section 200A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404091) of the 1971 Act
+**court of inquiry** means a court of inquiry assembled under [section 200A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2105123) of the 1971 Act
 
 **Court Martial** means the Court Martial of New Zealand established under [section 8](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001934) of the 2007 Act
 
@@ -74,9 +74,9 @@ These rules come into force on 1 July 2009.
 
 **oral appeal** means an appeal to be disposed of by way of a hearing involving oral submissions
 
-**special reference** means the referral of a matter to the Summary Appeal Court by the Judge Advocate General under [section 129](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403489) of the 1971 Act
+**special reference** means the referral of a matter to the Summary Appeal Court by the Judge Advocate General under [section 129](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098429) of the 1971 Act
 
-**Summary Appeal Court** means the Summary Appeal Court of New Zealand established under [section 118](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403461) of the 1971 Act.
+**Summary Appeal Court** means the Summary Appeal Court of New Zealand established under [section 118](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098415) of the 1971 Act.
 
 (2) In these rules, a reference to counsel for an accused includes, unless the context otherwise requires, a reference to a defender.
 
@@ -223,23 +223,23 @@ The information required to be disclosed under [rule 9](#DLM1455511) must be mad
 
 #### 14 Pleas and findings on alternative charges
 
-(1) If the accused pleads guilty to the first of 2 or more alternative charges and the disciplinary officer is satisfied of the matters referred to in [section 117(1)(a)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) to (c) of the 1971 Act, the disciplinary officer must—
+(1) If the accused pleads guilty to the first of 2 or more alternative charges and the disciplinary officer is satisfied of the matters referred to in [section 117(1)(a) to (c)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act, the disciplinary officer must—
 
 - (a) enter the plea on the record of proceedings; and
 - (b) record no plea in respect of each subsequent alternative charge.
 
 (2) If the accused pleads guilty to the second or any subsequent alternative charge of 2 or more alternative charges, the disciplinary officer may—
 
-- (a) if he or she is satisfied of the matters referred to in [section 117(1)(a)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) to (c) of the 1971 Act, accept the plea; or
-- (b) not accept the plea (whether because he or she is not satisfied of the matters referred to in section 117(1)(a) to (c) of the 1971 Act or otherwise).
+- (a) if he or she is satisfied of the matters referred to in [section 117(1)(a) to (c)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act, accept the plea; or
+- (b) not accept the plea (whether because he or she is not satisfied of the matters referred to in [section 117(1)(a) to (c)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act or otherwise).
 
 (3) If the disciplinary officer accepts the plea,—
 
 - (a) the disciplinary officer must—
   - (i) enter the plea on the record of proceedings; and
   - (ii) dismiss any charge that precedes that charge in the charge report; and
-- (b) that charge must be proceeded with in accordance with [sections 117A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) to 117E of the 1971 Act; and
-- (c) the disciplinary officer must record no plea in respect of all subsequent charges, unless section 117A(2) or 117E(2) of the 1971 Act applies, in which case the disciplinary officer must record no finding on any subsequent alternative charges.
+- (b) that charge must be proceeded with in accordance with [sections 117A to 117E](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096747) of the 1971 Act; and
+- (c) the disciplinary officer must record no plea in respect of all subsequent charges, unless [section 117A(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096747) or [117E(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096751) of the 1971 Act applies, in which case the disciplinary officer must record no finding on any subsequent alternative charges.
 
 (4) If the disciplinary officer does not accept the plea, he or she must proceed as if the accused had pleaded not guilty to that charge and all subsequent alternative charges.
 
@@ -249,7 +249,7 @@ The information required to be disclosed under [rule 9](#DLM1455511) must be mad
 
 #### 15 Explanation of implications of election and recording of election
 
-(1) For the purposes of [section 117ZC(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act, a defending officer or a person described in section 117ZC(1)(b) of the 1971 Act must, in explaining to the accused the implications of an election under section 117D or 117M of the 1971 Act, explain that—
+(1) For the purposes of [section 117ZC(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096977) of the 1971 Act, a defending officer or a person described in section 117ZC(1)(b) of the 1971 Act must, in explaining to the accused the implications of an election under [section 117D](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096750) or [117M](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096763) of the 1971 Act, explain that—
 
 - (a) a summary trial by a disciplinary officer is not a trial by an independent court:
 - (b) if the accused elects summary trial, he or she irrevocably waives his or her right under [section 25(a)](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225527) of the New Zealand Bill of Rights Act 1990 to be tried by an independent court:
@@ -262,13 +262,13 @@ The information required to be disclosed under [rule 9](#DLM1455511) must be mad
 - (i) summary trials are conducted by disciplinary officers who are not Judges or lawyers and who do not apply the ordinary rules of evidence:
 - (j) a summary trial can be commenced and completed more expeditiously than a trial by the Court Martial.
 
-(2) An accused's election under [section 117D](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) or 117M of the 1971 Act must be recorded in the form prescribed by the Chief of Defence Force.
+(2) An accused's election under [section 117D](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096750) or [117M](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096763) of the 1971 Act must be recorded in the form prescribed by the Chief of Defence Force.
 
 <a id="DLM1462502"></a>
 
 #### 16 Withdrawal of election of trial by Court Martial
 
-(1) This rule applies if an accused is given a right of election under [section 117D](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) or 117M of the 1971 Act and he or she elects trial by the Court Martial.
+(1) This rule applies if an accused is given a right of election under [section 117D](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096750) or [117M](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096763) of the 1971 Act and he or she elects trial by the Court Martial.
 
 (2) The accused may withdraw his or her election, as of right, at any time within 24 hours of making it.
 
@@ -322,7 +322,7 @@ If it is not reasonably practicable to make an audio recording of the proceeding
 
 - (a) the charge report:
 - (b) the certified transcript of any proceedings before the disciplinary officer or, if there was no audio recording, a certified copy of the written summary of the proceedings:
-- (c) any signed written statements provided by the accused under [section 117ZG(1)(b)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act:
+- (c) any signed written statements provided by the accused under [section 117ZG(1)(b)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096983) of the 1971 Act:
 - (d) any service police or other investigation report, including the report of any court of inquiry, that is relevant to the charge:
 - (e) any relevant exhibits:
 - (f) a statement of particulars of the accused’s service in the form prescribed by the Chief of Defence Force:
@@ -373,7 +373,7 @@ The forms to be used in proceedings in the Summary Appeal Court are set out in t
 
 #### 24 Form of notice of appeal
 
-An appeal under [section 124](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403481) of the 1971 Act must be made by notice of appeal in form 1 of the Schedule of these rules.
+An appeal under [section 124](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098422) of the 1971 Act must be made by notice of appeal in form 1 of the Schedule of these rules.
 
 <a id="DLM1462515"></a>
 
@@ -410,17 +410,17 @@ If a ground of appeal is that the punishment imposed on the appellant was too se
 
 #### 29 Form of special reference by Judge Advocate General
 
-(1) A special reference by the Judge Advocate General must be lodged with the Registrar in form 2 of the [Schedule](#DLM1455537) of these rules.
+(1) A special reference by the Judge Advocate General must be lodged with the Registrar in [form 2](#DLM1462659) of the Schedule of these rules.
 
-(2) For the purposes of [section 129](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403489) of the 1971 Act, in addition to the matters referred to in section 129(3)(b) and (c), the reference must specify whether the Judge Advocate General intends to appoint counsel as amicus curiae.
+(2) For the purposes of [section 129](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098429) of the 1971 Act, in addition to the matters referred to in section 129(3)(b) and (c), the reference must specify whether the Judge Advocate General intends to appoint counsel as amicus curiae.
 
-(3) The notice required under [section 130(1)(b)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403490) of the 1971 Act to be given by the Registrar, after receiving a special reference from the Judge Advocate General, to the person found guilty of the offence must be in form 3 of the [Schedule](#DLM1455537) of these rules.
+(3) The notice required under [section 130(1)(b)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098430) of the 1971 Act to be given by the Registrar, after receiving a special reference from the Judge Advocate General, to the person found guilty of the offence must be in [form 3](#DLM1462660) of the Schedule of these rules.
 
 <a id="DLM1462440"></a>
 
 #### 30 Form of petition to Judge Advocate General for special reference
 
-(1) A petition to the Judge Advocate General under [section 129(4)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403489) of the 1971 Act to make a special reference must be in form 4 of the [Schedule](#DLM1455537) of these rules.
+(1) A petition to the Judge Advocate General under [section 129(4)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098429) of the 1971 Act to make a special reference must be in [form 4](#DLM1462661) of the Schedule of these rules.
 
 (2) The form must be sent to the Judge Advocate General at the Office of the Judge Advocate General, c/o Headquarters, New Zealand Defence Force, Wellington.
 
@@ -432,7 +432,7 @@ If a ground of appeal is that the punishment imposed on the appellant was too se
 
 #### 31 Steps to be taken by disciplinary officer on receiving copy of notice of appeal
 
-The disciplinary officer must, on receiving a copy of a notice of appeal from the Registrar under [section 126(1)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403485) of the 1971 Act,—
+The disciplinary officer must, on receiving a copy of a notice of appeal from the Registrar under [section 126(1)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098425) of the 1971 Act,—
 
 - (a) ensure that the audio recording of any proceedings before the disciplinary officer (if any) is transcribed; and
 - (b) certify the transcript as being true and correct.
@@ -441,7 +441,7 @@ The disciplinary officer must, on receiving a copy of a notice of appeal from th
 
 #### 32 Documents required to be sent to Registrar
 
-For the purposes of [section 126(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403485) of the 1971 Act, the documents that the disciplinary officer must send to the Registrar within 14 days of receiving a copy of the notice of appeal are—
+For the purposes of [section 126(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098425) of the 1971 Act, the documents that the disciplinary officer must send to the Registrar within 14 days of receiving a copy of the notice of appeal are—
 
 - (a) the charge report; and
 - (b) the certified transcript of any proceedings before the disciplinary officer or, if there was no audio recording, a certified copy of the written summary of the proceedings; and
@@ -453,7 +453,7 @@ For the purposes of [section 126(2)](../../../act/public/1971/53-armed-forces-di
 
 #### 33 Disclosure of report from disciplinary officer
 
-If the Summary Appeal Court obtains a report from a disciplinary officer under [section 135(a)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403608) of the 1971 Act, the Registrar must disclose the report—
+If the Summary Appeal Court obtains a report from a disciplinary officer under [section 135(a)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098437) of the 1971 Act, the Registrar must disclose the report—
 
 - (a) to any party who requests a copy of it, unless the court otherwise directs; and
 - (b) to any other person the court directs.
@@ -507,7 +507,7 @@ If the Summary Appeal Court obtains a report from a disciplinary officer under [
 
 #### 37 Right of reply at oral hearing
 
-A party who wishes to exercise the right of reply in an appeal under [section 124](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403481) of the 1971 Act that is to be heard as an oral appeal must exercise that right orally at the hearing.
+A party who wishes to exercise the right of reply in an appeal under [section 124](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098422) of the 1971 Act that is to be heard as an oral appeal must exercise that right orally at the hearing.
 
 ### Appeals on papers
 
@@ -628,15 +628,15 @@ Every judgment, minute, or direction must identify on the face of it the Judge w
 
 (3) If the notice is signed by the appellant personally, the appellant’s signature must be witnessed and the witness must add the witness’s address and description after the witness’s signature.
 
-(4) A notice under this rule must be in form 5 of the [Schedule](#DLM1455537).
+(4) A notice under this rule must be in [form 5](#DLM1462662) of the Schedule.
 
 <a id="DLM1462535"></a>
 
 #### 44 Persons to be heard by Summary Appeal Court before restitution order annulled or varied
 
-(1) This rule applies if, on the trial of a person entitled to appeal under the 1971 Act, an order has been made by the disciplinary officer under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act.
+(1) This rule applies if, on the trial of a person entitled to appeal under the 1971 Act, an order has been made by the disciplinary officer under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096930) of the 1971 Act.
 
-(2) Before an order is made by the Summary Appeal Court under [section 134(1)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403606) of the 1971 Act, the following persons are entitled to be heard before the court:
+(2) Before an order is made by the Summary Appeal Court under [section 134(1)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098436) of the 1971 Act, the following persons are entitled to be heard before the court:
 
 - (a) the person in whose favour or against whom the order for compensation or restitution has been made:
 - (b) with the leave of the court, any other person.
@@ -678,7 +678,7 @@ A notice may be given to a party—
 
 #### 49 Summary Appeal Court order may enforce rules
 
-The performance of any duty imposed on any person under [Part 5A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403082) of the 1971 Act or these rules may be enforced by order of the Summary Appeal Court.
+The performance of any duty imposed on any person under [Part 5A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098413) of the 1971 Act or these rules may be enforced by order of the Summary Appeal Court.
 
 <a id="DLM1462541"></a>
 
@@ -695,7 +695,7 @@ The performance of any duty imposed on any person under [Part 5A](../../../act/p
 
 #### 51 Cases not provided for in rules
 
-In any matter not expressly provided for by these rules, the Summary Appeal Court may give any direction that it thinks best calculated to carry out the purposes of [Part 5A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403082) of the 1971 Act.
+In any matter not expressly provided for by these rules, the Summary Appeal Court may give any direction that it thinks best calculated to carry out the purposes of [Part 5A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098413) of the 1971 Act.
 
 <a id="DLM1462543"></a>
 
@@ -1096,10 +1096,10 @@ After [rule 71](#DLM1455570) has been complied with, the Judge must, in the pres
 
 (1) Before pleading to a charge, the accused may plead that a trial of the charge is barred—
 
-- (a) under 1 or more of the provisions of [sections 20](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM402362) to 22 of the 1971 Act; or
+- (a) under 1 or more of the provisions of [sections 20 to 22](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM402362) of the 1971 Act; or
 - (b) because of a pardon granted to the accused in respect of the offence with which the accused is charged.
 
-(2) The provisions of [rule 77(2)](#DLM1455587) to (6) apply in respect of a plea under this rule.
+(2) The provisions of [rule 77(2) to (6)](#DLM1455587) apply in respect of a plea under this rule.
 
 <a id="DLM1455589"></a>
 
@@ -1128,7 +1128,7 @@ After [rule 71](#DLM1455570) has been complied with, the Judge must, in the pres
 
 (2) The accused may, before pleading to the charges, apply to the Judge to have the charge sheet dealt with before a different panel of military members on the ground that he or she would be unduly prejudiced in his or her defence if the charge sheet was dealt with before the same panel.
 
-(3) The provisions of [rule 79(3)](#DLM1455589) to (6) apply in respect of an application under this rule.
+(3) The provisions of [rule 79(3) to (6)](#DLM1455589) apply in respect of an application under this rule.
 
 <a id="DLM1462579"></a>
 
@@ -1138,7 +1138,7 @@ After [rule 71](#DLM1455570) has been complied with, the Judge must, in the pres
 
 (2) The accused may, before pleading to a charge, apply to the Judge to have the charge tried before a different panel of military members on the ground that the accused would be unduly prejudiced in his or her defence if the charge were tried before the same panel.
 
-(3) The provisions of [rule 79(3)](#DLM1455589) to (6) apply in respect of an application under this rule.
+(3) The provisions of [rule 79(3) to (6)](#DLM1455589) apply in respect of an application under this rule.
 
 <a id="DLM1462580"></a>
 
@@ -1165,7 +1165,7 @@ After [rule 71](#DLM1455570) has been complied with, the Judge must, in the pres
 
 (1) The accused must be required to plead either guilty or not guilty to each charge on which he or she is arraigned.
 
-(2) Subclause (1) is subject to [rules 77](#DLM1455587) to 82.
+(2) Subclause (1) is subject to [rules 77 to 82](#DLM1455587).
 
 (3) If the accused wishes to plead guilty to a charge,—
 
@@ -1185,7 +1185,7 @@ After [rule 71](#DLM1455570) has been complied with, the Judge must, in the pres
   - (ii) the consequence of the accused’s plea; and
   - (iii) the difference in procedure that must be followed according to whether the accused pleads guilty or not guilty; and
 - (b) the Judge is satisfied that the accused understands the nature of the offence and the consequences of the plea; and
-- (c) if [rule 83(3)(b)](#DLM1455599), (c), or (d) applies, the Director of Military Prosecutions agrees to the Court Martial accepting the plea.
+- (c) if [rule 83(3)(b), (c), or (d)](#DLM1455599) applies, the Director of Military Prosecutions agrees to the Court Martial accepting the plea.
 
 (2) Subclause (1)(a) does not apply if the accused is represented by a lawyer.
 
@@ -1206,7 +1206,7 @@ After [rule 71](#DLM1455570) has been complied with, the Judge must, in the pres
 
 (3) Subclause (2)(c) is subject to subclause (4).
 
-(4) If [rule 83(3)(b)](#DLM1455599), (c), or (d) applies and the Director of Military Prosecutions does not agree to the Court Martial accepting the plea,—
+(4) If [rule 83(3)(b), (c), or (d)](#DLM1455599) applies and the Director of Military Prosecutions does not agree to the Court Martial accepting the plea,—
 
 - (a) the Judge must ask the accused whether the accused wishes to plead guilty to the offence charged; and
 - (b) if the accused pleads guilty to the offence charged and the Court Martial accepts the plea, the Court Martial must record the accused's plea; and
@@ -1248,7 +1248,7 @@ If charges in a charge sheet are laid in the alternative and the accused pleads 
 
 (1) An accused remanded for trial by the Court Martial who wishes to plead guilty to a charge before trial may do so at a hearing before a Judge sitting alone.
 
-(2) The accused must sign a request in form 6 of the [Schedule](#DLM1455537) to be brought before the Court Martial.
+(2) The accused must sign a request in [form 6](#DLM1462663) of the Schedule to be brought before the Court Martial.
 
 (3) Subclause (2) does not apply if a hearing has been convened before a Judge for another purpose relating to any charge against the accused and at that hearing the accused makes his or her request to enter a plea of guilty to a charge.
 
@@ -1287,7 +1287,7 @@ If charges in a charge sheet are laid in the alternative and the accused pleads 
 (3) If the accused does not wish to change the plea,—
 
 - (a) the Judge must direct the Court Martial to find the accused guilty on the charge; and
-- (b) the Court Martial must adjourn the proceedings for sufficient time to enable the prosecutor and the accused to comply with [rule 111(1)(b)](#DLM1455906) and (2), if they have not already done so; and
+- (b) the Court Martial must adjourn the proceedings for sufficient time to enable the prosecutor and the accused to comply with [rule 111(1)(b) and (2)](#DLM1455906), if they have not already done so; and
 - (c) the Court Martial must then proceed in accordance with [rules 113](#DLM1462112) and [114](#DLM1462114).
 
 (4) If the accused wishes to change the plea, the Court Martial must—
@@ -1337,7 +1337,7 @@ If charges in a charge sheet are laid in the alternative and the accused pleads 
 
 #### 94 Admission by agreement
 
-Any evidence or fact admitted under [section 9](../../../act/public/2006/69-evidence-act-2006.md#DLM393570) of the Evidence Act 2006 must be recorded in the record of proceedings.
+Any evidence or fact admitted under [section 9 of the Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393570) must be recorded in the record of proceedings.
 
 <a id="DLM1462590"></a>
 
@@ -1432,7 +1432,7 @@ If a member of the Court Martial puts a question to a witness,—
 
 - (a) that there is no case for the accused to answer; and
 - (b) that it is not open to the Court Martial to amend the charge in order to meet the submission; and
-- (c) that it is not open to the Court Martial, on the evidence before it, to make a special finding under [section 74(3)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM402781) of the 1971 Act, any of [sections 56](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002006) to 59 of the 2007 Act, or under [rule 109(2)](#DLM1455902).
+- (c) that it is not open to the Court Martial, on the evidence before it, to make a special finding under [section 74(3)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM402781) of the 1971 Act, any of [sections 56 to 59](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002006) of the 2007 Act, or under [rule 109(2)](#DLM1455902).
 
 (2) If the Judge rules in favour of the submission, the Judge must direct the military members of the Court Martial to—
 
@@ -1521,7 +1521,7 @@ On the conclusion of the case for the defence, the prosecutor may, with the leav
 
 - (a) a finding of guilty—
   - (i) of the offence charged; or
-  - (ii) in accordance with [section 74(3)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM402781) of the 1971 Act, or any of [sections 56](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002006) to 58 of the 2007 Act; or
+  - (ii) in accordance with [section 74(3)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM402781) of the 1971 Act, or any of [sections 56 to 58](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002006) of the 2007 Act; or
 - (b) a finding of not guilty; or
 - (c) a finding in accordance with [section 190](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404024) of the 1971 Act.
 
@@ -1537,7 +1537,7 @@ On the conclusion of the case for the defence, the prosecutor may, with the leav
 
 (2) The Judge must record the finding in the prescribed form and then announce the finding in open court.
 
-(3) However, if the finding is one of guilty (including any finding authorised by [sections 56](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002006) to 59 of the 2007 Act) and the Judge is of the opinion that the finding is contrary to law, the Judge must once (but only once) more advise the military members of the findings that are open to them in law.
+(3) However, if the finding is one of guilty (including any finding authorised by [sections 56 to 59](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002006) of the 2007 Act) and the Judge is of the opinion that the finding is contrary to law, the Judge must once (but only once) more advise the military members of the findings that are open to them in law.
 
 (4) When the Judge has complied with subclause (3), the military members must retire to reconsider their finding in closed court.
 
@@ -1695,7 +1695,7 @@ The Judge must announce in open court that the trial is concluded after—
 
 #### 120 Trial of charge in other charge sheet
 
-If the Court Martial finds the accused guilty on a charge and there is another charge sheet before the Court Martial, the Court Martial must not proceed in accordance with [rules 111](#DLM1455906) to 116 until it has arraigned and tried the accused on the charge or charges in the other charge sheet.
+If the Court Martial finds the accused guilty on a charge and there is another charge sheet before the Court Martial, the Court Martial must not proceed in accordance with [rules 111 to 116](#DLM1455906) until it has arraigned and tried the accused on the charge or charges in the other charge sheet.
 
 <a id="DLM1462146"></a>
 
@@ -1802,7 +1802,7 @@ If the Court Martial finds the accused guilty on a charge and there is another c
 
 #### 126 Determining if accused unfit to stand trial
 
-If, following a special hearing, the Judge records a finding under [section 188(6)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404013) of the 1971 Act, the Judge may make orders and give directions that he or she thinks necessary in the interests of justice concerning the receiving of evidence in accordance with section 188A of the 1971 Act.
+If, following a special hearing, the Judge records a finding under [section 188(6)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404013) of the 1971 Act, the Judge may make orders and give directions that he or she thinks necessary in the interests of justice concerning the receiving of evidence in accordance with [section 188A](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404018) of the 1971 Act.
 
 <a id="DLM1462624"></a>
 
@@ -1842,12 +1842,12 @@ If, following a special hearing, the Judge records a finding under [section 188(
 
 (1) This rule applies to a new trial in the Court Martial ordered by—
 
-- (a) the Summary Appeal Court under [section 132(3)(b)(ii)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403602) of the 1971 Act; or
-- (b) the Court Martial Appeal Court under [section 9A(3)(b)(ii)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283242) of the Court Martial Appeals Act 1953.
+- (a) the Summary Appeal Court under [section 132(3)(b)(ii)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098434) of the 1971 Act; or
+- (b) the Court Martial Appeal Court under [section 9A(3)(b)(ii)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283244) of the Court Martial Appeals Act 1953.
 
-(2) The Registrar of the Court Martial must refer the order for a new trial to the Director of Military Prosecutions, together with the reasons for the order and any associated directions given under [section 132(4)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403602) of the 1971 Act.
+(2) The Registrar of the Court Martial must refer the order for a new trial to the Director of Military Prosecutions, together with the reasons for the order and any associated directions given under [section 132(4)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098434) of the 1971 Act.
 
-(3) The Director of Military Prosecutions must perform the functions and the duties set out in [section 101F](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403080) of the 1971 Act in relation to the charge as if the charge had been referred to the Director of Military Prosecutions by a disciplinary officer under [Part 5](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403082) of the 1971 Act.
+(3) The Director of Military Prosecutions must perform the functions and the duties set out in [section 101F](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096078) of the 1971 Act in relation to the charge as if the charge had been referred to the Director of Military Prosecutions by a disciplinary officer under [Part 5](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403082) of the 1971 Act.
 
 (4) Subclause (3) is subject to any directions given in making the order for a new trial.
 
@@ -1855,7 +1855,7 @@ If, following a special hearing, the Judge records a finding under [section 188(
 
 #### 130 Record of evidence may be read as evidence at new trial
 
-(1) This rule applies to a new trial in the Court Martial ordered by the Court Martial Appeal Court under [section 9A(3)(b)(ii)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283242) of the Court Martial Appeals Act 1953.
+(1) This rule applies to a new trial in the Court Martial ordered by the Court Martial Appeal Court under [section 9A(3)(b)(ii)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283244) of the Court Martial Appeals Act 1953.
 
 (2) The record of evidence given by a witness at the original trial may, with the leave of the Court Martial in the new trial, be read as evidence—
 
@@ -1982,7 +1982,7 @@ In any matter not expressly provided for in these rules, the Court Martial may g
 
 #### 141 Petition for reconsideration
 
-A petition for reconsideration under [section 153](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403676) of the 1971 Act must be in form 7 of the [Schedule](#DLM1455537) of these rules.
+A petition for reconsideration under [section 153](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403676) of the 1971 Act must be in [form 7](#DLM1462664) of the Schedule of these rules.
 
 <a id="DLM1462641"></a>
 
@@ -2011,9 +2011,9 @@ A petition for reconsideration under [section 153](../../../act/public/1971/53-a
 
 #### 143 Procedure where person affected by inquiry wishes to call witness
 
-If a person who is affected or likely to be affected by an inquiry by a court of inquiry tells the president that he or she wishes to call a witness under [section 200N(2)(d)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404091) of the 1971 Act, the president must—
+If a person who is affected or likely to be affected by an inquiry by a court of inquiry tells the president that he or she wishes to call a witness under [section 200N(2)(d)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2105136) of the 1971 Act, the president must—
 
-- (a) direct that witness to attend under section 200I of the 1971 Act, unless it is impracticable to do so; and
+- (a) direct that witness to attend under [section 200I](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2105131) of the 1971 Act, unless it is impracticable to do so; and
 - (b) make any necessary arrangements for that witness to attend the proceedings of the court of inquiry, unless it is impracticable to secure the witness's attendance.
 
 <a id="DLM1462644"></a>
@@ -2037,24 +2037,24 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 
 #### 145 Applications for bail
 
-(1) An application by an accused person under [section 49](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001995) of the 2007 Act for bail pending trial may be made by notice of application in form 8 of the [Schedule](#DLM1455537) of these rules.
+(1) An application by an accused person under [section 49](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001995) of the 2007 Act for bail pending trial may be made by notice of application in [form 8](#DLM1462665) of the Schedule of these rules.
 
-(2) An application by a convicted person under [section 50](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001996) of the 2007 Act for bail pending determination of his or her appeal may be made by notice of application in form 9 of the [Schedule](#DLM1455537) of these rules.
+(2) An application by a convicted person under [section 50](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001996) of the 2007 Act for bail pending determination of his or her appeal may be made by notice of application in [form 9](#DLM1462666) of the Schedule of these rules.
 
 (3) The Registrar must, at the earliest opportunity, —
 
 - (a) fix a date and time for hearing the application; and
 - (b) forward a copy of the application to the Director of Military Prosecutions.
 
-(4) If the Director of Military Prosecutions intends to make recommendations under [section 52(2)](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002000) of the 2007 Act in respect of the application, he or she must, as soon as practicable, file and serve on the accused or convicted person (as the case may be) a notice of recommendations in form 10 of the [Schedule](#DLM1455537) of these rules.
+(4) If the Director of Military Prosecutions intends to make recommendations under [section 52(2)](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002000) of the 2007 Act in respect of the application, he or she must, as soon as practicable, file and serve on the accused or convicted person (as the case may be) a notice of recommendations in [form 10](#DLM1462667) of the Schedule of these rules.
 
 <a id="DLM1462451"></a>
 
 #### 146 Warrant to arrest person absconding or breaching bail condition
 
-(1) A warrant issued pursuant to [section 53](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002001) of the 2007 Act for the arrest of a person who has been released on bail must be in form 11 of the [Schedule](#DLM1455537) of these rules.
+(1) A warrant issued pursuant to [section 53](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002001) of the 2007 Act for the arrest of a person who has been released on bail must be in [form 11](#DLM1462668) of the Schedule of these rules.
 
-(2) A warrant issued pursuant to [section 101B](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403080) of the 1971 Act for the arrest of a person who has been released on bail must be in form 12 of the [Schedule](#DLM1455537) of these rules.
+(2) A warrant issued pursuant to [section 101B](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096055) of the 1971 Act for the arrest of a person who has been released on bail must be in [form 12](#DLM1462669) of the Schedule of these rules.
 
 ### Witness summons
 
@@ -2062,11 +2062,11 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 
 #### 147 Witness summons
 
-(1) A summons issued to a witness under [section 150C](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403659) of the 1971 Act for the purposes of proceedings before a disciplinary officer must be in form 13 of the [Schedule](#DLM1455537) of these rules.
+(1) A summons issued to a witness under [section 150C](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098919) of the 1971 Act for the purposes of proceedings before a disciplinary officer must be in [form 13](#DLM1462670) of the Schedule of these rules.
 
-(2) A summons issued to a witness under [section 150C](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403659) of the 1971 Act for the purposes of proceedings in the Summary Appeal Court must be in form 14 of the [Schedule](#DLM1455537) of these rules.
+(2) A summons issued to a witness under [section 150C](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2098919) of the 1971 Act for the purposes of proceedings in the Summary Appeal Court must be in [form 14](#DLM1462671) of the Schedule of these rules.
 
-(3) A summons issued to a witness under [section 45](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001988) of the 2007 Act must be in form 15 of the [Schedule](#DLM1455537) of these rules.
+(3) A summons issued to a witness under [section 45](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001988) of the 2007 Act must be in [form 15](#DLM1462672) of the Schedule of these rules.
 
 ### Orders for compensation, restitution, and revesting of stolen property
 
@@ -2074,7 +2074,7 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 
 #### 148 Order for compensation
 
-(1) This rule applies to an order for compensation under [section 86](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403020) or [117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act.
+(1) This rule applies to an order for compensation under [section 86](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403020) or [117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096930) of the 1971 Act.
 
 (2) The order must be made in the form prescribed by the Chief of Defence Force.
 
@@ -2082,7 +2082,7 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 
 (4) If the order is made under [section 86(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403020) of the 1971 Act, the money that is the subject of the order must, while the operation of the order for compensation is suspended, be held in safe custody as directed by the Court Martial.
 
-(5) If the order is made under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act and is to pay compensation in accordance with [section 86(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403020) of that Act, the money that is the subject of the order must, while the operation of the order for compensation is suspended, be held in safe custody as directed by the disciplinary officer.
+(5) If the order is made under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096930) of the 1971 Act and is to pay compensation in accordance with [section 86(2)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403020) of that Act, the money that is the subject of the order must, while the operation of the order for compensation is suspended, be held in safe custody as directed by the disciplinary officer.
 
 (6) If the order is varied on an appeal, payment must be made in accordance with the order as finally varied.
 
@@ -2090,7 +2090,7 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 
 #### 149 Suspension of order for compensation
 
-(1) If an order for compensation is made under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of the 1971 Act and the offender does not give the consent referred to in [rule 148(3)](#DLM1462408), the operation of the order is suspended until the later of—
+(1) If an order for compensation is made under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096930) of the 1971 Act and the offender does not give the consent referred to in [rule 148(3)](#DLM1462408), the operation of the order is suspended until the later of—
 
 - (a) the expiry of the period within which an appeal against the order to the Summary Appeal Court must be brought; or
 - (b) if an appeal against the order is brought within that period, the close of the day on which the appeal is determined or abandoned.
@@ -2103,8 +2103,8 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 - (d) if an application for leave to appeal to the Court of Appeal or the Supreme Court is made within that period,—
   - (i) the close of the day on which the application for leave to appeal is refused; or
   - (ii) if leave to appeal is granted, the close of the day on which the appeal is determined or abandoned; or
-- (e) if an appeal against the order is determined by the Court of Appeal, the expiry of the period within which an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal must be made; or
-- (f) if an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal is made within that period,—
+- (e) if an appeal against the order is determined by the Court of Appeal, the expiry of the period within which an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal must be made; or
+- (f) if an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal is made within that period,—
   - (i) the close of the day on which the application for leave to appeal is refused; or
   - (ii) if leave to appeal is granted, the close of the day on which the appeal is determined or abandoned.
 
@@ -2112,7 +2112,7 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 
 #### 150 Order for restitution
 
-(1) This rule and [rule 151](#DLM1462414) apply if an order for restitution is made by the Court Martial under [section 87](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403024) of the 1971 Act or by a disciplinary officer under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403431) of that Act.
+(1) This rule and [rule 151](#DLM1462414) apply if an order for restitution is made by the Court Martial under [section 87](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403024) of the 1971 Act or by a disciplinary officer under [section 117ZA](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096930) of that Act.
 
 (2) The order must be in the form prescribed by the Chief of Defence Force.
 
@@ -2146,8 +2146,8 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 - (d) if an application for leave to appeal to the Court of Appeal or the Supreme Court is made within that period,—
   - (i) the close of the day on which the application for leave to appeal is refused; or
   - (ii) if leave to appeal is granted, the close of the day on which the appeal is determined or abandoned; or
-- (e) if an appeal against the order is determined by the Court of Appeal, the expiry of the period within which an application to the Supreme Court for leave to appeal under section 10A of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal must be made; or
-- (f) if an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal is made within that period,—
+- (e) if an appeal against the order is determined by the Court of Appeal, the expiry of the period within which an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal must be made; or
+- (f) if an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal is made within that period,—
   - (i) the close of the day on which the application for leave to appeal is refused; or
   - (ii) if leave to appeal is granted, the close of the day on which the appeal is determined or abandoned.
 
@@ -2155,15 +2155,22 @@ If a person who is affected or likely to be affected by an inquiry by a court of
 
 #### 152 Revesting of stolen property
 
-(1) The operation of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 is suspended in accordance with rule 153 unless the disciplinary officer who records the finding of guilty or the Court Martial (as the case may be) states in writing that, in the opinion of the disciplinary officer or the Court Martial, the title to the property is not in dispute.
+(1) The operation of [section 152(1)](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 is suspended in accordance with [rule 153](#DLM1462648) unless the disciplinary officer who records the finding of guilty or the Court Martial (as the case may be) states in writing that, in the opinion of the disciplinary officer or the Court Martial, the title to the property is not in dispute.
 
-(2) Property to which [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 applies must, while the operation of that provision is suspended, be held in safe custody as directed by the disciplinary officer or the Court Martial.
+(2) Property to which [section 152(1)](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 applies must, while the operation of that provision is suspended, be held in safe custody as directed by the disciplinary officer or the Court Martial.
+
+<details><summary>Amendment history</summary>
+
+- Rule 152(1): amended, on 1 September 2017, by [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Rule 152(2): amended, on 1 September 2017, by [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM1462648"></a>
 
 #### 153 Suspension of revesting of stolen property
 
-If a conviction to which [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 applies is recorded and no statement of the kind referred to in [rule 152(1)](#DLM1462426) is made, the operation of section 26(1) of the Sale of Goods Act 1908 is suspended—
+If a conviction to which [section 152(1)](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 applies is recorded and no statement of the kind referred to in [rule 152(1)](#DLM1462426) is made, the operation of section 152(1) of the Contract and Commercial Law Act 2017 is suspended—
 
 - (a) in a case where the finding of guilty is recorded by a disciplinary officer, until the later of—
   - (i) the expiry of the period within which an appeal against the order to the Summary Appeal Court must be brought; or
@@ -2175,10 +2182,16 @@ If a conviction to which [section 26(1)](https://github.com/joshmcarthur/nz-legi
   - (iv) if an application for leave to appeal to the Court of Appeal or the Supreme Court is made within that period,—
     - (A) the close of the day on which the application for leave to appeal is refused; or
     - (B) if leave to appeal is granted, the close of the day on which the appeal is determined or abandoned; or
-  - (v) if an appeal against the order is determined by the Court of Appeal, the expiry of the period within which an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal must be made; or
-  - (vi) if an application to the Supreme Court for leave to appeal under section 10A of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal is made within that period,—
+  - (v) if an appeal against the order is determined by the Court of Appeal, the expiry of the period within which an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal must be made; or
+  - (vi) if an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Court Martial Appeals Act 1953 against the decision of the Court of Appeal is made within that period,—
     - (A) the close of the day on which the application for leave to appeal is refused; or
     - (B) if leave to appeal is granted, the close of the day on which the appeal is determined or abandoned.
+
+<details><summary>Amendment history</summary>
+
+- Rule 153: amended, on 1 September 2017, by [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 ### Witnesses' expenses
 
@@ -2191,7 +2204,7 @@ If a conviction to which [section 26(1)](https://github.com/joshmcarthur/nz-legi
 - (a) not subject to the 1971 Act; or
 - (b) subject to the 1971 Act but is not a member of the Armed Forces.
 
-(2) A person to whom this rule applies is entitled as against the party calling him or her, or as the Court Martial, Summary Appeal Court, or court of inquiry (as the case may be) may direct, to be paid the expenses payable to a witness according to the Witnesses and Interpreters Fees Regulations 1974.
+(2) A person to whom this rule applies is entitled as against the party calling him or her, or as the Court Martial, Summary Appeal Court, or court of inquiry (as the case may be) may direct, to be paid the expenses payable to a witness according to the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
 
 (3) However, the amounts payable are subject to directions relating to the disallowance of the whole or part of any amount that the Judge of the Court Martial, the Summary Appeal Court, or the assembling authority may think fit.
 
@@ -2201,7 +2214,7 @@ If a conviction to which [section 26(1)](https://github.com/joshmcarthur/nz-legi
 
 #### 155 Application of rules
 
-[Rules 156](#DLM1462429) to 163 apply to proceedings before military tribunals and courts of inquiry.
+[Rules 156 to 163](#DLM1462429) apply to proceedings before military tribunals and courts of inquiry.
 
 <a id="DLM1462429"></a>
 
@@ -2925,12 +2938,14 @@ This is a reprint of the Armed Forces Discipline Rules of Procedure 2008 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Armed Forces Discipline Amendment Act 2013 (2013 No 108): [section 5](../../../act/public/2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619808)
