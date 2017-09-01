@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 23 October 1981
 
@@ -505,13 +505,13 @@ provided that this subsection shall not apply in respect of licences for road se
 
 #### 18 Carriage of goods
 
-(1) The provisions of the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), so far as they are applicable, shall apply with respect to the receipt, custody, carriage, and delivery of goods under this Act, and, in respect of such matters, the provisions of this Act shall be read subject to the provisions of that Act.
+(1) The provisions of [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844494) of Part 5 of the Contract and Commercial Law Act 2017, so far as they are applicable, shall apply with respect to the receipt, custody, carriage, and delivery of goods under this Act, and, in respect of such matters, the provisions of this Act shall be read subject to the provisions of that subpart.
 
 (2) Nothing in subsection (1) shall limit or affect subsections (8) and (9) or [section 20](#DLM57638).
 
 (3) All goods received by the Corporation shall, subject to any conditions or regulations in that behalf, be deemed to be in the custody of the Corporation until delivered to the consignee.
 
-(4) No person shall be entitled to recover from the Corporation or any employee, or from any agent of the Corporation for the purposes of this Act, for any loss of or damage to or in connection with any goods any greater amount than that provided for in the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
+(4) No person shall be entitled to recover from the Corporation or any employee, or from any agent of the Corporation for the purposes of this Act, for any loss of or damage to or in connection with any goods any greater amount than that provided for in [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844494) of Part 5 of the Contract and Commercial Law Act 2017.
 
 (5) When any goods have been received by the Corporation for carriage, and the time during which the goods may, in accordance with any contract or under any terms and conditions imposed by the Corporation under [section 111](#DLM58258), remain on the premises of the Corporation has expired, then, notwithstanding anything in this Act, the Corporation shall be responsible only as a warehouseman for any loss of or damage to the goods that may occur between the time of the expiry and the time of their removal by the consignee or owner of the goods:
 
@@ -519,7 +519,7 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 (6) The Corporation may make special agreements with any person for insuring any goods delivered upon the railway against all loss or damage from any cause whatever or for insuring the Corporation against all liability in respect of any such loss or damage; and, for the purposes of the premiums in respect of any such insurance, may increase or diminish the charges payable on the goods.
 
-(7) The Corporation may enter into any kind of contract for the carriage of goods described in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) of the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
+(7) The Corporation may enter into any kind of contract for the carriage of goods described in [section 248](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844546) of the Contract and Commercial Law Act 2017.
 
 (8) Every person who makes or procures to be made any false statement in regard to any goods delivered upon the railway (whether in respect of their nature, quantity, weight, measurement, value, or otherwise howsoever) in any consignment note, waybill, or other document delivered in respect of those goods, commits an offence and shall, in respect of each offence, be liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
 
@@ -529,6 +529,9 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 18(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 18(7): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 18(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2211,7 +2214,7 @@ Notwithstanding the definition of Government service in [section 2](../1956/47-s
 - (h) the use by any vessel of any wharf, jetty, mooring, berthage, building, crane, or other appliance in connection with a railway; or
 - (i) the loading or unloading of goods from or into lighters, into or from any vessel lying at or adjacent to any wharf, pier, jetty, berthage, or mooring in connection with a railway; or
 - (j) the receipt or delivery of goods from or to any vessel lying at or adjacent to any such wharf, pier, jetty, berthage, or mooring; or
-- (k) insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md)).
+- (k) insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844494) of Part 5 of the Contract and Commercial Law Act 2017).
 
 (2) Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit; and it shall not be necessary to publish these special charges in the *Gazette*.
 
@@ -2244,6 +2247,12 @@ provided that, with respect to any of those matters for which special scales of 
 (9) The power to fix scales of charges conferred on the Corporation by this section shall include, and shall be deemed always to have included, the power to fix scales of charges for sorting goods brought on to the railway and sorted by the Corporation in any shed on the railway or on any other part of the railway, whether the goods are, or are intended to be, carried on the railway or not, and notwithstanding that the goods may be brought on to the railway in pursuance of any agreement or arrangement entered into or made by the Corporation with respect to the working by the Corporation of any wharf or jetty.
 
 1949 No 40 s 33; 1953 No 63 s 8; 1962 No 13 s 4; 1963 No 124 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1)(k): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 ### Codes of practice
 
@@ -2646,6 +2655,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
