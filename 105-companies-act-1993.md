@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 28 September 1993
 
@@ -911,7 +911,7 @@ A share in a company is personal property.
 
 #### 40 Contracts for issue of shares
 
-A contract or deed under which a company is or may be required to issue shares, whether on the exercise of an option or on the conversion of financial products or otherwise, is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) unless—
+A contract or deed under which a company is or may be required to issue shares, whether on the exercise of an option or on the conversion of financial products or otherwise, is an illegal contract for the purposes of [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 unless—
 
 - (a) the board is entitled to issue the shares; and
 - (b) either—
@@ -924,6 +924,7 @@ A contract or deed under which a company is or may be required to issue shares, 
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 3 May 2001, by [section 4](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90178) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 40: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 40: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -4148,9 +4149,15 @@ make an order requiring the company to supply the information.
 
 (4) A pre-incorporation contract may be ratified by a company in the same manner as a contract may be entered into on behalf of a company under [section 180](#DLM320845).
 
-(5) Notwithstanding the [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md), if a pre-incorporation contract has not been ratified by a company, or validated by the court under [section 184](#DLM320853), the company may not enforce it or take the benefit of it.
+(5) Despite [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844051) of Part 2 of the Contract and Commercial Law Act 2017, if a pre-incorporation contract has not been ratified by a company, or validated by the court under [section 184](#DLM320853), the company may not enforce it or take the benefit of it.
 
 1955 No 63 s 42A(1)–(3); 1983 No 53 s 15
+
+<details><summary>Amendment history</summary>
+
+- Section 182(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM320852"></a>
 
@@ -16348,6 +16355,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 7](../2016/104-statutes-amendment-act-2016.md#DLM7017911)
 
