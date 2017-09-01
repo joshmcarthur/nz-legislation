@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -72,6 +72,8 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 - (b) an appearance for ancillary purposes under [rule 5.50](#DLM6951471); or
 - (c) an appearance reserving rights under [rule 5.51](#DLM6951472); or
 - (d) an appearance authorised by any other rule
+
+**application without notice** has the same meaning as in [rule 7.23](#DLM6951589)
 
 **case management conference** means a conference conducted under [subpart 1](#DLM6951567) of Part 7
 
@@ -186,6 +188,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 - Rule 1.3(1) **Act**: replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501493) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Rule 1.3(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374008) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 - Rule 1.3(1) **court** paragraph (b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **Judge**: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -572,14 +575,17 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (2) The jurisdiction and powers referred to in subclause (1) are in addition to the jurisdiction and powers conferred by [section 20](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759328) of the Act.
 
-(3) Despite subclause (1), an Associate Judge does not have jurisdiction or powers in respect of the matters specified in [section 22(4)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759330) of the Act.
+(3) Despite subclause (1), an Associate Judge does not have jurisdiction or powers—
+
+- (a) in relation to the matters specified in [section 22(4)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759330) of the Act; or
+- (b) under [rules 5.35A to 5.35C](#DLM7438351).
 
 1908 No 89 Schedule 2 r 61A
 
 <details><summary>Amendment history</summary>
 
 - Rule 2.1(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
-- Rule 2.1(3): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 2.1(3): replaced, on 1 September 2017, by [rule 5](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374011) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
 
@@ -836,7 +842,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 <details><summary>Amendment history</summary>
 
-- Part 3 subpart 2: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Subpart 2: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
 
@@ -844,274 +850,145 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 #### 3.5 Interpretation
 
-In this subpart, unless the context otherwise requires,—
-
-**access** means to search, inspect, or copy under the supervision of an officer of the court
-
-**court file** means a collection of documents in the custody or control of the court that relate to a proceeding (including any interlocutory application associated with the proceeding)
-
-**document**—
-
-- (a) means any written material in the custody or control of the court that relates to a proceeding (including any interlocutory application associated with the proceeding), whether or not kept on a court file; and
-- (b) includes documentary exhibits, video recordings, records in electronic form, films, photographs, and images in electronic form; but
-- (c) excludes—
-  - (i) notes made by or for a Judge for his or her personal use; and
-  - (ii) any material that relates to the administration of the court
-
-**formal court record** means any of the following kept in a registry of the court:
-
-- (a) a register or index:
-- (b) any published list that gives notice of a hearing:
-- (c) a document that—
-  - (i) may be accessed under an enactment other than these rules; or
-  - (ii) constitutes notice of its contents to the public:
-- (d) a judgment, order, or minute of the court, including any record of the reasons given by the Judge:
-- (e) the rolls of barristers and solicitors kept under [section 56](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365776) of the Lawyers and Conveyancers Act 2006 or any former corresponding enactment.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.5: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.5: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951262"></a>
 
 #### 3.6 Application
 
-(1) This subpart applies to documents while they are in the custody or control of the court and until they are transferred to Archives New Zealand.
-
-(2) These rules do not require any person to prepare a document that is not in existence at the time the document is sought.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.6: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.6: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951264"></a>
 
 #### 3.7 General right of access to formal court record and certain applications under Administration Act 1969
 
-(1) Subject to [rule 3.12](#DLM6951276), every person has the right to access the formal court record kept in a registry of the court.
-
-(2) Subject to [rule 3.12](#DLM6951276), every person has the right to access any document or court file that relates to an application or action for a grant of administration under the [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md#DLM392629) or to a proceeding for the recall of any such grant.
-
-(3) Despite subclause (1) or (2), a Judge may direct that judgments or orders, or documents or files of the kind described in subclause (2), not be accessed without the permission of the court.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.7: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.7: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951266"></a>
 
 #### 3.8 Right of parties to access court file or documents
 
-(1) The parties to a proceeding, and their counsel, may (whether during or after the completion of the proceeding), under the supervision of an officer of the court,—
-
-- (a) search and inspect the court file or any document relating to the proceeding, without payment of a fee; and
-- (b) copy any part or parts of the court file or any document relating to the proceeding on payment of any prescribed fee.
-
-(2) Despite subclause (1), a record of court proceedings in electronic form may be copied only with the permission of the court.
-
-(3) Despite subclause (1), a Judge may direct that the court file or any document relating to the proceeding not be accessed by the parties or their counsel without the permission of the court.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.8: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.8: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951268"></a>
 
 #### 3.9 Access to documents during substantive hearing stage
 
-(1) This rule applies during the hearing of a proceeding (other than the hearing of an interlocutory application) and until—
-
-- (a) the close of the 20th working day after the court has given the final judgment on the proceeding; or
-- (b) the discontinuance of the proceeding before the final judgment is given.
-
-(2) During the period to which this rule applies, any person may access any of the following documents relating to the proceeding:
-
-- (a) any pleading, reference, notice, or application filed in the court:
-- (b) affidavits, depositions, or other written statements admitted into evidence for the purposes of the hearing:
-- (c) documents admitted into evidence for the purposes of the hearing:
-- (d) if any evidence given orally at the hearing has been transcribed, a transcript of that evidence.
-
-(3) Despite subclause (2), a Judge may, on his or her initiative or on request, direct that any document, or part of a document, relating to the proceeding not be accessed without the permission of a Judge.
-
-(4) A request for access to a document under this rule is made informally to the Registrar by letter that—
-
-- (a) identifies the requested document; and
-- (b) gives the reasons for the request.
-
-(5) The following provisions apply when a request for access to a document is made under subclause (4):
-
-- (a) the Registrar must promptly give the parties or their counsel a copy of the request:
-- (b) a party who wishes to object must, before the relevant deadline (within the meaning of [rule 3.10](#DLM6951271)), give written notice of the objection to the Registrar, to the person who made the request, and to the other parties or their counsel:
-- (c) on receipt of an objection, the Registrar must promptly refer the objection and the request to the Judge for determination:
-- (d) unless the document is subject to a restriction stated in subclause (3) or in [rule 3.12](#DLM6951276), the Registrar must promptly give the person who made the request access to the document—
-  - (i) if the Registrar receives no objection before the expiry of the relevant deadline (within the meaning of [rule 3.10](#DLM6951271)); or
-  - (ii) if the parties or their counsel earlier agree that the person be given access to the document:
-- (e) every request that relates to a document that is subject to a restriction stated in subclause (3) or in [rule 3.12](#DLM6951276) is taken to be a request for the permission of a Judge, and must be promptly referred to the Judge by the Registrar.
-
-(6) The Judge may determine an objection referred to the Judge under subclause (5)(c) or a request for permission under subclause (3) or (5)(e) in any manner the Judge considers just.
-
-(7) For the purposes of subclause 2(b) and (c), **admitted into evidence** does not include evidence admitted provisionally.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.9: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.9: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951271"></a>
 
 #### 3.10 Meaning of relevant deadline in rule 3.9
 
-(1) For the purpose of [rule 3.9](#DLM6951268), where a party or counsel receives a copy of a request given to the party or counsel under that rule, **relevant deadline** means whichever of the following times is applicable:
-
-- (a) if the copy of the request is received on a day on which the hearing is proceeding, 3 pm on the first working day after the day on which the copy is received:
-- (b) if the copy of the request is received on any other day, 3 pm on the third working day after the day on which the copy is received.
-
-(2) For the purposes of subclause (1), a person is deemed to receive a request—
-
-- (a) on the day on which it is emailed, faxed, or handed to the person:
-- (b) on the day after the day on which it is posted to the person.
-
-(3) This rule overrides [rule 6.6](#DLM6951513).
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.10: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.10: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951274"></a>
 
 #### 3.11 Access to court files, documents, and formal court record in other cases
 
-If a person is not eligible to access a document, court file, or any part of the formal court record under any of [rules 3.7 to 3.9](#DLM6951264), the person may access the document, court file, or any part of the formal court record with the permission of the court, given on an application made under [rule 3.13](#DLM6951278).
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.11: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.11: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951276"></a>
 
 #### 3.12 Restrictions on access
 
-(1) Any right or permission conferred or given by these rules to access a document, court file, or any part of the formal court record is subject to—
-
-- (a) any enactment, court order, or direction limiting or prohibiting access or publication; and
-- (b) the payment of any prescribed fees for access.
-
-(2) A person may not access a document, court file, or any judgment or order, that relates to a proceeding brought under an enactment specified in subclause (3) unless—
-
-- (a) the person is a party to that proceeding; or
-- (b) the court permits the person to do so.
-
-(3) The enactments are as follows:
-
-- (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660):
-- (b) [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
-- (c) [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276):
-- (d) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
-- (e) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384):
-- (f) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722):
-- (g) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745):
-- (h) [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
-- (i) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027):
-- (j) [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
-- (k) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944):
-- (l) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
-- (m) [Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md#DLM390653):
-- (n) any former provisions corresponding to provisions of any of the Acts mentioned in paragraphs (a) to (m).
-
-(4) A person may search, inspect, or copy a document, court file, or any judgment or order relating to an application under [rule 9.60](#DLM6951924) or [28.4](#DLM6952927) (which relate to the service of New Zealand subpoenas in Australia) only with the leave of a Judge.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.12: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.12: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951278"></a>
 
 #### 3.13 Applications for permission to access documents, court file, or formal court record other than at hearing stage
 
-(1) This rule applies whenever the permission of the court is necessary under these rules and is sought to access a document, court file, or any part of the formal court record, except where access may be sought under [rule 3.9](#DLM6951268).
-
-(2) An application under this rule is made informally to the Registrar by a letter that—
-
-- (a) identifies the document, court file, or part of the formal court record that the applicant seeks to access; and
-- (b) gives the reasons for the application.
-
-(3) The application is heard and determined by a Judge or, if a Judge directs the Registrar to do so, by the Registrar.
-
-(4) On receipt of an application made in accordance with subclause (2), the Judge or Registrar may direct that the person file an interlocutory application or originating application.
-
-(5) The applicant must give notice of the application to any person who is, in the opinion of the Judge or Registrar, adversely affected by the application.
-
-(6) The Judge or Registrar may dispense with the giving of notice under subclause (5) if it would be impracticable to require notice to be given.
-
-(7) The Judge or Registrar may deal with an application on the papers, at an oral hearing, or in any other manner the Judge or Registrar considers just.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.13: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.13: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951280"></a>
 
 #### 3.14 Decisions on applications under rule 3.13
 
-(1) The Judge or Registrar may refuse an application made under [rule 3.13](#DLM6951278) or grant it in whole or in part without conditions or subject to any conditions that the Judge or Registrar thinks appropriate.
-
-(2) A Judge may permit access to a series of files for the purposes of research.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.14: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.14: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951282"></a>
 
 #### 3.15 Review of decisions by Registrar
 
-(1) Any decision by a Registrar under [rule 3.14](#DLM6951280) is subject to review by a Judge on the application of the applicant or any person affected.
-
-(2) [Rule 2.11](#DLM6951241) applies to subclause (1) as if the reference in that rule to a party were a reference to the applicant or any person affected.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.15: inserted, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.15: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951284"></a>
 
 #### 3.16 Matters to be taken into account
 
-In determining an application under [rule 3.13](#DLM6951278), or a request for permission under [rule 3.9](#DLM6951268), or the determination of an objection under that rule, the Judge or Registrar must consider the nature of, and the reasons for, the application or request and take into account each of the following matters that is relevant to the application, request, or objection:
-
-- (a) the orderly and fair administration of justice:
-- (b) the protection of confidentiality, privacy interests (including those of children and other vulnerable members of the community), and any privilege held by, or available to, any person:
-- (c) the principle of open justice, namely, encouraging fair and accurate reporting of, and comment on, court hearings and decisions:
-- (d) the freedom to seek, receive, and impart information:
-- (e) whether a document to which the application or request relates is subject to any restriction under [rule 3.12](#DLM6951276):
-- (f) any other matter that the Judge or Registrar thinks just.
-
 <details><summary>Amendment history</summary>
 
-- Rule 3.16: inserted, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Rule 3.16: revoked, on 1 September 2017, by [rule 19(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6951286"></a>
 
@@ -1119,7 +996,7 @@ In determining an application under [rule 3.13](#DLM6951278), or a request for p
 
 <details><summary>Amendment history</summary>
 
-- Part 3 subpart 3: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Subpart 3: replaced, on 12 June 2009, by [rule 4](../2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -2242,9 +2119,15 @@ If a document is signed,—
 
 (3) Each page after the cover sheet must be numbered consecutively, starting with the number 1.
 
-(4) All sheets of a document must be securely fastened together.
+(4) All sheets of a document must be securely fastened together at the time of filing and service.
 
 1908 No 89 Schedule 2 r 30
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.7(4): amended, on 1 September 2017, by [rule 6](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374012) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951403"></a>
 
@@ -2298,7 +2181,7 @@ All documents presented for filing must have the proper heading of the proceedin
 (1) The heading of a statement of claim, and of any counterclaim intended to be served upon a person other than the plaintiff, must show—
 
 - (a) the number of the proceeding:
-- (b) the registry of the court in which it is filed:
+- (b) the registry of the court in which it is filed, in both English and te reo Māori (*see* [form G 1](#DLM6953087) in Schedule 1, which sets out the name, in both languages, of each registry of the court):
 - (c) if the statement of claim or counterclaim seeks relief in reliance on jurisdiction conferred by an enactment, the title of that enactment:
 - (d) if the relief sought in the statement of claim or counterclaim relates to the validity or interpretation of a will, the name of the testator:
 - (e) if the relief sought in the statement of claim or counterclaim relates to the validity or interpretation of an instrument other than a will, the name of the maker of, or the names of the parties to, the instrument and its date:
@@ -2310,6 +2193,12 @@ All documents presented for filing must have the proper heading of the proceedin
 (3) The names of parties in the heading of a statement of claim must not be repeated in the heading of a counterclaim, which may, for example, refer to the “Plaintiff and First Counterclaim Defendant”.
 
 1908 No 89 Schedule 2 r 36
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.11(1)(b): amended, on 1 September 2017, by [rule 7](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374013) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951409"></a>
 
@@ -2608,6 +2497,73 @@ A plaintiff who wishes to allow a set-off or to give up a portion of the plainti
 A party to a proceeding who sues or is sued in a representative capacity must show in what capacity the party sues or is sued in the statement of claim.
 
 1908 No 89 Schedule 2 r 119
+
+### Striking out proceeding before service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
+
+<a id="DLM7438351"></a>
+
+#### 5.35A Registrar may refer plainly abusive proceeding to Judge before service
+
+(1) This rule applies if a Registrar believes that, on the face of a proceeding tendered for filing, the proceeding is plainly an abuse of the process of the court.
+
+(2) The Registrar must accept the proceeding for filing if it meets the formal requirements for documents set out in [rules 5.3 to 5.16](#DLM6951398).
+
+(3) However, the Registrar may,—
+
+- (a) as soon as practicable after accepting the proceeding for filing, refer it to a Judge for consideration under [rule 5.35B](#DLM7438352); and
+- (b) until a Judge has considered the proceeding under that rule, decline to sign and release the notice of proceeding and attached memorandum for the plaintiff or the applicant (as appropriate) to serve the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.35A: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
+
+<a id="DLM7438352"></a>
+
+#### 5.35B Judge’s powers to make orders and give directions before service
+
+(1) This rule applies if a Judge to whom a Registrar refers a proceeding under [rule 5.35A](#DLM7438351) is satisfied that the proceeding is plainly an abuse of the process of the court.
+
+(2) The Judge may, on his or her own initiative, make an order or give directions to ensure that the proceeding is disposed of or, as the case may be, proceeds in a way that complies with these rules, including (without limitation) an order under [rule 15.1](#DLM6952139) that—
+
+- (a) the proceeding be struck out:
+- (b) the proceeding be stayed until further order:
+- (c) documents for service be kept by the court and not be served until the stay is lifted:
+- (d) no application to lift the stay be heard until the person who filed the proceeding files further documents as specified in the order (for example, an amended statement of claim or particulars of claim).
+
+(3) [Rule 7.43(3)](#DLM6951654) does not apply. However, if a Judge makes an order on the Judge’s own initiative without giving the person who filed the proceeding an opportunity to be heard, the order must contain a statement of that person’s right to appeal against the decision.
+
+(4) A copy of a Judge’s decision to strike out a proceeding must, if practicable, also be served on the person named as a party or, if more than 1 person is named, those persons named as parties to the proceeding.
+
+(5) *See* [rule 2.1(3)(b)](#DLM6951229) concerning the exclusion of the jurisdiction and powers of a Judge under this rule from the jurisdiction and powers of an Associate Judge.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.35B: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
+
+<a id="DLM7438353"></a>
+
+#### 5.35C Requirement for signature and release of proceeding in certain circumstances
+
+The Registrar must, after a Judge has considered a proceeding under [rule 5.35B](#DLM7438352), release the notice of proceeding and attached memorandum for service if—
+
+- (a) the Judge decides not to exercise the discretion in [rule 5.35B](#DLM7438352); or
+- (b) the Judge makes an order or gives directions under which the proceeding must be released for service.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.35C: inserted, on 1 September 2017, by [rule 8](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374014) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951440"></a>
 
@@ -2929,17 +2885,14 @@ A party’s solicitor may not be accepted as surety for a security that the part
 
 (3) A defendant who has filed an appearance may apply to the court to dismiss the proceeding on the ground that the court has no jurisdiction to hear and determine it.
 
-(4) The court hearing an application under subclause (3) must,—
-
-- (a) if it is satisfied that it has no jurisdiction to hear and determine the proceeding, dismiss the proceeding; but
-- (b) if it is satisfied that it has jurisdiction to hear and determine the proceeding, dismiss the application and set aside the appearance.
+(4) *\[Revoked\]*
 
 (5) At any time after an appearance has been filed, the plaintiff may apply to the court by interlocutory application to set aside the appearance.
 
-(6) The court hearing that application must,—
+(6) The court hearing an application under subclause (3) or (5) must,—
 
-- (a) if it is satisfied that it has jurisdiction to hear and determine the proceeding, set aside the appearance; but
-- (b) if it is satisfied that it has no jurisdiction to hear and determine the proceeding, dismiss both the application and the proceeding.
+- (a) if it is satisfied that it has no jurisdiction to hear and determine the proceeding, dismiss the proceeding; and
+- (b) if it does not dismiss the proceeding under paragraph (a), set aside the appearance.
 
 (7) To the extent that an application under this rule relates to service of process effected outside New Zealand under [rule 6.27](#DLM6951554) or [6.28](#DLM6951556), it must be determined under [rule 6.29](#DLM6951557).
 
@@ -2958,6 +2911,8 @@ A party’s solicitor may not be accepted as surety for a security that the part
 
 <details><summary>Amendment history</summary>
 
+- Rule 5.49(4): revoked, on 1 September 2017, by [rule 9(1)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374019) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 5.49(6): replaced, on 1 September 2017, by [rule 9(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374019) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 5.49(7A): inserted, on 11 October 2013, by [rule 11](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502007) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Rule 5.49(8): amended, on 11 November 2013, by [rule 7](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618670) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
@@ -3553,7 +3508,7 @@ Service by a method agreed to in writing by a party is sufficient service on tha
 
 #### 6.8 Substituted service
 
-If reasonable efforts have been made to serve a document by a method permitted or required under these rules, and either the document has come to the knowledge of the person to be served or it cannot be promptly served, the court may—
+(1) If reasonable efforts have been made to serve a document by a method permitted or required under these rules, and either the document has come to the knowledge of the person to be served or it cannot be promptly served, the court may—
 
 - (a) direct—
   - (i) that instead of service, specified steps be taken that are likely to bring the document to the notice of the person to be served; and
@@ -3561,7 +3516,18 @@ If reasonable efforts have been made to serve a document by a method permitted o
 - (b) when steps have been taken for the purpose of bringing, or which have a tendency to bring, the document to the notice of the person on whom it is required to be served, direct that the document be treated as served on that person on a specified date:
 - (c) subject to any conditions that the court thinks just to impose, dispense with service of a document on a person and give to the party by whom the document is required to be served leave to proceed as if the document had been served.
 
+(2) If a direction is given under subclause (1)(a) in respect of a document, the document must be treated as having been served at the place—
+
+- (a) at which the document is likely to have come to the notice of the person to be served; or
+- (b) where that person was or is likely to have been on the happening of the event or the expiry of the time specified under subclause (1)(a)(ii).
+
 1908 No 89 Schedule 2 r 211
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.8(2): inserted, on 1 September 2017, by [rule 10](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374020) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951527"></a>
 
@@ -3918,7 +3884,15 @@ The certificate given under [rule 6.25](#DLM6951551) must be sealed with the sea
 
 (3) When service of process has been validly effected within New Zealand, but New Zealand is not the appropriate forum for trial of the action, the defendant may apply for a stay, or for a dismissal of the proceeding under [rule 15.1](#DLM6952139).
 
+(4) This rule is subject to [section 27(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010 (*see* [rule 5.49(7A)](#DLM6951468)).
+
 1908 No 89 Schedule 2 r 220
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.29(4): inserted, on 1 September 2017, by [rule 11](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374021) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951558"></a>
 
@@ -4047,7 +4021,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (1) An ordinary defended proceeding or a complex defended proceeding—
 
-- (a) is subject to a first case management conference (*see* [rule 7.3](#DLM6951589)):
+- (a) is subject to a first case management review (*see* [rule 7.3](#DLM6951589)):
+- (aa) may be subject to a first case management conference (*see* [rule 7.3A](#DLM7438377)):
 - (b) may be the subject of 1 or more further case management conferences (*see* [rule 7.4](#DLM6951595)):
 - (c) may also be the subject of an issues conference (*see* [rule 7.5](#DLM6951598)):
 - (d) if the proceeding is being, or has been, allocated a hearing or trial date, may be the subject of a pre-trial conference (*see* [rule 7.8](#DLM6951604)).
@@ -4070,6 +4045,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 <details><summary>Amendment history</summary>
 
 - Rule 7.1AA: inserted, on 11 November 2013, by [rule 10](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618645) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Rule 7.1AA(1)(a): replaced, on 1 September 2017, by [rule 12](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374022) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 7.1AA(1)(aa): inserted, on 1 September 2017, by [rule 12](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374022) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 7.1AA(4): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 7.1AA(5): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
@@ -4162,47 +4139,77 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 <a id="DLM6951589"></a>
 
-#### 7.3 First case management conferences
+#### 7.3 First case management review
 
-(1) This rule does not apply if—
+**Application**
+
+(1) This rule applies unless—
 
 - (a) no statement of defence has been filed in a proceeding; or
-- (b) the proceeding is an appeal within [rule 7.14](#DLM6951616).
+- (b) the proceeding is an appeal that falls within [rule 7.14](#DLM6951616).
 
-(2) Unless otherwise ordered by a Judge, the first case management conference for the proceeding must be held on a date fixed by the Registrar that is the first available date not less than 25 working days after the date when the first statement of defence is filed in the proceeding, but, in any event, not less than 50 working days after the filing of the proceeding.
+**Requirements for joint memorandum or separate memoranda**
 
-(3) The agenda for the conference is—
+(2) Not later than 15 working days after the first statement of defence is filed, the parties must file a joint memorandum or each party must file a separate memorandum addressing the following matters:
 
-- (a) the [Schedule 5](#DLM6953330) matters; and
-- (b) the making of a discovery or other order under [rule 8.5](#DLM6951731); and
-- (c) the hearing, and if practicable the disposal, of any outstanding interlocutory application; and
+- (a) the Schedule 5 matters; and
+- (b) the making of a discovery order under [rule 8.5](#DLM6951731); and
+- (c) the hearing and, if practicable, the disposal of any outstanding interlocutory application; and
 - (d) the fixing of—
   - (i) a close of pleadings date; and
-  - (ii) a hearing or trial date for a proceeding classified as an ordinary defended proceeding and the making of appropriate trial directions; and
-  - (iii) a date and arrangements for any further case management, issues, or pre-trial conference; and
-- (e) other appropriate matters that have already been discussed by the parties.
+  - (ii) a trial or hearing date for a proceeding that is classified as an ordinary defended proceeding and the making of appropriate trial directions; and
+  - (iii) a date and arrangements for any further case management conference, issues conference, or pre-trial conference; and
+- (e) other appropriate matters that the parties have already discussed.
 
-(4) The parties must either file a joint memorandum addressing the [Schedule 5](#DLM6953330) matters no later than 10 working days before the conference, or file separate memoranda addressing those matters in accordance with subclause (5).
+**Requirements for separate memoranda**
 
-(5) If separate memoranda are filed, the plaintiff or applicant must file the first memorandum stating that party's position on the matters in [Schedule 5](#DLM6953330). That memorandum must be filed 10 working days before the conference, followed no later than 5 working days before the conference by memoranda from the other parties, each memorandum stating the party's agreement or disagreement with memoranda already filed, and, in the case of disagreement, the reasons for disagreement and the different position contended for.
+(3) The following provisions apply if each party files a separate memorandum:
 
-(6) Memoranda filed under subclause (4) or (5) may also address matters that fall within subclause (3)(e).
+- (a) the plaintiff must file the first memorandum not later than 15 working days after the statement of defence is filed:
+- (b) the plaintiff’s memorandum must state the plaintiff’s position on each of the matters specified in subclause (2):
+- (c) each other party to the proceeding must, not later than 5 working days after the plaintiff files the first memorandum, file a memorandum stating—
+  - (i) whether the party agrees or disagrees with the plaintiff’s statement on each matter; and
+  - (ii) in each case where the party disagrees, the reasons for disagreeing and the different position that the party contends for on the matter.
 
-(7) The joint memorandum referred to in subclause (4) may be combined with any joint memorandum filed in relation to discovery under [rule 8.11](#DLM6951746).
+(4) Separate memoranda filed under subclause (2) may also address matters that fall within subclause (2)(e).
 
-(8) A separate memorandum referred to in subclause (5) may be combined with any separate memorandum filed in relation to discovery under [rule 8.11](#DLM6951746).
+**Judge’s powers on consideration of memorandum or memoranda**
 
-(9) Any memorandum under this subpart may be filed by fax or email transmission.
+(5) The Registrar must, as soon practicable after receiving the joint memorandum or separate memoranda, refer the memorandum or memoranda to a Judge to consider whether each document meets the requirements in subclause (2).
 
-1908 No 89 Schedule 2 r 7.3 prior to 1 February 2013
+(6) The Judge may, if the Judge is satisfied that the memorandum or memoranda meet the requirements in subclause (2),—
+
+- (a) allocate a trial date, in which case the Judge may also give the directions required (if any) to ready the proceeding for trial; or
+- (b) direct that a case management conference or issues conference be held and that there is no requirement for a first case management conference.
+
+(7) A case management conference or issues conference under subclause (6)(b) must be held—
+
+- (a) on the date that the Judge directs; or
+- (b) if the Judge does not give a direction as to the date on which the conference is to be held, within 25 working days after the date on which the Judge directs the Registrar to convene the conference.
+
+(8) A memorandum under this rule may be filed by fax or email.
 
 <details><summary>Amendment history</summary>
 
-- Rule 7.3: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 7.3(4): amended, on 1 July 2013, by [rule 4(1)](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
-- Rule 7.3(5): amended, on 1 July 2013, by [rule 4(2)](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
-- Rule 7.3(5): amended, on 1 July 2013, by [rule 4(3)](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192051) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
-- Rule 7.3(9): inserted, on 1 July 2015, by [rule 6](../2015/102-high-court-amendment-rules-2015.md#DLM6467611) of the High Court Amendment Rules 2015 (LI 2015/102).
+- Rule 7.3: replaced, on 1 September 2017, by [rule 13](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374023) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
+
+<a id="DLM7438377"></a>
+
+#### 7.3A First case management conference
+
+(1) This rule applies if the Judge, after considering the joint memorandum or separate memoranda under [rule 7.3](#DLM6951589), is not satisfied that the memorandum or memoranda meet the requirements in rule 7.3(2).
+
+(2) The Judge may direct the Registrar to convene a first case management conference.
+
+(3) The Registrar must arrange for the first case management conference to be held not later than 15 working days after the Judge directs the Registrar to convene the conference.
+
+(4) The agenda for the first case management conference is the matters specified in [rule 7.3(2)](#DLM6951589).
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.3A: inserted, on 1 September 2017, by [rule 13](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374023) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
 
@@ -4267,6 +4274,11 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (4) In addition to allocating a hearing or trial date under subclause (1) or (2), the Judge must fix a close of pleadings date.
 
+(4A) If the Judge does not fix a date for the close of pleadings under subclause (4), the close of pleadings date is the later of—
+
+- (a) the date that is 60 working days before the hearing or trial date allocated; and
+- (b) the date on which the hearing or trial date is allocated.
+
 (5) It is the duty of all parties to a proceeding for which a date for hearing or trial has been allocated to notify the Registrar, without delay, if the proceeding is settled.
 
 1908 No 89 Schedule 2 rr 7.13, 7.17 prior to 1 February 2013
@@ -4274,6 +4286,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 <details><summary>Amendment history</summary>
 
 - Rule 7.6: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.6(4A): inserted, on 1 September 2017, by [rule 14](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374026) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
 
@@ -4582,24 +4595,37 @@ Any affidavit in support of the application must be filed at the same time as th
 
 #### 7.23 Application without notice
 
-(1) If the applicant wishes the application to be determined without any other party being served (in these rules referred to as an **application without notice**), the applicant must use [form G 32](#DLM6953156).
+(1) A person who wants to make an application to the court and have the application determined without any other party having been served (in these rules referred to as an **application without notice**) must use [form G 32](#DLM6953156).
 
-(2) An application without notice must contain a certificate that—
+(2) An application without notice may be made only—
 
-- (a) uses the words “I certify that this application complies with the rules”; and
-- (b) is personally signed by the applicant’s lawyer.
+- (a) on 1 or more of the following grounds:
+  - (i) that requiring the applicant to proceed on notice would cause undue delay or prejudice to the applicant:
+  - (ii) that the application affects only the applicant:
+  - (iii) that the application relates to a routine matter:
+  - (iv) that an enactment expressly permits the application to be made without serving notice of the application:
+  - (v) that the interests of justice require the application to be determined without serving notice of the application; and
+- (b) if the applicant has made all reasonable inquiries and taken all reasonable steps to ensure that the application and supporting documents contain all material that is relevant to the application, including any defence that might be relied on by any other party and any facts that would support the position of any other party.
 
-(3) The lawyer who signs the certificate must, before signing it, be personally satisfied that—
+(3) An applicant who makes an application without notice must, if the application is of a kind that is likely to be contested if it were made on notice, file a memorandum with the application that sets out—
 
-- (a) the application and every affidavit filed in support of it complies with these rules:
-- (b) the order sought is one that ought to be made:
-- (c) there is a proper basis for seeking the order in an application without notice.
+- (a) the background to the proceeding (including the material facts that relate to the proceeding); and
+- (b) the grounds on which each order is sought; and
+- (c) an explanation of the grounds on which each order is sought without notice; and
+- (d) all information known to the applicant that is relevant to the application, including any known grounds of opposition or defence that any other party might rely on, or any facts that would support opposition to the application or defence of the proceeding by any other party.
 
-(4) The lawyer is responsible to the court for those matters.
+(4) Failure to disclose all relevant matters to the court or to comply with subclause (3) may result in the court—
 
-(5) Despite subclause (2), a Judge may dispense with the certificate if the applicant is unrepresented and justice so requires, and if dispensation is sought, the applicant must state the reasons for the absence of a lawyer’s certificate.
+- (a) dismissing the application; or
+- (b) if 1 or more orders have been made by the court in reliance on the application, rescinding those orders.
 
-1908 No 89 Schedule 2 r 240
+(5) This rule does not apply to an application for a grant of letters of administration without notice (*see* [rule 27.4](#DLM6952857)).
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.23: replaced, on 1 September 2017, by [rule 15](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374027) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951634"></a>
 
@@ -5789,15 +5815,15 @@ Tailored discovery requires a party against whom it is ordered to disclose the d
 
 (1) The parties must, not less than 10 working days before the first case management conference, discuss and endeavour to agree on an appropriate discovery order, and the manner in which inspection will subsequently take place, having addressed the matters in the discovery checklist in accordance with [Part 1](#DLM6953347) of Schedule 9.
 
-(2) The joint memorandum, or separate memoranda, filed under [rule 7.3](#DLM6951589) must, in addition to the matters required to be addressed under rule 7.3(3), set out the terms of the discovery order that the Judge is requested to make and the reasons for a discovery order in those terms.
+(2) The joint memorandum, or separate memoranda, filed under [rule 7.3](#DLM6951589) must, in addition to the matters required to be addressed under rule 7.3(2), set out the terms of the discovery order that the Judge is requested to make and the reasons for a discovery order in those terms.
 
 (3) If the parties agree to vary the listing and exchange protocol set out in [Part 2](#DLM6953353) of Schedule 9, they need advise the Judge only that variation has been agreed, not the details of that variation.
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.11: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.11(2): amended, on 1 September 2017, by [rule 16](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374029) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 8.11(2): amended, on 4 February 2013, by [rule 15(1)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895519) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
-- Rule 8.11(2): amended, on 4 February 2013, by [rule 15(2)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895519) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 
 </details>
 
@@ -6741,7 +6767,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 (4) Every brief—
 
-- (a) must be signed by the witness by whom the brief is made:
+- (a) must be signed by the witness by whom the brief is provided:
 - (b) must be in the words of the witness and not in the words of the lawyer involved in drafting the brief:
 - (c) must not contain evidence that is inadmissible in the proceeding:
 - (d) must not contain any material in the nature of a submission:
@@ -6751,13 +6777,29 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 (5) If the brief does not comply with the requirements of subclause (4) the court, prior to or during the trial, may direct that it not be read in whole or in part, and may make such order as to costs as the court sees fit.
 
-(6) When a brief is served, the party serving it must as soon as practicable advise the Registrar what has been served, upon whom, and the date of service.
+(6) A party intending to call a person as a witness must, if that person has not provided a brief,—
+
+- (a) serve a notice on the other parties to the proceeding informing them that the party intends to call the person as a witness; and
+- (b) include the following information in the notice:
+  - (i) the name of the intended witness:
+  - (ii) the steps that have been taken to obtain a brief from the intended witness:
+  - (iii) the reasons for the intended witness not providing a brief:
+  - (iv) an explanation of the relevance of the evidence of the intended witness:
+  - (v) details of the evidence that the party expects the intended witness to give.
+
+(7) At the trial or hearing, the person called as a witness must give his or evidence in accordance with [rules 9.10](#DLM6951854) and [9.12](#DLM6951858), subject to any directions that the court may give or any terms or conditions that the court may specify.
+
+(8) The party serving a brief or a notice under subclause (6) must, as soon as practicable after the brief or notice is served, advise the Registrar of what the party has served, on whom it was served, and the date of service.
 
 1908 No 89 Schedule 2 r 9.4 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Rule 9.7: replaced, on 4 February 2013, by [rule 20](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 9.7(4)(a): amended, on 1 September 2017, by [rule 17(1)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.7(6): replaced, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.7(7): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.7(8): inserted, on 1 September 2017, by [rule 17(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374030) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
 
@@ -7835,19 +7877,26 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 (1) Exhibits to an affidavit—
 
 - (a) must be marked, in each case, with a distinguishing letter or number; and
-- (b) must be annexed to the affidavit—
+- (b) must be annexed to the affidavit at the time of filing and service—
   - (i) if this is practicable; and
   - (ii) if none of them exceed international size A4; and
 - (c) must, in each case, be identified by a note made on it and signed by the taker.
 
 (2) Exhibits that are not annexed to the affidavit must, subject to subclause (3), be filed with the affidavit in a separate bundle, which bundle must—
 
-- (a) be securely bound; and
+- (a) be securely bound at the time of filing and service; and
 - (b) include a sheet bearing a proper heading, endorsement, and subscription.
 
 (3) If the size, shape, or nature of an exhibit makes it impracticable to comply with subclause (1)(b) or (2), that exhibit must have firmly affixed to it a sheet bearing a proper heading, endorsement, and subscription.
 
 1908 No 89 Schedule 2 r 511
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.77(1)(b): amended, on 1 September 2017, by [rule 18(1)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374031) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.77(2)(a): amended, on 1 September 2017, by [rule 18(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374031) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951959"></a>
 
@@ -7916,27 +7965,27 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 #### 9.85 Authority to take affidavits in New Zealand
 
-(1) An affidavit may be sworn in New Zealand before a solicitor of the court or a Registrar or a Justice of the Peace.
+(1) An affidavit may be sworn in New Zealand before a lawyer or a Registrar or a Justice of the Peace.
 
-(2) No affidavit, other than one sworn in respect of a non-contentious proceeding, may be read or used if it was sworn before a solicitor who, at the time of taking it, was acting as—
-
-- (a) the solicitor of a party to the proceeding; or
-- (b) a partner in, or a solicitor employed or engaged by, the firm of the solicitor of a party to the proceeding; or
-- (c) the agent of the solicitor of a party to the proceeding.
+(2) An affidavit that is sworn before a lawyer who lacks, or may appear to lack, the necessary independence may not be read or used without the leave of the court, except if the affidavit is sworn in respect of a non-contentious proceeding.
 
 (3) Subclause (2) overrides subclause (1).
 
-(4) In this rule,—
-
-**Registrar** includes—
+(4) In this rule, **Registrar** includes—
 
 - (a) a Deputy Registrar of the High Court:
-- (b) a Registrar of a District Court:
-- (c) a Deputy Registrar of a District Court
-
-**solicitor** means a person enrolled as a barrister and solicitor of the High Court.
+- (b) a Registrar of the District Court:
+- (c) a Deputy Registrar of the District Court.
 
 1908 No 89 Schedule 2 r 521
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.85(1): amended, on 1 September 2017, by [rule 19(1)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374032) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.85(2): replaced, on 1 September 2017, by [rule 19(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374032) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 9.85(4): replaced, on 1 September 2017, by [rule 19(3)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374032) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6951971"></a>
 
@@ -9143,7 +9192,7 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 #### 14.2 Principles applying to determination of costs
 
-The following general principles apply to the determination of costs:
+(1) The following general principles apply to the determination of costs:
 
 - (a) the party who fails with respect to a proceeding or an interlocutory application should pay costs to the party who succeeds:
 - (b) an award of costs should reflect the complexity and significance of the proceeding:
@@ -9153,7 +9202,18 @@ The following general principles apply to the determination of costs:
 - (f) an award of costs should not exceed the costs incurred by the party claiming costs:
 - (g) so far as possible the determination of costs should be predictable and expeditious.
 
+(2) Despite subclause (1)(f), costs for legal professional services provided in relation to a proceeding may be awarded to a party under this Part even though the services are provided under a conditional fee agreement.
+
+(3) In subclause (2), **conditional fee agreement** means an agreement under which a party to a proceeding and a person who provides legal professional services agree that the party to the proceeding is liable for payment of some or all of the person’s fees and expenses depending on the outcome of the proceeding.
+
 1908 No 89 Schedule 2 r 47
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.2(2): inserted, on 1 September 2017, by [rule 20](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374034) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 14.2(3): inserted, on 1 September 2017, by [rule 20](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374034) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6952106"></a>
 
@@ -9351,7 +9411,21 @@ Costs may be determined by a Judge or an Associate Judge other than the one who 
 - (a) call for a report or an assessment from a professional organisation or otherwise; and
 - (b) make any incidental order considered just, including an order as to the cost of that report or assessment.
 
+(6) Where an expert witness provides services in relation to a proceeding, disbursements in respect of the witness’s fees and expenses may be included in costs awarded under this Part even though the services are provided under a conditional fee agreement.
+
+(7) In subclause (6), **conditional fee agreement** has the same meaning as in [rule 14.2(3)](#DLM6952105), except that the reference to legal professional services must be read as if it were a reference to expert witness services.
+
+(8) Nothing in subclause (6) affects the application of subclauses (3) to (5).
+
 1908 No 89 Schedule 2 r 48H
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.12(6): inserted, on 1 September 2017, by [rule 21](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374037) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 14.12(7): inserted, on 1 September 2017, by [rule 21](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374037) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 14.12(8): inserted, on 1 September 2017, by [rule 21](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374037) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6952125"></a>
 
@@ -12024,7 +12098,7 @@ Applications to the court under the following enactments must be made by origina
 - (a) the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 and [clause 5](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 of that Act):
 - (b) [section 21(1)(a) and (b)](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309939) and [Parts 3](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309953), [4](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309966), and [5](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309982) of the Charitable Trusts Act 1957:
 - (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), and [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
-- (d) [sections 34](../../../act/public/2006/38-coroners-act-2006.md#DLM377556), [41](../../../act/public/2006/38-coroners-act-2006.md#DLM377574), [95](../../../act/public/2006/38-coroners-act-2006.md#DLM377840), [97](../../../act/public/2006/38-coroners-act-2006.md#DLM377842), and [126](../../../act/public/2006/38-coroners-act-2006.md#DLM377880) of the Coroners Act 2006:
+- (d) [sections 34](../../../act/public/2006/38-coroners-act-2006.md#DLM377556), [41](../../../act/public/2006/38-coroners-act-2006.md#DLM377574), [75](../../../act/public/2006/38-coroners-act-2006.md#DLM377817), [95](../../../act/public/2006/38-coroners-act-2006.md#DLM377840), [97](../../../act/public/2006/38-coroners-act-2006.md#DLM377842), and [126](../../../act/public/2006/38-coroners-act-2006.md#DLM377880) of the Coroners Act 2006:
 - (e) [sections 58](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the Corporations (Investigation and Management) Act 1989:
 - (ea) [sections 32](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559905) and [33](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559907) of the Cultural Property (Protection in Armed Conflict) Act 2012:
 - (f) [section 166E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
@@ -12059,6 +12133,7 @@ Applications to the court under the following enactments must be made by origina
 <details><summary>Amendment history</summary>
 
 - Rule 19.2(c): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 19.2(d): amended, on 1 September 2017, by [rule 22](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374039) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 19.2(ea): inserted, on 1 July 2013, by [rule 4](../2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193613) of the High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/196).
 - Rule 19.2(g): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 19.2(k): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -13534,9 +13609,15 @@ This subpart has effect subject to provisions in Orders in Council made under [s
 
 (1) An application for registration must be made by originating application in [form G 30](#DLM6953154), and [Part 19](#DLM6952397) applies except so far as it is modified by or inconsistent with this subpart.
 
-(2) The application may be made without notice to the judgment debtor, and if so made the requirement of certification in [rule 7.23](#DLM6951632) applies.
+(2) The application may be made without notice to the judgment debtor.
 
 1908 No 89 Schedule 2 r 729
+
+<details><summary>Amendment history</summary>
+
+- Rule 23.4(2): amended, on 1 September 2017, by [rule 23](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374040) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6952580"></a>
 
@@ -16247,13 +16328,9 @@ An application for a grant is made by—
 
 (2) [Rule 5.36](#DLM6951441) does not apply to the application.
 
-(3) The application is headed in the same way as [form PR 1](#DLM6953206).
+(3) The application must be made in [form PR 1AA](#DLM7439025).
 
-(4) A lawyer may give the certificate required by [rule 7.23(2)](#DLM6951632), even though he or she—
-
-- (a) is one of the witnesses to the will that the application is about; or
-- (b) is named as an executor in the will; or
-- (c) is an executor of the will according to its tenor.
+(4) *\[Revoked\]*
 
 (5) If the applicant knew the deceased or knows about the deceased’s death personally, the applicant must file an affidavit in whichever is appropriate of [forms PR 1 to PR 6](#DLM6953206) to prove the deceased’s death.
 
@@ -16264,7 +16341,7 @@ An application for a grant is made by—
 
 (7) If the application is for a grant of probate or a grant of letters of administration with the will annexed, the applicant must file an affidavit in [form PR 1](#DLM6953206) or [PR 2](#DLM6953209) to prove the validity of the will that the application is about.
 
-(8) The procedure for dealing with the application is the same as for an application without notice under [rules 7.19](#DLM6951628) and [7.23](#DLM6951632), subject to this Part.
+(8) *\[Revoked\]*
 
 (9) A form presented for filing under this rule is not invalid just because it contains minor differences from a prescribed form as long as the form still has the same effect and is not misleading.
 
@@ -16272,7 +16349,9 @@ An application for a grant is made by—
 
 <details><summary>Amendment history</summary>
 
-- Rule 27.4(4): amended, on 1 January 2011, by [rule 12](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329033) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Rule 27.4(3): replaced, on 1 September 2017, by [rule 24(1)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374041) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 27.4(4): revoked, on 1 September 2017, by [rule 24(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374041) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 27.4(8): revoked, on 1 September 2017, by [rule 24(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374041) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
 
@@ -16382,17 +16461,26 @@ An application for a grant is made by—
 
 #### 27.10 Where application is filed
 
-(1) This rule applies to an application, and all other documents, filed under this Part.
+(1) An application without notice under [rule 27.4](#DLM6952857) and all documents relating to that application must be filed in the registry of the court at Wellington (irrespective of where the deceased resided immediately before he or she died).
 
-(2) Irrespective of the place where the deceased died, the application and documents must be filed in the registry of the court at Wellington.
+(2) An application in solemn form under [rule 27.6](#DLM6952861) and all documents relating to that application must be filed in the registry of the court nearest to where the deceased resided immediately before he or she died.
 
-(3) If an application or a document is filed in the wrong registry of the court, the court may order the transfer of the application or document to the proper registry.
+(3) If the deceased did not reside in New Zealand when he or she died and his or her property is situated in only 1 place in New Zealand, the application and documents must be filed in the registry of the court nearest, by the most practicable route, to the place where his or her property is situated.
 
-1908 No 89 Schedule 2 r 643
+(4) If the deceased did not reside in New Zealand when he or she died and his or her property is situated in more than 1 place in New Zealand, the application and documents must be filed in the registry of the court at Wellington or a registry specified under subclause (6).
+
+(5) If the deceased did not reside in New Zealand when he or she died and left no property in New Zealand, the application and documents must be filed in the registry of the court at Wellington or a registry specified under subclause (6).
+
+(6) If subclause (4) or (5) applies,—
+
+- (a) the applicant may make an interlocutory application for an order specifying the registry of the court in which the application and documents are to be filed; and
+- (b) the court may make an order specifying the registry.
+
+(7) If an application or a document is filed in the wrong registry of the court, the court may order the transfer of the application or document to the appropriate registry.
 
 <details><summary>Amendment history</summary>
 
-- Rule 27.10: replaced, on 4 June 2013, by [rule 4](../2013/128-high-court-amendment-rules-2013.md#DLM5049407) of the High Court Amendment Rules 2013 (SR 2013/128).
+- Rule 27.10: replaced, on 1 September 2017, by [rule 25](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374042) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
 
@@ -16469,7 +16557,7 @@ An application for a grant is made by—
 (1) This rule applies to the following registrars:
 
 - (a) all Registrars; and
-- (b) all Senior Deputy Registrars in the Auckland registry; and
+- (b) all Senior Deputy Registrars; and
 - (c) no other deputy registrars.
 
 (2) The registrars have the powers of the court under—
@@ -16494,6 +16582,7 @@ An application for a grant is made by—
 
 <details><summary>Amendment history</summary>
 
+- Rule 27.14(1)(b): amended, on 1 September 2017, by [rule 26](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374044) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 27.14(2)(g): amended, on 1 January 2011, by [rule 13(1)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Rule 27.14(2)(l): amended, on 1 January 2011, by [rule 13(2)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Rule 27.14(2)(m): inserted, on 1 January 2011, by [rule 13(2)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
@@ -17341,6 +17430,144 @@ The Registrar at the registry at which a document or thing is produced in compli
 (5) Unless the court otherwise orders, the costs incurred in giving the evidence or making the submissions by video link or telephone conference and transmitting the evidence or submissions in accordance with a direction given under this rule must be paid by the applicant.
 
 1908 No 89 Schedule 2 r 446ZC
+
+<a id="DLM7440614"></a>
+
+## Part 29 Commercial panel
+
+<details><summary>Amendment history</summary>
+
+- Part 29: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+
+</details>
+
+<a id="DLM7440615"></a>
+
+#### 29.1 Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**commercial panel** means the commercial panel of the High Court established by [section 19(1)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759326) of the Senior Courts Act 2016
+
+**defendant** means a party against whom a proceeding is brought
+
+**panel Judge** means a High Court Judge assigned to the commercial panel by the Chief High Court Judge in accordance with [section 19(4)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759326) of the Senior Courts Act 2016
+
+**plaintiff** means a party commencing a proceeding
+
+**proceeding** means a proceeding commenced by a statement of claim or an originating application that is one of the types of proceedings specified in the [Senior Courts (High Court Commercial Panel) Order 2017](../2017/199-senior-courts-high-court-commercial-panel-order-2017.md#DLM7380600) in accordance with [section 19(2)(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759326) of the Senior Courts Act 2016.
+
+(2) In this Part,—
+
+- (a) every reference to a plaintiff must be read as including a reference to an applicant in respect of an originating application and every reference to a statement of claim must be read as including a reference to an originating application; and
+- (b) every reference to a defendant must be read as including a reference to a respondent in respect of an originating application and every reference to a statement of defence must be read as including a reference to a notice of opposition to an originating application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 29.1: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+
+</details>
+
+<a id="DLM7440626"></a>
+
+#### 29.2 Procedure for assignment of panel Judge
+
+**Plaintiff nominating proceeding for assignment**
+
+(1) A plaintiff may, on commencing a proceeding, nominate that the proceeding be dealt with by a panel Judge.
+
+(2) A plaintiff makes a nomination under this rule by—
+
+- (a) filing and serving, with the statement of claim, a memorandum setting out the grounds for the nomination; and
+- (b) endorsing the words “Commercial Panel” on the first page of the statement of claim, opposite the number of the proceeding (or, if that number is yet to be allocated, the position where that number is to appear in accordance with [form G 1](#DLM6953087) in Schedule 1 of the High Court Rules 2016).
+
+(3) A defendant who is served with a memorandum under this rule must, on filing a statement of defence, file and serve a memorandum stating—
+
+- (a) whether the defendant consents to or opposes a panel Judge dealing with the proceeding; and
+- (b) if the defendant opposes a panel Judge dealing with the proceeding, the defendant’s grounds for opposing.
+
+**Defendant nominating proceeding for assignment**
+
+(4) A defendant may, on filing a statement of defence in a proceeding, nominate that a panel Judge deal with the proceeding if the plaintiff has not filed and served a memorandum under subclause (2).
+
+(5) A defendant nominates that a panel Judge deal with the proceeding by filing and serving a memorandum setting out the grounds for the nomination and endorsing the first page of the statement of defence in the same manner as provided in subclause (2).
+
+(6) A plaintiff must, not later than 5 working days after service of the defendant’s memorandum, file and serve a memorandum stating—
+
+- (a) whether the plaintiff consents to or opposes a panel Judge dealing with the proceeding; and
+- (b) if the plaintiff opposes a panel Judge dealing with the proceeding, the plaintiff’s grounds for opposing.
+
+**Procedure for decision**
+
+(7) The Registrar must refer a memorandum filed under this rule to the Chief High Court Judge to decide whether to assign a panel Judge to the proceeding.
+
+(8) The Chief High Court Judge may convene a hearing on the matter or may make a decision on the papers.
+
+<details><summary>Amendment history</summary>
+
+- Rule 29.2: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+
+</details>
+
+<a id="DLM7440627"></a>
+
+#### 29.3 Cancellation of assignment
+
+(1) The Chief High Court Judge may, at any time, on the application of a party to the proceeding or on the Chief High Court Judge’s own initiative, cancel the assignment of a panel Judge to a proceeding.
+
+(2) The Chief High Court Judge, on cancelling an assignment, must give directions as to the future conduct of the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Rule 29.3: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+
+</details>
+
+<a id="DLM7440628"></a>
+
+#### 29.4 Heading of documents
+
+If a panel Judge is assigned to a proceeding, the heading of every document filed or issued in the proceeding must show the words “Commercial Panel” in the place specified in [rule 29.2(2)(b)](#DLM7440626).
+
+<details><summary>Amendment history</summary>
+
+- Rule 29.4: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+
+</details>
+
+<a id="DLM7440629"></a>
+
+#### 29.5 Registry for filing and registry for hearings
+
+(1) A panel Judge may undertake case management of proceedings assigned to the Judge (in the Judge’s capacity as a panel Judge) in the registry of the court in which the Judge is based.
+
+(2) A panel Judge may give any directions that the Judge thinks necessary to minimise any difficulties caused to a party as a result of the distance of the party from the registry of the court at which the panel Judge is based.
+
+(3) In a proceeding to which a panel Judge is assigned,—
+
+- (a) all documents must be filed in the registry of the court in which the proceeding was originally filed; and
+- (b) the substantive hearing of the proceeding must be held in the registry of the court in which the proceeding was originally filed, unless the panel Judge directs otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Rule 29.5: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+
+</details>
+
+<a id="DLM7440630"></a>
+
+#### 29.6 Application of other rules
+
+Other Parts of these rules, including rules relating to case management, apply to proceedings that a panel Judge deals with under this Part—
+
+- (a) subject to any directions of the panel Judge; and
+- (b) except to the extent that the rules are modified by or are inconsistent with the Act or this Part.
+
+<details><summary>Amendment history</summary>
+
+- Rule 29.6: inserted, on 1 September 2017, by [rule 4](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380508) of the High Court Rules 2016 (Commercial Panel) Amendment Rules 2017 (LI 2017/192).
+
+</details>
 
 <a id="DLM6952938"></a>
 
@@ -18589,7 +18816,11 @@ If you choose to affirm, change “sworn” to “affirmed” where it occurs in
 
 In the High Court of New Zealand
 
-\[*Name of registry*\] Registry
+\*\[*Name of registry in English. Select from the table below.*\] Registry
+
+I Te Kōti Matua O Aotearoa
+
+\[*Name of registry in te reo Māori. Select from the table below.*\] Rohe
 
 No: \[*number of proceeding*\]
 
@@ -18618,6 +18849,36 @@ And \[*full name, place of residence, occupation*\]
 And \[*full name, place of residence, occupation*\]
 
 (counterclaim defendant)
+
+###### Names of registries
+
+| **Name of registry in English** | **Name of registry in te reo Māori** |
+| --- | --- |
+| Auckland | Tāmaki Makaurau |
+| Blenheim | Waiharakeke |
+| Christchurch | Ōtautahi |
+| Dunedin | Ōtepoti |
+| Gisborne | Tūranganui-a-Kiwa |
+| Greymouth | Māwhera |
+| Hamilton | Kirikiriroa |
+| Invercargill | Waihōpai |
+| Masterton | Te Whakaoriori |
+| Napier | Ahuriri |
+| Nelson | Whakatū |
+| New Plymouth | Ngāmotu |
+| Palmerston North | Te Papaiōea |
+| Rotorua | Te Rotorua-nui-ā-Kahu |
+| Tauranga | Tauranga Moana |
+| Timaru | Te Tihi-ō-Maru |
+| Wellington | Te Whanganui-ā-Tara |
+| Whanganui | Whanganui |
+| Whangarei | Whāngarei Terenga Parāoa |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 1: replaced, on 1 September 2017, by [rule 27(1)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374045) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
 
 <a id="DLM6953088"></a>
 
@@ -20216,30 +20477,50 @@ Signature:
 ###### This document notifies you that—
 
 - (1) The applicant, \[*name, place of residence, occupation*\], applies for an order/orders\* \[*specify orders sought, numbering them if more than 1*\].
-- (2) The grounds on which each order is sought are as follows: \[*specify concisely the grounds on which each order is sought*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The grounds on which each order is sought are as follows: \[*specify concisely the grounds on which each order is sought*\]/set out in the accompanying memorandum\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (3) The application is made in reliance on \[*specify any particular provision of an enactment, principle of law, or judicial decision relied on*\].
+- (4) The application is made without notice to any other party on the following ground(s):\*
+  - (a) that requiring the applicant to proceed on notice would cause undue delay or prejudice to the applicant:
+  - (b) that the application affects only the applicant:
+  - (c) that the application relates to a routine matter:
+  - (d) that an enactment expressly permits the application to be made without serving notice of the application:
+  - (e) that the interests of justice require the application to be determined without serving notice of the application.
 
-###### I certify that this application complies with the rules.\*
+  |  |
+  | --- |
+  | \*Select the ground or grounds that are applicable. At least one of the grounds must apply. |
 
-|  |
-| --- |
-| \*This certificate may be dispensed with if a Judge so orders under [rule 7.23(5)](#DLM6951632). If dispensation is sought, the reasons for the absence of a lawyer’s certificate must be stated. |
+- (5) I certify that—
+  - (a) the grounds set out in paragraph 4 on which the application relies are made out; and
+  - (b) all reasonable inquiries and all reasonable steps have been made or taken to ensure that the application contains all relevant information, including any opposition or defence that might be relied on by any other party, or any facts that would support the position of any other party.
 
 Date:
 
 Signature:
 
-(solicitor for applicant/counsel for applicant/applicant\*)
+(applicant *or* solicitor/counsel\* for applicant)
+
+Phone number:
+
+(applicant *or* solicitor/counsel\* for applicant)
 
 |  |
 | --- |
 | \*Select one. |
 
-\[*Telephone number*\]
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 32: amended, on 1 January 2011, by [rule 27](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329051) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 1 form G 32: replaced, on 1 September 2017, by [rule 27(2)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374045) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 
 </details>
 
@@ -21405,6 +21686,97 @@ Signature:
 
 **Note:** Please carefully read the memorandum attached to this notice.
 
+<a id="DLM7439025"></a>
+
+### PR 1AA Application without notice for obtaining grant of probate/letters of administration with the will annexed/letters of administration on intestacy\*
+
+[r 27.4(3)](#DLM6952857)
+
+|  |
+| --- |
+| \*Select one. |
+
+In the High Court of New Zealand
+
+\[*Name of registry*\] Registry
+
+No: \[*number of proceeding*\]
+
+In the estate of \[*full name, place of residence, occupation*\] (deceased)
+
+###### To the Registrar of the High Court at Wellington
+
+This document notifies you that—
+
+- (1) *For this paragraph select the statement that applies.*
+
+**Statement A**
+
+- The applicant(s) \[*name, place of residence, occupation*\] applies/apply\* for an order that probate of the will of the deceased be granted to the applicant(s)\*/applies/apply\* for the following orders:\* \[*list the orders being sought*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement B**
+
+- The applicant(s) \[*name, place of residence, occupation*\] applies/apply\* for an order that letters of administration with the will annexed of the estate of the deceased be granted to the applicant(s)\*/applies/apply\* for the following orders:\* \[*list the orders being sought*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement C**
+
+- The applicant(s) \[*name, place of residence, occupation*\] applies/apply\* for an order that letters of administration of the estate of the deceased be granted to the applicant(s)\*/applies/apply\* for the following orders:\* \[*list the orders being sought*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The grounds on which the order/each order\* is sought are as follows: \[*specify concisely the grounds on which the order/each order\* is sought. If more than 1, list each one or list them all*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) The application is made in reliance on [section 5](../../../act/public/1969/52-administration-act-1969.md#DLM392690) of the Administration Act 1969 and [rule 27.4](#DLM6952857) of the High Court Rules 2016 \[*specify any other particular provision of an enactment, principle of law, or judicial decision relied on*\].
+- (4) The application is made without notice to any other person on the following grounds: \[*select grounds that apply*\]
+  - (a) the application affects only the applicant:
+  - (b) other persons who have an equal or higher entitlement to apply have been given notice of or have consented to the application:
+  - (c) [rule 27.5](#DLM6952859) of the High Court Rules 2016 applies and the application contains proof of each matter stated in rule 27.5(3) of the High Court Rules 2016:
+  - (d) the application relates to a routine matter.
+
+Date:
+
+Signature:
+
+(applicant(s) *or* solicitor/counsel(s)\* for applicant(s))
+
+Name of signatory: \[*please print legibly*\]
+
+This application is filed by:
+
+\[*name of solicitor*\]
+
+(solicitor for the applicant(s))
+
+of \[*name of firm*\]
+
+PO Box and DX numbers:
+
+Place:
+
+Telephone and fax numbers, email address:
+
+Physical street address:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form PR 1AA: inserted, on 1 September 2017, by [rule 27(3)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374045) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+
+</details>
+
 <a id="DLM6953206"></a>
 
 ### PR 1 Affidavit for obtaining grant of probate
@@ -21832,10 +22204,10 @@ I/We\*, \[*full name, place of residence, occupation*\], swear/severally swear/s
   | \*Select one. |
 
 - (12) *Omit this paragraph if it does not apply.*
-- I am the deceased’s surviving spouse/surviving civil union partner/surviving de facto partner/former spouse/former civil union partner/former de facto partner\*.
-- I am still a beneficiary under the will.
-- I have not ceased to be a beneficiary under the will under [section 19](../../../act/public/2007/36-wills-act-2007.md#DLM413529) of the Wills Act 2007 \[*if the will was made on or after 1 November 2007*\]/section 19, as modified by [section 40(2)(q)](../../../act/public/2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007 \[*if the will was made before 1 November 2007*\]\*.
-- I have not ceased to be a beneficiary under the will under [section 61](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976. I chose option B under section 61. I lodged a notice of choice of option under [section 65(2)(c)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441994) in this court on \[*date*\]. A copy is attached and marked “\[*specify*\]”.
+- I am the deceased’s surviving spouse/surviving civil union partner/surviving de facto partner\*.
+- I am a beneficiary under the will.
+- \[*in the case of a surviving spouse or surviving civil union partner*\] I have not ceased to be a beneficiary under the will under [section 19](../../../act/public/2007/36-wills-act-2007.md#DLM413529) of the Wills Act 2007 \[*if the will was made on or after 1 November 2007*\]/section 19, as modified by [section 40(2)(q)](../../../act/public/2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007 \[*if the will was made before 1 November 2007*\]\*.
+- \[*in every case*\] I have not ceased to be a beneficiary under the will under [section 61](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976. I choose option B under section 61. I lodged a notice of choice of option under [section 65(2)(c)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441994) of that Act in this court on \[*date*\]/at the same time as I filed this application\*. A copy is attached and marked \[*specify*\].
 
   |  |
   | --- |
@@ -21932,6 +22304,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form PR 2: replaced, on 1 January 2011, by [rule 22](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 1 form PR 2: amended, on 1 September 2017, by [rule 27(4)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374045) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Schedule 1 form PR 2: amended, on 4 June 2013, by [rule 7](../2013/128-high-court-amendment-rules-2013.md#DLM5049411) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -21993,7 +22366,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 - I am the surviving spouse/civil union partner\* of the deceased. I am entitled to succeed on the intestacy. My beneficial interest in the estate is not affected—
   - (a) \[*in the case of a surviving spouse*\] by section 12(2) of the Matrimonial Proceedings Act 1963 (as applied by [section 191(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42217) of the Family Proceedings Act 1980); or
   - (b) \[*in the case of a surviving spouse or surviving civil union partner*\] by [section 26(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40256) of the Family Proceedings Act 1980; or
-  - (c) \[*in every case*\] by the choice I have made between option A and option B, under [section 61](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976, because I have chosen option B and I lodged a notice of choice of option in accordance with [section 65(2)(c)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441994) of that Act in this court on \[*date*\]. A copy is attached and marked “\[*specify*\]”.
+  - (c) \[*in every case*\] by the choice I make between option A and option B, under [section 61](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976, because I choose option B under section 61 and I lodged a notice of choice of option under [section 65(2)(c)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441994) of that Act in this court on \[*date*\]/at the same time as I filed this application\*. A copy is attached and marked \[*specify*\].
 
     |  |
     | --- |
@@ -22002,7 +22375,14 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 |  |  |
 | --- | --- |
 | *Statement B* |  |
-| (a) | I am the surviving de facto partner of the deceased. I am entitled to succeed on the intestacy. My beneficial interest in the estate is not affected by the choice I have made between option A and option B, under [section 61](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976, because I have chosen option B and I lodged a notice of choice of option in accordance with [section 65(2)(c)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441994) of that Act in this court on \[*date*\]. A copy is attached and marked “\[*specify*\]”. |
+| (a) | I am the surviving de facto partner of the deceased. I am entitled to succeed on the intestacy. My beneficial interest in the estate is not affected by the choice I make between option A and option B, under [section 61](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441977) of the Property (Relationships) Act 1976, because I choose option B under section 61 and I lodged a notice of choice of option under [section 65(2)(c)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441994) of that Act in this court on \[*date*\]/at the same time as I filed this application\*. A copy is attached and marked \[*specify*\]. |
+
+|  |
+| --- |
+| \*Select one. |
+
+|  |  |
+| --- | --- |
 | (b) | My interest is not affected by [section 77B](../../../act/public/1969/52-administration-act-1969.md#DLM393317) of the Administration Act 1969 (which negates the beneficial interest of a surviving de facto partner to a relationship of short duration in some circumstances \[*if you claim that section 77B(2) applies, state the facts supporting your claim*\]. |
 
 - (7) *For this paragraph select the statement that applies.*
@@ -22122,6 +22502,8 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form PR 3: replaced, on 1 January 2011, by [rule 22](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 1 form PR 3: amended, on 1 September 2017, by [rule 27(5)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374045) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Schedule 1 form PR 3: amended, on 1 September 2017, by [rule 27(6)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374045) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Schedule 1 form PR 3: amended, on 4 June 2013, by [rule 8](../2013/128-high-court-amendment-rules-2013.md#DLM5049412) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -24701,13 +25083,13 @@ This notice is issued by \[*name and address of judgment creditor*\] in person b
 | --- |
 | \*Select one. |
 
-**Note**: The amount claimed for costs in paragraph 2 must be determined as if the proceeding were a category 2 proceeding specified in [Schedule 2](#DLM6953317) of the High Court Rules and the time allocation were the time allocation for item 17 and band B specified in [Schedule 3](#DLM6953320) of the High Court Rules.
+**Note**: The amount claimed for costs in paragraph 2 must be determined as if the proceeding were a category 2 proceeding specified in [Schedule 2](#DLM6953317) of the High Court Rules and the time allocation were the time allocation for item 44 and band B specified in [Schedule 3](#DLM6953320) of the High Court Rules.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form B 2: amended, on 1 September 2017, by [rule 27(7)](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374045) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Schedule 1 form B 2: amended, on 1 July 2013, by [rule 21](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192033) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(2)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
-- Schedule 1 form B 2: amended, on 1 January 2011, by [rule 35(3)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329059) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -25477,6 +25859,8 @@ Deputy Registrar
 
 - (1) An expert witness has an overriding duty to assist the court impartially on relevant matters within the expert’s area of expertise.
 - (2) An expert witness is not an advocate for the party who engages the witness.
+- (2A) If an expert witness is engaged under a conditional fee agreement, the expert witness must disclose that fact to the court and the basis on which he or she will be paid.
+- (2B) In subclause 2A, **conditional fee agreement** has the same meaning as in [rule 14.2(3)](#DLM6952105), except that the reference to legal professional services must be read as if it were a reference to expert witness services.
 
 <a id="DLM6953327"></a>
 
@@ -25505,6 +25889,8 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 2A: inserted, on 1 September 2017, by [rule 28](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374049) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Schedule 4 clause 2B: inserted, on 1 September 2017, by [rule 28](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374049) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Schedule 4 clause 7: replaced, on 1 December 2009, by [rule 10](../2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486514) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
 
 </details>
@@ -26004,6 +26390,12 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193): [rule 19](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893)
+
+[High Court Rules 2016 (Commercial Panel) Amendment Rules 2017](../2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md#DLM7380500) (LI 2017/192)
+
+[High Court Rules 2016 Amendment Rules (No 2) 2017](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374000) (LI 2017/191)
 
 [High Court Rules 2016 Amendment Rules 2017](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125500) (LI 2017/27)
 
