@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 13 October 2003
 
@@ -3995,7 +3995,7 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
 
 (3) An application made by the Commission for an order under [section 93](#DLM213172) or [94A](#DLM6503174) may be made on behalf of a person or a class of persons.
 
-(4) Nothing in [section 93](#DLM213172) or [94A](#DLM6503174) or this section limits or affects the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(4) Nothing in [section 93](#DLM213172) or [94A](#DLM6503174) or this section limits or affects [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
@@ -4004,6 +4004,7 @@ The court may make all or any of the orders referred to in [section 94](#DLM2131
 - Section 95(1): amended, on 6 June 2015, by [section 62(1)(c)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 95(2): replaced, on 6 June 2015, by [section 62(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 95(3): amended, on 6 June 2015, by [section 62(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 95(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 95(4): amended, on 6 June 2015, by [section 62(4)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109161) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
 </details>
@@ -4941,7 +4942,7 @@ Nothing in this Part limits [section 41](#DLM212789) or [section 80](#DLM213153)
 
 (1) This Act has effect despite any provision to the contrary in any credit contract, guarantee, consumer lease, or buy-back transaction.
 
-(1A) [Section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 must be read as subject to this section.
+(1A) [Section 197](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844417) of the Contract and Commercial Law Act 2017 must be read as subject to this section.
 
 (2) Every creditor, lessor, or transferee commits an offence against [section 13(i)](../1986/121-fair-trading-act-1986.md#DLM96908) of the Fair Trading Act 1986 who purports to contract out of any provision of this Act.
 
@@ -4957,6 +4958,7 @@ Nothing in this Part limits [section 41](#DLM212789) or [section 80](#DLM213153)
 <details><summary>Amendment history</summary>
 
 - Section 135(1A): inserted, on 6 June 2015, by [section 76](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109198) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 135(1A): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -5730,6 +5732,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
