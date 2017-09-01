@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 19 August 2000
 
@@ -4515,16 +4515,18 @@ An employer who does not comply with any of [sections 69ZD to 69ZEB](#DLM1940671
 (2) An employment agreement that excludes or reduces an employee's entitlement to rest breaks and meal breaks under [section 69ZD(1) or (3)](#DLM1940671) or [69ZE](#DLM1940672) or to compensatory measures under [section 69ZEA](#DLM6405981)—
 
 - (a) has no effect to the extent that it does so; but
-- (b) is not an illegal contract under the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+- (b) is not an illegal contract under [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 (3) An employment agreement that restricts an employee's rest breaks or meal breaks otherwise than in accordance with [section 69ZD(2)](#DLM1940671)—
 
 - (a) has no effect to the extent that it does so; but
-- (b) is not an illegal contract under the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+- (b) is not an illegal contract under [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZG: replaced, on 6 March 2015, by [section 52](../2014/61-employment-relations-amendment-act-2014.md#DLM5160298) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69ZG(2)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 69ZG(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -7267,7 +7269,7 @@ To avoid doubt, in proceedings under this Part for a declaration of breach, pecu
 (1) To the extent that an insurance policy or a contract of insurance indemnifies or purports to indemnify a person for the person's liability to pay a pecuniary penalty under this Act,—
 
 - (a) the policy or contract is of no effect; and
-- (b) no court or tribunal has jurisdiction to grant relief in respect of the policy or contract, whether under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) of the Illegal Contracts Act 1970 or otherwise.
+- (b) no court or tribunal has jurisdiction to grant relief in respect of the policy or contract, whether under [sections 75 to 82](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844171) of the Contract and Commercial Law Act 2017 or otherwise.
 
 (2) A person must not—
 
@@ -7279,6 +7281,7 @@ To avoid doubt, in proceedings under this Part for a declaration of breach, pecu
 <details><summary>Amendment history</summary>
 
 - Section 142V: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 142V(1)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -7665,7 +7668,7 @@ may, at the request of the parties to the problem, and under that general author
 (3) Where, following the affirmation referred to in subsection (2) of a request made under subsection (1), the agreed terms of settlement to which the request relates are signed by the person empowered to do so,—
 
 - (a) those terms are final and binding on, and enforceable by, the parties; and
-- (ab) the terms may not be cancelled under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the Contractual Remedies Act 1979; and
+- (ab) the terms may not be cancelled under [sections 36 to 40](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844102) of the Contract and Commercial Law Act 2017; and
 - (b) except for enforcement purposes, no party may seek to bring those terms before the Authority or the court, whether by action, appeal, application for review, or otherwise.
 
 (3A) For the purposes of subsection (3), a minor aged 16 years or over may be a party to agreed terms of settlement, and be bound by that settlement, as if the minor were a person of full age and capacity.
@@ -7675,6 +7678,7 @@ may, at the request of the parties to the problem, and under that general author
 <details><summary>Amendment history</summary>
 
 - Section 149(3)(ab): inserted, on 1 December 2004, by [section 51(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316449) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 149(3)(ab): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 149(3A): inserted, on 1 April 2011, by [section 23](../2010/125-employment-relations-amendment-act-2010.md#DLM3172542) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 149(4): added, on 1 December 2004, by [section 51(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316449) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
@@ -8054,19 +8058,26 @@ If a matter before the Authority relates principally to an alleged breach of emp
 
 Subject to [sections 163](#DLM60946) and [164](#DLM60947), the Authority may, in any matter related to an employment agreement, make any order that the High Court or the District Court may make under any enactment or rule of law relating to contracts, including—
 
-- (a) the [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md):
-- (b) the [Contractual Mistakes Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md):
-- (c) the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md):
-- (d) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
-- (e) the [Frustrated Contracts Act 1944](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md):
-- (f) the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md):
-- (g) the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+- (a) Part 2 of the Contract and Commercial Law Act 2017:
+- (b) the Fair Trading Act 1986.
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
 
 1991 No 22 s 104(1)(h)
 
 <details><summary>Amendment history</summary>
 
 - Section 162: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 162(a): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 162(b): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 162(c): repealed, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 162(d): repealed, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 162(e): repealed, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 162(f): repealed, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 162(g): repealed, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -12947,6 +12958,8 @@ Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24): [section
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13): [Part 1](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972011)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 11](../2016/104-statutes-amendment-act-2016.md#DLM6875701)
 
