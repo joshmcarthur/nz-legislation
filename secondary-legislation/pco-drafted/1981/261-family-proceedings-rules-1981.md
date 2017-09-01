@@ -10,9 +10,9 @@ gazetted: "1981-09-22"
 
 # Family Proceedings Rules 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 1 September 2017
 
 David Beattie, Governor-General
 
@@ -937,131 +937,163 @@ SR 1969/262 r 26
 
 ## Part 6 Service
 
-<a id="DLM76347"></a>
+<details><summary>Amendment history</summary>
 
-#### 39 Service generally
+- Part 6: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
-(1) Except as otherwise provided by these rules, the Registrar shall serve or cause to be served—
+</details>
 
-- (a) every document by which any proceedings are commenced under either of the Acts:
-- (b) every summons issued under either of the Acts or under these rules.
-
-(2) The Registrar may also in his or her discretion, and shall on the direction of a Judge, serve or cause to be served any other document required for the purpose of any proceedings under either of the Acts.
-
-(3) *\[Revoked\]*
-
-(4) The Registrar may permit a solicitor for a party or a solicitor acting as agent for that solicitor, or some person employed by either solicitor, to serve any document or summons to which [subclause (1)](#DLM76347) applies.
+### Service: documents to be served
 
 <details><summary>Amendment history</summary>
 
-- Rule 39(3): revoked, on 21 October 2002, by [rule 20](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155219) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM76347"></a>
+
+#### 39 Documents to be served
+
+(1) If no other person is required to do so by either of the Acts or these rules, the Registrar must serve, or cause to be served, without delay, the following documents:
+
+- (a) the documents issued for service under [rule 15(5)](#DLM76051):
+- (b) any summons issued under either of the Acts or these rules:
+- (c) any other document required to be served under either of the Acts or these rules or that the Judge directs must be served.
+
+(2) The Registrar may serve, or cause to be served, any other document that he or she considers should be served in any proceedings under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 39: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+### Service: how documents to be served
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
 </details>
 
 <a id="DLM76349"></a>
 
-#### 40 Address for service
+#### 40 How documents to be served
 
-(1) Subject to subclause (2), each party, unless he or she has sooner given his or her address for service in accordance with that subclause, shall give an address for service at the foot of the first document filed by him or her or on the information sheet filed under [rule 18](#DLM76076).
+(1) A document required by either of the Acts or these rules to be served on a person in a particular manner must be served on the person in that manner, regardless of [rules 41 to 47A](#DLM76352).
 
-(2) A party (other than the party commencing proceedings) may give an address for service by stating it in a notice filed in the court and by serving a copy of the notice on each other party to the proceedings.
+(2) A document not required by either of the Acts or these rules to be served on a person in a particular manner may be served on the person by—
 
-(3) Any address for service may from time to time be altered by reasonable notice to the Registrar and to each other party to the proceedings.
+- (a) personal service (*see* [rules 41](#DLM76352) and [42](#DLM76354)); or
+- (b) service on a lawyer who accepts the document on behalf of the person (*see* [rule 43](#DLM76355)); or
+- (c) service at the person’s address for service (*see* [rules 44 to 47A](#DLM76356)); or
+- (d) service in a manner and at a place that the court or Registrar directs.
 
-(4) Subject to subclause (4A), a document or a copy of a document that is required by either of the Acts or by these rules or by the court to be served or given may be served or given to any party—
-
-- (a) by leaving it at an address for service given by that party in accordance with this rule; or
-- (b) where an address for service given by that party in accordance with this rule is the Post Office box address of a solicitor, by posting the document to that Post Office box address; or
-- (c) where an address for service given by that party in accordance with this rule is the document exchange box number of a solicitor, by leaving the document at a document exchange for direction to that document exchange box number; or
-- (d) where an address for service given by that party in accordance with this rule is the facsimile number of a solicitor, by transmitting the document to that facsimile number.
-
-(4A) Subclause (4) shall not apply in any case where—
-
-- (a) personal service of a document is required or prescribed by either of the Acts or by these rules or by the court; or
-- (b) a document is required by either of the Acts or by these rules or by the court to be served or given by a particular and exclusive mode.
-
-(5) The provisions of subclauses (1) to (4A), so far as they are applicable and with any necessary modifications, shall apply to every person who is given or served with any notice or other document in the proceedings, in the same manner as they apply to a party to the proceedings.
-
-SR 1964/181 rr 6, 8; SR 1969/262 r 12
+(3) If all reasonable efforts have been made to serve documents in a manner required or (as the case requires) a manner permitted by these rules, but the documents have not been served in that manner, in certain circumstances a Judge may, under [rule 47B](#DLM7437852), make an order for substituted service (that is, an order dispensing with, or changing, the service required by these rules).
 
 <details><summary>Amendment history</summary>
 
-- Rule 40(4): replaced, on 1 July 1995, by rule 12(1) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 40(4A): inserted, on 1 July 1995, by rule 12(1) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 40(5): amended, on 1 July 1995, by rule 12(2) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 40: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+### Service: personal service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
 </details>
 
 <a id="DLM76352"></a>
 
-#### 41 Personal service
+#### 41 Who may carry out personal service
 
-(1) Documents of the following kinds shall be served by personally delivering the document to the person to be served or by bringing it to his or her notice if he or she refuses to accept it:
+(1) A document that must be served personally may be served by—
 
-- (a) every document by which any proceedings are commenced under either of the Acts:
-- (b) every summons issued under either of the Acts or under these rules:
-- (c) every document required or prescribed by either of the Acts or these rules or by the court to be served personally.
+- (a) a Registrar, a bailiff, or any other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court:
+- (b) an individual who is authorised by the Secretary for Justice to serve documents under either of the Acts:
+- (c) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under either of the Acts:
+- (d) a constable:
+- (e) a Police employee authorised by the Commissioner of Police to serve documents under either of the Acts:
+- (f) a party’s lawyer or an agent of a party’s lawyer:
+- (g) a party’s agent, delegate for the purpose, or employee.
 
-(2) Every such document may be served—
-
-- (a) by a bailiff; or
-- (b) by a constable where either no bailiff is available to serve the document or where a bailiff has attempted unsuccessfully to serve the document and the Registrar directs that the document be served by a constable; or
-- (c) by a solicitor for a party or a solicitor acting as agent for that solicitor, or by some person employed by either solicitor to serve the documents.
-
-(3) Personal service shall in no case be effected by a party to the proceedings, but such a party may be present when service is effected.
-
-SR 1964/181 rr 9, 10; SR 1969/262 r 27
+(2) No party may effect personal service, but the party may be present when service is effected.
 
 <details><summary>Amendment history</summary>
 
-- Rule 41(1): replaced, on 1 July 1995, by rule 13 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 41: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
 </details>
 
 <a id="DLM76354"></a>
 
-#### 42 Substituted service
+#### 42 Personal service
 
-(1) Subject to [section 157](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41827) of the Family Proceedings Act 1980, where for any sufficient reason service of any document cannot be effected in the manner prescribed by [rule 40(4)](#DLM76349) or [rule 41](#DLM76352), the court may, on such terms and conditions as it thinks fit, make an order in [form FP 24](#DLM77240)—
-
-- (a) giving leave for steps to be taken to bring the document to the knowledge of the person to be served by advertisement or in some other manner; or
-- (b) dispensing altogether with service.
-
-(2) Where an order under subclause (1)(a) has been carried out, the steps taken may be called substituted service, and such service shall have the same effect as personal service.
-
-(3) Where the court makes an order under [section 157](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41827) of the Family Proceedings Act 1980, or where leave is given under this rule to bring the document to the knowledge of the person to be served by advertisement, the advertisement shall be in [form FP 25](#DLM77246). In such a case the names of the newspapers in which the advertisement is published and the respective dates of publication shall be shown in the affidavit filed in proof of the due publication of the advertisement and extracts showing those advertisements and taken from those newspapers shall be attached to the affidavit as exhibits.
-
-SR 1964/181 r 11; SR 1969/262 r 28; SR 1981/259 r 87
-
-<a id="DLM76355"></a>
-
-#### 43 Proof of service of documents by officer or constable
-
-(1) Where any document is served by any officer of a court or by any constable, the service may be proved—
-
-- (a) by showing the fact and the date and mode of service—
-  - (i) in an endorsement on the original document or a copy of it; or
-  - (ii) in a certificate attached to the original document or a copy of it; or
-- (b) in any other mode prescribed by these rules.
-
-(2) An endorsement or certificate under subclause (1)(a) shall be signed—
-
-- (a) by the person who served the document; or
-- (b) if the service was effected by registered letter, by an officer of the court who knows of the service.
-
-SR 1969/262 r 29
-
-<a id="DLM76356"></a>
-
-#### 44 Proof of service of certain applications
+Personal service of a document may be effected by leaving the document with the person to be served or, if that person does not accept it, by putting it down in that person’s presence and bringing it to that person’s attention.
 
 <details><summary>Amendment history</summary>
 
-- Rule 44: revoked, on 21 October 2002, by [rule 21](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155220) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Rule 42: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
 </details>
 
-*\[Revoked\]*
+### Service: lawyer may accept service on behalf of person
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM76355"></a>
+
+#### 43 Service on lawyer accepting service on behalf of person
+
+(1) Service of a document on a person may be effected by serving it on a lawyer who accepts service of it on behalf of the person.
+
+(2) A lawyer accepts service of a document if the lawyer—
+
+- (a) notes on a copy of the document that he or she accepts service of it on behalf of the person; and
+- (b) signs and dates the note.
+
+(3) If a lawyer accepts service of a document on behalf of a person, the document must, unless the contrary is proved, be treated as served on the date on which the lawyer signed the note.
+
+<details><summary>Amendment history</summary>
+
+- Rule 43: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+### Service: at address for service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM76356"></a>
+
+#### 44 Address for service
+
+(1) Subject to subclause (2), each party in a proceeding, unless he or she has sooner given his or her address for service in accordance with that subclause, must give an address for service at the end of the first document filed by him or her or on the information sheet filed under [rule 18](#DLM76076).
+
+(2) A party (other than the party who is commencing proceedings) may give an address for service by stating it in a notice filed in the court and by serving a copy of the notice on each other party to the proceedings.
+
+(3) Any address for service may from time to time be altered by reasonable notice to the Registrar and to each other party to the proceedings.
+
+(4) If a party has no address for service, the Judge or the Registrar may direct that a particular address is the party’s address for service.
+
+(5) Any person, other than a party to the proceedings, who is given or served with a document in the proceedings must give an address for service at the end of the first document filed by, or on behalf of, that person in the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Rule 44: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
 
 <a id="DLM76359"></a>
 
@@ -1077,52 +1109,235 @@ SR 1969/262 r 29
 
 <a id="DLM76362"></a>
 
-#### 45 Service of orders
+#### 45 Service at address for service
 
-(1) The Registrar shall, as soon as practicable after the making of any order under either of the Acts, take all reasonable steps to serve a copy of the order upon the parties.
-
-(2) If any party is represented by a solicitor, service of a copy of the order upon his or her solicitor shall be deemed to be service upon the party so represented.
-
-(3) If any party is not represented by a solicitor, service may be effected by sending a copy of the order—
-
-- (a) by registered letter addressed to that party at the address for service (if given); or
-- (b) if no address for service has been given and the party resides in New Zealand, by registered letter addressed to that party at that party's last known or usual place of residence or business in New Zealand; or
-- (c) if no address for service has been given and the party resides overseas, by letter sent by airmail and addressed to that party at that party's last known or usual place of residence or business overseas.
-
-(4) Where service is to be effected by registered letter under this rule, the order shall be served by an officer of the court.
-
-(5) Notwithstanding anything contained in subclause (4), any Judge or the Registrar may, if he or she thinks fit, require an order to be served by the bailiff or a constable.
-
-SR 1969/262 r 30
+A document may be served at an address for service by leaving the document at that address between 9 am and 5 pm.
 
 <details><summary>Amendment history</summary>
 
-- Rule 45(1): amended, on 21 October 2002, by [rule 22](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155221) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Rule 45(3): replaced, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 45(4): inserted, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
-- Rule 45(5): inserted, on 1 July 1995, by rule 15 of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Rule 45: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
 </details>
 
 <a id="DLM76366"></a>
 
-#### 46 Solicitor accepting service
+#### 46 Methods of service if address for service is lawyer’s office
 
-Subject to [rule 45(2)](#DLM76362), where a solicitor represents that he or she is authorised to accept service of any document on behalf of any party it shall be sufficient to deliver the document to him or her, if he or she signs a memorandum stating that he or she accepts service on behalf of that party.
+If an address for service given by a party under these rules is the office of a lawyer acting for the party, and the lawyer has a post office box address, a document exchange box number, or an electronic address, a document may be served on the party by—
 
-SR 1981/259 r 94
-
-<a id="DLM76367"></a>
-
-#### 47 Service on persons under disability
-
-Subject to [section 156(1)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41824) of the Family Proceedings Act 1980, where a person who is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) is a respondent, service on the person with whom the respondent resides or in whose care he or she is, shall, unless the court otherwise orders, be deemed good service on the mentally disordered person.
-
-SR 1964/181 r 18; SR 1981/259 r 96
+- (a) posting the document to the post office box; or
+- (b) leaving the document at a document exchange for direction to the document exchange box number; or
+- (c) transmitting the document to the electronic address.
 
 <details><summary>Amendment history</summary>
 
-- Section 47: amended, on 1 November 1992, pursuant to [section 137(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Rule 46: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM76367"></a>
+
+#### 47 When and how documents under rule 46 to be treated as served
+
+(1) A document posted under [rule 46(a)](#DLM76366) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the fifth working day after the day on which it was posted.
+
+(2) A document left at a document exchange under [rule 46(b)](#DLM76366) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the second working day after the day on which it was left at the document exchange.
+
+(3) A document transmitted under [rule 46(c)](#DLM76366)—
+
+- (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
+- (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
+
+(4) A document transmitted under [rule 46(c)](#DLM76366) must be treated as having been received in a complete and legible form unless—
+
+- (a) the contrary is proved; or
+- (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 47A(1)(b)](#DLM7437847).
+
+<details><summary>Amendment history</summary>
+
+- Rule 47: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM7437847"></a>
+
+#### 47A Lawyer must acknowledge document transmitted electronically
+
+(1) A lawyer to whom a document is transmitted under [rule 46(c)](#DLM76366) must, promptly after receiving the document, give the person who served the document—
+
+- (a) a notice acknowledging receipt of the document and confirming the date of service of the document; or
+- (b) if the document was incomplete or illegible, or both, when it was received, a notice stating that the document was incomplete or illegible, or both, when it was received.
+
+(2) A notice under subclause (1) may be—
+
+- (a) given in writing; or
+- (b) transmitted electronically.
+
+<details><summary>Amendment history</summary>
+
+- Rule 47A: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+### Service: substituted service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM7437852"></a>
+
+#### 47B Order dispensing with or changing service required
+
+(1) Subject to [section 157](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41827) of the Family Proceedings Act 1980, a person may, by an interlocutory application, apply for an order for substituted service if—
+
+- (a) all reasonable efforts have been made to serve a document in a manner required or (as the case requires) in a manner permitted by these rules; and
+- (b) the document has not been served in that manner; and
+- (c) either—
+  - (i) prompt service of the document cannot be effected; or
+  - (ii) the document has come to the knowledge of the person on whom it is to be served.
+
+(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c), make—
+
+- (a) an order dispensing altogether with the service required; or
+- (b) an order for substituted service in [form FP 24](#DLM77240) that changes, in any way, the service required (for example, an order permitting the document to be brought to the notice of the person to be served using social media, or by advertisement, or by some other means).
+
+(3) If the court makes an order for substituted service requiring that a document be brought to the notice of the person to be served by an advertisement, the advertisement must be in [form FP 25](#DLM77246).
+
+<details><summary>Amendment history</summary>
+
+- Rule 47B: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+### Service: proof of service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM7437854"></a>
+
+#### 47C Proof of personal service
+
+(1) Proof that a document has been served personally on a person may be given by—
+
+- (a) oral evidence given on oath before the court; or
+- (b) an affidavit of service.
+
+(2) If the person on whom the document was served is personally known to the person who makes the affidavit of service, that affidavit must set out the circumstances that enable the deponent to state the deponent’s personal knowledge of the person served.
+
+(3) If the person served is not personally known to the person who makes the affidavit of service, the identity of the person served—
+
+- (a) may not be proved by a mere acknowledgement by the person served; but
+- (b) may be proved by—
+  - (i) written acknowledgement proved to be in the handwriting of the person served; or
+  - (ii) a satisfactory photograph; or
+  - (iii) any other means satisfactory to the court.
+
+(4) If a document is served by an officer of the court or a constable or a Police employee, the service may be proved—
+
+- (a) by stating that the document has been served and stating the date and mode of service—
+  - (i) in an endorsement on the original document, or on a copy of it, signed by the person who served the document; or
+  - (ii) in a certificate attached to the original document, or on a copy of it, signed by the person who served the document; or
+- (b) in either of the ways referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 47C: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM7437855"></a>
+
+#### 47D Proof of substituted service
+
+(1) Proof that a document has been served (by substituted service) by publishing an advertisement in 1 or more newspapers must be given by an affidavit of advertising in [form FP 27](#DLM77253).
+
+(2) The service of a document by substituted service in any other way may be proved—
+
+- (a) on oath before the court; or
+- (b) by affidavit; or
+- (c) by any other means satisfactory to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Rule 47D: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM7437856"></a>
+
+#### 47E Attaching copy of document to affidavit of service or certificate of service
+
+(1) An affidavit of service of a document need not have a copy of the document attached to it as an exhibit if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the affidavit contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(2) Despite [rule 47C(4)(a)(ii)](#DLM7437854), a certificate of service under that rule need not have a copy of the document attached to it if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the certificate of service contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(3) The court may direct a party to attach a copy of a document to an affidavit of service or a certificate of service.
+
+(4) A direction under subclause (3) overrides subclauses (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Rule 47E: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+### Service of orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+
+</details>
+
+<a id="DLM7437858"></a>
+
+#### 47F Service of orders
+
+(1) The Registrar must, as soon as practicable after the making of any order under either of the Acts, take all reasonable steps to serve a copy of the order on the parties.
+
+(2) If a party is represented by a lawyer, service of a copy of the order on his or her lawyer is deemed to be service on that party.
+
+(3) If any party is not represented by a lawyer, service may be effected by—
+
+- (a) sending a copy of the order to the party’s address for service; or
+- (b) transmitting the order to the party’s last known electronic address.
+
+(4) If service cannot be effected under subclause (3) because no address for service or electronic address has been given by the party, and the party resides in New Zealand, service may be effected by sending a copy of the order by a letter that is—
+
+- (a) addressed to that party at the party’s last known or usual place of residence or business in New Zealand; and
+- (b) delivered to that address by a postal or courier service that records details of delivery to the address.
+
+(5) If service cannot be effected under subclause (3) because no address for service or electronic address has been given by the party, and the party resides overseas, service may be effected by sending a copy of the order by a letter that is—
+
+- (a) addressed to the party at that party’s last known or usual place of residence or business overseas; and
+- (b) sent to that address by airmail.
+
+<details><summary>Amendment history</summary>
+
+- Rule 47F: inserted, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
 </details>
 
@@ -2528,29 +2743,25 @@ Date and time of fixture:
 
 ### FP 24 Order for substituted service
 
-[r 42(1)](#DLM76354)
-
-[Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (or [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232))
+[r 47B(2)(b)](#DLM7437852)
 
 ###### (General heading—Form FP 6)
 
-Upon application made to it the court orders that personal service on the respondent of the application for the following orders: \[*specify*\]
+On application made to it, the court orders that—
 
-be dispensed with and that \[*insert instructions as to advertising or otherwise*\] and that the time within which the respondent may file a notice of defence to the application be fixed at \[*number of days*\] days from the \[*date of publication of the advertisement or as otherwise ordered*\].
-
-Registrar:
+- (a) service on the respondent of the application for \[*specify each application or declaration applied for*\] by a method permitted or required under these rules be dispensed with; and
+- (b) service on the respondent instead be effected by \[*specify the way in which service is to be effected, for example, by social media or advertisement*\]; and
+- (c) the time within which the respondent may file a notice of defence to the application or a request for an appearance is fixed at \[*number*\] days from \[*specify, for example, the date of publication of the advertisement*\].
 
 Date:
 
-|  |
-| --- |
-| \*Delete if not applicable. |
+Signature:
+
+(Registrar)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form FP 24 heading: amended, on 1 July 2005, by [rule 11(g)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326091) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
-- Schedule 1 form FP 24: amended, on 21 October 2002, by [rule 26(5)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155225) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
-- Schedule 1 form FP 24: amended, on 21 October 2002, by [rule 26(6)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155225) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
+- Schedule 1 form FP 24: replaced, on 1 September 2017, by [rule 5](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379533) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 
 </details>
 
@@ -2558,7 +2769,7 @@ Date:
 
 ### FP 25 Notice by advertisement
 
-[r 42(3)](#DLM76354)
+[r 47B(3)](#DLM7437852)
 
 In the District Court at \[*place of court*\]
 
@@ -2579,6 +2790,7 @@ Any person knowing the whereabouts of the abovenamed \[*specify*\] is asked to b
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form FP 25: replaced, on 1 July 1995, by rule 30(f) of the Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111).
+- Schedule 1 form FP 25 heading: amended, on 1 September 2017, by [rule 6](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379534) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 - Schedule 1 form FP 25: amended, on 21 October 2002, by [rule 26(7)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155225) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 
 </details>
@@ -2599,7 +2811,7 @@ Any person knowing the whereabouts of the abovenamed \[*specify*\] is asked to b
 
 ### FP 27 Affidavit of advertising
 
-[r 42(3)](#DLM76354)
+[r 47D(1)](#DLM7437855)
 
 [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (or [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232))
 
@@ -2626,6 +2838,7 @@ Sworn at \[*place*, *date*\], before me—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form FP 27 heading: amended, on 1 September 2017, by [rule 7](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379535) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
 - Schedule 1 form FP 27 heading: amended, on 1 July 2005, by [rule 11(h)](../2005/100-family-proceedings-amendment-rules-2005.md#DLM326091) of the Family Proceedings Amendment Rules 2005 (SR 2005/100).
 - Schedule 1 form FP 27 heading: amended, on 21 October 2002, by [rule 26(8)](../2002/262-family-proceedings-amendment-rules-2002.md#DLM155225) of the Family Proceedings Amendment Rules 2002 (SR 2002/262).
 
@@ -4097,6 +4310,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Family Proceedings Amendment Rules 2017](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379500) (LI 2017/190)
+
 [Family Proceedings Amendment Rules 2014](../2014/85-family-proceedings-amendment-rules-2014.md#DLM6003510) (LI 2014/85)
 
 [Family Proceedings Amendment Rules (No 2) 2013](../2013/415-family-proceedings-amendment-rules-no-2-2013.md#DLM5645712) (SR 2013/415)
@@ -4120,5 +4335,3 @@ Guardianship Amendment Act 1996 (1996 No 127): section 11(1)
 Family Proceedings Rules 1981, Amendment No 2 (SR 1996/151)
 
 Family Proceedings Rules 1981, Amendment No 1 (SR 1995/111)
-
-Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): [section 137(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250)
