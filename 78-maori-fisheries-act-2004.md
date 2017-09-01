@@ -9,9 +9,9 @@ assent: "2004-09-25"
 
 # Maori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 25 September 2004
 
@@ -214,7 +214,7 @@ In this Act, unless the context otherwise requires,—
 
 **harbour quota** means—
 
-- (a) that part of the settlement quota listed in [Schedule 1](#DLM313623) that is quantified in Part 2 of Schedule 2; and
+- (a) that part of the settlement quota listed in [Schedule 1](#DLM313623) that is quantified in [Part 2](#DLM2174135) of Schedule 2; and
 - (b) the number of quota shares of any new quota management stocks brought into the quota management system under [section 18](../1996/88-fisheries-act-1996.md#DLM395538) of the Fisheries Act 1996 that Te Ohu Kai Moana Trustee Limited determines to be harbour quota under [section 7](#DLM312042)
 
 **He Kawai Amokura** means the report to the Minister of Fisheries referred to in paragraph (13) of the [Preamble](#DLM311466)
@@ -392,7 +392,7 @@ This Act binds the Crown.
   - (ii) whether harbour quota applies to that stock; and
   - (iii) the quantity, if any, of each harbour quota for the stock.
 
-(2) A *Gazette* notice under this section applies as if Part 2 of Schedule 1 and Part 2 of Schedule 2 were amended in accordance with determinations made under this section and [sections 8](#DLM312043) and [9](#DLM312046).
+(2) A *Gazette* notice under this section applies as if [Part 2](#DLM2258005) of Schedule 1 and [Part 2](#DLM2174135) of Schedule 2 were amended in accordance with determinations made under this section and [sections 8](#DLM312043) and [9](#DLM312046).
 
 <a id="DLM312043"></a>
 
@@ -410,10 +410,7 @@ This Act binds the Crown.
 
 (4) Harbour quota is calculated under subsection (3) in accordance with the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Harbour quota for the listed harbour = |  | a | × c |
-|  | b |  |  |
+Harbour quota for the listed harbour = (a ÷ b) × c
 
 where—
 
@@ -466,7 +463,7 @@ where—
 
 #### 11 Registered coastline entitlements
 
-(1) A mandated iwi organisation, in order to obtain allocations of settlement quota based on coastlines under this Act, must make coastline claims for coastline entitlements for its iwi (including any interim and supplementary coastline entitlements) in accordance with Part 1 of Schedule 6.
+(1) A mandated iwi organisation, in order to obtain allocations of settlement quota based on coastlines under this Act, must make coastline claims for coastline entitlements for its iwi (including any interim and supplementary coastline entitlements) in accordance with [Part 1](#DLM1969416) of Schedule 6.
 
 (2) Coastline entitlements must be—
 
@@ -496,7 +493,7 @@ where—
 - (a) act for the benefit of all the members of the iwi, irrespective of where those members reside; and
 - (b) perform the functions and duties conferred on it by or under this Act; and
 - (c) except as restricted by [section 23(2)](#DLM312070), represent its iwi by voting at any meeting convened under—
-  - (i) [clause 1](#DLM314216) or clause 6 of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata:
+  - (i) [clause 1](#DLM314216) or [clause 6](#DLM1969443) of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata:
   - (ii) [clause 1](#DLM314216) of Schedule 8 to appoint a member of a committee of representatives; and
 - (d) ensure that it has 1 or more asset-holding companies that, in each case,—
   - (i) is wholly owned by the mandated iwi organisation; and
@@ -885,10 +882,7 @@ In this Act,—
 - (b) the following further criteria:
   - (i) it has on its register of iwi members no fewer than the minimum number of persons specified in column 4 of [Schedule 3](#DLM313653), in the proportion that the amount attributed to the withdrawing group under [section 20(3)(a)](#DLM312065) represents of the notional iwi population specified in column 2 of Schedule 3, calculated in accordance with the formula—
 
-    |  |  |
-    | --- | --- |
-    | a | × c |
-    | b |  |
+    (a ÷ b) × c
 
     where—
 
@@ -924,7 +918,7 @@ In this Act,—
 
 (2) However, only the joint mandated iwi organisation may exercise voting rights in respect of an appointment or removal at a meeting convened under—
 
-- (a) [clause 1](#DLM314216) or clause 6 of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata; or
+- (a) [clause 1](#DLM314216) or [clause 6](#DLM1969443) of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata; or
 - (b) [clause 1](#DLM314216) of Schedule 8 to appoint a member of a committee of representatives, as provided for by [section 117(1)](#DLM312738).
 
 (3) For the purposes of [sections 115(2)](#DLM312735), [127(3)](#DLM312754), [137(2)(b)](#DLM312775), and [138(3)(b)](#DLM312776),—
@@ -975,7 +969,7 @@ For the purpose of recognising and continuing to recognise mandated iwi organisa
 - (b) to participate in the process for offering annual catch entitlement provided for in [section 152](#DLM313019); and
 - (c) to participate in the process for resolving a dispute referred to in [section 180(1)(b), (d), (e), (g), (h), (i), (k), or (l)](#DLM313066); and
 - (d) to represent the iwi in consultation, negotiation, and proceedings relating to a matter listed in this subsection; and
-- (e) to represent its iwi by voting at any meeting convened under [clause 1](#DLM314216) or clause 6 of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata.
+- (e) to represent its iwi by voting at any meeting convened under [clause 1](#DLM314216) or [clause 6](#DLM1969443) of Schedule 8 to appoint or remove a member or alternate member of Te Kawai Taumata.
 
 (4) However, a recognised iwi organisation does not have the right—
 
@@ -1082,7 +1076,7 @@ Te Ohu Kai Moana Trustee Limited must administer the settlement assets in accord
 - (h) to make extracts of the iwi register available, on request, to mandated iwi organisations or members of iwi, in accordance with any policy prepared under [section 53](#DLM312314); and
 - (i) to assist recognised iwi organisations to establish a register of iwi members that includes the contact details and date of birth for every person included in that register; and
 - (j) to assist iwi to meet the requirements of [sections 14](#DLM312054), [17](#DLM312057), and [130(3)](#DLM312761); and
-- (k) where the lack of a mandated iwi organisation for an iwi prevents the mandated iwi organisation of another iwi from making its coastline claims under [clause 3](#DLM313674) of Schedule 6, Te Ohu Kai Moana Trustee Limited must give priority to assisting the iwi that does not have a mandated iwi organisation, as provided for in paragraph (j); and
+- (k) where the lack of a mandated iwi organisation for an iwi prevents the mandated iwi organisation of another iwi from making its coastline claims under [clause 3](#DLM314218) of Schedule 6, Te Ohu Kai Moana Trustee Limited must give priority to assisting the iwi that does not have a mandated iwi organisation, as provided for in paragraph (j); and
 - (l) to the extent that they relate to matters provided for by or under this Act, to approve constitutional documents under [section 17](#DLM312057) and any changes made under [section 18](#DLM312058) or required under [section 25](#DLM312072); and
 - (m) to appoint the directors of Aotearoa Fisheries Limited; and
 - (n) to establish Te Putea Whakatupu Trust, appoint the directors of Te Putea Whakatupu Trustee Limited, and make the payments required by [section 90(1) and (3)](#DLM312384); and
@@ -1167,7 +1161,7 @@ The trust deed of Te Ohu Kai Moana must require Te Ohu Kai Moana Trustee Limited
   - (ii) income shares and dividends referred to in [section 153(1)](#DLM313022); and
 - (b) the matters referred to in [section 152(5)(a)](#DLM313019) (which relates to the sale of annual catch entitlement) for the year to which the plan applies, unless those matters have been included in a panui; and
 - (c) the budget for Te Ohu Kai Moana Trustee Limited; and
-- (d) the budget to be paid by Te Ohu Kai Moana Trustee Limited for Te Kawai Taumata, as provided for under clause 19 of Schedule 8, including the daily rate for meetings payable to the members and alternate members of Te Kawai Taumata under clause 18 of Schedule 8; and
+- (d) the budget to be paid by Te Ohu Kai Moana Trustee Limited for Te Kawai Taumata, as provided for under [clause 19](#DLM1969460) of Schedule 8, including the daily rate for meetings payable to the members and alternate members of Te Kawai Taumata under [clause 18](#DLM1969459) of Schedule 8; and
 - (e) when relevant, the budget for—
   - (i) a review under [section 114(2) and (3)(a)](#DLM312734); and
   - (ii) a committee of representatives, as provided for under [section 115(1)](#DLM312735), including the daily rate for meetings payable to the members of a committee under [section 120(4)](#DLM312741); and
@@ -1841,7 +1835,13 @@ If Aotearoa Fisheries Limited issues additional income shares,—
   - (i) a mandated iwi organisation, to be held in trust by an asset-holding company of the mandated iwi organisation; or
   - (ii) Te Ohu Kai Moana Trustee Limited.
 
-(3) In the case of a breach of [section 67(2)](#DLM312337) or [sections 69 to 72](#DLM312339), the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) does not apply.
+(3) In the case of a breach of [section 67(2)](#DLM312337) or [sections 69 to 72](#DLM312339), [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM312345"></a>
 
@@ -1876,7 +1876,7 @@ If Aotearoa Fisheries Limited issues additional income shares,—
 
 - (a) quota shares listed in [Schedule 1](#DLM313623); or
 - (b) assets described in [section 137(1)](#DLM312775); or
-- (c) any entities in which Te Ohu Kai Moana Trustee Limited has a controlling interest that hold any of the quota listed in [Schedule l](#DLM313623); or
+- (c) any entities in which Te Ohu Kai Moana Trustee Limited has a controlling interest that hold any of the quota listed in [Schedule 1](#DLM313623); or
 - (d) shares in a subsidiary of, or a trust controlled by, Te Ohu Kai Moana Trustee Limited that owns any of the quota shares listed in [Schedule 1](#DLM313623); or
 - (e) the shares in ACE Trader Limited, SafeAce Limited, Whangape Mussels Limited, and Southern Abalone Limited; or
 - (f) any loans issued by the Treaty of Waitangi Fisheries Commission at any time to a company transferred to Aotearoa Fisheries Limited under this Act; or
@@ -2878,7 +2878,7 @@ Information requested by or on behalf of the auditor in relation to an audit con
 
 In [sections 132 to 134](#DLM312768),—
 
-**affected iwi** has the meaning it is given in clause 2 of Schedule 6
+**affected iwi** has the meaning it is given in [clause 2](#DLM1969418) of Schedule 6
 
 **named iwi** means an iwi identified in a request made under [section 132(2)](#DLM312768).
 
@@ -3105,17 +3105,11 @@ When allocating deepwater quota to iwi, Te Ohu Kai Moana Trustee Limited must—
 
 (3) If settlement quota for a stock is to be divided under subsection (2), the portion of the quota for the stock attributable to the Chatham zone is given by—
 
-|  |  |
-| --- | --- |
-| a | × c |
-| b |  |
+(a ÷ b) × c
 
 where
 
-|  |  |  |
-| --- | --- | --- |
-| a = a<sub>c</sub> − |  | a<sub>s</sub> |
-|  | 2 |  |
+a = a<sub>c</sub> − (a<sub>s</sub> ÷ 2)
 
 and
 
@@ -3139,7 +3133,7 @@ and
 - (b) for deepwater quota, Te Ohu Kai Moana Trustee Limited must—
   - (i) divide the total settlement quota attributed to the Chatham zone for each stock into 2 equal parcels; and
   - (ii) allocate to each Chatham iwi an amount from one parcel on the same basis as inshore quota is allocated under paragraph (a); and
-  - (iii) allocate to each iwi the percentage of the other parcel specified in column 3 of Schedule 3.
+  - (iii) allocate to each iwi the percentage of the other parcel specified in column 3 of [Schedule 3](#DLM313653).
 
 ### Harbour quota
 
@@ -3147,9 +3141,9 @@ and
 
 #### 143 Allocation of quota within harbours
 
-(1) Te Ohu Kai Moana Trustee Limited must allocate harbour quota to iwi whose territory abuts a harbour specified in Part 1 of Schedule 2.
+(1) Te Ohu Kai Moana Trustee Limited must allocate harbour quota to iwi whose territory abuts a harbour specified in [Part 1](#DLM2174134) of Schedule 2.
 
-(2) If more than 1 iwi has its territory abutting a harbour specified in Part 1 of Schedule 2, the mandated iwi organisations of those iwi must take all reasonable steps—
+(2) If more than 1 iwi has its territory abutting a harbour specified in [Part 1](#DLM2174134) of Schedule 2, the mandated iwi organisations of those iwi must take all reasonable steps—
 
 - (a) to consult with each other; and
 - (b) to agree on the proportion of the harbour quota for each relevant stock that must be—
@@ -3186,7 +3180,7 @@ and
 
 (1) This section applies if a quota management area for a quota management stock is exactly the same as Fishery Management Area 10.
 
-(2) Te Ohu Kai Moana Trustee Limited must not allocate the settlement quota described in Part 3 of Schedule 1 unless it is satisfied that there is a commercially viable total allowable commercial catch for the relevant quota management stock.
+(2) Te Ohu Kai Moana Trustee Limited must not allocate the settlement quota described in [Part 3](#DLM2258006) of Schedule 1 unless it is satisfied that there is a commercially viable total allowable commercial catch for the relevant quota management stock.
 
 (3) When allocating settlement quota under subsection (2), Te Ohu Kai Moana Trustee Limited must allocate that quota to each iwi in accordance with the percentages specified in column 3 of [Schedule 3](#DLM313653).
 
@@ -3289,9 +3283,9 @@ The number of quota shares listed in the third column of [Schedule 1](#DLM313623
 
 #### 149 Additional cash in lieu of shortfall in settlement quota
 
-(1) This section applies if there are fewer than 10 000 000 shares for a quota management stock listed in Part 1 of Schedule 1, but only if the value of these shares is greater than $100.
+(1) This section applies if there are fewer than 10 000 000 shares for a quota management stock listed in [Part 1](#DLM2258004) of Schedule 1, but only if the value of these shares is greater than $100.
 
-(2) When transferring settlement quota for stocks referred to in subsection (1), Te Ohu Kai Moana Trustee Limited must, at the time of transfer, pay to any mandated iwi organisations of iwi that receive an allocation of that quota the amount in cash specified for that stock in column 4 of Part 1 of Schedule 1 in the same proportion that the quota is distributed.
+(2) When transferring settlement quota for stocks referred to in subsection (1), Te Ohu Kai Moana Trustee Limited must, at the time of transfer, pay to any mandated iwi organisations of iwi that receive an allocation of that quota the amount in cash specified for that stock in column 4 of [Part 1](#DLM2258004) of Schedule 1 in the same proportion that the quota is distributed.
 
 <a id="DLM313016"></a>
 
@@ -3428,7 +3422,7 @@ In this Part, **bundle of assets** means a bundle that contains 1 or more stocks
 
 #### 157 Registration of settlement quota interests
 
-(1) Te Ohu Kai Moana Trustee Limited must, in accordance with [section 152A](../1996/88-fisheries-act-1996.md#DLM397687) of the Fisheries Act 1996, apply to the chief executive of the Ministry of Fisheries for registration of settlement quota interests—
+(1) Te Ohu Kai Moana Trustee Limited must, in accordance with [section 152A](../1996/88-fisheries-act-1996.md#DLM397690) of the Fisheries Act 1996, apply to the chief executive of the Ministry of Fisheries for registration of settlement quota interests—
 
 - (a) within 20 working days after the appointed day and before any transactions are made involving the specified shares, against—
   - (i) quota shares listed in [Schedule 1](#DLM313623); and
@@ -3682,7 +3676,13 @@ If assets offered for sale under [section 163](#DLM313038) include inshore or fr
   - (iv) an entity within Te Ohu Kai Moana Group; and
 - (b) on the terms and conditions that the Court thinks fit, so long as the quota shares are not vested other than in a mandated iwi organisation or an entity within Te Ohu Kai Moana Group.
 
-(3) In the case of a breach of [sections 161 to 168](#DLM313035) or rules made under [section 176](#DLM313059), the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) does not apply.
+(3) In the case of a breach of [sections 161 to 168](#DLM313035) or rules made under [section 176](#DLM313059), [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 170(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM313047"></a>
 
@@ -3788,7 +3788,13 @@ If assets offered for sale under [section 163](#DLM313038) include inshore or fr
 - (c) a mandated iwi organisation; or
 - (d) an entity within Te Ohu Kai Moana Group.
 
-(3) In the case of a breach of [section 173](#DLM313054) or rules made under [section 176](#DLM313059), the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) does not apply.
+(3) In the case of a breach of [section 173](#DLM313054) or rules made under [section 176](#DLM313059), [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 175(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM313058"></a>
 
@@ -3874,7 +3880,7 @@ This Part provides a process for the resolution of disputes over specified decis
 - (f) a proposal by Te Ohu Kai Moana Trustee Limited to make or amend a rule under [section 25](#DLM312072), between Te Ohu Kai Moana Trustee Limited and an affected mandated iwi organisation:
 - (g) whether a recognised iwi organisation has failed to comply with [section 28(2)](#DLM312076), between Te Ohu Kai Moana Trustee Limited and that recognised iwi organisation:
 - (h) whether a mandated iwi organisation has remedied a breach of the conditions on which assistance was given to it by Te Ohu Kai Moana Trustee Limited under [section 34(i) or (j)](#DLM312086), between Te Ohu Kai Moana Trustee Limited and the mandated iwi organisation to which the conditions applied:
-- (i) compliance with the requirements for calling or conducting meetings under [clause 1](#DLM314216) or clause 7 of Schedule 8, between—
+- (i) compliance with the requirements for calling or conducting meetings under [clause 1](#DLM314216) or [clause 7](#DLM1969444) of Schedule 8, between—
   - (i) 1 or more mandated iwi organisations; or
   - (ii) 1 or more representative Maori organisations; or
   - (iii) any combination of those organisations; or
@@ -5099,7 +5105,7 @@ Where fewer than 10 000 000 shares are shown for any quota management stock, see
 
 ###### Notes—Iwi of Hauraki and Te Arawa
 
-- (1) The iwi of Hauraki, whose notional population is set out in column 2 of this schedule, must be treated as one iwi for the purposes of Part 3.
+- (1) The iwi of Hauraki, whose notional population is set out in column 2 of this schedule, must be treated as one iwi for the purposes of [Part 3](#DLM312757).
 
   The iwi of Hauraki are:
 
@@ -5127,7 +5133,7 @@ Where fewer than 10 000 000 shares are shown for any quota management stock, see
 
   Ngati Whanaunga.
 
-- (2) The iwi of Te Arawa, whose notional population is set out in column 2 of this schedule, must be treated as one iwi for the purposes of Part 3.
+- (2) The iwi of Te Arawa, whose notional population is set out in column 2 of this schedule, must be treated as one iwi for the purposes of [Part 3](#DLM312757).
 
   The iwi of Te Arawa are:
 
@@ -5258,7 +5264,7 @@ Te Whanau O Waipareira Trust.
 
 (1) The methodology by which the coastline entitlements of iwi must be determined in respect of quota management stocks comprises—
 
-- (a) the process set out in clauses 2 to 11 which must be followed in making determinations under [section 11](#DLM312049); and
+- (a) the process set out in [clauses 2 to 11](#DLM1969418) which must be followed in making determinations under [section 11](#DLM312049); and
 - (b) a geographic information system computation model, described in [clauses 12 to 14](#DLM313692), that is based on—
   - (i) a specified map database of the coastline of New Zealand; and
   - (ii) specified decision rules; and
@@ -5286,7 +5292,7 @@ In this Part,—
 
 **coastal endpoint** means a point on the mean high-water mark that is defined in the description of a quota management area under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-**harbour entrance point** means a point on the mean high-water mark on either the northern or southern entrance of the harbour, the co-ordinates of which are listed in Part 1 of Schedule 2
+**harbour entrance point** means a point on the mean high-water mark on either the northern or southern entrance of the harbour, the co-ordinates of which are listed in [Part 1](#DLM2174134) of Schedule 2
 
 **specified point** means a point on the coastline that complies with [clause 3(2)(b)](#DLM313674).
 
@@ -5297,7 +5303,7 @@ In this Part,—
 (1) To enable Te Ohu Kai Moana Trustee Limited to make a determination of the coastline entitlements of an iwi as required by [section 11](#DLM312049), the mandated iwi organisation of that iwi must submit to Te Ohu Kai Moana Trustee Limited—
 
 - (a) a coastline claim for each quota management stock included in [Schedule 1](#DLM313623) for which the iwi is entitled to receive an allocation based on coastline under [sections 140 to 142](#DLM312781); and
-- (b) coastline claims for each stock for which harbour quota is listed in Part 2 of Schedule 2 and for which the iwi is entitled to receive an allocation under [section 143](#DLM312795).
+- (b) coastline claims for each stock for which harbour quota is listed in [Part 2](#DLM2174135) of Schedule 2 and for which the iwi is entitled to receive an allocation under [section 143](#DLM312795).
 
 (2) A coastline claim for each stock must identify—
 
@@ -5809,8 +5815,8 @@ Every mandated iwi organisation must exercise strategic governance over—
 
 - (a) to the initial appointments of members and alternate members under [sections 55](#DLM312318) and [57](#DLM312320); and
 - (b) to subsequent appointments that must be made when—
-  - (i) the term of office of a member or alternate member expires under clause 5; or
-  - (ii) a member or alternate member is removed under clause 6; or
+  - (i) the term of office of a member or alternate member expires under [clause 5](#DLM1969441); or
+  - (ii) a member or alternate member is removed under [clause 6](#DLM1969443); or
   - (iii) a member or alternate member dies or resigns.
 
 (2) In the case of the initial appointments referred to in subclause (1)(a), the mandated iwi organisation of the first iwi named in each group of iwi set out in [Schedule 3](#DLM313653) (except Group B—NGAPUHI) must—
@@ -5833,19 +5839,19 @@ Every mandated iwi organisation must exercise strategic governance over—
 - (b) give not less than 10 working days’ notice of the meeting to every other representative Maori organisation, or other period of notice previously agreed by them; and
 - (c) advise Te Ohu Kai Moana Trustee Limited of the name of the member and the alternate member appointed to Te Kawai Taumata by the representative Maori organisations.
 
-(6) A notice given under subclause (2)(b) or subclause (4)(b) or subclause (5)(b) may be combined with a notice given under clause 7 or clause 8.
+(6) A notice given under subclause (2)(b) or subclause (4)(b) or subclause (5)(b) may be combined with a notice given under [clause 7](#DLM1969444) or [clause 8](#DLM1969445).
 
 <a id="DLM314217"></a>
 
 #### 2 Purpose of meetings
 
-The only purpose and business of the meetings referred to in [clause 1(2)(a), (4)(a), and (5)(a)](#DLM314216) is to appoint a member of Te Kawai Taumata, an alternate member, or both, unless clause 6 applies.
+The only purpose and business of the meetings referred to in [clause 1(2)(a), (4)(a), and (5)(a)](#DLM314216) is to appoint a member of Te Kawai Taumata, an alternate member, or both, unless [clause 6](#DLM1969443) applies.
 
 <a id="DLM314218"></a>
 
 #### 3 Voting to appoint or remove members or alternate members
 
-(1) At meetings held for the purposes of [clause 1](#DLM314216) or clause 6,—
+(1) At meetings held for the purposes of [clause 1](#DLM314216) or [clause 6](#DLM1969443),—
 
 - (a) each mandated iwi organisation has 1 vote:
 - (b) each representative Maori organisation has 1 vote:
@@ -5879,7 +5885,7 @@ The only purpose and business of the meetings referred to in [clause 1(2)(a), (4
 - (b) is eligible for reappointment; but
 - (c) may not hold office for more than 2 consecutive terms.
 
-(2) Subject to clause 6, a member and alternate member continues in office until—
+(2) Subject to [clause 6](#DLM1969443), a member and alternate member continues in office until—
 
 - (a) he or she is reappointed; or
 - (b) his or her successor is appointed.
@@ -5894,7 +5900,7 @@ The only purpose and business of the meetings referred to in [clause 1(2)(a), (4
 
 (1) A member or alternate member of Te Kawai Taumata may be removed from office without compensation at any time by a majority, as the case may be, of the mandated iwi organisations, the representative Maori organisations, or the directors, trustees, or office holders of the mandated iwi organisation of Ngapuhi entitled to appoint that member.
 
-(2) The procedures of clauses 7 to 9 apply to the removal of a member or alternate member from office.
+(2) The procedures of [clauses 7 to 9](#DLM1969444) apply to the removal of a member or alternate member from office.
 
 <a id="DLM1969444"></a>
 
@@ -5928,7 +5934,7 @@ The only purpose and business of the meetings referred to in [clause 1(2)(a), (4
 
 #### 9 Meetings to remove members
 
-(1) The only purposes of the meetings referred to in clauses 7 and 8 are—
+(1) The only purposes of the meetings referred to in [clauses 7](#DLM1969444) and [8](#DLM1969445) are—
 
 - (a) to remove a member or alternate member of Te Kawai Taumata; and
 - (b) to appoint a new member or alternate member.
@@ -5962,7 +5968,7 @@ Except as otherwise provided in this Act, the members or alternate members of Te
 
 - (a) resigns from office; or
 - (b) vacates office as a member of Te Kawai Taumata; or
-- (c) is removed from office under clause 6.
+- (c) is removed from office under [clause 6](#DLM1969443).
 
 ### Meetings of Te Kawai Taumata
 
@@ -6000,10 +6006,10 @@ Except as otherwise provided in this Act, the members or alternate members of Te
 
 #### 13 Meeting to remove director
 
-If the chairperson of Te Kawai Taumata (or the deputy chairperson when acting as the chairperson) calls a meeting under clause 12(1) for the purpose of removing a director of Te Ohu Kai Moana Trustee Limited,—
+If the chairperson of Te Kawai Taumata (or the deputy chairperson when acting as the chairperson) calls a meeting under [clause 12(1)](#DLM1969452) for the purpose of removing a director of Te Ohu Kai Moana Trustee Limited,—
 
 - (a) the director concerned must be given not less than 10 working days’ notice of the meeting and its purpose, and must be given a reasonable opportunity to be heard; and
-- (b) clause 17(4) does not apply.
+- (b) [clause 17(4)](#DLM1969457) does not apply.
 
 <a id="DLM1969454"></a>
 
@@ -6050,7 +6056,7 @@ If the chairperson of Te Kawai Taumata (or the deputy chairperson when acting as
 
 (2) All decisions relating to the appointment or removal of a director of Te Ohu Kai Moana Trustee Limited must be decided by a majority of the votes cast by the members or alternate members present and entitled to vote.
 
-(3) Despite clause 11(2), in the case of an equality of votes, the chairperson or member presiding has a casting vote.
+(3) Despite [clause 11(2)](#DLM1969450), in the case of an equality of votes, the chairperson or member presiding has a casting vote.
 
 (4) A written resolution signed by all members is effective for all purposes as a resolution passed at a meeting of Te Kawai Taumata and may comprise more than 1 copy of the resolution, each signed by 1 or more of the members of Te Kawai Taumata.
 
@@ -6173,6 +6179,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
