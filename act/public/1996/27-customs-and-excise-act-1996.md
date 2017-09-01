@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 4 June 1996
 
@@ -10166,7 +10166,7 @@ In this section and [sections 282E to 282L](#DLM4421640), unless the context oth
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Heading: repealed, on 1 September 2017, by [section 282JAA(3)](#DLM6170299).
 
 </details>
 
@@ -10174,110 +10174,57 @@ In this section and [sections 282E to 282L](#DLM4421640), unless the context oth
 
 #### 282E Purpose of sections 282F to 282H
 
-The purpose of [sections 282F to 282H](#DLM4421641) is to support certain interim information-sharing measures (relating to joint border management initiatives between the Ministry and the Customs) that are required to be in place until the JBMS becomes fully operational by allowing—
-
-- (a) the Customs to collect or store any border information:
-- (b) the Ministry to access that border information for a Ministry-related border management function.
-
 <details><summary>Amendment history</summary>
 
-- Section 282E: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Section 282E: amended, on 24 June 2014, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 282E(b): amended, on 24 June 2014, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 282E: repealed, on 1 September 2017, by [section 282JAA(3)](#DLM6170299).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4421641"></a>
 
 #### 282F Interim collection of border information
 
-(1) The Customs may—
-
-- (a) collect any border information:
-- (b) store any border information.
-
-(2) If the border information is personal information, subsection (1) applies despite anything in information privacy [principle 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
-
 <details><summary>Amendment history</summary>
 
-- Section 282F: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 282F: repealed, on 1 September 2017, by [section 282JAA(3)](#DLM6170299).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4421642"></a>
 
 #### 282G Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency
 
-(1) A person must be taken to have complied with a requirement by or under this Act to supply any border information to the Customs if, instead of to the Customs, the person supplies the border information to—
-
-- (a) the Ministry, for the purposes of, and in accordance with, section 41C(1) of the Biosecurity Act 1993:
-- (b) an agency appointed under [section 41C(3)](../1993/95-biosecurity-act-1993.md#DLM4417028) of the Biosecurity Act 1993, for the purposes of, and in accordance with, section 41C(1) of that Act.
-
-(2) However, subsection (1) does not apply if the chief executive has given the person a written notice requiring the border information to be supplied to the Customs instead of to the Ministry or an agency appointed under [section 41C(3)](../1993/95-biosecurity-act-1993.md#DLM4417028) of the Biosecurity Act 1993.
-
 <details><summary>Amendment history</summary>
 
-- Section 282G: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 282G: repealed, on 1 September 2017, by [section 282JAA(3)](#DLM6170299).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4421643"></a>
 
 #### 282H Interim access to border information
 
-(1) The chief executive may, in accordance with a written agreement entered into by the chief executive and the Director-General, allow the Ministry to access any border information that was or is collected or stored by the Customs before, on, or after the commencement of this section.
-
-(2) If the border information is personal information, subsection (1) applies despite anything in information privacy [principle 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
-
-(3) An agreement must state—
-
-- (a) the purpose of the agreement; and
-- (b) the border information that can be accessed; and
-- (c) the conditions subject to which the border information will be accessed; and
-- (d) how the Ministry will use the border information (including the limits on any further disclosure by the Ministry); and
-- (e) the method and form of access.
-
-(4) An agreement may be varied by the chief executive and the Director-General in writing.
-
-(5) The chief executive and the Director-General must consult the Privacy Commissioner before entering into or varying an agreement.
-
-(6) To avoid doubt, nothing in subsection (1) limits or prevents the Ministry from carrying out an analysis of any border information to which it has access under that subsection for the purpose of examining risk patterns or risk profiles in relation to any or all of the following:
-
-- (a) goods, persons, or craft:
-- (b) import or export transactions:
-- (c) importers or exporters.
-
 <details><summary>Amendment history</summary>
 
-- Section 282H: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 282H: repealed, on 1 September 2017, by [section 282JAA(3)](#DLM6170299).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4421644"></a>
 
 #### 282I Expiry of sections 282E to 282H and agreements made under section 282H
 
-(1) The following expire, or must be taken to have expired, on 1 July 2015 or on a later date appointed by the Governor-General by Order in Council made on the recommendation of the Minister:
-
-- (a) [sections 282E to 282H](#DLM4421640):
-- (b) any agreement made under [section 282H](#DLM4421643).
-
-(1A) A date later than 1 July 2015 appointed by an Order in Council under subsection (1) may, before that date, be replaced by another date later than 1 July 2015 appointed by a later Order in Council under subsection (1).
-
-(2) The Minister may recommend the making of an Order in Council under subsection (1) only if he or she is satisfied, after consulting the Minister for Biosecurity, that a later date is necessary because of a delay in the full operationalisation of the JBMS.
-
-2017-09-01
-
-[Customs and Excise Act 1996](#DLM377336)
-
-Sections 282E to 282H expire, or must be taken to have expired, on 1 July 2015 or on a later date appointed by the Governor-General by Order in Council made on the recommendation of the Minister —Also Section 41F of the Biosecurity Act expires Sections 41B to 41E of the Biosecurity Act 1993 when Sections 282E to 282H of the Customs and Excise Act 1996 expire. Later date: 1 September 2017 appointed by LI 2016/148; section 41GAA of the Biosecurity Act 1993 repeals sections 41B to 41F of the Biosecurity Act 1993 on that same date in precedence over the expiry.
-
 <details><summary>Amendment history</summary>
 
-- Section 282I: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Section 282I(1): 1 September 2017 appointed for the purposes of this subsection, on 29 July 2016, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/148-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md) of the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148).
-- Section 282I(1A): inserted, on 24 June 2014, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 282I(2): amended, on 24 June 2014, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 282I: repealed, on 1 September 2017, by [section 282JAA(3)](#DLM6170299).
 
 </details>
 
@@ -13209,5 +13156,7 @@ Misuse of Drugs Amendment Act 1997 (1997 No 57): [section 3](../1997/57-misuse-o
 [Customs and Excise Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md#DLM220006) (SR 1996/229)
 
 Customs and Excise Amendment Act 1996 (1996 No 80)
+
+Customs and Excise Act 1996 (1996 No 27): [section 282JAA(3)](#DLM6170299)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
