@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 29 August 2011
 
@@ -4704,9 +4704,15 @@ The Commissioner must, as soon as practicable,—
 
 #### 205 Loan contract enforceable against minor
 
-A loan contract entered into by a borrower (whether before or after the commencement of this section) who is under 18 years of age must be treated, for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), as if the borrower were aged 18 years.
+A loan contract entered into by a borrower (whether before or after the commencement of this section) who is under 18 years of age must be treated, for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017, as if the borrower were aged 18 years.
 
 1992 No 141 [s 63A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 205: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM3180416"></a>
 
@@ -4855,14 +4861,21 @@ In accordance with, and for the purpose set out in, [section 280I](https://githu
 - (a) that is printed, typewritten, or otherwise visibly represented, copied, or reproduced on paper and is given by personal delivery, post, or fax; or
 - (b) by telephone; or
 - (c) made orally in person in a manner acceptable to the Commissioner; or
-- (d) by an electronic means (except a fax), if the person complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), including by email or the Internet; or
+- (d) by an electronic means (except a fax), if the person complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017, including by email or the Internet; or
 - (e) in any other manner acceptable to the Commissioner.
 
 (2) However, it does not include a communication on the Internet, or by other means, if the person for whom the communication is intended is not directly alerted to it in some manner.
 
 (3) A notification that is given by post is treated as having been given at the time the notification would have been delivered in the ordinary course of the post.
 
-(4) Despite subsection (1)(d) of this section, [section 6](../1994/166-tax-administration-act-1994.md#DLM350134) of the Tax Administration Act 1994, and [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002, the consent of a person is not required in order for information to be communicated in an electronic form.
+(4) Despite subsection (1)(d) of this section, [section 6](../1994/166-tax-administration-act-1994.md#DLM350134) of the Tax Administration Act 1994, and [sections 220](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844466) and [224](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844471) of the Contract and Commercial Law Act 2017, the consent of a person is not required in order for information to be communicated in an electronic form.
+
+<details><summary>Amendment history</summary>
+
+- Section 211(1)(d): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 211(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM3180431"></a>
 
@@ -4871,14 +4884,21 @@ In accordance with, and for the purpose set out in, [section 280I](https://githu
 (1) A requirement in this Act for a person to **notify a person in writing** or for a matter to be notified in writing is satisfied by a communication—
 
 - (a) that is printed, typewritten, or otherwise visibly represented, copied, or reproduced on paper and is given by personal delivery, post, or fax; or
-- (b) by an electronic means (except a fax), if the person complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), including by email or the Internet; or
+- (b) by an electronic means (except a fax), if the person complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017, including by email or the Internet; or
 - (c) in any other manner acceptable to the Commissioner.
 
 (2) However, it does not include a communication on the Internet, or by other means, if the person for whom the communication is intended is not directly alerted to it in some manner.
 
 (3) A notification in writing that is given by post is treated as having been given at the time the notification would have been delivered in the ordinary course of the post.
 
-(4) Despite subsection (1)(b) of this section, [section 6](../1994/166-tax-administration-act-1994.md#DLM350134) of the Tax Administration Act 1994, and [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002, the consent of a person is not required in order for information to be communicated in an electronic form.
+(4) Despite subsection (1)(b) of this section, [section 6](../1994/166-tax-administration-act-1994.md#DLM350134) of the Tax Administration Act 1994, and [sections 220](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844466) and [224](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844471) of the Contract and Commercial Law Act 2017, the consent of a person is not required in order for information to be communicated in an electronic form.
+
+<details><summary>Amendment history</summary>
+
+- Section 212(1)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 212(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM3180433"></a>
 
@@ -6632,6 +6652,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 379–381](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030642)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [sections 131–133](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437)
 
