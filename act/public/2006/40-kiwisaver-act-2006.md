@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 6 September 2006
 
@@ -969,24 +969,24 @@ A person may opt in at any time provided—
 (2) A person who is less than 16 years may opt in if all their guardians contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
-- (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
+- (b) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017; and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
 (3) A person who is 16 or 17 years old with a guardian or a CYPFA guardian may opt in if the person and 1 of their guardians or CYPFA guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
-- (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
+- (b) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017; and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
 (4) A person who is 16 or 17 years old with no guardian may opt in if the person contracts directly with a provider. If the provider accepts the person, then the person is treated as—
 
-- (a) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md):
+- (a) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017:
 - (b) opting in under [section 34(1)(a)](#DLM378873).
 
 (5) A person who is less than 16 years with a CYPFA guardian may opt in if the CYPFA guardian (independently from the person, and from all other, if any, CYPFA guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
-- (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
+- (b) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017; and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
 (6) If a person who is less than 16 years with a CYPFA guardian is a member of a KiwiSaver scheme (whether opted into before or while the CYPFA guardian's guardianship has effect), the CYPFA guardian has for the purposes of this Act authority (instead of all guardians, if any, of the person, and independently from the person, and from all other, if any, CYPFA guardians of the person) to make decisions (for example, voluntary transfer decisions), or to take other steps, in respect of the person's membership of the scheme.
@@ -995,11 +995,15 @@ A person may opt in at any time provided—
 
 - Section 35(1): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(2)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(3): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(3): amended, on 1 July 2014, by [section 5(1)(a)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 35(3): amended, on 1 July 2014, by [section 5(1)(b)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(4): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(4)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(5): inserted, on 1 July 2014, by [section 5(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(5)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(6): inserted, on 1 July 2014, by [section 5(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 35 compare note: repealed, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -5413,7 +5417,7 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 (5) The person may give the notice by personal delivery to an addressee that is a corporate body, if the personal delivery is made to the addressee’s office during working hours.
 
-(6) The person may give the notice by an electronic means of communication to the addressee, if the person complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
+(6) The person may give the notice by an electronic means of communication to the addressee, if the person complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017.
 
 (7) The person may give the notice by posting it—
 
@@ -5425,11 +5429,17 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 1994 No 166 [s 14C](../1994/166-tax-administration-act-1994.md#DLM350165)
 
+<details><summary>Amendment history</summary>
+
+- Section 218(6): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
+
 <a id="DLM379467"></a>
 
 #### 219 Consent to electronic transactions
 
-(1) A person who gives his or her electronic address to any other person under this Act is treated as having consented to use, provide, or accept information in an electronic form for all of the purposes of this Act and the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
+(1) A person who gives his or her electronic address to any other person under this Act is treated as having consented to use, provide, or accept information in an electronic form for all of the purposes of this Act and [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017.
 
 (2) This section does not apply to the Commissioner of Inland Revenue or any employee or officer of the Inland Revenue Department.
 
@@ -5437,6 +5447,7 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 <details><summary>Amendment history</summary>
 
+- Section 219(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 219(2): added (with effect on 1 July 2007), on 19 December 2007, by [section 95](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107332) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -6732,6 +6743,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 209–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267)
 
