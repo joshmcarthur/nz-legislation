@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 4 September 2015
 
@@ -817,9 +817,15 @@ Model Work Health and Safety Act (Aust) s 273
 A term of any agreement or contract that purports to exclude, limit, or modify the operation of this Act, or any duty owed under this Act, or to transfer to another person any duty owed under this Act—
 
 - (a) has no effect to the extent that it does so; but
-- (b) is not an illegal contract under the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+- (b) is not an illegal contract under [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 Model Work Health and Safety Act (Aust) s 272
+
+<details><summary>Amendment history</summary>
+
+- Section 28(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM6375600"></a>
 
@@ -828,7 +834,7 @@ Model Work Health and Safety Act (Aust) s 272
 (1) To the extent that an insurance policy or a contract of insurance indemnifies or purports to indemnify a person for the person's liability to pay a fine or infringement fee under this Act,—
 
 - (a) the policy or contract is of no effect; and
-- (b) no court or tribunal has jurisdiction to grant relief in respect of the policy or contract, whether under section 7 of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) or otherwise.
+- (b) no court or tribunal has jurisdiction to grant relief in respect of the policy or contract, whether under [sections 75 to 82](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844171) of the Contract and Commercial Law Act 2017 or otherwise.
 
 (2) A person must not—
 
@@ -843,6 +849,12 @@ Model Work Health and Safety Act (Aust) s 272
 - (b) for any other person, to a fine not exceeding $250,000.
 
 1992 No 96 [s 56I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM5976893"></a>
 
@@ -7003,5 +7015,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
