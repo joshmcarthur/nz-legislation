@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Limitation Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 7 September 2010
 
@@ -93,7 +93,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988; or
 - (b) a Motor Vehicle Disputes Tribunal exercising under [section 89(1)(b)(iii) or (iv)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188866) of the Motor Vehicle Sales Act 2003 the Disputes Tribunal’s jurisdiction under—
   - (i) [section 39](../1993/91-consumer-guarantees-act-1993.md#DLM312853) or [47](../1993/91-consumer-guarantees-act-1993.md#DLM312870) of the Consumer Guarantees Act 1993; or
-  - (ii) [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the Contractual Remedies Act 1979
+  - (ii) [sections 43 to 48](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844111) of the Contract and Commercial Law Act 2017
 
 **foreign country** means a country other than New Zealand
 
@@ -157,6 +157,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **Disputes Tribunal** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4 **Disputes Tribunal** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **Disputes Tribunal** paragraph (b)(ii): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 4 **specified court or tribunal** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -573,10 +574,16 @@ For the purposes of this Act, no person is deemed to have been in possession of 
 
 (4) However, this section does not limit or affect—
 
-- (a) [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 (which ensures that, if goods have been stolen and the offender is prosecuted to conviction, the property in the goods so stolen revests in the person who was the owner of the goods, or that person's personal representative); or
+- (a) [section 152(1)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 (which ensures that, if goods have been stolen and the offender is convicted, the property in the goods that were stolen revests in the person who was the owner of the goods, or that person's personal representative); or
 - (b) monetary relief in respect of a claim for conversion or wrongful detention when the granting of that relief is not prevented by [section 43(a)](#DLM2033258).
 
 1950 No 65 [s 5(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(4)(a): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM2033232"></a>
 
@@ -685,20 +692,19 @@ For the purposes of this Act, no person is deemed to have been in possession of 
 
 1950 No 65 [ss 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
 
-### Claims under contracts statutes
+### Claims under contract enactment
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM2033246"></a>
 
 #### 37 Claim for non-monetary and non-declaratory relief
 
-(1) This section applies to a claim for relief (other than any form of monetary relief or declaratory relief) under all or any of the following Acts:
-
-- (a) [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md):
-- (b) [Contractual Mistakes Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md):
-- (c) [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md):
-- (d) [Frustrated Contracts Act 1944](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md):
-- (e) [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md):
-- (f) [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+(1) This section applies to a claim for relief (other than any form of monetary relief or declaratory relief) under [Part 2](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844045) of the Contract and Commercial Law Act 2017.
 
 (2) It is a defence to the claim if the defendant proves that the date on which the claim is filed is at least 6 years after the date of the act or omission on which the claim is based.
 
@@ -706,6 +712,12 @@ For the purposes of this Act, no person is deemed to have been in possession of 
 
 - (a) as if it were a money claim; and
 - (b) as if the period in subsection (2) were its primary period.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 ### Special start dates
 
@@ -1446,6 +1458,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
