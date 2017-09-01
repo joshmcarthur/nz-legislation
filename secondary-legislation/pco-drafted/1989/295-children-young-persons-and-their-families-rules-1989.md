@@ -10,9 +10,9 @@ gazetted: "1989-10-12"
 
 # Oranga Tamariki Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/295/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/295/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 **Former title:** Children, Young Persons, and Their Families Rules 1989
 
@@ -28,9 +28,9 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These rules are administered by the Ministry for Vulnerable Children, Oranga Tamariki.
+These rules are administered by Oranga Tamariki—Ministry for Children.
 
-Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155085) of the Oranga Tamariki Act 1989, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
+Pursuant to [section 448](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155085) of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
 
 **Rules**
 
@@ -616,220 +616,484 @@ Where, in relation to any proceedings under the Act,—
 
 ## Part 5 Service
 
-<a id="DLM132446"></a>
-
-#### 34 Service generally
-
-(1) Except as otherwise provided by these rules, the Registrar shall serve or cause to be served—
-
-- (a) a copy of every application for the exercise of a court's jurisdiction; and
-- (b) a copy of every information sheet filed with the application; and
-- (c) every summons issued under the Act.
-
-(2) The Registrar may also in his or her discretion, and shall on the direction of a Judge, serve or cause to be served any other document required for the purpose of any proceedings under the Act.
-
-(3) The Registrar may permit a solicitor for a party or a solicitor acting as agent for that solicitor, or some person employed by either solicitor, to serve any application specified in subclause (1).
-
-<a id="DLM132447"></a>
-
-#### 35 Service of application under section 44
-
 <details><summary>Amendment history</summary>
 
-- Rule 35: revoked, on 21 October 2002, by [rule 14](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142918) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
+- Part 5: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
-*\[Revoked\]*
+### Service: documents to be served
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM132446"></a>
+
+#### 34 Documents to be served
+
+(1) If no other person is required to do so by the Act or these rules, the Registrar must serve, or cause to be served, without delay, the following documents:
+
+- (a) the documents issued for service under [rule 17(3)](#DLM132415):
+- (b) any summons issued under the Act or these rules:
+- (c) any other document required to be served under the Act or these rules or that the Judge directs must be served.
+
+(2) The Registrar may serve, or cause to be served, any other document that he or she considers should be served in any proceedings under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 34: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service: how documents to be served
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM132447"></a>
+
+#### 35 How documents to be served
+
+(1) A document required by the Act or these rules to be served on a person in a particular manner must be served on the person in that manner, regardless of [rules 36 to 45](#DLM132449).
+
+(2) A document not required by the Act or these rules to be served on a person in a particular manner may be served on the person by—
+
+- (a) personal service (*see* [rules 36 to 39](#DLM132449)); or
+- (b) service on a lawyer who accepts the document on behalf of the person (*see* [rule 40](#DLM132454)); or
+- (c) service at the person’s address for service (*see* [rules 41 to 45](#DLM132455)); or
+- (d) service in a manner and at a place that the court or Registrar directs.
+
+(3) If all reasonable efforts have been made to serve documents in a manner required or (as the case requires) a manner permitted by these rules, but the documents have not been served in that manner, in certain circumstances a Judge may, under [rule 46A](#DLM7438647), make an order for substituted service (that is, an order dispensing with, or changing, the service required by these rules).
+
+<details><summary>Amendment history</summary>
+
+- Rule 35: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service: personal service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
 
 <a id="DLM132449"></a>
 
-#### 36 Address for service
+#### 36 Who may carry out personal service
 
-(1) Subject to subclause (2), each party, unless he or she has sooner given his or her address for service in accordance with that subclause, shall give an address for service at the foot of the first document filed by that party or on the information sheet filed under [rule 16](#DLM132412).
+(1) A document that must be served personally may be served by—
 
-(2) A party (other than the party commencing proceedings) may give an address for service by stating it in a notice filed in the court and by serving a copy of the notice on each other party to the proceedings.
+- (a) a Registrar, bailiff, or other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court:
+- (b) an individual who is authorised by the Secretary for Justice to serve documents under the Act:
+- (c) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under the Act:
+- (d) a constable:
+- (e) a Police employee authorised by the Commissioner of Police to serve documents under the Act:
+- (f) a social worker:
+- (g) a party’s lawyer or an agent of a party’s lawyer:
+- (h) a party’s agent, delegate for the purpose, or employee.
 
-(3) Any address for service may from time to time be altered by reasonable notice to the Registrar and to each other party to the proceedings.
+(2) Except where service is effected by a person referred to in subclause (1)(d), (e), or (f), no party may effect personal service, but the party may be present when service is effected.
 
-(4) Except where the Act or these rules (other than [rule 37(1)](#DLM132450)) requires or prescribes personal service of a document or a copy of a document or prescribes, in relation to a document, a particular and exclusive mode by which that document is to be served or given, a document or a copy of a document that is required by the Act or these rules to be served or given may be served or given to any party—
+<details><summary>Amendment history</summary>
 
-- (a) by leaving it at an address for service given by that party in accordance with this rule; or
-- (b) where an address for service given by that party in accordance with this rule is the office of a solicitor,—
-  - (i) if that solicitor has an exchange box in a document exchange, by leaving that document, addressed to that solicitor, in that exchange box or at another exchange box for transmission to that exchange box; or
-  - (ii) if that solicitor has a number to which documents may be sent by facsimile transmission, by transmitting it to that solicitor by facsimile transmission.
+- Rule 36: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
-(5) The provisions of subclauses (1) to (4), so far as they are applicable and with any necessary modifications, shall apply to every person who is given or served with any notice or other document in the proceedings, in the same manner as they apply to a party to the proceedings.
+</details>
 
 <a id="DLM132450"></a>
 
 #### 37 Personal service
 
-(1) Except as provided by the Act or these rules, and subject to [rule 36(4)](#DLM132449), every application, notice, or other document required or prescribed by either the Act or these rules to be served on any person shall be served—
+Personal service of a document may be effected by—
 
-- (a) by personally delivering the document to the person to be served or by bringing it to his or her notice if he or she refuses to accept it; or
-- (b) by leaving it for the person to be served at that person's place of residence with any person who is normally resident with the person to be served at that place and who appears to be over the age of 18 years.
-
-(2) Every such document may be served—
-
-- (a) by a social worker; or
-- (b) by a constable; or
-- (c) by a solicitor for a party or a solicitor acting as agent for that solicitor, or by some person employed by either solicitor to serve the documents; or
-- (d) by an officer of the court.
-
-(3) Except where service is effected by a social worker or a constable, personal service shall in no case be effected by a party to the proceedings, but such a party may be present when service is effected.
-
-(4) For the purposes of subclause (3), where a social worker or the chief executive is a party to the proceedings, personal service by an employee of the responsible department shall not be deemed to be effected by that party.
+- (a) leaving the document with the person to be served or, if that person does not accept it, by putting it down in that person’s presence and bringing it to that person’s attention; or
+- (b) leaving the document for the person to be served at that person’s place of residence with another person who resides at that residence and who appears to be of or over the age of 18 years.
 
 <details><summary>Amendment history</summary>
 
-- Rule 37(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Rule 37(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Rule 37(4): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Rule 37(4): amended, on 1 October 1999, pursuant to [section 11(5)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Rule 37: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
 <a id="DLM132451"></a>
 
-#### 38 Solicitor accepting service
+#### 38 Service on chief executive
 
-Where a solicitor represents that he or she is authorised to accept service of any document on behalf of any party it shall be sufficient to deliver the document to that solicitor, if that solicitor signs a memorandum stating that he or she accepts service on behalf of that party.
-
-<a id="DLM132452"></a>
-
-#### 39 Service on chief executive
-
-When the chief executive is a party to any proceedings, any document that is required to be served on the chief executive shall be served—
+If the chief executive is a party to any proceedings, any document that is required to be served on the chief executive must be served—
 
 - (a) by delivering the document to the principal manager of the department for the area in which the child or young person who is the subject of the proceedings resides; or
 - (b) by leaving the document with any person who indicates that he or she is authorised to accept service on behalf of the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Rule 39 heading: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Rule 39: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Rule 39(a): amended, on 1 October 1999, by [section 13](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Rule 39(b): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Rule 38: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM132452"></a>
+
+#### 39 Service on constable
+
+If the person to be served is a party to the proceedings in his or her capacity as a constable, it is sufficient service to deliver the document to be served to any constable or Police employee.
+
+<details><summary>Amendment history</summary>
+
+- Rule 39: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service: lawyer may accept service on behalf of person
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
 <a id="DLM132454"></a>
 
-#### 40 Service on social worker or constable
+#### 40 Service on lawyer accepting service on behalf of person
 
-(1) Where the person to be served is a party to the proceedings in his or her capacity as a social worker, it shall be sufficient service to deliver the document to be served to any social worker.
+(1) Service of a document on a person may be effected by serving it on a lawyer who accepts service of it on behalf of the person.
 
-(2) Where the person to be served is a party to the proceedings in his or her capacity as a constable, it shall be sufficient service to deliver the document to be served to any constable.
+(2) A lawyer accepts service of a document if the lawyer—
+
+- (a) notes on a copy of the document that he or she accepts service of it on behalf of the person; and
+- (b) signs and dates the note.
+
+(3) If a lawyer accepts service of a document on behalf of a person, the document must, unless the contrary is proved, be treated as served on the date on which the lawyer signed the note.
 
 <details><summary>Amendment history</summary>
 
-- Rule 40 heading: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Rule 40(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 40: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service: at address for service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
 <a id="DLM132455"></a>
 
-#### 41 Directions as to service
+#### 41 Address for service
 
-(1) Where the Act or these rules requires an application to be served on any person specified by the court, or on such person as the court directs, the applicant may, and shall on the direction of a Registrar, make an *ex parte* application to the court for a direction that any person who is not a party be served.
+(1) Subject to subclause (2), each party in a proceeding, unless he or she has sooner given his or her address for service in accordance with that subclause, must give an address for service at the end of the first document filed by him or her or on the information sheet filed under [rule 16](#DLM132412).
 
-(2) *\[Revoked\]*
+(2) A party (other than the party who is commencing proceedings) may give an address for service by stating it in a notice filed in the court and by serving a copy of the notice on each other party to the proceedings.
 
-(3) The application shall state the reasons why the person specified in the application should be served.
+(3) Any address for service may from time to time be altered by reasonable notice to the Registrar and to each other party to the proceedings.
 
-(4) If the court is satisfied that the person specified in the application should be served, it shall direct accordingly.
+(4) If a party has no address for service, the Judge or the Registrar may direct that a particular address is the party’s address for service.
 
-(5) The provisions of this rule, so far as they are applicable and with any necessary modifications, shall apply in respect of every application notice of which is required by the Act or these rules to be given to any person specified by the court or to such person as the court directs.
+(5) Any person, other than a party to the proceedings, who is given or served with a document in the proceedings must give an address for service at the end of the first document filed by, or on behalf of, that person in the proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Rule 41(2): revoked, on 21 October 2002, by [rule 15](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142919) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
+- Rule 41: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
 <a id="DLM132457"></a>
 
-#### 42 Substituted service
+#### 42 Service at address for service
 
-(1) Where for any sufficient reason service of any document cannot be effected in the manner prescribed by [rule 36(4)](#DLM132449) or [rule 37](#DLM132450), the court may, on such terms and conditions as it thinks fit, make an order—
-
-- (a) giving leave for steps to be taken to bring the document to the knowledge of the person to be served by advertisement or in some other manner; or
-- (b) *\[Revoked\]*
-
-(2) Where an order under subclause (1)(a) has been carried out, the steps taken may be called substituted service, and such service shall have the same effect as personal service.
-
-(3) Where leave is given under this rule to bring the document to the knowledge of the person to be served by advertisement, the advertisement shall be in [form CYPF 11](#DLM132848).
-
-(4) In that case, the names of the newspapers in which the advertisement is published and the respective dates of publication shall be shown in the affidavit filed in proof of the due publication of the advertisement and extracts showing those advertisements and taken from those newspapers shall be attached to the affidavit as exhibits.
+A document may be served at an address for service by leaving the document at that address between 9 am and 5 pm.
 
 <details><summary>Amendment history</summary>
 
-- Rule 42(1)(b): revoked, on 21 October 2002, by [rule 16](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142920) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
+- Rule 42: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
 <a id="DLM132459"></a>
 
-#### 43 Proof of service of originating applications
+#### 43 Methods of service if address for service is lawyer’s office
 
-(1) No originating application shall be heard unless, in respect of each party upon whom service of the application is not altogether dispensed with, either—
+If an address for service given by a party under these rules is the office of a lawyer acting for the party, and the lawyer has a post office box address, a document exchange box number, or an electronic address, a document may be served on the party by—
 
-- (a) the court is satisfied that the party has taken some steps in the proceedings; or
-- (b) an affidavit in [form CYPF 12](#DLM132850) has been filed showing that the party has been personally served with the application and the notice required to be served with it, or an affidavit has been filed showing that the party has been otherwise duly served in accordance with the directions of the court or a Judge.
-
-(2) Where the person served is personally known to the person who makes the affidavit of service, the circumstances that enable the deponent to state his or her personal knowledge of the person served shall be set out.
-
-(3) Where the person served is not personally known to the person who makes the affidavit, the circumstances that enable the deponent to identify the person served, including a mere acknowledgment by the person served, shall be set out.
-
-(4) Where an order is made for substituted service by advertisement, the affidavit as to advertising shall be in [form CYPF 13](#DLM132852).
-
-<a id="DLM132460"></a>
-
-#### 44 Proof of service of documents by officer, etc
-
-(1) Where any document is served by an officer of a court or by any social worker or constable, the service may be proved—
-
-- (a) by showing the fact and the date and mode of service—
-  - (i) in an endorsement on the original document or a copy of it; or
-  - (ii) in a certificate attached to the original document or a copy of it; or
-- (b) in any other mode prescribed by these rules or by the District Courts Rules.
-
-(2) An endorsement or certificate under subclause (1)(a) shall be signed—
-
-- (a) by the person who served the document; or
-- (b) if the service was effected by registered letter, by an officer of the court who knows of the service.
+- (a) posting the document to the post office box; or
+- (b) leaving the document at a document exchange for direction to the document exchange box number; or
+- (c) transmitting the document to the electronic address.
 
 <details><summary>Amendment history</summary>
 
-- Rule 44(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 43: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM132460"></a>
+
+#### 44 When and how documents under rule 43 to be treated as served
+
+(1) A document posted under [rule 43(a)](#DLM132459) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the fifth working day after the day on which it was posted.
+
+(2) A document left at a document exchange under [rule 43(b)](#DLM132459) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the second working day after the day on which it was left at the document exchange.
+
+(3) A document transmitted under [rule 43(c)](#DLM132459)—
+
+- (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
+- (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
+
+(4) A document transmitted under [rule 43(c)](#DLM132459) must be treated as having been received in a complete and legible form unless—
+
+- (a) the contrary is proved; or
+- (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 45(1)(b)](#DLM132461).
+
+<details><summary>Amendment history</summary>
+
+- Rule 44: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
 <a id="DLM132461"></a>
 
-#### 45 Service of orders
+#### 45 Lawyer must acknowledge document transmitted electronically
 
-(1) The Registrar shall, as soon as practicable after the making of any order (including any interim or ancillary order) under the Act, take all reasonable steps to serve a copy of the order upon the parties.
+(1) A lawyer to whom a document is transmitted under [rule 43(c)](#DLM132459) must, promptly after receiving the document, give the person who served the document—
 
-(2) Subject to subclause (3), every such order shall be served by personally delivering it to the person to be served or by bringing it to his or her notice if that person refuses to accept it.
+- (a) a notice acknowledging receipt of the document and confirming the date of service of the document; or
+- (b) if the document was incomplete or illegible, or both, when it was received, a notice stating that the document was incomplete or illegible, or both, when it was received.
 
-(3) Where for any sufficient reason service of an order on a party cannot be effected in the manner prescribed in subclause (2), service shall be effected—
+(2) A notice under subclause (1) may be—
 
-- (a) by service of a copy of the order on the solicitor, if any, who represents the party; or
-- (b) in accordance with the provisions of [rule 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules relating to service by registered letter.
-
-<a id="DLM132462"></a>
-
-#### 46 Copy of orders to be sent to principal manager
-
-The Registrar shall, as soon as practicable after the making of any order (including any interim or ancillary order) under the Act, deliver or post a copy of the order to the principal manager for the district in which the court that made the order is situated.
+- (a) given in writing; or
+- (b) transmitted electronically.
 
 <details><summary>Amendment history</summary>
 
-- Rule 46 heading: amended, on 1 April 1992, pursuant to [section 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
-- Rule 46: amended, on 1 April 1992, pursuant to [section 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
+- Rule 45: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service: directions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM132462"></a>
+
+#### 46 Directions as to service
+
+(1) The applicant may, and must on the direction of a Registrar, make an interlocutory application without notice to the court for a direction that a person who is not a party be served, if an application is required by the Act or these rules to be served—
+
+- (a) on a person specified by the court; or
+- (b) on a person the court directs.
+
+(2) However, only in the circumstances stated in subclause (3) may a Registrar direct that an application be made under subclause (1) in respect of an application—
+
+- (a) for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act; or
+- (b) for a variation or discharge under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act.
+
+(3) The circumstances are that it appears from the application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) or the application for a variation or discharge under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, and any documents filed with it, or from any other documents held by the court, that a person who is not a party to the proceedings has an interest in the proceedings and should be served.
+
+(4) An application under subclause (1) must state the reasons why the person specified in the application should be served.
+
+(5) If the court is satisfied that the person specified in the application should be served, it must direct accordingly.
+
+(6) This rule, so far as applicable and with all necessary modifications, applies to every application notice of which is required by the Act or these rules to be given—
+
+- (a) to any person specified by the court; or
+- (b) to such person or persons as the court directs.
+
+<details><summary>Amendment history</summary>
+
+- Rule 46: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service: substituted service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM7438647"></a>
+
+#### 46A Order dispensing with or changing service required
+
+(1) A person may, by an interlocutory application, apply for an order for substituted service if—
+
+- (a) all reasonable efforts have been made to serve a document in a manner required or (as the case requires) in a manner permitted by these rules; and
+- (b) the document has not been served in that manner; and
+- (c) either—
+  - (i) prompt service of the document cannot be effected; or
+  - (ii) the document has come to the knowledge of the person on whom it is to be served.
+
+(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c), make—
+
+- (a) an order dispensing altogether with the service required; or
+- (b) an order for substituted service that changes, in any way, the service required (for example, an order permitting the document to be brought to the notice of the person to be served using social media, or by advertisement, or by some other means).
+
+(3) In response to the application, the Registrar may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order of the kind described in subclause (2)(b).
+
+(4) If an order for substituted service does not dispense altogether with the service required, compliance with the requirements of the order—
+
+- (a) must be treated as having the same effect as personal service; and
+- (b) is sufficient to comply with the service as required by these rules.
+
+(5) If the court makes an order for substituted service requiring that a document be brought to the notice of the person to be served by an advertisement, the advertisement must be in [form CYPF 11](#DLM132848).
+
+<details><summary>Amendment history</summary>
+
+- Rule 46A: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service: proof of service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM7438649"></a>
+
+#### 46B Proof of personal service
+
+(1) Proof that a document has been served personally on a person may be given by—
+
+- (a) oral evidence given on oath before the court; or
+- (b) an affidavit of service in [form CYPF 12](#DLM132850).
+
+(2) If the person on whom the document was served is personally known to the person who makes the affidavit of service, that affidavit must set out the circumstances that enable the deponent to state the deponent’s personal knowledge of the person served.
+
+(3) If the person served is not personally known to the person who makes the affidavit of service, the identity of the person served—
+
+- (a) may not be proved by a mere acknowledgement by the person served; but
+- (b) may be proved by—
+  - (i) written acknowledgement proved to be in the handwriting of the person served; or
+  - (ii) a satisfactory photograph; or
+  - (iii) any other means satisfactory to the court.
+
+(4) If a document is served by an officer of the court or a constable, Police employee, or social worker, the service may be proved—
+
+- (a) by stating that the document has been served and stating the date and mode of service—
+  - (i) in an endorsement on the original document, or on a copy of it, signed by the person who served the document; or
+  - (ii) in a certificate attached to the original document, or on a copy of it, signed by the person who served the document; or
+- (b) in either of the ways referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 46B: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM7438650"></a>
+
+#### 46C Proof of substituted service
+
+(1) Proof that a document has been served (by substituted service) by publishing an advertisement in 1 or more newspapers must be given by an affidavit of advertising in [form CYPF 13](#DLM132852).
+
+(2) The service of a document by substituted service in any other way may be proved—
+
+- (a) on oath before the court; or
+- (b) by affidavit; or
+- (c) by any other means satisfactory to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Rule 46C: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM7438651"></a>
+
+#### 46D Attaching copy of document to affidavit of service or certificate of service
+
+(1) An affidavit of service of a document need not have a copy of the document attached to it as an exhibit if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the affidavit contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(2) Despite [rule 46B(4)(a)(ii)](#DLM7438649), a certificate of service under that rule need not have a copy of the document attached to it if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the certificate of service contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(3) The court may direct a party to attach a copy of a document to an affidavit of service or a certificate of service.
+
+(4) A direction under subclause (3) overrides subclauses (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Rule 46D: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+### Service of orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM7438653"></a>
+
+#### 46E Service of orders
+
+(1) The Registrar must, as soon as practicable after the making of any order (including any interim or ancillary order) under the Act, take all reasonable steps to serve a copy of the order on the parties.
+
+(2) If a party is represented by a lawyer, service of a copy of the order on his or her lawyer is deemed to be service on that party.
+
+(3) If any party is not represented by a lawyer, service may be effected by—
+
+- (a) sending a copy of the order to the party’s address for service; or
+- (b) transmitting the order to the party’s last known electronic address.
+
+(4) If service cannot be effected under subclause (3) because no address for service or electronic address has been given by the party, and the party resides in New Zealand, service may be effected by sending a copy of the order by a letter that is—
+
+- (a) addressed to that party at the party’s last known or usual place of residence or business in New Zealand; and
+- (b) delivered to that address by a postal or courier service that records details of delivery to the address.
+
+(5) If service cannot be effected under subclause (3) because no address for service or electronic address has been given by the party, and the party resides overseas, service may be effected by sending a copy of the order by a letter that is—
+
+- (a) addressed to the party at that party’s last known or usual place of residence or business overseas; and
+- (b) sent to that address by airmail.
+
+<details><summary>Amendment history</summary>
+
+- Rule 46E: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+
+</details>
+
+<a id="DLM7438654"></a>
+
+#### 46F Copy of orders to be sent to principal manager
+
+The Registrar must, as soon as practicable after making any order (including any interim or ancillary order) under the Act, deliver or send a copy of the order to the principal manager for the district in which the court that made the order is situated.
+
+<details><summary>Amendment history</summary>
+
+- Rule 46F: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 
 </details>
 
@@ -1715,7 +1979,7 @@ Date:
 
 ### CYPF 11 Notice by advertisement
 
-[r 42(3)](#DLM132457)
+[r 46A(5)](#DLM7438647)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
@@ -1737,6 +2001,7 @@ Any person knowing the whereabouts of the above-named \[*name*\] is asked to bri
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form CYPF 11 heading: amended, on 1 September 2017, by [rule 5](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379237) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 - Schedule 1 form CYPF 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -1781,7 +2046,7 @@ Solicitor of the High Court
 
 ### CYPF 13 Affidavit of advertising
 
-[r 43(4)](#DLM132459)
+[r 46C(1)](#DLM7438650)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
@@ -1804,6 +2069,7 @@ Solicitor of the High Court
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form CYPF 13 heading: amended, on 1 September 2017, by [rule 6](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379238) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
 - Schedule 1 form CYPF 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -2061,7 +2327,7 @@ Date of notification in *Gazette*: 12 October 1989.
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Rules 1989 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a reprint of the Oranga Tamariki Rules 1989 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -2072,6 +2338,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Children, Young Persons, and Their Families Amendment Rules 2017](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379200) (LI 2017/184)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
