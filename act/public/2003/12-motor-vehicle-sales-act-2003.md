@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 9 April 2003
 
@@ -483,9 +483,6 @@ A person must not tamper with a motor vehicle's odometer.
   > - (c) before the transaction to which the buyer or lessee is a party is completed, the security interest was not,—
   >   - (i) in the case of a used motor vehicle, disclosed in accordance with sections 14 and 15 of the Motor Vehicle Sales Act 2003; or
   >   - (ii) in any other case, disclosed in writing to the buyer or lessee.
-
-  :
-
 - (b) particulars (if any) that are contained in a consumer information standard prescribed by regulations made under [section 27](../1986/121-fair-trading-act-1986.md#DLM96959) of the Fair Trading Act 1986:
 - (c) any other prescribed particulars.
 
@@ -1708,16 +1705,15 @@ A search of the list for personal information that has not been carried out in a
 
 (1) A Disputes Tribunal has jurisdiction, on the application of any party, to—
 
-- (a) inquire into and determine any application or claim, as the case may be, under any of the following Acts if that application or claim is in respect of the sale of any motor vehicle:
-  - (i) the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md):
-  - (ii) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
-  - (iii) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052):
-  - (iv) the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); and
+- (a) inquire into and determine any application or claim, as the case may be, under any of the following if that application or claim is in respect of the sale of any motor vehicle:
+  - (i) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
+  - (ii) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052):
+  - (iii) [subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844093) of Part 2 or [Part 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844246) of the Contract and Commercial Law Act 2017; and
 - (b) make any order that a court or a Disputes Tribunal constituted under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) may make under,—
-  - (i) in the case of proceedings under the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of that Act; or
+  - (i) *\[Repealed\]*
   - (ii) in the case of proceedings under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), [section 43(2)](../1986/121-fair-trading-act-1986.md#DLM97304) of that Act; or
   - (iii) in the case of proceedings under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), [section 39](../1993/91-consumer-guarantees-act-1993.md#DLM312853) or [47](../1993/91-consumer-guarantees-act-1993.md#DLM312870) of that Act; or
-  - (iv) in the case of proceedings under the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of that Act.
+  - (iv) in the case of proceedings under [subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844093) of Part 2 or [Part 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844246) of the Contract and Commercial Law Act 2017, [sections 43 to 48](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844111) or [section 194](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844413) of that Act.
 
 (2) A Disputes Tribunal may order that the rights and obligations of the buyer of a motor vehicle under a collateral credit agreement vest in a motor vehicle trader if—
 
@@ -1735,10 +1731,12 @@ A search of the list for personal information that has not been carried out in a
 
 <details><summary>Amendment history</summary>
 
+- Section 89(1)(a): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(1)(a)(iii): substituted, on 1 October 2010, by [section 16(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)(a)(iv): added, on 1 October 2010, by [section 16(1)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)(b)(i): repealed, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(1)(b)(iii): substituted, on 1 October 2010, by [section 16(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 89(1)(b)(iv): added, on 1 October 2010, by [section 16(2)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641003) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)(b)(iv): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(5): added, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
@@ -3123,6 +3121,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
