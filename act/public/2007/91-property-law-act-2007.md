@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 4 October 2007
 
@@ -141,7 +141,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means any use of words, figures, or symbols (for example, an agreement, contract, deed, grant, or memorandum, or some other document that is certified, executed, or otherwise approved by or on behalf of a party or parties, or a judgment, order, or process of a court) that—
   - (i) creates, evidences, modifies, or extinguishes legal or equitable rights, interests, or liabilities (without being lodged, filed, or registered under an enactment, or after being so lodged, filed, or registered, or both); and
-  - (ii) is in a visible and tangible form and medium (for example, in handwriting, print, or both), or is in an electronic form in accordance with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) or the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md); and
+  - (ii) is in a visible and tangible form and medium (for example, in handwriting, print, or both), or is in an electronic form in accordance with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017 or the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md); and
 - (b) includes any instrument as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
 - (c) includes any covenant expressed or implied (under this or any other enactment) in, and any variation of, any instrument as defined in paragraph (a) or (b); but
 - (d) does not include an enactment (though it may be in a form prescribed by one, or have covenants or terms implied in it under one, or both)
@@ -331,6 +331,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **instrument** paragraph (a)(ii): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 4 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -4912,13 +4913,19 @@ The matters referred to in [section 262(b)](#DLM969470) are—
 
 - (a) cancel the lease in accordance with any right—
   - (i) expressed or implied in the lease; or
-  - (ii) provided for in the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); and
+  - (ii) provided for in [subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844093) of Part 2 of the Contract and Commercial Law Act 2017; and
 - (b) claim damages for breach of the lease.
 
 (6) Any assessment of damages under a claim referred to in subsection (5)(b) must take into account the value of any release, in whole or in part, from the obligation to—
 
 - (a) pay the rent or other amounts payable under the lease; or
 - (b) observe or perform any other covenant on the part of the lessee.
+
+<details><summary>Amendment history</summary>
+
+- Section 267(5)(a)(ii): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM969479"></a>
 
@@ -8687,6 +8694,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 [Property Law Amendment Act 2016](../2016/66-property-law-amendment-act-2016.md#DLM6944700) (2016 No 66)
 
