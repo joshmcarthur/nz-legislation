@@ -9,11 +9,19 @@ assent: "2016-02-24"
 
 # Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/2/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/2/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2017
 
 **Assent:** 24 February 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 <a id="DLM6600912"></a>
 
@@ -257,7 +265,13 @@ This Act does not prevent an HCS employer from paying an HCS employee a greater 
 An employment agreement that contains a term or condition that excludes, restricts, or reduces an HCS employee’s entitlements under this Act—
 
 - (a) has no effect to the extent that it does so, regardless of whether the term or condition was agreed before or after the commencement of this Act; but
-- (b) is not an illegal contract under the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+- (b) is not an illegal contract under [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 ### Time spent in travel between clients
 
@@ -870,20 +884,20 @@ where—
 
 The maximum travel distance (for the purpose of determining whether travel between clients is exceptional travel) is 15 kilometres.
 
-**Legislative history**
+**Reprints notes**
 
-2015-09-24 Introduction (Bill 67–1)
+### 1 General
 
-2015-10-13 First reading and referral to Health Committee
+This is a reprint of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-12-15 Reported from Health Committee (Bill 67–2)
+### 2 Legal status
 
-2016-02-11 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-02-16 Committee of the whole House
+### 3 Editorial and format changes
 
-2016-02-18 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-02-24 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Health.
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
