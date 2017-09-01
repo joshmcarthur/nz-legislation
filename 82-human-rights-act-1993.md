@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 10 August 1993
 
@@ -2673,7 +2673,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 - (d) an order that the defendant perform any acts specified in the order with a view to redressing any loss or damage suffered by the complainant or, as the case may be, the aggrieved person as a result of the breach:
 - (e) a declaration that any contract entered into or performed in contravention of any provision of [Part 1A](#DLM304457) or [Part 2](#DLM304467) is an illegal contract:
 - (f) an order that the defendant undertake any specified training or any other programme, or implement any specified policy or programme, in order to assist or enable the defendant to comply with the provisions of this Act:
-- (g) relief in accordance with the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) in respect of any such contract to which the defendant and the complainant or, as the case may be, the aggrieved person are parties:
+- (g) relief in accordance with [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017 in respect of any such contract to which the defendant and the complainant or, as the case may be, the aggrieved person are parties:
 - (h) any other relief the Tribunal thinks fit.
 
 (4) It is no defence to proceedings referred to in subsection (2) or subsection (5) that the breach was unintentional or without negligence on the part of the party against whom the complaint was made, but, subject to [section 92P](#DLM304962), the Tribunal must take the conduct of the parties into account in deciding what, if any, remedy to grant.
@@ -2685,6 +2685,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 <details><summary>Amendment history</summary>
 
 - Section 92I: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 92I(3)(g): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -2784,7 +2785,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 
 (4) If money is paid to Public Trust under any of subsections (1) to (3),—
 
-- (a) [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 applies in the case of a minor who is not married or in a civil union; and
+- (a) [sections 103 to 110](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844224) of the Contract and Commercial Law Act 2017 applies in the case of a minor who is not married or in a civil union; and
 - (b) [sections 108D](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127586), [108F](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127590), and [108G](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127592) of the Protection of Personal and Property Rights Act 1988 apply, with any necessary modifications, in the case of a person referred to in subsection (2) or subsection (3)(b); and
 - (c) [section 108E](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127588) of the Protection of Personal and Property Rights Act 1988 applies, with any necessary modifications, in the case of a person referred to in subsection (3)(a).
 
@@ -2798,6 +2799,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 - Section 92N(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 92N(3)(b): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 92N(4): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 92N(4)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 92N(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92N(4)(b): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 92N(4)(c): added, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -4578,7 +4580,7 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 
 (1) Nothing in this Act affects the right to bring any proceedings, whether civil or criminal, that may be brought other than under this Act, but, in assessing any damages to be awarded to or on behalf of any person under this Act or otherwise, a court must take account of any damages already awarded to or on behalf of that person in respect of the same cause of action.
 
-(2) Subject to the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md), no proceedings, civil or criminal, shall lie against any person, except as provided by this Act, in respect of any act or omission which is unlawful by virtue only of any of the provisions of [Part 2](#DLM304467).
+(2) Subject to [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017, no proceedings, civil or criminal, shall lie against any person, except as provided by this Act, in respect of any act or omission which is unlawful by virtue only of any of the provisions of [Part 2](#DLM304467).
 
 (3) Nothing in this Act shall affect any enactment or rule of law, or any policy or administrative practice of the Government of New Zealand, that—
 
@@ -4594,6 +4596,7 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 - Section 153(1): amended, on 1 January 2002, by [section 42(1)(a)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 153(1): amended, on 1 January 2002, by [section 42(1)(b)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 153(1): amended, on 1 January 2002, by [section 42(1)(c)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 153(2): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 153(3)(a): repealed, on 1 January 2002, by [section 42(2)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 153(4): repealed, on 1 January 2002, by [section 42(2)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) of the Human Rights Amendment Act 2001 (2001 No 96).
 
@@ -5124,6 +5127,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
