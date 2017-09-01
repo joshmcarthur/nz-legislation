@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 14 October 1999
 
@@ -1308,7 +1308,7 @@ Personal Property Security Act 1993 s 20(3) (Saskatchewan)
 
 (1) A buyer of goods sold in the ordinary course of business of the seller, and a lessee of goods leased in the ordinary course of business of the lessor, takes the goods free of a security interest that is given by the seller or lessor or that arises under [section 45](#DLM46249), unless the buyer or lessee knows that the sale or the lease constitutes a breach of the security agreement under which the security interest was created.
 
-(2) This section prevails over [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) of the Mercantile Law Act 1908 and [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 where this section applies and either or both of those sections apply.
+(2) This section prevails over [sections 153](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844349), [154](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844353), and [297 to 300](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844638) of the Contract and Commercial Law Act 2017 where this section applies and any of those sections apply.
 
 **Example**
 
@@ -1321,6 +1321,12 @@ Person B sells a car to person C (a customer).
 Person C takes the car free of person A's perfected security interest in the car.
 
 Personal Property Security Act 1993 s 30(2) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM46265"></a>
 
@@ -4418,6 +4424,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
