@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 17 August 1993
 
@@ -11449,11 +11449,12 @@ In this Part,—
 
 (3) If the party secretary enters into a loan that is not in writing, the party secretary must, as soon as is reasonably practicable, make a written record of the loan.
 
-(4) A loan entered into in contravention of this section is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(4) A loan entered into in contravention of this section is an illegal contract for the purposes of [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 213: inserted, on 25 March 2014, by [section 41](../2014/8-electoral-amendment-act-2014.md#DLM5559820) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 213(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -14377,6 +14378,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Electoral Amendment Act 2017](../2017/9-electoral-amendment-act-2017.md#DLM6963338) (2017 No 9)
 
 Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8): [Part 2](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009472)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
