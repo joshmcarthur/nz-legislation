@@ -9,9 +9,9 @@ assent: "1971-11-11"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 12 November 1971
 
@@ -2262,7 +2262,7 @@ provided that before an order is made for the delivery of the property without p
 
 #### 87A Suspension of compensation and restitution orders made by Court Martial, etc
 
-(1) Where the Court Martial makes an order for compensation under [section 86](#DLM403020), or an order for restitution under [section 87](#DLM403024) (with or without compensation under subsection (3) of that section), or convicts anyone of an offence to which subsection (1) of [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 applies, the operation of that order or the provisions of that subsection shall be suspended to such extent as may be prescribed in the rules of procedure pending—
+(1) Where the Court Martial makes an order for compensation under [section 86](#DLM403020), or an order for restitution under [section 87](#DLM403024) (with or without compensation under subsection (3) of that section), or convicts anyone of an offence to which [section 152(1)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 applies, the operation of that order or the provisions of that subsection shall be suspended to such extent as may be prescribed in the rules of procedure pending—
 
 - (a) the completion of such proceedings; or
 - (b) the expiration of such period; or
@@ -2275,10 +2275,10 @@ as may be so prescribed.
 
 (3) Subsection (1), with any necessary modifications, applies to—
 
-- (a) a finding of guilty made by a disciplinary officer, being a finding to which [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 applies:
+- (a) a finding of guilty made by a disciplinary officer, being a finding to which [section 152(1)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 applies:
 - (b) an order for compensation or restitution made by a disciplinary officer under [section 86](#DLM403020) or [87](#DLM403024).
 
-(4) If the operation of an order for compensation or restitution or the operation of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 is suspended by virtue of subsection (3), the order or provisions must not take effect if the finding of guilty is quashed on appeal.
+(4) If the operation of an order for compensation or restitution or the operation of [section 152(1)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 is suspended by virtue of subsection (3), the order or provisions must not take effect if the finding of guilty is quashed on appeal.
 
 (5) Subsection (4) does not limit [section 134](#DLM2098436).
 
@@ -2286,10 +2286,13 @@ as may be so prescribed.
 
 - Section 87A: inserted, on 1 December 1983, by section 5 of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
 - Section 87A heading: amended, on 1 July 2009, by [section 32(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 87A(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 87A(1): amended, on 1 July 2009, by [section 32(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(2): amended, on 1 July 2009, by [section 32(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 87A(3): added, on 1 July 2009, by [section 32(4)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 87A(3)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 87A(4): added, on 1 July 2009, by [section 32(4)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 87A(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 87A(5): added, on 1 July 2009, by [section 32(4)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034097) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
 </details>
@@ -5328,7 +5331,7 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 - (o) providing for the procedure to be observed in new trials by disciplinary officers or the Court Martial directed to be held under any provision of this Act or of the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966):
 - (p) empowering the Director of Military Prosecutions, with the leave of a Judge, in such cases and to such extent as the rules specify, to amend a charge before the Court Martial:
 - (q) specifying any matter referred to in [section 87A(1)](#DLM403026) in relation to the suspension of orders for compensation; and providing for the retention of deductions from pay made pursuant to any order for compensation while the order is suspended:
-- (r) specifying any matter referred to in [section 87A(1)](#DLM403026) in relation to the suspension of orders for restitution and the suspension in certain cases of the provisions of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908; and providing for the retention and safe custody of any property to which any order for restitution or those provisions apply while the order or the operation of those provisions is suspended:
+- (r) specifying any matter referred to in [section 87A(1)](#DLM403026) in relation to the suspension of orders for restitution and the suspension in certain cases of the provisions of [section 152(1)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017; and providing for the retention and safe custody of any property to which any order for restitution or those provisions apply while the order or the operation of those provisions is suspended:
 - (s) *\[Repealed\]*
 - (t) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect, in relation to the investigation, trial, and punishment of offences against this Act.
 
@@ -5336,6 +5339,7 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 
 - Section 150: substituted, on 1 July 2009, by [section 43](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034254) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 150(k): substituted, on 7 July 2010, by [section 9(1)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(r): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 150(s): repealed, on 7 July 2010, by [section 9(2)](../2010/48-armed-forces-discipline-amendment-act-2010.md#DLM3039911) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
 
 </details>
@@ -8137,6 +8141,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
