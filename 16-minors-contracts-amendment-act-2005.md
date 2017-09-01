@@ -9,9 +9,17 @@ assent: "2005-03-24"
 
 # Minors' Contracts Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/16-minors-contracts-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/16-minors-contracts-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/16/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/16-minors-contracts-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/16-minors-contracts-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/16/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2017
 
 **Assent:** 24 March 2005
+
+<details><summary>Amendment history</summary>
+
+- Minors' Contracts Amendment Act 2005: repealed, on 1 September 2017, pursuant to [section 345(1)(h)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844759) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -79,8 +87,16 @@ This Act comes into force on 26 April 2005.
 
 Section [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the principal Act is amended by inserting, after the word “married”, the words “, in a civil union, or in a de facto relationship”.
 
-**Legislative history**
+**Eprint notes**
 
-10 March 2005 Divided from Relationships (Statutory References) Bill (Bill 151-2) as Bill 151-3M
+### 1 General
 
-15 March 2005 Third reading
+This is an eprint of the Minors' Contracts Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 345(1)(h)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844759)
