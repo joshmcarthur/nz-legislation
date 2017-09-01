@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 20 December 1994
 
@@ -1552,7 +1552,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 #### 13B Use of electronic signatures for tax administration purposes
 
-(1) Subject to meeting the criteria and requirements set out in the guidelines referred to in subsection (2) and the provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), a person may give information to the Commissioner under an electronic signature.
+(1) Subject to meeting the criteria and requirements set out in the guidelines referred to in subsection (2) and the provisions of [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017, a person may give information to the Commissioner under an electronic signature.
 
 (2) The Commissioner must publish guidelines that set out the criteria and technical requirements for—
 
@@ -1562,11 +1562,13 @@ There shall continue to be a department of State, to be known as the Inland Reve
 (3) When the Commissioner receives a document bearing the electronic signature of a person, unless there are reasonable grounds to suppose otherwise,—
 
 - (a) the document is treated as signed by the person; and
-- (b) the person is treated as complying with both the guidelines referred to in subsection (2) and [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+- (b) the person is treated as complying with both the guidelines referred to in subsection (2) and [section 228](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844476) of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 13B: inserted, on 2 June 2016, by [section 78](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516116) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 13B(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 13B(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -1584,13 +1586,14 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 (2) [Sections 14F](#DLM6866174) and [14G](#DLM6866175) set out the requirements for giving information or communicating by personal delivery, post, fax, or electronic means.
 
-(3) Despite [sections 6](#DLM350134), [14B(2)(c)](#DLM350162), and [14C(2)(a)](#DLM350165), and [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002, when there are reasonable grounds to suppose an electronic communication will be received by a person, the consent of the person is not required in order for the Commissioner to communicate in electronic form.
+(3) Despite [sections 6](#DLM350134), [14B(2)(c)](#DLM350162), and [14C(2)(a)](#DLM350165), and [sections 220](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844466) and [224](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844471) of the Contract and Commercial Law Act 2017, when there are reasonable grounds to suppose an electronic communication will be received by a person, the consent of the person is not required in order for the Commissioner to communicate in electronic form.
 
 (4) Despite subsection (1) and the references to this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), [sections 14C to 14G](#DLM350165) apply when any other Act requires the Commissioner to give notice to a person, or a person to give notice to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 14(4): amended (with effect on 2 June 2016), on 30 March 2017, by [section 300](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -1609,7 +1612,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 - (a) by telephone; or
 - (b) orally in person in a manner acceptable to the Commissioner; or
-- (c) by electronic means, if person A complies with the provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), for an item of information delivered in a way referred to in [section 14F](#DLM6866174); or
+- (c) by electronic means, if person A complies with the provisions of [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017, for an item of information delivered in a way referred to in [section 14F](#DLM6866174); or
 - (d) in print and delivered in a way referred to in [section 14F](#DLM6866174), whether the document is handwritten, typewritten, or otherwise visibly represented, and whether copied or reproduced on paper; or
 - (e) in another manner permitted by the Commissioner.
 
@@ -1620,6 +1623,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 <details><summary>Amendment history</summary>
 
 - Section 14B: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14B(2)(c): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -1634,7 +1638,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 (2) Person A may communicate—
 
-- (a) by electronic means, if person A complies with the provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), for an item of information delivered in a way referred to in [section 14F](#DLM6866174); or
+- (a) by electronic means, if person A complies with the provisions of [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017, for an item of information delivered in a way referred to in [section 14F](#DLM6866174); or
 - (b) in print and delivered in a way referred to in [section 14F](#DLM6866174), whether the document is handwritten, typewritten, or otherwise visibly represented, and whether copied or reproduced on paper; or
 - (c) in another manner permitted by the Commissioner.
 
@@ -1645,6 +1649,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 <details><summary>Amendment history</summary>
 
 - Section 14C: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14C(2)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -1698,7 +1703,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 (3) When the Commissioner is person B, person A may communicate with the Commissioner—
 
-- (a) by electronic means if, in delivering the communication, person A complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md); or
+- (a) by electronic means if, in delivering the communication, person A complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017; or
 - (b) by fax, to a fax number that has been provided by the Commissioner; or
 - (c) by personal delivery during working hours to an office of the department that is available to accept communication of the information; or
 - (d) by post—
@@ -1718,7 +1723,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 (6) A communication by post is treated as having been given at the time the communication would have been delivered in the ordinary course of the post.
 
-(7) [Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 applies to determine the time of receipt of an electronic communication.
+(7) [Section 214](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844457) of the Contract and Commercial Law Act 2017 applies to determine the time of receipt of an electronic communication.
 
 (8) For the purposes of this section and [section 14G](#DLM6866175), delivery by electronic means does not include a communication to a fax number.
 
@@ -1726,6 +1731,8 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 - Section 14F: inserted, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 14F(1): amended (with effect on 2 June 2016), on 30 March 2017, by [section 301](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 14F(3)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 14F(7): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -3316,7 +3323,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 - (a) the return in the form of—
   - (i) a signed hard-copy transcript of the information transmitted:
-  - (ii) an electronic form meeting the requirements of [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002; and
+  - (ii) an electronic form meeting the requirements of [section 229](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844478) of the Contract and Commercial Law Act 2017; and
 - (b) for a period of—
   - (i) 7 years after the end of the income year to which the return relates; or
   - (ii) a greater period that the Commissioner requires under [section 22](#DLM350462) for other records of the taxpayer, if the Commissioner gives the taxpayer notice of a further retention period under section 22(5).
@@ -3332,6 +3339,7 @@ and shall retain all such records for a period of at least 7 years after the end
 <details><summary>Amendment history</summary>
 
 - Section 23(1): replaced, on 2 November 2012, by [section 172](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985978) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 23(1)(a)(ii): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 23(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 23(2)(b): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 6(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431929) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 23(2)(c): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 6(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431929) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -5202,7 +5210,7 @@ shall in all courts and in all proceedings (including proceedings before a Taxat
 
 - (a) the taxpayer or registered person shall retain or cause to be retained the information in—
   - (i) a hard-copy transcript:
-  - (ii) an electronic form meeting the requirements of [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002; and
+  - (ii) an electronic form meeting the requirements of [section 229](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844478) of the Contract and Commercial Law Act 2017; and
 - (b) if no electronic form under paragraph (a)(ii) of a return is retained, and the return is not an employer monthly schedule or annual reconciliation statement under [section 57B](#DLM351593), the hard-copy transcript must be signed under [section 40](#DLM351184) and held by the taxpayer or registered person on behalf of the Commissioner; and
 - (ba) *\[Repealed\]*
 - (c) the information transmitted to the Commissioner shall be treated for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
@@ -5214,6 +5222,7 @@ shall in all courts and in all proceedings (including proceedings before a Taxat
 - Section 36: replaced, on 12 December 1995, by section 4(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 36(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 36(3)(a): replaced, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 36(3)(a)(ii): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 36(3)(b): replaced, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 36(3)(ba): repealed, on 2 November 2012, by [section 182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -23121,6 +23130,8 @@ Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmca
 Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regulations 2017 (LI 2017/112): [regulation 3](../../../secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md#DLM7256711)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 298–343](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832862)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [Part 1 subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912429), [Part 3 subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912621)
 
