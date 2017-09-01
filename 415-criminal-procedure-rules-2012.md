@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 Jerry Mateparae, Governor-General
 
@@ -1292,43 +1292,13 @@ This subpart applies to sentencing hearings—
 
 <a id="DLM4037200"></a>
 
-#### 6.1 Interpretation
+#### 6.1 Location of rules providing for access to court documents
 
-In this Part, unless the context otherwise requires,—
-
-**access** means to search, inspect, or copy under the supervision of an officer of a court
-
-**court file** means a collection of documents in the custody or control of the court that relate to a criminal proceeding
-
-**criminal proceeding**—
-
-- (a) means a proceeding under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902); and
-- (b) includes—
-  - (i) all steps in a proceeding within the meaning of paragraph (a); and
-  - (ii) the sentencing of a defendant under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); and
-  - (iii) any proceedings under the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379); and
-- (c) includes any proceeding under—
-  - (i) the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903):
-  - (ii) the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817):
-  - (iii) the [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md#DLM25627):
-  - (iv) [Parts 4 to 6](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64191) of the International Crimes and International Criminal Court Act 2000:
-  - (v) the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631):
-  - (vi) any other enactment, only to the extent (if any) determined by a Judge; and
-- (d) includes any appeal or originating application to any court under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379)
-
-**document** does not include—
-
-- (a) notes by or for a judicial officer for his or her personal use; or
-- (b) any material that relates to the administration of the court
-
-**interlocutory application** has the same meaning as in the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) or, as the case requires, the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
-
-**originating application** has the same meaning as in the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) or, as the case requires, the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+The rules providing for access to documents in the custody or control of the High Court, Court of Appeal, or Supreme Court in criminal proceedings are set out in the [Senior Courts (Access to Court Documents) Rules 2017](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379844).
 
 <details><summary>Amendment history</summary>
 
-- Rule 6.1 **interlocutory application**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
-- Rule 6.1 **originating application**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 6.1: replaced, on 1 September 2017, by [rule 18(2)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
 </details>
 
@@ -1336,136 +1306,109 @@ In this Part, unless the context otherwise requires,—
 
 #### 6.2 Application
 
-(1) This Part applies to documents while they are in the custody or control of the court and until they are transferred to Archives New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) This Part does not require any person to prepare any document that is not in existence at the time the document is sought.
+- Rule 6.2: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4037230"></a>
 
 #### 6.3 Decisions under this Part made as part of civil jurisdiction
 
-A decision made by a Judge under this Part is, for the purposes of this Part and any appeal against the decision, made in the exercise of the civil jurisdiction of the relevant court.
+<details><summary>Amendment history</summary>
+
+- Rule 6.3: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4037231"></a>
 
 #### 6.4 General right of access
 
-(1) Subject to [rule 6.9](#DLM4037240), every person has the right to access—
+<details><summary>Amendment history</summary>
 
-- (a) the permanent court record under Part 7; and
-- (b) any published list providing notice of a hearing; and
-- (c) any judgment, order, or minute of the court given in a criminal proceeding, including any record of the reasons given by a judicial officer; and
-- (d) any judicial officer’s sentencing notes.
+- Rule 6.4: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
-(2) However, the court may direct that judgments, orders, or sentencing notes not be accessed without the permission of the court.
+</details>
 
-(3) A request for access under this rule may be made orally to a Registrar, but if the request relates to a document to which subclause (2) or [rule 6.9](#DLM4037240) relates, the Registrar may require that the request be made in writing and identify the requested document and give the reasons for the request.
+*\[Revoked\]*
 
 <a id="DLM4037232"></a>
 
 #### 6.5 Right of prosecutor and defendant to access court file or documents
 
-(1) The prosecutor and the defendant in a criminal proceeding, and their lawyers, may access the court file during or after the completion of the criminal proceeding.
+<details><summary>Amendment history</summary>
 
-(2) However,—
+- Rule 6.5: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
-- (a) a Judge may direct that the court file or any document relating to the criminal proceeding not be accessed by the prosecutor and the defendant or their lawyer without the permission of the court:
-- (b) if there is more than 1 defendant in the criminal proceeding, a defendant or the defendant's lawyer may access the court file or any document relating to the criminal proceeding only with the permission of the court.
+</details>
 
-(3) A request for access under this rule may be made orally to a Registrar, but if the request relates to a document to which subclause (2) or [rule 6.9](#DLM4037240) relates, the Registrar may require that the request be made in writing and identify the requested document and give the reasons for the request.
-
-(4) If the defendant is a corporation, the right of the defendant under this rule to access the court file or any document may be exercised by a representative of the defendant who has been appointed in accordance with [section 12](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865710) of the Act.
+*\[Revoked\]*
 
 <a id="DLM4037233"></a>
 
 #### 6.6 Access to documents during proceedings
 
-(1) This rule applies in relation to a criminal proceeding under the Act from the commencement of the proceeding by the filing of a charging document until all applicable appeal periods for that proceeding have expired.
+<details><summary>Amendment history</summary>
 
-(2) During the period to which this rule applies, any person other than a party may access any document only by making a request for access.
+- Rule 6.6: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
-(3) The court may, on its own initiative or on request, direct that any document, or part of any document, relating to the proceeding not be accessed without the permission of a Judge.
+</details>
 
-(4) A request for access to any document under this rule is made informally to a Registrar in writing that—
-
-- (a) identifies the requested document; and
-- (b) gives the reasons for the request.
-
-(5) The following provisions apply when a request for access to any document is made under subclause (4):
-
-- (a) a Registrar must promptly serve on the parties or their lawyers a copy of the request:
-- (b) a party who wishes to object must, before the relevant deadline (within the meaning of [rule 6.7](#DLM4037237)), give written notice of the objection to a Registrar, to the person who made the request, and to the other parties or their lawyer:
-- (c) on receipt of an objection, a Registrar must promptly refer the objection and the request to a Judge:
-- (d) unless the document is subject to a direction stated in subclause (3) or a restriction stated in [rule 6.9](#DLM4037240), a Registrar must promptly give the person who made the request access to the document—
-  - (i) if the Registrar receives no objection before the expiry of the relevant deadline (within the meaning of [rule 6.7](#DLM4037237)); or
-  - (ii) if the parties or their lawyer earlier agree that the person be given access to the document:
-- (e) every request that relates to any document that is subject to a restriction stated in subclause (3) or in [rule 6.9](#DLM4037240) must be promptly referred to a Judge by a Registrar.
-
-(6) When a request is referred to a Judge, the matter is to be dealt with in accordance with [rule 6.10](#DLM4037244).
+*\[Revoked\]*
 
 <a id="DLM4037237"></a>
 
 #### 6.7 Meaning of relevant deadline in rule 6.6
 
-For the purposes of [rule 6.6](#DLM4037233), where a party or lawyer receives a copy of a request given to the party or lawyer under that rule, **relevant deadline** means whichever of the following times is applicable:
+<details><summary>Amendment history</summary>
 
-- (a) if the copy of the request is received on a day on which a pre-trial hearing or the trial is proceeding, 3 pm on the first working day after the day on which the copy is received:
-- (b) if the copy of the request is received on any other day, 3 pm on the third working day after the day on which the copy is received.
+- Rule 6.7: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4037241"></a>
 
 #### 6.8 Access to documents or court file in other cases
 
-(1) Any person other than a party may make a request in accordance with this rule to—
+<details><summary>Amendment history</summary>
 
-- (a) access any document related to a criminal proceeding (except where any of [rules 6.4 to 6.6](#DLM4037231) apply); or
-- (b) access a court file.
+- Rule 6.8: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
-(2) A request under this rule is made informally to a Registrar in writing that—
+</details>
 
-- (a) identifies the document or court file that the applicant seeks to access; and
-- (b) gives the reasons for the application.
-
-(3) When a request is received, a Registrar must refer it to a Judge and the Judge may direct that a person file an interlocutory or originating application or may deal with the matter in accordance with [rule 6.10](#DLM4037244).
-
-(4) The person requesting access must serve notice of the request on any person who, in the opinion of the Judge, may be adversely affected by the request.
-
-(5) The Judge may dispense with service of notice under subclause (4) if it would be impracticable to require notice to be served.
+*\[Revoked\]*
 
 <a id="DLM4037240"></a>
 
 #### 6.9 Restrictions on access
 
-(1) Any right or permission conferred or given by these rules to access any document, court file, or any part of the permanent court record relating to a criminal proceeding is subject to—
+<details><summary>Amendment history</summary>
 
-- (a) any enactment, court order, or direction limiting or prohibiting access or publication; and
-- (b) the payment of any prescribed fees for access.
+- Rule 6.9: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
-(2) Without limiting the generality of subclause (1), a person may access any document of the kind described in subclause (3) only if a Judge permits the person to do so.
+</details>
 
-(3) The documents are—
-
-- (a) any document containing evidence of a complainant or of a person who gives or intends to give propensity evidence:
-- (b) electronically recorded documents of interviews with a defendant:
-- (c) any document that identifies, or enables the identification of, a person if the publication of any matter relating to the person's identity (such as the person's name) is forbidden by an enactment or by an order of the court or a Registrar:
-- (d) any document received, or any record of anything said, in a proceeding while members of the public are excluded from the proceeding by an enactment or by an order of the court:
-- (e) any document containing evidence provisionally admitted into evidence and any document containing evidence that has been ruled inadmissible by the court.
+*\[Revoked\]*
 
 <a id="DLM4037244"></a>
 
 #### 6.10 Matters to be taken into account
 
-(1) A Judge may deal with any request or application that requires permission of a Judge or the court to be given on the papers or at an oral hearing, and may grant access in whole or in part and subject to any conditions the Judge thinks appropriate.
+<details><summary>Amendment history</summary>
 
-(2) In determining a request or an application under this rule, the Judge must consider the nature of, and the reasons for, the application or request and take into account each of the following matters that is relevant to the application, request, or objection:
+- Rule 6.10: revoked, on 1 September 2017, by [rule 18(3)](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
 
-- (a) the right of the defendant to a fair hearing:
-- (b) the orderly and fair administration of justice:
-- (c) the protection of confidentiality, privacy interests (including those of children and other vulnerable members of the community), and any privilege held by, or available to, any person:
-- (d) the principle of open justice, namely, encouraging fair and accurate reporting of, and comment on, trials and decisions:
-- (e) the freedom to seek, receive, and impart information:
-- (f) whether any document to which the application or request relates is subject to any restriction under [rule 6.9](#DLM4037240):
-- (g) any other matter that the Judge thinks just.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4914135"></a>
 
@@ -1889,6 +1832,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193): [rule 18](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379891)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
