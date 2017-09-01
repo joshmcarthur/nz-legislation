@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 24 August 2004
 
@@ -10439,11 +10439,12 @@ For the purposes of [section 362N](#DLM6371136), a breach of warranty is substan
 
 (3) Where it is reasonably practicable to communicate with the building contractor, subsection (2) takes effect subject to any provision in the contract requiring notice of cancellation in writing.
 
-(4) Sections 8(3) and (4) and 9 of the Contractual Remedies Act 1979 apply, with all necessary modifications, to the cancellation of a contract under [section 362M(3)(b)](#DLM6371135) or [362N(2)(b)](#DLM6371136).
+(4) [Sections 42 to 48](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844109) of the Contract and Commercial Law Act 2017 apply, with all necessary modifications, to the cancellation of a contract under [section 362M(3)(b)](#DLM6371135) or [362N(2)(b)](#DLM6371136).
 
 <details><summary>Amendment history</summary>
 
 - Section 362P: inserted, on 1 January 2015, by [section 56](../2013/100-building-amendment-act-2013.md#DLM3957621) of the Building Amendment Act 2013 (2013 No 100).
+- Section 362P(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -13823,6 +13824,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): [Part 1](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972112)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Building (Pools) Amendment Act 2016 (2016 No 71): [Part 1](../2016/71-building-pools-amendment-act-2016.md#DLM6581304)
 
