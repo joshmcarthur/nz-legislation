@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 18 September 2003
 
@@ -770,9 +770,15 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 #### 14 Legality of gambling contracts
 
-(1) Every contract for, or relating to, illegal gambling is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md), and that Act applies accordingly.
+(1) Every contract for, or relating to, illegal gambling is an illegal contract for the purposes of [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017, and that subpart applies accordingly.
 
 (2) Gambling contracts authorised by or under this Act are enforceable at law.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM208239"></a>
 
@@ -3195,7 +3201,7 @@ On request from a territorial authority, the Secretary must provide—
 
 (1) A venue manager must bank all gaming machine profits from class 4 gambling into a dedicated account for gaming machine profits specified by, and in the name of, the holder of the class 4 operator’s licence at a registered bank in New Zealand.
 
-(2) The venue manager must bank the gaming machine profits within the time frame specified in [regulations](../../../secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md#DLM369689) made under [section 371](#DLM210732) or, if no time frame is specified, as soon as reasonably practicable.
+(2) The venue manager must bank the gaming machine profits within the time frame specified in regulations made under [section 371](#DLM210732) or, if no time frame is specified, as soon as reasonably practicable.
 
 (3) If a venue manager contravenes subsection (1) or (2), the holder of the class 4 operator’s licence—
 
@@ -3672,7 +3678,7 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 - (b) as a percentage:
 - (c) as an amount for each gaming machine.
 
-(4) A contract or other arrangement or obligation entered into by a corporate society, whether before or after the enactment of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(4) A contract or other arrangement or obligation entered into by a corporate society, whether before or after the enactment of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 (5) A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -3686,6 +3692,7 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 <details><summary>Amendment history</summary>
 
 - Section 116: replaced, on 3 October 2016, by [section 25](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117651) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 116(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -7723,6 +7730,12 @@ The explanatory note of regulations made under [section 319(1)](#DLM210257) must
 - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2020-07-01
+
+[Gambling (Problem Gambling Levy) Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md)
+
+These Regulations deemed revoked at the close of 30 June 2020 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 319A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -10334,6 +10347,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
