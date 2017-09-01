@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 September 2017
 
 **Assent:** 1 April 1990
 
@@ -1007,7 +1007,7 @@ An oath of allegiance shall bind the person subscribing it to serve in the Servi
 
 (6) If any such application is not accompanied by the required consent, it shall be accompanied by a statement of the reasons as to why consent has not or cannot be obtained.
 
-(7) The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in the [Minors’ Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) or any other enactment.
+(7) The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017 or any other enactment.
 
 (8) For the purposes of this section, a person shall be deemed to be under a disability if, by reason of his or her mental condition, that person is unable to understand the nature of any objection or, as the case may be, any consent made or given for the purposes of this section.
 
@@ -1024,6 +1024,7 @@ An oath of allegiance shall bind the person subscribing it to serve in the Servi
 - Section 36(4)(a)(vii): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 36(4)(a)(vii): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 36(4)(b): substituted, on 27 September 2001, by [section 4](../2001/62-defence-amendment-act-2001.md#DLM112153) of the Defence Amendment Act 2001 (2001 No 62).
+- Section 36(7): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -2666,6 +2667,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
