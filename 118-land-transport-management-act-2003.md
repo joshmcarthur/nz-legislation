@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 12 November 2003
 
@@ -2252,7 +2252,7 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 (3A) Notice under subsection (3) may be given by—
 
 - (a) sending it, or a copy of it, by post addressed to the registered person at that person’s last known place of residence or business or postal address; or
-- (b) electronic means of communication delivered to the registered person's electronic address if the toll operator complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
+- (b) electronic means of communication delivered to the registered person's electronic address if the toll operator complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017.
 
 (3B) Unless the registered person proves that the registered person did not (through no fault of the registered person) receive the notice given under subsection (3), a notice delivered by—
 
@@ -2279,6 +2279,7 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 - Section 52(3)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3A): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(3A)(a): replaced, on 17 December 2016, by [section 64](../2016/104-statutes-amendment-act-2016.md#DLM6623835) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 52(3A)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 52(3B): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(5): replaced, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(6): inserted, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -5581,6 +5582,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 17](../2016/104-statutes-amendment-act-2016.md#DLM6623832)
 
