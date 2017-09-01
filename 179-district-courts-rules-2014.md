@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 **Former title:** District Courts Rules 2014
 
@@ -86,6 +86,8 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 - (a) in relation to a party or other person, means the address of a place in New Zealand at which a document may be left for that party or other person, or to which it may be sent by post to that party or other person, under these rules; but
 - (b) in relation to a party who is a defendant (as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010) who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, means the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
+
+**application without notice** has the same meaning as in [rule 7.16(1)](#DLM4980718)
 
 **approved form**, in relation to any matter, means a form approved for the purpose of the matter under the Act by the chief executive of the Ministry of Justice
 
@@ -192,6 +194,7 @@ to **file**, in relation to a document, means to lodge the document in the form 
 
 <details><summary>Amendment history</summary>
 
+- Rule 1.4(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/187-district-court-amendment-rules-2017.md#DLM7373108) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Rule 1.4(1) **HCF**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.4(1) **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.4(1) **working day** paragraph (b): amended, on 1 January 2015, by [rule 4(1)](347-district-courts-amendment-rules-2014.md#DLM6312384) of the District Courts Amendment Rules 2014 (LI 2014/347).
@@ -816,227 +819,147 @@ An order made by a Registrar under [rule 2.7](#DLM4900601) must—
 
 <a id="DLM4891483"></a>
 
-#### 3.1 Interpretation
+#### 3.1 Location of rules concerning access to court documents
 
-In this Part, unless the context otherwise requires,—
+*See* the [District Court (Access to Court Documents) Rules 2017](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377600) for the rules regulating the practice and procedure of the court concerning access to court documents in civil proceedings, criminal proceedings, and appeals.
 
-**access** means to search, inspect, or copy under the supervision of an officer of the court
+<details><summary>Amendment history</summary>
 
-**court file** means a collection of documents in the custody or control of the court that relate to a proceeding (including any interlocutory application associated with the proceeding)
+- Rule 3.1: replaced, on 1 September 2017, by [rule 19(2)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-**document**—
-
-- (a) means any written material in the custody or control of the court that relates to a proceeding (including any interlocutory application associated with the proceeding), whether or not kept on a court file; and
-- (b) includes documentary exhibits, video recordings, records in electronic form, films, photographs, and images in electronic form; but
-- (c) excludes—
-  - (i) notes made by or for a Judge for his or her personal use; and
-  - (ii) any material that relates to the administration of the court
-
-**formal court record** means any of the following kept in a registry of the court:
-
-- (a) a register or index:
-- (b) any published list that gives notice of a hearing:
-- (c) a document that—
-  - (i) may be accessed under an enactment other than these rules; or
-  - (ii) constitutes notice of its contents to the public:
-- (d) a judgment, order, or minute of the court, including any record of the reasons given by the Judge.
-
-[HCR 3.5](../2016/225-high-court-rules-2016.md#DLM6951252); SR 2009/257 [r 3.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+</details>
 
 <a id="DLM4891492"></a>
 
 #### 3.2 Application
 
-(1) This Part applies to documents while they are in the custody or control of the court and until they are transferred to Archives New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) This Part does not require any person to prepare a document that is not in existence at the time the document is sought.
+- Rule 3.2: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-(3) Nothing in this Part applies to documents to which the Family Courts Rules 2002 apply.
+</details>
 
-[HCR 3.6](../2016/225-high-court-rules-2016.md#DLM6951262); SR 2009/257 [r 3.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM4891493"></a>
 
 #### 3.3 General right of access to formal court record
 
-Subject to [rule 3.8](#DLM4891500), every person has the right to access the formal court record kept in a registry of the court.
+<details><summary>Amendment history</summary>
 
-[HCR 3.7](../2016/225-high-court-rules-2016.md#DLM6951264); SR 2009/257 [r 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+- Rule 3.3: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4891494"></a>
 
 #### 3.4 Right of parties to access court file or documents
 
-(1) The parties to a proceeding, and their counsel, may (whether during or after the completion of the proceeding), under the supervision of an officer of the court,—
+<details><summary>Amendment history</summary>
 
-- (a) search and inspect the court file or any document relating to the proceeding, without payment of a fee; and
-- (b) copy any part or parts of the court file or any document relating to the proceeding on payment of any prescribed fee.
+- Rule 3.4: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-(2) Despite subclause (1), a record of court proceedings in electronic form may be copied only with the permission of the court.
+</details>
 
-(3) Despite subclause (1), a Judge may direct that the court file or any document relating to the proceeding not be accessed by the parties or their counsel without the permission of the court.
-
-[HCR 3.8](../2016/225-high-court-rules-2016.md#DLM6951266); SR 2009/257 [r 3.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM4891495"></a>
 
 #### 3.5 Access to documents during substantive hearing stage
 
-(1) This rule applies during the hearing of a proceeding (other than the hearing of an interlocutory application) and until—
+<details><summary>Amendment history</summary>
 
-- (a) the close of the 20th working day after the court has given the final judgment on the proceeding; or
-- (b) the discontinuance of the proceeding before the final judgment is given.
+- Rule 3.5: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-(2) During the period to which this rule applies, any person may access any of the following documents relating to the proceeding:
+</details>
 
-- (a) any pleading, reference, notice, or application filed in the court:
-- (b) affidavits, depositions, or other written statements admitted into evidence for the purposes of the hearing:
-- (c) documents admitted into evidence for the purposes of the hearing:
-- (d) if any evidence given orally at the hearing has been transcribed, a transcript of that evidence.
-
-(3) Despite subclause (2), a Judge may, on his or her own initiative or on request, direct that any document, or part of a document, relating to the proceeding not be accessed without the permission of a Judge.
-
-(4) A request for access to a document under this rule is made informally to the Registrar by letter that—
-
-- (a) identifies the requested document; and
-- (b) gives the reasons for the request.
-
-(5) The following provisions apply when a request for access to a document is made under subclause (4):
-
-- (a) the Registrar must promptly give the parties or their counsel a copy of the request:
-- (b) a party who wishes to object must, before the relevant deadline (within the meaning of [rule 3.6](#DLM4891497)), give written notice of the objection to the Registrar, to the person who made the request, and to the other parties or their counsel:
-- (c) on receipt of an objection, the Registrar must promptly refer the objection and the request to the Judge for determination:
-- (d) unless the document is subject to a restriction stated in subclause (3) or [rule 3.8](#DLM4891500), the Registrar must promptly give the person who made the request access to the document—
-  - (i) if the Registrar receives no objection before the expiry of the relevant deadline (within the meaning of [rule 3.6](#DLM4891497)); or
-  - (ii) if the parties or their counsel earlier agree that the person be given access to the document:
-- (e) every request that relates to a document that is subject to a restriction under subclause (3) or [rule 3.8](#DLM4891500) is taken to be a request for the permission of a Judge, and must be promptly referred to the Judge by the Registrar.
-
-(6) The Judge may determine an objection referred to the Judge under subclause (5)(c) or a request for permission under subclause (3) or (5)(e) in any manner the Judge considers just.
-
-(7) For the purposes of subclause (2)(b) and (c), **admitted into evidence** does not include evidence admitted provisionally.
-
-[HCR 3.9](../2016/225-high-court-rules-2016.md#DLM6951268); SR 2009/257 [r 3.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM4891497"></a>
 
 #### 3.6 Meaning of relevant deadline in rule 3.5
 
-(1) For the purpose of [rule 3.5](#DLM4891495), where a party or counsel receives a copy of a request given to the party or counsel under that rule, **relevant deadline** means whichever of the following times is applicable:
+<details><summary>Amendment history</summary>
 
-- (a) if the copy of the request is received on a day on which the hearing is proceeding, 3 pm on the first working day after the date on which the copy is received:
-- (b) if the copy of the request is received on any other day, 3 pm on the third working day after the date on which the copy is received.
+- Rule 3.6: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-(2) For the purposes of subclause (1), a person is deemed to receive a copy of a request—
+</details>
 
-- (a) on the day on which it is emailed, faxed, or handed to the person:
-- (b) on the day after the date on which it is posted to the person.
-
-(3) This rule overrides [rule 6.6](#DLM4874300).
-
-[HCR 3.10](../2016/225-high-court-rules-2016.md#DLM6951271); SR 2009/257 [r 3.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM4891499"></a>
 
 #### 3.7 Access to court files, documents, and formal court record in other cases
 
-If a person is not eligible to access a document, court file, or any part of the formal court record under any of [rules 3.3 to 3.5](#DLM4891493), the person may access the document, court file, or any part of the formal court record with the permission of the court, given on an application made under [rule 3.9](#DLM4891501).
+<details><summary>Amendment history</summary>
 
-[HCR 3.11](../2016/225-high-court-rules-2016.md#DLM6951274); SR 2009/257 [r 3.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+- Rule 3.7: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4891500"></a>
 
 #### 3.8 Restrictions on access
 
-(1) Any right or permission conferred or given by these rules to access a document, court file, or any part of the formal court record is subject to—
+<details><summary>Amendment history</summary>
 
-- (a) any enactment, court order, or direction limiting or prohibiting access or publication; and
-- (b) the payment of any prescribed fees for access.
+- Rule 3.8: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-(2) A person may not access a document, court file, judgment, or order that relates to a proceeding brought under an enactment specified in subclause (3) unless—
+</details>
 
-- (a) the person is a party to that proceeding; or
-- (b) the court permits the person to do so.
-
-(3) The enactments are as follows:
-
-- (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660):
-- (b) [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
-- (c) [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276):
-- (d) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
-- (e) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
-- (f) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384):
-- (g) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
-- (h) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722):
-- (i) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745):
-- (j) [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077):
-- (k) [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
-- (l) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027):
-- (m) [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
-- (n) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944):
-- (o) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
-- (p) any former provisions corresponding to provisions of any of the Acts mentioned in paragraphs (a) to (o).
-
-(4) A person may search, inspect, or copy a document, court file, judgment, or order of a District Court relating to an application under [rule 9.51](#DLM6117353) (which relates to the service of New Zealand subpoenas in Australia) only with the leave of a Judge.
-
-[HCR 3.12](../2016/225-high-court-rules-2016.md#DLM6951276); SR 2009/257 [r 3.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM4891501"></a>
 
 #### 3.9 Applications for permission to access documents, court file, or formal court record other than at hearing stage
 
-(1) This rule applies whenever the permission of the court is necessary under these rules and is sought to access a document, court file, or any part of the formal court record, except where access may be sought under [rule 3.5](#DLM4891495).
+<details><summary>Amendment history</summary>
 
-(2) An application under this rule is made informally to the Registrar by a letter that—
+- Rule 3.9: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-- (a) identifies the document, court file, or part of the formal court record that the applicant seeks to access; and
-- (b) gives the reasons for the application.
+</details>
 
-(3) The application is heard and determined by a Judge or, if a Judge directs the Registrar to do so, by the Registrar.
-
-(4) On receipt of an application made in accordance with subclause (2), the Judge or Registrar may direct that the person file an interlocutory application or originating application.
-
-(5) The applicant must give notice of the application to any person who is, in the opinion of the Judge or Registrar, adversely affected by the application.
-
-(6) The Judge or Registrar may dispense with the giving of notice under subclause (5) if it would be impracticable to require notice to be given.
-
-(7) The Judge or Registrar may deal with an application on the papers, at an oral hearing, or in any other manner the Judge or Registrar considers just.
-
-[HCR 3.13](../2016/225-high-court-rules-2016.md#DLM6951278); SR 2009/257 [r 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+*\[Revoked\]*
 
 <a id="DLM4891502"></a>
 
 #### 3.10 Decisions on applications under rule 3.9
 
-(1) The Judge or Registrar may refuse an application made under [rule 3.9](#DLM4891501) or grant it in whole or in part without conditions or subject to any conditions that the Judge or Registrar thinks appropriate.
+<details><summary>Amendment history</summary>
 
-(2) A Judge may permit access to a series of files for the purposes of research.
+- Rule 3.10: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-[HCR 3.14](../2016/225-high-court-rules-2016.md#DLM6951280); SR 2009/257 [r 3.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4891503"></a>
 
 #### 3.11 Review of decisions by Registrar
 
-(1) Any decision by a Registrar under [rule 3.10](#DLM4891502) is subject to review by a Judge on the application of the applicant or any person affected.
+<details><summary>Amendment history</summary>
 
-(2) [Rule 2.12](#DLM4900607) applies as if the reference in that rule to a party were a reference to the applicant or any person affected.
+- Rule 3.11: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-[HCR 3.15](../2016/225-high-court-rules-2016.md#DLM6951282); SR 2009/257 [r 3.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4891504"></a>
 
 #### 3.12 Matters to be taken into account
 
-In determining an application under [rule 3.9](#DLM4891501), or a request for permission under [rule 3.5](#DLM4891495), or the determination of an objection under that rule, the Judge or Registrar must consider the nature of, and the reasons for, the application or request and take into account each of the following matters that is relevant to the application, request, or objection:
+<details><summary>Amendment history</summary>
 
-- (a) the orderly and fair administration of justice:
-- (b) the protection of confidentiality, privacy interests (including those of children and other vulnerable members of the community), and any privilege held by, or available to, any person:
-- (c) the principle of open justice, namely, encouraging fair and accurate reporting of, and comment on, court hearings and decisions:
-- (d) the freedom to seek, receive, and impart information:
-- (e) whether a document to which the application or request relates is subject to any restriction under [rule 3.8](#DLM4891500):
-- (f) any other matter that the Judge or Registrar thinks just.
+- Rule 3.12: revoked, on 1 September 2017, by [rule 19(3)](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653) of the District Court (Access to Court Documents) Rules 2017 (LI 2017/186).
 
-[HCR 3.16](../2016/225-high-court-rules-2016.md#DLM6951284); SR 2009/257 [r 3.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM4874100"></a>
 
@@ -2101,9 +2024,15 @@ If a document is signed,—
 
 (3) Each page after the cover sheet must be numbered consecutively, starting with the number 1.
 
-(4) All sheets of a document must be securely fastened together.
+(4) All sheets of a document must be securely fastened together at the time of filing and service.
 
 [HCR 5.7](../2016/225-high-court-rules-2016.md#DLM6951402)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.10(4): amended, on 1 September 2017, by [rule 5](../2017/187-district-court-amendment-rules-2017.md#DLM7373111) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4874207"></a>
 
@@ -2719,17 +2648,14 @@ SR 2009/257 [r 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (3) A defendant who has filed an appearance may apply to the court to dismiss the proceeding on the ground that the court has no jurisdiction to hear and determine it.
 
-(4) The court hearing an application under subclause (3) must,—
-
-- (a) if it is satisfied that it has no jurisdiction to hear and determine the proceeding, dismiss the proceeding; but
-- (b) if it is satisfied that it has jurisdiction to hear and determine the proceeding, dismiss the application and set aside the appearance.
+(4) *\[Revoked\]*
 
 (5) At any time after an appearance has been filed, the plaintiff may apply to the court by interlocutory application to set aside the appearance.
 
-(6) The court hearing that application must,—
+(6) The court hearing an application under subclause (3) or (5) must,—
 
-- (a) if it is satisfied that it has jurisdiction to hear and determine the proceeding, set aside the appearance; but
-- (b) if it is satisfied that it has no jurisdiction to hear and determine the proceeding, dismiss both the application and the proceeding.
+- (a) if it is satisfied that it has no jurisdiction to hear and determine the proceeding, dismiss the proceeding; and
+- (b) if it does not dismiss the proceeding under paragraph (a), set aside the appearance.
 
 (7) To the extent that an application under this rule relates to service of process effected outside New Zealand under [rules 6.23](#DLM4874327) and [6.24](#DLM4874329), it must be determined under [rule 6.25](#DLM4874330).
 
@@ -2745,6 +2671,13 @@ SR 2009/257 [r 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) may, under subclause (9), give any other directions that appear necessary regarding any further steps in the proceeding.
 
 [HCR 5.49](../2016/225-high-court-rules-2016.md#DLM6951468)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.51(4): revoked, on 1 September 2017, by [rule 6(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373112) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 5.51(6): replaced, on 1 September 2017, by [rule 6(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373112) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4874262"></a>
 
@@ -3115,7 +3048,7 @@ Service by a method agreed to in writing by a party is sufficient service on tha
 
 #### 6.8 Substituted service
 
-If reasonable efforts have been made to serve a document by a method permitted or required under these rules, and either the document has not come to the knowledge of the person to be served or it cannot be promptly served, the court or a Registrar may—
+(1) If reasonable efforts have been made to serve a document by a method permitted or required under these rules, and either the document has not come to the knowledge of the person to be served or it cannot be promptly served, the court or a Registrar may—
 
 - (a) direct—
   - (i) that instead of service, specified steps be taken that are likely to bring the document to the notice of the person to be served; and
@@ -3123,7 +3056,18 @@ If reasonable efforts have been made to serve a document by a method permitted o
 - (b) when steps have been taken for the purpose of bringing, or which have a tendency to bring, the document to the notice of the person on whom it is required to be served, direct that the document be treated as served on that person on a specified date:
 - (c) subject to any conditions that the court thinks just to impose, dispense with service of a document on a person and give to the party by whom the document is required to be served leave to proceed as if the document had been served.
 
+(2) If a direction is given under subclause (1)(a) in respect of a document, the document must be treated as having been served at the place—
+
+- (a) at which the document is likely to have come to the notice of the person to be served; or
+- (b) where that person was or is likely to have been on the happening of the event or the expiry of the time specified under subclause (1)(a)(ii).
+
 [HCR 6.8](../2016/225-high-court-rules-2016.md#DLM6951526)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.8(2): inserted, on 1 September 2017, by [rule 7](../2017/187-district-court-amendment-rules-2017.md#DLM7373113) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4874304"></a>
 
@@ -3351,7 +3295,7 @@ A party to a contentious proceeding who has not given an address for service is 
 
 (3) A sealed copy of every order made under this rule must be served with the document to which it relates.
 
-(4) An application for leave under this rule must be supported by an affidavit stating any facts or matters related to the desirability of the court assuming jurisdiction under rule 6.25, including the place or country in which the person to be served is or possibly may be found, and whether or not the person to be served is a New Zealand citizen.
+(4) An application for leave under this rule must be supported by an affidavit stating any facts or matters related to the desirability of the court assuming jurisdiction under [rule 6.25](#DLM4874330), including the place or country in which the person to be served is or possibly may be found, and whether or not the person to be served is a New Zealand citizen.
 
 (5) The court may grant an application for leave if the applicant establishes that—
 
@@ -3379,7 +3323,15 @@ A party to a contentious proceeding who has not given an address for service is 
 
 (3) When service of process has been validly effected within New Zealand, but New Zealand is not the appropriate forum for trial of the action, the defendant may apply for a stay, or for a dismissal of the proceeding under [rule 15.1](#DLM4890354).
 
+(4) This rule is subject to [section 27(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010 (*see* [rule 5.51(8)](#DLM4874261)).
+
 [HCR 6.29](../2016/225-high-court-rules-2016.md#DLM6951557)
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.25(4): inserted, on 1 September 2017, by [rule 8](../2017/187-district-court-amendment-rules-2017.md#DLM7373114) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4874331"></a>
 
@@ -3748,24 +3700,37 @@ Any affidavit in support of the application must be filed at the same time as th
 
 #### 7.16 Application without notice
 
-(1) If the applicant wishes the application to be determined without any other party being served (in these rules referred to as an **application without notice**), the applicant must use [form 18](#DLM6120608).
+(1) If the applicant wants the application to be determined without any other party having been served (in these rules referred to as an **application without notice**), the applicant must use [form 18](#DLM6120608).
 
-(2) An application without notice must contain a certificate that—
+(2) An application without notice may be made only—
 
-- (a) uses the words “I certify that this application complies with the rules”; and
-- (b) is personally signed by the applicant’s lawyer.
+- (a) on 1 or more of the following grounds:
+  - (i) that requiring the applicant to proceed on notice would cause undue delay or prejudice to the applicant:
+  - (ii) that the application affects only the applicant:
+  - (iii) that the application relates to a routine matter:
+  - (iv) that an enactment expressly permits the application to be made without serving notice of the application:
+  - (v) that the interests of justice require the application to be determined without serving notice of the application; and
+- (b) if the applicant has made all reasonable inquiries and taken all reasonable steps to ensure that the application and supporting documents contain all material that is relevant to the application, including any defence that might be relied on by any other party and any facts that would support the position of any other party.
 
-(3) The lawyer who signs the certificate must, before signing it, be personally satisfied that—
+(3) An applicant who makes an application without notice must, if the application is of a kind that is likely to be contested if it were made on notice, file a memorandum with the application that sets out—
 
-- (a) the application and every affidavit filed in support of it complies with these rules:
-- (b) the order sought is one that ought to be made:
-- (c) there is a proper basis for seeking the order in an application without notice.
+- (a) the background to the proceeding (including the material facts that relate to the proceeding); and
+- (b) the grounds on which each order is sought; and
+- (c) an explanation of the grounds on which each order is sought without notice; and
+- (d) all information known to the applicant that is relevant to the application, including any known grounds of opposition or defence that any other party might rely on and any facts that would support opposition to the application or defence of the proceeding by any other party.
 
-(4) The lawyer is responsible to the court for those matters.
+(4) Failure to disclose all relevant matters to the court or comply with subclause (3) may result in the court—
 
-(5) Despite subclause (2), a Judge may dispense with the certificate if the applicant is unrepresented and justice so requires, and if dispensation is sought, the applicant must state the reasons for the absence of a lawyer’s certificate.
+- (a) dismissing the application; or
+- (b) if 1 or more orders have been made by the court in reliance on the application, rescinding those orders.
 
 [HCR 7.23](../2016/225-high-court-rules-2016.md#DLM6951632)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.16: replaced, on 1 September 2017, by [rule 9](../2017/187-district-court-amendment-rules-2017.md#DLM7373115) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4980720"></a>
 
@@ -5442,7 +5407,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (4) Every brief—
 
-- (a) must be signed by the witness by whom the brief is made:
+- (a) must be signed by the witness by whom the brief is provided:
 - (b) must be in the words of the witness and not in the words of the lawyer involved in drafting the brief:
 - (c) must not contain evidence that is inadmissible in the proceeding:
 - (d) must not contain any material in the nature of a submission:
@@ -5452,9 +5417,30 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (5) If the brief does not comply with the requirements of subclause (4), the court, prior to or during the trial, may direct that it not be read in whole or in part, and may make such order as to costs as the court sees fit.
 
-(6) When a brief is served, the party serving it must as soon as practicable advise the Registrar what has been served, upon whom, and the date of service.
+(6) A party intending to call a person as a witness must, if that person has not provided a brief,—
+
+- (a) serve a notice on the other parties to the proceeding informing them that the party intends to call the person as a witness; and
+- (b) include the following information in the notice:
+  - (i) the name of the intended witness:
+  - (ii) the steps that have been taken to obtain a brief from the intended witness:
+  - (iii) the reasons for the intended witness not providing a brief:
+  - (iv) an explanation of the relevance of the evidence of the intended witness:
+  - (v) details of the evidence that the party expects the intended witness to give.
+
+(7) At the trial or hearing, the person called as a witness must give his or her evidence in accordance with [rules 9.10](#DLM4896100) and [9.12](#DLM4896102), subject to any directions that the court may give or any terms or conditions that the court may impose.
+
+(8) The party serving a brief or a notice under subclause (6) must, as soon as practicable after the brief or notice is served, advise the Registrar of what the party has served, on whom it was served, and the date of service.
 
 [HCR 9.7](../2016/225-high-court-rules-2016.md#DLM6951847)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.7(4)(a): amended, on 1 September 2017, by [rule 10(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373117) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 9.7(6): replaced, on 1 September 2017, by [rule 10(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373117) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 9.7(7): inserted, on 1 September 2017, by [rule 10(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373117) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 9.7(8): inserted, on 1 September 2017, by [rule 10(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373117) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4896098"></a>
 
@@ -6297,19 +6283,26 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 (1) Exhibits to an affidavit—
 
 - (a) must be marked, in each case, with a distinguishing letter or number or both; and
-- (b) must be annexed to the affidavit—
+- (b) must be annexed to the affidavit at the time of filing and service—
   - (i) if this is practicable; and
   - (ii) if none of them exceed international size A4; and
 - (c) must, in each case, be identified by a note made on it and signed by the taker.
 
 (2) Exhibits that are not annexed to the affidavit must, subject to subclause (3), be filed with the affidavit in a separate bundle, which bundle must—
 
-- (a) be securely bound; and
+- (a) be securely bound at the time of filing and service; and
 - (b) include a sheet bearing a proper heading, endorsement, and subscription.
 
 (3) If the size, shape, or nature of an exhibit makes it impracticable to comply with subclause (1)(b) or (2), that exhibit must have firmly affixed to it a sheet bearing a proper heading, endorsement, and subscription.
 
 [HCR 9.77](../2016/225-high-court-rules-2016.md#DLM6951958)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.67(1)(b): amended, on 1 September 2017, by [rule 11(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373118) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 9.67(2)(a): amended, on 1 September 2017, by [rule 11(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373118) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4874648"></a>
 
@@ -6383,13 +6376,9 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 #### 9.75 Authority to take affidavits in New Zealand
 
-(1) An affidavit may be sworn in New Zealand before a solicitor of the court or a Registrar or a Justice of the Peace.
+(1) An affidavit may be sworn in New Zealand before a lawyer or a Registrar or a Justice of the Peace.
 
-(2) No affidavit, other than one sworn in respect of a non-contentious proceeding, may be read or used if it was sworn before a solicitor who, at the time of taking it, was acting as—
-
-- (a) the solicitor of a party to the proceeding; or
-- (b) a partner in, or a solicitor employed or engaged by, the firm of the solicitor of a party to the proceeding; or
-- (c) the agent of the solicitor of a party to the proceeding.
+(2) An affidavit that is sworn before a lawyer who lacks, or may appear to lack, the necessary independence may not be read or used without the leave of the court, except if the affidavit is sworn in respect of a non-contentious proceeding.
 
 (3) Subclause (2) overrides subclause (1).
 
@@ -6408,6 +6397,8 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 <details><summary>Amendment history</summary>
 
+- Rule 9.75(1): amended, on 1 September 2017, by [rule 12(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373119) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 9.75(2): replaced, on 1 September 2017, by [rule 12(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373119) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Rule 9.75(4)(aa): inserted, on 1 July 2015, by [rule 7](../2015/103-district-courts-amendment-rules-2015.md#DLM6464455) of the District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
@@ -7568,7 +7559,7 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 #### 14.2 Principles applying to determination of costs
 
-The following general principles apply to the determination of costs:
+(1) The following general principles apply to the determination of costs:
 
 - (a) the party who fails with respect to a proceeding or an interlocutory application should pay costs to the party who succeeds:
 - (b) an award of costs should reflect the complexity and significance of the proceeding:
@@ -7578,13 +7569,24 @@ The following general principles apply to the determination of costs:
 - (f) an award of costs should not exceed the costs incurred by the party claiming costs:
 - (g) so far as possible the determination of costs should be predictable and expeditious.
 
+(2) Despite subclause (1)(f), costs for legal professional services provided in relation to a proceeding may be awarded to a party under this Part even though the services are provided under a conditional fee agreement.
+
+(3) In subclause (2), **conditional fee agreement** means an agreement under which a party to a proceeding and a person who provides legal professional services agree that, in relation to the liability of the party to the proceeding for some or all of the person’s fees and expenses, these are payable depending on the outcome of the proceeding.
+
 [HCR 14.2](../2016/225-high-court-rules-2016.md#DLM6952105); SR 2009/257 [r 4.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.2(2): inserted, on 1 September 2017, by [rule 13](../2017/187-district-court-amendment-rules-2017.md#DLM7373120) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 14.2(3): inserted, on 1 September 2017, by [rule 13](../2017/187-district-court-amendment-rules-2017.md#DLM7373120) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4908703"></a>
 
 #### 14.3 Categorisation of proceedings
 
-(1) For the purposes of [rule 14.2(b)](#DLM4908702), proceedings must be classified as falling within 1 of the following categories:
+(1) For the purposes of [rule 14.2(1)(b)](#DLM4908702), proceedings must be classified as falling within 1 of the following categories:
 
 |  |  |
 | --- | --- |
@@ -7604,7 +7606,7 @@ The following general principles apply to the determination of costs:
 
 #### 14.4 Appropriate daily recovery rates
 
-For the purposes of [rule 14.2(c)](#DLM4908702), the appropriate daily recovery rates for the categories of proceedings referred to in [rule 14.3](#DLM4908703) (whether taken before or after the commencement of these rules)—
+For the purposes of [rule 14.2(1)(c)](#DLM4908702), the appropriate daily recovery rates for the categories of proceedings referred to in [rule 14.3](#DLM4908703) (whether taken before or after the commencement of these rules)—
 
 - (a) are the rates specified in [Schedule 5](#DLM6122259); and
 - (b) must be applied to those categories.
@@ -7615,7 +7617,7 @@ For the purposes of [rule 14.2(c)](#DLM4908702), the appropriate daily recovery 
 
 #### 14.5 Determination of reasonable time
 
-(1) For the purposes of [rule 14.2(c)](#DLM4908702), a reasonable time for a step in a proceeding is—
+(1) For the purposes of [rule 14.2(1)(c)](#DLM4908702), a reasonable time for a step in a proceeding is—
 
 - (a) the time specified for it in [Schedule 4](#DLM6122255); or
 - (b) a time determined by analogy with that schedule, if [Schedule 4](#DLM6122255) does not apply; or
@@ -7758,6 +7760,10 @@ Costs may be determined by a Judge other than the Judge who heard the matter to 
   - (v) expenses of conducting a conference by telephone or video link; but
 - (c) does not include counsel’s fee.
 
+(1A) For the purposes of this rule, disbursements in respect of an expert witness’s fees and expenses must be treated as disbursements within the meaning of subclause (1)(a) even though the expert witness’s services in relation to the proceeding are provided under a conditional fee agreement.
+
+(1B) In subclause (1A), **conditional fee agreement** has the same meaning as in [rule 14.2(3)](#DLM4908702), except that the reference to legal professional services must be read as if it were a reference to expert witness services.
+
 (2) A disbursement may be included in the costs awarded for a proceeding to the extent that the disbursement is—
 
 - (a) of a class that is—
@@ -7770,6 +7776,13 @@ Costs may be determined by a Judge other than the Judge who heard the matter to 
 (3) A Judge may direct a Registrar to exercise the powers of the court under this rule.
 
 [HCR 14.12](../2016/225-high-court-rules-2016.md#DLM6952120); SR 2009/257 [r 4.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 14.12(1A): inserted, on 1 September 2017, by [rule 14](../2017/187-district-court-amendment-rules-2017.md#DLM7373122) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Rule 14.12(1B): inserted, on 1 September 2017, by [rule 14](../2017/187-district-court-amendment-rules-2017.md#DLM7373122) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM4908721"></a>
 
@@ -8803,10 +8816,7 @@ Despite [rule 18.6(1)(c)](#DLM6122823), the court may dispense with service on a
 
 (3) The amount of security must be fixed in accordance with the following formula, unless the Judge otherwise directs:
 
-|  |  |  |
-| --- | --- | --- |
-|  | a | × b |
-| 2 |  |  |
+(a ÷ 2) × b
 
 where—
 
@@ -12647,7 +12657,15 @@ Signature:
 
 ###### Advice
 
-- (1) Although you do not have to employ a solicitor for the purpose of this proceeding, it is recommended that you consult a solicitor about this matter immediately. Case law indicates that a company or corporation can only carry on proceedings in court by an officer of the company or by a lawyer unless the court gives prior permission in special circumstances.
+- (1) Although you do not have to employ a lawyer for the purpose of this proceeding, it is recommended that you consult a lawyer about this matter immediately.
+- A natural person may—
+  - (a) appear in the proceeding and act for himself or herself; or
+  - (b) be represented by a lawyer; or
+  - (c) in special circumstances and with the permission of the court, be represented by an agent authorised in writing under [section 107](../../../act/public/2016/49-district-court-act-2016.md#DLM6942415) of the District Court Act 2016.
+- A corporation may—
+  - (a) appear and act in the proceeding through an officer of the corporation or a person appointed as the corporation’s attorney (either generally or specifically in relation to the proceeding); or
+  - (b) be represented by a lawyer; or
+  - (c) in special circumstances and with the permission of the court, be represented by an agent under [section 107](../../../act/public/2016/49-district-court-act-2016.md#DLM6942415) of the District Court Act 2016.
 
 ###### Legal aid
 
@@ -12713,6 +12731,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 1: amended, on 1 September 2017, by [rule 15(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 2 form 1: amended, on 1 January 2015, by [rule 9(1)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
 - Schedule 2 form 1: amended, on 1 January 2015, by [rule 9(2)](347-district-courts-amendment-rules-2014.md#DLM6312390) of the District Courts Amendment Rules 2014 (LI 2014/347).
 
@@ -13659,7 +13678,13 @@ Signature:
 
 ###### Failure to attend
 
-- 3 The penalty for failing to attend without just excuse is a fine not exceeding $300.
+- 3 The penalty for failing to attend without just excuse is a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 27: amended, on 1 September 2017, by [rule 15(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM6121749"></a>
 
@@ -15675,7 +15700,7 @@ and \[*Full name(s)*\] (defendant/judgment debtor)
 
 - (4) \[*Name of defendant/judgment debtor*\] has not complied with the judgment or court order.
 - (5) *Omit this paragraph if only possession of the land is being sought*. This warrant authorises you to collect from \[*Name of defendant/judgment debtor*\] the sum of $\[*Enforcement total*\] and the further costs of seizure for this warrant by taking any of the following actions:
-  - You can seize and sell property of the defendant/judgment debtor (excluding their necessary tools of trade to a value not exceeding $500, and excluding their household furniture and clothing up to $2000).
+  - You can seize and sell property of the defendant/judgment debtor (excluding their necessary tools of trade to a value not exceeding $5,000, and excluding their household furniture and clothing up to $10,000).
   - You can seize and remove any money, bank notes, securities for money, bills of exchange, promissory notes, or bonds of the defendant/judgment debtor.
 - (6) Any money received is to be paid immediately to the Registrar of a District Court, and a return completed for this warrant.
 
@@ -15703,6 +15728,13 @@ Application was made to the Registrar of the court for the issue of this warrant
 | Lawyer costs for this application |  |  |
 | Costs of previous enforcement action |  |  |
 | **Total amount owed** |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 64: amended, on 1 September 2017, by [rule 15(3)(a)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 2 form 64: amended, on 1 September 2017, by [rule 15(3)(b)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM6124301"></a>
 
@@ -18283,9 +18315,9 @@ You are summoned to attend at the District Court at \[*place, date, time*\] to�
 **Statement B**
 
 - Answer a complaint made against you by \[*name, address*\] that you have (while acting under colour of the process of the court) not duly paid or accounted for certain money levied by you against \[*name*\] at the suit of \[*name*\] under the authority of the District Courts Act 1947.
-- (2) Show cause why an order should not be made against you under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for—
+- (2) Show cause why an order should not be made against you under [section 70](../../../act/public/2016/49-district-court-act-2016.md#DLM6942362) of the District Court Act 2016 for—
   - (a) the repayment of the money extorted by you (or for the due payment of the money levied by you), and for the payment of any damages and costs as the District Court Judge thinks just; and
-  - (b) the payment of a fine not exceeding $300 for each offence so committed by you.
+  - (b) the payment of a fine not exceeding $2,000 for each offence so committed by you.
 
 Date:
 
@@ -18296,6 +18328,13 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 109: amended, on 1 September 2017, by [rule 15(4)(a)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 2 form 109: amended, on 1 September 2017, by [rule 15(4)(b)](../2017/187-district-court-amendment-rules-2017.md#DLM7373124) of the District Court Amendment Rules 2017 (LI 2017/187).
+
+</details>
 
 <a id="DLM6125556"></a>
 
@@ -18617,16 +18656,18 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 | **General civil proceedings** |  | **Allocated days or part days**<br>**A** | **B** | **C** |
 | --- | --- | --- | --- | --- |
-| 1 | Preparing notice of claim or statement of claim (receiving instructions, researching facts and law, and filing and serving those documents) | 0.75 | 1.5 | 3.0 |
-| 2 | Response or defence by defendant (receiving instructions, researching facts and law, and preparing and serving response or statement of defence) | 0.75 | 1.0 | 2.0 |
-| 3 | Preparing and serving information capsule by plaintiff and defendant | 1.0 | 2.0 | 3.0 |
-| 4 | Filing notice of proceeding, filing response and information capsules under rule 2.15, and preparing, filing, and serving notice of pursuit of claim under rule 2.15 | 0.25 | 0.25 | 0.25 |
+| 1 | Preparing statement of claim (receiving instructions, researching facts and law, and filing and serving that document) | 0.75 | 1.5 | 3.0 |
+| 2 | Statement of defence by defendant (receiving instructions, researching facts and law, and preparing and serving that document) | 0.75 | 1.0 | 2.0 |
+| 2A | Notice of response by defendant (receiving instructions, researching facts and law, and preparing and serving that document) but only in respect of steps taken on or after 1 July 2014, under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) | 0.75 | 1.0 | 2.0 |
+| 3 | Preparing and serving information capsule by plaintiff and defendant under [rules 2.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) and [2.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009, but only in respect of steps taken on or after 1 July 2014 under those rules | 1.0 | 2.0 | 3.0 |
+| 4 | Filing notice of proceeding, notice of response, and preparing, filing, and serving notice of pursuit of claim under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), but only in respect of steps taken on or after 1 July 2014 | 0.25 | 0.25 | 0.25 |
 | 5 | Preparing, filing, and serving originating application | 1.0 | 2.0 | 4.0 |
 | 6 | Preparing and serving notice of opposition | 1.0 | 1.5 | 3.0 |
 | 7 | Other pleadings and notices: |  |  |  |
 | 7.1 | Counterclaim | 0.5 | 0.5 | 1.0 |
 | 7.2 | Claims between defendants | 0.5 | 1.0 | 2.0 |
 | 7.3 | Commencement of proceedings against third parties, including notice of claim | 0.75 | 1.5 | 3.0 |
+| 7.3A | Notice of claim against third party, but only in relation to steps taken on or after 1 July 2014 in relation to a claim under [rule 2.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 | 0.75 | 1.5 | 3.0 |
 | 7.4 | Pleading in response to other party’s amended pleading (payable regardless of outcome except where formal or consented to) | 0.3 | 0.4 | 0.75 |
 | 8 | Judicial settlement conference: |  |  |  |
 | 8.1 | Preparation for judicial settlement conference | 0.25 | 0.25 | 0.25 |
@@ -18679,16 +18720,16 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 | **Enforcement and other steps** |  | **A** | **B** | **C** |
 | 19 | Enforcement of judgment or order: | 0.4 | 0.4 | 0.4 |
 | 19.1 | Application for charging order | 0.4 | 0.4 | 0.4 |
-| 19.2 | Completion of financial statement under section 84A of Act | 0.1 | 0.1 | 0.1 |
-| 19.3 | Application for assessment of financial means under section 84C of Act | 0.1 | 0.1 | 0.1 |
+| 19.2 | Completion of financial statement under [section 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act | 0.1 | 0.1 | 0.1 |
+| 19.3 | Application for assessment of financial means under [section 84C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)of Act | 0.1 | 0.1 | 0.1 |
 | 19.4 | Application for financial assessment hearing | 0.1 | 0.1 | 0.1 |
 | 19.5 | Each attendance at financial assessment hearing (if the judgment debtor attends) | 0.1 | 0.1 | 0.1 |
 | 19.6 | Application for arrest warrant if debtor fails to appear at financial assessment hearing or contempt of enforcement proceedings hearing | 0.1 | 0.1 | 0.1 |
 | 19.7 | Application for contempt of enforcement proceedings | 0.2 | 0.2 | 0.2 |
 | 19.8 | Each attendance at contempt of enforcement proceedings hearing (if the judgment debtor attends) | 0.1 | 0.1 | 0.1 |
-| 19.9 | Application for attachment order under section 84G(1)(c) of Act (excluding application to vary, discharge, or suspend attachment order and filing agreed attachment order in accordance with section 79(5C) of Act) | 0.1 | 0.1 | 0.1 |
+| 19.9 | Application for attachment order under [section 84G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act (excluding application to vary, discharge, or suspend attachment order and filing agreed attachment order in accordance with [section 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act) | 0.1 | 0.1 | 0.1 |
 | 19.10 | Application to vary, discharge, or suspend attachment order | 0.1 | 0.1 | 0.1 |
-| 19.11 | Agreeing terms of attachment order and filing agreed attachment order in accordance with section 79(5C) of Act | 0.05 | 0.05 | 0.05 |
+| 19.11 | Agreeing terms of attachment order and filing agreed attachment order in accordance with [section 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of Act | 0.05 | 0.05 | 0.05 |
 | 19.12 | Application for warrant of enforcement: recovery of chattels/seizure of property/recovery of land | 0.2 | 0.2 | 0.2 |
 | 19.13 | Preparing and filing interlocutory application (excluding an application to vary, discharge, or suspend attachment order) and supporting affidavits | 0.25 | 0.4 | 1.0 |
 | 19.14 | Application for warrant of committal | 0.2 | 0.2 | 0.2 |
@@ -18705,9 +18746,19 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 | 25 | Appearance at hearing as principal counsel | The time occupied by the hearing measured in quarter days |  |  |
 | 26 | Second and subsequent counsel, if allowed by court | Fifty percent of allowance for appearance by principal counsel |  |  |
 
+- **Note**
+- Because of the requirements imposed by [clause 17(2)(b)](#DLM6129173) of Schedule 1 (which relate to transitional arrangements), items are included in this schedule for time allocations for certain steps taken under the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) on and after 1 July 2014.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 4 item 1: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 4 item 2: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 4 item 2A: inserted, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 4 item 3: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 4 item 4: replaced, on 1 September 2017, by [rule 16(1)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
+- Schedule 4 item 7.3A: inserted, on 1 September 2017, by [rule 16(2)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Schedule 4 item 24A: replaced, on 1 July 2015, by [rule 11](../2015/103-district-courts-amendment-rules-2015.md#DLM6464459) of the District Courts Amendment Rules 2015 (LI 2015/103).
+- Schedule 4 note: inserted, on 1 September 2017, by [rule 16(3)](../2017/187-district-court-amendment-rules-2017.md#DLM7373126) of the District Court Amendment Rules 2017 (LI 2017/187).
 
 </details>
 
@@ -18752,6 +18803,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Court Amendment Rules 2017](../2017/187-district-court-amendment-rules-2017.md#DLM7373100) (LI 2017/187)
+
+District Court (Access to Court Documents) Rules 2017 (LI 2017/186): [rule 19](../2017/186-district-court-access-to-court-documents-rules-2017.md#DLM7377653)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
