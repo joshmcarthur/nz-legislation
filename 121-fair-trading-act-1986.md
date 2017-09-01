@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 17 December 1986
 
@@ -359,11 +359,12 @@ Nothing in this Act applies to conduct in relation to any transaction or event r
 (5) To avoid doubt, nothing in this section—
 
 - (a) prevents the Commission from bringing proceedings for an offence under this Act (including an offence under [section 12A](#DLM6156605), [13](#DLM96908), or [14(1)](#DLM96911)) against a party to the agreement referred to in subsection (1):
-- (b) limits the application of the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md).
+- (b) limits the application of [subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844093) of Part 2 of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 5D: inserted, on 17 June 2014, by [section 8](../2013/143-fair-trading-amendment-act-2013.md#DLM3672947) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5D(5)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -1732,11 +1733,12 @@ The purpose of this Part is to set out in one place the rules applying to—
 
 (1) Goods to which a layby sale agreement relates remain at the supplier's risk until property in the goods is transferred to the consumer and the consumer takes possession of those goods.
 
-(2) To avoid doubt, this section overrides [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908.
+(2) To avoid doubt, this section overrides [section 148](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844343) of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 36E: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36E(2): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -2844,13 +2846,14 @@ Trade Practices Act 1974 s 80A(1) (Aust)
 
 (6) This section does not limit or affect—
 
-- (a) the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md); or
+- (a) [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017; or
 - (b) [section 317](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473) of the Accident Compensation Act 2001.
 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 18 December 2013, by [section 32](../2013/143-fair-trading-amendment-act-2013.md#DLM3673075) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(6)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -4003,13 +4006,14 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 
 (2) Nothing in this Act limits or affects any liability that any person may incur under any rule of law or enactment other than this Act.
 
-(3) However, subsection (1) does not apply in relation to any provision in [Part 4A](#DLM6156618) that limits or affects the operation of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) or the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md).
+(3) However, subsection (1) does not apply in relation to any provision in [Part 4A](#DLM6156618) that limits or affects the operation of [subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844093) of Part 2 or [Part 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844246) of the Contract and Commercial Law Act 2017.
 
 1978 No 103 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); Trade Practices Act 1974 s 75 (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 50(3): inserted, on 18 December 2013, by [section 40](../2013/143-fair-trading-amendment-act-2013.md#DLM3673106) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 50(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -4200,6 +4204,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971686)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
