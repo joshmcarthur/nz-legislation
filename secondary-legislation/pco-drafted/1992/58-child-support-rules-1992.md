@@ -10,9 +10,9 @@ gazetted: "1992-03-26"
 
 # Child Support Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 1 September 2017
 
 Catherine A Tizard, Governor-General
 
@@ -557,129 +557,396 @@ Where, in relation to any proceedings under the Act,—
 
 ## Part 5 Service
 
-<a id="DLM153257"></a>
+<details><summary>Amendment history</summary>
 
-#### 30 Service generally
+- Part 5: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
 
-(1) Except as otherwise provided by these rules, the Registrar shall serve or cause to be served—
+</details>
 
-- (a) every document by which any proceedings are commenced under the Act; and
-- (b) every summons issued under the Act or under these rules.
-
-(2) The Registrar may also in his or her discretion, and shall on the direction of a Judge, serve or cause to be served any other documents required for the purpose of any proceedings under the Act.
-
-(3) The Registrar may permit a solicitor for a party or a solicitor acting as agent for that solicitor, or some person employed by either solicitor, to serve any document or summons to which subclause (1) applies.
-
-SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
-
-<a id="DLM153258"></a>
-
-#### 31 Address for service
-
-(1) Subject to subclause (2), each party, unless he or she has sooner given his or her address for service in accordance with that subclause, shall give an address for service at the foot of the first document filed by him or her.
-
-(2) A party (other than the party commencing proceedings) may give an address for service by stating it in a notice filed in the court and by serving a copy of the notice on each other party to the proceedings.
-
-(3) Any address for service may from time to time be altered by reasonable notice to the Registrar and to each party to the proceedings.
-
-(4) Subject to subclause (5), a document or a copy of a document that is required by the Act or these rules to be served or given may be served or given to any party—
-
-- (a) by leaving it at an address for service given by that party in accordance with this rule; or
-- (b) where an address for service given by that party in accordance with this rule is the office of a solicitor and that solicitor has an exchange box in a document exchange, by leaving that document, addressed to that solicitor, in that exchange box or at another exchange box for transmission to that exchange box.
-
-(5) Subclause (4) shall not apply in any case where—
-
-- (a) personal service of a document is required or prescribed by the Act or these rules or by the court; or
-- (b) a document is required by the Act or these rules or by the court to be served by a particular and exclusive mode.
-
-(6) The provisions of subclauses (1) to (4), so far as they are applicable and with any necessary modifications, shall apply to every person who is given or served with any notice or other document in the proceedings, in the same manner as they apply to a party to the proceedings.
-
-SR 1981/261 [r 40](../1981/261-family-proceedings-rules-1981.md#DLM76349)
-
-<a id="DLM153259"></a>
-
-#### 32 Personal service
-
-(1) Every application, notice, or other document in relation to which personal service on any person is required by the Act or these rules or by the court shall be served by personally delivering the document to the person to be served or by bringing it to his or her notice if he or she refuses to accept it.
-
-(2) Every such document may be served—
-
-- (a) by a bailiff; or
-- (b) by a constable where either no bailiff is available to serve the document or where a bailiff has attempted unsuccessfully to serve the document and the Registrar directs that the document be served by a constable; or
-- (c) by a solicitor for a party or a solicitor acting as agent for that solicitor, or by some person employed by either solicitor to serve the documents; or
-- (d) where the Commissioner of Inland Revenue is a party, by the Commissioner or some person authorised by the Commissioner.
-
-(3) Except where service is effected by the Commissioner of Inland Revenue or a person authorised by the Commissioner, personal service shall in no case be effected by a party to the proceedings, but such a party may be present when service is effected.
-
-SR 1981/261 [r 41](../1981/261-family-proceedings-rules-1981.md#DLM76352)
-
-<a id="DLM153260"></a>
-
-#### 33 Substituted service
-
-(1) Where for any sufficient reason service of any document cannot be effected in the manner prescribed by [rule 31(4)](#DLM153258) or [rule 32](#DLM153259), the court may, on such terms and conditions as it thinks fit, make an order in [form CS 32](#DLM153668)—
-
-- (a) giving leave for steps to be taken to bring the document to the knowledge of the person to be served by advertisement or in some other manner; or
-- (b) dispensing altogether with service.
-
-(2) Where an order under subclause (1)(a) has been carried out, the steps taken may be called substituted service, and such service shall have the same effect as personal service.
-
-(3) Where the court makes an order under [section 224](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act, or where leave is given under this rule to bring the document to the knowledge of the person to be served by advertisement, the advertisement shall be in [form CS 33](#DLM153670). In such a case the names of the newspapers in which the advertisement is published and the respective dates of publication shall be shown in an affidavit in [form CS 34](#DLM153672) filed in proof of the due publication of the advertisement, and extracts showing those advertisements and taken from those newspapers shall be attached to the affidavit as exhibits.
-
-SR 1981/261 [r 42](../1981/261-family-proceedings-rules-1981.md#DLM76354)
-
-<a id="DLM153261"></a>
-
-#### 34 Proof of service of documents by officer or constable
-
-(1) Where any document is served by an officer of a court or by any constable, the service may be proved—
-
-- (a) by showing the fact and the date and mode of service—
-  - (i) in an endorsement on the original document or a copy of it; or
-  - (ii) in a certificate attached to the original document or a copy of it; or
-- (b) in any other mode prescribed by these rules.
-
-(2) An endorsement or certificate under subclause (1)(a) shall be signed—
-
-- (a) by the person who served the document; or
-- (b) if the service was effected by registered letter, by an officer of the court who knows of the service.
-
-SR 1981/261 [r 43](../1981/261-family-proceedings-rules-1981.md#DLM76355)
-
-<a id="DLM153262"></a>
-
-#### 35 Service of orders
-
-(1) The Registrar shall, as soon as practicable after the making of an order under the Act, take all reasonable steps to serve a copy of the order upon the parties.
-
-(2) If any party is represented by a solicitor, service of a copy of the order upon his or her solicitor shall be deemed to be service upon the party so represented.
-
-(3) If any party is not represented by a solicitor, service may be effected in accordance with the provisions of rule 85 of the District Courts Rules relating to service by registered letter.
-
-(4) Where a court makes an order under the Act, the Registrar or other responsible officer of the court shall, within 14 days after the day on which the order is made, send a certified or sealed copy of the order to the Commissioner in accordance with [section 126](../../../act/public/1991/142-child-support-act-1991.md#DLM256007) of the Act.
-
-SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362)
-
-<a id="DLM153263"></a>
-
-#### 36 Solicitor accepting service
-
-Subject to [rule 35(2)](#DLM153262), where a solicitor represents that he or she is authorised to accept service of any document on behalf of any party, it shall be sufficient to deliver the document to him or her, if he or she signs a memorandum stating that he or she accepts service on behalf of that party.
-
-SR 1981/261 [r 46](../1981/261-family-proceedings-rules-1981.md#DLM76366)
-
-<a id="DLM153264"></a>
-
-#### 37 Service on persons under disability
-
-Subject to [section 223](../../../act/public/1991/142-child-support-act-1991.md#DLM257335) of the Act, where a person who poses a serious danger to the health or safety of others is a respondent, service on the person with whom the respondent resides or in whose care he or she is, shall, unless the court otherwise orders, be deemed good service on the respondent.
-
-SR 1981/261 [r 47](../1981/261-family-proceedings-rules-1981.md#DLM76367)
+### Service: documents to be served
 
 <details><summary>Amendment history</summary>
 
-- Rule 37: amended, on 10 September 2008, by [section 24(2)(a)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404077) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Rule 37: amended, on 10 September 2008, by [section 24(2)(b)](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404077) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153257"></a>
+
+#### 30 Documents to be served
+
+(1) If no other person is required to do so by the Act or these rules, the Registrar must serve, or cause to be served, without delay, the following documents:
+
+- (a) the documents issued for service under [rule 15(2)](#DLM153238):
+- (b) any summons issued under the Act or these rules:
+- (c) any other document required to be served under the Act or these rules or that the Judge directs must be served.
+
+(2) The Registrar may serve, or cause to be served, any other document that he or she considers should be served in any proceedings under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 30: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+### Service: how documents to be served
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153258"></a>
+
+#### 31 How documents to be served
+
+(1) A document required by the Act or these rules to be served on a person in a particular manner must be served on the person in that manner, regardless of [rules 32 to 37B](#DLM153259).
+
+(2) A document not required by the Act or these rules to be served on a person in a particular manner may be served on the person by—
+
+- (a) personal service (*see* [rules 32](#DLM153259) and [33](#DLM153260)); or
+- (b) service on a lawyer who accepts the document on behalf of the person (*see* [rule 34](#DLM153261)); or
+- (c) service at the person’s address for service (*see* [rules 35 to 37B](#DLM153262)); or
+- (d) service in a manner and at a place that the court or Registrar directs.
+
+(3) If all reasonable efforts have been made to serve documents in a manner required or (as the case requires) a manner permitted by these rules, but the documents have not been served in that manner, in certain circumstances a Judge may, under [rule 37C](#DLM7438937), make an order for substituted service (that is, an order dispensing with, or changing, the service required by these rules).
+
+<details><summary>Amendment history</summary>
+
+- Rule 31: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+### Service: personal service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153259"></a>
+
+#### 32 Who may carry out personal service
+
+(1) A document that must be served personally may be served by—
+
+- (a) a Registrar, a bailiff, or any other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court:
+- (b) an individual who is authorised by the Secretary for Justice to serve documents under the Act:
+- (c) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under the Act:
+- (d) a constable:
+- (e) a Police employee authorised by the Commissioner of Police to serve documents under the Act:
+- (f) a party’s lawyer or an agent of a party’s lawyer:
+- (g) if the Commissioner of Inland Revenue is a party, the Commissioner or some person authorised by the Commissioner:
+- (h) a party’s agent, delegate for the purpose, or employee.
+
+(2) Except where service is effected by a person referred to in subclause (1)(g), no party may effect personal service, but the party may be present when service is effected.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153260"></a>
+
+#### 33 Personal service
+
+Personal service of a document may be effected by leaving the document with the person to be served or, if that person does not accept it, by putting it down in that person’s presence and bringing it to that person’s attention.
+
+<details><summary>Amendment history</summary>
+
+- Rule 33: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+### Service: lawyer may accept service on behalf of person
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153261"></a>
+
+#### 34 Service on lawyer accepting service on behalf of person
+
+(1) Service of a document on a person may be effected by service of it on a lawyer who accepts service of it on behalf of the person.
+
+(2) A lawyer accepts service of a document if the lawyer—
+
+- (a) notes on a copy of the document that he or she accepts service of it on behalf of the person; and
+- (b) signs and dates the note.
+
+(3) If a lawyer accepts service of a document on behalf of a person, the document must, unless the contrary is proved, be treated as served on the date on which the lawyer signed the note.
+
+<details><summary>Amendment history</summary>
+
+- Rule 34: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+### Service: at address for service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153262"></a>
+
+#### 35 Address for service
+
+(1) Subject to subclause (2), each party in a proceeding, unless he or she has sooner given his or her address for service in accordance with that subclause, must give an address for service at the end of the first document filed by him or her or on the information sheet filed under [rule 14](#DLM153237).
+
+(2) A party (other than the party who is commencing proceedings) may give an address for service by stating it in a notice filed in the court and by serving a copy of the notice on each other party to the proceedings.
+
+(3) Any address for service may from time to time be altered by reasonable notice to the Registrar and to each other party to the proceedings.
+
+(4) If a party has no address for service, the Judge or the Registrar may direct that a particular address is the party’s address for service.
+
+(5) Any person, other than a party to the proceeding, who is given or served with a document in the proceedings must give an address for service at the end of the first document filed by, or on behalf of, that person in the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153263"></a>
+
+#### 36 Service at address for service
+
+A document may be served at an address for service by leaving the document at that address between 9 am and 5 pm.
+
+<details><summary>Amendment history</summary>
+
+- Rule 36: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM153264"></a>
+
+#### 37 Methods of service if address for service is lawyer’s office
+
+If an address for service given by a party under these rules is the office of a lawyer acting for the party, and the lawyer has a post office box address, a document exchange box number, or an electronic address, a document may be served on the party by—
+
+- (a) posting the document to the post office box; or
+- (b) leaving the document at a document exchange for direction to the document exchange box number; or
+- (c) transmitting the document to the electronic address.
+
+<details><summary>Amendment history</summary>
+
+- Rule 37: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM7438934"></a>
+
+#### 37A When and how documents under rule 37 to be treated as served
+
+(1) A document posted under [rule 37(a)](#DLM153264) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the fifth working day after the day on which it was posted.
+
+(2) A document left at a document exchange under [rule 37(b)](#DLM153264) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the second working day after the day on which it was left at the document exchange.
+
+(3) A document transmitted under [rule 37(c)](#DLM153264)—
+
+- (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
+- (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
+
+(4) A document transmitted under [rule 37(c)](#DLM153264) must be treated as having been received in a complete and legible form unless—
+
+- (a) the contrary is proved; or
+- (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 37B(1)(b)](#DLM7438935).
+
+<details><summary>Amendment history</summary>
+
+- Rule 37A: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM7438935"></a>
+
+#### 37B Lawyer must acknowledge document transmitted electronically
+
+(1) A lawyer to whom a document is transmitted under [rule 37(c)](#DLM153264) must, promptly after receiving the document, give the person who served the document—
+
+- (a) a notice acknowledging receipt of the document and confirming the date of service of the document; or
+- (b) if the document was incomplete or illegible, or both, when it was received, a notice stating that the document was incomplete or illegible, or both, when it was received.
+
+(2) A notice under subclause (1) may be—
+
+- (a) given in writing; or
+- (b) transmitted electronically.
+
+<details><summary>Amendment history</summary>
+
+- Rule 37B: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+### Service: substituted service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM7438937"></a>
+
+#### 37C Order dispensing with or changing service required
+
+(1) A person may, by an interlocutory application, apply for an order for substituted service if—
+
+- (a) all reasonable efforts have been made to serve a document in a manner required or (as the case requires) in a manner permitted by these rules; and
+- (b) the document has not been served in that manner; and
+- (c) either—
+  - (i) prompt service of the document cannot be effected; or
+  - (ii) the document has come to the knowledge of the person to be served.
+
+(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c), make—
+
+- (a) an order dispensing altogether with the service required; or
+- (b) an order for substituted service in [form CS 32](#DLM153668) that changes, in any way, the service required (for example, an order permitting the document to be brought to the notice of the person to be served using social media, or by advertisement, or by some other means).
+
+(3) If the court makes an order under [section 224(1)(b)](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act, or where an order for substituted service is made requiring that a document be brought to the notice of the person to be served by an advertisement, the advertisement must be in [form CS 33](#DLM153670).
+
+<details><summary>Amendment history</summary>
+
+- Rule 37C: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+### Service: proof of service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM7438939"></a>
+
+#### 37D Proof of personal service
+
+(1) Proof that a document has been served personally on a person may be given by—
+
+- (a) oral evidence given on oath before the court; or
+- (b) an affidavit of service.
+
+(2) If the person on whom the document was served is personally known to the person who makes the affidavit of service, that affidavit must set out the circumstances that enable the deponent to state the deponent’s personal knowledge of the person served.
+
+(3) If the person served is not personally known to the person who makes the affidavit of service, the identity of the person served—
+
+- (a) may not be proved by a mere acknowledgement by the person served; but
+- (b) may be proved by—
+  - (i) written acknowledgement proved to be in the handwriting of the person served; or
+  - (ii) a satisfactory photograph; or
+  - (iii) any other means satisfactory to the court.
+
+(4) If a document is served by an officer of the court or a constable or a Police employee, the service may be proved—
+
+- (a) by stating that the document has been served and stating the date and mode of service—
+  - (i) in an endorsement on the original document, or on a copy of it, signed by the person who served the document; or
+  - (ii) in a certificate attached to the original document, or on a copy of it, signed by the person who served the document; or
+- (b) in either of the ways referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 37D: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM7438940"></a>
+
+#### 37E Proof of substituted service
+
+(1) Proof that a document has been served (by substituted service) by publishing an advertisement in 1 or more newspapers must be given by an affidavit of advertising in [form CS 34](#DLM153672).
+
+(2) The service of a document by substituted service in any other way may be proved—
+
+- (a) on oath before the court; or
+- (b) by affidavit; or
+- (c) by any other means satisfactory to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Rule 37E: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM7438941"></a>
+
+#### 37F Attaching copy of document to affidavit of service or certificate of service
+
+(1) An affidavit of service of a document need not have a copy of the document attached to it as an exhibit if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the affidavit contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(2) Despite [rule 37D(4)(a)(ii)](#DLM7438939), a certificate of service under that rule need not have a copy of the document attached to it if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the certificate of service contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(3) The court may direct a party to attach a copy of a document to an affidavit of service or a certificate of service.
+
+(4) A direction under subclause (3) overrides subclauses (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Rule 37F: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+### Service of orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
+<a id="DLM7438943"></a>
+
+#### 37G Service of orders
+
+(1) The Registrar must, as soon as practicable after the making of any order under the Act, take all reasonable steps to serve a copy of the order on the parties.
+
+(2) If a party is represented by a lawyer, service of a copy of the order on his or her lawyer is deemed to be service on that party.
+
+(3) If any party is not represented by a lawyer, service may be effected by—
+
+- (a) sending a copy of the order to the party’s address for service; or
+- (b) transmitting the order to the party’s last known electronic address.
+
+(4) If service cannot be effected under subclause (3) because no address for service or electronic address has been given by the party, and the party resides in New Zealand, service may be effected by sending a copy of the order by a letter that is—
+
+- (a) addressed to that party at the party’s last known or usual place of residence or business in New Zealand; and
+- (b) delivered to that address by a postal or courier service that records details of delivery to the address.
+
+(5) If service cannot be effected under subclause (3) because no address for service or electronic address has been given by the party, and the party resides overseas, service may be effected by sending a copy of the order by a letter that is—
+
+- (a) addressed to the party at that party’s last known or usual place of residence or business overseas; and
+- (b) sent to that address by airmail.
+
+<details><summary>Amendment history</summary>
+
+- Rule 37G: inserted, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
 
 </details>
 
@@ -2320,17 +2587,15 @@ Date and time of fixture:
 
 ### CS 32 Order for substituted service
 
-[r 33(1)](#DLM153260)
-
-[Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
+[r 37C(2)(b)](#DLM7438937)
 
 ###### (General heading—Form CS 1)
 
-Upon application made to it, the court orders that personal service on the respondent of the application for—
+On application made to it, the court orders that—
 
-\[*specify*\]
-
-be dispensed with and that \[*insert instructions as to advertising or otherwise*\] and that the time within which the respondent may file a notice of defence to the application be fixed at \[*number*\] days from \[*date of publication of the advertisement or as otherwise ordered*\].
+- (a) service on the respondent of the application for \[*specify each application or declaration applied for*\] by a method permitted or required under these rules be dispensed with; and
+- (b) service on the respondent instead be effected by \[*specify the way in which service is to be effected, for example, by social media or advertisement*\]; and
+- (c) the time within which the respondent may file a notice of defence to the application or a request for an appearance is fixed at \[*number*\] days from \[*specify, for example, the date of publication of the advertisement*\].
 
 Date:
 
@@ -2338,11 +2603,17 @@ Signature:
 
 (Registrar)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CS 32: replaced, on 1 September 2017, by [rule 5](../2017/185-child-support-amendment-rules-2017.md#DLM7379333) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
 <a id="DLM153670"></a>
 
 ### CS 33 Notice by advertisement
 
-[r 33(3)](#DLM153260)
+[r 37C(3)](#DLM7438937)
 
 In the District Court at \[*place*\]
 
@@ -2362,11 +2633,17 @@ Signature:
 
 Any person knowing the whereabouts of the abovenamed \[*name*\] is asked to bring this notice to his (*or* her) attention.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CS 33 heading: amended, on 1 September 2017, by [rule 6](../2017/185-child-support-amendment-rules-2017.md#DLM7379334) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
+
 <a id="DLM153672"></a>
 
 ### CS 34 Affidavit of advertising
 
-[r 33(3)](#DLM153260)
+[r 37E(1)](#DLM7438940)
 
 [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)
 
@@ -2390,6 +2667,12 @@ Sworn at \[*place, date*\], before me—
 Signature:
 
 (Registrar *or* Justice of the Peace *or* solicitor of the High Court)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form CS 34 heading: amended, on 1 September 2017, by [rule 7](../2017/185-child-support-amendment-rules-2017.md#DLM7379335) of the Child Support Amendment Rules 2017 (LI 2017/185).
+
+</details>
 
 <a id="DLM153674"></a>
 
@@ -3007,6 +3290,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Child Support Amendment Rules 2017](../2017/185-child-support-amendment-rules-2017.md#DLM7379300) (LI 2017/185)
+
 [Child Support Amendment Rules (No 2) 2013](../2013/407-child-support-amendment-rules-no-2-2013.md#DLM5639112) (SR 2013/407)
 
 [Child Support Amendment Rules 2013](../2013/172-child-support-amendment-rules-2013.md#DLM5184907) (SR 2013/172)
@@ -3014,8 +3299,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Child Support Amendment Rules 2009](../2009/187-child-support-amendment-rules-2009.md#DLM2169612) (SR 2009/187)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
-
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 24](../../../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404077)
 
 Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137)
 
