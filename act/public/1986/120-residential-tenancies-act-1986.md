@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 17 December 1986
 
@@ -731,16 +731,18 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 (3) In any case to which subsection (2) applies, the tenant may, within 10 working days after the date on which the tenant attains the age of 18 years or marries or enters into a civil union, apply to the Tribunal for an order relieving the tenant of all or any of the obligations imposed on the tenant by the agreement.
 
-(4) Subject to subsections (1) and (2), the Tribunal shall have and may exercise, in respect of tenancy agreements, all the jurisdiction and powers conferred on the High Court or the District Court by the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+(4) Subject to subsections (1) and (2), the Tribunal shall have and may exercise, in respect of tenancy agreements, all the jurisdiction and powers conferred on the High Court or the District Court by [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017.
 
-(5) Except where any proceedings are transferred to the District Court under [section 83(2)](#DLM95586) or an appeal is brought under any of [sections 117](#DLM95954), [119](#DLM95957), and [120](#DLM95958), no court shall have jurisdiction under the [Minors’ Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) in respect of any tenancy agreement.
+(5) Except where any proceedings are transferred to the District Court under [section 83(2)](#DLM95586) or an appeal is brought under any of [sections 117](#DLM95954), [119](#DLM95957), and [120](#DLM95958), no court shall have jurisdiction under [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017 in respect of any tenancy agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 14(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 14(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 14(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 14(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 14(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -4170,7 +4172,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 (4) A person who is empowered by or under this section to control the conduct of the case of another person may do all such things in the proceedings as the person so empowered could do if that person were a party to the proceedings in place of that other person.
 
-(5) Nothing in this section shall restrict the application of [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 to—
+(5) Nothing in this section shall restrict the application of [sections 103 to 110](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844224) of the Contract and Commercial Law Act 2017 to—
 
 - (a) a settlement agreed to by or on behalf of a minor; or
 - (b) a payment made or proposed to be made by, or on behalf of, or to, or for the benefit of, a minor,—
@@ -4188,6 +4190,7 @@ and also includes any order made in any such proceedings.
 <details><summary>Amendment history</summary>
 
 - Section 94(3): replaced, on 1 May 1996, by [section 38](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373688) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 94(5): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -6215,6 +6218,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
