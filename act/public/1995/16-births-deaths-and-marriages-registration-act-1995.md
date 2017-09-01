@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 1 September 2017
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -3165,13 +3165,14 @@ Nothing in this Act limits access to information that is recorded under this Act
 - (a) the Ministry of Justice satisfies the requirements of subsection (2A) by providing the information required in the notice or certificate (as the case may be), and is not required to provide the actual notice or certificate (whether by electronic means or otherwise):
 - (b) the obligation for a court or its Registrar to give the notice or certificate referred to in subsection (2A) ceases only when the Ministry of Justice has provided the information in accordance with that subsection.
 
-(3) In this section, **transaction** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(3) In this section, **transaction** has the same meaning as in [section 209](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844433) of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 89A: inserted, on 24 January 2009, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89A(2A): inserted, on 5 December 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/109-births-deaths-marriages-and-relationships-registration-amendment-act-no-2-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013 (2013 No 109).
 - Section 89A(2B): inserted, on 5 December 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/109-births-deaths-marriages-and-relationships-registration-amendment-act-no-2-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013 (2013 No 109).
+- Section 89A(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -3490,6 +3491,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887858)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
