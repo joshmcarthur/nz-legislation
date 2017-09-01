@@ -10,7 +10,9 @@ gazetted: "2008-05-08"
 
 # Electronic Transactions (Amendments to Schedule) Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/113/en/2008-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/113/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2017
 
 Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,18 @@ Dame Sian Elias, Administrator of the Government
 At Wellington this 5th day of May 2008
 
 Present:<br>The Right Hon Helen Clark presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Electronic Transactions (Amendments to Schedule) Order 2008: revoked, on 1 September 2017, pursuant to [section 345(1)(e)](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844759) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 Pursuant to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -85,13 +99,9 @@ This order amends the [Schedule](https://github.com/joshmcarthur/nz-legislation/
 
 > - (13) Motor Vehicle Disputes Tribunals established under the Motor Vehicle Sales Act 2003:
 
-.
-
 (2) [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) is amended by omitting item (21) and substituting the following item:
 
 > - (21) Review Tribunals established under the Mental Health (Compulsory Assessment and Treatment) Act 1992:
-
-.
 
 (3) [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) is amended by omitting items (22) to (28).
 
@@ -105,8 +115,24 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 This order, which comes into force on 6 June 2008, amends the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 (the **Act**). The Schedule lists the enactments or provisions of enactments that are excluded from the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Act. This order removes a number of exclusions and in 3 instances adds an exclusion.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 May 2008.
 
-This order is administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Electronic Transactions (Amendments to Schedule) Order 2008 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 345(1)(e)](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844759)
