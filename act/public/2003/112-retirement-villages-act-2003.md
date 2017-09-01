@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 30 October 2003
 
@@ -1776,7 +1776,7 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 
 (2) An order made under [section 82(3)(a) or (b)](#DLM220944) does not prevent proceedings being instituted or commenced under [sections 79 to 86](#DLM220940).
 
-(3) Nothing in [section 82](#DLM220944) or [section 83](#DLM220945) limits or affects the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(3) Nothing in [section 82](#DLM220944) or [section 83](#DLM220945) limits or affects [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
 (4) For the purposes of [sections 81](#DLM220942) and [82](#DLM220944), a reference to **court** includes a reference to the District Court and also, for the purposes of section 82, the Disputes Tribunal.
 
@@ -1786,6 +1786,7 @@ In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal establ
 
 <details><summary>Amendment history</summary>
 
+- Section 84(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 84(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -2857,6 +2858,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
