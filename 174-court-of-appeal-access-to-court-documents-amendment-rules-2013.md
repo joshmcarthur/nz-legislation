@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # Court of Appeal (Access to Court Documents) Amendment Rules 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/174/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/174/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,18 @@ Jerry Mateparae, Governor-General
 At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Court of Appeal (Access to Court Documents) Amendment Rules 2013: revoked, on 1 September 2017, pursuant to [rule 20](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379894) of the Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193).
+
+</details>
 
 Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 and [section 386](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
@@ -128,8 +142,24 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 These rules, which come into force on the first day on which the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) (the **Act**) is fully in force, amend the [Court of Appeal (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) (the **principal rules**). The amendments are required to bring the principal rules into line with the new law contained in the Act and the [Criminal Procedure Rules 2012](../2012/415-criminal-procedure-rules-2012.md#DLM4914716), and to include a reference to a provision of the Act.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Court of Appeal (Access to Court Documents) Amendment Rules 2013 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193): [rule 20](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379894)
