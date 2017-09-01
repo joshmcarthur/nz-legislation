@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 17 November 1994
 
@@ -3951,7 +3951,7 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 (4) This Part and Articles 2, 3, and 9 of the LLMC Convention do not limit or affect—
 
 - (a) section [33J](#DLM5689813), [33K](#DLM5689818), or [110](#DLM336291) of this Act; or
-- (b) anything in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), [Parts 18 to 26A](#DLM336953) of this Act, or the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
+- (b) anything in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), [Parts 18 to 26A](#DLM336953) of this Act, or [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844494) of Part 5 of the Contract and Commercial Law Act 2017.
 
 1952 No 49 s 461; 1987 No 184 s 22(1)
 
@@ -3963,6 +3963,7 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 - Section 86(3)(a): repealed, on 23 October 2013, by [section 26(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(3)(b): repealed, on 23 October 2013, by [section 26(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(4): replaced, on 23 October 2013, by [section 26(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(4)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -4174,13 +4175,14 @@ within the period specified by subsection (1) or (as the case may require) subse
 
 (6) Subsection (3) shall not apply to any ships of the Crown.
 
-(7) This section shall not limit or affect [section 110](#DLM336291), or anything in the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or [Parts 18 to 26A](#DLM336953) of this Act or the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
+(7) This section shall not limit or affect [section 110](#DLM336291), or anything in the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or [Parts 18 to 26A](#DLM336953) of this Act or [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844494) of Part 5 of the Contract and Commercial Law Act 2017.
 
 1952 No 49 s 471A; 1987 No 184 s 23
 
 <details><summary>Amendment history</summary>
 
 - Section 97(1): substituted, on 16 October 2003, by [section 11(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30560) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 97(7): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 97(7): amended, on 23 October 2013, by [section 31](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698843) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 97(7): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97(7): amended, on 9 June 1999, by [section 11(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30560) of the Maritime Transport Amendment Act 1999 (1999 No 68).
@@ -5853,7 +5855,7 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 **foreign port** means a port in a country other than New Zealand
 
-**goods** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) of the Carriage of Goods Act 1979
+**goods** has the same meaning as in [section 246](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844511) of the Contract and Commercial Law Act 2017
 
 **international cargo**, in relation to any ship, means—
 
@@ -5878,6 +5880,7 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 - Section 198(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 198(6) **coastal cargo**: replaced, on 23 October 2013, by [section 37(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(6) **continuous**: inserted, on 23 October 2013, by [section 37(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(6) **goods**: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 198(6) **international cargo**: inserted, on 23 October 2013, by [section 37(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(6) **New Zealand port**: inserted, on 23 October 2013, by [section 37(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
@@ -14757,6 +14760,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 286](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132791)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
