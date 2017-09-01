@@ -9,9 +9,9 @@ assent: "1987-12-03"
 
 # Wages Protection and Contractors' Liens Act Repeal Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/188/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/188/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 3 December 1987
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Wages Protection and Contractors' Liens Act Repeal Act 1987: repealed, on 1 September 2017, by [section 345(1)(k)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844759) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 An Act to repeal the Wages Protection and Contractors' Liens Act 1939 and to make provision incidental thereto
 
@@ -89,5 +95,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 345(1)(k)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844759)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
