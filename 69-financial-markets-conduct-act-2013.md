@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 13 September 2013
 
@@ -1016,7 +1016,13 @@ This Act binds the Crown.
 - (a) required or bound to waive compliance with any requirement of this Act or the regulations; or
 - (b) taken to have notice of any agreement, document, or matter not specifically referred to in the relevant disclosure document (if any).
 
-(3) Nothing in this section or in any other provision of this Act or the regulations limits the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(3) Nothing in this section or in any other provision of this Act or the regulations limits subpart 5 of Part 2 of the Contract and Commercial Law Act 2017 (which relates to illegal contracts).
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM4090947"></a>
 
@@ -13712,6 +13718,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 7](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971704)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 [Financial Markets Legislation (Phase 3) Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md#DLM6626527) (LI 2015/252)
 
