@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Crown Minerals (Minerals Other than Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 1 September 2017
 
 **Former title:** Crown Minerals (Minerals and Coal) Regulations 2007
 
@@ -24,9 +24,9 @@ At Wellington this 17th day of December 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -222,11 +222,12 @@ In these regulations, unless the context otherwise requires, **map**,—
 - (a) each permit participant; or
 - (b) a person authorised to sign on behalf of each permit participant.
 
-(3) A document that is required to be signed under these regulations may be signed in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(3) A document that is required to be signed under these regulations may be signed in accordance with [section 226](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6(2): replaced, on 24 May 2013, by [regulation 7](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212499) of the Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013 (SR 2013/205).
+- Regulation 6(3): amended, on 1 September 2017, by [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -636,7 +637,7 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 
 #### 26 Application to extend duration of exploration permit (unless for purpose of discovery appraisal)
 
-(1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226948) of the Act to extend the duration of an exploration permit for an area of unbroken land must be—
+(1) An application to the Minister under [section 36(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246348) of the Act to extend the duration of an exploration permit for an area of unbroken land must be—
 
 - (a) signed by the permit holder; and
 - (b) in the form prescribed by the chief executive.
@@ -690,7 +691,7 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 
 (1) This regulation applies to the following applications and notices:
 
-- (a) an application to transfer all or part of a participating interest in a permit under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226966) of the Act:
+- (a) an application to transfer all or part of a participating interest in a permit under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363) of the Act:
 - (b) a notice of change of control of permit participant or guarantor under [section 41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460) of the Act:
 - (c) an application for consent to a dealing with the permit under [section 41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466) of the Act:
 - (d) an application for consent to a change of permit operator under [section 41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468) of the Act.
@@ -703,7 +704,7 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 (3) The application or notice must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
-- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226966), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468), as the case may be.
+- (b) the information required under [section 41](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246363), [41A](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230460), [41B](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230466), or [41C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5230468), as the case may be.
 
 (4) The application or notice and accompanying material must be lodged with the chief executive.
 
@@ -749,7 +750,7 @@ The following is prescribed information for the purposes of [section 90B(1)](../
 
 #### 30 Application for surrender of permit
 
-(1) An application to the chief executive under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act for the surrender of a permit or part of a permit must be in the form prescribed by the chief executive.
+(1) An application to the chief executive under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act for the surrender of a permit or part of a permit must be in the form prescribed by the chief executive.
 
 (2) The application must be accompanied by—
 
@@ -1030,7 +1031,7 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 #### 41 Reports and other documents required on revocation of permit
 
-(1) Subclause (2) applies to a permit holder if the permit concerned is revoked in accordance with [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226961) of the Act.
+(1) Subclause (2) applies to a permit holder if the permit concerned is revoked in accordance with [section 39](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246358) of the Act.
 
 (2) The permit holder must supply to the chief executive—
 
@@ -1053,7 +1054,7 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 (1) Subclause (2) applies to a permit holder if the permit holder—
 
-- (a) applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or as otherwise required by the conditions of the permit; or
+- (a) applies to surrender part of the permit under [section 40(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act or as otherwise required by the conditions of the permit; or
 - (b) relinquishes part of the permit area by operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act.
 
 (2) The permit holder must supply to the chief executive a list of the documents required to be supplied to the chief executive under this Part of the regulations, and indicate the documents that relate to—
@@ -1071,7 +1072,7 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 (6) For the purposes of this regulation, a permit is **relinquished** in relation to any land if—
 
 - (a) the land is excluded from the permit by the operation of any of [sections 35A to 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228925) of the Act or under the permit; or
-- (b) the relevant part of the permit is surrendered under [section 40](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226964) of the Act or otherwise required by the conditions of the permit.
+- (b) the relevant part of the permit is surrendered under [section 40](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246361) of the Act or otherwise required by the conditions of the permit.
 
 <details><summary>Amendment history</summary>
 
@@ -3113,55 +3114,28 @@ If more than 1 box is required, the boxes must be numbered consecutively.
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 December 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Minerals Other than Petroleum) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals (Minerals Other than Petroleum) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-[Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212459) (SR 2013/205
+[Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013](../2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md#DLM5212459) (SR 2013/205)
 
 [Crown Minerals (Minerals and Coal) Amendment Regulations 2009](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029814) (SR 2009/127)
