@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 20 February 2012
 
@@ -1905,6 +1905,12 @@ The explanatory note of regulations made under [section 85(1)](#DLM3395071) must
 - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2020-01-01
+
+[Road User Charges (Rates) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/137-road-user-charges-rates-amendment-regulations-2018.md#LMS71467)
+
+This order is a confirmable instrument under section 47B of the Legislation Act 2012 and is revoked at the close of 31 December 2019 unless earlier confirmed by an Act of Parliament.
+
 <details><summary>Amendment history</summary>
 
 - Section 85A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -2292,13 +2298,19 @@ OIC 2012/137 2012-08-01
 
 - (a) by personal delivery to a person that is not a body corporate:
 - (b) by personal delivery to a person that is a body corporate, if the personal delivery is made to the person's office during working hours:
-- (c) by an electronic means of communication to the person, if the RUC collector complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md):
+- (c) by an electronic means of communication to the person, if the RUC collector complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017:
 - (d) by post—
   - (i) to the street address of the person's usual or last known place of residence; or
   - (ii) to the street address of any of the person's usual or last known places of business; or
   - (iii) to any other address, if the addressee has notified the RUC collector that the person accepts notices at that address.
 
 (4) For the purposes of subclause (3)(d), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(3)(c): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM3395092"></a>
 
@@ -2318,10 +2330,16 @@ OIC 2012/137 2012-08-01
 (3) The methods are—
 
 - (a) by personal delivery, if the delivery is made during working hours; or
-- (b) by electronic means of communication, if the person complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md); or
+- (b) by electronic means of communication, if the person complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017; or
 - (c) by post to the street address or post office box number for the office.
 
 (4) For the purposes of subclause (3)(c), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM3395094"></a>
 
@@ -2335,7 +2353,7 @@ OIC 2012/137 2012-08-01
 
 <a id="DLM4075241"></a>
 
-#### [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (2011 No 12)
+#### Canterbury Earthquake Recovery Act 2011 (2011 No 12)
 
 [Section 71(3)(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md): repeal and substitute:
 
@@ -2343,19 +2361,19 @@ OIC 2012/137 2012-08-01
 
 <a id="DLM4075223"></a>
 
-#### [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (1989 No 24)
+#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 Paragraph (a) of the definition of **traffic offence** in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
 <a id="DLM4075225"></a>
 
-#### [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (1975 No 42)
+#### Fire Service Act 1975 (1975 No 42)
 
 Definition of **motor vehicle** in [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md): omit “any motor vehicle with a gross laden weight (as defined in section 2(1) of the Road User Charges Act 1977) exceeding 3.5 tonnes” and substitute “a heavy RUC vehicle (as defined in section 5(1) of the Road User Charges Act 2012)”.
 
 <a id="DLM4075227"></a>
 
-#### [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
 [Section 5(6B)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877): repeal and substitute:
 
@@ -2363,7 +2381,7 @@ Definition of **motor vehicle** in [section 47B](https://github.com/joshmcarthur
 
 <a id="DLM4075228"></a>
 
-#### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+#### Land Transport Act 1998 (1998 No 110)
 
 Definition of **land transport documents** in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
@@ -2399,49 +2417,49 @@ Paragraph (a) of the definition of **land transport register** in [section 2(1)]
 
 <a id="DLM4075231"></a>
 
-#### [Land Transport Amendment Act 2011](../2011/31-land-transport-amendment-act-2011.md#DLM3556200) (2011 No 31)
+#### Land Transport Amendment Act 2011 (2011 No 31)
 
 [Section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212): paragraph (a) of the definition of **traffic offence** in new [section 91A](../2011/31-land-transport-amendment-act-2011.md#DLM3556214): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
 <a id="DLM4075233"></a>
 
-#### [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (2003 No 118)
+#### Land Transport Management Act 2003 (2003 No 118)
 
 [Section 6(a)](../2003/118-land-transport-management-act-2003.md#DLM227124): omit “Schedule 3 of the Road User Charges Act 1977, any additional charges under section 21A of that Act, and any assessments under section 18C or 18D of that Act” and substitute “regulations made under section 85 of the Road User Charges Act 2012 and any assessments for unpaid road user charges under Part 3 of that Act”.
 
 <a id="DLM4075234"></a>
 
-#### [Land Transport (Road Safety Enforcement) Amendment Act 2001](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128645) (2001 No 104)
+#### Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104)
 
 [Section 3(b)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128652): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012 (or any regulations made under that Act)”.
 
 <a id="DLM4075235"></a>
 
-#### [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1981 No 119)
+#### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 [Section 119A](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58271): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
 <a id="DLM4075236"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 Third column of item relating to New Zealand Transport Agency records in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
 <a id="DLM4075242"></a>
 
-#### [Sentencing Amendment Act 2011](../2011/47-sentencing-amendment-act-2011.md#DLM3558554) (2011 No 47)
+#### Sentencing Amendment Act 2011 (2011 No 47)
 
 [Section 27(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569): new [section 137(3)(fb)](../2002/9-sentencing-act-2002.md#DLM136866) of the Sentencing Act 2002: omit “section 9 of the Road User Charges Act 1977” and substitute “the Road User Charges Act 2012”.
 
 <a id="DLM4075238"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 Paragraph (a) of the definition of **traffic offence** in [section 100A(1)](../1957/87-summary-proceedings-act-1957.md#DLM2603807): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
 <a id="DLM4075243"></a>
 
-#### [Summary Proceedings Amendment Act 2011](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941) (2011 No 32)
+#### Summary Proceedings Amendment Act 2011 (2011 No 32)
 
 [Section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960): paragraph (a) of the definition of **traffic offence** in new [section 79(1)](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957: omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
@@ -2453,13 +2471,13 @@ Paragraph (a) of the definition of **traffic offence** in [section 100A(1)](../1
 
 <a id="DLM3395115"></a>
 
-#### [Consumer Information Standards (Used Motor Vehicles) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md#DLM1271200) (SR 2008/112)
+#### Consumer Information Standards (Used Motor Vehicles) Regulations 2008 (SR 2008/112)
 
 [Schedule 2](../../../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md#DLM1271232): omit “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
 <a id="DLM3395116"></a>
 
-#### [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) (SR 2004/238)
+#### Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004 (SR 2004/238)
 
 Definition of **licensed vehicle** in [regulation 3(1)](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276777): omit: “Road User Charges Act 1977” and substitute “Road User Charges Act 2012”.
 
@@ -2502,6 +2520,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Land Transport Amendment Act 2017 (2017 No 34): [sections 104](../2017/34-land-transport-amendment-act-2017.md#DLM6960912), [110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 4](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005047)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
