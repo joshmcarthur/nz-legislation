@@ -9,11 +9,19 @@ assent: "2016-12-05"
 
 # Taranaki Iwi Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/95/en/2016-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/95/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2017
 
 **Assent:** 5 December 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3056,7 +3064,13 @@ A notice by or to an RFR landowner or the trustees under [subpart 2](#DLM6685148
 
 #### 2 Use of electronic transmission
 
-Despite [clause 1](#DLM6685287), a notice given in accordance with clause 1(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 22(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+Despite [clause 1](#DLM6685287), a notice given in accordance with clause 1(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 226(1)(a) and (b)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM6685289"></a>
 
@@ -3073,20 +3087,20 @@ Despite [clause 1](#DLM6685287), a notice given in accordance with clause 1(a) m
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Reprints notes**
 
-2015-12-08 Introduction (Bill 115–1)
+### 1 General
 
-2016-03-15 First reading and referral to Māori Affairs Committee
+This is a reprint of the Taranaki Iwi Claims Settlement Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-09-02 Reported from Māori Affairs Committee (Bill 115–2)
+### 2 Legal status
 
-2016-09-21 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-09-22 Committee of the whole House (Bill 115–3)
+### 3 Editorial and format changes
 
-2016-11-29 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-12-05 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
