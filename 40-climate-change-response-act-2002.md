@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 18 November 2002
 
@@ -6210,7 +6210,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - (b) may give notice by—
   - (i) personal delivery to a person that is not a body corporate:
   - (ii) personal delivery to a person that is a body corporate, if the personal delivery is made to the person’s office during working hours:
-  - (iii) an electronic means of communication to the person, if the EPA complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md):
+  - (iii) an electronic means of communication to the person, if the EPA complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017:
   - (iv) post to—
     - (A) the street address of the person’s usual or last known place of residence; or
     - (B) the street address of any of the person’s usual or last known places of business; or
@@ -6224,6 +6224,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - Section 147 heading: amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 147(2)(b)(iii): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 147(2)(b)(iii): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(2)(b)(iv)(C): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
@@ -6242,7 +6243,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
   - (i) give the notice to the EPA at the office of the EPA:
   - (ii) give the notice by—
     - (A) personal delivery, if the personal delivery is made during working hours:
-    - (B) an electronic means of communication, if the person complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md):
+    - (B) an electronic means of communication, if the person complies with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017:
     - (C) post to the post office box number for the office.
 
 (3) A notice given by post under subsection (2)(b)(ii)(C) is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
@@ -6253,6 +6254,7 @@ If a party to any proceedings before the District Court under [section 145](#DLM
 - Section 148 heading: amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 148(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 148(2)(b)(i): substituted, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 148(2)(b)(ii)(B): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -12378,6 +12380,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
