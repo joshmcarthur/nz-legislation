@@ -9,9 +9,9 @@ assent: "1993-08-20"
 
 # Consumer Guarantees Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 20 August 1993
 
@@ -573,9 +573,15 @@ Consumer Products Warranties Act 1977 s 20(1) (Saskatchewan)
 - (c) the length of time for which it is reasonable for them to be used:
 - (d) the amount of use to which it is reasonable for them to be put before the defect becomes apparent.
 
-(3) This section applies notwithstanding [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908.
+(3) This section applies notwithstanding [section 170](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844376) of the Contract and Commercial Law Act 2017.
 
 Consumer Products Warranties Act 1977 s 20(2), (3) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM312828"></a>
 
@@ -1016,7 +1022,7 @@ Trade Practices Act 1974 s 74F(2), (3) (Aust)
   - (ii) whether a party was required to either accept or reject the agreement on the terms and conditions presented by another party; and
 - (d) whether all or any of the parties received advice from, or were represented by, a lawyer, either at the time of the negotiations leading to the agreement or at any other relevant time.
 
-(3) [Section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 shall be read subject to the provisions of this section.
+(3) [Section 197](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844417) of the Contract and Commercial Law Act 2017 shall be read subject to the provisions of this section.
 
 (4) Every supplier and every manufacturer commits an offence against [section 13(i)](../1986/121-fair-trading-act-1986.md#DLM96908) of the Fair Trading Act 1986 who purports to contract out of any provision of this Act other than in accordance with subsection (2) or [section 43A](#DLM312862).
 
@@ -1036,6 +1042,7 @@ Trade Practices Act 1974 s 74F(2), (3) (Aust)
 - Section 43(1): amended, on 8 July 2003, by [section 5(1)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
 - Section 43(2): replaced, on 17 June 2014, by [section 13](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787648) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 43(2A): inserted, on 17 June 2014, by [section 13](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787648) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 43(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 43(4): amended, on 8 July 2003, by [section 5(2)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
 
 </details>
@@ -1291,6 +1298,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
