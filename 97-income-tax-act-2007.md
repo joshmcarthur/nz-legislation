@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 August 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 1 November 2007
 
@@ -27076,7 +27076,7 @@ depreciable property, own
 
 - (a) a person (the **buyer**) enters into an unconditional contract to buy an item of depreciable property; and
 - (b) the contract is not a hire purchase agreement and the item is not a hire purchase asset that is the subject of a hire purchase agreement; and
-- (c) the contract is subject to the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); and
+- (c) the contract is subject to Part 3, [subparts 1 to 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844299) of the Contract and Commercial Law Act 2017; and
 - (d) title to the item does not pass until the purchase price is paid in full; and
 - (e) the buyer takes possession of the item before title to it passes.
 
@@ -27097,6 +27097,12 @@ depreciable property, own
 depreciable property, hire purchase agreement, hire purchase asset, own
 
 2004 No 35 s [EE 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 3(1)(c): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM1514503"></a>
 
@@ -124931,6 +124937,8 @@ Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmca
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [Part 2](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832312)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 26](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831481)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912421) of Part 1, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912487) of Part 2, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912550) of Part 3
 
