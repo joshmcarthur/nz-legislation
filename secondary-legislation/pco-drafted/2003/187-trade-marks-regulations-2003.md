@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2017
+**Version as at:** 1 September 2017
 
 Silvia Cartwright, Governor-General
 
@@ -133,12 +133,13 @@ A document, including written evidence, or bundle of documents filed with the Co
 - (b) in the case of a body corporate, the document must be signed by a director or other principal officer, or any other person who has, to the satisfaction of the Commissioner, authority to sign:
 - (c) in the case of an unincorporated association, the document may be signed by any person who appears to the Commissioner to be duly qualified.
 
-(2) A document may be signed in accordance with [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 .
+(2) A document may be signed in accordance with [section 226](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
 
 (3) An application made in accordance with these regulations by 2 or more joint applicants, and any document required to be signed that is part of the application, must be signed by each applicant.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(2): amended, on 1 September 2017, by [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Regulation 6(2): amended, on 10 December 2012, by [regulation 6](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860319) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
@@ -147,12 +148,13 @@ A document, including written evidence, or bundle of documents filed with the Co
 
 #### 7 Electronic documents
 
-(1) Any requirement in these regulations that a document must be in writing is satisfied if the document complies with [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(1) Any requirement in these regulations that a document must be in writing is satisfied if the document complies with [section 222](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844469) of the Contract and Commercial Law Act 2017.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1): amended, on 1 September 2017, by [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Regulation 7(1): amended, on 10 December 2012, by [regulation 7(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860320) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 7(2): revoked, on 10 December 2012, by [regulation 7(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860320) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
@@ -3678,6 +3680,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
 
