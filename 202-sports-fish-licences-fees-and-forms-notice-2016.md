@@ -10,7 +10,15 @@ gazetted: "2016-09-08"
 
 # Sports Fish Licences, Fees, and Forms Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/202/en/2016-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/202/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Department of Conservation.
 
 Pursuant to [section 48A(2A)](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Conservation Act 1987, the Minister of Conservation gives the following notice.
 
@@ -350,7 +358,7 @@ The fees specified in the [Schedule](#DLM6956406) are inclusive of goods and ser
 - (c) the time and date of issue:
 - (d) the period during which the licence is valid:
 - (e) whether the holder is an adult, a junior, or a child:
-- (f) that by applying for a licence in electronic form, an applicant consents to the provision of the licence in that form in accordance with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
+- (f) that by applying for a licence in electronic form, an applicant consents to the provision of the licence in that form in accordance with [Part 4](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017.
 
 (2) The following licences must specify the full names of the members of the holder’s family:
 
@@ -366,6 +374,12 @@ The fees specified in the [Schedule](#DLM6956406) are inclusive of goods and ser
 - (c) a local area licence.
 
 (5) A family licence must specify whether the holder or spouse or partner of the holder wishes to be an elector for the applicable Fish and Game Council.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17(1)(f): amended, on 1 September 2017, by [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 ### Revocation
 
@@ -406,21 +420,24 @@ Dated at Wellington this 5th day of September 2016.
 
 Honourable Maggie Barry ONZM,<br>Minister of Conservation.
 
-<a id="DLM6956531"></a>
-
-## Explanatory note
-
-**This note is not part of the notice, but is intended to indicate its general effect.**
-
-This notice, which comes into force on 1 October 2016, revokes and replaces the [Sports Fish Licences, Fees, and Forms Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/199-sports-fish-licences-fees-and-forms-notice-2015.md). This notice—
-
-- fixes the forms and classes of licences to fish for sports fish:
-- fixes the scope and effect of those classes of licence:
-- provides for the licences issued in respect of any region to be available in all other regions (except the Taupo District):
-- fixes the fees payable for the licences. Those fees have been set to recover the anticipated costs of management of the freshwater sports fish resource by Fish and Game New Zealand for the 2016–2017 season.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 September 2016.
 
-This notice is administered by the Department of Conservation.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Sports Fish Licences, Fees, and Forms Notice 2016 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
