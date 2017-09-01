@@ -9,9 +9,9 @@ assent: "1950-11-22"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 23 November 1950
 
@@ -790,16 +790,6 @@ Part 2
 
 [Parts 1](../1936/31-law-reform-act-1936.md#DLM219556) and [7](../1936/31-law-reform-act-1936.md#DLM219816)
 
-<a id="DLM4882919"></a>
-
-###### Mercantile Law Act 1908 (1908 No 117) (Reprint of Statutes, Vol V, p 823)
-
-[Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md)
-
-<a id="DLM4882920"></a>
-
-###### [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) (1908 No 168) (Reprint of Statutes, Vol VIII, p 93)
-
 <a id="DLM4882921"></a>
 
 ###### Sea Carriage of Goods Act 1940 (1940 No 31)
@@ -810,6 +800,7 @@ Part 2
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Schedule 1: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Schedule 1: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Schedule 1: amended, on 1 April 1986, by [section 4(1)(c)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) of the Insurance Law Reform Act 1985 (1985 No 117).
@@ -1003,6 +994,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733)
 
