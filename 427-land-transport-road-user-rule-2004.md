@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 1 September 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -133,7 +133,8 @@ In this rule, unless the context otherwise requires,—
 **bus lane** means a lane reserved by a marking or sign installed at the start of the lane and at each point at which the lane resumes after an intersection for the use of—
 
 - (a) buses; and
-- (b) cycles, mopeds, and motorcycles (unless 1 or more are specifically excluded by the marking or sign)
+- (b) cycles, mopeds, and motorcycles (unless 1 or more are specifically excluded by the marking or sign); and
+- (c) electric vehicles (if specifically included by the marking or sign)
 
 **centre line**,—
 
@@ -185,6 +186,8 @@ In this rule, unless the context otherwise requires,—
 **driver** means a person driving a vehicle; and includes the rider of an all terrain vehicle, a motorcycle, a moped, a cycle, a mobility device, or a wheeled recreational device
 
 **driveway** means a place used or appearing to be used as a vehicle entrance to or exit from land fronting a roadway
+
+**electric vehicle** means a motor vehicle with motive power wholly or partly derived from an external source of electricity
 
 **emergency vehicle** means a vehicle used for attendance at emergencies and operated—
 
@@ -500,13 +503,15 @@ In this rule, unless the context otherwise requires,—
   - (i) a sidecar attached to a motorcycle; or
   - (ii) a vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power
 
-**transit lane** means a lane reserved for the use of the following (unless specifically excluded by a sign installed at the start of the lane):
+**transit lane** means a lane reserved for the use of—
 
-- (a) passenger service vehicles:
-- (b) motor vehicles carrying not less than the number of persons (including the driver) specified on the sign:
-- (c) cycles:
-- (d) motorcycles:
-- (e) mopeds
+- (a) the following (unless specifically excluded by a sign installed at the start of the lane):
+  - (i) passenger service vehicles:
+  - (ii) motor vehicles carrying not less than the number of persons (including the driver) specified on the sign:
+  - (iii) cycles:
+  - (iv) motorcycles:
+  - (v) mopeds; and
+- (b) electric vehicles (if specifically included by a sign installed at the start of the lane)
 
 **turn** means to change direction; but if a roadway is marked with a centre line to show the normal path of vehicles,—
 
@@ -551,7 +556,9 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **approved**: amended, on 1 November 2013, by [clause 6(1)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **bus lane** paragraph (b): substituted, on 15 September 2005, by [clause 5(1)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
+- Clause 1.6 **bus lane** paragraph (b): amended, on 1 September 2017, by [clause 6(2)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **bus lane** paragraph (b): amended, on 1 November 2014, by [clause 6](../2014/285-land-transport-road-user-amendment-rule-2014.md#DLM6232129) of the Land Transport (Road User) Amendment Rule 2014 (LI 2014/285).
+- Clause 1.6 **bus lane** paragraph (c): inserted, on 1 September 2017, by [clause 6(3)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **child restraint**: inserted, on 1 November 2013, by [clause 6(2)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
@@ -561,6 +568,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **defence force emergency vehicle** paragraph (c): amended, on 1 December 2016, by [clause 6(b)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 1.6 **defence force emergency vehicle** paragraph (d): inserted, on 1 December 2016, by [clause 6(c)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 1.6 **electric vehicle**: inserted, on 1 September 2017, by [clause 6(1)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 1.6 **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 1.6 **Fire Authority**: revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -593,7 +601,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **territorial authority**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **towing connection**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
-- Clause 1.6 **transit lane** paragraph (e): added, on 15 September 2005, by [clause 5(2)](../2005/239-land-transport-road-user-amendment-rule-2005.md#DLM344936) of the Land Transport (Road User) Amendment Rule 2005 (SR 2005/239).
+- Clause 1.6 **transit lane**: replaced, on 1 September 2017, by [clause 6(4)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **vehicle recovery service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **wheeled recreational device** paragraph (b): amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -1061,13 +1069,16 @@ SR 1976/227 [r 18(5)(h), (i)](../1976/227-traffic-regulations-1976.md#DLM50879)
 - (a) proceed beyond any limit line associated with the traffic signal; or
 - (b) in the absence of a limit line, enter the intersection at or near which the traffic signal is installed.
 
-(5) If the rider of a cycle, moped, or motorcycle is lawfully using a bus lane, this clause applies to the rider in the same way that it applies to the driver of a bus.
+(5) If any of the following persons are lawfully using a bus lane, this clause applies to the person in the same way that it applies to the driver of a bus:
+
+- (a) the rider of a cycle, moped, or motorcycle:
+- (b) the driver of an electric vehicle.
 
 SR 1976/227 [r 18(5)(k)–(m)](../1976/227-traffic-regulations-1976.md#DLM50879)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3.6(5): added, on 1 October 2011, by [clause 8](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972763) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 3.6(5): replaced, on 1 September 2017, by [clause 7](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359826) of the  Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 
 </details>
 
@@ -3113,6 +3124,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 108](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7387503)
+
+[Land Transport (Road User) Amendment Rule 2017](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359810) (LI 2017/171)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
