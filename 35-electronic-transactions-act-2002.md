@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Electronic Transactions Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 17 October 2002
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Electronic Transactions Act 2002: repealed, on 1 September 2017, by [section 345(1)(e)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844759) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM154188"></a>
 
@@ -795,6 +801,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 345(1)(e)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844759)
 
 Electronic Courts and Tribunals Act 2016 (2016 No 52): [section 35](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943562)
 
