@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 26 November 2002
 
@@ -1052,8 +1052,8 @@ A payer becomes liable to pay the claimed amount on the due date for the payment
 
 (4) If party A exercises the right conferred by subsection (1), the exercise of that right does not—
 
-- (a) affect any rights that would otherwise have been available to party A under the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); or
-- (b) enable party B to exercise any rights that may otherwise have been available to party B under that Act as a direct consequence of party A exercising the right conferred by subsection (1).
+- (a) affect any rights that would otherwise have been available to party A under [subpart 3](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844093) of Part 2 of the Contract and Commercial Law Act 2017; or
+- (b) enable party B to exercise any rights that may otherwise have been available to party B under that subpart as a direct consequence of party A exercising the right conferred by subsection (1).
 
 (5) The right to suspend work under a construction contract ceases when party B pays the amount in full or complies with the adjudicator's determination.
 
@@ -1062,6 +1062,8 @@ A payer becomes liable to pay the claimed amount on the due date for the payment
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 1 December 2015, by [section 25](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998145) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 24A(4)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 24A(4)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -2391,6 +2393,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971890)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
