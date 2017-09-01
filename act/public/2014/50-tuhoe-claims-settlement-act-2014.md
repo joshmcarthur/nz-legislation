@@ -9,11 +9,19 @@ assent: "2014-07-27"
 
 # Tūhoe Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/50/en/2014-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/50/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2017
 
 **Assent:** 27 July 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2178,7 +2186,7 @@ Amend the [Lake Waikaremoana Act 1971](../1971/152-lake-waikaremoana-act-1971.md
 
 | **Name of property** | **Description** | **Interests** |
 | --- | --- | --- |
-| Te Tii | *South Auckland Land District—Whakatane District* <br>3.7820 hectares, more or less, being Section 1 SO 465634. Part *Gazette* 1927, p 2121 and Part *Gazette* notice B016827.2. | Subject to being a local purpose reserve as referred to in section 26(3). |
+| Te Tii | *South Auckland Land District—Whakatane District* <br>3.7820 hectares, more or less, being Section 1 SO 465634. Part *Gazette* 1927, p 2121 and Part *Gazette* notice B016827.2. | Subject to being a local purpose reserve as referred to in [section 26(3)](#DLM5481368). |
 
 <a id="DLM5481893"></a>
 
@@ -2209,7 +2217,13 @@ A notice by or to an RFR landowner or the trustees under [subpart 2](#DLM5481439
 
 #### 2 Use of electronic transmission
 
-Despite [clause 1](#DLM5481894), a notice that must be given in writing and signed, as required by clause 1(a), may be given by electronic means provided the notice is given with an electronic signature that satisfies [section 22(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+Despite [clause 1](#DLM5481894), a notice that must be given in writing and signed, as required by clause 1(a), may be given by electronic means provided the notice is given with an electronic signature that satisfies [section 226(1)(a) and (b)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM5481896"></a>
 
@@ -2242,8 +2256,6 @@ In [section 2](../1971/152-lake-waikaremoana-act-1971.md#DLM405553), insert in t
 >
 > **Tūhoe Charitable Trust** has the meaning given in section 88 of the Tūhoe Claims Settlement Act 2014
 
-.
-
 Replace [section 14](../1971/152-lake-waikaremoana-act-1971.md#DLM405574) with:
 
 > #### 14 Rent and other money payable
@@ -2260,12 +2272,20 @@ Replace [section 14](../1971/152-lake-waikaremoana-act-1971.md#DLM405574) with:
 >
 > (3) Any necessary expenses incurred in negotiating the lease and carrying out the requirements of this Act may be met from the rent payable under the lease before it is paid to the Tūhoe Charitable Trust Board as trustee of the Tūhoe Charitable Trust and the Wairoa-Waikaremoana Maori Trust Board respectively.
 
-**Legislative history**
+**Reprints notes**
 
-2014-06-18 Divided from Te Urewera–Tūhoe Bill (Bill 146–2) as Bill 146–3A
+### 1 General
 
-2014-07-23 Third reading
+This is a reprint of the Tūhoe Claims Settlement Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-07-27 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
