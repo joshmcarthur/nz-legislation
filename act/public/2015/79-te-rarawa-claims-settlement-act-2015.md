@@ -9,9 +9,9 @@ assent: "2015-09-22"
 
 # Te Rarawa Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -5398,7 +5398,13 @@ A notice by or to an RFR landowner, or the trustees of an offer trust or a recip
 
 #### 2 Use of electronic transmission
 
-Despite [clause 1](#DLM6578220), a notice given in accordance with subclause (1)(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 22(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+Despite [clause 1](#DLM6578220), a notice given in accordance with subclause (1)(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 226(1)(a) and (b)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM6578222"></a>
 
@@ -5434,3 +5440,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Māori Purposes Act 2017 (2017 No 18): [Part 3](../2017/18-maori-purposes-act-2017.md#DLM6982905)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
