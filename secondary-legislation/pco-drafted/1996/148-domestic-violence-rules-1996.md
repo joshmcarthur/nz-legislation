@@ -10,9 +10,9 @@ gazetted: "1996-06-13"
 
 # Domestic Violence Rules 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -878,15 +878,15 @@ SR 1992/109 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The Registrar may also in his or her discretion, and must on the direction of a Judge, serve or cause to be served any other document required for the purpose of any proceedings under the Act.
 
-(3) The Registrar may permit—
-
-- (a) a lawyer for a party; or
-- (b) a lawyer acting as agent for that lawyer; or
-- (c) some person employed or engaged by a party or by either lawyer—
-
-to serve any application to which subclause (1) applies.
+(3) *\[Revoked\]*
 
 SR 1983/31 r 26
+
+<details><summary>Amendment history</summary>
+
+- Rule 43(3): revoked, on 1 September 2017, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
 
 ### Address for service
 
@@ -920,43 +920,36 @@ need not give his or her residential address on any document presented for filin
 
 <a id="DLM212979"></a>
 
-#### 46 Modes of service
+#### 46 How documents to be served
 
-Except where the Act or these rules prescribe a particular or exclusive mode of service, service may be effected in any of the following ways:
+(1) A document required by the Act or these rules to be served on a person in a particular manner must be served on the person in that manner, regardless of [rules 50 to 58D](#DLM212984).
 
-- (a) personal service:
-- (b) service at an address for service given in accordance with these rules:
-- (c) where an address for service of a party is the office of a lawyer, and that lawyer has a post office box address, a document exchange box number, or a facsimile number,—
-  - (i) by posting the document to the post office box address; or
-  - (ii) by leaving the document at a document exchange for direction to that document exchange box number; or
-  - (iii) by transmitting the document to that facsimile number.
+(2) A document not required by the Act or these rules to be served on a person in a particular manner may be served on the person by—
 
-SR 1983/31 r 27(4); SR 1992/109 [r 214](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) personal service (*see* [rules 50 to 57A](#DLM212984)); or
+- (b) service on a lawyer who accepts the document on behalf of the person (*see* [rule 58](#DLM212993)); or
+- (c) service at the person’s address for service (*see* [rules 58A to 58D](#DLM7437914)); or
+- (d) service in a manner and at a place that the court or Registrar directs.
+
+(3) If all reasonable efforts have been made to serve documents in a manner required or (as the case requires) a manner permitted by these rules, but the documents have not been served in that manner, in certain circumstances the court or a Registrar may, under [rule 59](#DLM212995), make an order for substituted service (that is, an order dispensing with, or changing, the service required by these rules).
+
+<details><summary>Amendment history</summary>
+
+- Rule 46: replaced, on 1 September 2017, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
 
 <a id="DLM212980"></a>
 
 #### 47 Service by means of post office box, document exchange, or facsimile transmission
 
-(1) Where a document is served on a party or person in accordance with [rule 46(c)](#DLM212979), that document,—
+<details><summary>Amendment history</summary>
 
-- (a) if posted to a post office box address, is deemed to have been duly served on the earlier of—
-  - (i) the fifth working day after the day on which it was so posted; or
-  - (ii) the day on which it was received; and
-- (b) if left at a document exchange, is deemed to have been duly served on the earlier of—
-  - (i) the second working day after the day on which it was so left; or
-  - (ii) the day on which it was received; and
-- (c) if transmitted to a facsimile number, is deemed, subject to subclauses (2) and (3), to have been duly served on the day on which it was so transmitted.
+- Rule 47: revoked, on 1 September 2017, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
 
-(2) Where a document is transmitted to a facsimile number after 5 pm on any day, then, subject to subclause (3), that document is deemed to have been duly served on the first working day after the day on which the document was received in a complete and legible condition.
+</details>
 
-(3) A document transmitted to a facsimile number is deemed to have been received in a complete and legible condition unless,—
-
-- (a) the contrary is shown; and
-- (b) as soon as practicable after the transmission is concluded, the lawyer to whom the document was transmitted notifies the person who transmitted the document that the document was incomplete or illegible or both when it was received.
-
-(4) Where a document is served under [rule 46(c)](#DLM212979), the lawyer to whom the document was sent or transmitted must, on receiving the document, immediately give to the person by whom the document was served an acknowledgment, in writing or by facsimile transmission, that the document has been received and must include in that acknowledgment a statement of the date of service.
-
-1908 No 89 Schedule 2 r 206A; SR 1991/132 r 12; SR 1992/109 [r 233](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+*\[Revoked\]*
 
 <a id="DLM212981"></a>
 
@@ -988,24 +981,13 @@ SR 1992/109 [r 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 51 Who may undertake personal service
 
-(1) Every document required to be served personally may be served—
-
-- (a) by a bailiff; or
-- (b) by a constable, where—
-  - (i) no bailiff is available to serve the document; or
-  - (ii) the court or the Registrar considers it appropriate in the circumstances for the document to be served by a constable; or
-- (c) by a lawyer for a party or a lawyer acting as agent for that lawyer, or by some person employed or engaged by the party or by either lawyer.
-
-(2) Personal service may not be effected by a party to the proceedings, or by a representative, but the party or, where applicable, the representative may be present when service is effected.
-
-SR 1983/31 r 28(2), (4)
-
 <details><summary>Amendment history</summary>
 
-- Rule 51(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Rule 51(1)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 51: revoked, on 1 September 2017, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM212986"></a>
 
@@ -1057,10 +1039,16 @@ or both.
 (5) Where for any reason service of an order on a party cannot be effected by personal service, service must be effected,—
 
 - (a) if the party is represented by a lawyer, by serving a copy of the order on the lawyer; or
-- (b) if the party is not represented by a lawyer, by sending a copy of the order by ordinary post addressed to that person at his or her address for service (if given), or otherwise to that person's last known or usual place of abode or business in New Zealand, and [rule 47(1)(a)](#DLM212980) applies accordingly with all necessary modifications; or
+- (b) if the party is not represented by a lawyer, by sending a copy of the order by ordinary post addressed to that person at his or her address for service (if given), or otherwise to that person's last known or usual place of abode or business in New Zealand, and [rule 58C(1)](#DLM7437916) applies accordingly with all necessary modifications; or
 - (c) by substituted service in accordance with [rule 59](#DLM212995).
 
 SR 1983/31 r 31
+
+<details><summary>Amendment history</summary>
+
+- Rule 53(5)(b): amended, on 1 September 2017, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
 
 <a id="DLM212988"></a>
 
@@ -1103,15 +1091,130 @@ SR 1992/109 [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 Personal service on a person in relation to whom a representative is appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act must be effected by serving the document, in accordance with the applicable rule, on the representative.
 
+<a id="DLM7437909"></a>
+
+#### 57A Who may undertake personal service
+
+(1) A document that must be served personally may be served by—
+
+- (a) a Registrar, a bailiff, or any other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court:
+- (b) an individual who is authorised by the Secretary for Justice to serve documents under the Act:
+- (c) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under the Act:
+- (d) a constable:
+- (e) a Police employee authorised by the Commissioner of Police to serve documents under the Act:
+- (f) a party’s lawyer or an agent of a party’s lawyer:
+- (g) a party’s agent, delegate for the purpose, or employee.
+
+(2) Personal service may not be effected by a party to the proceedings, or by a representative, but the party or, where applicable, the representative may be present when service is effected.
+
+<details><summary>Amendment history</summary>
+
+- Rule 57A: inserted, on 1 September 2017, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
 ### Lawyer accepting service
 
 <a id="DLM212993"></a>
 
 #### 58 Lawyer accepting service
 
-Where a lawyer represents that he or she is authorised to accept service of any document on behalf of any party, the document is deemed to have been served if the lawyer signs a note that he or she accepts service on behalf of that party.
+Where a lawyer represents that he or she is authorised to accept service of any document on behalf of a party, the document is deemed to have been served if the lawyer—
 
-SR 1992/109 [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) notes on a copy of that document that he or she accepts service of it on behalf of the party; and
+- (b) signs and dates the note.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58: replaced, on 1 September 2017, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
+### Service at address for service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
+<a id="DLM7437914"></a>
+
+#### 58A Service at address for service
+
+A document may be served at an address for service by leaving the document at that address between 9 am and 5 pm.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58A: inserted, on 1 September 2017, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
+<a id="DLM7437915"></a>
+
+#### 58B Methods of service if address for service is lawyer’s office
+
+If an address for service given by a party under these rules is the office of a lawyer acting for the party, and the lawyer has a post office box address, a document exchange box number, or an electronic address, a document may be served on the party by—
+
+- (a) posting the document to the post office box; or
+- (b) leaving the document at a document exchange for direction to the document exchange box number; or
+- (c) transmitting the document to the electronic address.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58B: inserted, on 1 September 2017, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
+<a id="DLM7437916"></a>
+
+#### 58C When and how documents under rule 58B to be treated as served
+
+(1) A document posted under [rule 58B(a)](#DLM7437915) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the fifth working day after the day on which it was posted.
+
+(2) A document left at a document exchange under [rule 58B(b)](#DLM7437915) must, unless the contrary is proved, be treated as having been served on the earlier of—
+
+- (a) the day on which it was received; and
+- (b) the second working day after the day on which it was left at the document exchange.
+
+(3) A document transmitted under [rule 58B(c)](#DLM7437915)—
+
+- (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
+- (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
+
+(4) A document transmitted under [rule 58B(c)](#DLM7437915) must be treated as having been received in a complete and legible form unless—
+
+- (a) the contrary is proved; or
+- (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 58D(1)(b)](#DLM7437917).
+
+<details><summary>Amendment history</summary>
+
+- Rule 58C: inserted, on 1 September 2017, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
+<a id="DLM7437917"></a>
+
+#### 58D Lawyer must acknowledge document transmitted electronically
+
+(1) A lawyer to whom a document is transmitted under [rule 58B(c)](#DLM7437915) must, promptly after receiving the document, give the person who served the document—
+
+- (a) a notice acknowledging receipt of the document and confirming the date of service of the document; or
+- (b) if the document was incomplete or illegible, or both, when it was received, a notice stating that the document was incomplete or illegible, or both, when it was received.
+
+(2) A notice under subclause (1) may be—
+
+- (a) given in writing; or
+- (b) transmitted electronically.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58D: inserted, on 1 September 2017, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
 
 ### Substituted service
 
@@ -1121,7 +1224,7 @@ SR 1992/109 [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) Where for any sufficient reason service of any document, including any order, cannot be effected in the manner specified in relation to that document by these rules, the court may, on its own motion or on application, and on such terms and conditions as it considers appropriate, make an order—
 
-- (a) giving leave for steps to be taken to bring the document to the knowledge of the person to be served by advertisement or in some other manner; or
+- (a) giving leave for steps to be taken to bring the document to the knowledge of the person to be served by some other means (for example, by social media or by advertisement); or
 - (b) dispensing altogether with service.
 
 (2) Where an order under subclause (1)(a) has been carried out, the steps taken may be called substituted service, and such service has the same effect as personal service.
@@ -1132,34 +1235,89 @@ SR 1992/109 [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1983/31 r 29
 
+<details><summary>Amendment history</summary>
+
+- Rule 59(1)(a): amended, on 1 September 2017, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
 ### Proof of service
 
 <a id="DLM212997"></a>
 
-#### 60 Proof of service
+#### 60 Proof of personal service
 
-(1) Where any bailiff or other officer of a court or any constable serves any document, service may be proved by showing the fact and the date and mode of service—
+(1) Proof that a document has been served personally on a person may be given by—
 
-- (a) in an endorsement on the original document or a copy of it, which endorsement must be signed by the person who served the document; or
-- (b) in a certificate attached to the original document or a copy of it, which certificate must be signed by the person who served the document.
+- (a) oral evidence given on oath before the court; or
+- (b) an affidavit of service in [form DV 14](#DLM213706).
 
-(2) Without limiting subclause (1), where a document has been personally served, service may be proved—
+(2) If the person on whom the document was served is personally known to the person who makes the affidavit of service, that affidavit must set out the circumstances that enable the deponent to state the deponent’s personal knowledge of the person served.
 
-- (a) on oath before the court; or
-- (b) by an affidavit of service in [form DV 14](#DLM213706).
+(3) If the person served is not personally known to the person who makes the affidavit of service, the identity of the person served—
 
-(3) Where service of a temporary protection order or a final protection order is sought to be proved in a manner specified in subclause (1) or subclause (2)(b), the endorsement, or as the case may be, the certificate or affidavit must also state the time that service took place.
+- (a) may not be proved by a mere acknowledgement by the person served; but
+- (b) may be proved by—
+  - (i) written acknowledgement proved to be in the handwriting of the person served; or
+  - (ii) a satisfactory photograph; or
+  - (iii) any other means satisfactory to the court.
 
-(4) Where substituted service is effected by advertisement, service may be proved by affidavit, which must—
+(4) If a document is served by an officer of the court or a constable or Police employee, the service may be proved—
 
-- (a) show the names of the newspapers in which the advertisement is published and the respective dates of publication; and
-- (b) have attached to it, as exhibits, extracts taken from those newspapers and showing those advertisements.
+- (a) by stating that the document has been served and stating the date and mode of service—
+  - (i) in an endorsement on the original document, or on a copy of it, signed by the person who served the document; or
+  - (ii) in a certificate attached to the original document, or on a copy of it, signed by the person who served the document; or
+- (b) in either of the ways referred to in subclause (1).
 
-SR 1983/31 rr 29(3), 30
+(5) If the document being served is a temporary protection order or a final protection order under the Act, and service is being proved in the manner specified in subclause (1)(b) or (4)(a), the affidavit of service or (as the case requires) endorsement or certificate must also state the time that service took place.
 
 <details><summary>Amendment history</summary>
 
-- Rule 60(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 60: replaced, on 1 September 2017, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
+<a id="DLM7437935"></a>
+
+#### 60A Proof of substituted service
+
+The service of a document by substituted service may be proved—
+
+- (a) on oath before the court; or
+- (b) by affidavit; or
+- (c) by any other means satisfactory to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Rule 60A: inserted, on 1 September 2017, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
+
+</details>
+
+<a id="DLM7437936"></a>
+
+#### 60B Attaching copy of document to affidavit of service or certificate of service
+
+(1) An affidavit of service of a document need not have a copy of the document attached to it as an exhibit if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the affidavit contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(2) Despite [rule 60(4)(a)(ii)](#DLM212997), a certificate of service under that rule need not have a copy of the document attached to it if—
+
+- (a) the original or a copy of the document has, at the time of service, been filed in the court; and
+- (b) the certificate of service contains a description of the document that—
+  - (i) enables the document to be identified; and
+  - (ii) if the document is dated, includes the date of the document.
+
+(3) The court may direct a party to attach a copy of a document to an affidavit of service or a certificate of service.
+
+(4) A direction under subclause (3) overrides subclauses (1) and (2).
+
+<details><summary>Amendment history</summary>
+
+- Rule 60B: inserted, on 1 September 2017, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) of the Domestic Violence Amendment Rules 2017 (LI 2017/188).
 
 </details>
 
@@ -4849,6 +5007,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Domestic Violence Amendment Rules 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) (LI 2017/188)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
