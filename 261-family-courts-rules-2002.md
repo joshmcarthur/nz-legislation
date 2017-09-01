@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 **Former title:** Family Courts Rules 2002
 
@@ -32,7 +32,7 @@ These rules are administered by the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
-- Act name: amended, on 1 March 2017, by [section 254(a)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942669) of the District Court Act 2016 (2016 No 49).
+- Rules name: amended, on 1 March 2017, by [section 254(a)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942669) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1802,8 +1802,10 @@ SR 1992/109 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) if the document is filed by a lawyer who has another lawyer acting as his or her agent in the proceedings,—
   - (i) the name of the agent, or of his or her firm (if any); or
   - (ii) the postal address of the party's lawyer; and
-- (d) an address for service; and
-- (e) if the document is filed by a lawyer, any post office box address, document exchange box number, fax number, or email address by which the lawyer will accept service of documents in the course of the proceedings.
+- (d) an address for service.
+- (e) *\[Revoked\]*
+
+(1A) If a party’s lawyer will, on behalf of the party, accept service of documents in the course of proceedings, the address for service required by subclause (1)(d) must be the post office box address, document exchange box number, or electronic address by which the lawyer will accept service.
 
 (2) The lawyer whose name is stated in the memorandum must, for the purposes of these rules, be treated as the lawyer on the record for that party.
 
@@ -1813,7 +1815,9 @@ SR 1992/109 [rr 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 82(1)(e): replaced, on 17 November 2011, by [rule 4](../2011/349-family-courts-amendment-rules-2011.md#DLM4046840) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 82(1)(d): amended, on 1 September 2017, by [rule 4(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377208) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 82(1)(e): revoked, on 1 September 2017, by [rule 4(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377208) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 82(1A): inserted, on 1 September 2017, by [rule 4(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377208) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 82(3): amended, on 11 October 2013, by [rule 6](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499141) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
@@ -1897,7 +1901,7 @@ SR 1992/109 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) The notice—
 
 - (a) must be signed by the party personally or by the party's attorney; and
-- (b) in the case of a notice under subclause (1)(a) or (b), must contain the information about the new lawyer required by [rule 82(1)(b) to (e)](#DLM144775); and
+- (b) in the case of a notice under subclause (1)(a) or (b), must contain the information about the new lawyer required by [rule 82(1)(b) to (d) and (1A)](#DLM144775); and
 - (c) in the case of a party referred to in subclause (1)(c), must state that the party's intention is to act in person.
 
 (4) For the purposes of the proceedings, the change of representation takes effect on the filing of an affidavit proving compliance with subclause (1) and exhibiting and verifying a copy of the notice served.
@@ -1910,6 +1914,7 @@ SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 - Rule 87(1): amended, on 31 March 2014, by [rule 22(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 87(1A): inserted, on 31 March 2014, by [rule 22(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 87(3)(b): amended, on 1 September 2017, by [rule 5](../2017/189-family-court-amendment-rules-2017.md#DLM7377209) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -2362,13 +2367,17 @@ SR 1981/261 [r 12](../1981/261-family-proceedings-rules-1981.md#DLM76045); SR 19
 
 #### 100 Notices to be given by Registrar
 
-Unless an Act or another of these rules requires otherwise, a Registrar who is required to give a person (whether or not a party) a notice may give it,—
+Unless an Act or these rules provide otherwise, a Registrar who is required to give a person (whether or not a party) a notice may give the notice—
 
-- (a) if a lawyer is acting for that person, by sending it by ordinary post addressed to the lawyer at the lawyer's address for service (if given) or place of business:
-- (b) if there is no lawyer acting for the person, by sending it by ordinary post addressed to that person at that person's address for service (if given) or the person's last known or usual residential or business address in New Zealand:
+- (a) by sending it to the person’s address for service; or
+- (b) by sending it to the person’s last known or usual residential or business address in New Zealand, if the person does not have, or has not given, an address for service; or
 - (c) in any other manner the court directs.
 
-SR 1992/109 [r 217](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+<details><summary>Amendment history</summary>
+
+- Rule 100: replaced, on 1 September 2017, by [rule 6](../2017/189-family-court-amendment-rules-2017.md#DLM7377210) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
 
 ### Service: Documents to be served
 
@@ -2410,7 +2419,7 @@ SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
 - (a) by personal service on the person (*see* [rules 105 to 113](#DLM145608)); or
 - (b) by service on a lawyer on behalf of the person (*see* [rule 114](#DLM145628)); or
 - (c) by service at the person's address for service (*see* [rules 115 to 121](#DLM145630)); or
-- (ca) if a defendant has been served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by posting the document to an address for service of the person to be served; or
+- (ca) if a defendant has been served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by sending the document to an address for service of the person to be served; or
 - (d) by service on the person in the manner specified in an agreement (*see* [rule 122](#DLM145639)); or
 - (e) if a representative or manager has been appointed or is acting for the person, by service on the person's representative or manager (*see* [rule 123](#DLM145641)); or
 - (f) if the person to be served is an incapacitated person, by service in the manner directed by the court or a Registrar (*see* [rule 124](#DLM145643)); or
@@ -2423,6 +2432,7 @@ SR 1992/109 [rr 214(1)(a)–(c), (2)](https://github.com/joshmcarthur/nz-legisla
 <details><summary>Amendment history</summary>
 
 - Rule 102(2)(ca): inserted, on 11 October 2013, by [rule 8](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499144) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 102(2)(ca): amended, on 1 September 2017, by [rule 7](../2017/189-family-court-amendment-rules-2017.md#DLM7377212) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 102(2)(f): amended, on 7 August 2008, by [rule 14](../2008/207-family-courts-amendment-rules-2008.md#DLM1425822) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
@@ -2489,8 +2499,11 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A document that must be served personally may be served by—
 
-- (a) a Registrar or a bailiff:
-- (b) a constable, if no bailiff is available or if the court or Registrar directs:
+- (a) a Registrar, a bailiff, or any other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court:
+- (aa) an individual who is authorised by the Secretary for Justice to serve documents under a family law Act:
+- (ab) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under a family law Act:
+- (b) a constable:
+- (ba) a Police employee authorised by the Commissioner of Police to serve documents under a family law Act:
 - (c) a party's lawyer or an agent of a party's lawyer:
 - (d) a party's agent, delegate for the purpose, or employee:
 - (e) the Commissioner of Inland Revenue or some other person authorised by that Commissioner, if that Commissioner is a party:
@@ -2498,7 +2511,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) Except where service is effected by a person referred to in subclause (1)(e) or (f), no party or representative of a party may effect personal service, but the party or representative may be present when the service is effected.
 
-(3) In proceedings under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), personal service by a lawyer employed by a trustee corporation which is a party to the proceedings is not, for the purposes of subclause (2), to be regarded as personal service by that party.
+(3) In proceedings under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), personal service by a lawyer employed by a trustee corporation that is a party to the proceedings is not, for the purposes of subclause (2), to be regarded as personal service by that party.
 
 (4) If a social worker or the chief executive (as defined in subclause (5)) is a party to the proceedings, personal service by an employee of the department (as so defined) is not, for the purposes of subclause (2), to be regarded as personal service by the social worker or the chief executive.
 
@@ -2512,7 +2525,11 @@ SR 1996/148 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Rule 106(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 106(1)(a): replaced, on 1 September 2017, by [rule 8(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377213) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 106(1)(aa): inserted, on 1 September 2017, by [rule 8(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377213) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 106(1)(ab): inserted, on 1 September 2017, by [rule 8(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377213) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 106(1)(b): replaced, on 1 September 2017, by [rule 8(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377213) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 106(1)(ba): inserted, on 1 September 2017, by [rule 8(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377213) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 106(1)(f): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 106(5) **department**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -2646,11 +2663,17 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 (2) A lawyer accepts service of a document if the lawyer—
 
 - (a) notes on a copy of the document that he or she accepts service of it on behalf of the person; and
-- (b) signs the note.
+- (b) signs and dates the note.
 
 (3) If a lawyer accepts service of a document on behalf of a person, the document must, unless the contrary is proved, be treated as served on the date the lawyer signed the note.
 
 SR 1992/109 [r 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 114(2)(b): replaced, on 1 September 2017, by [rule 9](../2017/189-family-court-amendment-rules-2017.md#DLM7377214) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
 
 ### Service: At address for service
 
@@ -2671,7 +2694,7 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) if the party is the applicant, the address of the party stated on the front page required by [rule 72](#DLM144762); or
 - (b) if the party is not the applicant, the address given by the party under [rule 39(2)](#DLM144706); or
 - (c) the address that the party has changed to under [rule 117](#DLM145632) (change of address for service); or
-- (d) the address of the party's lawyer, if that address is given by the party as the party's address for service under [rule 118](#DLM145634) (service by post, document exchange, or fax if address for service is lawyer's office); or
+- (d) the address by which the party’s lawyer will accept service that is given under [rule 82(1A)](#DLM144775); or
 - (e) the address referred to in [rule 121](#DLM145637) (address for service if lawyer no longer acting for party), if that rule applies to the party; or
 - (f) the address given by the party under [rule 122](#DLM145639) (service under agreement); or
 - (g) the address that a Judge or Registrar directs is the party's address for service under subclause (2).
@@ -2683,6 +2706,7 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 116(1)(a): replaced, on 31 March 2014, by [rule 25](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884235) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 116(1)(d): replaced, on 1 September 2017, by [rule 10](../2017/189-family-court-amendment-rules-2017.md#DLM7377215) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -2705,18 +2729,17 @@ SR 1992/109 [r 44(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM145634"></a>
 
-#### 118 Methods of service if address for service is lawyer's office
+#### 118 Methods of service if address for service is lawyer’s office
 
-If an address for service given by a party under these rules is the office of a lawyer acting for the party, and the lawyer has a post office box number, document exchange box number, fax number, or email address, a document may be served on the party by—
+If a party’s lawyer has, under [rule 82(1A)](#DLM144775), given a post office box address, a document exchange box number, or an electronic address by which the lawyer will accept service on behalf of the party, a document may be served on the party by—
 
 - (a) posting the document to the post office box; or
 - (b) leaving the document at a document exchange for direction to the document exchange box number; or
-- (c) transmitting the document to the fax number; or
-- (d) transmitting the document to the email address.
+- (c) transmitting the document to the electronic address.
 
 <details><summary>Amendment history</summary>
 
-- Rule 118: replaced, on 17 November 2011, by [rule 5](../2011/349-family-courts-amendment-rules-2011.md#DLM4046854) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 118: replaced, on 1 September 2017, by [rule 11](../2017/189-family-court-amendment-rules-2017.md#DLM7377216) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -2734,14 +2757,14 @@ If an address for service given by a party under these rules is the office of a 
 - (a) the day on which it was received; and
 - (b) the second working day after the day on which it was left.
 
-(3) A document transmitted under [rule 118(c) or (d)](#DLM145634)—
+(3) A document transmitted under [rule 118(c)](#DLM145634)—
 
 - (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
 - (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
 
-(3A) Despite subclause (3), when a document is, under [rule 118(c) or (d)](#DLM145634), transmitted electronically to the fax number or email address of a solicitor in a State or Territory of Australia at a time later than 5 pm in that State or Territory, it is to be treated as having been served on the first subsequent working day.
+(3A) Despite subclause (3), when a document is, under [rule 118(c)](#DLM145634) transmitted to the electronic address of a lawyer in a State or territory of Australia at a time later than 5 pm in that State or territory, it is to be treated as having been served on the first working day after the day on which it was received.
 
-(4) A document transmitted under [rule 118(c) or (d)](#DLM145634) must be treated as having been received in a complete and legible form unless—
+(4) A document transmitted under [rule 118(c)](#DLM145634) must be treated as having been received in a complete and legible form unless—
 
 - (a) the contrary is proved; or
 - (b) the lawyer receiving the document gave in relation to the document the notice required by [rule 120(1)(b)](#DLM145636).
@@ -2750,18 +2773,18 @@ SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob
 
 <details><summary>Amendment history</summary>
 
-- Rule 119(3): amended, on 17 November 2011, by [rule 6(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Rule 119(3A): inserted, on 11 October 2013, by [rule 10](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499146) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 119(4): amended, on 17 November 2011, by [rule 6(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 119(3): amended, on 1 September 2017, by [rule 12(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377218) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 119(3A): replaced, on 1 September 2017, by [rule 12(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377218) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 119(4): amended, on 1 September 2017, by [rule 12(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377218) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 119(4)(b): amended, on 1 March 2014, by [rule 14](../2014/3-family-courts-amendment-rules-2014.md#DLM5883494) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 
 </details>
 
 <a id="DLM145636"></a>
 
-#### 120 Lawyer must acknowledge document faxed or emailed
+#### 120 Lawyer must acknowledge document transmitted electronically
 
-(1) A lawyer to whom a document is transmitted under [rule 118(c) or (d)](#DLM145634) must, promptly after receiving the document, give the person who served the document—
+(1) A lawyer to whom a document is transmitted under [rule 118(c)](#DLM145634) must, promptly after receiving the document, give the person who served the document—
 
 - (a) a notice acknowledging receipt of the document and confirming the date of service of the document; or
 - (b) if the document was incomplete or illegible or both when it was received, a notice stating that the document was incomplete or illegible or both when it was received.
@@ -2769,11 +2792,14 @@ SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob
 (2) A notice under subclause (1) may be—
 
 - (a) given in writing; or
-- (b) transmitted by fax or email.
+- (b) transmitted electronically.
 
 <details><summary>Amendment history</summary>
 
 - Rule 120: replaced, on 17 November 2011, by [rule 7](../2011/349-family-courts-amendment-rules-2011.md#DLM4046857) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 120 heading: amended, on 1 September 2017, by [rule 13(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377219) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 120(1): amended, on 1 September 2017, by [rule 13(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377219) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 120(2)(b): amended, on 1 September 2017, by [rule 13(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377219) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -2825,13 +2851,14 @@ SR 1992/109 [r 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (5) Despite subclause (3), subclause (4) does not apply when a rule requires a document to be served a prescribed number of days before a hearing or other specified event.
 
-(6) This rule does not limit or affect [rule 119(3A)](#DLM145635) (which relates to when a document is transmitted electronically to the fax number or email address of a solicitor in a State or Territory of Australia under [rule 118(c) or (d)](#DLM145634)).
+(6) This rule does not limit or affect [rule 119(3A)](#DLM145635) (which relates to when a document is transmitted electronically to the electronic address of a solicitor in a State or territory of Australia under [rule 118(c)](#DLM145634)).
 
 1908 No 89 Schedule 2 [r 6.6(6)–(11)](../2016/225-high-court-rules-2016.md#DLM6951513); SR 2009/257 [r 3.44.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 121A: inserted, on 11 October 2013, by [rule 11](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499147) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 121A(6): replaced, on 1 September 2017, by [rule 14](../2017/189-family-court-amendment-rules-2017.md#DLM7377220) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -2915,10 +2942,10 @@ SR 1992/109 [rr 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) prompt service of the document cannot be effected; or
   - (ii) the document has come to the knowledge of the person to be served.
 
-(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order in [form G 9](#DLM150160) for substituted service either—
+(2) In response to the application, the Judge may, if satisfied of the matters specified in subclause (1)(a) to (c),—
 
-- (a) dispensing altogether with the service required; or
-- (b) changing in any way the service required (for example, an order permitting the document to be brought to the attention of the person to be served by advertisement (for example, in [form G 10](#DLM150160)) or by some other means).
+- (a) make an order dispensing altogether with the service required; or
+- (b) make an order for substituted service in [form G 9](#DLM2512087) that changes, in any way, the service required (for example, an order permitting the document to be brought to the notice of the person to be served using social media, or by advertisement in [form G 10](#DLM2512088), or by some other means).
 
 (3) In response to the application, the Registrar may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order of the kind described in subclause (2)(b).
 
@@ -2928,6 +2955,12 @@ SR 1992/109 [rr 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) is sufficient compliance with the service required by these rules.
 
 SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 126(2): replaced, on 1 September 2017, by [rule 15](../2017/189-family-court-amendment-rules-2017.md#DLM7377221) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
 
 ### Service: Proof of service
 
@@ -2950,7 +2983,7 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (ii) by a satisfactory photograph; or
   - (iii) by any other means to the satisfaction of the court.
 
-(4) If a document is served by a Registrar, bailiff, constable, or social worker, the service may be proved—
+(4) If a document is served by a Registrar, bailiff, constable, Police employee, or social worker, the service may be proved—
 
 - (a) by stating that the document has been served as well as the date and mode of service—
   - (i) in an endorsement on the original document, or on a copy of it, signed by the person who served the document; or
@@ -2963,18 +2996,32 @@ SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356
 
 <details><summary>Amendment history</summary>
 
+- Rule 127(4): amended, on 1 September 2017, by [rule 16](../2017/189-family-court-amendment-rules-2017.md#DLM7377222) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 127(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM145649"></a>
 
-#### 128 Proof of substituted service effected by advertisement
+#### 128 Proof of substituted service
 
-Proof that a document has been served (by substituted service) through publishing an advertisement in 1 or more newspapers may be given by an affidavit in [form G 11](#DLM150160) that—
+(1) Proof that a document has been served (by substituted service) through publishing an advertisement in 1 or more newspapers may be given by an affidavit in [form G 11](#DLM150160) that—
 
 - (a) sets out the name of each newspaper in which the advertisement was published, and the respective dates of publication; and
 - (b) has attached to it, as exhibits, extracts taken from the 1 or more newspapers that include the advertisement.
+
+(2) The service of a document by substituted service in any other way may be proved—
+
+- (a) on oath before the court; or
+- (b) by affidavit; or
+- (c) by any other means satisfactory to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Rule 128 heading: amended, on 1 September 2017, by [rule 17(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377223) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 128(2): inserted, on 1 September 2017, by [rule 17(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377223) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
 
 <a id="DLM145650"></a>
 
@@ -2996,7 +3043,7 @@ Proof that a document has been served (by substituted service) through publishin
 
 (2) The court may direct a party to attach a copy of a document to an affidavit of service or certificate of service.
 
-(3) A direction under subclause (2) overrides subclause (1).
+(3) A direction under subclause (2) overrides subclauses (1) and (1A).
 
 SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -3005,6 +3052,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - Rule 129 heading: amended, on 7 August 2008, by [rule 18(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425827) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 129(1A): inserted, on 7 August 2008, by [rule 18(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425827) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 129(2): amended, on 7 August 2008, by [rule 18(3)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425827) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 129(3): amended, on 1 September 2017, by [rule 18](../2017/189-family-court-amendment-rules-2017.md#DLM7377224) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -3184,7 +3232,7 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (iii) the same event and the same transaction; or
   - (iv) the same series of events; or
   - (v) the same series of transactions; or
-  - (vi) the same series or events and the same series of transactions; or
+  - (vi) the same series of events and the same series of transactions; or
 - (c) that for some other reason it is desirable to make an order under this rule.
 
 (2) The court may order—
@@ -3465,7 +3513,7 @@ SR 1992/109 [r 329](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) The expenses are those of, or incidental to,—
 
 - (a) compliance with a notice (to produce for inspection) under [rule 146](#DLM145678); or
-- (c) an order (for production for inspection) under [rule 147](#DLM145679).
+- (b) an order (for production for inspection) under [rule 147](#DLM145679).
 
 SR 1992/109 [r 330](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -4296,7 +4344,7 @@ SR 1996/148 [r 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) on his or her or its own initiative; or
 - (b) on an interlocutory application for the purpose on not less than 3 working days' notice.
 
-(2) If a Registrar declines an application to transfer proceedings or a hearing, the applicant may ask the court to review that decision; and in that case the court may make any decision on the application the court thinks fit.
+(2) If a Registrar declines an application to transfer proceedings or a hearing, the applicant may ask the court to review that decision; and, in that case, the court may make any decision on the application the court thinks fit.
 
 (3) If an order is made for the transfer of proceedings or a hearing,—
 
@@ -4514,7 +4562,7 @@ SR 1992/109 [r 529](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) the Judge (or Registrar) signed the judgment in accordance with paragraph (a)(i); or
   - (ii) the Judge authenticated the judgment in accordance with paragraph (a)(ii).
 
-(4A) If an order is made by a Judge on an application without notice and that order is to be transmitted electronically to the Registrar at the court in which the application was filed, the order may be authenticated by the Judge by any electronic means that adequately identifies the Judge.
+(4A) *\[Revoked\]*
 
 (5) The date and time referred to in subclause (4)(b) are deemed to be the date on which and the time at which the judgment is given.
 
@@ -4525,7 +4573,7 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 197(4): replaced, on 1 March 2014, by [rule 18](../2014/3-family-courts-amendment-rules-2014.md#DLM5883702) of the Family Courts Amendment Rules 2014 (LI 2014/3).
-- Rule 197(4A): inserted, on 1 March 2014, by [rule 18](../2014/3-family-courts-amendment-rules-2014.md#DLM5883702) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 197(4A): revoked, on 1 September 2017, by [rule 19](../2017/189-family-court-amendment-rules-2017.md#DLM7377225) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -4637,17 +4685,27 @@ SR 1992/109 [r 539](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) In proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), or [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722),—
 
 - (a) if a lawyer is acting for a party, service of a copy of the judgment on that party's lawyer must be treated as service on that party; or
-- (b) if a party has no lawyer acting for that party, service may be effected by sending a copy of the judgment—
-  - (i) by registered letter addressed to that party at the address for service (if given); or
-  - (ii) if no address for service has been given and the party resides in New Zealand, by registered letter addressed to that party at that party's last known or usual place of residence or business in New Zealand; or
-  - (iii) if no address for service has been given and the party resides overseas, by letter sent by airmail and addressed to that party at that party's last known or usual place of residence or business overseas.
+- (b) if a party does not have a lawyer acting for him or her, service may be effected by—
+  - (i) sending a copy of the judgment to the party’s address for service; or
+  - (ii) transmitting the judgment to the party’s last known electronic address.
 
-(3) If service of a judgment is under subclause (2) to be effected by registered letter, the judgment must be served by an officer of the court unless a Judge or the Registrar, because he or she thinks fit, requires the judgment to be served by a bailiff or constable.
+(3) If service cannot be effected under subclause (2)(b) because no address for service or electronic address has been given by the party, and the party resides in New Zealand, service may be effected by sending a copy of the judgment by a letter that is—
+
+- (a) addressed to that party at that party’s last known or usual place of residence or business in New Zealand; and
+- (b) delivered to that address by a postal or courier service that records details of delivery to the address.
+
+(3A) If service cannot be effected under subclause (2)(b) because no address for service or electronic address has been given by the party, and the party resides overseas, service may be effected by sending a copy of the judgment by a letter that is—
+
+- (a) addressed to the party at that party’s last known or usual place of residence or business overseas; and
+- (b) sent to that address by airmail.
 
 (4) In proceedings under any other family law Act, the judgment must be served by personal service of the judgment on the parties in the manner specified in [rule 107(1)](#DLM145615), however, if for any reason service of the judgment on a party cannot be effected in that manner, service must instead be effected—
 
 - (a) if a lawyer is acting for that party, by service of a copy of the judgment on the lawyer; or
-- (b) if no lawyer is acting for that party, by sending a copy of the judgment by ordinary post addressed to that party at his or her or its address for service (if given), or otherwise to that person's last known or usual place of abode or business in New Zealand, and [rule 119(1)](#DLM145635) applies accordingly with all necessary modifications; or
+- (b) if a party does not have a lawyer acting for him or her, service may be effected by sending a copy of the judgment to the party’s—
+  - (i) address for service; or
+  - (ii) last known or usual place of residence or business; or
+  - (iii) last known electronic address; or
 - (c) by substituted service (under an order under [rule 126](#DLM145646)).
 
 (5) In proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), this rule is subject to—
@@ -4662,8 +4720,34 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 <details><summary>Amendment history</summary>
 
 - Rule 206(2): amended, on 1 July 2005, by [rule 17](../2005/101-family-courts-amendment-rules-2005.md#DLM326624) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-- Rule 206(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 206(2)(b): replaced, on 1 September 2017, by [rule 20(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 206(3): replaced, on 1 September 2017, by [rule 20(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 206(3A): inserted, on 1 September 2017, by [rule 20(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 206(4)(b): replaced, on 1 September 2017, by [rule 20(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 206(6): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
+
+### Authentication
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2017, by [rule 21](../2017/189-family-court-amendment-rules-2017.md#DLM7377227) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
+
+<a id="DLM7436478"></a>
+
+#### 206A Authentication of electronic documents transmitted by Judges
+
+A document (including an order or direction) that is to be transmitted electronically by a Judge may be authenticated by the Judge by any means that adequately identifies—
+
+- (a) the Judge; and
+- (b) the date of the authentication.
+
+<details><summary>Amendment history</summary>
+
+- Rule 206A: inserted, on 1 September 2017, by [rule 21](../2017/189-family-court-amendment-rules-2017.md#DLM7377227) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -5912,9 +5996,9 @@ SR 1989/295 [r 39](../1989/295-children-young-persons-and-their-families-rules-1
 
 <a id="DLM147587"></a>
 
-#### 283 Service on social worker or constable
+#### 283 Service on constable
 
-(1) If a person to be served with a document in proceedings under the Act is a party to the proceedings in his or her capacity as a social worker, it is sufficient service to deliver the document to be served to any social worker.
+(1) *\[Revoked\]*
 
 (2) If a person to be served with a document in proceedings under the Act is a party to the proceedings in his or her capacity as a constable, it is sufficient service to deliver the document to be served to any constable.
 
@@ -5922,7 +6006,9 @@ SR 1989/295 [r 40](../1989/295-children-young-persons-and-their-families-rules-1
 
 <details><summary>Amendment history</summary>
 
+- Rule 283 heading: amended, on 1 September 2017, by [rule 22(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377230) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 283 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 283(1): revoked, on 1 September 2017, by [rule 22(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377230) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 283(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -6497,7 +6583,7 @@ SR 1996/148 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) The documents required to be filed to make an application for a protection order or a property order under the Act (*see* [rule 20(1)(c) and (d)](#DLM144174)) include—
 
 - (a) an affidavit in [form DV 4](#DLM151500) (affidavit in support of application for protection order/property orders) deposing to the matters on which the application is based; and
-- (b) if the application is one for a protection order a notice in [form DV 6](#DLM151500) (information for Police if application made for protection order) setting out information about firearms licences and weapons.
+- (b) if the application is one for a protection order, a notice in [form DV 6](#DLM151500) (information for Police if application made for protection order) setting out information about firearms licences and weapons.
 
 (2) If a protection order or property order is to be used in support of an application, then, unless the Registrar directs otherwise, the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)) include either a copy of the order, or a copy of a copy of the order.
 
@@ -6867,7 +6953,7 @@ SR 1996/148 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 If a certified copy of a foreign protection order is registered under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar must—
 
-- (a) enter the particulars of the order in the records in the same way as if the order had been made by the Family Court which is a division of the District Court in which the order is registered; and
+- (a) enter the particulars of the order in the records in the same way as if the order had been made by the Family Court that is a division of the District Court in which the order is registered; and
 - (b) add to the entry and on all copies of the order the words “Registered in the District Court at \[*place of registration*\] on \[*date of registration*\] under section 97 of the Domestic Violence Act 1995”.
 
 SR 1996/148 [r 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
@@ -7595,7 +7681,7 @@ SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 
 (2) The Registrar must—
 
-- (a) enter the particulars in the same manner as if the order had been made by the Family Court which is a division of the District Court in which the order is registered; and
+- (a) enter the particulars in the same manner as if the order had been made by the Family Court that is a division of the District Court in which the order is registered; and
 - (b) write and sign, under that entry and on the copy of the order, the following minute “Registered in the District Court at \[*place*\] in New Zealand on \[*date of registration*\] under section 136 of the Family Proceedings Act 1980”.
 
 SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
@@ -7671,7 +7757,7 @@ SR 1981/261 [r 62](../1981/261-family-proceedings-rules-1981.md#DLM76397)
 
 <a id="DLM149145"></a>
 
-#### 369 Procedure on arrest of respondent other than in respect of an offence
+#### 369 Procedure on arrest of respondent other than in respect of offence
 
 (1) This rule applies if a respondent is arrested and brought before the court on a warrant issued other than in respect of an offence.
 
@@ -8508,7 +8594,7 @@ In this Part, unless the context otherwise requires,—
 
 **approved form** means a form approved by the Secretary for Justice under [rule 62A](#DLM6021237) for use by applicants and parties in proceedings under the Act
 
-**complex case** has the meaning given in [rule 416T](#DLM6024580)
+**complex case** has the meaning given in [rule 416UA](#DLM6024580)
 
 **conference** means any one of the following conferences held during proceedings under the Act:
 
@@ -8540,6 +8626,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Rule 416B: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416B **complex case**: amended, on 1 September 2017, by [rule 23](../2017/189-family-court-amendment-rules-2017.md#DLM7377231) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -8567,7 +8654,18 @@ In this Part, unless the context otherwise requires,—
 
 (4) There are 5 kinds of conferences, none of which are mandatory. No more than 1 of each should normally be convened in the course of proceedings, except case management conferences (which are only available for complex cases).
 
-(5) All 5 kinds of conferences are available on the standard track, but on the without notice track, only a directions conference may be held, and on the simple track, only an issues conference may be held.
+(5) The kinds of conference available are—
+
+- (a) on the standard track,—
+  - (i) an issues conference:
+  - (ii) a settlement conference:
+  - (iii) a directions conference:
+  - (iv) a pre-hearing conference:
+  - (v) a case management conference:
+- (b) on the without notice track,—
+  - (i) a directions conference:
+  - (ii) a case management conference:
+- (c) on the simple track, an issues conference.
 
 (6) Any kind of hearing is available on the standard track and the without notice track. Defended hearings and submissions-only hearings are not available on the simple track.
 
@@ -8576,6 +8674,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Rule 416C: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416C(5): replaced, on 1 September 2017, by [rule 24](../2017/189-family-court-amendment-rules-2017.md#DLM7377233) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -8585,11 +8684,11 @@ In this Part, unless the context otherwise requires,—
 
 (1) The way the tracks work is set out, in a simplified form and without reference to possible interlocutory matters, in the following flowcharts:
 
-![Flow chart of proceeding (Track Assignment)](261-family-courts-rules-2002/trackassignmentv5.jpg)
+![Track Assignment](261-family-courts-rules-2002/trackassignmentr416dv1.jpg)
 
 ![Flow chart of proceeding (Standard Track)](261-family-courts-rules-2002/standardtrackv4.jpg)
 
-![Flow chart of proceeding (Without Notice Track)](261-family-courts-rules-2002/withoutnoticetrackv4.jpg)
+![Without Notice Track r 416U](261-family-courts-rules-2002/withoutnoticetrackr416u.jpg)
 
 ![Flow chart of proceeding (Simple Track)](261-family-courts-rules-2002/simpletrackv3.jpg)
 
@@ -8598,6 +8697,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Rule 416D: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416D(1) flowchart: replaced, on 1 September 2017, by [rule 25(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377234) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416D(1) flowchart: replaced, on 1 September 2017, by [rule 25(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377234) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -8739,12 +8840,12 @@ An application without notice may be made only if—
 
 #### 416I What happens with applications filed on notice
 
-(1) After an application made on notice is accepted for filing, the Registrar must complete a notice to respondent (referred to in paragraph (c)) and must issue for service (that is, in general terms, make ready and complete for delivery) the following documents:
+(1) After an application made on notice is accepted for filing, the Registrar must complete a notice to respondent (referred to in paragraph (d)) and must issue for service (that is, in general terms, make ready and complete for delivery) the following documents:
 
 - (a) the application form:
 - (b) the affidavit or affidavits in support filed with the application:
 - (c) the information sheet:
-- (d) a notice to respondent (which indicates that the application has been made and how, in general terms, it may be responded to or defended) in [form COC 2](#DLM6026325):
+- (d) a notice to respondent (which indicates that the application has been made and how, in general terms, it may be responded to or defended) in [form COC 1](#DLM6026324) or, if the respondent resides outside New Zealand, in [form COC 2](#DLM6026325):
 - (e) any other document required, by the Act or these rules, to be issued for service.
 
 (2) The Registrar must either arrange for the service of the documents referred to in subclause (1), or make them available for service, on each person who will be a party to, or is interested in, or is likely to be affected by, the proceedings, unless a Registrar or Judge directs otherwise on an interlocutory application for the purpose.
@@ -8759,6 +8860,8 @@ An application without notice may be made only if—
 <details><summary>Amendment history</summary>
 
 - Rule 416I: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416I(1): amended, on 1 September 2017, by [rule 26(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377237) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416I(1)(d): amended, on 1 September 2017, by [rule 26(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377237) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -8770,11 +8873,15 @@ An application without notice may be made only if—
 
 (2) Following that consideration, the Judge may make whatever directions he or she thinks fit and must, in relation to each order sought, do 1 of the following:
 
-- (a) make an interim order, in which case he or she must direct the application to proceed to a hearing in accordance with [rule 416U](#DLM6024582):
+- (a) make an interim order, in which case he or she must—
+  - (i) direct that the application proceed to a hearing in accordance with [rule 416U](#DLM6024582); or
+  - (ii) direct that the proceedings proceed as if the application was made on notice and be dealt with on the standard track (whether or not the Judge also makes a direction under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act that the parties to the proceedings attend FDR); or
+  - (iii) direct, under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act, that the parties to the proceedings attend FDR:
 - (b) make a final order, but only if the application was made under [rule 416H(c), (d) or (e)](#DLM6024565):
 - (c) decline to make an order, in which case the Judge must,—
   - (i) if the issues in dispute are urgent, direct that the application proceed to a hearing in accordance with [rule 416U](#DLM6024582); or
-  - (ii) direct that the application be dealt with as if it had been made on notice and that the proceedings be dealt with on the standard track.
+  - (ii) direct that the application be dealt with as if it had been made on notice and that the proceedings be dealt with on the standard track (whether or not the Judge also makes a direction under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act that the parties to the proceedings attend FDR); or
+  - (iii) direct, under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act, that the parties to the proceedings attend FDR.
 
 (3) Then the Registrar must, without delay,—
 
@@ -8786,6 +8893,9 @@ An application without notice may be made only if—
 <details><summary>Amendment history</summary>
 
 - Rule 416J: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416J(2)(a): replaced, on 1 September 2017, by [rule 27(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377238) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416J(2)(c)(ii): replaced, on 1 September 2017, by [rule 27(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377238) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416J(2)(c)(iii): inserted, on 1 September 2017, by [rule 27(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377238) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -8950,7 +9060,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 (2) When proceedings are dealt with on the standard track, as soon as practicable after a notice of response is filed and served, the application and notice must be referred to a Judge for consideration on the papers in Chambers.
 
-(3) Following that consideration, the Judge may make whatever orders and directions he or she thinks fit and must, unless the parties are directed to FDR, do 1 of the following:
+(3) Following that consideration, the Judge may make whatever directions and interim orders he or she thinks fit and must, unless the parties are directed to FDR, do 1 of the following:
 
 - (a) direct that an issues conference be convened (*see* [rule 416X](#DLM6024587)), unless paragraph (b) or (c) applies:
 - (b) direct that a settlement conference be convened (*see* [rule 416Y](#DLM6024588)), but only if it appears that issues in dispute are likely, without an issues conference, to be able to be settled by way of a settlement conference:
@@ -8968,29 +9078,7 @@ A party may not, after filing an initial affidavit in support (whether with an a
 <details><summary>Amendment history</summary>
 
 - Rule 416S: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-
-</details>
-
-<a id="DLM6024580"></a>
-
-#### 416T Complex case on standard track
-
-(1) A Judge may classify as a **complex case** any proceedings that are being dealt with on the standard track, but only if the Judge is satisfied that the proceedings require a greater degree of judicial oversight than is ordinarily provided in proceedings under the Act.
-
-(2) The kind of features that indicate that particular proceedings require a greater degree of judicial oversight than is ordinarily provided include the following:
-
-- (a) allegations of serious abuse or violence:
-- (b) that the personalities or behaviour of the parties, or any of the parties, indicate that there may be a serious risk to the physical or psychological safety or well-being of any child involved in the case:
-- (c) novel or difficult legal, technical, or evidential issues.
-
-(3) If a case is classified as a complex case,—
-
-- (a) the Judge who so classified the proceedings must personally (wherever practicable) take over all subsequent steps in the proceedings, unless or until the Judge decides that it is no longer a complex case; and
-- (b) case management conferences may be convened at any time in connection with the proceedings.
-
-<details><summary>Amendment history</summary>
-
-- Rule 416T: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416S(3): amended, on 1 September 2017, by [rule 28](../2017/189-family-court-amendment-rules-2017.md#DLM7377239) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -9009,11 +9097,38 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 (4) In no case may a directions conference be held on the without notice track before the expiry of the period within which a notice of response may be filed.
 
-(5) The only conference that can be held for proceedings on the without notice track is a directions conference.
+(5) The only conferences that can be held for proceedings on the without notice track are a directions conference and a case management conference.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416U: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416U(5): replaced, on 1 September 2017, by [rule 30](../2017/189-family-court-amendment-rules-2017.md#DLM7377241) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
+
+<a id="DLM6024580"></a>
+
+#### 416UA Complex case on standard track or without notice track
+
+(1) A Judge may classify as a **complex case** any proceedings that are being dealt with on the standard track or without notice track, but only if the Judge is satisfied that the proceedings require a greater degree of judicial oversight than is ordinarily provided in proceedings under the Act.
+
+(2) The kind of features that indicate that particular proceedings require a greater degree of judicial oversight than is ordinarily provided include the following:
+
+- (a) allegations of serious abuse or violence:
+- (b) that the personalities or behaviour of the parties, or any of the parties, indicate that there may be a serious risk to the physical or psychological safety or well-being of any child involved in the case:
+- (c) novel or difficult legal, technical, or evidential issues.
+
+(3) If a case is classified as a complex case,—
+
+- (a) the Judge who so classified the proceedings must personally (wherever practicable) take over all subsequent steps in the proceedings, unless or until the Judge decides that it is no longer a complex case; and
+- (b) case management conferences may be convened at any time in connection with the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Rule 416UA: inserted, as rule 416T, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416UA rule number: replaced, on 1 September 2017, by [rule 29(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377240) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416UA heading: amended, on 1 September 2017, by [rule 29(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377240) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416UA(1): amended, on 1 September 2017, by [rule 29(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377240) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -9981,45 +10096,39 @@ Family Court at \[*place*\]
 
 [r 82(1)](#DLM144775)
 
-This document is filed by the above-named applicant (*or* respondent, etc) in person. The address for service of the above-named applicant (*or* respondent, etc) is \[*address*\].
+###### Select the statement that applies.
 
-*or*
-
-This document is filed by \[*name*\], lawyer for the above-named applicant (*or* respondent, etc), of the firm of \[*name*\]. The address for service of the above-named applicant (*or* respondent, etc) is \[*address*\].
-
-Documents for service on the above-named applicant (*or* respondent, etc) may be left at that address for service or may be—
-
-- (a) posted to the lawyer at \[*Post Office box address*\]; or
-- (b) left for the lawyer at a document exchange for direction to \[*document exchange box number*\]; or
-- (c) transmitted to the lawyer by fax to \[*fax number*\]; or
-- (\*(d) emailed to the lawyer at \[*email address*\].
+This document is filed by the applicant/respondent\* in person. The address for service of the applicant/respondent\* is \[*address*\].
 
 |  |
 | --- |
-| \*Omit if email service will not be accepted. |
+| \*Select one. |
 
 ***or***
 
-This document is filed by \[*name*\], lawyer for the above-named applicant (*or* respondent, etc), of the firm of \[*name*\], whose postal address is \[*address*\].
+This document is filed by \[*name*\], lawyer for the applicant/respondent\* of the firm of \[*name*\].
 
-The lawyer's agent in the proceeding is \[*address*\].
-
-The address for service of the above-named applicant \[*or* respondent, etc) is \[*address*\].
-
-Documents for service on the above-named applicant (*or* respondent, etc) may be left at that address for service or may be—
-
-- (a) posted to the lawyer at \[*Post Office box address*\]; or
-- (b) left for the lawyer at a document exchange for direction to \[*document exchange box number*\]; or
-- (c) transmitted to the lawyer by fax to \[*fax number*\]; or
-- (\*(d) emailed to the lawyer at \[*email address*\].
+The address for service of the applicant/respondent\* is \[*address*\].
 
 |  |
 | --- |
-| \*Omit if email service will not be accepted. |
+| \*Select one. |
+
+***or***
+
+This document is filed by \[*name*\], lawyer for the applicant/respondent\* of the firm of \[*name*\], whose postal address is \[*address*\].
+
+The lawyer’s agent in the proceeding is \[*name, address*\].
+
+The address for service of the applicant/respondent\* is \[*address*\].
+
+|  |
+| --- |
+| \*Select one. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 4: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Schedule 1 form G 4: replaced, on 1 September 2017, by [rule 31](../2017/189-family-court-amendment-rules-2017.md#DLM7377242) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -10269,13 +10378,21 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 ###### (General heading—Form G 2)
 
-On application made to it, the court orders—
+On application made to it, the court orders that—
 
-- (a) that personal service on the respondent of the application for \[*specify order(s) or declarations(s) applied for*\] be dispensed with; and
-- (b) that service on the respondent be effected by \[*specify instructions as to advertising or otherwise*\]; and
-- (c) that the time within which the respondent may file a notice of defence to the application (*or* request for an appearance) be fixed at \[*specify number*\] days from \[*date of publication of the advertisement or as otherwise ordered*\].
+- (a) service on the respondent of the application for \[*specify each application or declaration applied for*\] by a method permitted or required under these rules be dispensed with; and
+- (b) service on the respondent instead be effected by \[*specify the way in which service is to be effected, for example, by social media or advertisement*\]; and
+- (c) the time within which the respondent may file a notice of defence to the application or a request for an appearance is fixed at \[*number*\] days from \[*specify, for example, the date of publication of the advertisement*\].
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Registrar
+
+Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 9: replaced, on 1 September 2017, by [rule 31](#DLM144193) of the Family Court Amendment Rules 2017 (LI 2017/189).
+
+</details>
 
 <a id="DLM2512088"></a>
 
@@ -10336,7 +10453,7 @@ Any person knowing the whereabouts of \[*full name*\] is asked to bring this not
 
 ### G 11 Affidavit of advertising
 
-[rr 128](#DLM145649), [263(2)](#DLM147559), [298(2)](#DLM148203)
+[rr 128(1)](#DLM145649), [263(2)](#DLM147559), [298(2)](#DLM148203)
 
 ###### (Front page—Form G 1)
 
@@ -10360,6 +10477,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 11 heading: amended, on 1 September 2017, by [rule 32](../2017/189-family-court-amendment-rules-2017.md#DLM7377243) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Schedule 1 form G 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -22773,6 +22891,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Court Amendment Rules 2017](../2017/189-family-court-amendment-rules-2017.md#DLM7377200) (LI 2017/189)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
