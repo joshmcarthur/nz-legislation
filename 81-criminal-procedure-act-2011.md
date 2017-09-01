@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 17 October 2011
 
@@ -6229,18 +6229,25 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 
 #### 352 Revesting and restitution of property on conviction
 
-(1) The operation of an order for the restitution of property to a person made on a conviction, and the operation in that case of the provisions of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 as to the revesting of the property in stolen goods on conviction, is suspended—
+(1) The operation of an order for the restitution of property to a person made on a conviction, and the operation in that case of the provisions of [section 152(1)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 as to the revesting of the property in stolen goods on conviction, is suspended—
 
 - (a) in all cases until the end of any period for filing a notice of appeal or notice of application for leave to appeal against conviction or sentence; and
 - (b) if a notice of appeal against conviction or sentence is filed, until the appeal is determined or abandoned unless the court orders otherwise.
 
-(2) A suspension that applies to the operation of an order or of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 until an appeal is determined does not take effect as to the property in question if the conviction is set aside on appeal.
+(2) A suspension that applies to the operation of an order or of [section 152(1)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844348) of the Contract and Commercial Law Act 2017 until an appeal is determined does not take effect as to the property in question if the conviction is set aside on appeal.
 
 (3) The court in which a conviction is entered may direct that there be no suspension under subsection (1) if it considers that the title to the property is not in dispute.
 
 (4) The first appeal court may set aside or vary any order made on conviction for the restitution of any property to any person, although the conviction itself is not set aside.
 
 1961 No 43 [s 387](../1961/43-crimes-act-1961.md#DLM331988)
+
+<details><summary>Amendment history</summary>
+
+- Section 352(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 352(2): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM3360558"></a>
 
@@ -16866,6 +16873,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 [Criminal Procedure Amendment Act 2016](../2016/61-criminal-procedure-amendment-act-2016.md#DLM6944302) (2016 No 61)
 
