@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 4 August 1908
 
@@ -1247,11 +1247,12 @@ No policy shall become void by non-payment of premiums so long as the premiums a
 
 #### 66A Insurance by minor who is under the age of 10 years
 
-A minor who is under the age of 10 years may effect a policy on the minor's own life only if the effecting of the policy is in accordance with a contract approved under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 by the District Court.
+A minor who is under the age of 10 years may effect a policy on the minor's own life only if the effecting of the policy is in accordance with a contract approved under [sections 98 to 101](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844216) of the Contract and Commercial Law Act 2017 by the District Court.
 
 <details><summary>Amendment history</summary>
 
 - Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 66A: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 66A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1264,14 +1265,16 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 
 (2) Subsection (1) is,—
 
-- (a) in the case of a minor who has not attained the age of 16 years, subject to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969; and
-- (b) in the case of a minor who has attained the age of 16 years, subject to [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969.
+- (a) in the case of a minor who has not attained the age of 16 years, subject to [sections 86 to 91](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844196) of the Contract and Commercial Law Act 2017; and
+- (b) in the case of a minor who has attained the age of 16 years, subject to [section 93](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844204) of the Contract and Commercial Law Act 2017.
 
 (3) Subsection (1) is subject to [sections 67A](#DLM170357), [67C](#DLM170363), [67D](#DLM170365), and [67E](#DLM170367).
 
 <details><summary>Amendment history</summary>
 
 - Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 66B(2)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 66B(2)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -1297,7 +1300,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 - (a) exercises the power conferred on the minor by subsection (1)(a)(i) or subsection (1)(a)(ii); or
 - (b) enters into a contract in relation to any policy to which subsection (1) applies—
 
-[section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 shall apply to the surrender or discharge and to every contract so entered into.
+[section 93](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844204) of the Contract and Commercial Law Act 2017 shall apply to the surrender or discharge and to every contract so entered into.
 
 (5) *\[Repealed\]*
 
@@ -1306,6 +1309,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 - Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 - Section 66C(1)(a)(iii): substituted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
 - Section 66C(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 66C(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Subsection (5) was repealed, as from 26 April 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) Minors' Contracts Amendment Act 2005.
 
 </details>
@@ -1321,11 +1325,12 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 
 (2) The presumption set out in subsection (1) shall not apply where the company issuing the policy, or the person claiming under any disposition of the policy made bona fide and for valuable consideration, had, at the time of the issue, actual knowledge that the person purporting to effect the policy was under the age of 10 years or had, at the time of the disposition, actual knowledge that the person purporting to dispose of the policy was under the age of 16 years.
 
-(3) Nothing in this section applies in respect of any policy effected in accordance with a contract approved under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969.
+(3) Nothing in this section applies in respect of any policy effected in accordance with a contract approved under [sections 98 to 101](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844216) of the Contract and Commercial Law Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 66D(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -1339,7 +1344,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 - (b) a parent or guardian of the minor and the spouse of that parent or guardian, jointly:
 - (c) any person who has obtained the consent of the District Court to do so.
 
-(2) Except as provided in subsection (1) of this section or in [section 66A](#DLM170344) or [section 66B](#DLM170346) or [section 67A](#DLM170357) of this Act or in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969, no person may effect a policy on the life of a minor who is under the age of 16 years.
+(2) Except as provided in subsection (1) of this section or in [section 66A](#DLM170344) or [section 66B](#DLM170346) or [section 67A](#DLM170357) of this Act or in [sections 98 to 101](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844216) of the Contract and Commercial Law Act 2017, no person may effect a policy on the life of a minor who is under the age of 16 years.
 
 (3) Subsection (1) is subject to [sections 67B to 67E](#DLM170361).
 
@@ -1349,6 +1354,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 - Paragraph (c) was amended, as from 23 November 1967, by section 2 Life Insurance Amendment Act 1967 (1967 No 90) by omitting the words “and the sum charged by the Registrar of Births and Deaths for each such certificate shall not exceed one shilling”.
 - Section 67 was substituted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 - Section 67(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 67(2): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
 
@@ -2127,6 +2133,8 @@ This is an eprint of the Life Insurance Act 1908 that incorporates all the amend
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
