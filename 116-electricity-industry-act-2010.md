@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 5 October 2010
 
@@ -1760,13 +1760,19 @@ Except as provided in [section 92](#DLM2634490), nothing in this Part overrides 
 
 <a id="DLM2634491"></a>
 
-#### 93 Illegal Contracts Act 1970
+#### 93 Illegal contracts
 
 (1) An agreement lawfully entered into does not become illegal or unenforceable by any party by reason of the fact that its performance is in breach of a provision of this Part.
 
 (2) An agreement entered into in breach of a provision of this Part is voidable at the option of any party to the agreement who is not in breach of a provision of this Part by notice in writing to the other party to the agreement at any time within 1 month after the innocent party has notice that the agreement is in breach of a provision of this Part.
 
 1998 No 88 [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 93 heading: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM2634492"></a>
 
@@ -4412,6 +4418,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 1](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005015)
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
