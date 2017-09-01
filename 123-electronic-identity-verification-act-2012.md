@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 September 2017
 
 **Assent:** 18 December 2012
 
@@ -448,7 +448,13 @@ An individual may use an electronic identity credential only if—
   - (i) the individual adequately indicates to the participating agency the individual's approval of the information that the individual supplies; and
   - (ii) alterations subsequently made in the information are detectable.
 
-(6) In interpreting subsection (5)(d)(i), reference may be made to [sections 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [22(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+(6) In interpreting subsection (5)(d)(i), reference may be made to [sections 210](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844450) and [226(1)(a)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(6): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM1777876"></a>
 
@@ -1772,6 +1778,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Electronic Courts and Tribunals Act 2016 (2016 No 52): [section 34(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943561)
 
