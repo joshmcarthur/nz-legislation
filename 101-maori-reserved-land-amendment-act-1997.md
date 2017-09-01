@@ -9,9 +9,9 @@ assent: "1997-12-10"
 
 # Maori Reserved Land Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 September 2017
 
 **Assent:** 10 December 1997
 
@@ -117,7 +117,13 @@ Where land that is subject to a lease to which this Act applies, or a lessee's i
 
 (1) Any transfer of land that is subject to a lease to which this Act applies by a lessor, or any assignment of an interest in a lease to which this Act applies by a lessee, in breach of the provisions in Schedule [1](#DLM419021) (as implied in the lease by section [5](#DLM418654)) is void, unless the party not making the transfer or assignment consents in writing to the transfer or assignment before the transfer or assignment is made.
 
-(2) A transfer or assignment that is void under subsection [(1)](#DLM418656) is not illegal and no contract is, by reason of the fact that it provides for such a transfer or assignment, an illegal contract within the meaning of section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(2) A transfer or assignment that is void under subsection [(1)](#DLM418656) is not illegal and no contract is, by reason of the fact that it provides for such a transfer or assignment, an illegal contract within the meaning of [section 71](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844164) of the Contract and Commercial Law Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM418657"></a>
 
@@ -135,7 +141,7 @@ Where land that is subject to a lease to which this Act applies, or a lessee's i
 
 (3) The acquisition of a relevant interest in the voting products of a company in contravention of this section is void.
 
-(4) An acquisition that is void under subsection [(3)](#DLM418657) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(4) An acquisition that is void under subsection [(3)](#DLM418657) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of [section 71](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844164) of the Contract and Commercial Law Act 2017.
 
 (5) In this section,—
 
@@ -150,6 +156,7 @@ Where land that is subject to a lease to which this Act applies, or a lessee's i
 - Section 8(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 8(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 8(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 8(5)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 8(5)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 8(5)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -169,12 +176,18 @@ Where land that is subject to a lease to which this Act applies, or a lessee's i
 
 (2) The acquisition of a beneficial interest in a trust in contravention of subsection [(1)](#DLM418664) is void.
 
-(3) An acquisition that is void under subsection [(2)](#DLM418664) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(3) An acquisition that is void under subsection [(2)](#DLM418664) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of [section 71](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844164) of the Contract and Commercial Law Act 2017.
 
 (4) In this section,—
 
 - (a) **Preferred alienee** means a person that comes within the preferred classes of alienees under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
 - (b) **Specified assignee** has the same meaning as in clause [2](#DLM419040) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
 
 <a id="DLM418667"></a>
 
@@ -980,7 +993,7 @@ In this schedule, unless the context otherwise requires,—
 
 **Discount rate** means the monthly rate calculated in accordance with the following formula
 
-![Image](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_cl.1_dfp.32_eqn.33_gph.34_v1.jpg) — \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ — \| / (9.8 x (1–TR) \| \| 12 / 1 + (\_\_\_\_\_\_\_\_\_\_\_) \| –1 \| \\/ ( ) \| — ( 100 ) —
+![part of formula](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_cl.1_dfp.32_eqn.33_gph.34_v1.jpg) — \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ — \| / (9.8 x (1–TR) \| \| 12 / 1 + (\_\_\_\_\_\_\_\_\_\_\_) \| –1 \| \\/ ( ) \| — ( 100 ) —
 
 where
 
@@ -988,7 +1001,7 @@ where
 
 **Estimated unimproved value**, in relation to a month in the compensation period, means the value determined in accordance with the following formula
 
-![Image](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_cl.1_dfp.35_eqn.36_gph.37_v1.jpg) ( \_\_\_\_\_\_\_\_\_) CUV x (12 / 1 + LIR ) n ( \\/ )
+![part of formula](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_cl.1_dfp.35_eqn.36_gph.37_v1.jpg) ( \_\_\_\_\_\_\_\_\_) CUV x (12 / 1 + LIR ) n ( \\/ )
 
 where
 
@@ -1141,7 +1154,7 @@ For each month in the compensation period, multiply the result of the calculatio
 
 Calculate the aggregate of the calculations made under clause [9](#DLM419327) according to the following formula:
 
-![Image](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_clg.49_cl.10_eqn.50_gph.51_v1.jpg) 0 n – — \\ (Clause 9) i \\ \_\_\_\_\_\_\_\_\_\_\_ / ( DR ) i / (1 + — —) — — ( 100) i = 0
+![part of formula](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_clg.49_cl.10_eqn.50_gph.51_v1.jpg) 0 n – — \\ (Clause 9) i \\ \_\_\_\_\_\_\_\_\_\_\_ / ( DR ) i / (1 + — —) — — ( 100) i = 0
 
 where
 
@@ -1187,7 +1200,7 @@ Except for urban residential leases, for each month in the compensation period, 
 
 Calculate the aggregate of the calculations made under clause [13](#DLM419334) or clause [14](#DLM419335) (as appropriate) according to the following formula:
 
-![Image](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_clg.52_cl.15_eqn.53_gph.54_v1.jpg) n – — \\ (Clause 13 or 14)i \\ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ / ( DR )i / (1 + — — — ) — — ( 100 ) i = 0
+![part of formula](101-maori-reserved-land-amendment-act-1997/act_nzl_pub.1997_101_end_sch.2_clg.52_cl.15_eqn.53_gph.54_v1.jpg) n – — \\ (Clause 13 or 14)i \\ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ / ( DR )i / (1 + — — — ) — — ( 100 ) i = 0
 
 where
 
@@ -3545,8 +3558,10 @@ This eprint is not an official version of the legislation under [section 18](htt
 
 ### 3 Amendments incorporated in this eprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
