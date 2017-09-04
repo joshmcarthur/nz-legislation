@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 4 September 2017
 
 **Assent:** 26 July 1989
 
@@ -3477,7 +3477,7 @@ A department's annual report must include—
 - (e) if [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of intent) applies to the organisation under paragraph (d), [sections 138](../2004/115-crown-entities-act-2004.md#DLM330539), [139A](../2004/115-crown-entities-act-2004.md#DLM6176626), [139](../2004/115-crown-entities-act-2004.md#DLM330540), [141](../2004/115-crown-entities-act-2004.md#DLM330542), and [144 to 149A](../2004/115-crown-entities-act-2004.md#DLM330545) of that Act (which also relate to statements of intent):
 - (f) if [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 (which is the obligation to prepare, present, and publish an annual report) applies to the organisation under paragraph (d), [sections 151](../2004/115-crown-entities-act-2004.md#DLM330553) (other than subsection (1)(b)), [152](../2004/115-crown-entities-act-2004.md#DLM330554), and [154 to 157A](../2004/115-crown-entities-act-2004.md#DLM330556) of that Act (which also relate to annual reports).
 
-(1A) If [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a [Schedule 4](../2004/115-crown-entities-act-2004.md#DLM331129) organisation under subsection (1)(d), the organisation and the responsible Minister for that organisation must, in relation to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b), comply with the provision, presentation, and publication obligations set out in section 150(1)(b) and (3) to (6) of the Crown Entities Act 2004—
+(1A) If [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a Schedule 4 organisation under subsection (1)(d), the organisation and the responsible Minister for that organisation must, in relation to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b), comply with the provision, presentation, and publication obligations set out in section 150(1)(b) and (3) to (6) of the Crown Entities Act 2004—
 
 - (a) as if, in those provisions,—
   - (i) every reference to a Crown entity were a reference to a Schedule 4 organisation; and
@@ -5909,21 +5909,13 @@ see (3) above
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 2: inserted, on 4 September 2013, by [section 13(4)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5560302) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Schedule 1 Part 2: repealed, on 4 September 2017, by [clause 9(4)](#DLM5603321).
 
 </details>
 
 <a id="DLM5603321"></a>
 
 #### 9 Transitional provision relating to Public Finance (Fiscal Responsibility) Amendment Act 2013
-
-(1) In this clause, **commencement date** means the day on which the [Public Finance (Fiscal Responsibility) Amendment Act 2013](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681500) comes into force.
-
-(2) [Section 26M(3)(c)](#DLM161682) does not apply to a budget policy statement if the fiscal strategy report most recently presented to the House of Representatives was presented before the commencement date.
-
-(3) [Section 26NA(2)(d)](#DLM5602016) does not apply to the first investment statement presented to the House of Representatives under section 26NA.
-
-(4) This Part is repealed 4 years after the commencement date.
 
 2017-09-04
 
@@ -5933,9 +5925,11 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 9: inserted, on 4 September 2013, by [section 13(4)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5560302) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Schedule 1 clause 9: repealed, on 4 September 2017, by [clause 9(4)](#DLM5603321).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM163540"></a>
 
@@ -6298,3 +6292,5 @@ Public Finance Amendment Act 1994 (1994 No 18)
 Public Finance Amendment Act 1991 (1991 No 6)
 
 Acts and Regulations Publication Act 1989 (1989 No 142): [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+
+Public Finance Act 1989 (1989 No 44): [clause 9(4)](#DLM5603321)
