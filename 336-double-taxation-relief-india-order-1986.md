@@ -10,9 +10,9 @@ gazetted: "1986-11-27"
 
 # Double Taxation Relief (India) Order 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/336/en/1999-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/336-double-taxation-relief-india-order-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/336/en/2017-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 October 1999
+**Version as at:** 7 September 2017
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 24th day of November 1986
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Inland Revenue Department.
 
@@ -40,13 +40,34 @@ This order may be cited as the Double Taxation Relief (India) Order 1986.
 
 <a id="DLM118252"></a>
 
-#### 2 Giving effect to Convention
+#### 2 Convention, First Protocol, and Second Protocol
 
 It is hereby declared that the arrangements specified in the Convention set out in [Schedule 1](#DLM118255), [Schedule 2](#DLM118620), and [Schedule 3](#DLM118632), being arrangements that have been made with the Government of India with a view to affording relief from double taxation in relation to income tax and excess retention tax imposed under the Income Tax Act 1976 and the income taxes imposed by the Government of India, shall, in relation to income tax and excess retention tax imposed under that Act, and notwithstanding anything in that Act or any other enactment, have effect according to the tenor of the Convention.
 
 <details><summary>Amendment history</summary>
 
+- Clause 2 heading: replaced, on 7 September 2017, by [clause 4](../2017/208-double-taxation-relief-india-amendment-order-2017.md#DLM7355708) of the Double Taxation Relief (India) Amendment Order 2017 (LI 2017/208).
 - Clause 2: amended, on 7 October 1999, by [clause 2(1)](../1999/296-double-taxation-relief-india-amendment-order-1999.md#DLM293615) of the Double Taxation Relief (India) Amendment Order 1999 (SR 1999/296).
+
+</details>
+
+<a id="DLM7440202"></a>
+
+#### 3 Third Protocol
+
+(1) The Third Protocol to the Convention between the Government of the Republic of India and the Government of New Zealand for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income is set out in [Schedule 4](#DLM7440205).
+
+(2) The Third Protocol amends the Convention.
+
+(3) The Third Protocol comes into force as provided for in Article 3 of that protocol.
+
+(4) The arrangements specified in the Third Protocol have been negotiated with the Government of the Republic of India for 1 or more of the purposes set out in [section BH 1(2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007.
+
+(5) The arrangements specified in the Third Protocol have effect according to the tenor of that protocol.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: inserted, on 7 September 2017, by [clause 5](../2017/208-double-taxation-relief-india-amendment-order-2017.md#DLM7355709) of the Double Taxation Relief (India) Amendment Order 2017 (LI 2017/208).
 
 </details>
 
@@ -548,56 +569,112 @@ Mr Ravi Kant
 
 For the Government of the Republic of India
 
+<a id="DLM7440205"></a>
+
+## Schedule 4 Third Protocol to the Convention between the Government of the Republic of India and the Government of New Zealand for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with Respect to Taxes on Income
+
+[cl 3](#DLM7440202)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: inserted, on 7 September 2017, by [clause 6](../2017/208-double-taxation-relief-india-amendment-order-2017.md#DLM7355711) of the Double Taxation Relief (India) Amendment Order 2017 (LI 2017/208).
+
+</details>
+
+The Government of New Zealand and the Government of the Republic of India;
+
+Having regard to the Convention between the Government of New Zealand and the Government of the Republic of India for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with Respect to Taxes on Income done at Auckland on 17th day of October, 1986 (hereinafter referred to as “the Convention”), have agreed as follows:
+
+<a id="DLM7440208"></a>
+
+### Article 1
+
+Article 26 of the Convention shall be deleted and replaced by the following:
+
+<a id="DLM7440209"></a>
+
+### “Article 26 Exchange of information
+
+- (1.) The competent authorities of the Contracting States shall exchange such information (including documents) as is foreseeably relevant for carrying out the provisions of this Convention or to the administration or enforcement of the domestic laws concerning taxes of every kind and description imposed on behalf of the Contracting States, or of their political subdivisions or local authorities, insofar as the taxation thereunder is not contrary to the Convention. The exchange of information is not restricted by Articles 1 and 2.
+- (2.) Any information received by a Contracting State shall be treated as secret in the same manner as information obtained under the domestic laws of that State and shall be disclosed only to persons or authorities (including courts and administrative bodies) concerned with the assessment or collection of, the enforcement or prosecution in respect of, the determination of appeals in relation to the taxes referred to in paragraph 1, or the oversight of the above. Such persons or authorities shall use the information only for such purposes. They may disclose the information in public court proceedings or in judicial decisions. Notwithstanding the foregoing, information received by a Contracting State may be used for other purposes when such information may be used for such other purposes under the laws of both States and the competent authority of the supplying State authorises such use.
+- (3.) In no case shall the provisions of paragraphs 1 and 2 be construed so as to impose on a Contracting State the obligation:
+  - (a) to carry out administrative measures at variance with the laws and administrative practice of that or of the other Contracting State;
+  - (b) to supply information (including documents) which is not obtainable under the laws or in the normal course of the administration of that or of the other Contracting State;
+  - (c) to supply information which would disclose any trade, business, industrial, commercial or professional secret or trade process, or information the disclosure of which would be contrary to public policy (ordre public).
+- (4.) If information is requested by a Contracting State in accordance with this Article, the other Contracting State shall use its information gathering measures to obtain the requested information, even though that other State may not need such information for its own tax purposes. The obligation contained in the preceding sentence is subject to the limitations of paragraph 3 but in no case shall such limitations be construed to permit a Contracting State to decline to supply information solely because it has no domestic interest in such information.
+- (5.) In no case shall the provisions of paragraph 3 be construed to permit a Contracting State to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.”
+
+<a id="DLM7440210"></a>
+
+### Article 2
+
+The Convention is amended by adding after Article 26 the following new Article:
+
+<a id="DLM7440211"></a>
+
+### “Article 26A Assistance in the collection of taxes
+
+- (1.) The Contracting States shall lend assistance to each other in the collection of revenue claims. This assistance is not restricted by Articles 1 and 2. The competent authorities of the Contracting States may by mutual agreement settle the mode of application of this Article.
+- (2.) The term “revenue claim” as used in this Article means an amount owed in respect of taxes of every kind and description imposed on behalf of the Contracting States, or of their political subdivisions or local authorities, insofar as the taxation thereunder is not contrary to this Convention or any other instrument to which the Contracting States are parties, as well as interest, administrative penalties and costs of collection or conservancy related to such amount.
+- (3.) When a revenue claim of a Contracting State is enforceable under the laws of that State and is owed by a person who, at that time, cannot, under the laws of that State, prevent its collection, that revenue claim shall, at the request of the competent authority of that State, be accepted for purposes of collection by the competent authority of the other Contracting State. That revenue claim shall be collected by that other State in accordance with the provisions of its laws applicable to the enforcement and collection of its own taxes as if the revenue claim were a revenue claim of that other State.
+- (4.) When a revenue claim of a Contracting State is a claim in respect of which that State may, under its law, take measures of conservancy with a view to ensure its collection, that revenue claim shall, at the request of the competent authority of that State, be accepted for purposes of taking measures of conservancy by the competent authority of the other Contracting State. That other State shall take measures of conservancy in respect of that revenue claim in accordance with the provisions of its laws as if the revenue claim were a revenue claim of that other State even if, at the time when such measures are applied, the revenue claim is not enforceable in the first-mentioned State or is owed by a person who has a right to prevent its collection.
+- (5.) Notwithstanding the provisions of paragraphs 3 and 4, a revenue claim accepted by a Contracting State for purposes of paragraph 3 or 4 shall not, in that State, be subject to the time limits or accorded any priority applicable to a revenue claim under the laws of that State by reason of its nature as such. In addition, a revenue claim accepted by a Contracting State for the purposes of paragraph 3 or 4 shall not, in that State, have any priority applicable to that revenue claim under the laws of the other Contracting State.
+- (6.) Proceedings with respect to the existence, validity or the amount of a revenue claim of a Contracting State shall only be brought before the courts or administrative bodies of that State. Nothing in this Article shall be construed as creating or providing any right to such proceedings before any court or administrative body of the other Contracting State.
+- (7.) Where, at any time after a request has been made by a Contracting State under paragraph 3 or 4 and before the other Contracting State has collected and remitted the relevant revenue claim to the first-mentioned State, the relevant revenue claim ceases to be
+  - (a) in the case of a request under paragraph 3, a revenue claim of the first-mentioned State that is enforceable under the laws of that State and is owed by a person who, at that time, cannot, under the laws of that State, prevent its collection, or
+  - (b) in the case of a request under paragraph 4, a revenue claim of the first-mentioned State in respect of which that State may, under its laws, take measures of conservancy with a view to ensure its collection
+
+  the competent authority of the first-mentioned State shall promptly notify the competent authority of the other State of that fact and, at the option of the other State, the first-mentioned State shall either suspend or withdraw its request.
+
+- (8.) In no case shall the provisions of this Article be construed so as to impose on a Contracting State the obligation:
+  - (a) to carry out administrative measures at variance with the laws and administrative practice of that or of the other Contracting State;
+  - (b) to carry out measures which would be contrary to public policy (ordre public);
+  - (c) to provide assistance if the other Contracting State has not pursued all reasonable measures of collection or conservancy, as the case may be, available under its laws or administrative practice;
+  - (d) to provide assistance in those cases where the administrative burden for that State is clearly disproportionate to the benefit to be derived by the other Contracting State.”
+
+<a id="DLM7440212"></a>
+
+### Article 3
+
+Each of the Contracting States shall notify to the other the completion of its procedures required by its laws for bringing into force of this Protocol. This Protocol shall enter into force on the date of the later of these notifications.
+
+<a id="DLM7440213"></a>
+
+### Article 4
+
+The Protocol, which shall form an integral part of the Convention, shall remain in force as long as the Convention remains in force and shall apply as long as the Convention itself is applicable.
+
+IN WITNESS whereof the undersigned duly authorized by their respective Governments have signed this Protocol.
+
+**DONE** in duplicate at New Delhi, this 26 day of October, 2016, in the Hindi and English languages, both texts being equally authentic. In case of divergence between the two texts, the English text shall prevail.
+
+|  |  |
+| --- | --- |
+| For the Government of New Zealand:<br>Andrea Smith<br>Deputy Secretary, Ministry of Foreign Affairs and Trade | For the Government of the Republic of India:<br>Preeti Saran<br>Secretary (East), Ministry of External Affairs |
+
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 November 1986.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Double Taxation Relief (India) Order 1986. The reprint incorporates all the amendments to the order as at 7 October 1999, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Double Taxation Relief (India) Order 1986 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Double Taxation Relief (India) Amendment Order 2017](../2017/208-double-taxation-relief-india-amendment-order-2017.md#DLM7355700) (LI 2017/208)
 
 [Double Taxation Relief (India) Amendment Order 1999](../1999/296-double-taxation-relief-india-amendment-order-1999.md#DLM293609) (SR 1999/296)
 
