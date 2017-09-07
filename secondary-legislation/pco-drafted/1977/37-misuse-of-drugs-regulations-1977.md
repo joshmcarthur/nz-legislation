@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2016-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2017-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2016
+**Version as at:** 7 September 2017
 
 Denis Blundell, Governor-General
 
@@ -59,6 +59,13 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 **Act** means the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100)
 
 **advertisement** means any words, whether written, printed, or spoken, and any pictorial representation or design, used or appearing to be used to promote the sale of a controlled drug; and includes any trade circular, any label, and any advertisement in a trade journal
+
+**CBD product** means a product that—
+
+- (a) contains cannabidiol; and
+- (b) if it contains other cannabinoids usually found in cannabis, contains those cannabinoids in a quantity that, in total, constitutes no more than 2% of the total quantity of cannabinoids in the product; and
+- (c) does not contain any other controlled drug; and
+- (d) does not contain a psychoactive substance (as defined in [section 9](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013)
 
 **container**, in relation to a controlled drug, means the bottle, jar, box, packet, or other receptacle that contains or is to contain the drug, not being a capsule, cachet, or other article in which a controlled drug is or is to be administered; but, where any such receptacle is or is to be contained in another receptacle, does not include the latter receptacle
 
@@ -128,6 +135,7 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **CBD product**: inserted, on 7 September 2017, by [regulation 4](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371408) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 - Regulation 2(1) **controlled drug prescriber**: inserted, on 1 July 2014, by [regulation 4(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **dentist**: revoked, on 1 July 2014, by [regulation 4(1)(a)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **designated pharmacist prescriber**: revoked, on 1 July 2014, by [regulation 4(1)(b)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
@@ -498,6 +506,21 @@ provided that the Director-General may, at his or her discretion, remit the whol
 
 (2) Any person who is licensed under these regulations to cultivate a prohibited plant may possess the seed and fruit of that plant in the manner and for the purpose expressed or implied in that licence.
 
+<a id="DLM7441804"></a>
+
+#### 14A Authority to import CBD products
+
+A medical practitioner, a person who holds a licence to operate a pharmacy under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), or a person who holds a licence to deal in controlled drugs under the Act may—
+
+- (a) import a CBD product; and
+- (b) possess or supply a CBD product that the person imports.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 7 September 2017, by [regulation 5](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371411) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
+
+</details>
+
 <a id="DLM55352"></a>
 
 #### 15 Hospitals and other institutions
@@ -689,11 +712,13 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 (2) However, the approval of the Minister under subclause (1) is not required for the supply, administration, or prescribing of—
 
 - (a) cocaine, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436582) of Schedule 1 of the Act for the time being applies in relation to cocaine:
-- (b) morphine or opium, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436594) of Part 1 of Schedule 2 of the Act for the time being applies in relation to morphine or opium.
+- (b) morphine or opium, or anything to which any of [clauses 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436594) of Part 1 of Schedule 2 of the Act for the time being applies in relation to morphine or opium:
+- (c) a CBD product.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22: replaced, on 11 October 2001, by regulation 9 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
+- Regulation 22(2)(c): inserted, on 7 September 2017, by [regulation 6](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371413) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 
 </details>
 
@@ -897,7 +922,15 @@ provided that in cases of emergency a controlled drug may be supplied without th
   - pholcodine linctus, strong:
 - (c) *\[Revoked\]*
 - (d) any controlled drug for the time being named or described in [Part 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436749) of Schedule 3 of the Act:
-- (e) a preparation of pseudoephedrine as described in paragraph (b) of the definition of partially exempted drug.
+- (e) a preparation of pseudoephedrine as described in paragraph (b) of the definition of partially exempted drug:
+- (f) a CBD product.
+
+(4A) This regulation does not apply in respect of the possession of a product by a person who holds a licence to operate a pharmacy under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789) if the product—
+
+- (a) contains cannabidiol; and
+- (b) contains no more than 27 milligrams of tetrahydrocannabinol per millilitre of the product; and
+- (c) has consent for distribution under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789); and
+- (d) requires refrigeration to ensure its efficacy.
 
 (5) For the purposes of subclauses (1) and (3), **building** includes a room in a building:
 
@@ -918,6 +951,8 @@ provided that a room shall be deemed to be attended—
 - Regulation 28(4)(c): revoked, on 11 October 2001, by regulation 11 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 28(4)(d): inserted, on 19 May 1978, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 - Regulation 28(4)(e): inserted, on 15 October 2004, by regulation 7 of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 28(4)(f): inserted, on 7 September 2017, by [regulation 7(1)](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371414) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
+- Regulation 28(4A): inserted, on 7 September 2017, by [regulation 7(2)](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371414) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 - Regulation 28(6): revoked, on 19 May 1978, by regulation 3(2) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 
 </details>
@@ -934,6 +969,8 @@ provided that a room shall be deemed to be attended—
 
 - (a) on a paper form provided by the Director-General and completed in the handwriting of the controlled drug prescriber; or
 - (b) on a paper form that is electronically generated by the controlled drug prescriber from an approved system.
+
+(1A) However, subclause (1) does not apply in respect of a prescription for the supply of a CBD product.
 
 (2) Notwithstanding subclause (1), a prescription for the supply of methadone given by a medical practitioner working in a place for the time being specified by the Minister under [section 24(7)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act may also be in any paper form approved by the Director-General.
 
@@ -977,6 +1014,7 @@ provided that a room shall be deemed to be attended—
 <details><summary>Amendment history</summary>
 
 - Regulation 29: replaced, on 1 July 2014, by [regulation 9](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156056) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 29(1A): inserted, on 7 September 2017, by [regulation 8](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371415) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 
 </details>
 
@@ -1045,7 +1083,7 @@ provided that a room shall be deemed to be attended—
 - (a) the first occasion being not more than 7 days after the date of prescription; and
 - (b) the second occasion being not more than 7 days after the termination of that interval.
 
-(2) In the case of a controlled drug supplied pursuant to a direction under subclause (1), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the medical practitioner or nurse practitioner, must not be greater than a quantity sufficient for use for a period of 1 month.
+(2) In the case of a controlled drug supplied pursuant to a direction under subclause (1), the total quantity supplied, having regard to the dose and frequency of dose or the directions of the medical practitioner or nurse practitioner, must not be greater than a quantity sufficient for use for a period of 1 month or, in the case of a CBD product, 3 months.
 
 (3) A medical practitioner or nurse practitioner who signs a prescription for a Class C controlled drug may direct on the prescription that the drug be supplied on not more than 3 occasions, which, unless specified otherwise, are to be at monthly intervals.
 
@@ -1065,6 +1103,7 @@ provided that a room shall be deemed to be attended—
 <details><summary>Amendment history</summary>
 
 - Regulation 31A: inserted, on 1 July 2014, by [regulation 11](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156064) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 31A(2): amended, on 7 September 2017, by [regulation 9](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371416) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 
 </details>
 
@@ -1379,9 +1418,12 @@ provided that—
 
 (2) Nothing in this Part shall apply in respect of any exempted drug, or any controlled drug for the time being named or described in any of [Parts 2 to 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436727) of Schedule 3 of the Act.
 
+(3) Nothing in this Part applies in respect of a CBD product.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 48(2): replaced, on 3 January 1980, by regulation 5(1) of the Misuse of Drugs Regulations 1977, Amendment No 3 (SR 1979/274).
+- Regulation 48(3): inserted, on 7 September 2017, by [regulation 10](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371417) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 
 </details>
 
@@ -1689,6 +1731,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Misuse of Drugs Amendment Regulations 2017](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371400) (LI 2017/198)
 
 [Misuse of Drugs Amendment Regulations (No 2) 2016](../2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md#DLM6918614) (LI 2016/185)
 
