@@ -10,9 +10,9 @@ gazetted: "1998-07-23"
 
 # Resource Management (Marine Pollution) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/208/en/2014-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/208/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2014
+**Version as at:** 8 September 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 360(1)(a) and (ha) to (hh)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [section 360(1)(a) and (ha) to (hh)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -196,9 +196,9 @@ The following substances are harmful substances for the purposes of the definiti
 
 #### 5 Assessment criteria
 
-(1) Every application under [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the Act for a coastal permit to dump any waste or other matter specified in [regulation 4(2)](#DLM253769) must include the information specified in Part 1 of Schedule 3.
+(1) Every application under [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the Act for a coastal permit to dump any waste or other matter specified in [regulation 4(2)](#DLM253769) must include the information specified in [Part 1](#DLM2172012) of Schedule 3.
 
-(2) The consent authority must, when considering an application under [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the Act for a coastal permit for any waste or other matter specified in [regulation 4(2)](#DLM253769), have regard to the matters set out in Parts 1 and 2 of Schedule 3 in addition to any other requirement of [sections 104](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355) and [138A](../../../act/public/1991/69-resource-management-act-1991.md#DLM235273) of the Act.
+(2) The consent authority must, when considering an application under [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the Act for a coastal permit for any waste or other matter specified in [regulation 4(2)](#DLM253769), have regard to the matters set out in [Parts 1](#DLM2172012) and [2](#DLM2172014) of Schedule 3 in addition to any other requirement of [sections 104](../../../act/public/1991/69-resource-management-act-1991.md#DLM234355) and [138A](../../../act/public/1991/69-resource-management-act-1991.md#DLM235273) of the Act.
 
 <a id="DLM253772"></a>
 
@@ -296,7 +296,7 @@ Any person may, in the coastal marine area, discharge from any ship carrying in 
 
 (2) Despite subclause (1), a rule may be included in a regional coastal plan or a proposed regional coastal plan if the rule—
 
-- (a) relates to discharges of Grade A treated sewage in the internal waters of Fiordland (as defined in [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977); and
+- (a) relates to discharges of Grade A treated sewage in the internal waters of Fiordland (as defined in [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977); and
 - (b) restricts where those discharges may take place, being a distance of at least 100 metres from a marine farm; and
 - (c) does not relate to vessels operated by the New Zealand Defence Force.
 
@@ -376,7 +376,13 @@ Except as provided in [regulation 13A](#DLM6248638), the discharge of garbage in
 
 (1) Any person may discharge in the coastal marine area, from a ship or offshore installation, clean ballast water or segregated ballast water.
 
-(2) This regulation does not authorise the discharge of clean ballast water or segregated ballast water in contravention of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), regulations made under that Act, or import health standards made under [section 20](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315278) of that Act.
+(2) This regulation does not authorise the discharge of clean ballast water or segregated ballast water in contravention of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), regulations made under that Act, or import health standards made under [section 20](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315278) of that Act or in contravention of [section 246B](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM7443422) of the Maritime Transport Act 1994 or rules made under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(2): amended, on 8 September 2017, by [section 88](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388544) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM253790"></a>
 
@@ -549,7 +555,7 @@ Heartcut distillate oil
 
 ## Schedule 3 Assessment of waste or other matter
 
-r 5
+[r 5](#DLM253771)
 
 <a id="DLM2172012"></a>
 
@@ -706,6 +712,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Resource Management (Marine Pollution) Amendment Regulations 2014](../2014/248-resource-management-marine-pollution-amendment-regulations-2014.md#DLM6198745) (LI 2014/248)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 88](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388544)
 
 [Resource Management (Marine Pollution) Amendment Regulations 2011](../2011/149-resource-management-marine-pollution-amendment-regulations-2011.md#DLM3739800) (SR 2011/149)
 
