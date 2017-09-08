@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 8 September 2017
 
 **Assent:** 26 August 1993
 
@@ -1328,7 +1328,18 @@ An importer of risk goods must—
 
 (2) The person in charge of any such craft shall, if so required by an inspector, pay a bond for such amount not exceeding $10,000 as the inspector may require to secure due compliance with subsection (1)(b).
 
+(3) The person is deemed to have an inspector's permission to discharge ballast water into New Zealand waters if the person has complied with rules made under [section 388](../1994/104-maritime-transport-act-1994.md#DLM338336) of the Maritime Transport Act 1994.
+
+(4) In subsection (3), **ballast water** and **New Zealand waters** have the meanings given to them in the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
+
 1967 No 50 s 18
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): inserted, on 8 September 2017, by [section 19](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388212) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 18(4): inserted, on 8 September 2017, by [section 19](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388212) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM315275"></a>
 
