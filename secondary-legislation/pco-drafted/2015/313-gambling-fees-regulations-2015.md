@@ -10,7 +10,9 @@ gazetted: "2015-12-10"
 
 # Gambling (Fees) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2015-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 September 2017
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 7th day of December 2015
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Department of Internal Affairs.
 
 Pursuant to [section 370](../../../act/public/2003/51-gambling-act-2003.md#DLM210731) of the Gambling Act 2003, Her Excellency the Administrator of the Government makes the following regulations, acting—
 
@@ -68,7 +76,21 @@ These regulations come into force on 1 February 2016.
   - (i) it owns or leases; and
   - (ii) are mainly for the use of club members.
 
+(1A) In [regulations 19A to 19E](#DLM7444911),—
+
+**actual application costs** means the actual costs, determined in accordance with [regulation 19E](#DLM7444915), incurred by the Gambling Commission in processing and considering an application for renewal of a casino venue licence under [section 135](../../../act/public/2003/51-gambling-act-2003.md#DLM209307) of the Act
+
+**adjustment fee** means the adjustment fee for an application to renew a casino venue licence that is payable under [regulation 19C](#DLM7444913) at the amount determined under regulation 19C(3)
+
+**initial application fee** means the initial fee for an application to renew a casino venue licence set out in [Part 3A](#DLM6673448) of Schedule 2.
+
 (2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1A): inserted, on 8 September 2017, by [regulation 4](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427132) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
 
 <a id="DLM6673480"></a>
 
@@ -279,7 +301,134 @@ where—
 
 (3) In subclause (2), a gaming machine is **operated** if the electronic monitoring system records a change in the gaming machine's electronic turnover meter.
 
-### Casino fees
+### Casino venue licence renewal application fees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 September 2017, by [regulation 5](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427139) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+<a id="DLM7444911"></a>
+
+#### 19A When fees payable
+
+(1) The initial application fee must be paid at the time an application for the renewal of a casino venue licence is made.
+
+(2) If an adjustment fee is payable under [regulation 19C](#DLM7444913), it must be paid on or before the due date specified in the invoice issued under regulation 19C(2)(b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 8 September 2017, by [regulation 5](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427139) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+<a id="DLM7444912"></a>
+
+#### 19B Refund of fee if actual application costs less than initial application fee
+
+(1) This regulation applies if the actual application costs are less than the initial application fee.
+
+(2) If this regulation applies, the Secretary must, as soon as practicable after the Gambling Commission has issued a decision on the application for renewal of the casino venue licence, refund to the applicant the difference between—
+
+- (a) the initial application fee; and
+- (b) the actual application costs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19B: inserted, on 8 September 2017, by [regulation 5](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427139) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+<a id="DLM7444913"></a>
+
+#### 19C Adjustment fee payable if actual application costs exceed initial application fee
+
+(1) This regulation applies if the actual application costs exceed the amount of the initial fee.
+
+(2) If this regulation applies,—
+
+- (a) an adjustment fee is payable; and
+- (b) the Secretary must, as soon as practicable after the Gambling Commission has issued a decision on the application for renewal of the casino venue licence, issue an invoice to the applicant for the amount of the adjustment fee.
+
+(3) The amount of the adjustment fee is the lesser of—
+
+- (a) the maximum adjustment fee set out in [Part 3A](#DLM7444931) of Schedule 2; and
+- (b) the difference between—
+  - (i) the actual application costs; and
+  - (ii) the initial application fee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19C: inserted, on 8 September 2017, by [regulation 5](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427139) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+<a id="DLM7444914"></a>
+
+#### 19D Penalty for late payment of adjustment fee
+
+(1) If an adjustment fee is not paid within 20 working days after the date for payment referred to in [regulation 19A(2)](#DLM7444911), subclause (2) applies.
+
+(2) If this subclause applies, a penalty of 5% of that unpaid fee must be added to the amount due unless the Secretary considers that imposing a penalty would be unreasonable or inappropriate.
+
+(3) If the adjustment fee remains unpaid at the end of the month following the month in which liability for the penalty first arose, or at the end of any subsequent month, subclause (4) applies.
+
+(4) If this subclause applies, a further penalty of 5% of the unpaid adjustment fee and any previous penalties must be added to the amount due at the end of each of those months unless the Secretary considers that imposing a further penalty would be unreasonable or inappropriate.
+
+(5) The applicant must pay any penalty imposed under this regulation to the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19D: inserted, on 8 September 2017, by [regulation 5](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427139) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+<a id="DLM7444915"></a>
+
+#### 19E How actual application costs are calculated
+
+(1) The actual application costs are the following expenses incurred by the Gambling Commission in relation to an application for renewal of a casino venue licence:
+
+- (a) Chief Gambling Commissioner’s fees:
+- (b) other Gambling Commissioners’ fees:
+- (c) secretariat fees:
+- (d) legal fees:
+- (e) external expert fees:
+- (f) transcriptionist fees:
+- (g) out-of-town travel expenses fees (which cover accommodation, transportation (other than flights), and meals):
+- (h) the cost of flights for Gambling Commissioners, secretariat officials, legal advisers, and external experts to attend hearings or meetings:
+- (i) the cost of hiring a venue for the public hearings:
+- (j) the cost of advertising for the public hearings.
+
+(2) For each of the expenses in subclause (1)(a) to (f),—
+
+- (a) the daily rate at which an expense must be calculated is set out in [Schedule 3](#DLM7444936); and
+- (b) the number of days for which the daily rate applies is the total whole number of full days, and part days, for which,—
+  - (i) in relation to the expenses in subclause (1)(a) and (b), the relevant person worked on the application; and
+  - (ii) in relation to the expenses in subclause (1)(c) to (f), the relevant service was provided in relation to the application.
+
+(3) For the expense in subclause (1)(g),—
+
+- (a) the fee is incurred by the Gambling Commission for each Gambling Commissioner, secretariat official, legal adviser, and external expert who attends a hearing or meeting in relation to an application that requires that person to travel away from the person’s usual place of business; and
+- (b) the daily rate at which the expense must be calculated is set out in [Schedule 3](#DLM7444936); and
+- (c) the number of days for which the daily rate applies is the total whole number of full days, or part days, on which the person was away from the person’s usual place of business, or was travelling to or from the place where the hearing or meeting was held.
+
+(4) For each of the expenses in subclause (1)(h) to (j), the amount of the expense is the actual amount incurred by the Gambling Commission.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19E: inserted, on 8 September 2017, by [regulation 5](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427139) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+### Other casino fees
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 8 September 2017, by [regulation 6](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427146) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
 
 <a id="DLM6673467"></a>
 
@@ -298,11 +447,18 @@ where—
 
 #### 21 Penalty for late payment of casino operator's annual fee
 
-(1) If an instalment payable in respect of a casino operator's annual fee, or any part of that instalment, is not paid within 20 working days after the date for payment set out in [regulation 20(1) or (2)](#DLM6673467), a penalty of 5% of that unpaid instalment may be added to the amount due.
+(1) If an instalment payable in respect of a casino operator's annual fee, or any part of that instalment, is not paid within 20 working days after the date for payment set out in [regulation 20(1) or (2)](#DLM6673467), a penalty of 5% of that unpaid instalment must be added to the amount due unless the Secretary considers that imposing a penalty would be unreasonable or inappropriate.
 
-(2) If the instalment remains unpaid at the end of the month following the month in which liability for the penalty first arose, or at the end of any subsequent month, a further penalty (of 5% of the unpaid instalment and any previous penalties) may be added to the amount due at the end of each of those months.
+(2) If the instalment remains unpaid at the end of the month following the month in which liability for the penalty first arose, or at the end of any subsequent month, a further penalty (of 5% of the unpaid instalment and any previous penalties) must be added to the amount due at the end of each of those months unless the Secretary considers that imposing a further penalty would be unreasonable or inappropriate.
 
 (3) The casino operator must pay any penalty imposed under this regulation to the Secretary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): amended, on 8 September 2017, by [regulation 7(1)](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427148) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+- Regulation 21(2): amended, on 8 September 2017, by [regulation 7(2)](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427148) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
 
 ### Appeal fees
 
@@ -321,7 +477,13 @@ The fees set out in [Part 6](#DLM6673469) of Schedule 2 must be paid,—
 
 #### 23 Fees exclusive of GST
 
-The fees payable under these regulations are exclusive of goods and services tax.
+The fees payable under, and any amounts referred to in, these regulations are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: amended, on 8 September 2017, by [regulation 8](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427149) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
 
 ### Revocation
 
@@ -351,7 +513,14 @@ There are no transitional, savings, or related provisions relating to these regu
 
 ## Schedule 2 Fees
 
-[rr 5](#DLM6673482), [6](#DLM6673435), [7](#DLM6673485), [8(1)](#DLM6673445), [9(2)](#DLM6673442), [15(1)](#DLM6673453), [16(1)](#DLM6673450), [18](#DLM6673491), [19(2)](#DLM6673456), [20](#DLM6673467), [22](#DLM6673495)
+[rr 3(1A)](#DLM6673603), [5](#DLM6673482), [6](#DLM6673435), [7](#DLM6673485), [8(1)](#DLM6673445), [9(2)](#DLM6673442), [15(1)](#DLM6673453), [16(1)](#DLM6673450), [18](#DLM6673491), [19(2)](#DLM6673456), [19C(3)](#DLM7444913), [20](#DLM6673467), [22](#DLM6673495)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 8 September 2017, by [regulation 9(1)](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427150) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+- Schedule 2 heading: amended, on 8 September 2017, by [regulation 9(2)](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427150) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
 
 <a id="DLM6673438"></a>
 
@@ -423,6 +592,21 @@ There are no transitional, savings, or related provisions relating to these regu
 | Notification under [section 54](../../../act/public/2003/51-gambling-act-2003.md#DLM208601) or [71](../../../act/public/2003/51-gambling-act-2003.md#DLM208623) of the Act related to key persons | 565.33 |
 | Notification under [section 54](../../../act/public/2003/51-gambling-act-2003.md#DLM208601) or [71](../../../act/public/2003/51-gambling-act-2003.md#DLM208623) of the Act not related to key persons | 169.00 |
 
+<a id="DLM7444931"></a>
+
+### Part 3A Casino venue licence renewal application fees
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3A: inserted, on 8 September 2017, by [regulation 9(3)](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427150) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+| **Matter in respect of which fee is payable** | **Fee ($) (excluding GST)** |
+| --- | --- |
+| Initial application fee for renewal of casino venue licence | 143,008.00 |
+| Maximum adjustment fee for renewal of casino venue licence | 30,905.00 |
+
 <a id="DLM6673642"></a>
 
 ### Part 4 Casino operator’s annual fee
@@ -489,43 +673,48 @@ There are no transitional, savings, or related provisions relating to these regu
 | One-day hearing | 400.00 |
 | Half-day and part half-day hearing (after first day) | 400.00 |
 
+<a id="DLM7444936"></a>
+
+## Schedule 3 Daily rates for expenses in consideration of casino venue licence renewal application
+
+[r 19E](#DLM7444915)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 8 September 2017, by [regulation 10](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427116) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
+
+</details>
+
+| **Matter in respect of which expense is incurred** | **Daily rate ($) (excluding GST)** |
+| --- | --- |
+| Chief Gambling Commissioner’s fee | 750.00 |
+| Other Gambling Commissioners’ fee | 475.00 |
+| Secretariat fee | 500.00 |
+| Legal fee | 3,120.00 |
+| External expert fee | 1,500.00 |
+| Transcriptionist fee | 2,500.00 |
+| Out-of-town travel expenses fee | 308.70 |
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6673648"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 February 2016, specify the fees payable to the Secretary for Internal Affairs to enable the recovery of the direct and indirect costs of the Secretary, the Gambling Commission, and the Police arising from their duties and responsibilities under the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496).
-
-These regulations revoke and replace the [Gambling (Fees) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md). In the main, they carry over the substance of the revoked regulations.
-
-The principal changes from the revoked regulations include the following:
-
-- the structure of the new regulations groups together all of the regulations relating to particular types of fees; and
-- *[Schedule 2](#DLM6673433)*, which sets out the rates of the fees, is divided into 6 Parts based on types of fee; and
-- some of the application fees and annual fees are increased, while others remain the same or decrease; and
-- a fee for amendments to class 3 operator’s licences is removed; and
-- the application fees for a class 4 venue licence and a class 4 operator’s licence in the new regulations are flat fees that do not vary depending on the length of the term of the licence granted or renewed; and
-- the venue annual fee per gaming machine for class 4 licence holders will increase each financial year on 1 July, and calculations of this fee and any refunds or additional fees payable following amendments to licences take into account the annual increase to the rate of fee; and
-- there is to be a different rate of venue annual fee for class 4 licence holders that are small clubs as opposed to other corporate societies, and a corresponding definition of small club is included; and
-- the new regulations provide for a refund of the class 4 venue annual fee if a corporate society becomes a small club and for an additional payment of the fee if a corporate society ceases to be a small club during the period of its licence; and
-- the monitoring fee is renamed the daily monitoring and licensing systems fee; and
-- there is to be no change to the casino operator's annual fee after the first 12-month period after the commencement of these regulations; and
-- the fees in the new regulations are exclusive of goods and services tax.
-
-**Regulatory impact statement**
-
-The Department of Internal Affairs produced a regulatory impact statement on 29 August 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.dia.govt.nz/Resource-material-Regulatory-Impact-Statements-Index
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 December 2015.
 
-These regulations are administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Gambling (Fees) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Gambling (Fees) Amendment Regulations 2017](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427124) (LI 2017/264)
