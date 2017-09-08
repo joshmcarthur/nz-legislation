@@ -10,9 +10,9 @@ gazetted: "1999-08-12"
 
 # Maritime Transport (Marine Protection Conventions) Order 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/263/en/2014-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/263/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2014
+**Version as at:** 8 September 2017
 
 Sian Elias, Administrator of the Government
 
@@ -56,12 +56,14 @@ Each of the following conventions is a marine protection convention for the purp
 - (b) International Convention for the Prevention of Pollution from Ships, 1973:
 - (c) International Convention on Civil Liability for Oil Pollution Damage, 1992:
 - (d) International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992:
+- (da) International Convention for the Control and Management of Ships' Ballast Water and Sediments, 2004:
 - (e) The United Nations Convention on the Law of the Sea:
 - (f) Protocol Relating to Intervention on the High Seas in Cases of Pollution by Substances other than Oil, 1973:
 - (g) International Convention on Civil Liability for Bunker Oil Pollution Damage, 2001.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(da): inserted, on 8 September 2017, by [section 87](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388543) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 3(f): inserted, on 18 September 2014, by [clause 4](../2014/277-maritime-transport-marine-protection-conventions-amendment-order-2014.md#DLM6202408) of the Maritime Transport (Marine Protection Conventions) Amendment Order 2014 (LI 2014/277).
 - Clause 3(g): inserted, on 18 September 2014, by [clause 4](../2014/277-maritime-transport-marine-protection-conventions-amendment-order-2014.md#DLM6202408) of the Maritime Transport (Marine Protection Conventions) Amendment Order 2014 (LI 2014/277).
 
@@ -111,3 +113,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Maritime Transport (Marine Protection Conventions) Amendment Order 2014](../2014/277-maritime-transport-marine-protection-conventions-amendment-order-2014.md#DLM6202400) (LI 2014/277)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 87](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388543)
