@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 8 September 2017
 
 **Assent:** 17 November 1994
 
@@ -104,6 +104,8 @@ An Act—
 **Articles of Agreement** means an agreement between an employer and 1 or more seafarers setting out the terms and conditions of the seafarers’ employment
 
 **Authority** means the authority continued by [section 429](#DLM338397)
+
+**ballast water** has the meaning given to it in [section 246A(1)](#DLM7443418)
 
 **commercial ship** means a ship that is not—
 
@@ -332,6 +334,7 @@ and includes a consular officer of New Zealand in any other country
 
 - Section 2(1) **all practicable steps**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **Authority**: substituted, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) **ballast water**: inserted, on 8 September 2017, by [section 86(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **demise charter**: inserted, on 15 December 2005, by [section 3](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362221) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) **Director**: amended, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **harbour**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -5810,6 +5813,22 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 </details>
 
+<a id="DLM7443405"></a>
+
+#### 197A Regulations may impose ballast water management levy
+
+(1) The Governor-General may from time to time, by Order in Council, make regulations imposing a ballast water management levy on ships, as defined in [section 246A(3)(a)](#DLM7443418), that discharge ballast water from outside New Zealand waters into New Zealand waters or the exclusive economic zone.
+
+(2) The purpose of the levy is to wholly or partly fund administration, inspection, and enforcement services relating to the control and management of ballast water.
+
+(3) [Sections 191(3) to 197](#DLM336772) apply with all necessary modifications to regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 197A: inserted, on 8 September 2017, by [section 86(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
 ### Coastal shipping
 
 <a id="DLM336787"></a>
@@ -6609,10 +6628,10 @@ and **to discharge** and **discharged** have corresponding meanings
 
 **marine protection product** means—
 
-- (a) anything that comprises, or is intended to comprise, any part of a ship, offshore installation, or pipeline, or that is or is intended to be installed on or fitted or supplied to a ship, offshore installation, or pipeline for the purpose of preventing, limiting, or controlling a discharge or the escape of a harmful substance, including (but not limited to)—
-  - (i) any plant or equipment that treats or is intended to treat a harmful substance; and
-  - (ii) any plant or equipment that monitors or is intended to monitor the discharge or escape of a harmful substance; and
-- (b) any substance used or intended to be used for the dispersal or emulsification of a harmful substance in the sea;—
+- (a) anything that comprises, or is intended to comprise, any part of a ship, offshore installation, or pipeline, or that is or is intended to be installed on or fitted or supplied to a ship, offshore installation, or pipeline for the purpose of preventing, limiting, or controlling a discharge or the escape of a harmful substance or ballast water, including (but not limited to)—
+  - (i) any plant or equipment that treats or is intended to treat a harmful substance or ballast water; and
+  - (ii) any plant or equipment that monitors or is intended to monitor the discharge or escape of a harmful substance or ballast water; and
+- (b) any substance used or intended to be used for the dispersal or emulsification of a harmful substance or ballast water in the sea;—
 
 and includes anything that is specified as a marine protection product for the purposes of this definition by the marine protection rules
 
@@ -6638,6 +6657,10 @@ and includes anything that is specified as a marine protection product for the p
 
 <details><summary>Amendment history</summary>
 
+- Section 225 **marine protection product**  paragraph (a): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 225 **marine protection product**  paragraph (a)(i): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 225 **marine protection product**  paragraph (a)(ii): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 225 **marine protection product**  paragraph (b): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 225 **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 **pollution incident**: amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -7108,6 +7131,164 @@ the Crown may recover as a debt from the agent of the ship such amount of that f
 <details><summary>Amendment history</summary>
 
 - Section 246(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="DLM7443417"></a>
+
+## Part 19A Protection of marine environment from ballast water
+
+<details><summary>Amendment history</summary>
+
+- Part 19A: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
+<a id="DLM7443418"></a>
+
+#### 246A Meaning of ballast water, convention, and ship
+
+(1) **Ballast water** means water with its suspended matter taken on board a ship to control the ship's trim, list, draught, stability, or stresses.
+
+(2) **Convention**  means the International Convention for the Control and Management of Ships' Ballast Water and Sediments, 2004, in—
+
+- (a) this section; and
+- (b) [sections 271(2)(ca)](#DLM337602), [272(1)(aa)](#DLM337603), and [388(n)](#DLM338336).
+
+(3) **Ship**—
+
+- (a) means a ship within the meaning of the convention, in [sections 197A](#DLM7443405), [246B to 246D](#DLM7443422), [271(2)(ca)](#DLM337602), [388(n)](#DLM338336), [396(3)(aa)](#DLM338349), [397(2)(ca), and 397(3)](#DLM338350):
+- (b) includes a ship within the meaning of the convention, in [sections 396(1)(c) and (3)(c)](#DLM338349) and [397(1) and (2)(d) to (g)](#DLM338350).
+
+<details><summary>Amendment history</summary>
+
+- Section 246A: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
+<a id="DLM7443422"></a>
+
+#### 246B Discharge from ships
+
+(1) Ballast water may be discharged from a ship only in accordance with the applicable marine protection rules.
+
+(2) Subsection (1) applies to—
+
+- (a) a ship in—
+  - (i) the territorial sea of New Zealand; or
+  - (ii) the internal waters of New Zealand; or
+  - (iii) the exclusive economic zone of New Zealand; and
+- (b) a ship that is a New Zealand ship in the sea beyond the outer limits of the exclusive economic zone of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 246B: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
+<a id="DLM7443423"></a>
+
+#### 246C Offence
+
+(1) This section applies if ballast water is discharged from a ship in breach of [section 246B](#DLM7443422).
+
+(2) The master or owner of the ship commits an offence.
+
+(3) A person who is not the master or owner of the ship and who causes intentional damage resulting in the discharge of the ballast water commits an offence.
+
+(4) A person who commits an offence under this section is liable to—
+
+- (a) imprisonment for a term not exceeding 2 years; or
+- (b) a fine or fines as follows:
+  - (i) a fine not exceeding $200,000; and
+  - (ii) if the offence is a continuing one, a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+
+(5) [Section 246](#DLM337314) applies as if the reference to [section 237](#DLM337302) were a reference to this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 246C: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
+<a id="DLM7443424"></a>
+
+#### 246D Defences
+
+(1) This section sets out defences to proceedings for an offence against [section 246C](#DLM7443423).
+
+(2) The defendant has a defence if the defendant proves that the discharge—
+
+- (a) was for the purpose of saving life; and
+- (b) was a reasonable step to take to achieve the purpose.
+
+(3) The defendant has a defence if the defendant proves that the discharge—
+
+- (a) was for the purpose of securing the safety of a ship; and
+- (b) was a reasonable step to take to achieve the purpose.
+
+(4) The defendant has a defence if the defendant proves that—
+
+- (a) the ballast water escaped as a consequence of damage to—
+  - (i) a ship or its equipment; or
+  - (ii) apparatus other than a ship used in connection with marine operations; or
+  - (iii) a pipeline; and
+- (b) the damage did not result from the defendant's negligence or deliberate act; and
+- (c) as soon as practicable after the damage occurred, all reasonable steps were taken—
+  - (i) to prevent the escape; or
+  - (ii) if the escape could not be prevented, to minimise the escape.
+
+<details><summary>Amendment history</summary>
+
+- Section 246D: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
+<a id="DLM7443425"></a>
+
+#### 246E Director's powers
+
+(1) The Director may investigate a discharge or escape of ballast water.
+
+(2) For the purposes of carrying out the investigation, the Director may—
+
+- (a) make inquiries of a person who the Director has reason to believe is in possession of information that may assist in establishing the cause of the discharge or escape:
+- (b) issue a summons requiring a person to—
+  - (i) attend at the time and place specified in the summons:
+  - (ii) give evidence:
+  - (iii) produce documents or things in his or her possession or control that are relevant to the subject of the investigation:
+- (c) remove a document from the place where it is kept and take possession of it for a period of time that is reasonable in the circumstances:
+- (d) require a person to reproduce in a usable form information recorded or stored on a document, electronically or otherwise, or allow the Director to reproduce it:
+- (e) prohibit or restrict access by persons or classes of persons to the site of the discharge or escape to which the investigation relates, if the Director believes on reasonable grounds that prohibiting or restricting access is necessary to—
+  - (i) preserve or record evidence; or
+  - (ii) prevent any thing involved in the discharge or escape being tampered with, altered, mutilated, or destroyed:
+- (f) seize, detain, remove, preserve, protect, or test any thing that the Director believes on reasonable grounds may assist in establishing the cause of the discharge or escape.
+
+(3) The Director may authorise a person to carry out an action described in subsection (2).
+
+(4) [Section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) of the Commissions of Inquiry Act 1908 applies to a summons under this section.
+
+**Definition for this section**
+
+(5) In this section, **document** means a document in any form, electronic or otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 246E: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
+<a id="DLM7443427"></a>
+
+#### 246F Person subject of exercise of Director's powers
+
+(1) A person required to do anything under [section 246E(2)](#DLM7443425) has the same privileges and immunities as a person giving evidence before a commission of inquiry has under [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161) of the Commissions of Inquiry Act 1908.
+
+(2) A person required to do anything under [section 246E(2)](#DLM7443425) who fails, without reasonable cause, to do it commits an offence and is liable to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 246F: inserted, on 8 September 2017, by [section 86(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -7846,6 +8027,7 @@ United Nations Convention on the Law of the Sea art 230
 - (a) the condition of the ship or marine protection product does not correspond substantially with the particulars of any document relating to the ship or marine protection product; or
 - (b) the ship or marine protection product has been materially altered without the sanction of the State that issued or approved the document; or
 - (c) the ship is not fit to proceed to sea without presenting an unreasonable threat of harm to the marine environment; or
+- (ca) for a document issued under the convention, the ship cannot discharge ballast water without presenting a threat of harm to the environment, human health, property, or resources (**convention** and **ship** having the meanings given to them in [section 246A(2) and (3)(a)](#DLM7443418)); or
 - (d) any provision or condition of the document is not being met.
 
 (3) [Sections 269](#DLM337600), [270](#DLM337601), [272](#DLM337603), [273](#DLM337604), [274](#DLM337605), [275](#DLM337606), [276](#DLM337607), [277](#DLM337610), [395](#DLM338348), and [406(b)](#DLM338363) shall not apply to any document to which this section relates.
@@ -7856,6 +8038,12 @@ United Nations Convention on the Law of the Sea art 230
 - (b) the crew of every ship referred to in paragraph (a):
 - (c) the marine protection products of every ship referred to in paragraph (a).
 
+<details><summary>Amendment history</summary>
+
+- Section 271(2)(ca): inserted, on 8 September 2017, by [section 86(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
+
 <a id="DLM337603"></a>
 
 #### 272 Suspension of marine protection documents or imposition of conditions
@@ -7863,6 +8051,7 @@ United Nations Convention on the Law of the Sea art 230
 (1) The Director may from time to time—
 
 - (a) suspend any marine protection document issued by the Director under this Act, or under any marine protection rules, or impose conditions in respect of any such marine protection document; or
+- (aa) suspend the recognition by the Director as a marine protection document of any document issued under the convention, or impose conditions on recognition, if he or she considers the action necessary in the interests of protecting the environment, human health, property, or resources (**convention** having the meaning given to it in [section 246A(2)](#DLM7443418)); or
 - (b) suspend the recognition by the Director as a marine protection document of any document issued by another person or organisation, or impose conditions in respect of such recognition,—
 
 if he or she considers such action necessary in the interests of protecting the marine environment and if he or she—
@@ -7892,6 +8081,7 @@ if he or she considers such action necessary in the interests of protecting the 
 
 <details><summary>Amendment history</summary>
 
+- Section 272(1)(aa): inserted, on 8 September 2017, by [section 86(7)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 272(1)(e)(v): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)(e)(vi): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -7978,8 +8168,8 @@ if he or she considers such action necessary in the interests of protecting the 
 
 (2) Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
-- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances and the person’s compliance history with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances:
-- (b) any conviction for any offence related to the discharge of harmful substances into the sea, whether or not—
+- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances or ballast water and the person’s compliance history with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances:
+- (b) any conviction for any offence related to the discharge of harmful substances or ballast water into the sea, whether or not—
   - (i) the conviction was in a New Zealand court; or
   - (ii) the offence was committed before the commencement of this Act:
 - (c) any conviction for any offence under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances.
@@ -8013,7 +8203,9 @@ if he or she considers such action necessary in the interests of protecting the 
 
 <details><summary>Amendment history</summary>
 
+- Section 276(2)(a): amended, on 8 September 2017, by [section 86(8)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 276(2)(b): amended, on 8 September 2017, by [section 86(9)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by [section 10](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362235) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 
@@ -10225,13 +10417,15 @@ The Minister may from time to time make marine protection rules for all or any o
   - (v) records to be kept in respect of activities involving harmful substances or any specified harmful substance:
 - (k) prescribing shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
 - (l) prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
-- (m) prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships.
+- (m) prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
+- (n) prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines.
 
 <details><summary>Amendment history</summary>
 
 - Section 388(ca): inserted, on 23 October 2013, by [section 64](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698940) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 388(i): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 388(l): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(n): inserted, on 8 September 2017, by [section 86(10)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -10409,7 +10603,9 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
   - (iii) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
   - (iv) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case; and
 - (ba) the risk to safety will not be significantly increased by the granting of the exemption; and
-- (c) the risk of harm to the marine environment will not be significantly increased by the granting of the exemption.
+- (c) the granting of the exemption will not significantly increase the risk of harm,—
+  - (i) for a marine protection rule on ballast water, to the environment, human health, property, or resources; or
+  - (ii) for any other marine protection rule, to the marine environment.
 
 (3) The number and nature of exemptions granted under subsection (1) shall be notified as soon as practicable in the *Gazette*.
 
@@ -10421,6 +10617,7 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 
 - Section 395(2)(a): amended, on 23 October 2013, by [section 67(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698944) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 395(2)(ba): inserted, on 23 October 2013, by [section 67(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698944) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 395(2)(c): replaced, on 8 September 2017, by [section 86(11)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -10434,17 +10631,28 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 - (b) is required to hold any marine protection document by this Act or any regulations or marine protection rules made under this Act; or
 - (c) operates, maintains, or services, or does any other act in respect of any ship, marine protection product, offshore installation, pipeline, transfer or reception facility—
 
-to undergo, or carry out, such inspections or audits, or both, as the Director considers necessary in the interests of protecting the marine environment from harm.
+to undergo, or carry out, such inspections or audits, or both, as the Director considers necessary in the interests of protecting the marine environment from harm or protecting the environment, human health, property, or resources from harm from ballast water.
 
-(2) The Director may in respect of any person described in subsection (1) carry out such inspections or audits, or both, as the Director considers necessary in the interests of protecting the marine environment from harm.
+(2) The Director may in respect of any person described in subsection (1) carry out such inspections or audits, or both, as the Director considers necessary in the interests of protecting the marine environment from harm or protecting the environment, human health, property, or resources from harm from ballast water.
 
 (3) For the purposes of any inspection or audit carried out in respect of any person under subsection (2), the Director may, in writing,—
 
 - (a) require that person to provide to the Director such information as the Director considers relevant to the inspection or audit:
+- (aa) for a ship, as defined in [section 246A(3)(a)](#DLM7443418), require the person to—
+  - (i) allow the Director to take a sample of the ship's ballast water:
+  - (ii) demonstrate to the Director the familiarity of the master or crew with essential procedures for the prevention of harm to the environment, human health, property, or resources from ballast water:
 - (b) require that person to demonstrate to the Director the familiarity of the master or crew with essential shipboard procedures for the prevention of marine pollution:
 - (c) require that person to demonstrate to the Director that any operational, maintenance, or servicing procedure in respect of a ship or marine protection product is capable of being carried out in a competent manner.
 
 1990 No 98 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 396(1): amended, on 8 September 2017, by [section 86(12)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 396(2): amended, on 8 September 2017, by [section 86(13)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 396(3)(aa): inserted, on 8 September 2017, by [section 86(14)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+</details>
 
 <a id="DLM338350"></a>
 
@@ -10463,13 +10671,17 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 - (a) there is an existing discharge from the ship of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
 - (b) there is likely to be a discharge from the ship of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
 - (c) ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (ca) in relation to ballast water, and ships as defined in [section 246A(3)(a)](#DLM7443418),—
+  - (i) there is an existing discharge from the ship of ballast water in breach of this Act; or
+  - (ii) there is likely to be a discharge from the ship of ballast water in breach of this Act; or
+  - (iii) ships of a particular class are likely to give rise to a discharge of ballast water in breach of this Act; or
 - (d) there has not been issued in respect of the ship or the marine protection product, as the case may be, a marine protection document as required by this Act or any regulations or marine protection rules made under this Act; or
 - (e) a marine protection document in respect of the ship or marine protection product, as the case may be, has expired; or
 - (f) any provision or condition of a marine protection document in respect of the ship, or marine protection product, as the case may be, is not being met; or
 - (g) the ship or the marine protection product presents an unreasonable threat of harm to the marine environment; or
 - (h) any conditions imposed under paragraph (b) or paragraph (d) of subsection (1) have not been complied with.
 
-(3) The powers under subsection (1) may also be exercised where the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures for the prevention of marine pollution.
+(3) The powers under subsection (1) may also be exercised where the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures for the prevention of marine pollution or essential procedures on a ship, as defined in [section 246A(3)(a)](#DLM7443418), for the prevention of harm to the environment, human health, property, or resources from ballast water.
 
 (4) Without limiting the generality of subsection (2), the Director may detain any ship to which [section 232](#DLM337292) applies if the owner of that ship has not provided a contract of insurance or other financial security in accordance with the provisions of that section.
 
@@ -10497,6 +10709,8 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 - Section 397(2)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)(b): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(2)(ca): inserted, on 8 September 2017, by [section 86(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 397(3): amended, on 8 September 2017, by [section 86(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 397(7): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(11): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -14784,6 +14998,8 @@ Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+Biosecurity Law Reform Act 2012 (2012 No 73): [section 86](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 279](../2012/24-search-and-surveillance-act-2012.md#DLM2137031), [280](../2012/24-search-and-surveillance-act-2012.md#DLM2137032)
 
