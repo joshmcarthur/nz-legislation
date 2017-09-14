@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2017-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 September 2017
 
 **Assent:** 13 September 2013
 
@@ -4174,18 +4174,13 @@ Nothing in [sections 17(2)](#DLM1419234), [23](#DLM1419244), [150](#DLM2843025),
 
 #### 245 Regulations providing for transitional matters and orderly implementation of Act
 
-(1) The Governor-General may, by Order in Council, make regulations—
+<details><summary>Amendment history</summary>
 
-- (a) prescribing transitional and savings provisions concerning the coming into force of this Act, which may be in addition to or in place of the transitional and savings provisions of this Part:
-- (b) providing that, subject to any conditions specified in the regulations, during a specified transitional period—
-  - (i) specified provisions of this Act or the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (including definitions) do not apply (or apply with modifications or additions or both):
-  - (ii) specified provisions repealed, amended, or revoked by this Act continue to apply (or apply with modifications or additions or both):
-- (c) providing for any other matters necessary for facilitating or ensuring an orderly implementation of this Act.
+- Section 245: repealed, on the close of 13 September 2017, by section 245(2).
 
-(2) On the close of the day that is 3 years after the commencement of [Part 3](#DLM1419255), this section is repealed and any regulations made under it that are still in force are revoked (except that those regulations continue to apply, as if not revoked, for the purposes of—
+</details>
 
-- (a) a patent application to which the regulations applied immediately before that revocation; and
-- (b) the bringing and completion of any application, request, notice, or other proceeding relating to the patent application, whether commenced before or after that revocation).
+*\[Repealed\]*
 
 <a id="DLM1419621"></a>
 
@@ -4465,20 +4460,19 @@ Any reference to the Commissioner, the Journal, or the Patent Office in a provis
 
 #### 267 Transitional power for Commissioner
 
-(1) The Commissioner may, for the purpose of facilitating the transition from the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) to this Act, do any of the following in connection with a patent application, other application, notice, or request originally made under the Patents Act 1953 and to which this Act now applies:
-
-- (a) exempt a person (on the terms and conditions (if any) that the Commissioner thinks fit) from any statutory requirement that applied or now applies to the application, notice, or request:
-- (b) give a person additional time to comply with a statutory requirement in respect of the application, notice, or request that previously did not apply.
-
-(2) In this section, **statutory requirement** means a requirement under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) or this Act, or under any regulations, orders, directions, or other matters made under either Act.
-
-(3) This section expires on close of the day that is 3 years after the commencement of this section.
-
 2017-09-14
 
 [Patents Act 2013](#DLM1419000)
 
 This section expires on close of the day that is 3 years after the commencement of this section. refer section 2(3) or section 2(2) if brought into force earlier by an OIC.
+
+<details><summary>Amendment history</summary>
+
+- Section 267: expired, on 14 September 2017, by section 267(3).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM7123300"></a>
 
@@ -5593,3 +5587,5 @@ Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-a
 [Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636432) (2016 No 89)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
+
+Patents Act 2013 (2013 No 68): [sections 245(2)](#DLM5516611), [267](#DLM1419650)
