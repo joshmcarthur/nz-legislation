@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2017-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 14 September 2017
 
 Silvia Cartwright, Governor-General
 
@@ -1846,11 +1846,23 @@ SR 1986/215 r 54
 
 (1) Commercial fishers must not use or have on board a fishing vessel any pot used to take blue cod unless the pot is constructed entirely of square steel mesh with inside dimensions of no less than 48 mm in width.
 
+(1A) However, if a commercial fisher is in quota management area 5,—
+
+- (a) subclause (1) does not apply; but
+- (b) the commercial fisher must not use or have on board a fishing vessel any pot used to take blue cod unless the pot is constructed entirely of square steel mesh with inside dimensions of no less than 54 mm in width.
+
+(1B) In subclause (1A), **quota management area 5** means the following fishery management areas (as defined in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act):
+
+- (a) fishery management area 5—Southland:
+- (b) fishery management area 6—Sub-Antarctic.
+
 (2) Commercial fishers must not use or have on board a fishing vessel any pot used to take octopus unless the entrance to the pot is covered and secured by a latch or similar device so that an octopus must force its way into the pot.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 79A: inserted, on 1 June 2009, by [regulation 10](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943315) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Regulation 79A(1A): inserted, on 14 September 2017, by [regulation 4](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395914) of the Fisheries (Commercial Fishing) Amendment Regulations 2017 (LI 2017/230).
+- Regulation 79A(1B): inserted, on 14 September 2017, by [regulation 4](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395914) of the Fisheries (Commercial Fishing) Amendment Regulations 2017 (LI 2017/230).
 
 </details>
 
@@ -2599,6 +2611,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2017](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395906) (LI 2017/230)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2016](../2016/135-fisheries-commercial-fishing-amendment-regulations-2016.md#DLM6864469) (LI 2016/135)
 
