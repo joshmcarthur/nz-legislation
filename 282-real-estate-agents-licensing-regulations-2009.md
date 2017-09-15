@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2017-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 15 September 2017
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -209,24 +209,36 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 
 <a id="DLM2375701"></a>
 
-#### 12 Prescribed qualification to obtain salesperson's, branch manager's, or agent's licence
+#### 12 Prescribed qualification to obtain salesperson’s, branch manager’s, or agent’s licence
 
-(1) The prescribed qualification that a person must hold before he or she is entitled to be licensed as a salesperson, a branch manager, or an agent is one of the following:
+(1) The prescribed qualification that a person must hold before he or she is entitled to be licensed is one of the following, completed within the period specified in subclause (2):
 
-- (a) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work:
-- (b) in the case of a person applying to be licensed as a salesperson, the National Certificate in Real Estate (Salesperson) (Level 4):
-- (c) in the case of a person applying to be licensed as a branch manager,—
-  - (i) version 3, or a later version, of the National Certificate in Real Estate (Branch Manager) (Level 5); or
-  - (ii) a Graduate Diploma in Business Studies (Real Estate) conferred by Massey University on or after 1 January 1992:
-- (d) in the case of a person applying to be licensed as an agent,—
-  - (i) a National Diploma in Real Estate (Agent) (Level 5); or
-  - (ii) a Graduate Diploma in Business Studies (Real Estate) conferred by Massey University on or after 1 January 1992.
+- (a) in the case of a person applying to be licensed as a salesperson,—
+  - (i) the National Certificate in Real Estate (Salesperson) (Level 4):
+  - (ii) the New Zealand Certificate in Real Estate (Salesperson) (Level 4):
+  - (iii) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work:
+  - (iv) a qualification listed under paragraph (b) or (c):
+- (b) in the case of a person applying to be licensed as a branch manager,—
+  - (i) version 3, or a later version, of the National Certificate in Real Estate (Branch Manager) (Level 5):
+  - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
+  - (iii) the New Zealand Certificate in Real Estate (Branch Manager) (Level 5):
+  - (iv) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work:
+  - (v) a qualification listed under paragraph (c):
+- (c) in the case of a person applying to be licensed as an agent,—
+  - (i) the National Diploma in Real Estate (Agent) (Level 5):
+  - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
+  - (iii) the New Zealand Diploma in Business (Real Estate) (Level 6):
+  - (iv) a qualification listed in Schedule 3, together with the completion of an assessment, if any, that is required by the industry training organisation to demonstrate sufficient knowledge of real estate agency work.
 
-(2) *\[Expired\]*
+(2) The period within which a prescribed qualification must have been completed is,—
+
+- (a) for a qualification listed in [Schedule 3](#DLM2375767), together with any required assessment, the 10 years preceding the application for the licence; and
+- (b) for any other qualification specified in subclause (1), the 3 years preceding the application for the licence.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(2): expired, on 1 January 2011, by [regulation 4(3)](#DLM2377628).
+- Regulation 12: replaced, on 15 September 2017, by [regulation 4](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389926) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+- Original regulation 12(2): expired, on 1 January 2011, by [regulation 4(3)](#DLM2377628).
 
 </details>
 
@@ -393,9 +405,15 @@ Name: \[*print name*\]
 **Notes**
 
 - (1) A copy of this application, together with the prescribed statutory declaration, the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the applicant's criminal history and any proof of qualifications that is required by the Registrar) must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (2) Before submitting an application for a licence to the Registrar, the applicant must advertise the application in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
+- (2) Before a licence can be issued, the application must be advertised in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
 - (3) A person who does not have either a driver licence or passport as proof of identity must contact the Registrar, who may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
 - (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty of a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 15 September 2017, by [regulation 5(1)](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389928) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+
+</details>
 
 <a id="DLM2375731"></a>
 
@@ -480,9 +498,15 @@ Position in the company:
 **Notes**
 
 - (1) A copy of this application, together with the prescribed statutory declaration, the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the criminal history of **every officer of the company**), must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (2) Before submitting an application for a licence to the Registrar, the applicant must advertise the application in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
+- (2) Before a licence can be issued, the application must be advertised in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
 - (3) If a person does not have either a driver licence or passport as proof of identity, the Registrar may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
 - (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty, in the case of an individual, of a fine not exceeding $40,000 or, in the case of a company, of a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 15 September 2017, by [regulation 5(2)](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389928) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+
+</details>
 
 <a id="DLM2375733"></a>
 
@@ -595,9 +619,15 @@ Name: \[*print name*\]
 **Notes**
 
 - (1) A copy of this application, together with the prescribed statutory declaration, the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the applicant's criminal history and any proof of qualifications that is required by the Registrar) must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (2) Before submitting an application for a licence to the Registrar, the applicant must advertise the application in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
+- (2) Before a licence can be issued, the application must be advertised in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
 - (3) A person who does not have either a driver licence or passport as proof of identity must contact the Registrar, who may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
 - (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty of a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 3: amended, on 15 September 2017, by [regulation 5(3)](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389928) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+
+</details>
 
 <a id="DLM2375735"></a>
 
@@ -718,9 +748,15 @@ Name: \[*print name*\]
 **Notes**
 
 - (1) A copy of this application, together with the prescribed statutory declaration, the prescribed fee, and any supporting documents (including sufficient authorisation to release information concerning the applicant's criminal history and any proof of qualifications that is required by the Registrar) must be sent to the Registrar. Fees are prescribed by the Authority by *Gazette* notice and can be found on the Authority's Internet site.
-- (2) Before submitting an application for a licence to the Registrar, the applicant must advertise the application in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
+- (2) Before a licence can be issued, the application must be advertised in accordance with regulation 7 of the Real Estate Agents (Licensing) Regulations 2009.
 - (3) A person who does not have either a driver licence or passport as proof of identity must contact the Registrar, who may agree to accept some other form of proof on a case-by-case basis and at the discretion of the Registrar.
 - (4) An applicant who provides misleading or false information commits an offence and is liable to a penalty of a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 4: amended, on 15 September 2017, by [regulation 5(4)](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389928) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+
+</details>
 
 <a id="DLM2375737"></a>
 
@@ -744,7 +780,7 @@ I, \[*name, address*\], am the applicant for an agent's/a branch manager's/a sal
 \[*Strike out paragraph 3 if the application and declaration relate to a salesperson’s licence.*\]
 
 - (3) I have had 3 years’ experience in real estate agency work within the 10 years preceding this application to be licensed as an agent or a branch manager.
-- (4) I have advertised my licence application on \[*date*\] and \[*date*\] in \[*name of newspaper(s)*\] in the prescribed manner. Copies of the advertisements are attached to this declaration.
+- (4) I have provided the Real Estate Agents Authority with the information necessary for it to advertise my licence application on its Internet site in the prescribed manner.
 - (5) I have not been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding this application.
 - (6) I have not been convicted of an offence under [section 14](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96911), [17 to 22](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96942), or [24](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96950) of the Fair Trading Act 1986 within the 5 years preceding this application.
 - (7) \[*Select the paragraph below that applies.*\]
@@ -757,7 +793,7 @@ I, \[*name, address*\], am the applicant for an agent's/a branch manager's/a sal
 - (9) I am not subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand within the preceding 5 years that prohibits me from acting as an agent, a branch manager, or a salesperson (or equivalent) in that country, State, or territory.
 - (10) I am not an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager who has been disqualified from holding a licence or whose licence has been suspended under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md).
 - (11) I am not prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508).
-- (12) I am not a lawyer or conveyancing practitioner who is subject to the provisions of the L[awyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
+- (12) I am not a lawyer or conveyancing practitioner who is subject to the provisions of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
 - (13) I am not an undischarged bankrupt nor am I subject to [subpart 4 of Part 5](../../../act/public/2006/55-insolvency-act-2006.md#DLM386494) of the Insolvency Act 2006.
 
 I also solemnly and sincerely declare that—
@@ -790,6 +826,7 @@ A person who provides misleading or false information in this declaration commit
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 5: amended, on 15 September 2017, by [regulation 5(5)](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389928) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
 - Schedule 2 form 5: amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -806,7 +843,7 @@ A person who provides misleading or false information in this declaration commit
 
 I, \[*full name*\], the \[*state official position in company, eg, managing director, director, secretary*\] of \[*name of company*\], solemnly and sincerely declare that—
 
-- (1) The company has advertised its licence application on \[*date*\] and \[*date*\] in \[*name of newspaper(s)*\] in the prescribed manner. Copies of the advertisements are attached to this declaration.
+- (1) I have provided the Real Estate Agents Authority with the information necessary for it to advertise the company’s licence application on the Authority’s Internet site in the prescribed manner.
 - (2) The following officer(s) of the company is/are\* licensed as an agent as required by [section 44(2)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1152017) of the Real Estate Agents Act 2008:
 
   |  |
@@ -850,6 +887,12 @@ Name of witness: \[*print name*\]
 **Note**
 
 A person who provides misleading or false information in this declaration commits an offence and is liable to a significant penalty.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 6: amended, on 15 September 2017, by [regulation 5(6)](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389928) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
+
+</details>
 
 <a id="DLM2375741"></a>
 
@@ -1110,21 +1153,29 @@ Signature:
 
 ## Schedule 3 Prescribed qualifications
 
-[rr 11](#DLM2375716), [12](#DLM2375701)
+[r 12](#DLM2375701)
 
-Bachelor of Commerce (Valuation and Property Management) conferred by Lincoln University after 1992
+<details><summary>Amendment history</summary>
 
-Bachelor of Property conferred by Auckland University after 1992
+- Schedule 3: replaced, on 15 September 2017, by [regulation 6](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389910) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
 
-Bachelor of Property Administration conferred by Auckland University after 1987
+</details>
 
-Bachelor of Business Studies (Valuation and Property Management) that meets the requirements of the Property Institute of New Zealand conferred by Massey University after 2005
+Bachelor of Business (Property) conferred by Massey University
 
-Bachelor of Business Studies (Real Estate) conferred by Massey University after 1992
+Bachelor of Business Studies (Real Estate) conferred by Massey University
 
-Bachelor of Business Studies (Valuation and Property Management) conferred by Massey University between 1992 and 2005
+Bachelor of Business Studies (Valuation and Property Management) conferred by Massey University
 
-Membership of the Royal Institution of Chartered Surveyors as a member or fellow with chartered designation in general practice, commercial property, residential property, or valuation.
+Bachelor of Commerce (Valuation and Property Management) conferred by Lincoln University
+
+Bachelor of Land and Property Management conferred by Lincoln University
+
+Bachelor of Property conferred by University of Auckland
+
+Bachelor of Property Administration conferred by University of Auckland
+
+Membership of the Royal Institution of Chartered Surveyors as a member or fellow with chartered designation in general practice, commercial property, residential property, or valuation
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -1147,6 +1198,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Real Estate Agents (Licensing) Amendment Regulations 2017](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389918) (LI 2017/221)
 
 [Real Estate Agents (Licensing) Amendment Regulations 2014](../2014/196-real-estate-agents-licensing-amendment-regulations-2014.md#DLM6152910) (LI 2014/196)
 
