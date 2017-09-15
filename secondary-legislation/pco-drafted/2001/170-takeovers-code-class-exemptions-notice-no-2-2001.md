@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2017-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2017-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2017
+**Version as at:** 15 September 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -101,6 +101,18 @@ This notice comes into force on 1 July 2001.
 - Clause 3(1) **overseas shareholder**: inserted, on 17 February 2017, by [clause 4(2)](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099520) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
 - Clause 3(1) **sharebroker**: revoked, on 29 July 2011, by [clause 4(3)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
 - Clause 3(1) **underwriter**: revoked, on 27 May 2004, by [clause 6(a)](../2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md#DLM259029) of the Takeovers Code (Professional Underwriters) Exemption Notice 2004 (SR 2004/138).
+
+</details>
+
+<a id="DLM7447801"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7447821) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3A: inserted, on 15 September 2017, by [clause 4](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428120) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017 (LI 2017/266).
 
 </details>
 
@@ -237,42 +249,46 @@ This notice comes into force on 1 July 2001.
 
 (1) This clause applies if a code company makes an allotment of voting securities pursuant to an offer that would be of the kind described in [clause 8(1)(a)](#DLM59517) or [8A(1)](#DLM7119418) except that—
 
-- (a) the offer is not made to, or its terms prevent acceptance by, 1 or more overseas shareholders (the **excluded overseas shareholders**); and
-- (b) an NZX trading and advising firm will instead be issued the excluded overseas shareholders’ aggregate pro rata share of the rights offered.
+- (a) the offer is not made to 1 or more overseas shareholders; or
+- (b) the terms of the offer prevent 1 or more overseas shareholders from accepting their pro rata share of the rights or securities offered.
 
-(2) Every person who increases voting control as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
+(2) Except as set out in subclause (6), every person who increases voting control as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
 
-(3) However, the exemption does not apply to an increase in voting control acquired pursuant to rights sold by the NZX trading and advising firm.
+(3) The exemption is subject to—
 
-(4) The exemption is subject to—
+- (a) the condition that the terms of the offer comply with subclause (4); and
+- (b) conditions A, B, and C in [clause 8(4) to (6)](#DLM59517) (but *see* subclause (5) of this clause in applying condition B).
 
-- (a) the condition that the terms of the offer comply with subclause (5); and
-- (b) conditions A, B, and C in [clause 8(4) to (6)](#DLM59517) (but *see* subclause (6) of this clause in applying condition B).
+(4) The terms of the offer must include statements to the effect—
 
-(5) The terms of the offer must—
+- (a) that the code company—
+  - (i) has appointed an NZX trading and advising firm, or a related company of an NZX trading and advising firm, to, as soon as practicable and consistent with the terms of the offer, sell the relevant rights or the voting securities to which the relevant rights relate; and
+  - (ii) will ensure that each excluded overseas shareholder is paid that shareholder’s pro rata share of the net proceeds of those sales; and
+- (b) that, to the best of the code company’s knowledge, the appointed NZX trading and advising firm or related company (as relevant) is not being prosecuted for any offence.
 
-- (a) include statements to the effect that—
-  - (i) the code company has appointed a registered financial service provider on behalf of the excluded overseas shareholders; and
-  - (ii) the code company has appointed an NZX trading and advising firm to sell the rights issued to the registered financial service provider; and
-  - (iii) to the best of the code company’s knowledge, neither the registered financial service provider nor the NZX trading and advising firm appointed is the subject of a complaint or action that is being investigated or prosecuted by the FMA or NZX Limited; and
-- (b) require the code company to issue to the registered financial services provider, on behalf of the excluded overseas shareholders and consistent with the terms of the offer, the excluded overseas shareholders’ aggregate pro rata share of the rights offered; and
-- (c) require the code company to use its best endeavours to ensure that—
-  - (i) the NZX trading and advising firm, as soon as practicable and consistent with the terms of the offer, sells the rights that are issued to the registered financial service provider; and
-  - (ii) the registered financial service provider pays the excluded overseas shareholders their pro rata share of the sale proceeds, net of brokerage costs and taxes.
+(5) In applying condition B, if, under the terms of the offer, 1 or more persons are allotted voting securities up to 2 months earlier than other persons, references in condition B to a control percentage or percentages immediately before the increase in voting control must be read as references to a control percentage or percentages immediately before the first allotment is made under the offer.
 
-(6) In applying condition B, if, under the terms of the offer, 1 or more persons are allotted voting securities up to 2 months earlier than other persons, references in condition B to a control percentage or percentages immediately before the increase in voting control must be read as references to a control percentage or percentages immediately before the first allotment is made under the offer.
+(6) The exemption in subclause (2) does not apply to an increase in voting control acquired pursuant to the rights or voting securities sold by the appointed NZX trading and advising firm or related company.
 
 (7) In this clause,—
 
+**excluded overseas shareholders** means, in respect of an offer, the 1 or more overseas shareholders—
+
+- (a) to whom the offer is not made; or
+- (b) who are prevented by the terms of the offer from accepting their pro rata share of the rights or voting securities offered
+
 **NZX trading and advising firm** means an NZX Trading and Advising Firm within the meaning of the NZX Participant Rules made by NZX Limited
 
-**registered financial service provider** means a person registered under [Part 2](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109503) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+**relevant rights** means, in respect of an offer, the aggregate pro rata share of rights or voting securities that the excluded overseas shareholders—
+
+- (a) would have been offered (in addition to, and not as a portion of, those rights or securities offered to the shareholders who received the offer) had the offer been of the kind described in [clause 8(1)(a)](#DLM59517) or [8A(1)](#DLM7119418); or
+- (b) are prevented from accepting by the terms of the offer
 
 **rights** means rights to acquire voting securities.
 
 <details><summary>Amendment history</summary>
 
-- Clause 8B: inserted, on 17 February 2017, by [clause 6](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099531) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+- Clause 8B: replaced, on 15 September 2017, by [clause 5](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428122) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017 (LI 2017/266).
 
 </details>
 
@@ -300,7 +316,7 @@ This notice comes into force on 1 July 2001.
 
 - (a) an offer or a scheme of the kind described in [clause 8(1)](#DLM59517); or
 - (b) an offer of the kind described in [clause 8A(1)](#DLM7119418); or
-- (c) an offer of the kind described in [clause 8B(1)](#DLM7119422) (including an allotment of voting securities pursuant to rights sold by the NZX trading and advising firm); or
+- (c) an offer of the kind described in [clause 8B](#DLM7119422); or
 - (d) a scheme of the kind described in [clause 8C(1)](#DLM7119430).
 
 (2) Every person whose control percentage is, or has been, decreased as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person’s voting control after the decrease.
@@ -317,6 +333,7 @@ This notice comes into force on 1 July 2001.
 <details><summary>Amendment history</summary>
 
 - Clause 9: replaced, on 17 February 2017, by [clause 7](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099545) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+- Clause 9(1)(c): replaced, on 15 September 2017, by [clause 6](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428132) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017 (LI 2017/266).
 
 </details>
 
@@ -675,6 +692,28 @@ Every person is exempted from [rule 44(1)(d)(iii)](../2000/210-takeovers-code-ap
 
 The Takeovers Code (Class Exemptions) Notice 2001 (SR 2001/133) is revoked.
 
+<a id="DLM7447821"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[cl 3A](#DLM58769)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 15 September 2017, by [clause 7](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428106) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017 (LI 2017/266).
+
+</details>
+
+<a id="DLM7447822"></a>
+
+## Part 1 Provision relating to Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017
+
+<a id="DLM7447823"></a>
+
+#### 1 Transitional provision relating to offers made before amendments commence
+
+[Clauses 8B](#DLM7119422) and [9(1)(c)](#DLM59519), as in force immediately before the amendments made by [clauses 5](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428122) and [6](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428132) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017, continue to apply in relation to offers that are made before the commencement of those amendments as if those amendments had not been made.
+
 <a id="DLM3463304"></a>
 
 ## Schedule 1 Conditions of buyback exemption
@@ -885,6 +924,7 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015**
@@ -944,6 +984,7 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015**
@@ -972,6 +1013,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428112) (LI 2017/266)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271600) (LI 2017/115)
 
