@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2017-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2015
+**Version as at:** 15 September 2017
 
 Jerry Mateparae, Governor-General
 
@@ -111,6 +111,7 @@ This regulation applies to a document if it—
 
 - (a) deducting from the gross sales revenue of the business being carried on on the premises for a period of 12 months ending no more than 90 days before the time at which the application for the issue or renewal of an off-licence for the premises is made—
   - (i) GST; and
+  - (ia) excise duty and excise-equivalent duty on tobacco products; and
   - (ii) all revenue from sales of lotto, Keno, Instant Kiwi, or any other New Zealand lottery promoted by the New Zealand Lotteries Commission; and
 - (b) then assigning the remainder of that revenue to the following categories (with as much precision as is reasonably practicable in the circumstances):
   - (i) the sale of food products:
@@ -127,6 +128,12 @@ This regulation applies to a document if it—
 - (a) business has been carried on for 12 months or more; and
 - (b) the business being carried on has been substantially unchanged for at least 12 months before that time.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(a)(ia): inserted, on 15 September 2017, by [regulation 4](../2017/219-sale-and-supply-of-alcohol-amendment-regulations-2017.md#DLM7385420) of the Sale and Supply of Alcohol Amendment Regulations 2017 (LI 2017/219).
+
+</details>
+
 <a id="DLM5736986"></a>
 
 #### 7 Ascertaining principal business carried on on premises (new business)
@@ -135,6 +142,7 @@ This regulation applies to a document if it—
 
 - (a) deducting from the likely gross sales revenue of the business to be carried on on the premises for the 12 months after the time at which the application for the issue or renewal of an off-licence for the premises is made—
   - (i) GST; and
+  - (ia) excise duty and excise-equivalent duty on tobacco products; and
   - (ii) all likely revenue from sales of lotto, Keno, Instant Kiwi, or any other New Zealand lottery promoted by the New Zealand Lotteries Commission; and
 - (b) then assigning the remainder of that likely revenue to the following categories (with as much precision as is reasonably practicable in the circumstances):
   - (i) the sale of food products:
@@ -150,6 +158,12 @@ This regulation applies to a document if it—
 
 - (a) business has been carried on for less than 12 months; or
 - (b) the business being carried on has changed materially during the 12 months before that time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1)(a)(ia): inserted, on 15 September 2017, by [regulation 5](../2017/219-sale-and-supply-of-alcohol-amendment-regulations-2017.md#DLM7385421) of the Sale and Supply of Alcohol Amendment Regulations 2017 (LI 2017/219).
+
+</details>
 
 <a id="DLM5736987"></a>
 
@@ -249,7 +263,10 @@ This regulation applies to a document if it—
 
 (1) In the case of premises to which subclause (2) applies, the statement of annual sales revenue to which, by virtue of [section 33(2)(a)(ii)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3858100) of the Act, the licensing authority or a licensing committee must have regard in determining for the purposes of the Act whether any premises are a grocery store must contain—
 
-- (a) a statement of the gross sales revenue (excluding GST) for the 12 months ending no more than 90 days before the time at which the application for the issue or renewal of an off-licence for the premises is made of the business being carried on on the premises, after deduction of all revenue from sales of lotto, Keno, Instant Kiwi, or any other New Zealand lottery promoted by the New Zealand Lotteries Commission; and
+- (a) a statement of the gross sales revenue of the business being carried on on the premises for the period of 12 months ending no more than 90 days before the time at which the application for the issue or renewal of an off-licence for the premises is made,—
+  - (i) excluding GST; and
+  - (ii) excluding excise duty and excise-equivalent duty on tobacco products; and
+  - (iii) after deduction of all revenue from sales of lotto, Keno, Instant Kiwi, or any other New Zealand lottery promoted by the New Zealand Lotteries Commission; and
 - (b) a statement assigning the remainder of that revenue to the following categories:
   - (i) the sale of food products:
   - (ii) the sale of alcohol:
@@ -263,6 +280,12 @@ This regulation applies to a document if it—
 - (a) business has been carried on for 12 months or more; and
 - (b) the business being carried on has not changed materially for at least 12 months before that time.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(a): replaced, on 15 September 2017, by [regulation 6](../2017/219-sale-and-supply-of-alcohol-amendment-regulations-2017.md#DLM7385422) of the Sale and Supply of Alcohol Amendment Regulations 2017 (LI 2017/219).
+
+</details>
+
 <a id="DLM5736994"></a>
 
 #### 13 Requirements for statements of annual sales revenue (new businesses)
@@ -271,6 +294,7 @@ This regulation applies to a document if it—
 
 - (a) a statement of the projected gross sales revenue of the business to be carried on on the premises for the period of 12 months after the time at which the application for the issue or renewal of an off-licence for the premises is made—
   - (i) excluding GST; and
+  - (ia) excluding excise duty and excise-equivalent duty on tobacco products; and
   - (ii) after deduction of all projected revenue from sales of lotto, Keno, Instant Kiwi, or any other New Zealand lottery promoted by the New Zealand Lotteries Commission; and
 - (b) a statement assigning the remainder of that projected revenue to the following categories:
   - (i) the sale of food products:
@@ -283,6 +307,12 @@ This regulation applies to a document if it—
 
 - (a) business has been carried on for less than 12 months; or
 - (b) the business being carried on has changed materially during the 12 months before that time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1)(a)(ia): inserted, on 15 September 2017, by [regulation 7](../2017/219-sale-and-supply-of-alcohol-amendment-regulations-2017.md#DLM7385423) of the Sale and Supply of Alcohol Amendment Regulations 2017 (LI 2017/219).
+
+</details>
 
 ### Remote sales
 
@@ -2524,6 +2554,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sale and Supply of Alcohol Amendment Regulations 2017](../2017/219-sale-and-supply-of-alcohol-amendment-regulations-2017.md#DLM7385412) (LI 2017/219)
 
 [Sale and Supply of Alcohol Amendment Regulations 2015](../2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md#DLM6671200) (LI 2015/303)
 
