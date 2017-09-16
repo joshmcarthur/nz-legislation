@@ -10,7 +10,9 @@ gazetted: "2013-11-28"
 
 # Social Security (Overseas Pension Deduction) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/463/en/2013-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/463/en/2017-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 September 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 25th day of November 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development.
 
 Pursuant to [section 132C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -57,35 +65,61 @@ In these regulations, unless the context otherwise requires,—
 
 **cross rate** means a currency exchange rate between the New Zealand dollar and the currency of a country paying an overseas pension computed from time to time, where applicable, by pricing the New Zealand dollar and the currency of that country against the United States of America dollar
 
-**figure**, in relation to the calculation rate, means an average of the cross rates at which the nominated bank would purchase an overseas currency for settlement by telegraphic transfer as at the opening of business on each business day during the calculation period immediately before the instalment period for which the calculation is made
+**figure**, in relation to the calculation rate, means an average of the cross rates at which the nominated bank would purchase an overseas currency for settlement by telegraphic transfer as at the opening of business on each business day during the calculation period immediately before the payment month for which the calculation is made
 
-**instalment period** means a period—
+**nominated bank** means a bank for the time being nominated by the chief executive
 
-- (a) beginning on the commencement of the day on which an instalment of a benefit is paid; and
-- (b) ending with the close of the day before the day on which the next instalment of that benefit is paid
+**payment month**, for an instalment of a benefit, means the calendar month in which the instalment is payable (under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act).
 
-**nominated bank** means a bank for the time being nominated by the chief executive.
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **figure**: amended, on 16 September 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+- Regulation 3 **instalment period**: revoked, on 16 September 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+- Regulation 3 **payment month**: inserted, on 16 September 2017, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+
+</details>
+
+<a id="DLM7448309"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7448332) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 16 September 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+
+</details>
 
 <a id="DLM5740111"></a>
 
 #### 4 Reduction formula
 
-(1) Where [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act requires a benefit to be reduced,—
+(1) If [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act requires a benefit to be reduced,—
 
-- (a) each instalment of the benefit must be reduced; and
-- (b) the amount by which each instalment is reduced must be calculated according to the following formula:
+- (a) each instalment of the benefit payable in the payment month immediately following the end of a calculation period must be reduced; and
+- (b) the amount per week by which each instalment is reduced must be calculated according to the following formula:
 
   (a × b) − c
 
   where—
 
-  *a* is the amount of the overseas pension, in the currency of the country paying the pension, payable to the overseas pensioner during the instalment period; and
+  *a* is the rate per week of the overseas pension, in the currency of the country paying the pension, calculated by reference to the amount of that pension payable to the overseas pensioner during the calculation period; and
 
   *b* is the calculation rate determined under [regulation 5](#DLM5740105); and
 
   *c* is the bank fee determined under [regulation 6](#DLM5740108).
 
+(1A) If the benefit is payable by an instalment of 2 or more weeks’ benefit, the amount by which each instalment is reduced is the amount calculated according to the formula in subclause (1)(b) multiplied by the appropriate number of weeks.
+
 (2) Unless provided otherwise in any agreement or convention with an overseas country adopted under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, a reference in this regulation to an instalment of a benefit or to an overseas pension is a reference to that instalment or pension before the deduction of income tax (if any).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): replaced, on 16 September 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+- Regulation 4(1A): inserted, on 16 September 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+
+</details>
 
 <a id="DLM5740105"></a>
 
@@ -100,9 +134,26 @@ In these regulations, unless the context otherwise requires,—
 
 (2) This subclause applies if a country (or a bank on its behalf) paying the overseas pension—
 
-- (a) notifies the chief executive or provides public notice (during the calculation period immediately before the instalment period for which the calculation is made) of the currency exchange rate used to convert that country’s overseas pensions to New Zealand currency for payment of that country’s overseas pensions in New Zealand, in which case the currency exchange rate for the purposes of subclause (1)(b)(ii) is that rate:
-- (b) notifies more than 1 exchange rate used to convert that country’s overseas pensions to New Zealand currency during a calculation period, in which case the currency exchange rate for the purposes of subclause (1)(b)(ii) is the average of those rates:
-- (c) notifies an average currency exchange rate used to convert that country's overseas pensions to New Zealand currency during a calculation period, in which case the currency exchange rate for the purposes of subclause (1)(b)(ii) is that average rate.
+- (a) notifies the chief executive or provides public notice of the currency exchange rate used to convert that country’s overseas pensions to New Zealand currency for payment of that country’s overseas pensions in New Zealand, in which case the currency exchange rate for the purposes of subclause (1)(b)(ii) is that rate:
+- (b) notifies more than 1 exchange rate used to convert that country’s overseas pensions to New Zealand currency, in which case the currency exchange rate for the purposes of subclause (1)(b)(ii) is the average of those rates:
+- (c) notifies an average currency exchange rate used to convert that country's overseas pensions to New Zealand currency, in which case the currency exchange rate for the purposes of subclause (1)(b)(ii) is that average rate.
+
+(3) For the purpose of subclause (2), a currency exchange rate must be notified to the chief executive or publicly before the notification deadline that is immediately before the payment month for which the calculation is made.
+
+(4) For the purpose of subclause (3), **notification deadline** means—
+
+- (a) the close of the fifth day after the end of the calculation period; or
+- (b) if that fifth day is not a working day, the close of the next working day.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(a): amended, on 16 September 2017, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+- Regulation 5(2)(b): amended, on 16 September 2017, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+- Regulation 5(2)(c): amended, on 16 September 2017, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+- Regulation 5(3): inserted, on 16 September 2017, by [regulation 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+- Regulation 5(4): inserted, on 16 September 2017, by [regulation 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+
+</details>
 
 <a id="DLM5740108"></a>
 
@@ -136,25 +187,47 @@ The [Social Security (Overseas Pension Deduction) Regulations 1996](https://gith
 
 [Social Security (Overseas Pension Deduction) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md)
 
+<a id="DLM7448332"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#DLM7448309)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 16 September 2017, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) of the Social Security (Overseas Pension Deduction) Amendment Regulations 2017 (LI 2017/227).
+
+</details>
+
+<a id="DLM7448333"></a>
+
+## Part 1 Provisions relating to Social Security (Overseas Pension Deduction) Amendment Regulations 2017
+
+The [Social Security (Overseas Pension Deduction) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) apply to—
+
+- (a) a calculation period that begins on the commencement of 16 September 2017 and subsequent calculation periods; and
+- (b) an instalment of a benefit that is payable on or after 1 November 2017.
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM5740142"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 16 December 2013, replace the [Social Security (Overseas Pension Deduction) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md). They set out the formula to be applied to determine the amount by which a benefit must be reduced to take account of the receipt by a beneficiary of a pension paid by another country. The authority to reduce a benefit for this reason is found in [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
-
-The main changes in these regulations from the 1996 regulations are—
-
-- to provide that the average cross rate is calculated by the nominated bank on the telegraphic transfer rate at the beginning of every business day during a calculation period:
-- to provide that the Ministry can rely on the currency exchange rate or average currency exchange rate notified by an overseas country or a bank on its behalf used to convert its overseas currency to New Zealand currency:
-- to provide, where a currency exchange rate or average exchange rate is notified by an overseas country or a bank, that the reduction must be calculated on whichever of the notified rate and the average cross rate is more favourable to the overseas pensioner:
-- to specify more precisely the bank fees that are or are not to be taken into account in the calculation of the reduction (up to a maximum of $40).
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 November 2013.
 
-These regulations are administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Security (Overseas Pension Deduction) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Social Security (Overseas Pension Deduction) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/227-social-security-overseas-pension-deduction-amendment-regulations-2017.md) (LI 2017/227)
