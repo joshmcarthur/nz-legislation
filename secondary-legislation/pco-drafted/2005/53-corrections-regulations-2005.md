@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2017-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 17 September 2017
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Corrections.
 
-Pursuant to [section 200](../../../act/public/2004/50-corrections-act-2004.md#DLM297121) of the Corrections Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 200](../../../act/public/2004/50-corrections-act-2004.md#DLM297121) of the [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md#DLM294848), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -65,8 +65,6 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) the analyst in charge of a specified laboratory; or
 - (b) a person working in a specified laboratory who is authorised by the analyst in charge of the laboratory to act as analyst for the purposes of these regulations; either generally or in any particular case
-
-**at risk** means at risk of self-harm
 
 **cell confinement** means confinement in a cell as a penalty imposed under [section 133(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act
 
@@ -148,6 +146,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **at risk**: revoked, on 17 September 2017, by [regulation 4](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395260) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 3 **designated collection officer**: amended, on 22 September 2011, by [regulation 4(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 3 **hair sample**: inserted, on 22 September 2011, by [regulation 4(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 3 **shared cell**: inserted, on 1 January 2010, by [regulation 4](../2009/374-corrections-amendment-regulations-2009.md#DLM2577707) of the Corrections Amendment Regulations 2009 (SR 2009/374).
@@ -167,7 +166,9 @@ In these regulations, unless the context otherwise requires,—
 (3) The following regulations apply in respect of every Police jail:
 
 - (a) [regulation 5](#DLM315493):
-- (b) [regulations 26(1)(d) and (e)](#DLM315822), [27(u) and (v)](#DLM315823), [28](#DLM315824), and [29(k) and (l)](#DLM315825):
+- (b) regulations—
+  - (i) [26(1)(d) and (e)](#DLM315822), [28](#DLM315824), and [29(2)(b) and (c)](#DLM315825); and
+  - (ii) [29(1)(b)](#DLM315825), to the extent that it relates to temporary removal under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
 - (c) [regulation 33](#DLM315831):
 - (d) [regulation 57](#DLM316200) and [Part A](#DLM317095) of Schedule 2:
 - (e) [regulation 168](#DLM317047).
@@ -184,6 +185,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(3)(b): replaced, on 17 September 2017, by [regulation 5](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395262) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 4(3)(c): amended, on 4 June 2013, by [regulation 4](../2013/197-corrections-amendment-regulations-2013.md#DLM5191508) of the Corrections Amendment Regulations 2013 (SR 2013/197).
 - Regulation 4(4): inserted, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 4(5): inserted, on 22 September 2011, by [regulation 5](../2011/284-corrections-amendment-regulations-2011.md#DLM3952112) of the Corrections Amendment Regulations 2011 (SR 2011/284).
@@ -548,8 +550,8 @@ SR 2000/81 r 41
 - (c) every prisoner (other than a service prisoner) who, before 1 July 2002, was sentenced to imprisonment for a serious violent offence who—
   - (i) is not eligible for parole but whose final release date is within the next 12 months; and
   - (ii) is assigned a security classification that reflects the lowest level of risk category:
-- (d) every prisoner whose release is required for the purpose specified in [regulation 27(u)](#DLM315823) and who consents to being released for that purpose:
-- (e) every prisoner whose release is required for the purpose specified in [regulation 27(v)](#DLM315823).
+- (d) every prisoner whose release is required for the purpose specified in [regulation 29(2)(b)](#DLM315825) and who consents to being released for that purpose:
+- (e) every prisoner whose release is required for the purpose specified in [regulation 29(2)(c)](#DLM315825).
 
 (2) In this regulation, **serious violent offence** means an offence against any of the following provisions of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) in respect of which a determinate sentence of more than 2 years' imprisonment is imposed on the offender:
 
@@ -568,6 +570,8 @@ SR 2000/81 r 41
 <details><summary>Amendment history</summary>
 
 - Regulation 26(1)(a)(ii): amended, on 22 September 2011, by [regulation 6](../2011/284-corrections-amendment-regulations-2011.md#DLM3952114) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 26(1)(d): amended, on 17 September 2017, by [regulation 6(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395263) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Regulation 26(1)(e): amended, on 17 September 2017, by [regulation 6(2)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395263) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 26(2): replaced, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -576,40 +580,13 @@ SR 2000/81 r 41
 
 #### 27 Purposes for which eligible prisoners may be temporarily released under section 62
 
-A prisoner who is eligible to be temporarily released under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) may be temporarily released for any of the following purposes that the chief executive considers will facilitate 1 or more of the objectives specified in [section 62(2)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
-
-- (a) to visit the prisoner's family:
-- (b) to undertake paid employment (including self-employment):
-- (c) to seek employment (whether directly with a prospective employer or through an agency) or to receive vocational or other training:
-- (d) to attend any agency for assessment or treatment of the prisoner's rehabilitative or reintegrative needs:
-- (e) if the prisoner's release is imminent, to visit a department of State or other agency to make arrangements for the prisoner's release:
-- (f) to visit a community facility for educational, cultural, or recreational purposes:
-- (g) to visit a member of the prisoner's family, or a close friend who is—
-  - (i) seriously ill; or
-  - (ii) incapacitated:
-- (ga) to accompany a seriously ill member of the prisoner's family to medical treatment, and support the family member at the treatment:
-- (h) to attend the funeral, tangi, or subsequent ceremonial commemoration of the death (for example, the unveiling of a headstone) of a family member or close friend:
-- (i) to attend a religious service or a religious activity:
-- (j) to attend a restorative justice conference:
-- (k) to attend a family group conference:
-- (l) to obtain, whether by appointment or otherwise, medical, surgical, or dental assessment or treatment that is not available in the prison:
-- (m) to be admitted to hospital for treatment:
-- (n) to have a tattoo removed (including any pre-procedure assessments and post-procedure checks):
-- (o) to enable the prisoner to give birth to a child, or attend the birth of the prisoner's own child, or visit the prisoner's own newborn child:
-- (p) if the prisoner's release is imminent, to obtain from family or friends personal property where this cannot be done by other means and the property is reasonably required before the prisoner's release:
-- (q) if the prisoner's release is imminent, to purchase clothing which is reasonably required before the prisoner's release:
-- (r) to be involved in a community project or other reintegrative activity in association with staff or members of service clubs, religious or cultural groups, or other community organisations:
-- (s) to participate in an outdoor pursuit activity:
-- (t) to participate in a sports team, or play sport as a member of a club or team participating in a local competition, or attend a sporting event as a spectator:
-- (u) to assist the Police in relation to the prevention, investigation, and detection of offences:
-- (v) to enable the Police to exercise powers under [section 32](../../../act/public/2008/72-policing-act-2008.md#DLM1351201) or [33](../../../act/public/2008/72-policing-act-2008.md#DLM1351206) of the Policing Act 2008.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 27(ga): inserted, on 1 December 2008, by [regulation 4](../2008/371-corrections-amendment-regulations-2008.md#DLM1659007) of the Corrections Amendment Regulations 2008 (SR 2008/371).
-- Regulation 27(v): amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Regulation 27: revoked, on 17 September 2017, by [regulation 7](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395264) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM315824"></a>
 
@@ -623,37 +600,32 @@ The following classes of prisoners may be temporarily removed under [section 62]
 
 <a id="DLM315825"></a>
 
-#### 29 Purposes for which eligible prisoners may be temporarily removed under section 62
+#### 29 Purposes for which eligible prisoners may be temporarily released or temporarily removed under section 62
 
-A prisoner who is eligible to be temporarily removed under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act may be temporarily removed for any of the following purposes that the chief executive considers will facilitate 1 or more of the objectives specified in section 62(2)(a) of the Act:
+(1) A prisoner who is eligible for temporary release, or temporary removal, under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) may be temporarily released or temporarily removed (as the case may be) for any of the following purposes that the chief executive considers will facilitate 1 or more of the objectives specified in section 62(2)(a) of the Act (subject to the considerations in section 62(3)):
 
-- (a) to seek employment (whether directly with a prospective employer or through an agency) or to receive vocational or other training:
-- (b) to attend an agency for assessment or treatment of the prisoner's rehabilitative or reintegrative needs:
-- (c) if the prisoner's release is imminent, to visit a department of State or other agency to make arrangements for the prisoner's release:
-- (d) to visit a community facility for educational, cultural, or recreational purposes:
-- (e) to visit a person with whom the prisoner is in a close relationship, where the continuation of that relationship is in jeopardy:
-- (f) to visit a member of the prisoner's family, or a close friend who is—
-  - (i) seriously ill; or
-  - (ii) incapacitated:
-- (fa) to accompany a seriously ill member of the prisoner's family to medical treatment, and support the family member at the treatment:
-- (g) to attend the funeral, tangi, or subsequent ceremonial commemoration of the death (for example, the unveiling of a headstone) of a family member or close friend:
-- (h) to attend a religious service or a religious activity:
-- (i) to attend a restorative justice conference:
-- (j) to attend a family group conference:
-- (k) to obtain, whether by appointment or otherwise, medical, surgical, or dental assessment or treatment that is not available in the prison:
-- (l) to be admitted to hospital for treatment:
-- (m) to have a tattoo removed (including any pre-procedure assessments and post-procedure checks):
-- (n) to meet the needs of the prisoner's family if the prisoner is seriously ill and unlikely to recover:
-- (o) to enable the prisoner to give birth to a child, or attend the birth of the prisoner's own child or visit the prisoner's newborn child:
-- (p) if the prisoner's release is imminent, to obtain from family or friends personal property where this cannot be done by other means and the property is reasonably required before the prisoner's release:
-- (q) if the prisoner's release is imminent, to purchase clothing which is reasonably required before the prisoner's release:
-- (r) to be involved in a community project or other reintegrative activity in association with staff or members of service clubs, religious or cultural groups, or other community organisations:
-- (s) to participate in an outdoor pursuit activity:
-- (t) to participate in a sports team, or play sport as a member of a club or team participating in a local competition, or attend a sporting event as a spectator.
+- (a) to recognise or maintain a family relationship or a friendship (for example, attending a funeral or tangi):
+- (b) to obtain medical, or other, assessment or treatment:
+- (c) to give birth, or attend the birth of the prisoner’s child, or visit the prisoner’s newborn child:
+- (d) to engage with, take part in, or attend a religious, community, cultural, educational, recreational, service, or sporting group, activity, or event:
+- (e) to undertake an activity that supports the rehabilitative or reintegrative needs of the prisoner by, for example,—
+  - (i) attending a family group conference or restorative justice conference:
+  - (ii) attending a programme:
+  - (iii) seeking paid employment:
+  - (iv) seeking or receiving vocational training:
+- (f) to prepare for the possibility of release by, for example,—
+  - (i) engaging with a person or agency that will support the prisoner on release:
+  - (ii) purchasing equipment or possessions needed on release.
+
+(2) A prisoner who is eligible for temporary release under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act may be temporarily released for any of the following additional purposes that the chief executive considers will facilitate 1 or more of the objectives specified in section 62(2)(a) of the Act (subject to the considerations in section 62(3)):
+
+- (a) to undertake paid employment (including self-employment):
+- (b) to assist the Police in relation to the prevention, investigation, and detection of offences:
+- (c) to enable the Police to exercise powers under [section 32](../../../act/public/2008/72-policing-act-2008.md#DLM1351201) or [33](../../../act/public/2008/72-policing-act-2008.md#DLM1351206) of the Policing Act 2008.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29(fa): inserted, on 1 December 2008, by [regulation 5](../2008/371-corrections-amendment-regulations-2008.md#DLM1659008) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 29: replaced, on 17 September 2017, by [regulation 8](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395265) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -1520,7 +1492,7 @@ SR 2000/81 r 155
 
 #### 64 Prisoners suspected of concealing unauthorised items
 
-(1) This regulation applies to a prisoner who is subject to a segregation direction issued under [section 58(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act because the prisoner is suspected of concealing internally an unauthorised item.
+(1) This regulation applies to a prisoner who is subject to a segregation direction issued under [section 60(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because the prisoner is suspected of concealing internally an unauthorised item.
 
 (2) A prisoner to whom this regulation applies may be placed in a cell that does not have—
 
@@ -1535,9 +1507,9 @@ SR 2000/81 r 155
 - (a) believes that there has ceased to be any justification for continuing to deny or restrict the opportunity of the prisoner to associate with other prisoners; or
 - (b) receives advice from a medical officer under subclause (3).
 
-(4) Unless the medical officer directs otherwise, the health centre manager must ensure that a registered health professional visits the prisoner concerned at least once per day.
+(4) *\[Revoked\]*
 
-(5) A registered health professional must keep written notes of each visit to the prisoner under subclause (4) and arrange for those notes to be placed in the prisoner's health record.
+(5) A registered health professional must keep written notes of each visit to the prisoner under [section 60(5)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act and arrange for those notes to be placed in the prisoner's health record.
 
 (6) A medical officer must record any recommendation or advice given by the medical officer in relation to a prisoner in the health record of the prisoner concerned.
 
@@ -1546,6 +1518,9 @@ SR 2000/81 r 155
 <details><summary>Amendment history</summary>
 
 - Regulation 64: replaced, on 4 June 2013, by [regulation 12](../2013/197-corrections-amendment-regulations-2013.md#DLM5191518) of the Corrections Amendment Regulations 2013 (SR 2013/197).
+- Regulation 64(1): amended, on 17 September 2017, by [regulation 9(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395267) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Regulation 64(4): revoked, on 17 September 2017, by [regulation 9(2)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395267) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Regulation 64(5): amended, on 17 September 2017, by [regulation 9(3)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395267) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -1999,15 +1974,22 @@ SR 2000/81 r 66
 
 <a id="DLM316228"></a>
 
-#### 80 Chief executive to notify medical officers in certain cases
+#### 80 Health centre managers and chief executive must notify medical officers in certain cases
 
-The chief executive must ensure that a medical officer is notified promptly if—
+(1) A health centre manager must ensure that a medical officer is promptly notified if a prisoner's physical or mental health appears to require the attention of a medical officer.
 
-- (a) a prisoner's physical or mental health appears to require the attention of a medical officer; or
-- (b) a prisoner has been placed under a mechanical restraint (unless the prisoner is being escorted outside the prison or a medical officer has recommended the use of the restraint); or
-- (c) a prisoner is being or has been restrained by means of a physical hold.
+(2) The chief executive must ensure that a medical officer is promptly notified if a prisoner has been placed under a mechanical restraint.
 
-SR 2000/81 r 67
+(3) Subclause (2) does not apply—
+
+- (a) where handcuffs, or a waist restraint used in conjunction with handcuffs, have been applied on a prisoner for the purpose of escorting the prisoner (whether inside or outside a prison); or
+- (b) where a medical officer has recommended the use of the mechanical restraint.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80: replaced, on 17 September 2017, by [regulation 10](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395268) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM316229"></a>
 
@@ -2227,11 +2209,20 @@ SR 2000/81 r 75
 
 (1) A specified visitor may visit a prison and have access to the prisoners and staff members at any time if the visit or access is consistent with the specified visitor's purpose and conditions of approval.
 
-(2) Subclause (1) is subject to [regulation 101](#DLM316256), [regulation 110](#DLM316267), [regulations 112 to 116](#DLM316269), and [Schedule 4](#DLM317505).
+(2) Subclause (1) is subject to—
+
+- (a) [regulations 101](#DLM316256), [106A](#DLM7448634), [106B](#DLM7448629), [110](#DLM316267), and [112 to 116](#DLM316269); and
+- (b) [Schedules 3A](#DLM7449841) and [4](#DLM317505).
 
 (3) An interview between a prisoner and a specified visitor must be held out of the hearing of any other person unless the prisoner or visitor asks for a staff member to be present.
 
 SR 2000/81 r 76
+
+<details><summary>Amendment history</summary>
+
+- Regulation 94(2): replaced, on 17 September 2017, by [regulation 11](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395270) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM316248"></a>
 
@@ -2330,34 +2321,25 @@ SR 2000/81 r 80
 
 <a id="DLM316256"></a>
 
-#### 101 Private visitors may be asked to give information
+#### 101 Denying approval of visitor or approving visitor subject to conditions or restrictions
 
-(1) A private visitor who is applying for the approval of the chief executive or a contractor as an approved visitor, or for the approval of a manager under [regulation 99(1)(b)](#DLM316254) must, if requested, provide any or all of the following information:
+(1) The chief executive, a contractor, or a prison manager (as the case may be) may decide not to approve a visitor under [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254) if—
 
-- (a) the visitor's date of birth:
-- (b) the prisoner's name:
-- (c) the nature of the visitor's relationship with the prisoner (if any):
-- (d) whether the visitor has ever served a sentence of imprisonment, and if so when:
-- (e) whether the visitor is currently on bail:
-- (f) whether the visitor has been convicted of an offence within the last 2 years:
-- (g) whether the visitor has ever been refused admittance to the prison, or any other prison, as a visitor.
+- (a) information that is required to be provided under [regulation 106A(1)](#DLM7448634) or [106B(1)](#DLM7448629)—
+  - (i) is not provided before the day of the visit; or
+  - (ii) is provided before the day of the visit but is reasonably believed to be false; or
+- (b) when asked to authorise access to information under [regulation 106A(2)](#DLM7448634) or [106B(3)](#DLM7448629), the visitor does not authorise access to the information; or
+- (c) the chief executive, contractor, or prison manager (as the case may be) is satisfied on reasonable grounds that a visit by the visitor to the prisoner is likely to adversely affect 1 or more of the following matters:
+  - (i) the security, good order, or discipline of the prison:
+  - (ii) the welfare, chances of successful rehabilitation, or safety of the prisoner:
+  - (iii) the welfare or safety of any person in the prison, including the visitor; or
+- (d) the purpose of the visit does not fall within any of the purposes authorised in [regulation 91](#DLM316244) or [98](#DLM316253), as applicable.
 
-(2) If a private visitor is asked to provide any information referred to in any of the paragraphs (d) to (f) of subclause (1), he or she may also be required to provide authority to any specified person to have access to any information contained in official records that will verify the information given.
-
-(3) A private visitor may be denied approval under [regulation 99(1)(a) or (b)](#DLM316254) if,—
-
-- (a) when asked under subclause (1), he or she—
-  - (i) fails or refuses to provide any information; or
-  - (ii) provides information that the person to whom it is provided reasonably believes to be false; or
-- (b) when asked under subclause (2), he or she refuses to provide authority to any specified person to have access to information contained in official records.
-
-(4) [Regulation 115](#DLM316273) applies to a private visitor to whom subclause (3) applies.
-
-SR 2000/81 r 90
+(2) A visitor may be approved subject to any conditions or restrictions that are necessary to ensure that the matters in subclause (1)(c) are not adversely affected.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 101(1): amended, on 22 September 2011, by [regulation 14](../2011/284-corrections-amendment-regulations-2011.md#DLM3952122) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 101: replaced, on 17 September 2017, by [regulation 12](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395271) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -2418,14 +2400,80 @@ SR 2000/81 r 84
 
 <a id="DLM316261"></a>
 
-#### 106 Visits by children under 16 years
+#### 106 Visitor under 18 years must be accompanied by adult
 
-(1) Private visitors who are children under the age of 16 years must be accompanied into the prison by a parent, guardian, or other adult unless the manager is satisfied that—
+(1) A visitor who is under the age of 18 years must be accompanied by a parent, a guardian, or another person who is 18 years or older unless the manager is satisfied that—
 
-- (a) there is good reason for the child to visit the prisoner unaccompanied by an adult; and
-- (b) it is in the best interests of the child to be allowed to visit the prisoner.
+- (a) there is good reason for the visitor to visit the prisoner unaccompanied by an adult; and
+- (b) the visit is not contrary to the interests of the visitor.
 
-(2) The manager of each prison must ensure that the prison, as far as reasonable or practicable in the circumstances, has in place arrangements with approved adults who are specified visitors and are willing and available to accompany children who do not have a parent, guardian, or other adult to accompany them when visiting the prisoner.
+(2) The manager of each prison must ensure that the prison, so far as is reasonable and practicable in the circumstances, has in place arrangements with approved adults who are specified visitors and are willing and available to accompany visitors under 18 who do not have a parent, a guardian, or another person who is 18 years or older to accompany them when visiting the prisoner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106: replaced, on 17 September 2017, by [regulation 13](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395273) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
+### Information requirements for non-statutory visitors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 September 2017, by [regulation 13](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395273) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
+<a id="DLM7448634"></a>
+
+#### 106A Visitors may be asked to provide information
+
+(1) A non-statutory visitor who is applying for approval to visit under [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254) must, if requested, provide any or all of the following information:
+
+- (a) in respect of the prisoner concerned (if the visitor is applying to visit a particular prisoner),—
+  - (i) the prisoner’s name:
+  - (ii) any court orders that the visitor is aware of that relate to the prisoner that may have a bearing on the suitability of a visit:
+- (b) in respect of the visitor,—
+  - (i) the visitor’s name and date of birth:
+  - (ii) the nature of the visitor’s relationship with the prisoner (if the visitor is applying to visit a particular prisoner):
+  - (iii) whether the visitor has ever served a sentence of imprisonment, and if so when:
+  - (iv) whether the visitor is currently on bail:
+  - (v) whether the visitor has been convicted of an offence within the last 2 years:
+  - (vi) whether the visitor has ever been refused admittance to the prison, or any other prison, as a visitor:
+  - (vii) any court orders that relate to the visitor that may have a bearing on the suitability of a visit:
+  - (viii) whether the prisoner concerned (if the visitor is applying to visit a particular prisoner) has any convictions or current charges for offences against the visitor:
+- (c) in respect of a visitor who is under the age of 18 years, any additional information required to be provided under [regulation 106B](#DLM7448629):
+- (d) any additional information that is necessary to assess the application for approval and ensure the safe management of visits and the safety and welfare of any visitor.
+
+(2) A visitor who is asked to provide information referred to in subclause (1)(b)(iii) to (v), (vii), or (viii) may be required to provide authority for any specified person to have access to information contained in official records that will verify the information given.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106A: inserted, on 17 September 2017, by [regulation 13](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395273) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
+<a id="DLM7448629"></a>
+
+#### 106B Additional information that may be required if visitor is under 18 years
+
+(1) Any or all of the following information may be requested in respect of a non-statutory visitor under the age of 18 years who is applying for approval to visit under [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254):
+
+- (a) the nature of the relationship of the visitor and any adult visitor:
+- (b) the nature of the relationship of the visitor and the prisoner:
+- (c) if the adult visitor accompanying the visitor is not the visitor's guardian or the visitor is unaccompanied by an adult,—
+  - (i) evidence of guardian consent for the visitor to visit the prisoner; or
+  - (ii) the reason why evidence of guardian consent is not available:
+- (d) whether the prisoner has any convictions or current charges for offences against a child or young person.
+
+(2) The information required to be provided under this regulation is in addition to any information required under [regulation 106A](#DLM7448634).
+
+(3) A visitor who is asked to provide information referred to in subclause (1) may be required to provide authority, or a relevant guardian’s authority, for any specified person to have access to information contained in official records or held by children’s agencies (within the meaning of [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of the Vulnerable Children Act 2014) that will verify the information given.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106B: inserted, on 17 September 2017, by [regulation 13](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395273) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 ### Enforcement officers and interviews
 
@@ -2574,6 +2622,33 @@ SR 2000/81 r 91
 
 SR 2000/81 r 92
 
+### Procedure if non-statutory visitor denied approval or conditions imposed
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 September 2017, by [regulation 14](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395278) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
+<a id="DLM7448672"></a>
+
+#### 113A Procedure if non-statutory visitor denied approval or conditions imposed
+
+(1) This regulation and [Schedule 3A](#DLM7449841) apply if a decision is made under [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254), as the case may be,—
+
+- (a) not to approve a non-statutory visitor; or
+- (b) to approve a non-statutory visitor subject to conditions.
+
+(2) The visitor must be notified in writing, as soon as practicable, of the date, time, and reason that the approval is denied or conditions are imposed.
+
+(3) In the case of a decision not to approve a visitor, the prisoner whom the visitor wished to see (if any) must be given written notice of the decision and the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 113A: inserted, on 17 September 2017, by [regulation 14](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395278) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
 ### Exclusion of non-statutory visitors from prisons
 
 <a id="DLM316272"></a>
@@ -2607,38 +2682,56 @@ SR 2000/81 r 93
 
 <a id="DLM316273"></a>
 
-#### 115 Procedure if visitor excluded from prison
+#### 115 Procedure if non-statutory visitor excluded from prison
 
-(1) If an officer or staff member excludes a visitor from a prison under [regulation 101(3)](#DLM316256) or [regulation 114](#DLM316272),—
+(1) Subclauses (2) and (3) apply if an officer or a staff member excludes a non-statutory visitor from a prison under [regulation 114](#DLM316272).
 
-- (a) the officer or staff member must—
-  - (i) immediately tell the visitor the reason for the exclusion; and
-  - (ii) record in writing the date, time, and reason for the exclusion; and
-- (b) if applicable in the circumstances, the prisoner whom the visitor wished to see must be given written notice of the exclusion and the reason for the exclusion.
+(2) The officer or staff member must—
 
-(2) If an officer or staff member excludes a specified visitor from a prison under [regulation 101(3)](#DLM316256) or [regulation 114](#DLM316272), the officer or staff member must—
+- (a) immediately tell the visitor the reason for the exclusion; and
+- (b) record in writing the date, time, and reason for the exclusion.
+
+(3) If applicable in the circumstances, the prisoner whom the visitor wished to see must be given written notice of the exclusion and the reason for the exclusion.
+
+(4) Subclause (5) applies if an officer or a staff member excludes a specified visitor from a prison.
+
+(5) If the person excluded is a specified visitor, the officer or staff member must also—
 
 - (a) immediately notify the manager of the prison of the exclusion; and
-- (b) within 24 hours after the exclusion, give or send by post to the visitor's last known address written notice of the reason for the exclusion.
+- (b) within 24 hours after the exclusion, notify the visitor in writing of the reason for the exclusion.
 
-(3) If a person excluded from a prison under [regulation 101(3)](#DLM316256) or [regulation 114](#DLM316272) refuses to leave, an officer or staff member may use reasonable force to remove him or her from the prison.
+(6) If a person excluded refuses to leave, an officer or a staff member may use reasonable force to remove the person from the prison.
 
-SR 2000/81 r 94
+<details><summary>Amendment history</summary>
+
+- Regulation 115: replaced, on 17 September 2017, by [regulation 15](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395281) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM316274"></a>
 
 #### 116 Prohibition orders
 
-(1) The manager of a prison may prohibit certain persons from visiting prisoners in the circumstances specified in [Schedule 4](#DLM317505).
+(1) The manager of a prison may prohibit a non-statutory visitor from visiting a particular prisoner, several prisoners, or the prison, if the manager is satisfied on reasonable grounds that—
 
-(2) Prohibition orders—
+- (a) a visit by the visitor is likely to adversely affect 1 or more of the matters in [regulation 101(1)(c)](#DLM316256); and
+- (b) prohibiting the visitor is appropriate or necessary in the circumstances.
 
-- (a) must contain the details specified in [Schedule 4](#DLM317505); and
-- (b) must be served in accordance with [Schedule 4](#DLM317505); and
-- (c) have the effect specified in [Schedule 4](#DLM317505); and
-- (d) must, on application by the prohibited visitor made in accordance with [Schedule 4](#DLM317505), be reviewed in the manner specified in that schedule.
+(2) Visiting may be prohibited only by a written order signed by the manager of the prison.
 
-SR 2000/81 r 95
+(3) A prohibition order may be made—
+
+- (a) at the time a decision is made not to approve a visitor under [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254); or
+- (b) at the time a visitor is excluded under [regulation 114](#DLM316272); or
+- (c) at any other time.
+
+(4) [Schedule 4](#DLM317505) applies to prohibition orders.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 116: replaced, on 17 September 2017, by [regulation 15](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395281) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 ### Visits to prisoners under control of officer, staff member, or probation officer
 
@@ -2811,10 +2904,7 @@ In these regulations, **pepper spray** means an aerosol spray or other aerosol s
 
 #### 123C Drawing and use of pepper spray
 
-(1) An officer who has been issued pepper spray may draw or use it while performing his or her functions—
-
-- (a) in a prison; or
-- (b) on escort duty.
+(1) An officer who has been issued pepper spray may draw or use it while performing the officer’s functions in relation to a prisoner under the Act, these regulations, or any other enactment, while inside or outside a prison.
 
 (2) The officer may draw or use the pepper spray only against a prisoner and only if the officer has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
 
@@ -2827,6 +2917,7 @@ In these regulations, **pepper spray** means an aerosol spray or other aerosol s
 <details><summary>Amendment history</summary>
 
 - Regulation 123C: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
+- Regulation 123C(1): replaced, on 17 September 2017, by [regulation 16](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395284) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -2859,19 +2950,23 @@ SR 2000/81 r 145
 
 <a id="DLM316288"></a>
 
-#### 125 Prescribed circumstances for use of handcuffs and waist restraints
+#### 125 Additional circumstances for use of handcuffs and waist restraints
 
-(1) Handcuffs or waist restraints used in conjunction with handcuffs may be applied on a prisoner—
+(1) In addition to any situation described in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act, handcuffs or waist restraints used in conjunction with handcuffs may be applied on a prisoner—
 
 - (a) by an officer for the purpose of escorting a prisoner outside of a prison; and
+- (aa) by an officer for the purpose of allowing the prisoner to receive medical treatment if the prisoner’s temporary removal is subject to a condition, imposed under [section 64(1)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295480) of the Act, that the handcuffs or restraints must be applied while the prisoner is receiving treatment; and
 - (b) by an officer for the purpose of escorting a prisoner within a prison only if the officer has reasonable grounds to believe that it is necessary in the circumstances.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 125 heading: amended, on 17 September 2017, by [regulation 17(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395285) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 125 heading: amended, on 9 August 2007, by [regulation 4(1)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Regulation 125(1): amended, on 17 September 2017, by [regulation 17(2)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395285) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 125(1): amended, on 22 September 2011, by [regulation 15(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 125(1)(aa): inserted, on 17 September 2017, by [regulation 17(3)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395285) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Regulation 125(1)(b): amended, on 22 September 2011, by [regulation 15(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 125(2): revoked, on 22 September 2011, by [regulation 15(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952123) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
@@ -3234,16 +3329,15 @@ SR 2000/81 r 171
 
 #### 143B When hair samples may be taken
 
-An officer may require hair samples to be taken from a prisoner only if—
+An officer may require hair samples to be taken from a prisoner only if the prisoner—
 
-- (a) the prisoner is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and fails to provide the sample because of a reasonable excuse; or
-- (b) the prisoner is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that the sample provided is dilute, tainted, or otherwise contaminated; or
-- (c) the prisoner is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that the prisoner has committed an offence against [section 129(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by refusing to provide the sample, or failing, without reasonable excuse, to provide the sample; or
-- (d) the prison manager believes, on reasonable grounds, that the prisoner has committed an offence against [section 129(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by tampering with a urine sample required to be provided (whether by that prisoner or any other prisoner) under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act.
+- (a) is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prisoner fails to provide the sample; or
+- (b) is required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that the sample supplied is dilute, tainted, or otherwise contaminated; or
+- (c) would be required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample but the officer believes, on reasonable grounds, that the prisoner would fail to supply the urine sample, or that any sample provided would be dilute, tainted, or otherwise contaminated.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 143B: inserted, on 22 September 2011, by [regulation 23](../2011/284-corrections-amendment-regulations-2011.md#DLM3952131) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Regulation 143B: replaced, on 17 September 2017, by [regulation 18](../../../act/public/2004/50-corrections-act-2004.md#DLM295416) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -4550,6 +4644,135 @@ Toilet
 
 Hand washing facilities
 
+<a id="DLM7449841"></a>
+
+## Schedule 3A Decisions about approval to visit
+
+[r 113A](#DLM7448672)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 17 September 2017, by [regulation 19](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395246) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
+### Interpretation
+
+<a id="DLM7448675"></a>
+
+#### 1
+
+In this schedule, **decision** means a decision under [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254)—
+
+- (a) not to grant approval to a visitor; or
+- (b) to grant approval to a visitor subject to conditions.
+
+### Effect of decision
+
+<a id="DLM7448678"></a>
+
+#### 2
+
+A decision applies from the day that it is made until—
+
+- (a) a new decision is made under [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254); or
+- (b) the decision is reversed or modified on review.
+
+<a id="DLM7448679"></a>
+
+#### 3
+
+While a decision described in—
+
+- (a) [clause 1(a)](#DLM7448675) applies, the visitor may be prevented from visiting a prisoner concerned in the prison:
+- (b) [clause 1(b)](#DLM7448675) applies, the visitor may only visit a prisoner concerned subject to the conditions imposed.
+
+### Review of decision
+
+<a id="DLM7448681"></a>
+
+#### 4
+
+The following persons may apply to the chief executive to review a decision:
+
+- (a) a visitor to whom the decision relates:
+- (b) a prisoner to whom written notice of the decision has been given under [regulation 113A(3)](#DLM7448672).
+
+<a id="DLM7448682"></a>
+
+#### 5
+
+An application to review a decision must be in writing and must state—
+
+- (a) the name of any prisoner to whom it relates; and
+- (b) the applicant’s reasons for applying to have the decision reviewed.
+
+<a id="DLM7448683"></a>
+
+#### 6
+
+The chief executive must obtain a copy of the decision and review it within 21 days after receiving the application.
+
+<a id="DLM7448684"></a>
+
+#### 7
+
+Before reviewing the decision, the chief executive may consult any staff member as the chief executive thinks fit.
+
+<a id="DLM7448685"></a>
+
+#### 8
+
+The chief executive may confirm, reverse, or modify the decision.
+
+<a id="DLM7448686"></a>
+
+#### 9
+
+The chief executive must, reasonably promptly, notify the following persons in writing of the outcome of the review:
+
+- (a) the proposed visitor:
+- (b) any prisoner concerned.
+
+<a id="DLM7448687"></a>
+
+#### 10
+
+[Clauses 6 to 9](#DLM7448683) are subject to [clause 11](#DLM7448688).
+
+<a id="DLM7448688"></a>
+
+#### 11
+
+The chief executive may refuse to review a decision if the chief executive is satisfied that—
+
+- (a) the reasons stated by the applicant for applying to have the decision reviewed (however expressed in the application) are substantially the same as the reasons stated by the applicant in relation to a review already undertaken; and
+- (b) there have been no material changes in circumstance since that review.
+
+<a id="DLM7448689"></a>
+
+#### 12
+
+Reasonably promptly after refusing to review a decision, the chief executive must notify the visitor and any prisoner concerned in writing.
+
+<a id="DLM7448690"></a>
+
+#### 13
+
+Subject to [section 10(k)](../../../act/public/2004/50-corrections-act-2004.md#DLM295406) of the Act, the chief executive must not delegate the power to conduct a particular review to the following persons:
+
+- (a) a person who exercised delegated authority to make the original decision:
+- (b) if the original decision was made by a staff member of a prison, any other staff member of the prison.
+
+<a id="DLM7448691"></a>
+
+#### 14
+
+The chief executive may refuse to consider a new application for approval, despite [regulation 91](#DLM316244), [92](#DLM316245), or [99](#DLM316254) (as the case may be), if the chief executive is satisfied that—
+
+- (a) the application is substantially the same as an application that has previously been denied; and
+- (b) there have been no material changes in circumstance since that application was denied.
+
 <a id="DLM317505"></a>
 
 ## Schedule 4 Prohibition orders
@@ -4560,15 +4783,25 @@ Hand washing facilities
 
 ##### Grounds for prohibition
 
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 September 2017, pursuant to [regulation 20(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395288) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
 <a id="DLM317507"></a>
 
 #### 1
 
-The manager of a prison may prohibit a non-statutory visitor from visiting a particular prisoner, several prisoners, or the prison, if satisfied on reasonable grounds that a visit by the person to the prisoner, prisoners, or prison is likely to adversely affect—
+<details><summary>Amendment history</summary>
 
-- (a) the security, discipline, or good order of the prison; or
-- (b) the welfare, chances of successful rehabilitation, or safety of the prisoner or prisoners concerned, or (as the case may be) the prisoners of the prison; or
-- (c) the welfare or safety of any person in the prison who is not a prisoner.
+- Schedule 4 clause 1: revoked, on 17 September 2017, by [regulation 20(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395288) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317508"></a>
 
@@ -4578,7 +4811,7 @@ The manager of a prison may prohibit a non-statutory visitor from visiting a par
 
 #### 2
 
-A prohibition under [clause 1](#DLM317507) must be effected by written order, signed by the manager of a prison, stating—
+A prohibition order must state—
 
 - (a) the prison to which it relates; and
 - (b) the name of the prohibited visitor; and
@@ -4586,7 +4819,14 @@ A prohibition under [clause 1](#DLM317507) must be effected by written order, si
 - (d) why it has been made; and
 - (e) the date on which it is signed and the date (no more than 12 months later) when it expires; and
 - (f) how it may be reviewed; and
-- (g) that this order revokes any approval previously given under [regulation 109](#DLM316265).
+- (g) that this order revokes any approval previously given for that visitor to visit the prison, prisoner, or prisoners concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2: amended, on 17 September 2017, by [regulation 20(2)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395288) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 4 clause 2(g): amended, on 17 September 2017, by [regulation 20(3)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395288) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM317510"></a>
 
@@ -4609,7 +4849,13 @@ A manager who signs a prohibition order must ensure that, reasonably promptly af
 
 #### 4
 
-A prohibition under [clause 1](#DLM317507) is in force between the time the prohibition order is signed and the close of the day on which it expires.
+A prohibition is in force between the time the prohibition order is signed and the close of the day on which it expires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 4: amended, on 17 September 2017, by [regulation 20(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395288) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM317514"></a>
 
@@ -4730,11 +4976,11 @@ No mechanical restraint, other than a restraint authorised for use by a security
 
 The mechanical restraints authorised for use by a staff member are—
 
-- (a) steel chain-linked handcuffs:
-- (b) steel solid-centre handcuffs (speedcuffs):
-- (c) disposable plastic handcuffs of at least 12 mm width:
-- (d) steel wire-linked handcuffs:
-- (e) velcro restraint handcuffs:
+- (a) handcuffs for general use, which must be of a type approved by the chief executive (but a type may be approved only if the chief executive is satisfied that the handcuffs can be safely and humanely applied in a manner that minimises discomfort to a prisoner, for long periods if necessary):
+- (b) handcuffs for emergency use, which must be of a type approved by the chief executive (but a type may be approved only if the chief executive is satisfied that they can be safely and humanely applied, for short periods):
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
+- (e) *\[Revoked\]*
 - (ea) waist restraints used in conjunction with handcuffs:
 - (f) tie-down beds:
 - (g) wrist bed restraints:
@@ -4744,6 +4990,11 @@ The mechanical restraints authorised for use by a staff member are—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 3(a): replaced, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 5 clause 3(b): replaced, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 5 clause 3(c): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 5 clause 3(d): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Schedule 5 clause 3(e): revoked, on 17 September 2017, by [regulation 21(1)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 - Schedule 5 clause 3(ea): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 - Schedule 5 clause 3(j): inserted, on 1 January 2010, by [regulation 11(2)](../2009/374-corrections-amendment-regulations-2009.md#DLM2577718) of the Corrections Amendment Regulations 2009 (SR 2009/374).
 
@@ -4753,16 +5004,11 @@ The mechanical restraints authorised for use by a staff member are—
 
 #### 4
 
-The mechanical restraints authorised for use by a security officer are—
-
-- (a) steel chain-linked handcuffs:
-- (b) steel solid-centre handcuffs:
-- (c) steel wire-linked handcuffs:
-- (d) waist restraints used in conjunction with handcuffs.
+The mechanical restraints authorised for use by security officers are handcuffs described in [clause 3(a)](#DLM317532).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 4(d): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 4: replaced, on 17 September 2017, by [regulation 21(2)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -4801,6 +5047,21 @@ A prisoner may not be handcuffed or restrained to—
 
 - (a) any part of a vehicle used for transportation; or
 - (b) a cell grill.
+
+<a id="DLM7449854"></a>
+
+#### 7A
+
+Where handcuffs, or waist restraints used in conjunction with handcuffs, are applied on a prisoner who is being escorted to or from medical treatment, or receiving medical treatment, escorting officers must, taking into account the advice of the treating medical practitioner,—
+
+- (a) implement any measures that are reasonably necessary to ensure that the mechanical restraint does not adversely affect the health and comfort of the prisoner; and
+- (b) remove the mechanical restraint if necessary to allow the prisoner to receive medical treatment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7A: inserted, on 17 September 2017, by [regulation 21(3)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM317539"></a>
 
@@ -4859,62 +5120,89 @@ Head protectors may only be used on medical advice.
 
 <a id="DLM317547"></a>
 
-##### Disposable plastic handcuffs
+##### Handcuffs
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM317548"></a>
 
 #### 12
 
-Disposable plastic handcuffs—
+Handcuffs for general use must not be fitted so as to impede circulation.
 
-- (a) may only be used in emergency situations and if other types of handcuffs are not available; and
-- (b) must not be fitted so as to impede circulation; and
-- (c) must be regularly checked to ensure that circulation is not being restricted; and
-- (d) must, as soon as practicable, be removed and replaced with other types of handcuffs.
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 12: replaced, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM317549"></a>
 
 ##### Velcro restraint handcuffs
 
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
 <a id="DLM317550"></a>
 
 #### 13
 
-Velcro restraint handcuffs—
+Handcuffs for emergency use—
 
-- (a) may be used only in emergency situations and if other types of handcuffs are not available; and
-- (b) must, as soon as practicable, be removed and replaced with other types of handcuffs.
+- (a) may be used only in emergency situations and if handcuffs for general use are not available; and
+- (b) must be regularly checked to ensure that circulation is not being impeded; and
+- (c) must, as soon as practicable, be removed and replaced with handcuffs for general use.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13: replaced, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
 
 <a id="DLM1797602"></a>
 
 ##### Handcuffs for escorting purposes
 
+*\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
 <a id="DLM317551"></a>
 
 #### 14
 
-The only type of handcuffs that may be used for escorting a prisoner are—
-
-- (a) steel solid-centre handcuffs; or
-- (b) steel chain-linked handcuffs; or
-- (c) steel wire-linked handcuffs; or
-- (d) steel single handcuffs but only if used in conjunction with a waist restraint.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 14(c): amended, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
-- Schedule 5 clause 14(d): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 14: revoked, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM317554"></a>
 
 #### 15
 
-Handcuffs used for escorting a prisoner—
+<details><summary>Amendment history</summary>
 
-- (a) must not be fitted so as to impede circulation; and
-- (b) must be regularly checked to ensure that circulation is not impeded.
+- Schedule 5 clause 15: revoked, on 17 September 2017, by [regulation 21(4)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317555"></a>
 
@@ -4933,11 +5221,12 @@ Handcuffs used for escorting a prisoner—
 A waist restraint may only be used—
 
 - (a) around a prisoner's waist; and
-- (b) in conjunction with handcuffs of a type specified in any of paragraphs (a) to (d) of [clause 14](#DLM317551).
+- (b) in conjunction with handcuffs of a type approved for general use.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 15A: inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 15A(b): amended, on 17 September 2017, by [regulation 21(5)](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395289) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -5650,13 +5939,13 @@ PRN:
 
 Driver licence No:
 
-- (1) Hair samples are required to be taken from you under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act because—
-  - (\*(a) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and failed to provide the sample because of a reasonable excuse; or
-  - (\*(b) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample, and the prison manager believes, on reasonable grounds, that the sample you provided is dilute, tainted, or otherwise contaminated; or
-  - (\*(c) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by—
-    - refusing to provide the sample; or
-    - failing, without reasonable excuse, to provide the sample; or
-  - (\*(d) the prison manager believes, on reasonable grounds, that you have committed an offence against [section 129(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act by tampering with a urine sample required to be provided (whether by you or any other prisoner) under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act.
+- (1) Hair samples are required to be taken from you under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Corrections Act 2004 (the **Act**) because—
+
+  |  |  |
+  | --- | --- |
+  | \*( ) | - (a) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample and failed to provide the sample; or |
+  | \*( ) | - (b) you were required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample, and the prison manager believes, on reasonable grounds, that the sample you provided is dilute, tainted, or otherwise contaminated; or |
+  | \*( ) | - (c) you would otherwise be required under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to provide a urine sample but the officer believes, on reasonable grounds, that you would fail to provide the urine sample, or that any sample provided would be dilute, tainted, or otherwise contaminated. |
 
   |  |
   | --- |
@@ -5691,6 +5980,7 @@ CPO copy:
 <details><summary>Amendment history</summary>
 
 - Schedule 8 form 1A: inserted, on 22 September 2011, by [regulation 33](../2011/284-corrections-amendment-regulations-2011.md#DLM3951753) of the Corrections Amendment Regulations 2011 (SR 2011/284).
+- Schedule 8 form 1A: amended, on 17 September 2017, by [regulation 22](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395295) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -5927,6 +6217,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Corrections Amendment Regulations (No 2) 2017](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395252) (LI 2017/242)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Corrections Amendment Regulations 2017](../2017/113-corrections-amendment-regulations-2017.md#DLM7263600) (LI 2017/113)
@@ -5955,7 +6247,7 @@ Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88): [section 7](.
 
 [Corrections Amendment Regulations 2008](../2008/371-corrections-amendment-regulations-2008.md#DLM1659000) (SR 2008/371)
 
-Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349), [130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 Court Martial Act 2007 (2007 No 101): [section 87](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002056)
 
