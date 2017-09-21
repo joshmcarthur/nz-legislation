@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2017-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 21 September 2017
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -54,17 +54,17 @@ These regulations come into force on 1 January 2010.
 
 **ASHRAE designation** means the designation of a refrigerant mix from Standard 34-2007 *Designation and Safety Classification of Refrigerants*, published in 2007 by the American National Standards Institute/American Society of Heating, Refrigerating and Air-Conditioning Engineers, Inc
 
-**category**, in relation to a motor vehicle, means a category of motor vehicle listed in [table 3](#DLM3512573) of the Schedule
+**category**, in relation to a motor vehicle, means a category of motor vehicle listed in [table 3](#DLM3512573) of Schedule 1
 
 **chief executive** means the chief executive of the department responsible for the administration of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662481) of the Act
 
 **class**, in relation to synthetic greenhouse gases, means—
 
-- (a) a refrigerant gas or mix described by reference to its ASHRAE designation and listed in the first column of [table 2](#DLM3512571) of the Schedule; or
+- (a) a refrigerant gas or mix described by reference to its ASHRAE designation and listed in the first column of [table 2](#DLM3512571) of Schedule 1; or
 - (b) any other mix of constituents that—
-  - (i) is not listed in the first column of [table 2](#DLM3512571) of the Schedule; but
-  - (ii) contains a synthetic greenhouse gas listed in the first column of [table 1](#DLM3512569) of the Schedule; or
-- (c) if it is not mixed with other constituents, any single synthetic greenhouse gas listed in the first column of [table 1](#DLM3512569) of the Schedule
+  - (i) is not listed in the first column of [table 2](#DLM3512571) of Schedule 1; but
+  - (ii) contains a synthetic greenhouse gas listed in the first column of [table 1](#DLM3512569) of Schedule 1; or
+- (c) if it is not mixed with other constituents, any single synthetic greenhouse gas listed in the first column of [table 1](#DLM3512569) of Schedule 1
 
 **customs point** means the point where goods are entered for export under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
@@ -117,8 +117,13 @@ These regulations come into force on 1 January 2010.
 
 - Regulation 3(1) **ASHRAE designation**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **category**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3(1) **category**: amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 - Regulation 3(1) **chief executive**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **class**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3(1) **class** paragraph (a): amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 3(1) **class** paragraph (b)(i): amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 3(1) **class** paragraph (b)(ii): amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 3(1) **class** paragraph (c): amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 - Regulation 3(1) **customs point**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **destroying synthetic greenhouse gases activity**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **destroying synthetic greenhouse gases activity**: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -142,6 +147,18 @@ These regulations come into force on 1 January 2010.
 
 </details>
 
+<a id="DLM7448906"></a>
+
+#### 3AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7448940) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3AA: inserted, on 21 September 2017, by [regulation 5](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403955) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
 <a id="DLM3512500"></a>
 
 #### 3A Chief executive may issue guidelines or standards
@@ -155,6 +172,16 @@ These regulations come into force on 1 January 2010.
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 1 January 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+
+</details>
+
+<a id="DLM7448958"></a>
+
+## Part 1 Embedding activities
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 21 September 2017, by [regulation 6](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403957) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -262,7 +289,7 @@ Information must be collected about—
 
 <a id="DLM4267110"></a>
 
-#### 7C Method of calculating removals by exporting LPG
+#### 7C Method of calculating removals from exporting LPG
 
 Removals in relation to LPG exported by the person in the year or other period covered by an emissions return must be calculated in accordance with the following formula:
 
@@ -277,6 +304,17 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 7C: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 8](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077125) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+- Regulation 7C heading: amended, on 21 September 2017, by [regulation 8](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403959) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+<a id="DLM7448961"></a>
+
+## Part 2 Synthetic greenhouse gas activities
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: inserted, on 21 September 2017, by [regulation 10](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403965) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -321,12 +359,15 @@ where—
 - (g) any ship, unless the total amount of removals from synthetic greenhouse gases contained in any refrigeration system, air conditioning system, or other system integrated into or powered by ships exported by the person (other than ships referred to in paragraph (a)), is 100 tonnes or more in the year of export.
 - (h) *\[Revoked\]*
 
+(3) The threshold prescribed by subclause (1) does not apply to the export of hydrofluorocarbons that are contained in polyol if the hydrofluorocarbons are included in any information that a person is required to collect and record under [regulation 44I](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM3513346) or [44P](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM3513364) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 8: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 8(1)(b): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 8(1)(c): revoked, on 1 January 2013, by [regulation 4](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923707) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
 - Regulation 8(2)(h): revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Regulation 8(3): inserted, on 21 September 2017, by [regulation 11](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403967) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -340,13 +381,15 @@ where—
 
 <a id="DLM3512507"></a>
 
-#### 9 Application of regulations 10 to 16
+#### 9 Application of regulations 10 to 16B
 
-A person must comply with [regulations 10 to 16](#DLM3512508) if the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to the exporting synthetic greenhouse gases activity.
+A person must comply with [regulations 10 to 16B](#DLM3512508) if the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to the exporting synthetic greenhouse gases activity.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 9 heading: amended, on 21 September 2017, by [regulation 12(1)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403968) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 9: amended, on 21 September 2017, by [regulation 12(2)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403968) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -371,18 +414,27 @@ If the person is required to collect and record information under [regulations 1
 - (a) each class of synthetic greenhouse gas—
   - (i) exported in bulk by the person in the year in accordance with [regulations 11 and 12](#DLM3512509); and
   - (ii) exported in pre-charged equipment by the person in the year in accordance with [regulations 13 and 14](#DLM3512513); and
-- (b) synthetic greenhouse gases contained in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles exported by the person in the year in accordance with [regulations 15 and 16](#DLM3512517).
+- (b) synthetic greenhouse gases contained in any refrigeration, air conditioning, or other system integrated into or powered by motor vehicles exported by the person in the year in accordance with [regulations 15 and 16](#DLM3512517); and
+- (c) hydrofluorocarbons contained in polyol exported by the person in the year in accordance with [regulations 16A](#DLM7448927) and [16B](#DLM7448928).
 
 (2) An emissions return for the activity must record the person’s total removals in the period covered by the return, calculated by adding together the removals for—
 
 - (a) each class of synthetic greenhouse gas—
   - (i) exported in bulk by the person in the period, as calculated under [regulation 12](#DLM3512510); and
   - (ii) exported in pre-charged equipment by the person in the period, as calculated under [regulation 14](#DLM3512514); and
-- (b) motor vehicles exported by the person in the period, as determined under [regulation 16](#DLM3512518).
+- (b) motor vehicles exported by the person in the period, as determined under [regulation 16](#DLM3512518); and
+- (c) polyol exported by the person in the period, as determined under [regulation 16B](#DLM7448928).
+
+(3) Subclauses (1)(c) and (2)(c) apply only to hydrofluorocarbons included in information that a person is required to collect and record under [regulation 44I](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM3513346) or [44P](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM3513364) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 10(1)(b): amended, on 21 September 2017, by [regulation 13(1)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403969) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 10(1)(c): inserted, on 21 September 2017, by [regulation 13(2)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403969) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 10(2)(b): amended, on 21 September 2017, by [regulation 13(3)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403969) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 10(2)(c): inserted, on 21 September 2017, by [regulation 13(4)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403969) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 10(3): inserted, on 21 September 2017, by [regulation 13(5)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403969) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -422,13 +474,14 @@ where—
 
 *A* is the total number of kilograms of the class of synthetic greenhouse gas exported by the person in the year or other period covered by the emissions return, as recorded under [regulation 11(1)(b)](#DLM3512509)
 
-*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of the Schedule, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) that consists of a single synthetic greenhouse gas, the GWP figure for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of the Schedule:<br>- (c) that contains more than 1 synthetic greenhouse gas and is not listed in [table 2](#DLM3512571) of the Schedule, the GWP figure determined under [regulation 21](#DLM3512534)
+*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of Schedule 1, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) that consists of a single synthetic greenhouse gas, the GWP figure for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of Schedule 1:<br>- (c) that contains more than 1 synthetic greenhouse gas and is not listed in [table 2](#DLM3512571) of Schedule 1, the GWP figure determined under [regulation 21](#DLM3512534)
 
 *R* is the removals for the class of synthetic greenhouse gas exported in bulk in the year or other period covered by the emissions return in tonnes.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 12: amended, on 21 September 2017, by [regulation 14](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403970) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -471,13 +524,14 @@ where—
 
 *B* is the synthetic greenhouse gas charge for the type of pre-charged equipment in grams, as recorded under [regulation 13(1)(c)](#DLM3512513)
 
-*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of the Schedule, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) that consists of a single synthetic greenhouse gas, the GWP figure for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of the Schedule:<br>- (c) that contains more than 1 synthetic greenhouse gas and is not listed in [table 2](#DLM3512571) of the Schedule, the GWP figure determined under [regulation 21](#DLM3512534)
+*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of Schedule 1, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) that consists of a single synthetic greenhouse gas, the GWP figure for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of Schedule 1:<br>- (c) that contains more than 1 synthetic greenhouse gas and is not listed in [table 2](#DLM3512571) of Schedule 1, the GWP figure determined under [regulation 21](#DLM3512534)
 
 *R* is the removals for the class of synthetic greenhouse gas exported in pre-charged equipment in the year or other period covered by the emissions return in tonnes.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 14: amended, on 21 September 2017, by [regulation 15](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403971) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -525,7 +579,7 @@ where—
 
 *B* is the synthetic greenhouse gas charge for the type of motor vehicle in grams, as recorded under [regulation 15(2)(c)](#DLM3512517)
 
-*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of the Schedule, the GWP figure for the class specified in the right hand column of the table:<br>- (b) not listed in [table 2](#DLM3512571) of the Schedule and that contains more than 1 synthetic greenhouse gas, the GWP figure determined under [regulation 21](#DLM3512534):<br>- (c) that contains a single synthetic greenhouse gas, the GWP figure for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of the Schedule
+*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of Schedule 1, the GWP figure for the class specified in the right hand column of the table:<br>- (b) not listed in [table 2](#DLM3512571) of Schedule 1 and that contains more than 1 synthetic greenhouse gas, the GWP figure determined under [regulation 21](#DLM3512534):<br>- (c) that contains a single synthetic greenhouse gas, the GWP figure for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of Schedule 1
 
 *R<sub>1</sub>* is the removals for the class of synthetic greenhouse gas in the year or other period covered by the emissions return in tonnes.
 
@@ -540,9 +594,9 @@ where—
 
 *A* is the total number of motor vehicles in that category that the person exported in the year or other period covered by the emissions return that were not excluded goods, as recorded under [regulation 15(3)](#DLM3512517)
 
-*B* is the default charge for the category specified in [table 3](#DLM3512573) of the Schedule
+*B* is the default charge for the category specified in [table 3](#DLM3512573) of Schedule 1
 
-*GWP* is the GWP figure for HFC-134a in [table 1](#DLM3512569) of the Schedule
+*GWP* is the GWP figure for HFC-134a in [table 1](#DLM3512569) of Schedule 1
 
 *R<sub>2</sub>* is the removals for the category of motor vehicles in the year or other period covered by the emissions return in tonnes.
 
@@ -575,6 +629,45 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 16: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 16(1): amended, on 21 September 2017, by [regulation 16](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403972) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+- Regulation 16(2): amended, on 21 September 2017, by [regulation 16](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403972) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+<a id="DLM7448927"></a>
+
+#### 16A Collection of information for purpose of calculating removals from exporting polyol containing hydrofluorocarbons
+
+The person must collect the following information:
+
+- (a) the total number of kilograms of each class of hydrofluorocarbon contained in polyol exported by the person in the year; and
+- (b) if the person wishes to submit a return for a period other than a year under [section 66](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662496) of the Act, the total number of kilograms of each class of hydrofluorocarbon contained in polyol exported by the person in the other period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 21 September 2017, by [regulation 17](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403973) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+<a id="DLM7448928"></a>
+
+#### 16B Method of calculating removals from exporting polyol that contains hydrofluorocarbons
+
+Removals in relation to each class of hydrofluorocarbon contained in polyol exported by the person in the year or other period covered by an emissions return must be calculated in accordance with the following formula:
+
+R = A × GWP ÷ 1 000
+
+where—
+
+*A* is the total number of kilograms of the class of hydrofluorocarbon contained in polyol exported by the person in the year or other period covered by the emissions return, as recorded under [regulation 16A](#DLM7448927)
+
+*GWP* is, for a class of hydrofluorocarbon—<br>- (a) listed in the first column of [table 2](#DLM3512571) in Schedule 1, the GWP figure for the class specified in the right-hand column of the table:<br>- (b) that consists of a single hydrofluorocarbon, the GWP figure for the hydrofluorocarbon specified in the second column in [table 1](#DLM3512569) of Schedule 1:<br>- (c) that contains more than 1 hydrofluorocarbon and is not listed in [table 2](#DLM3512571) of Schedule 1, the GWP figure determined under [regulation 21](#DLM3512534)
+
+*R* is the removals in tonnes for the class of hydrofluorocarbon contained in polyol exported by the person for the year or other period covered by the emissions return.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16B: inserted, on 21 September 2017, by [regulation 17](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403973) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -663,7 +756,7 @@ where—
 
 *D* is the estimate of any handling losses for the class of synthetic greenhouse gas, as recorded under [regulation 19(1)(e)](#DLM3512529)
 
-*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of the Schedule, the figure for GWP for the class specified in the right-hand column of the table:<br>- (b) that consists of a single synthetic greenhouse gas, the figure for GWP for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of the Schedule:<br>- (c) that contains more than 1 synthetic greenhouse gas and is not listed in [table 2](#DLM3512571) of the Schedule, the figure for GWP determined under [regulation 21](#DLM3512534)
+*GWP* is, for a class of synthetic greenhouse gas—<br>- (a) listed in the first column of [table 2](#DLM3512571) of Schedule 1, the figure for GWP for the class specified in the right-hand column of the table:<br>- (b) that consists of a single synthetic greenhouse gas, the figure for GWP for the synthetic greenhouse gas specified in the second column in [table 1](#DLM3512569) of Schedule 1:<br>- (c) that contains more than 1 synthetic greenhouse gas and is not listed in [table 2](#DLM3512571) of Schedule 1, the figure for GWP determined under [regulation 21](#DLM3512534)
 
 *R* is the removals for the class of synthetic greenhouse gas destroyed at the destruction facility for the year or other period covered by the emissions return in tonnes.
 
@@ -672,6 +765,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 20: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 20(1): amended, on 21 September 2017, by [regulation 18](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403977) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -687,13 +781,13 @@ where—
 
 #### 21 Determination of GWP figure for class of synthetic greenhouse gas
 
-If a person is required to use a GWP figure for a class of synthetic greenhouse gas that contains more than 1 synthetic greenhouse gas and the GWP figure for the class of synthetic greenhouse gas is not listed in [table 2](#DLM3512571) of the Schedule, then the GWP figure for the class of synthetic greenhouse gas must be calculated in accordance with the following formula:
+If a person is required to use a GWP figure for a class of synthetic greenhouse gas that contains more than 1 synthetic greenhouse gas and the GWP figure for the class of synthetic greenhouse gas is not listed in [table 2](#DLM3512571) of Schedule 1, then the GWP figure for the class of synthetic greenhouse gas must be calculated in accordance with the following formula:
 
 GWP = Σ (A × B)
 
 where—
 
-*A* is, for each synthetic greenhouse gas specified in [table 1](#DLM3512569) of the Schedule that is contained in the class of synthetic greenhouse gas, the GWP figure specified in that table
+*A* is, for each synthetic greenhouse gas specified in [table 1](#DLM3512569) of Schedule 1 that is contained in the class of synthetic greenhouse gas, the GWP figure specified in that table
 
 *B* is, for the relevant synthetic greenhouse gas, the percentage by mass of the synthetic greenhouse gas in the class of synthetic greenhouse gas
 
@@ -702,6 +796,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 21: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 21: amended, on 21 September 2017, by [regulation 19](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403978) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -728,15 +823,41 @@ A person who exports or destroys hydrofluorocarbons or perfluorocarbons may regi
 
 </details>
 
+<a id="DLM7448940"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3AA](#DLM7448906)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 21 September 2017, by [regulation 20](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403904) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+<a id="DLM7448941"></a>
+
+## Part 1 Provisions relating to Climate Change (Other Removal Activities) Amendment Regulations 2017
+
+<a id="DLM7448942"></a>
+
+#### 1 Regulations related to exporting polyol apply on and from 1 January 2017
+
+The following apply on and from 1 January 2017:
+
+- (a) the amendments made to [regulations 8 to 10](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403959) by the Climate Change (Other Removal Activities) Amendment Regulations 2017; and
+- (b) [regulations 16A](#DLM7448927) and [16B](#DLM7448928).
+
 <a id="DLM3512568"></a>
 
-## Schedule Figures for synthetic greenhouse gases
+## Schedule 1 Figures for synthetic greenhouse gases
 
 [rr 3](#DLM2381206), [12](#DLM3512510), [14](#DLM3512514), [16](#DLM3512518), [20](#DLM3512530)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: added, on 1 January 2011, by [regulation 8](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253310) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Schedule 1: added, on 1 January 2011, by [regulation 8](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253310) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Schedule 1 heading: amended, on 21 September 2017, by [regulation 21(1)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403979) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -793,6 +914,8 @@ A person who exports or destroys hydrofluorocarbons or perfluorocarbons may regi
 | R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 840 |
 | R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 350 |
 | R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 3 140 |
+| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1273 |
+| R449A |  | 24% | 25% | 26% |  |  |  | 25% | 1397 |
 | R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 980 |
 
 <a id="DLM3512573"></a>
@@ -807,61 +930,35 @@ A person who exports or destroys hydrofluorocarbons or perfluorocarbons may regi
 
 <details><summary>Amendment history</summary>
 
-- Schedule table 1: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
-- Schedule table 2: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Schedule 1 table 1: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Schedule 1 table 2: replaced, on 1 April 2013, by [regulation 10](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923716) of the Climate Change (Other Removal Activities) Amendment Regulations 2012 (SR 2012/400).
+- Schedule 1 table 2: amended, on 21 September 2017, by [regulation 21(2)](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403979) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Climate Change (Other Removal Activities) Amendment Regulations 2017](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403946) (LI 2017/247)
 
 [Climate Change (Other Removal Activities) Amendment Regulations 2012](../2012/400-climate-change-other-removal-activities-amendment-regulations-2012.md#DLM4923700) (SR 2012/400)
 
