@@ -10,9 +10,9 @@ gazetted: "1990-12-20"
 
 # Commerce Act (Fees) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/356/en/2017-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/356/en/2017-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2017
+**Version as at:** 21 September 2017
 
 Catherine A Tizard, Governor-General
 
@@ -59,16 +59,19 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM74
 Subject to [regulation 3](#DLM143452), for the purposes of the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622), the fees set out below shall be payable in respect of the following matters:
 
 - (aa) for a proposal for a customised price-quality path under [section 53Q](../../../act/public/1986/5-commerce-act-1986.md#DLM1685624) of the Act, a standard application fee of $23,000:
-- (a) for an application under [section 58](../../../act/public/1986/5-commerce-act-1986.md#DLM89031) of the Act, a fee of $11,250:
+- (a) for an application under [section 58](../../../act/public/1986/5-commerce-act-1986.md#DLM89031) of the Act, a fee of $36,800:
 - (ab) for an application under [section 65A](../../../act/public/1986/5-commerce-act-1986.md#DLM7415570) of the Act, a fee of $3,680:
-- (b) for giving a notice under [section 66(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89059) of the Act, a fee of $2,250:
-- (c) for giving a notice under [section 67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of the Act, a fee of $22,500.
+- (b) for giving a notice under [section 66(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89059) of the Act, a fee of $3,680:
+- (c) for giving a notice under [section 67(1)](../../../act/public/1986/5-commerce-act-1986.md#DLM89064) of the Act, a fee of $36,800.
 - (d) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(aa): inserted, on 2 August 2012, by [regulation 4](../2012/166-commerce-act-fees-amendment-regulations-2012.md#DLM4530915) of the Commerce Act (Fees) Amendment Regulations 2012 (SR 2012/166).
+- Regulation 2(a): amended, on 21 September 2017, by [regulation 5(1)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405101) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
 - Regulation 2(ab): inserted, on 25 August 2017, by [regulation 5(2)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405101) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+- Regulation 2(b): amended, on 21 September 2017, by [regulation 5(3)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405101) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
+- Regulation 2(c): amended, on 21 September 2017, by [regulation 5(4)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405101) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
 - Regulation 2(d): revoked, on 25 August 2017, by [regulation 5(5)](../2017/260-commerce-act-fees-amendment-regulations-2017.md#DLM7405101) of the Commerce Act (Fees) Amendment Regulations 2017 (LI 2017/260).
 
 </details>
