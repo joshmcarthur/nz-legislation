@@ -10,13 +10,19 @@ gazetted: "2014-08-22"
 
 # Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Determination 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/287/en/2017-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/287/en/2017-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2017
+**Version as at:** 24 September 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Determination 2014: revoked, on 24 September 2017, by [clause 56(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2017 (LI 2017/263).
+
+</details>
 
 Pursuant to [sections 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after complying with [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -301,6 +307,86 @@ The provisions of this determination are administered as follows:
 
 ### Subpart 1 Accommodation services in Wellington
 
+### Prime Minister
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 September 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
+
+</details>
+
+<a id="DLM7450430"></a>
+
+#### 14A Continuous accommodation: Prime Minister’s residence (Premier House)
+
+(1) This clause applies to the Prime Minister, whether or not the Prime Minister’s home base is within the Wellington commuting area.
+
+(2) The Prime Minister is entitled to be provided with the official residence in Wellington known as Premier House—Te Whare Pirimia.
+
+(3) If the Prime Minister takes up residence in Premier House, the actual and reasonable costs of moving to and from Premier House and either (but not both) of the following residences will be met:
+
+- (a) the Prime Minister’s home base:
+- (b) an alternative Wellington residence.
+
+(4) Premier House is to be provided with the services specified in the [Schedule](#DLM6243434). This subclause does not apply to any other accommodation.
+
+(5) The Prime Minister must vacate Premier House not later than 14 days after the date on which he or she ceases to hold the office of Prime Minister.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14A: inserted, on 24 September 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
+
+</details>
+
+<a id="DLM7450431"></a>
+
+#### 14B Continuous accommodation: accommodation payment for Prime Minister not taking up official residence
+
+(1) This clause applies if the Prime Minister’s home base is outside the Wellington commuting area and the Prime Minister does not take up residence in Premier House.
+
+(2) If this clause applies, the Prime Minister may elect to receive an accommodation payment in respect of Wellington accommodation.
+
+(3) The amount of the accommodation payment is $41,000 per year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14B: inserted, on 24 September 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
+
+</details>
+
+<a id="DLM7450432"></a>
+
+#### 14C Non-continuous accommodation: reimbursement of costs where Prime Minister stays in hotel
+
+(1) This clause applies if the Prime Minister’s home base is outside the Wellington commuting area and the Prime Minister does not take up residence in Premier House, and the Prime Minister elects not to use continuous accommodation.
+
+(2) If this clause applies, the Prime Minister is entitled to claim reimbursement of actual and reasonable expenses of hotel accommodation in the Wellington commuting area.
+
+(3) The maximum amounts that may be claimed under subclause (2) are—
+
+- (a) $240 in respect of a single night’s accommodation:
+- (b) $41,000 per year.
+
+(4) In subclause (2), **actual and reasonable expenses** excludes charges for all meals, laundry, use of a minibar, or parking at the accommodation.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14C: inserted, on 24 September 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
+
+</details>
+
+<a id="DLM7450434"></a>
+
+#### 14D Limit on total amount of accommodation payments and hotel costs payable in respect of Prime Minister
+
+The maximum cumulative amount that the Prime Minister may be paid by way of accommodation payments under [clause 14B](#DLM7450431) and reimbursement of hotel costs under [clause 14C](#DLM7450432) is $41,000 per year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14D: inserted, on 24 September 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
+
+</details>
+
 ### Speaker and Deputy Speaker
 
 <a id="DLM6243355"></a>
@@ -361,21 +447,30 @@ In respect of the Speaker, the maximum cumulative amount payable by way of accom
 
 #### 20 Purpose and basis of providing accommodation services to Ministers
 
-(1) Ministers have additional functions that require them to spend significantly more time in Wellington than ordinary members of Parliament. The provision of an official residence, an accommodation payment, or a reimbursement arrangement is intended to facilitate the conduct of ministerial business by those Ministers whose home base is outside the Wellington commuting area.
+(1) Ministers have additional functions that require them to spend significantly more time in Wellington than ordinary members of Parliament. The provision of an official residence, an accommodation payment, or a reimbursement arrangement is intended to facilitate the conduct of ministerial business by the Prime Minister and those Ministers whose home base is outside the Wellington commuting area.
 
 (2) Accommodation payments made under this subpart are based on estimated market rentals for suitable properties in central Wellington with a contribution to, but not full reimbursement of, other property-related expenses such as utilities, cleaning, and gardening services.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(1): amended, on 24 September 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
+
+</details>
 
 <a id="DLM6243364"></a>
 
 #### 21 Application
 
-(1) [Clauses 22 to 25](#DLM6243365) apply to a Minister only if the Minister’s home base is outside the Wellington commuting area.
+(1) [Clauses 22 to 25](#DLM6243365) apply—
+
+- (a) only to Ministers other than the Prime Minister; and
+- (b) only if the Minister’s home base is outside the Wellington commuting area.
 
 (2) [Clauses 22 to 25](#DLM6243365) do not apply to Parliamentary Under-Secretaries.
 
 <details><summary>Amendment history</summary>
 
-- Clause 21(1): amended, on 1 December 2016, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/264-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016 (LI 2016/264).
+- Clause 21(1): replaced, on 24 September 2017, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017 (LI 2017/117).
 
 </details>
 
@@ -838,83 +933,123 @@ Ministers travel frequently outside Wellington, often accompanied by office staf
 
 ## Part 4 Travel services for former Prime Ministers and spouses or partners of former Prime Ministers
 
+<details><summary>Amendment history</summary>
+
+- Part 4: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
+
 <a id="DLM6243419"></a>
 
 #### 47 Suspension of travel services under this Part
 
-Travel services under this Part are suspended and not payable or to be provided to a former Prime Minister or his or her spouse or partner—
+<details><summary>Amendment history</summary>
 
-- (a) if and to the extent that the former Prime Minister is to be provided with travel services under any other determination made under the Act; or
-- (b) while the former Prime Minister is holding an office for which a salary (other than the salary of an ordinary member of Parliament) is payable under the Act or the [Governor-General Act 2010](../../../act/public/2010/122-governor-general-act-2010.md#DLM2999100).
+- Clause 47: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
+
+*\[Revoked\]*
 
 ### Former Prime Minister
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
 
 <a id="DLM6243421"></a>
 
 #### 48 Provision of travel services
 
-A former Prime Minister is to be provided with travel services in accordance with [clauses 49 to 51](#DLM6243422).
+<details><summary>Amendment history</summary>
+
+- Clause 48: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6243422"></a>
 
 #### 49 Travel services
 
-A former Prime Minister may be paid for travel within New Zealand on scheduled air, rail, ferry, and non-urban bus services or by taxi if the travel is—
+<details><summary>Amendment history</summary>
 
-- (a) for the purpose of fulfilling commitments related to his or her role as a former Prime Minister; and
-- (b) not for private business purposes or employment purposes.
+- Clause 49: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6243423"></a>
 
 #### 50 Chauffeur-driven cars
 
-A former Prime Minister may travel by chauffeur-driven cars if—
+<details><summary>Amendment history</summary>
 
-- (a) these are available from VIP Transport Service; and
-- (b) the use of a chauffeur-driven car is for the purpose of fulfilling commitments related to his or her role as a former Prime Minister; and
-- (c) the use is not for private business purposes or employment purposes.
+- Clause 50: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6243424"></a>
 
 #### 51 Self-drive car
 
-(1) A former Prime Minister may have the use of a self-drive car and the associated maintenance and fuel costs of the car.
+<details><summary>Amendment history</summary>
 
-(2) The model and standard of the self-drive car is to be determined by VIP Transport Service and on the same basis that self-drive cars are provided to Ministers.
+- Clause 51: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
 
-(3) The spouse or partner of a former Prime Minister may, at the former Prime Minister’s discretion, use a self-drive car provided under this clause.
+</details>
+
+*\[Revoked\]*
 
 ### Spouses and partners of former Prime Ministers
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
 
 <a id="DLM6243426"></a>
 
 #### 52 Provision of travel services
 
-(1) The spouse or partner of a former Prime Minister is to be provided with travel services in accordance with [clauses 53](#DLM6243427) and [54](#DLM6243428).
+<details><summary>Amendment history</summary>
 
-(2) [Section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act provides that, if a former Prime Minister predeceases his or her spouse or partner,—
+- Clause 52: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
 
-- (a) the spouse or partner continues to be entitled to travel services in accordance with this Part; and
-- (b) the continued entitlement applies whether or not the spouse or partner remarries or re-partners.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6243427"></a>
 
 #### 53 Travel services
 
-The spouse or partner of a former Prime Minister may be paid for travel within New Zealand on scheduled air, rail, ferry, and non-urban bus services or by taxi if the travel—
+<details><summary>Amendment history</summary>
 
-- (a) is to—
-  - (i) support the former Prime Minister in fulfilling commitments that are related to his or her role as a former Prime Minister; or
-  - (ii) fulfil his or her role as the spouse or partner of a former Prime Minister; and
-- (b) is not for private business purposes or employment purposes.
+- Clause 53: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6243428"></a>
 
 #### 54 Self-drive cars
 
-(1) If a former Prime Minister predeceases his or her spouse or partner, the spouse or partner may have the use of a self-drive car and the associated maintenance and fuel costs of the car.
+<details><summary>Amendment history</summary>
 
-(2) The model and standard of the self-drive car are to be determined by VIP Transport Service and on the same basis as self-drive cars are provided to Ministers.
+- Clause 54: revoked, on 24 September 2017, by [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444) of the Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6243429"></a>
 
@@ -977,6 +1112,7 @@ D Morcom,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Members of Parliament (Former Prime Ministers Travel Services) Determination 2017**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016**
 
@@ -1083,6 +1219,7 @@ The Act requires the Authority to make a determination on accommodation services
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Members of Parliament (Former Prime Ministers Travel Services) Determination 2017**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017**
 - **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016**
 
@@ -1105,6 +1242,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2017 (LI 2017/263): [clause 56(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md)
+
+Members of Parliament (Former Prime Ministers Travel Services) Determination 2017 (LI 2017/261): [clause 15](../2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md#DLM7418444)
 
 [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) (LI 2017/117)
 
