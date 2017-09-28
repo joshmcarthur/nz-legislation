@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 September 2017
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1121,7 +1121,6 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 <details><summary>Amendment history</summary>
 
 - Schedule 4: replaced, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -1151,15 +1150,15 @@ The Clerk of the House of Representatives and the Deputy Clerk of the House of R
 
 The Commissioner of Police and the Deputy Commissioner of Police
 
+The Commissioners of Intelligence Warrants
+
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
-
-Director of the Government Communications Security Bureau
-
-The Director of the New Zealand Security Intelligence Service
 
 General Manager of the Parliamentary Service
 
 The Health and Disability Commissioner
+
+The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
 
 Māori Trustee
 
@@ -1211,6 +1210,9 @@ The State Services Commissioner and other Commissioners of the State Services Co
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 4: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Schedule 4: amended, on 28 September 2017, by [section 326](../2017/10-intelligence-and-security-act-2017.md#DLM7119093) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 4: amended, on 1 July 2012, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 4: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 4: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -1377,6 +1379,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 326](../2017/10-intelligence-and-security-act-2017.md#DLM7119093), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 [Remuneration Authority Amendment Act 2016](../2016/67-remuneration-authority-amendment-act-2016.md#DLM6944188) (2016 No 67)
 
