@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 26 August 1993
 
@@ -6209,6 +6209,12 @@ The explanatory note of a readiness or response levy order made under [section 1
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2020-01-01
+
+[Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018](../../../secondary-legislation/pco-drafted/2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62343)
+
+This order deemed revoked on close of 31 December 2019 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 100ZH: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -6925,7 +6931,7 @@ to assist in the exercise of the power.
 
 #### 116 Power to seize and dispose of unauthorised goods
 
-(1) Any inspector lawfully exercising a power under any of [sections 19(2)](#DLM315275), [30A](#DLM316315), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) may seize—
+(1) Any inspector lawfully exercising a power under any of [sections 19(2)](#DLM315275), [30A](#DLM315305), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) may seize—
 
 - (a) any unauthorised goods:
 - (b) any goods where an inspector has reasonable grounds to suspect—
@@ -7600,6 +7606,12 @@ The explanatory note of a levy order made under [section 137](#DLM316373) must i
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2019-07-01
+
+[Biosecurity (System Entry Levy) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md)
+
+This order deemed revoked on close of 30 June 2019 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 138: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -8196,7 +8208,9 @@ Every order under [section 137](#DLM316373) shall provide for—
 - (b) disclosed to the Director-General by a border sector agency; or
 - (c) held by the Director-General after coming to the Director-General from another source.
 
-(2) The Director-General may disclose the information to agencies in New Zealand to facilitate the carrying out by the agencies of—
+(1A) The Director-General may disclose the personal information to an intelligence and security agency only if the Director-General believes, on reasonable grounds, that the disclosure of the information is necessary to enable the agency to perform any of its functions under [section 10](../2017/10-intelligence-and-security-act-2017.md#DLM6920928), [11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930), [13](../2017/10-intelligence-and-security-act-2017.md#DLM6920933), or [14](../2017/10-intelligence-and-security-act-2017.md#DLM6920934) of the Intelligence and Security Act 2017.
+
+(2) The Director-General may disclose the personal information to other agencies in New Zealand to facilitate the carrying out by the agencies of—
 
 - (a) the prevention, detection, investigation, prosecution, and punishment of offences:
 - (b) the enforcement of a law imposing a pecuniary penalty:
@@ -8223,9 +8237,17 @@ Every order under [section 137](#DLM316373) shall provide for—
 
 (5) This section does not apply to information in the biosecurity database.
 
+(6) In this section, **intelligence and security agency** means—
+
+- (a) the New Zealand Security Intelligence Service:
+- (b) the Government Communications Security Bureau.
+
 <details><summary>Amendment history</summary>
 
 - Section 142I: inserted, on 18 September 2012, by [section 59](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388430) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 142I(1A): inserted, on 28 September 2017, by [section 244(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119056) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 142I(2): amended, on 28 September 2017, by [section 244(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7119056) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 142I(6): inserted, on 28 September 2017, by [section 244(3)](../2017/10-intelligence-and-security-act-2017.md#DLM7119056) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -8962,7 +8984,7 @@ The person against whom a compliance order is made must—
 - (a) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of the District Court Act 2016; and
 - (b) with all necessary modifications.
 
-(3) A party to an appeal under subsection (1) may appeal to the Court of Appeal or the Supreme Court against a determination of the High Court on a question of law, with the leave of the court appealed to, and subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016.
+(3) A party to an appeal under subsection (1) may appeal to the Court of Appeal or the Supreme Court against a determination of the High Court on a question of law, with the leave of the court appealed to, and subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016.
 
 (4) The Court of Appeal or the Supreme Court hearing an appeal under this section has the same power to adjudicate on the appeal as the High Court had.
 
@@ -11469,19 +11491,27 @@ Tauranga
 
 see section 2
 
+<a id="LMS47306"></a>
+
 #### 1 Title
 
 This Act is the Biosecurity Amendment Act (No 2) 2008.
 
+<a id="LMS47307"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS47308"></a>
 
 #### 8 Validation of import health standards
 
 (1) Every import health standard issued before the commencement of this Act (including, but not limited to, the *Import Health Standard for the Importation into New Zealand of Specified Bee Products from Australia*, dated 2 August 2006) is, and has always been, as valid and effectual as if this Act had come into force on 29 July 1998.
 
 (2) However, a validation of an import health standard under subsection (1) only applies if, and to the extent that, the import health standard is invalid because it applies to goods the importation of which involves, or might involve, an incidentally imported new organism.
+
+<a id="LMS47309"></a>
 
 #### 9 Suspension of power to give biosecurity clearance
 
@@ -11490,6 +11520,8 @@ Despite section 8, no biosecurity clearance may be given under section 26 of the
 - (a) received a report from an independent review panel set up in consultation with the National Beekeepers Association of New Zealand to consider the scientific evidence in dispute in relation to that import health standard; and
 - (b) determined whether any amendment to that import health standard is necessary to achieve the purpose of Part 3 of the principal Act; and
 - (c) publicly notified that determination.
+
+<a id="LMS47310"></a>
 
 #### 10 Validation of biosecurity clearances, etc
 
@@ -11506,9 +11538,13 @@ Despite section 8, no biosecurity clearance may be given under section 26 of the
 
 see section 2
 
+<a id="LMS47311"></a>
+
 #### 1 Title
 
 This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388102).
+
+<a id="LMS47312"></a>
 
 #### 2 Commencement
 
@@ -11516,11 +11552,17 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS47327"></a>
+
 ## Part 1 Amendments to Biosecurity Act 1993
+
+<a id="LMS47313"></a>
 
 #### 3 Principal Act amended
 
 This Part amends the Biosecurity Act 1993.
+
+<a id="LMS47322"></a>
 
 #### 81 Transitional provision on import health standards
 
@@ -11537,6 +11579,8 @@ This Part amends the Biosecurity Act 1993.
 (2) Subsection (3) applies when the process of making an import health standard under section 22 and section 22A is underway on the day on which this section commences.
 
 (3) If the process is to continue, it must continue from the provision in sections 23 to 24A that most accurately describes the stage that the process reached under section 22 or section 22A.
+
+<a id="LMS47323"></a>
 
 #### 83 Transitional provision on pest management
 
@@ -11607,6 +11651,8 @@ This Part amends the Biosecurity Act 1993.
 
 (23) A small-scale management programme declared under section 100 of the principal Act in force on the day on which this section commences is deemed to have been made under section 100V as substituted by section 39 of this Act.
 
+<a id="LMS47325"></a>
+
 #### 84 Transitional provision on import health standards on ballast water or biofouling
 
 (1) The import health standard entitled “Importing Ballast Water from all Countries”, and any import health standard issued under the principal Act that relates to biofouling, is valid until replaced by an appropriate craft risk management standard made under section 24G of the principal Act as inserted by section 20 of this Act.
@@ -11615,11 +11661,17 @@ This Part amends the Biosecurity Act 1993.
 
 (3) In subsection (2), **arrive in the EEZ** has the meaning given to it by section 162AA(2) of the principal Act as inserted by section 66 of this Act.
 
+<a id="LMS47326"></a>
+
 #### 85 Saving of provision on compensation
 
 Section 162A of the principal Act, as it was immediately before its repeal by section 74 of this Act, applies in the case of a person whose eligibility for compensation under it arose before the commencement of this section.
 
+<a id="LMS47330"></a>
+
 ## Part 3 Related amendments to other enactments
+
+<a id="LMS47329"></a>
 
 #### 92 Transitional provision on wallabies and possums
 
@@ -11661,6 +11713,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 244](../2017/10-intelligence-and-security-act-2017.md#DLM7119056)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
