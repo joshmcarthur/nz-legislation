@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Carriers' Information Obligations) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2017-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 May 2017
+**Version as at:** 28 September 2017
 
 Anand Satyanand, Governor-General
 
@@ -58,11 +58,12 @@ These regulations come into force at 2 am on 29 November 2010.
 
 (1) For the purposes of [section 96(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act, a carrier, or a person in charge, of a commercial craft to whom section 96 of the Act applies must provide to the chief executive,—
 
-- (a) for every person who intends to board the craft for the purpose of travelling to New Zealand,—
+- (a) for every person who intends to board the craft for the purpose of travelling to, or from, New Zealand,—
   - (i) the information specified in subsection (2); and
   - (ii) the person’s status as a traveller (including, but not limited to, whether the person is a member of the craft’s crew, a passenger whose destination is New Zealand, or a passenger whose destination is other than New Zealand); and
   - (iii) the type of travel document produced by the person before boarding the craft; and
   - (iv) a description of the location of the information about the person that is specified in [regulation 6(2)](#DLM3143433) (including, if applicable, the electronic address for the information); and
+  - (v) the place where the person checked in to commence travelling to, or from, New Zealand; and
 - (b) information identifying the craft and its intended movements.
 
 (2) The information referred to in subclause (1)(a)(i) is—
@@ -80,6 +81,8 @@ These regulations come into force at 2 am on 29 November 2010.
 <details><summary>Amendment history</summary>
 
 - Regulation 4: replaced, on 6 November 2015, by [regulation 4](../2015/231-immigration-carriers-information-obligations-amendment-regulations-2015.md#DLM6595108) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2015 (LI 2015/231).
+- Regulation 4(1)(a): amended, on 28 September 2017, by [regulation 4(1)](../2017/254-immigration-carriers-information-obligations-amendment-regulations-no-2-2017.md#DLM7400119) of the Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2017 (LI 2017/254).
+- Regulation 4(1)(a)(v): inserted, on 28 September 2017, by [regulation 4(2)](../2017/254-immigration-carriers-information-obligations-amendment-regulations-no-2-2017.md#DLM7400119) of the Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2017 (LI 2017/254).
 
 </details>
 
@@ -102,7 +105,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 (1) For the purposes of [section 102(2) and (4)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440735) of the Act, a person (being a carrier, or a person in charge, of a commercial craft) to whom [section 96](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act applies must provide, or otherwise make available, to the chief executive the information described in subclause (2).
 
-(2) The information is the following information about every person who intended to board the craft for the purpose of travelling to New Zealand, whether or not he or she did in fact board the craft:
+(2) The information is the following information about every person who intended to board the craft for the purpose of travelling to, or from, New Zealand, whether or not he or she did in fact board the craft:
 
 - (a) any information prescribed under [regulation 4(2)](#DLM3143408):
 - (b) the person’s full name:
@@ -131,6 +134,7 @@ These regulations come into force at 2 am on 29 November 2010.
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1): replaced, on 6 June 2015, by [section 64(2)](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655115) of the Immigration Amendment Act 2015 (2015 No 48).
+- Regulation 6(2): amended, on 28 September 2017, by [regulation 5](../2017/254-immigration-carriers-information-obligations-amendment-regulations-no-2-2017.md#DLM7400120) of the Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2017 (LI 2017/254).
 - Regulation 6(2)(a): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
 - Regulation 6(2)(b): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
 - Regulation 6(2)(c): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
@@ -189,6 +193,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2017](../2017/254-immigration-carriers-information-obligations-amendment-regulations-no-2-2017.md#DLM7400111) (LI 2017/254)
 
 [Immigration (Carriers' Information Obligations) Amendment Regulations 2017](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7170000) (LI 2017/53)
 
