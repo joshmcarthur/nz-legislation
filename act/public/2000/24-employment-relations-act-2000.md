@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 19 August 2000
 
@@ -8278,6 +8278,40 @@ Each member of the Authority must, before entering on the exercise of any of his
 
 1991 No 22 s 87(1)–(4)
 
+<a id="DLM7453910"></a>
+
+#### 172A Reports from Inspector-General of Intelligence and Security
+
+(1) This section applies if—
+
+- (a) any matter that comes before the Authority relates to or arises from a recommendation made by the New Zealand Security Intelligence Service under [section 11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017 about whether an individual should be granted a security clearance; and
+- (b) a report on the recommendation has not previously been prepared by the Inspector-General of Intelligence and Security under [section 185](../2017/10-intelligence-and-security-act-2017.md#DLM6921206) of that Act.
+
+(2) The Authority must request the Inspector-General of Intelligence and Security to prepare a report on the recommendation made by the New Zealand Security Intelligence Service.
+
+(3) As soon as practicable after receiving a request under subsection (2), the Inspector-General of Intelligence and Security must prepare and provide a report to the Authority.
+
+(4) To enable the Inspector-General of Intelligence and Security to prepare a report, the Authority must provide to the Inspector-General all relevant documents within its possession or under its control.
+
+(5) The parties are entitled—
+
+- (a) to receive a copy of the report; and
+- (b) to make submissions on it to the Authority.
+
+(6) The Authority must have regard to the report prepared by the Inspector-General of Intelligence and Security before making a determination on the matter.
+
+(7) In this section,—
+
+**Inspector-General of Intelligence and Security** means the Inspector-General of Intelligence and Security holding office under [section 157](../2017/10-intelligence-and-security-act-2017.md#DLM6921170) of the Intelligence and Security Act 2017
+
+**New Zealand Security Intelligence Service** means the New Zealand Security Intelligence Service continued by [section 7](../2017/10-intelligence-and-security-act-2017.md#DLM6920922) of the Intelligence and Security Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 172A: inserted, on 28 September 2017, by [section 264](../2017/10-intelligence-and-security-act-2017.md#DLM6921334) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
 <a id="DLM60957"></a>
 
 #### 173 Procedure
@@ -12958,6 +12992,8 @@ Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24): [section
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13): [Part 1](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972011)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 264](../2017/10-intelligence-and-security-act-2017.md#DLM6921334)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
