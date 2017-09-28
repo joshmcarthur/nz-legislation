@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 16 May 2004
 
@@ -473,7 +473,7 @@ This Act binds the Crown.
 - (a) the eligible individual's criminal record or information about the eligible individual's criminal record is necessary for any of the following purposes:
   - (i) the exercise of the prevention, detection, investigation, or prosecution functions of a law enforcement agency or an overseas agency or body whose functions correspond to those of a law enforcement agency; or
   - (ii) the administration of sentences or the management of remand inmates by a law enforcement agency; or
-  - (iii) the exercise of security-related functions of the New Zealand Security Intelligence Service; or
+  - (iii) the exercise of the protective security advice and assistance function of the New Zealand Security Intelligence Service under [section 11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017; or
 - (b) the eligible individual's criminal record or information about the eligible individual's criminal record is relevant to any criminal or civil proceedings before a court or tribunal (including sentencing) or proceedings before the New Zealand Parole Board; or
 - (c) the eligible individual has made an application of any kind under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and a Police employee is considering whether the individual is a fit and proper person for the purposes of that application; or
 - (d) the eligible individual has made an application for employment—
@@ -486,6 +486,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 19(3)(a)(iii): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 19(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)(d)(iii): amended, on 1 October 2008, by [section 123(2)](../2008/72-policing-act-2008.md#DLM1102361) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)(f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -592,6 +593,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
