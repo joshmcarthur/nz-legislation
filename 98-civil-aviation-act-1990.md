@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2017-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 August 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 8 August 1990
 
@@ -4890,7 +4890,7 @@ The Minister shall ensure that aviation security services are provided at all se
 
 (4) For the purpose of determining whether a person poses a threat to aviation security, the Director may—
 
-- (a) seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under [section 4(1)(bb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969; and
+- (a) seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under [section 11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017; and
 - (b) give weight to any component of the information as the Director considers appropriate in the circumstances.
 
 (5) If the Director determines that a person does not pose a threat to aviation security, the Director must advise the person of the favourable security check determination.
@@ -4917,6 +4917,7 @@ The Minister shall ensure that aviation security services are provided at all se
 <details><summary>Amendment history</summary>
 
 - Section 77F: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77F(4)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -4924,7 +4925,7 @@ The Minister shall ensure that aviation security services are provided at all se
 
 #### 77G Review procedures for security check determinations
 
-(1) If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under [section 4(1)(bb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996.
+(1) If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with [sections 158(1)(e)](../2017/10-intelligence-and-security-act-2017.md#DLM6921171) and [171](../2017/10-intelligence-and-security-act-2017.md#DLM6921190) of the Intelligence and Security Act 2017.
 
 (2) If the Director proposes to make an adverse security check determination with respect to a person based on information other than a recommendation made by the New Zealand Security Intelligence Service, the Director must—
 
@@ -4953,15 +4954,20 @@ The Minister shall ensure that aviation security services are provided at all se
 - (a) revoke any authorisation granted to the person by the Director under the rules, if a favourable security check determination is required under the rules for the authorisation; and
 - (b) require any other entity to revoke any authorisation granted to the person, if a favourable security check determination is required under the rules for the authorisation.
 
-(5) For the purposes of this section,—
+(5) In this section,—
 
-**Inspector-General of Intelligence and Security** means the person holding office under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996
+**Inspector-General of Intelligence and Security** means the person holding office under [section 157](../2017/10-intelligence-and-security-act-2017.md#DLM6921170) of the Intelligence and Security Act 2017
 
-**New Zealand person** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996.
+**New Zealand person** means any person who is—
+
+- (a) a New Zealand citizen; or
+- (b) a person ordinarily resident in New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 77G: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77G(1): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 77G(5): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -12754,6 +12760,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40): [section 35](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090098)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
