@@ -9,9 +9,9 @@ assent: "2013-11-11"
 
 # Telecommunications (Interception Capability and Security) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 28 September 2017
 
 **Assent:** 11 November 2013
 
@@ -84,7 +84,7 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **designated officer** means a person appointed under [section 72](#DLM5178126)
 
-**Director** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003
+**Director** means the Director-General of the Government Communications Security Bureau
 
 **documents**, in [subpart 4](#DLM5178133) of Part 4, means documents (within the meaning of [section 4(1)](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006) in the possession or under the control of the network operator
 
@@ -112,11 +112,10 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **intercept ready**, in relation to a network or service, means the capability described in [section 11](#DLM5178035)
 
-**interception warrant** means a warrant that is issued under any of the following enactments:
+**interception warrant** means—
 
-- (a) [section 53](../2012/24-search-and-surveillance-act-2012.md#DLM2136707) of the Search and Surveillance Act 2012:
-- (b) [section 4A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), [4IB(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), or [4ID(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969:
-- (c) [section 15A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003
+- (a) a warrant issued under [section 53](../2012/24-search-and-surveillance-act-2012.md#DLM2136707) of the Search and Surveillance Act 2012:
+- (b) an intelligence warrant issued under [Part 4](../2017/10-intelligence-and-security-act-2017.md#DLM6921002) of the Intelligence and Security Act 2017
 
 **law enforcement agency** means—
 
@@ -127,7 +126,7 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **Minister for Communications and Information Technology** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for communications and information technology
 
-**Minister responsible for the Government Communications Security Bureau** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration for the department of State established under the [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md)
+**Minister responsible for the Government Communications Security Bureau** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Government Communications Security Bureau
 
 **Minister of Trade** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for trade
 
@@ -160,8 +159,8 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **other lawful interception authority**—
 
-- (a) means an authority to access an information infrastructure (within the meaning of the [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md)) that is granted under [section 15A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of that Act; and
-- (b) includes an authority to intercept a private communication (whether in an emergency situation or otherwise) that is granted to any member of a surveillance agency under any other enactment
+- (a) means an authorisation issued under [Part 4](../2017/10-intelligence-and-security-act-2017.md#DLM6921002) of the Intelligence and Security Act 2017 (within the meaning of [section 47](../2017/10-intelligence-and-security-act-2017.md#DLM6921004) of that Act); and
+- (b) includes an authority to intercept a private communication (whether in an urgent or emergency situation or otherwise) that is granted or issued to any member of a surveillance agency under any other enactment
 
 **outsourcing arrangement** means any arrangement (whether contractual or otherwise) entered into by a network operator and another person within New Zealand (other than a surveillance agency) that enables the sharing of services for the purpose of meeting any interception capability requirements in this Act
 
@@ -222,7 +221,10 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1) **interception warrant** paragraph (b): amended, on 12 December 2014, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md) of the New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73).
+- Section 3(1) **Director**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) **interception warrant**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) **Minister responsible for the Government Communications Security Bureau**: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) **other lawful interception authority**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -1149,12 +1151,12 @@ If the Director considers that the proposal or part of the proposal does not pre
 
 <a id="DLM5678502"></a>
 
-#### 56 Review by Commissioner of Security Warrants
+#### 56 Review by Commissioner of Intelligence Warrants
 
 (1) If the Director is of the opinion that a significant network security risk exists or may arise and is intending or considering whether to refer the matter to the Minister responsible for the Government Communications Security Bureau under [section 54](#DLM5178099) or [55](#DLM5178101),—
 
-- (a) the Director must, before referring the matter, notify the Commissioner; and
-- (b) on receipt of the notice, the Commissioner must, as soon as practicable, conduct a review in accordance with this section.
+- (a) the Director must, before referring the matter, notify the Chief Commissioner of Intelligence Warrants; and
+- (b) on receipt of the notice, the Chief Commissioner of Intelligence Warrants must arrange for a review to be conducted in accordance with this section by a Commissioner as soon as practicable.
 
 (2) The Director must make available to the Commissioner all of the material (including any classified information) that informed the Director's opinion.
 
@@ -1175,7 +1177,20 @@ If the Director considers that the proposal or part of the proposal does not pre
 
 (7) If the Director decides to refer the matter to the Minister, the Director must, when referring the matter, give the Minister a copy of the Commissioner's report under this section.
 
-(8) In this section and [section 57](#DLM5678504), **Commissioner** means the Commissioner of Security Warrants within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969.
+(8) In this section and [section 57](#DLM5678504),—
+
+**Chief Commissioner of Intelligence Warrants** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
+
+**Commissioner** means a Commissioner of Intelligence Warrants within the meaning of [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 56 heading: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 56(1)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 56(1)(b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 56(8): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM5678504"></a>
 
@@ -2261,4 +2276,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md)
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
