@@ -9,9 +9,21 @@ assent: "1996-07-01"
 
 # New Zealand Security Intelligence Service Amendment Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/48/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2017
 
 **Assent:** 1 July 1996
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the New Zealand Security Intelligence Service.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Security Intelligence Service Amendment Act 1996: repealed, on 28 September 2017, pursuant to [section 242(3)(a)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 An Act to amend the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
 
@@ -99,3 +111,17 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 #### 8 Transitional provision in relation to complaints pending before Commissioner of Security Appeals
 
 Where any complaint made under section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) is pending at the commencement of this Act, the person holding office as the Commissioner of Security Appeals immediately before the commencement of this Act may deal with any such complaint as if this Act had not been passed and as if sections [14 to 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) and the other enactments repealed by section [7](#DLM392573) of this Act were still in force.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Security Intelligence Service Amendment Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 242(3)(a)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292)
