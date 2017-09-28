@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 28 September 1993
 
@@ -1685,9 +1685,9 @@ No person is excused from answering any question or providing any information or
 - (a) proceedings in respect of the falsity of any testimony; or
 - (b) proceedings to which the Panel is a party; or
 - (c) proceedings in respect of—
-  - (i) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
-  - (ii) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
-  - (iii) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
+  - (i) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+  - (ii) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+  - (iii) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
 
 (3) This section does not limit the application of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
@@ -1696,6 +1696,9 @@ No person is excused from answering any question or providing any information or
 <details><summary>Amendment history</summary>
 
 - Section 33D: inserted, on 1 December 2002, by [section 36](../2002/45-takeovers-amendment-act-2002.md#DLM163040) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 33D(2)(c)(i): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33D(2)(c)(ii): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33D(2)(c)(iii): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -3267,6 +3270,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 12](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971840)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Companies Amendment Act 2014 (2014 No 46): [section 31](../2014/46-companies-amendment-act-2014.md#DLM4095000)
 
