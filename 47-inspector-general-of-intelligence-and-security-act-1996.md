@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Inspector-General of Intelligence and Security Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 1 July 1996
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of the Prime Minister and Cabinet.
+
+<details><summary>Amendment history</summary>
+
+- Inspector-General of Intelligence and Security Act 1996: repealed, on 28 September 2017, by [section 242(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 An Act to increase the level of oversight and review of intelligence and security agencies by providing for the appointment of an Inspector-General of Intelligence and Security
 
@@ -819,7 +825,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Intelligence and Security Act 2017 (2017 No 10): [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292)
+Intelligence and Security Act 2017 (2017 No 10): [section 242(1), (2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
