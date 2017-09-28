@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 15 June 1992
 
@@ -3377,6 +3377,7 @@ Every person who commits an offence against this Act, or against any regulations
 
 - (a) a member of Parliament:
 - (b) a Judge or officer of any court, or a member or officer of any other judicial body:
+- (ba) the Inspector-General of Intelligence and Security:
 - (c) an Ombudsman:
 - (d) the Director-General of Health or the Director:
 - (e) a district inspector or an official visitor:
@@ -3385,6 +3386,12 @@ Every person who commits an offence against this Act, or against any regulations
 - (h) any psychiatrist from whom the patient has sought a second opinion about the patient's condition.
 
 1969 No 16 s 62
+
+<details><summary>Amendment history</summary>
+
+- Section 123(3)(ba): inserted, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM264227"></a>
 
@@ -4035,6 +4042,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 8](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887948)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
