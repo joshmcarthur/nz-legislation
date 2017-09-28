@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 28 September 1993
 
@@ -13702,7 +13702,7 @@ must, if directed to do so by the Registrar, give the document, information, or 
 - (d) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
 - (e) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
 - (f) the administration of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
-- (g) the investigation of matters relating to security under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md):
+- (g) the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its function under [section 10](../2017/10-intelligence-and-security-act-2017.md#DLM6920928) or [11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017:
 - (h) any action referred to in paragraphs (a) to (g) taken in respect of legislation of an overseas jurisdiction that is broadly equivalent to the enactments listed in those paragraphs.
 
 (2) A person authorised by the Registrar for the purposes of [section 365](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569) who has—
@@ -13739,6 +13739,7 @@ must not disclose that document, information, or report except—
 - Section 366(1A): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(1B): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(1B) **law enforcement purposes** paragraph (b)(v): replaced, on 7 November 2015, by [section 5](../2015/97-companies-amendment-act-2015.md#DLM6602509) of the Companies Amendment Act 2015 (2015 No 97).
+- Section 366(1B) **law enforcement purposes** paragraph (g): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 366(2): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(3): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(3)(c): amended, on 1 May 2015, by [section 49(5)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
@@ -16355,6 +16356,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
