@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Intelligence and Security Committee Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/46/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/46/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 28 September 2017
 
 **Assent:** 1 July 1996
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of the Prime Minister and Cabinet.
+
+<details><summary>Amendment history</summary>
+
+- Intelligence and Security Committee Act 1996: repealed, on 28 September 2017, by [section 242(3)(b)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 An Act to increase the level of oversight and review of intelligence and security agencies by establishing an Intelligence and Security Committee
 
@@ -554,6 +560,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 242(3)(b)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292)
 
 Parliamentary Privilege Act 2014 (2014 No 58): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
