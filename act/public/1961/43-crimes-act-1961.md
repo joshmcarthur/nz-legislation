@@ -9,9 +9,9 @@ assent: "1961-10-31"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 1 November 1961
 
@@ -1565,6 +1565,44 @@ if the communication or delivery or intended communication or intended delivery 
 
 </details>
 
+<a id="DLM7453603"></a>
+
+#### 78AA Wrongful communication, retention, or copying of classified information
+
+(1) Every person specified in subsection (2) is liable to imprisonment for a term not exceeding 5 years if the person, within or outside New Zealand,—
+
+- (a) knowingly or recklessly, and with knowledge that he or she is acting without proper authority, communicates any classified information to any other person; or
+- (b) knowing that he or she is acting without proper authority, retains or copies any classified information; or
+- (c) knowingly fails to comply with any directions issued by a lawful authority for the return of any classified information that is in his or her possession or under his or her control.
+
+(2) Subsection (1) applies to—
+
+- (a) a person who holds, or has held, a government-sponsored national security clearance to access classified information; or
+- (b) a person to whom classified information has been disclosed in confidence if—
+  - (i) the disclosure is authorised; and
+  - (ii) the person knows that the disclosure is in respect of classified information.
+
+(3) In this section,—
+
+**classified information** means—
+
+- (a) information that—
+  - (i) is, or was, official information; and
+  - (ii) is classified under the New Zealand Government Security Classification System as being accessible only to persons who have a national security clearance:
+- (b) foreign government information that is—
+  - (i) classified in a foreign country; and
+  - (ii) accessible only to persons having a government-sponsored national security clearance
+
+**New Zealand Government Security Classification System** means the security classification system applying to official information that is published (and from time to time amended) on an Internet site maintained by or on behalf of the New Zealand Security Intelligence Service
+
+**official information** has the meaning given to it by [section 78A(2)](#DLM328528).
+
+<details><summary>Amendment history</summary>
+
+- Section 78AA: inserted, on 28 September 2017, by [section 254](../2017/10-intelligence-and-security-act-2017.md#DLM6921310) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
 <a id="DLM328528"></a>
 
 #### 78A Wrongful communication, retention, or copying of official information
@@ -1632,13 +1670,13 @@ is entitled to have in its or his or her possession by virtue of its or his or h
 
 <a id="DLM328540"></a>
 
-#### 78B Consent of Attorney-General to proceedings in relation to espionage or wrongful communication, retention, or copying of official information
+#### 78B Consent of Attorney-General to proceedings in relation to espionage or wrongful communication, retention, or copying of classified information or official information
 
 (1) No charging document may be filed against any person for—
 
-- (a) an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528); or
-- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528); or
-- (c) the offence of attempting to commit an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528),—
+- (a) an offence against [section 78](#DLM328526), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528); or
+- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528); or
+- (c) the offence of attempting to commit an offence against [section 78](#DLM328526), [78AA(1)](#DLM7453603), or [78A(1)](#DLM328528),—
 
 except with the consent of the Attorney-General:
 
@@ -1649,7 +1687,11 @@ provided that a person alleged to have committed any offence mentioned in this s
 <details><summary>Amendment history</summary>
 
 - Section 78B: inserted, on 1 July 1983, by section 2(1) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+- Section 78B heading: amended, on 28 September 2017, by [section 255(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 78B(1): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 78B(1)(a): amended, on 28 September 2017, by [section 255(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 78B(1)(b): amended, on 28 September 2017, by [section 255(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 78B(1)(c): amended, on 28 September 2017, by [section 255(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921318) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 78B(1) proviso: amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 
 </details>
@@ -5043,11 +5085,8 @@ A person who claims in good faith a right to the possession of a young person un
 - (a) is a party to that private communication; or
 - (b) does so pursuant to, and in accordance with the terms of, any authority conferred on him or her by or under—
   - (i) the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500); or
-  - (ii) *\[Repealed\]*
-  - (iii) the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); or
-  - (iiia) the [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md); or
-  - (iv) *\[Repealed\]*
-  - (v) the [International Terrorism (Emergency Powers) Act 1987](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124822).
+  - (ii) [Part 4](../2017/10-intelligence-and-security-act-2017.md#DLM6921002) of the Intelligence and Security Act 2017; or
+  - (iii) the [International Terrorism (Emergency Powers) Act 1987](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124822).
 
 (3) *\[Repealed\]*
 
@@ -5075,10 +5114,7 @@ A person who claims in good faith a right to the possession of a young person un
 - Section 216B(1): amended, on 1 October 2003, by [section 10(3)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216B(1): amended, on 14 October 1999, by section 10(1) of the Penal Institutions Amendment Act 1999 (1999 No 114).
 - Section 216B(2): replaced, on 1 February 1998, by [section 4(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418010) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 216B(2)(b)(i): replaced, on 18 April 2012, by [section 325(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 216B(2)(b)(ii): repealed, on 1 October 2003, by [section 10(4)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 216B(2)(b)(iiia): inserted, on 2 April 2003, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
-- Section 216B(2)(b)(iv): repealed, on 18 April 2012, by [section 325(11)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 216B(2)(b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 216B(3): repealed, on 18 April 2012, by [section 325(12)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 216B(4): inserted, on 14 October 1999, by section 10(2) of the Penal Institutions Amendment Act 1999 (1999 No 114).
 - Section 216B(4): amended, on 3 April 2009, by [section 35(2)(a)](../2009/3-corrections-amendment-act-2009.md#DLM1098397) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -5137,20 +5173,22 @@ any interception device—
 
 (2) It is a defence to a charge under this section if the person charged proves either—
 
-- (a) that at the time he or she did any act referred to in any of paragraphs (a) to (d) of subsection (1) he or she believed that the other person referred to in the relevant paragraph was a constable, or an officer of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, acting in the course of his or her official duties; or
+- (a) that at the time he or she did any act referred to in any of paragraphs (a) to (d) of subsection (1) he or she believed that the other person referred to in the relevant paragraph was a constable, or an employee of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, acting in the course of his or her official duties; or
 - (b) where the charge relates to the supply of an interception device otherwise than for valuable consideration, that—
   - (i) he or she supplied the interception device to the other person referred to in paragraph (c) or paragraph (d) of subsection (1) for the purpose of any proceeding or of any investigation or examination preliminary or incidental to any proceeding; or
-  - (ii) being a constable or an officer of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, he or she supplied the interception device in the course of his or her official duties to the other person referred to in the said paragraph (c) or the said paragraph (d) for any lawful purpose.
+  - (ii) being a constable or an employee of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, he or she supplied the interception device in the course of his or her official duties to the other person referred to in the said paragraph (c) or the said paragraph (d) for any lawful purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 216D: inserted, on 6 August 1979, by section 2 of the Crimes Amendment Act 1979 (1979 No 5).
 - Section 216D heading: amended, on 1 October 2003, by [section 12(a)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216D(1): amended, on 1 October 2003, by [section 12(b)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 216D(2)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 216D(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 216D(2)(a): amended, on 2 April 2003, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 216D(2)(b): amended, on 1 October 2003, by [section 12(c)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216D(2)(b)(i): amended, on 1 October 2003, by [section 12(d)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 216D(2)(b)(ii): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 216D(2)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 216D(2)(b)(ii): amended, on 1 October 2003, by [section 12(d)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216D(2)(b)(ii): amended, on 2 April 2003, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
@@ -5368,7 +5406,8 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 - (a) any constable; and
 - (b) any Customs officer; and
-- (c) any officer or employee of the New Zealand Security Intelligence Service; and
+- (c) any employee of the New Zealand Security Intelligence Service; and
+- (ca) any employee of the Government Communications Security Bureau; and
 - (d) any employee of the Department of Corrections and any other employee exercising powers or functions under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); and
 - (e) any lawyer or agent—
   - (i) giving legal advice in relation to an intimate visual recording; or
@@ -5399,6 +5438,8 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 - Section 216N: inserted, on 5 December 2006, by [section 4](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398244) of the Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75).
 - Section 216N(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 216N(1)(c): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 216N(1)(ca): inserted, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -10097,44 +10138,6 @@ s 312D(1)
 
 </details>
 
-**Crimes Amendment Act (No 3) 1985**
-
-1985-12-12
-
-see section 1(2)
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Crimes Amendment Act (No 3) 1985](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87383), and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
-
-(2) This Act shall come into force on 1 February 1986.
-
-#### 6 Transitional provisions
-
-(1) No person shall be convicted of—
-
-- (a) sexual violation; or
-- (b) attempted sexual violation; or
-- (c) assault with intent to commit sexual violation; or
-- (d) an offence against section 129A of the principal Act (inducing sexual connection by coercion); or
-- (e) an offence against section 142A of that Act (compelling indecent act with animal); or
-- (f) being a party to the commission of any offence referred to in paragraphs (a) to (e); or
-- (g) conspiring with any person to commit any such offence,—
-
-in respect of any act done before 1 February 1986.
-
-(2) Every person who, but for the passing of this Act, could have been charged with any offence specified in subsection (3) in respect of any act done before 1 February 1986 may be charged with and convicted of such offence, and the relevant provisions of the principal Act shall continue to apply, as if sections 2 and 4 had not been passed.
-
-(3) Subsection (2) applies to the following offences:
-
-- (a) rape:
-- (b) attempted rape:
-- (c) assault with intent to commit rape:
-- (d) being a party to the commission of any offence referred to in paragraphs (a) to (c):
-- (e) conspiring with any person to commit any such offence.
-
-(4) Notwithstanding anything in section 1(2) of this Act or in subsection (2) of this section, where the trial of any person for an offence specified in subsection (3) commences on or after the 28th day after the date on which this Act receives the Governor-General's assent, the provisions of section 375A of the principal Act (as inserted by section 5) shall apply with all necessary modifications.
-
 **Homosexual Law Reform Act 1986**
 
 1986-07-11
@@ -10267,6 +10270,7 @@ see section 2
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 6 and 8 brought into force, on 14 June 2006, by the [Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121).
+- Section 2(2): The provisions of Schedule 1 of this Act that relate to the Extradition Act 1999 and the Mutual Assistance in Criminal Matters Act 1992 brought into force, on 1 June 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/68-crimes-amendment-act-2005-commencement-order-2017.md#DLM7192305) of the Crimes Amendment Act 2005 Commencement Order 2017 (LI 2017/68).
 
 </details>
 
@@ -10336,6 +10340,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 254](../2017/10-intelligence-and-security-act-2017.md#DLM6921310), [255](../2017/10-intelligence-and-security-act-2017.md#DLM6921318), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
