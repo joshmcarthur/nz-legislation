@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 8 December 1998
 
@@ -1816,9 +1816,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
   - (i) is a Police employee or a person who is, has been, or may be a witness in any proceedings:
   - (ii) needs protection because of his or her relationship to a person who is, has been, or may be a witness in any proceeding:
   - (iii) needs protection because of his or her relationship to a Police employee:
-- (b) the Director of Security, for the purpose of protecting a person who is, has been, or will be—
-  - (i) an employee or officer of the New Zealand Security Intelligence Service; or
-  - (ii) approved by the Director of Security to undertake activities for the New Zealand Security Intelligence Service:
+- (b) the Director-General of an intelligence and security agency, for the purpose of protecting the identity of a person who is, has been, or will be an employee:
 - (c) the chief executive, for the purpose of protecting a person who is, has been, or will be—
   - (i) a fishery officer; or
   - (ii) approved by the chief executive to undertake activities for the Ministry.
@@ -1833,14 +1831,18 @@ If an enforcement officer, acting in the course of his or her official duties, b
 (4) The Agency may omit, amend, or add information as necessary if the Agency receives notification that the driver licence is no longer required, or has been compromised, from—
 
 - (a) the Commissioner, in relation to the driver licence created as a result of a request under subsection (1)(a); or
-- (b) the Director of Security, in relation to new identity information created as a result of a request under subsection (1)(b); or
+- (b) the Director-General of an intelligence and security agency, in relation to new identity information created as the result of a request under subsection (1)(b); or
 - (c) the chief executive, in relation to the driver licence created as a result of a request under subsection (1)(c).
 
 (5) In this section,—
 
 **chief executive**, **fishery officer**, and **Ministry** have the same meanings as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
-**Director of Security**, **employee**, and **officer** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969
+**Director-General of an intelligence and security agency** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
+
+**employee**, in relation to an intelligence and security agency, has the meaning given to it by [section 22](../2017/10-intelligence-and-security-act-2017.md#DLM6920944) of the Intelligence and Security Act 2017
+
+**intelligence and security agency** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **Police employee** means—
 
@@ -1854,6 +1856,12 @@ If an enforcement officer, acting in the course of his or her official duties, b
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 10 May 2011, by [section 11](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231164) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 24A(1)(b): replaced, on 28 September 2017, by [section 281(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(4)(b): replaced, on 28 September 2017, by [section 281(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) **Director-General of an intelligence and security agency**: inserted, on 28 September 2017, by [section 281(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) **Director of Security**, **employee**, and **officer**: repealed, on 28 September 2017, by [section 281(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) **employee**: inserted, on 28 September 2017, by [section 281(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) **intelligence and security agency**: inserted, on 28 September 2017, by [section 281(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921389) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -10269,7 +10277,13 @@ The functions of the Minister under this Act are—
 
 #### 200 Restrictions on access to photographic images of driver licence holders
 
-(1) Except as provided in this section or [Part 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, no person other than a person acting in the course of the person’s official duties as an employee of the agency may access or use any photographic image stored under [section 28(5)](#DLM434559).
+(1) No person other than a person acting in the course of the person’s official duties as an employee of the Agency may access or use any photographic image stored under [section 28(5)](#DLM434559).
+
+(1A) Subsection (1) is subject to—
+
+- (a) subsections (2), (3), and (4):
+- (b) [section 141](../2017/10-intelligence-and-security-act-2017.md#DLM6921164) of the Intelligence and Security Act 2017:
+- (c) [Part 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
 (2) A person who is acting in the course of the person’s official duties as an employee of the Department of Internal Affairs may access or use any photographic image stored under [section 28(5)](#DLM434559) to verify the identity of a particular individual.
 
@@ -10297,6 +10311,8 @@ The functions of the Minister under this Act are—
 <details><summary>Amendment history</summary>
 
 - Section 200: replaced, on 22 August 2017, by [section 41](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887942) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 200(1): replaced, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 200(1A): inserted, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -12622,6 +12638,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 3](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005043)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 281](../2017/10-intelligence-and-security-act-2017.md#DLM6921389), [282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 16](../2016/104-statutes-amendment-act-2016.md#DLM6623825)
 
