@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 5 April 2012
 
@@ -586,20 +586,33 @@ A constable conducting a search of a place or vehicle under [section 20](#DLM213
 
 <a id="DLM4355323"></a>
 
-### Subpart 8 Warrantless powers in relation to offences against section 78 of Crimes Act 1961
+### Subpart 8 Warrantless powers in relation to offences against section 78 or 78AA of Crimes Act 1961
+
+<details><summary>Amendment history</summary>
+
+- Part 2 subpart 8 heading: amended, on 28 September 2017, by [section 328](../2017/10-intelligence-and-security-act-2017.md#DLM6921465) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM4355324"></a>
 
-#### 25 Warrantless searches if offence against section 78 of Crimes Act 1961 suspected
+#### 25 Warrantless searches if offence against section 78 or 78AA of Crimes Act 1961 suspected
 
 (1) A constable may, without a warrant, carry out a search in the circumstances set out in subsection (2).
 
 (2) The circumstances are that there are reasonable grounds—
 
-- (a) to suspect that an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) of the Crimes Act 1961 has been, is being, or will be committed and that the case is one of great urgency and requires immediate action; and
+- (a) to suspect that an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [78AA](../1961/43-crimes-act-1961.md#DLM7453603) of the Crimes Act 1961 has been, is being, or will be committed and that the case is one of great urgency and requires immediate action; and
 - (b) to believe that there is evidence in any place, or in or on any vehicle or other thing, as to the commission of that offence or evidence of a thing that is intended to be used for the purpose of committing that offence.
 
 1961 No 43 [s 78D](../1961/43-crimes-act-1961.md#DLM328544)
+
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: amended, on 28 September 2017, by [section 329(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921466) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 25(2)(a): amended, on 28 September 2017, by [section 329(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921466) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM2136660"></a>
 
@@ -930,17 +943,14 @@ Nothing in this Part affects the common law defence of necessity as it applies t
   - (i) being lawfully in private premises; and
   - (ii) recording what he or she observes or hears there (provided that the enforcement officer records only those matters that he or she could see or hear without the use of a surveillance device):
 - (b) covert audio recording of a voluntary oral communication between 2 or more persons made with the consent of at least 1 of them:
-- (c) activities carried out under the authority of an interception warrant issued under—
-  - (i) [section 4A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), [4IB(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), or [4ID(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969; or
-  - (ii) [section 15A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003:
+- (c) activities carried out under an authorisation issued under [Part 4](../2017/10-intelligence-and-security-act-2017.md#DLM6921002) of the Intelligence and Security Act 2017:
 - (d) activities carried out by the enforcement officer's use of a surveillance device, if that use is authorised under any enactment other than this Act.
 
 (2) Subsection (1)(b) does not prevent an enforcement officer from applying for a warrant authorising covert audio recording in the circumstances set out in that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 47(1)(c)(i): amended, on 12 December 2014, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md) of the New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73).
-- Section 47(1)(c)(ii): amended, on 26 September 2013, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 47(1)(c): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -6901,6 +6911,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
+Intelligence and Security Act 2017 (2017 No 10): [sections 328](../2017/10-intelligence-and-security-act-2017.md#DLM6921465), [329](../2017/10-intelligence-and-security-act-2017.md#DLM6921466), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
+
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631)
 
 Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733)
@@ -6917,8 +6929,6 @@ Immigration Amendment Act 2015 (2015 No 48): [section 114(2)](../2015/48-immigra
 
 Land Transport Amendment Act 2015 (2015 No 17): [section 8](../2015/17-land-transport-amendment-act-2015.md#DLM6402936)
 
-New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md)
-
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Road User Charges Amendment Act 2014 (2014 No 23): [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526)
@@ -6928,8 +6938,6 @@ Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
-
-Government Communications Security Bureau Amendment Act 2013 (2013 No 57): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md)
 
 [Search and Surveillance Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/302-search-and-surveillance-act-commencement-order-2013.md#DLM5349000) (SR 2013/302)
 
