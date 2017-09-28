@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 28 September 2017
 
 **Assent:** 19 December 1989
 
@@ -2926,21 +2926,19 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 - (a) by the Secretary for the purpose of ensuring compliance with this Act; or
 - (b) by a constable, a Customs officer, or any other class of law enforcement official listed in regulations made under this Act for the purpose of avoiding prejudice to the maintenance of the law, including the detection, prevention, investigation, prosecution, and punishment of offences; or
-- (c) by an officer or employee of—
-  - (i) the New Zealand Security Intelligence Service, for the purpose of obtaining intelligence relevant to security; or
-  - (ii) the Government Communications Security Bureau, for the purpose of obtaining intelligence about the capabilities, intentions, and activities of foreign persons and foreign organisations; or
+- (c) by an employee of an intelligence and security agency for the purpose of performing the function under [section 10](../2017/10-intelligence-and-security-act-2017.md#DLM6920928) of the Intelligence and Security Act 2017; or
 - (d) by a member of the New Zealand Defence Force, in connection with any of the purposes specified in [section 5(a) to (d)](../1990/28-defence-act-1990.md#DLM205882) of the Defence Act 1990; or
 - (e) by a person acting under, and in accordance with, any authority conferred on him or her by or under—
   - (i) [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the Telecommunications (Residual Provisions) Act 1987; or
-  - (ii) the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); or
-  - (iia) the [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md); or
+  - (ii) [Part 4](../2017/10-intelligence-and-security-act-2017.md#DLM6921002) of the Intelligence and Security Act 2017; or
+  - (iia) *\[Repealed\]*
   - (iii) the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069); or
   - (iv) the [International Terrorism (Emergency Powers) Act 1987](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124822).
 
-(3) For the purposes of this section,—
+(3) In this section, **intelligence and security agency** means—
 
-- (a) *\[Repealed\]*
-- (b) **security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969.
+- (a) the New Zealand Security Intelligence Service:
+- (b) the Government Communications Security Bureau.
 
 (4) Subsection (2) does not authorise the interception of any private communications within the meaning of [section 216A](../1961/43-crimes-act-1961.md#DLM329804) of the Crimes Act 1961.
 
@@ -2948,11 +2946,11 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 - Section 133A: inserted, on 12 October 2001, by [section 46](../2000/8-radiocommunications-amendment-act-2000.md#DLM54322) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 133A(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 133A(2)(c)(ii): amended, on 26 September 2013, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 133A(2)(c): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 133A(2)(e)(i): amended, on 20 December 2001, pursuant to [section 159(3)](../2001/103-telecommunications-act-2001.md#DLM127741) of the Telecommunications Act 2001 (2001 No 103).
-- Section 133A(2)(e)(iia): inserted, on 2 April 2003, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
-- Section 133A(3): substituted, on 2 April 2003, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
-- Section 133A(3)(a): repealed, on 26 September 2013, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 133A(2)(e)(ii): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 133A(2)(e)(iia): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 133A(3): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 133A(4): amended, on 2 April 2003, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 
 </details>
@@ -4567,11 +4565,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
+
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
-
-Government Communications Security Bureau Amendment Act 2013 (2013 No 57): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
