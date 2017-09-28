@@ -9,15 +9,15 @@ assent: "2000-04-03"
 
 # Protected Disclosures Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 28 September 2017
 
 **Assent:** 3 April 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -60,6 +60,8 @@ This Act comes into force on 1 January 2001.
   - (i) a Minister of the Crown; or
   - (ii) a member of Parliament
 
+**classified information** has the meaning given to it by [section 78AA](../1961/43-crimes-act-1961.md#DLM7453603) of the Crimes Act 1961
+
 **employee**, in relation to an organisation, includes—
 
 - (a) a former employee:
@@ -72,7 +74,7 @@ This Act comes into force on 1 January 2001.
 
 **environment** has the meaning given to it by [section 2](../1986/127-environment-act-1986.md#DLM98980) of the Environment Act 1986
 
-**intelligence and security agency** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996
+**intelligence and security agency** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **Ombudsman** means an Ombudsman holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983); and includes for the purposes of this Act except [section 13](#DLM53911)—
 
@@ -119,9 +121,11 @@ whether the wrongdoing occurs before or after the commencement of this Act
 <details><summary>Amendment history</summary>
 
 - Section 3(1) **appropriate authority** paragraph (a)(vii): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) **classified information**: inserted, on 28 September 2017, by [section 319](../2017/10-intelligence-and-security-act-2017.md#DLM6921451) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **employee** paragraph (b): substituted, on 2 October 2000, by [section 240](24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) **employee** paragraph (e): amended, on 6 May 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/11-protected-disclosures-amendment-act-2009.md) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
 - Section 3(1) **employee** paragraph (g): added, on 6 May 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/11-protected-disclosures-amendment-act-2009.md) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
+- Section 3(1) **intelligence and security agency**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **Ombudsman** paragraph (b): amended, on 6 May 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/11-protected-disclosures-amendment-act-2009.md) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
 - Section 3(1) **public funds or public resources**: repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Section 3(1) **public official**: substituted, on 6 May 2009, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/11-protected-disclosures-amendment-act-2009.md) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
@@ -317,42 +321,66 @@ The failure to comply is merely technical. Under this section, the disclosure is
 
 <a id="DLM53910"></a>
 
-#### 12 Special rules on procedures of intelligence and security agency
+#### 12 Special rules on procedures of organisations relating to intelligence and security matters
 
-The internal procedures of an intelligence and security agency must—
+(1) This section applies to—
 
-- (a) provide that the persons to whom a disclosure may be made must be persons holding an appropriate security clearance and be authorised to have access to the information; and
-- (b) state that the only appropriate authority to whom information may be disclosed is the Inspector-General of Intelligence and Security; and
-- (c) invite any employee who has disclosed, or is considering the disclosure of, information under this Act to seek information and guidance from the Inspector-General of Intelligence and Security, and not from an Ombudsman; and
-- (d) state that no disclosure may be made to an Ombudsman, or to a Minister of the Crown other than—
-  - (i) the Minister responsible for the relevant intelligence and security agency; or
+- (a) an intelligence and security agency; and
+- (b) any other organisation in the public sector that holds or has access to—
+  - (i) classified information; or
+  - (ii) information relating to the activities of an intelligence and security agency.
+
+(2) An organisation to which this section applies must have internal procedures that—
+
+- (a) provide that the persons to whom a disclosure of information described in subsection (1)(b) may be made must be persons holding an appropriate security clearance and be authorised to have access to the information; and
+- (b) state that the only appropriate authority to whom information described in subsection (1)(b) may be disclosed is the Inspector-General of Intelligence and Security; and
+- (c) invite any employee who has disclosed, or is considering the disclosure of, information described in subsection (1)(b) under this Act to seek information and guidance from the Inspector-General of Intelligence and Security, and not from an Ombudsman; and
+- (d) state that no disclosure of information described in subsection (1)(b) may be made to an Ombudsman or to a Minister of the Crown other than—
+  - (i) the Minister responsible for an intelligence and security agency; or
   - (ii) the Prime Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 28 September 2017, by [section 320](../2017/10-intelligence-and-security-act-2017.md#DLM6921454) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM53911"></a>
 
-#### 13 Special rules on procedures of certain organisations relating to international relations and intelligence and security
+#### 13 Special rules on procedures of certain organisations relating to international relations
 
-The internal procedures of—
+(1) This section applies to the internal procedures of the following agencies to the extent that those procedures relate to the disclosure of information (other than classified information) concerning the international relations of the Government of New Zealand:
 
 - (a) the Department of the Prime Minister and Cabinet; and
 - (b) the Ministry of Foreign Affairs and Trade; and
 - (c) the Ministry of Defence; and
-- (d) the New Zealand Defence Force—
+- (d) the New Zealand Defence Force.
 
-must, insofar as they relate to the disclosure of information concerning the international relations of the Government of New Zealand or intelligence and security matters,—
+(2) The internal procedures must—
 
-- (e) provide that the persons to whom a disclosure may be made must be persons holding an appropriate security clearance and be authorised to have access to the information; and
-- (f) state that the only appropriate authority to whom information may be disclosed is an Ombudsman; and
-- (g) invite any employee who has disclosed, or is considering the disclosure of, information under this Act to seek information and guidance from an Ombudsman; and
-- (h) state that no disclosure may be made to a Minister of the Crown other than,—
-  - (i) in the case of a disclosure relating to the international relations of the Government of New Zealand, either the Prime Minister or the Minister responsible for foreign affairs and trade; or
-  - (ii) in the case of a disclosure relating to intelligence and security matters, either the Prime Minister or the Minister responsible for an intelligence and security agency.
+- (a) state that the only appropriate authority to whom information may be disclosed is an Ombudsman; and
+- (b) invite any employee who has disclosed, or is considering the disclosure of, information under this Act to seek information and guidance from an Ombudsman; and
+- (c) state that no disclosure may be made to a Minister of the Crown other than—
+  - (i) the Prime Minister; or
+  - (ii) the Minister responsible for foreign affairs and trade.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 28 September 2017, by [section 320](../2017/10-intelligence-and-security-act-2017.md#DLM6921454) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM53912"></a>
 
 #### 14 Further protection of information relating to intelligence and security and international relations
 
-Neither the Inspector-General of Intelligence and Security nor an Ombudsman may disclose information referred to in [section 12](#DLM53910) or [section 13](#DLM53911) except in accordance with the provisions of the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) or the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), as the case may be.
+Neither the Inspector-General of Intelligence and Security nor an Ombudsman may disclose information referred to in [section 12](#DLM53910) or [section 13](#DLM53911) except in accordance with the provisions of [subpart 1](../2017/10-intelligence-and-security-act-2017.md#DLM6921168) of Part 6 of the Intelligence and Security Act 2017 or the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 ### Further provisions concerning Ombudsmen
 
@@ -684,13 +712,15 @@ This is a reprint of the Protected Disclosures Act 2000 that incorporates all th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 319](../2017/10-intelligence-and-security-act-2017.md#DLM6921451), [320](../2017/10-intelligence-and-security-act-2017.md#DLM6921454), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
