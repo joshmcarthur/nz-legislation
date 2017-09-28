@@ -9,9 +9,9 @@ assent: "1969-09-11"
 
 # New Zealand Security Intelligence Service Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/24/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/24/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 11 September 1969
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the New Zealand Security Intelligence Service.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Security Intelligence Service Act 1969: repealed, on 28 September 2017, by [section 242(3)(a)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 An Act to make better provision for the New Zealand Security Intelligence Service
 
@@ -1401,6 +1407,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 242(3)(a)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
