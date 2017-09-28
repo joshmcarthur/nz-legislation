@@ -9,9 +9,21 @@ assent: "1999-08-31"
 
 # New Zealand Security Intelligence Service Amendment Act (No 2) 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/91/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/91/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2017
 
 **Assent:** 31 August 1999
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the New Zealand Security Intelligence Service.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Security Intelligence Service Amendment Act (No 2) 1999: repealed, on 28 September 2017, pursuant to [section 242(3)(a)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 An Act to amend the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
 
@@ -417,7 +429,7 @@ The principal Act is amended by inserting, after section [5](https://github.com/
 
 <a id="DLM32600"></a>
 
-#### 8 Consequential amendment to [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+#### 8 Consequential amendment to Inspector-General of Intelligence and Security Act 1996
 
 Section [11(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the [Inspector-General of lntelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) is consequentially amended by omitting the expression “and 4B”, and substituting the expression “to 4G”.
 
@@ -457,3 +469,17 @@ The following enactments are consequentially repealed:
 - (b) Present the statement to the House of Representatives.
 
 (3) Any obligation under section [4A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the principal Act (as in force immediately before the commencement of this Act) in respect of the period specified in subsection [(1)](#DLM32603) is discharged if the requirements set out in subsections [(1)](#DLM32603) and [(2)](#DLM32603) are complied with in respect of that period.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 242(3)(a)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292)
