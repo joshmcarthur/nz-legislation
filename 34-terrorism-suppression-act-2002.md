@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 17 October 2002
 
@@ -139,8 +139,8 @@ The purpose of this Act is—
 **intelligence and security agency** means—
 
 - (a) the New Zealand Security Intelligence Service:
-- (b) the Government Communications Security Bureau:
-- (c) any other agency declared by the Governor-General from time to time by Order in Council as an intelligence and security agency for the purposes of the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+- (b) the Government Communications Security Bureau
+- (c) *\[Repealed\]*
 
 **international organisation** means any organisation of States or Governments of States, or any organ or agency of any organisation of that kind
 
@@ -274,6 +274,7 @@ The purpose of this Act is—
 - Section 4(1) **duly authorised military device**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **duly authorised military device**: amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 4(1) **financing of terrorism** paragraph (a): amended, on 22 June 2005, by [section 3](../2005/83-terrorism-suppression-amendment-act-2005.md#DLM358598) of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 4(1) **intelligence and security agency** paragraph (c): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4(1) **manufacture**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **nuclear facility**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **nuclear material**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
@@ -4229,6 +4230,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
