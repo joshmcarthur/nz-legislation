@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 28 September 2017
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -141,7 +141,7 @@ and, in relation to any person, means a death certificate containing registered 
 
 **Deputy Registrar-General** means a Deputy Registrar-General appointed under [section 80(1)](#DLM364758)
 
-**Director of Security** means the Director of Security holding office under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+**Director-General of an intelligence and security agency** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **disposal**, includes burial and cremation; and **to dispose of** has a corresponding meaning
 
@@ -162,6 +162,8 @@ and, in relation to any person, means a death certificate containing registered 
 **hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
 **index** includes part of an index
+
+**intelligence and security agency** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **marriage** means a marriage solemnised under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) or a former Act; and includes a service marriage
 
@@ -245,7 +247,8 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 **coroner's authorisation**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **coroner’s order**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **delivery**: repealed, on 7 July 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
-- Section 2 **Director of Security**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **Director-General of an intelligence and security agency**: inserted, on 28 September 2017, by [section 246(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921295) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2 **Director of Security**: repealed, on 28 September 2017, by [section 246(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921295) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **doctor's certificate**: substituted, on 24 January 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **Family Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -254,6 +257,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 **give a doctor’s certificate**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2 **index**: substituted, on 28 July 1997, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 2 **intelligence and security agency**: inserted, on 28 September 2017, by [section 246(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921295) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 **midwife**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **name change certificate**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **name change information**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -1844,14 +1848,14 @@ If the Registrar-General or a Registrar receives information that the parties to
     - (A) a witness in any proceeding; or
     - (B) an undercover Police officer:
   - (ii) needs protection because of his or her relationship to a person who is, has been, or will be a witness in any proceeding:
-- (b) the Minister in charge of the New Zealand Security Intelligence Service, for the purpose of protecting a person who is, has been, or will be—
-  - (i) an officer or employee of the New Zealand Security Intelligence Service; or
-  - (ii) approved by the Director of Security to undertake activities for the New Zealand Security Intelligence Service.
+- (b) the Director-General of an intelligence and security agency, for the purpose of protecting the identity of a person who is, has been, or will be an employee.
 
-(2) The Minister may then direct the Registrar-General, in writing, to create new identity information for the person if the Minister is satisfied that it is—
+(2) The Minister may give a written direction to the Registrar-General to create new identity information for the person if,—
 
-- (a) in the interests of justice that new identity information be created as a result of a request under subsection (1)(a); or
-- (b) in the interests of security that new identity information be created as a result of a request under subsection (1)(b).
+- (a) on receiving a request under subsection (1)(a), the Minister is satisfied that it is in the interests of justice that the new identity information be created; or
+- (b) on receiving a request under subsection (1)(b), the Minister is satisfied, having regard to the matters set out in [section 26(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6920972) of the Intelligence and Security Act 2017 (which applies with any necessary modifications), that—
+  - (i) the person will use the new identity information appropriately; and
+  - (ii) it is otherwise appropriate to grant the request.
 
 (3) New identity information is created by the Registrar-General by omitting, amending, or inserting—
 
@@ -1861,17 +1865,22 @@ If the Registrar-General or a Registrar receives information that the parties to
 (4) The Registrar-General may omit, amend, or insert information in the birth information, death information, marriage information, civil union information, or name change information of a person for whom new identity information has been created if the Registrar-General receives notification that the new identity is no longer needed or has been compromised, from—
 
 - (a) the Commissioner of Police in relation to new identity information created as a result of a request under subsection (1)(a); or
-- (b) the Director of Security in relation to new identity information created as a result of a request under subsection (1)(b).
+- (b) the Director-General of an intelligence and security agency in relation to new identity information created as the result of a request under subsection (1)(b).
 
 (5) In this section,—
 
-**employee** and **officer** have the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969
+**employee** has the meaning given to it by [section 22](../2017/10-intelligence-and-security-act-2017.md#DLM6920944) of the Intelligence and Security Act 2017
 
 **undercover Police officer** means a person who is a member of the Police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
 
 <details><summary>Amendment history</summary>
 
 - Section 65: substituted, on 24 January 2009, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 65(1)(b): replaced, on 28 September 2017, by [section 247(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921301) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(2): replaced, on 28 September 2017, by [section 247(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921301) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(4)(b): replaced, on 28 September 2017, by [section 247(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921301) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(5) **employee**: inserted, on 28 September 2017, by [section 247(5)](../2017/10-intelligence-and-security-act-2017.md#DLM6921301) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(5) **employee** and **officer**: repealed, on 28 September 2017, by [section 247(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921301) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -2214,12 +2223,13 @@ In [sections 74 to 75G](#DLM364734),—
 
 - (a) a public sector agency that requires the information to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences):
 - (b) a public sector agency to whom disclosure of the information is contemplated or authorised by any other enactment:
-- (c) the New Zealand Security Intelligence Service if it requires the information for the exercise of its security-related functions:
+- (c) an intelligence and security agency, if it requires the information for the performance of its functions:
 - (d) the Police so they can notify next of kin of a person’s death.
 
 <details><summary>Amendment history</summary>
 
 - Section 75F: inserted, on 24 January 2009, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 75F(2)(c): replaced, on 28 September 2017, by [section 248](../2017/10-intelligence-and-security-act-2017.md#DLM6921306) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -2393,7 +2403,7 @@ In [sections 74 to 75G](#DLM364734),—
 (5) However, the Registrar-General may do so only if he or she has the written approval of—
 
 - (a) the Commissioner of Police, in the case of a new identity created as the result of a request made under [section 65(1)(a)](#DLM364720); or
-- (b) the Director of Security, in the case of a new identity created as the result of a request made under [section 65(1)(b)](#DLM364720).
+- (b) the Director-General of an intelligence and security agency, if the new identity was created as the result of a request made under [section 65(1)(b)](#DLM364720).
 
 (6) Subsections (7) and (8) apply if a person requests, under this Act, birth information, death information, marriage information, civil union information, or name change information of a person for whom a new identity has been created.
 
@@ -2402,9 +2412,9 @@ In [sections 74 to 75G](#DLM364734),—
 - (a) cause the person who has the new identity to be notified that the information has been requested, if the Registrar-General has the person's latest contact details; and
 - (b) also notify—
   - (i) the Commissioner of Police, if the new identity was created as a result of a request under [section 65(1)(a)](#DLM364720); or
-  - (ii) the Director of Security, if the new identity was created as a result of a request under [section 65(1)(b)](#DLM364720).
+  - (ii) the Director-General of an intelligence and security agency, if the new identity was created as the result of a request made under [section 65(1)(b)](#DLM364720).
 
-(8) The Registrar-General may also inform the person who has the new identity and the Commissioner of Police or the Director of Security (whichever is notified under subsection (7)) of the following information:
+(8) The Registrar-General may also inform the person who has the new identity and the Commissioner of Police or the Director-General of the relevant intelligence and security agency (whichever is notified under subsection (7)) of the following information:
 
 - (a) the date and time of the request:
 - (b) the name, address, and contact details (if known) of the person who made the request:
@@ -2417,9 +2427,12 @@ In [sections 74 to 75G](#DLM364734),—
 - Section 78(3)(b): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78(4): substituted, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(5): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(5)(b): replaced, on 28 September 2017, by [section 249(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921307) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 78(6): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(7): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(7)(b)(ii): replaced, on 28 September 2017, by [section 249(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921307) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 78(8): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(8): amended, on 28 September 2017, by [section 249(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921307) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -3491,6 +3504,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887858)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 246–249](../2017/10-intelligence-and-security-act-2017.md#DLM6921295)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
