@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 26 July 1989
 
@@ -174,7 +174,7 @@ Title
   - (i) a department (as defined in [section 27A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); or
   - (ii) the New Zealand Defence Force; or
   - (iii) the New Zealand Police; or
-  - (iv) the New Zealand Security Intelligence Service; or
+  - (iv) *\[Repealed\]*
   - (v) the Parliamentary Counsel Office; or
   - (vi) the Office of the Clerk of the House of Representatives; or
   - (vii) the Parliamentary Service; but
@@ -390,6 +390,7 @@ Title
 - Section 2(1) **Crown entity group**: repealed, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **department**: substituted, on 25 January 2005, by [section 5(9)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **department** paragraph (a): replaced, on 18 July 2013, by [section 5(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **department** paragraph (a)(iv): repealed, on 28 September 2017, by [section 322](../2017/10-intelligence-and-security-act-2017.md#DLM6921459) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) **departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **departmental agency**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Departmental Bank Account**: substituted, on 25 January 2005, by [section 5(10)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -1005,12 +1006,13 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 (4) However,—
 
-- (a) in the case of an appropriation for expenses and capital expenditure to be incurred by an intelligence and security department, subsection (2)(a) and (c) do not apply; and
+- (a) in the case of an appropriation for expenses and capital expenditure to be incurred by an intelligence and security department, subsection (2)(c) does not apply; and
 - (b) in the case of an appropriation for borrowing expenses, subsection (2)(c) does not apply.
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 15A(4)(a): amended, on 28 September 2017, by [section 323](../2017/10-intelligence-and-security-act-2017.md#DLM6921461) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -2751,7 +2753,7 @@ The chief executive of a department is responsible for—
 - (a) in the period of 3 months before the Minister delivers the Budget for the first full financial year to which the information relates; or
 - (b) if the Minister gives less than 3 months' notice of the day on which he or she will deliver that Budget, in the period commencing on the day on which the Minister gives that notice and ending when the Minister delivers the Budget.
 
-(3) In the case of information provided by an intelligence and security department, the responsible Minister must forward a copy of the information, as soon as practicable after receiving it, to the members of the Intelligence and Security Committee established under the [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md).
+(3) In the case of information provided by an intelligence and security department, the responsible Minister must forward a copy of the information, as soon as practicable after receiving it, to the members of the Intelligence and Security Committee continued under [section 192](../2017/10-intelligence-and-security-act-2017.md#DLM6921150) of the Intelligence and Security Act 2017.
 
 (4) In the case of information provided by any other department, the responsible Minister (or the Minister referred to in subsection (6), if applicable) must present the information to the House of Representatives—
 
@@ -2773,6 +2775,7 @@ The chief executive of a department is responsible for—
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 39(3): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -3245,11 +3248,9 @@ A department's annual report must include—
 
 (1) This Part applies to an intelligence and security department, subject to subsection (2) and with the following (and any other necessary) modifications:
 
-- (a) [section 40](#DLM162418) must be read as if [section 40(2)(d)(ii)](#DLM162418) did not include a reference to the Minister; and
-- (b) [sections 45B](#DLM162492) and [45BA](#DLM6184551) must be read as if those sections referred to the forecast or actual financial statements, prepared in accordance with generally accepted accounting practice, that, in the opinion of the responsible Minister, will fairly reflect the department's forecast or actual financial operations and financial position for that financial year; and
-- (c) [section 4J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969 or, as the case may be, [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 is substituted (subject to all necessary modifications) for [sections 43](#DLM162464) and [44](#DLM162468), except that—
-  - (i) the report presented to the House of Representatives under [section 4J(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969 or [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 must include a statement that provides a record of the total of the actual expenses and capital expenditure incurred by the department for that year against the department's appropriation for that financial year (that statement being a substitute for the financial statements submitted to the responsible Minister and the Intelligence and Security Committee); and
-  - (ii) the department must publish the report as soon as practicable after it has been presented to the House of Representatives.
+- (a) [section 40](#DLM162418) must be read as if the discretion conferred on the Minister by section 40(2)(d)(ii) were only able to be exercised with the agreement of the responsible Minister; and
+- (b) *\[Repealed\]*
+- (c) [section 221](../2017/10-intelligence-and-security-act-2017.md#DLM6921254) of the Intelligence and Security Act 2017 is substituted for [sections 43](#DLM162464) and [44](#DLM162468).
 - (d) *\[Repealed\]*
 
 (2) [Section 39](#DLM162412) (which requires information provided by a department on its strategic intentions to be presented to the House of Representatives and to be published) does not apply to an intelligence and security department.
@@ -3261,9 +3262,9 @@ A department's annual report must include—
 <details><summary>Amendment history</summary>
 
 - Section 45E: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 45E(1)(a): amended, on 1 July 2014, by [section 89(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 45E(1)(b): amended, on 1 July 2014, by [section 89(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 45E(1)(c)(ii): amended, on 1 July 2014, by [section 89(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(1)(a): replaced, on 28 September 2017, by [section 324(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921462) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 45E(1)(b): repealed, on 28 September 2017, by [section 324(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921462) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 45E(1)(c): replaced, on 28 September 2017, by [section 324(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921462) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 45E(1)(d): repealed, on 1 July 2014, by [section 89(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45E(2): replaced, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45E(3): inserted, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -4690,11 +4691,12 @@ Any lending under [section 65L](#DLM162928) or [section 65M](#DLM162930) must be
 
 (1) The Minister or the Treasury may give directions on the terms and conditions under which a Departmental Bank Account must be operated.
 
-(2) However, in the case of an intelligence and security department, the power conferred by subsection (1) must be exercised only on a basis agreed between the Minister and the responsible Minister for that department.
+(2) However, in the case of an intelligence and security department, the power conferred by subsection (1) must be exercised only on a basis agreed between the Minister and the responsible Minister.
 
 <details><summary>Amendment history</summary>
 
 - Section 65T: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65T(2): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -4766,11 +4768,12 @@ Any lending under [section 65L](#DLM162928) or [section 65M](#DLM162930) must be
 - (b) transfer money in a Crown Bank Account to another Crown Bank Account or a Departmental Bank Account; and
 - (c) after consultation with the responsible Minister, direct a department that operates a Departmental Bank Account to transfer money in that account to a Crown Bank Account or another Departmental Bank Account.
 
-(5) In the case of an intelligence and security department, the powers conferred on the Minister or the Treasury by subsections (3) and (4) must be exercised on a basis agreed between the Minister and the responsible Minister for that department.
+(5) In the case of an intelligence and security department, the powers conferred on the Minister or the Treasury by subsections (3) and (4) must be exercised on a basis agreed between the Minister and the responsible Minister.
 
 <details><summary>Amendment history</summary>
 
 - Section 65W: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65W(5): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -6200,6 +6203,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 [Public Finance (City Rail Link Limited) Order 2017](../../../secondary-legislation/pco-drafted/2017/109-public-finance-city-rail-link-limited-order-2017.md#DLM7241726) (LI 2017/109)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 322–324](../2017/10-intelligence-and-security-act-2017.md#DLM6921459), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 24](../2016/104-statutes-amendment-act-2016.md#DLM6623871)
 
