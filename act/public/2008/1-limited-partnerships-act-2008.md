@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 28 September 2017
 
 **Assent:** 13 March 2008
 
@@ -1764,13 +1764,13 @@ When exercising a power described in [section 78F](#DLM6251669) or [78G](#DLM625
   - (i) any offence under this Act; or
   - (ii) any offence under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
   - (iii) a money laundering offence (within the meaning of [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009); or
-  - (iv) any offence under section 143B of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); or
+  - (iv) any offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994; or
   - (v) any offence that is punishable by imprisonment for a term of 5 years or more and includes any act, wherever committed, that if committed in New Zealand would constitute an offence punishable by imprisonment for a term of 5 years or more:
 - (c) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (d) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
 - (e) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
 - (f) the administration of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
-- (g) the investigation of matters relating to security under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md):
+- (g) the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its function under [section 10](../2017/10-intelligence-and-security-act-2017.md#DLM6920928) or [11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017:
 - (h) any action referred to in paragraphs (a) to (g) taken in respect of legislation of an overseas jurisdiction that is broadly equivalent to the enactments listed in those paragraphs.
 
 (2) A person authorised by the Registrar for the purposes of [section 78](#DLM1139239), or in relation to a disclosure under [section 78F](#DLM6251669), [78G](#DLM6251671), or [78H](#DLM6251678), who has obtained a document or information in the course of making an inspection under that section or prepared a report in relation to an inspection under that section must give the document, information, or report to the Registrar when directed to do so by a person holding that office.
@@ -1794,6 +1794,7 @@ When exercising a power described in [section 78F](#DLM6251669) or [78G](#DLM625
 - Section 79(1A): inserted, on 1 September 2014, by [section 26(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156180) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1B): inserted, on 1 September 2014, by [section 26(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156180) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1B) **law enforcement purposes** paragraph (b)(v): replaced, on 7 November 2015, by [section 4](../2015/105-limited-partnerships-amendment-act-2015.md#DLM6603608) of the Limited Partnerships Amendment Act 2015 (2015 No 105).
+- Section 79(1B) **law enforcement purposes** paragraph (g): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 79(2): amended, on 1 September 2014, by [section 26(3)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156180) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(2): amended, on 25 February 2012, by [section 5](../2012/12-limited-partnerships-amendment-act-2012.md#DLM4014412) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
 - Section 79(3): amended, on 1 September 2014, by [section 26(3)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156180) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
@@ -2933,6 +2934,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 [Limited Partnerships Amendment Act 2015](../2015/105-limited-partnerships-amendment-act-2015.md#DLM6603602) (2015 No 105)
 
