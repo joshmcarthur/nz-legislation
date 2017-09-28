@@ -9,11 +9,19 @@ assent: "2016-04-15"
 
 # New Zealand Business Number Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2016-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2017
 
 **Assent:** 15 April 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -102,7 +110,7 @@ In this Act, unless the context otherwise requires,—
 - (b) a department under [section 27A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (c) the New Zealand Defence Force:
 - (d) the New Zealand Police:
-- (e) the New Zealand Security Intelligence Service:
+- (e) *\[Repealed\]*
 - (f) the Parliamentary Counsel Office:
 - (g) the Office of the Clerk of the House of Representatives:
 - (h) the Parliamentary Service
@@ -130,6 +138,12 @@ In this Act, unless the context otherwise requires,—
 **third party**, in relation to an NZBN entity, means a person other than the NZBN entity or a government agency authorised under [section 27(2)](#DLM6431583)
 
 **unincorporated entity** has the meaning set out in [section 9(1)(b)](#DLM6431556).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **government agency** paragraph (e): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 ### Other preliminary provisions
 
@@ -909,20 +923,20 @@ After [section 199(1)(g)](../2002/49-trade-marks-act-2002.md#DLM165253), insert:
 
 > - (ga) prescribing the manner in which the Commissioner may alter the register under section 78A, including prescribing procedures, requirements, and other matters in respect of an alteration:
 
-**Legislative history**
+**Reprints notes**
 
-2015-03-31 Introduction (Bill 15–1)
+### 1 General
 
-2015-05-05 First reading and referral to Commerce Committee
+This is a reprint of the New Zealand Business Number Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-09-29 Reported from Commerce Committee (Bill 15–2)
+### 2 Legal status
 
-2016-03-09 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-03-30 Committee of the whole House
+### 3 Editorial and format changes
 
-2016-04-12 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-04-15 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
