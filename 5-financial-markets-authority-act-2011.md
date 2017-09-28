@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 18 April 2011
 
@@ -388,7 +388,7 @@ The Minister may, by notice to the FMA, request that the FMA inquire into, and r
 
 (3) Nothing in subsections (1) and (2) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (b) the offence of conspiring to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (c) the offence of attempting to commit an offence against any of those sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
@@ -402,6 +402,7 @@ The Minister may, by notice to the FMA, request that the FMA inquire into, and r
 
 <details><summary>Amendment history</summary>
 
+- Section 22(3)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 22(6): amended, on 1 October 2012, by [section 245(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4356305) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -1781,9 +1782,9 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 <a id="DLM3232291"></a>
 
-#### [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (2009 No 35)
+#### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
-[Section 130(1)(b)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700): omit “Securities Commission” and substitute “Financial Markets Authority”.
+[Section 130(1)(b)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141036): omit “Securities Commission” and substitute “Financial Markets Authority”.
 
 [Section 137(4) and (5)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141041): repeal and substitute:
 
@@ -1797,7 +1798,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 <a id="DLM3232292"></a>
 
-#### [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) (1965 No 22)
+#### Building Societies Act 1965 (1965 No 22)
 
 [Section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774): insert in its appropriate alphabetical order:
 
@@ -1851,7 +1852,7 @@ Heading to [section 122D](../1965/22-building-societies-act-1965.md#DLM372383): 
 
 <a id="DLM3232295"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 [Section 2(1)](../1993/105-companies-act-1993.md#DLM319576): insert in their appropriate alphabetical order:
 
@@ -1953,7 +1954,7 @@ New section 385A: insert after [section 385](../1993/105-companies-act-1993.md#D
 
 <a id="DLM3232304"></a>
 
-#### [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) (1989 No 11)
+#### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 Long Title: insert “**and the Financial Markets Authority**” after “**Registrar of Companies**”.
 
@@ -2033,19 +2034,19 @@ Heading to [section 7](../1989/11-corporations-investigation-and-management-act-
 
 <a id="DLM3232311"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
-[Part 3](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: insert in its appropriate alphabetical order:
+[Part 3](../2004/115-crown-entities-act-2004.md#DLM331121) of Schedule 1: insert in its appropriate alphabetical order:
 
 > | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>s 161 | s 162 | s 163 | s 164 | **Exemption from section 165 (net surplus payable to Crown)** |
 > | --- | --- | --- | --- | --- | --- |
 > | Financial Markets Authority |  |  |  |  |  |
 
-Item relating to the Securities Commission in [Part 3](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: omit.
+Item relating to the Securities Commission in [Part 3](../2004/115-crown-entities-act-2004.md#DLM331121) of Schedule 1: omit.
 
 <a id="DLM3232313"></a>
 
-#### [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) (1990 No 28)
+#### Defence Act 1990 (1990 No 28)
 
 [Section 73A](../1990/28-defence-act-1990.md#DLM206459): omit “to 73D” and substitute “and 73C”.
 
@@ -2053,7 +2054,7 @@ Item relating to the Securities Commission in [Part 3](../2004/115-crown-entitie
 
 <a id="DLM3232314"></a>
 
-#### [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (1986 No 121)
+#### Fair Trading Act 1986 (1986 No 121)
 
 [Section 48A](../1986/121-fair-trading-act-1986.md#DLM97348): repeal and substitute:
 
@@ -2072,7 +2073,7 @@ Item relating to the Securities Commission in [Part 3](../2004/115-crown-entitie
 
 <a id="DLM3232316"></a>
 
-#### [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (2008 No 91)
+#### Financial Advisers Act 2008 (2008 No 91)
 
 Definition of **Commission** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): repeal.
 
@@ -2132,7 +2133,7 @@ Heading above [section 152](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM3232320"></a>
 
-#### [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (1993 No 106)
+#### Financial Reporting Act 1993 (1993 No 106)
 
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): insert in its appropriate alphabetical order:
 
@@ -2218,7 +2219,7 @@ Heading above [section 152](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM3232328"></a>
 
-#### [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (2008 No 97)
+#### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 [Section 79A(1)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM3080382): omit “Commission” and substitute “Financial Markets Authority”.
 
@@ -2226,7 +2227,7 @@ Heading above [section 152](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM3232329"></a>
 
-#### [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) (1982 No 118)
+#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 Definition of **Government Actuary** in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737): repeal.
 
@@ -2246,7 +2247,7 @@ Heading to [section 7](../1982/118-friendly-societies-and-credit-unions-act-1982
 
 <a id="DLM3232331"></a>
 
-#### [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (1956 No 47)
+#### Government Superannuation Fund Act 1956 (1956 No 47)
 
 [Section 2(1)](../1956/47-superannuation-act-1956.md#DLM446007): insert in its appropriate alphabetical order:
 
@@ -2284,13 +2285,13 @@ Heading to [section 7](../1982/118-friendly-societies-and-credit-unions-act-1982
 
 <a id="DLM3232334"></a>
 
-#### [Government Superannuation Fund Amendment Act 1969](../1969/38-superannuation-amendment-act-1969.md#DLM392060) (1969 No 38)
+#### Government Superannuation Fund Amendment Act 1969 (1969 No 38)
 
 [Section 11](../1969/38-superannuation-amendment-act-1969.md#DLM392319): omit “, on the advice of the Government Actuary,”.
 
 <a id="DLM3232335"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 [Section 2(1)](../1993/82-human-rights-act-1993.md#DLM304217): insert in its appropriate alphabetical order:
 
@@ -2305,7 +2306,7 @@ Heading to [section 7](../1982/118-friendly-societies-and-credit-unions-act-1982
 
 <a id="DLM3232338"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 [Section EY 6(1)](../2007/97-income-tax-act-2007.md#DLM1515778): omit “the Government Actuary or any other actuary” and substitute “an actuary”.
 
@@ -2325,19 +2326,19 @@ Definition of **complying superannuation fund** in [section YA 1](../2007/97-inc
 
 <a id="DLM3232342"></a>
 
-#### [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (1908 No 81)
+#### Industrial and Provident Societies Act 1908 (1908 No 81)
 
 [Section 16(a) and (c)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144639): insert “, the Financial Markets Authority,” after “Registrar” in each place where it appears.
 
 <a id="DLM3232343"></a>
 
-#### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
+#### Judicature Act 1908 (1908 No 89)
 
 [Section 24B(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): omit “Securities Commission” and substitute “Financial Markets Authority,”.
 
 <a id="DLM3232344"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 Definition of **Government Actuary** in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380): repeal.
 
@@ -2457,7 +2458,7 @@ Heading to [section 137](../2006/40-kiwisaver-act-2006.md#DLM379155): omit “**
 
 <a id="DLM3232353"></a>
 
-#### [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) (1908 No 105)
+#### Life Insurance Act 1908 (1908 No 105)
 
 [Section 22](../1908/105-life-insurance-act-1908.md#DLM169766): repeal and substitute:
 
@@ -2480,7 +2481,7 @@ Heading to [section 137](../2006/40-kiwisaver-act-2006.md#DLM379155): omit “**
 
 <a id="DLM3232355"></a>
 
-#### [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100) (2008 No 1)
+#### Limited Partnerships Act 2008 (2008 No 1)
 
 [Section 89(2)](../2008/1-limited-partnerships-act-2008.md#DLM1139253): add:
 
@@ -2488,7 +2489,7 @@ Heading to [section 137](../2006/40-kiwisaver-act-2006.md#DLM379155): omit “**
 
 <a id="DLM3232356"></a>
 
-#### [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) (1990 No 126)
+#### National Provident Fund Restructuring Act 1990 (1990 No 126)
 
 Definition of **Government Actuary** in [section 2](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226652): repeal.
 
@@ -2503,7 +2504,7 @@ Definition of **Government Actuary** in [section 2](../1990/126-national-provide
 
 <a id="DLM3232360"></a>
 
-#### [National Provident Fund Restructuring Amendment Act 1991](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250124) (1991 No 114)
+#### National Provident Fund Restructuring Amendment Act 1991 (1991 No 114)
 
 [Section 15(2)](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250146): omit “the Government Actuary and”.
 
@@ -2511,7 +2512,7 @@ Definition of **Government Actuary** in [section 2](../1990/126-national-provide
 
 <a id="DLM3232361"></a>
 
-#### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
+#### Official Information Act 1982 (1982 No 156)
 
 [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921): insert in its appropriate alphabetical order:
 
@@ -2521,7 +2522,7 @@ Item relating to Securities Commission in [Schedule 1](../1982/156-official-info
 
 <a id="DLM3232362"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1: insert in its appropriate alphabetical order:
 
@@ -2531,7 +2532,7 @@ Item relating to Securities Commission in [Part 2](../1975/9-ombudsmen-act-1975.
 
 <a id="DLM3186100"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2: insert in its appropriate alphabetical order:
 
@@ -2541,7 +2542,7 @@ Item relating to Securities Commission in [Part 2](../1975/9-ombudsmen-act-1975.
 
 <a id="DLM3232363"></a>
 
-#### [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) (1977 No 110)
+#### Remuneration Authority Act 1977 (1977 No 110)
 
 [Section 17(3)](../1977/110-higher-salaries-commission-act-1977.md#DLM16156): repeal.
 
@@ -2553,7 +2554,7 @@ Item relating to Securities Commission in [Schedule 4](../1977/110-higher-salari
 
 <a id="DLM3232364"></a>
 
-#### [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (1989 No 157)
+#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
 [Section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1608215): insert in its appropriate alphabetical order:
 
@@ -2578,7 +2579,7 @@ Definition of **Commission** in [section 156M(1)](../1989/157-reserve-bank-of-ne
 
 <a id="DLM3232369"></a>
 
-#### [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
+#### Securities Markets Act 1988 (1988 No 234)
 
 Definition of **Commission** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md): repeal.
 
@@ -2606,7 +2607,7 @@ Definition of **Commission** in [section 2(1)](https://github.com/joshmcarthur/n
 
 <a id="DLM3565399"></a>
 
-#### [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) (1991 No 119)
+#### Securities Transfer Act 1991 (1991 No 119)
 
 [Section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md): repeal and substitute:
 
@@ -2617,13 +2618,13 @@ Definition of **Commission** in [section 2(1)](https://github.com/joshmcarthur/n
 
 <a id="DLM3232373"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 Item relating to [section 385(9)](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993 in Part 2 of Schedule 1: insert “or Financial Markets Authority” after “Registrar”.
 
 <a id="DLM3232374"></a>
 
-#### [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) (1989 No 10)
+#### Superannuation Schemes Act 1989 (1989 No 10)
 
 Definition of **Government Actuary** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): repeal.
 
@@ -2679,7 +2680,7 @@ Heading above [section 19](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM3232381"></a>
 
-#### [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) (1993 No 107)
+#### Takeovers Act 1993 (1993 No 107)
 
 Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-act-1993.md#DLM326776): repeal.
 
@@ -2729,7 +2730,7 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 
 <a id="DLM3232387"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 [Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353): insert in its appropriate alphabetical order:
 
@@ -2746,7 +2747,7 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 
 <a id="DLM3565401"></a>
 
-#### [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) (1960 No 99)
+#### Unit Trusts Act 1960 (1960 No 99)
 
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md): insert in its appropriate alphabetical order:
 
@@ -2770,7 +2771,7 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 
 <a id="DLM3232391"></a>
 
-#### [Financial Reporting (Fees and Forms) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) (SR 2007/109)
+#### Financial Reporting (Fees and Forms) Regulations 2007 (SR 2007/109)
 
 [Regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md): revoke and substitute:
 
@@ -2784,7 +2785,7 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 
 <a id="DLM3232393"></a>
 
-#### [Futures Industry (Client Funds) Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) (SR 1990/227)
+#### Futures Industry (Client Funds) Regulations 1990 (SR 1990/227)
 
 Definition of **dealer** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md): revoke and substitute:
 
@@ -2801,7 +2802,7 @@ Definition of **dealer** in [regulation 2(1)](https://github.com/joshmcarthur/nz
 
 <a id="DLM3232394"></a>
 
-#### [Government Superannuation Fund (Ceasing Contributions) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203168) (SR 1995/172)
+#### Government Superannuation Fund (Ceasing Contributions) Regulations 1995 (SR 1995/172)
 
 [Regulation 36(4)(a)](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203783): omit “Government Actuary” and substitute “the Authority”.
 
@@ -2809,7 +2810,7 @@ Definition of **dealer** in [regulation 2(1)](https://github.com/joshmcarthur/nz
 
 <a id="DLM3232395"></a>
 
-#### [Government Superannuation Fund Regulations 1995](../../../secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md#DLM204002) (SR 1995/173)
+#### Government Superannuation Fund Regulations 1995 (SR 1995/173)
 
 Heading to [regulation 11](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203711): omit “**required by Government Actuary**”.
 
@@ -2817,7 +2818,7 @@ Heading to [regulation 11](../../../secondary-legislation/pco-drafted/1995/172-g
 
 <a id="DLM3232396"></a>
 
-#### [KiwiSaver Regulations 2006](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418374) (SR 2006/358)
+#### KiwiSaver Regulations 2006 (SR 2006/358)
 
 [Regulation 10(1)](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418802): omit “Government Actuary's” and substitute “FMA's”.
 
@@ -2825,7 +2826,7 @@ Heading to [regulation 11](../../../secondary-legislation/pco-drafted/1995/172-g
 
 <a id="DLM3232397"></a>
 
-#### [Securities Act (Contributory Mortgage) Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) (SR 1988/143)
+#### Securities Act (Contributory Mortgage) Regulations 1988 (SR 1988/143)
 
 Definition of **Commission** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md): revoke.
 
@@ -2841,7 +2842,7 @@ Definition of **Commission** in [regulation 2(1)](https://github.com/joshmcarthu
 
 <a id="DLM3232399"></a>
 
-#### [Securities (Fees) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) (SR 1998/461)
+#### Securities (Fees) Regulations 1998 (SR 1998/461)
 
 Heading to [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md): omit “**Commission**” and substitute “**Financial Markets Authority**”.
 
@@ -2864,7 +2865,7 @@ Heading to [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM3232401"></a>
 
-#### [Securities Markets (Fees) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) (SR 2003/383)
+#### Securities Markets (Fees) Regulations 2003 (SR 2003/383)
 
 [Regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md): revoke and substitute:
 
@@ -2902,7 +2903,7 @@ Heading to [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM3232404"></a>
 
-#### [Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) (SR 2008/153)
+#### Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008 (SR 2008/153)
 
 Definition of **Commission** in [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md): revoke.
 
@@ -2918,7 +2919,7 @@ Definition of **Registrar** in [regulation 4(1)](https://github.com/joshmcarthur
 
 <a id="DLM3232407"></a>
 
-#### [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (SR 2009/230)
+#### Securities Regulations 2009 (SR 2009/230)
 
 [Regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md): insert after paragraph (a):
 
@@ -2926,9 +2927,9 @@ Definition of **Registrar** in [regulation 4(1)](https://github.com/joshmcarthur
 
 <a id="DLM3232408"></a>
 
-#### [Takeovers (Fees) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) (SR 2001/160)
+#### Takeovers (Fees) Regulations 2001 (SR 2001/160)
 
-[Regulation 4(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md): omit “or of the Securities Commission”.
+[Regulation 4(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md): omit “or of the Securities Commission”.
 
 [Regulation 5(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md): omit “or of the Securities Commission”.
 
@@ -2944,7 +2945,7 @@ Definition of **Registrar** in [regulation 4(1)](https://github.com/joshmcarthur
 
 <a id="DLM3232411"></a>
 
-#### [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (2008 No 97)
+#### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 [Section 67(d)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585429)
 
@@ -2954,7 +2955,7 @@ Definition of **Registrar** in [regulation 4(1)](https://github.com/joshmcarthur
 
 <a id="DLM3232412"></a>
 
-#### [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) (1991 No 119)
+#### Securities Transfer Act 1991 (1991 No 119)
 
 [Section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md)
 
@@ -2964,7 +2965,7 @@ Definition of **Registrar** in [regulation 4(1)](https://github.com/joshmcarthur
 
 <a id="DLM3232414"></a>
 
-#### [Financial Reporting (Fees and Forms) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) (SR 2007/109)
+#### Financial Reporting (Fees and Forms) Regulations 2007 (SR 2007/109)
 
 Definition of **section 4B or 35A application** in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md)
 
@@ -2976,13 +2977,13 @@ Heading to [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM3232415"></a>
 
-#### [Securities Act (Contributory Mortgage) Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) (SR 1988/143)
+#### Securities Act (Contributory Mortgage) Regulations 1988 (SR 1988/143)
 
 [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md)
 
 <a id="DLM3232416"></a>
 
-#### [Securities Markets (Market Manipulation) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) (SR 2007/373)
+#### Securities Markets (Market Manipulation) Regulations 2007 (SR 2007/373)
 
 [Regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md)
 
@@ -2990,13 +2991,13 @@ Heading to [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM3232417"></a>
 
-#### [Securities Markets (Substantial Security Holders) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) (SR 2007/372)
+#### Securities Markets (Substantial Security Holders) Regulations 2007 (SR 2007/372)
 
 [Forms 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) of Schedule 1
 
 <a id="DLM3232418"></a>
 
-#### [Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) (SR 2008/153)
+#### Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008 (SR 2008/153)
 
 [Regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md)
 
@@ -3006,7 +3007,7 @@ Heading to [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM3232420"></a>
 
-#### [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (2008 No 91)
+#### Financial Advisers Act 2008 (2008 No 91)
 
 Definition of **authorised** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
@@ -3166,7 +3167,7 @@ Heading to [section 149](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM3232424"></a>
 
-#### [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (1989 No 157)
+#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
 [Section 156K(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202002)
 
@@ -3180,7 +3181,7 @@ Definition of **joint regulators** in [section 156M](../1989/157-reserve-bank-of
 
 <a id="DLM3232426"></a>
 
-#### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+#### Securities Act 1978 (1978 No 103)
 
 Definition of **delayed allotment order** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -3246,7 +3247,7 @@ Heading to [section 44AE](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM3232429"></a>
 
-#### [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
+#### Securities Markets Act 1988 (1988 No 234)
 
 [Section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
@@ -3390,7 +3391,7 @@ Heading to [section 48D](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM3232433"></a>
 
-#### [Futures Industry (Client Funds) Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) (SR 1990/227)
+#### Futures Industry (Client Funds) Regulations 1990 (SR 1990/227)
 
 Paragraph (f) of the definition of **specified client investment** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md)
 
@@ -3400,7 +3401,7 @@ Paragraph (f) of the definition of **specified client investment** in [regulatio
 
 <a id="DLM3232434"></a>
 
-#### [Securities Markets (Fees) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) (SR 2003/383)
+#### Securities Markets (Fees) Regulations 2003 (SR 2003/383)
 
 Heading to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md)
 
@@ -3410,7 +3411,7 @@ Heading to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM3232435"></a>
 
-#### [Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) (SR 2008/153)
+#### Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008 (SR 2008/153)
 
 [Regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) and (3)
 
@@ -3418,7 +3419,7 @@ Heading to [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM3232436"></a>
 
-#### [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (SR 2009/230)
+#### Securities Regulations 2009 (SR 2009/230)
 
 Heading to [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and regulation 37
 
@@ -3428,7 +3429,7 @@ Heading to [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM3232438"></a>
 
-#### [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (2008 No 91)
+#### Financial Advisers Act 2008 (2008 No 91)
 
 Heading above [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
@@ -3478,7 +3479,7 @@ Heading to [section 152](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM3232439"></a>
 
-#### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+#### Securities Act 1978 (1978 No 103)
 
 Heading to [section 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -3488,7 +3489,7 @@ Heading to [section 65B](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM3232440"></a>
 
-#### [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
+#### Securities Markets Act 1988 (1988 No 234)
 
 [Section 36ZL(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
@@ -3516,19 +3517,19 @@ Heading to [section 43W](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM3232442"></a>
 
-#### [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (2008 No 97)
+#### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 [Schedule 2](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585437)
 
 <a id="DLM3232443"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 [Section 71](../1993/82-human-rights-act-1993.md#DLM304668)
 
 <a id="DLM3232444"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 Heading immediately above [section EY 11(9)](../2007/97-income-tax-act-2007.md#DLM1515797)
 
@@ -3542,7 +3543,7 @@ Clause 3(d) of [Schedule 28](../2007/97-income-tax-act-2007.md#DLM1695106)
 
 <a id="DLM3232445"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 [Section 25(1)](../2006/40-kiwisaver-act-2006.md#DLM378858) and (2)(b)
 
@@ -3662,7 +3663,7 @@ Clause 3 of [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379715) of Schedule 2
 
 <a id="DLM3232447"></a>
 
-#### [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) (1989 No 10)
+#### Superannuation Schemes Act 1989 (1989 No 10)
 
 [Section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
@@ -3726,7 +3727,7 @@ Clause (1)(o)(iv) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM3232448"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 [Section 125(i)](../1994/166-tax-administration-act-1994.md#DLM355630)
 
@@ -3736,7 +3737,7 @@ Clause (1)(o)(iv) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM3232450"></a>
 
-#### [KiwiSaver Regulations 2006](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418374) (SR 2006/358)
+#### KiwiSaver Regulations 2006 (SR 2006/358)
 
 Heading to [regulation 8](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418399) and regulation 8(1)
 
@@ -3746,19 +3747,19 @@ Heading to [regulation 11](../../../secondary-legislation/pco-drafted/2006/358-k
 
 Heading to [regulation 12](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418806) and regulation 12
 
-[Regulation 19(1)](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418806)
+[Regulation 19(1)](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418818)
 
 Column headed “**Fee**” in [Schedule 2](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418847)
 
 <a id="DLM3232451"></a>
 
-#### [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (SR 2009/230)
+#### Securities Regulations 2009 (SR 2009/230)
 
 [Clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of Schedule 6
 
 <a id="DLM3232452"></a>
 
-#### [Superannuation Schemes (Fees) Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) (SR 1992/284)
+#### Superannuation Schemes (Fees) Regulations 1992 (SR 1992/284)
 
 [Regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md)
 
@@ -3789,6 +3790,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 6](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971700)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
