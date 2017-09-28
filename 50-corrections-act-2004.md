@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 3 June 2004
 
@@ -225,6 +225,7 @@ This Act is the Corrections Act 2004.
 - (b) a monitor; or
 - (c) a security monitor; or
 - (d) a Visiting Justice; or
+- (da) the Inspector-General of Intelligence and Security; or
 - (e) an Ombudsman; or
 - (f) the Commissioner for Children; or
 - (g) the Health and Disability Commissioner; or
@@ -395,6 +396,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(vi): inserted, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **official agency** paragraph (da): inserted, on 28 September 2017, by [section 251](../2017/10-intelligence-and-security-act-2017.md#DLM7119060) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **official agency** paragraph (i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **official agency** paragraph (j): amended, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **official agency** paragraph (k): inserted, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -3367,14 +3369,20 @@ The chief executive must take all practicable steps to ensure that—
 
 #### 117 Authorised disclosure of information
 
+(1AAA) An authorised person may disclose a prisoner call only as provided in this section.
+
 (1) An authorised person may disclose a prisoner call for a purpose set out in [section 112](#DLM296083) as a purpose of monitoring prisoner calls.
 
 (2) An authorised person may disclose a prisoner call if the authorised person believes on reasonable grounds that the disclosure—
 
 - (a) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
 - (b) is necessary for the conduct of proceedings (already commenced or reasonably in contemplation) before a court or tribunal; or
-- (c) is necessary to prevent or lessen a serious and imminent threat to public health, public safety, or the life or health of any person; or
+- (c) is necessary to prevent or lessen a serious threat (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) to—
+  - (i) public health or public safety; or
+  - (ii) the life or health of any person; or
 - (d) has been authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+(2A) An authorised person may disclose a prisoner call to an intelligence and security agency only if the authorised person believes, on reasonable grounds, that the disclosure is necessary to enable the agency to perform any of its functions under [section 10](../2017/10-intelligence-and-security-act-2017.md#DLM6920928), [11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930), [13](../2017/10-intelligence-and-security-act-2017.md#DLM6920933), or [14](../2017/10-intelligence-and-security-act-2017.md#DLM6920934) of the Intelligence and Security Act 2017.
 
 (3) An authorised person may disclose a prisoner call to the prisoner concerned.
 
@@ -3384,7 +3392,21 @@ The chief executive must take all practicable steps to ensure that—
 
 (6) An authorised person may allow any eligible employee to read a transcript of a prisoner call for the purpose of providing a written translation.
 
+(7) In this section, **intelligence and security agency** means—
+
+- (a) the New Zealand Security Intelligence Service:
+- (b) the Government Communications Security Bureau.
+
 1954 No 51 s 21T
+
+<details><summary>Amendment history</summary>
+
+- Section 117(1AAA): inserted, on 28 September 2017, by [section 252(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 117(2)(c): replaced, on 28 September 2017, by [section 252(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 117(2A): inserted, on 28 September 2017, by [section 252(3)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 117(7): inserted, on 28 September 2017, by [section 252(4)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM296090"></a>
 
@@ -7093,6 +7115,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 2](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151402)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [sections 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401), [150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 251](../2017/10-intelligence-and-security-act-2017.md#DLM7119060), [252](../2017/10-intelligence-and-security-act-2017.md#DLM7119062)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 9](../2016/104-statutes-amendment-act-2016.md#DLM6623779)
 
