@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/122/en/2016-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/122/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2016
+**Version as at:** 28 September 2017
 
 Silvia Cartwright, Governor-General
 
@@ -240,7 +240,7 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 - (a) the licence application, or any declaration made in respect of the application, included information that may have been false or misleading; or
 - (b) the licence holder has become the subject of a Police investigation; or
 - (c) the licence holder has been charged with an offence under any enactment, whether in New Zealand or elsewhere; or
-- (d) the licence holder is the subject of, or referred to in, advice given to the Authority by the Director of the New Zealand Security Intelligence Service under [section 4(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) or [section 4H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969; or
+- (d) the licence holder is the subject of, or is referred to in, advice and information given to the Authority by the Director-General of the New Zealand Security Intelligence Service under [section 11](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6920930) or [104](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM7061305) of the Intelligence and Security Act 2017; or
 - (e) the licence holder's actions indicate that the person may no longer be a fit and proper person to hold the licence.
 
 (2) On notice of the suspension of the licence—
@@ -261,6 +261,7 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 <details><summary>Amendment history</summary>
 
 - Regulation 6D: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 6D(1)(d): replaced, on 28 September 2017, by [section 335](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Regulation 6D(4)(a): amended, on 1 November 2012, by [regulation 4](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741308) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
 
 </details>
@@ -439,6 +440,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 [Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2016](../2016/79-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM6743408) (LI 2016/79)
 
