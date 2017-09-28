@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 29 September 1989
 
@@ -10537,12 +10537,6 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (6) *\[Repealed\]*
-
-2018-01-01
-
-[Education (Tertiary Education—Criteria Permanent Residents Studying Overseas must Satisfy to be Domestic Students) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md#DLM6964862)
-
-Revoked unless earlier confirmed by an Act of Parliament
 
 <details><summary>Amendment history</summary>
 
@@ -21951,14 +21945,17 @@ Despite anything in this Part, a person may use or disclose his or her own natio
 
 #### 346 Offences
 
-(1) An authorised user commits an offence, and is liable on conviction to a fine not exceeding $15,000, who uses or discloses a person's national student number otherwise than in accordance with the authorisations under [section 344](#DLM187618) that apply to that user.
+(1) An authorised user commits an offence, and is liable on conviction to a fine not exceeding $15,000, if the authorised user uses or discloses a person’s national student number otherwise than—
+
+- (a) in accordance with the authorisations under [section 344](#DLM187618) that apply to that user; or
+- (b) as required by [section 141](../2017/10-intelligence-and-security-act-2017.md#DLM6921164) of the Intelligence and Security Act 2017 (to the extent that a permission granted under [section 137](../2017/10-intelligence-and-security-act-2017.md#DLM6921160) or [138](../2017/10-intelligence-and-security-act-2017.md#DLM6921161) of that Act permits the Director-General of an intelligence and security agency to access information relating to national student numbers).
 
 (2) A person (**person A**) who is not an authorised user commits an offence, and is liable on conviction to a fine not exceeding $15,000, who, without reasonable excuse, keeps a record of, or requires the disclosure of, the national student number of another person **(person B**) if the number is, or is capable by person A of being, linked to any information that may lead person A to the identification of person B.
 
 <details><summary>Amendment history</summary>
 
 - Section 346: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 346(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 346(1): replaced, on 28 September 2017, by [section 260](../2017/10-intelligence-and-security-act-2017.md#DLM6921321) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 346(2): replaced, on 13 June 2013, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
@@ -28245,6 +28242,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Education (Update) Amendment Act 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) (2017 No 20)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 260](../2017/10-intelligence-and-security-act-2017.md#DLM6921321)
 
 Education Legislation Act 2016 (2016 No 72): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
