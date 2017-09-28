@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 18 December 2012
 
@@ -314,11 +314,10 @@ An **electronic identity credential** is a record kept in electronic form that�
 
 (1) [Section 11](#DLM1777866) does not apply to an individual who is specified in subsection (2) for whom new identity information has been created under [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (which relates to the protection of certain witnesses, undercover police officers, and other protected persons).
 
-(2) An individual referred to in subsection (1) (a **specified individual**) is a person who is, has been, or will be—
+(2) An individual referred to in subsection (1) (a **specified individual**) is—
 
-- (a) an undercover police officer; or
-- (b) an officer or employee of the New Zealand Security Intelligence Service; or
-- (c) approved by the Director of Security to undertake activities for the New Zealand Security Intelligence Service.
+- (a) a person who is, has been, or will be, an undercover Police officer; or
+- (b) an employee of an intelligence and security agency.
 
 (3) Accordingly, a specified individual who already has a current electronic identity credential at the time the new identity information is created may, on application under [section 28](#DLM1777881), be issued another electronic identity credential in respect of his or her new identity.
 
@@ -338,8 +337,18 @@ An **electronic identity credential** is a record kept in electronic form that�
 
 (9) In this section,—
 
-- (a) **Director of Security** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995; and
-- (b) **employee**, **officer**, and **undercover Police officer** have the meanings given to them by [section 65(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act.
+**employee** has the meaning given to it by [section 22](../2017/10-intelligence-and-security-act-2017.md#DLM6920944) of the Intelligence and Security Act 2017
+
+**intelligence and security agency** has the meaning given to it by [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
+
+**undercover Police officer** has the meaning given to it by [section 65(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2): replaced, on 28 September 2017, by [section 262(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921324) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 12(9): replaced, on 28 September 2017, by [section 262(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921324) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM3967929"></a>
 
@@ -1778,6 +1787,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 262](../2017/10-intelligence-and-security-act-2017.md#DLM6921324)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
