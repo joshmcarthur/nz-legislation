@@ -9,9 +9,9 @@ assent: "1988-03-09"
 
 # Independent Police Conduct Authority Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 September 2017
 
 **Former title:** Police Complaints Authority Act 1988
 
@@ -758,9 +758,9 @@ other than any matter which is likely to prejudice any of the interests describe
 
 (2) Nothing in subsection (1) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
-- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
-- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), or [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
+- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), or [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
+- (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), or [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961; or
 - (d) an offence against [section 37](#DLM126519).
 
 (3) Anything said or any information given or any document or thing produced by any person in the course of any investigation by or proceedings before the Authority under this Act shall be privileged in the same manner as if the investigation or proceedings were proceedings in a court.
@@ -780,6 +780,9 @@ shall be deemed to be an official report made by a person holding an inquiry und
 
 - Section 33(1)(a): substituted, on 29 November 2007, by [section 23](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967960) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 33(1)(b): substituted, on 29 November 2007, by [section 23](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967960) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 33(2)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33(2)(b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 33(2)(c): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 33(4): amended, on 1 February 1993, by [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277) of the Defamation Act 1992 (1992 No 105).
 - Section 33(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 33(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1024,6 +1027,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
