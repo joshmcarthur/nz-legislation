@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 4 September 2015
 
@@ -180,8 +180,8 @@ Work Health and Safety Act 2011 (Aust) s 12D
 
 (2) Without limiting subsection (1),—
 
-- (a) the Director of Security may, by notice in writing, declare that specified provisions of this Act or regulations do not apply (or apply with modifications) in relation to any worker carrying out work for the Security Intelligence Service:
-- (b) the Director of the Government Communications Security Bureau may, by notice in writing, declare that specified provisions of this Act or regulations do not apply (or apply with modifications) in relation to any worker carrying out work for the Bureau.
+- (a) the Director-General of Security may, by notice in writing, declare that specified provisions of this Act or regulations do not apply (or apply with modifications) in relation to any worker carrying out work for the Security Intelligence Service:
+- (b) the Director-General of the Government Communications Security Bureau may, by notice in writing, declare that specified provisions of this Act or regulations do not apply (or apply with modifications) in relation to any worker carrying out work for the Bureau.
 
 (3) Without limiting subsection (2), a declaration may apply to—
 
@@ -193,29 +193,43 @@ Work Health and Safety Act 2011 (Aust) s 12D
 
 (5) A declaration made under subsection (2) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(6) In administering the Security Intelligence Service or the Bureau and in exercising the power under subsection (2), the Director of Security or Director of the Bureau (as the case requires) must take into account the need to promote the purpose of this Act to the greatest extent consistent with maintaining the security or defence of New Zealand or the international relations of the Government of New Zealand.
+(6) In administering the Security Intelligence Service or the Bureau and in exercising the power under subsection (2), the Director-General of Security or the Director-General of the Government Communications Security Bureau (as the case requires) must take into account the need to promote the purpose of this Act to the greatest extent consistent with maintaining the security or defence of New Zealand or the international relations of the Government of New Zealand.
 
-(7) A worker who is an employee of the Security Intelligence Service or the Bureau may ask the Inspector-General to review a declaration made under subsection (2) to determine whether, in making the declaration, the Director of Security or Director of the Bureau (as the case requires) met the criteria in subsection (6).
+(7) A worker who is an employee of the Security Intelligence Service or the Government Communications Security Bureau may ask the Inspector-General to review a declaration made under subsection (2) to determine whether, in making the declaration, the Director-General of Security or the Director-General of the Government Communications Security Bureau (as the case requires) met the criteria in subsection (6).
 
 (8) A request by a worker under subsection (7) for a review of a declaration must be made within 14 days of the date on which the worker becomes aware, or reasonably ought to have been aware, of the declaration.
 
 (9) In this section,—
 
-**Government Communications Security Bureau** or **Bureau** means the Government Communications Security Bureau continued by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003
+**Government Communications Security Bureau** or **Bureau** means the Government Communications Security Bureau continued by [section 8](../2017/10-intelligence-and-security-act-2017.md#DLM6920923) of the Intelligence and Security Act 2017
 
 **Inspector-General**—
 
-- (a) means the Inspector-General of Intelligence and Security holding office under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996; and
-- (b) includes the Deputy Inspector-General of Intelligence and Security holding office under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of that Act
+- (a) means the Inspector-General of Intelligence and Security holding office under [section 157](../2017/10-intelligence-and-security-act-2017.md#DLM6921170) of the Intelligence and Security Act 2017; and
+- (b) includes the Deputy Inspector-General of Intelligence and Security holding office under [section 157](../2017/10-intelligence-and-security-act-2017.md#DLM6921170) of the Intelligence and Security Act 2017
 
 **Minister**,—
 
-- (a) in relation to the Security Intelligence Service, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969:
-- (b) in relation to the Bureau, has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003
+- (a) in relation to the New Zealand Security Intelligence Service, means the Minister responsible for the New Zealand Security Intelligence Service:
+- (b) in relation to the Government Communications Security Bureau, means the Minister responsible for the Government Communications Security Bureau
 
-**Security Intelligence Service** means the New Zealand Security Intelligence Service continued by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969.
+**Security Intelligence Service** means the New Zealand Security Intelligence Service continued by [section 7](../2017/10-intelligence-and-security-act-2017.md#DLM6920922) of the Intelligence and Security Act 2017.
 
 Work Health and Safety Act 2011 (Aust) s 12C
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(2)(b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(6): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(7): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(9) **Government Communications Security Bureau** or **Bureau**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(9) **Inspector-General** paragraph (a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(9) **Inspector-General** paragraph (b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(9) **Minister**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 8(9) **Security Intelligence Service**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM5976673"></a>
 
@@ -5908,8 +5922,8 @@ In this schedule,—
 - (a) the New Zealand Defence Force:
 - (b) the Government Communications Security Bureau:
 - (c) the New Zealand Police:
-- (d) the New Zealand Security Intelligence Service:
-- (e) any agency declared by the Governor-General from time to time by Order in Council to be an intelligence and security agency for the purposes of the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+- (d) the New Zealand Security Intelligence Service
+- (e) *\[Repealed\]*
 
 **special advocate** means a person appointed under [clause 6](#DLM6544270)
 
@@ -5917,8 +5931,16 @@ In this schedule,—
 
 - (a) the New Zealand Defence Force:
 - (b) the New Zealand Police:
-- (c) the New Zealand Security Intelligence Service:
+- (c) *\[Repealed\]*
 - (d) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2 **security, intelligence, or law enforcement agency** paragraph (d): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Schedule 4 clause 2 **security, intelligence, or law enforcement agency** paragraph (e): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Schedule 4 clause 2 **specified agency** paragraph (c): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM6544266"></a>
 
@@ -7015,6 +7037,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
