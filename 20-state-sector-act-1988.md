@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 30 March 1988
 
@@ -1542,42 +1542,23 @@ for the time being appointed by the Commissioner to exercise and perform them, w
 
 #### 44 Special provisions in relation to certain chief executives
 
-(1) Nothing in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), [39](#DLM129560), and [43](#DLM129572) applies in respect of—
-
-- (a) *\[Repealed\]*
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) the Director of the Government Communications Security Bureau; or
-- (e) the State Services Commissioner.
+(1) Nothing in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), [39](#DLM129560), and [43](#DLM129572) applies in respect of the State Services Commissioner.
 
 (1A) Nothing in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), and [39](#DLM129560) applies in respect of the Solicitor-General, and a review of the Solicitor-General's performance under [section 43](#DLM129572)—
 
 - (a) must only pertain to the Solicitor-General's responsibilities as the chief executive of a department; and
 - (b) must not pertain to the performance of the independent and constitutional functions of the Solicitor-General or the performance of persons assisting the Solicitor-General in the performance of those functions.
 
-(2) For the purposes of this Act, but subject to subsection (1),—
+(2) For the purposes of this Act,—
 
-- (a) the Solicitor-General shall be the chief executive of the Crown Law Office:
-- (b) *\[Repealed\]*
-- (c) the State Services Commissioner shall be the chief executive in respect of the State Services Commission:
-- (d) *\[Repealed\]*
-- (e) the Director of the Government Communications Security Bureau is the chief executive of the Government Communications Security Bureau.
+- (a) the Solicitor-General is the chief executive of the Crown Law Office:
+- (b) the State Services Commissioner is the chief executive of the State Services Commission.
 
 <details><summary>Amendment history</summary>
 
-- Section 44(1): amended, on 18 July 2013, by [section 39(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1): amended, on 18 July 2013, by [section 39(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(a): repealed, on 18 July 2013, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(b): repealed, on 18 July 2013, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(c): repealed, on 18 July 2013, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(d): substituted, on 2 April 2003, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
-- Section 44(1)(e): added, on 2 April 2003, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 44(1): replaced, on 28 September 2017, by [section 331(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921469) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 44(1A): inserted, on 18 July 2013, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(2)(b): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Section 44(2)(c): amended, on 19 December 1989, pursuant to [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 44(2)(c): amended, on 19 December 1989, pursuant to [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 44(2)(d): repealed, on 18 July 2013, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(2)(e): added, on 2 April 2003, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 44(2): replaced, on 28 September 2017, by [section 331(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921469) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -3675,6 +3656,8 @@ Ministry of Transport
 
 New Zealand Customs Service
 
+New Zealand Security Intelligence Service
+
 Serious Fraud Office
 
 State Services Commission
@@ -3742,6 +3725,7 @@ The Treasury
 - Schedule 1 National Provident Fund Department: repealed, on 17 April 1992, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 New Zealand Customs Service: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Schedule 1 New Zealand Food Safety Authority: repealed, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894855) of the State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93).
+- Schedule 1 New Zealand Security Intelligence Service: inserted, on 28 September 2017, by [section 332](../2017/10-intelligence-and-security-act-2017.md#DLM6921470) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 1 New Zealand Tourism Department: repealed, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Schedule 1 Office of Youth Affairs: repealed, on 7 May 1999, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/47-state-sector-amendment-act-1999.md) of the State Sector Amendment Act 1999 (1999 No 47).
 - Schedule 1 Public Trust Office: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -4490,6 +4474,8 @@ Statutes Repeal Act 2017 (2017 No 23): [sections 3(2)](https://github.com/joshmc
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 State Sector (Social Investment Agency) Order 2017 (LI 2017/67): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/67-state-sector-social-investment-agency-order-2017.md)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 331](../2017/10-intelligence-and-security-act-2017.md#DLM6921469), [332](../2017/10-intelligence-and-security-act-2017.md#DLM6921470)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 27](../2016/104-statutes-amendment-act-2016.md#DLM6623899)
 
