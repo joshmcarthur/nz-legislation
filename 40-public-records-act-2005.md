@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 20 April 2005
 
@@ -175,7 +175,7 @@ In this Act, unless the context otherwise requires,—
   - (vii) the Office of the Clerk of the House of Representatives; and
   - (viii) the New Zealand Police; and
   - (ix) the New Zealand Defence Force; and
-  - (x) the New Zealand Security Intelligence Service; and
+  - (x) *\[Repealed\]*
   - (xa) the Approved Agency under the [Harmful Digital Communications Act 2015](../2015/63-harmful-digital-communications-act-2015.md#DLM5711800), in its role under that Act; and
   - (xi) any person or class of persons declared by an Order in Council made under [section 5(1)(a)(i)](#DLM345711) to be a public office for the purposes of this Act
 
@@ -223,6 +223,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **chief executive**: inserted, on 1 February 2011, by [section 4(3)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 **department**: inserted, on 1 February 2011, by [section 4(3)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 **Minister**: substituted, on 1 February 2011, by [section 4(2)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 **public office** paragraph (c)(x): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **public office** paragraph (c)(xa): inserted, on 21 November 2016, by [section 28](../2015/63-harmful-digital-communications-act-2015.md#DLM6124419) of the Harmful Digital Communications Act 2015 (2015 No 63).
 
 </details>
@@ -1585,6 +1586,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
