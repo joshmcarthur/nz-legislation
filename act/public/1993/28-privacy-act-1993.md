@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 17 May 1993
 
@@ -107,9 +107,9 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 **information privacy request** has the meaning given to it by [section 33](#DLM297093)
 
-**intelligence organisation** means—
+**intelligence and security agency** means—
 
-- (a) the New Zealand Security Intelligence Service; and
+- (a) the New Zealand Security Intelligence Service:
 - (b) the Government Communications Security Bureau
 
 **international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
@@ -142,7 +142,7 @@ An Act to promote and protect individual privacy in general accordance with the 
   - (ii) an organisation named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982; and
 - (b) includes—
   - (i) the Office of the Clerk of the House of Representatives:
-  - (ii) an intelligence organisation
+  - (ii) an intelligence and security agency
 
 **permanent resident of New Zealand** means a person who—
 
@@ -208,7 +208,10 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 - Section 2(1) **Director of Human Rights Proceedings**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **enactment** paragraph (b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **Human Rights Review Tribunal** or **Tribunal**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) **intelligence and security agency**: inserted, on 28 September 2017, by [section 313(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119082) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2(1) **intelligence organisation**: repealed, on 28 September 2017, by [section 313(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119082) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) **news medium**: amended, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
+- Section 2(1) **organisation** paragraph (b)(ii): replaced, on 28 September 2017, by [section 313(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7119082) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **personal information**: replaced, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 2(1) **personal information**: amended, on 27 February 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
@@ -366,7 +369,7 @@ The information privacy principles are as follows:
 |  |  |  |  |
 | Principle 10 |  |  |  |
 | *Limits on use of personal information* |  |  |  |
-| An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,— |  |  |  |
+| (1) | An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,— |  |  |
 |  | (a) | that the source of the information is a publicly available publication and that, in the circumstances of the case, it would not be unfair or unreasonable to use the information; or |  |
 |  | (b) | that the use of the information for that other purpose is authorised by the individual concerned; or |  |
 |  | (c) | that non-compliance is necessary— |  |
@@ -382,6 +385,7 @@ The information privacy principles are as follows:
 |  |  | (i) | is used in a form in which the individual concerned is not identified; or |
 |  |  | (ii) | is used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |
 |  | (g) | that the use of the information is in accordance with an authority granted under [section 54](#DLM297419). |  |
+| (2) | In addition to subclause (1), an intelligence and security agency that holds personal information that was obtained in connection with one purpose may use the information for any other purpose (a **secondary purpose**) if the agency believes on reasonable grounds that the use of the information for the secondary purpose is necessary to enable the agency to perform any of its functions. |  |  |
 |  |  |  |  |
 | Principle 11 |  |  |  |
 | *Limits on disclosure of personal information* |  |  |  |
@@ -398,6 +402,7 @@ The information privacy principles are as follows:
 | (f) | that the disclosure of the information is necessary to prevent or lessen a serious threat (as defined in [section 2(1)](#DLM296645)) to— |  |  |
 |  | (i) | public health or public safety; or |  |
 |  | (ii) | the life or health of the individual concerned or another individual; or |  |
+| (fa) | that the disclosure of the information is necessary to enable an intelligence and security agency to perform any of its functions; or |  |  |
 | (g) | that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or |  |  |
 | (h) | that the information— |  |  |
 |  | (i) | is to be used in a form in which the individual concerned is not identified; or |  |
@@ -415,12 +420,14 @@ The information privacy principles are as follows:
 
 - Section 6 principle 2(2)(d)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 10(a): amended, on 3 July 2015, by [section 40(1)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711885) of the Harmful Digital Communications Act 2015 (2015 No 63).
-- Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 10(d): amended, on 27 February 2013, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 10(1)(a): amended, on 3 July 2015, by [section 40(1)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711885) of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 6 principle 10(1)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 10(1)(d): amended, on 27 February 2013, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 10(2): inserted, on 28 September 2017, by [section 314(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921446) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 6 principle 11(b): amended, on 3 July 2015, by [section 40(2)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711885) of the Harmful Digital Communications Act 2015 (2015 No 63).
 - Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(f): amended, on 27 February 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 11(fa): inserted, on 28 September 2017, by [section 314(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921446) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 6 principle 12(2): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 6 principle 12(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -1349,9 +1356,15 @@ Data Protection Act 1984 s 33(1) (UK)
 
 <a id="DLM297422"></a>
 
-#### 57 Intelligence organisations
+#### 57 Exemption for intelligence and security agencies
 
-Nothing in [principles 1 to 5 or principles 8 to 11](#DLM297038) applies in relation to information collected, obtained, held, used, or disclosed by, or disclosed to, an intelligence organisation.
+Information [privacy principles 2, 3, and 4(b)](#DLM297038) do not apply to information collected by an intelligence and security agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: replaced, on 28 September 2017, by [section 315](../2017/10-intelligence-and-security-act-2017.md#DLM6921447) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM297423"></a>
 
@@ -1388,9 +1401,6 @@ The public register privacy principles are as follows:
 | Principle 2 |
 | *Use of information from public registers* |
 | Personal information obtained from a public register shall not be re-sorted, or combined with personal information obtained from any other public register, for the purpose of making available for valuable consideration personal information assembled in a form in which that personal information could not be obtained directly from the register. |
-|  |
-|  |
-|  |
 |  |
 | Principle 3 |
 | *Electronic transmission of personal information from register* |
@@ -1624,15 +1634,17 @@ Where a code of practice issued under [section 63](#DLM297436) is in force,—
 
 #### 72B Referral of complaint to Inspector-General of Intelligence and Security
 
-(1) Where, on receiving a complaint under this Part, the Commissioner considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Inspector-General of Intelligence and Security under the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), the Commissioner shall forthwith consult with the Inspector-General of Intelligence and Security in order to determine the appropriate means of dealing with the complaint.
+(1) Where, on receiving a complaint under this Part, the Commissioner considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Inspector-General of Intelligence and Security under [subpart 1](../2017/10-intelligence-and-security-act-2017.md#DLM6921168) of Part 6 of the Intelligence and Security Act 2017, the Commissioner shall forthwith consult with the Inspector-General of Intelligence and Security in order to determine the appropriate means of dealing with the complaint.
 
 (2) As soon as practicable after consulting with the Inspector-General of Intelligence and Security under subsection (1), the Commissioner shall determine whether or not the complaint should be dealt with, in whole or in part, under this Act.
 
-(3) If the Commissioner determines that the complaint should be dealt with, in whole or in part, under the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), the Commissioner shall forthwith refer the complaint or, as the case requires, the appropriate part of the complaint to the Inspector-General of Intelligence and Security to be dealt with accordingly, and shall notify the complainant of the action that has been taken.
+(3) If the Commissioner determines that the complaint should be dealt with, in whole or in part, under [subpart 1](../2017/10-intelligence-and-security-act-2017.md#DLM6921168) of Part 6 of the Intelligence and Security Act 2017, the Commissioner shall forthwith refer the complaint or, as the case requires, the appropriate part of the complaint to the Inspector-General of Intelligence and Security to be dealt with accordingly, and shall notify the complainant of the action that has been taken.
 
 <details><summary>Amendment history</summary>
 
 - Section 72B: inserted, on 2 July 1996, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+- Section 72B(1): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 72B(3): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -1772,33 +1784,40 @@ If, during or after any investigation, the Commissioner is of the opinion that t
 
 1975 No 9 [s 18(6)](../1975/9-ombudsmen-act-1975.md#DLM431144); 1982 No 89 s 2
 
-### Special procedure relating to intelligence organisations
+### Special procedure relating to intelligence and security agencies
 
 <details><summary>Amendment history</summary>
 
 - Heading: replaced (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+- Heading: amended, on 28 September 2017, by [section 316](../2017/10-intelligence-and-security-act-2017.md#DLM7119088) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
 <a id="DLM297465"></a>
 
-#### 81 Special procedure relating to intelligence organisations
+#### 81 Special procedure relating to intelligence and security agencies
 
-(1) The provisions of this section shall apply in every case where, after making any investigation under this Part in respect of any action of an intelligence organisation, the Commissioner is of the opinion that the action that was the subject matter of the investigation is an interference with the privacy of an individual.
+(1) Nothing in [sections 76](#DLM297458), [77](#DLM297459), and [82 to 89](#DLM297469) applies to—
 
-(2) If, in any case to which this section applies, the Commissioner is of the opinion that any steps should be taken by the intelligence organisation in relation to the subject matter of the investigation, the Commissioner shall report his or her opinion, and the reasons for that opinion, to the intelligence organisation, and may make such recommendations as the Commissioner thinks fit.
+- (a) any complaint made under this Part in relation to an action of an intelligence and security agency; or
+- (b) any investigation conducted under this Part in relation to an action of an intelligence and security agency.
 
-(3) Where the Commissioner makes a report to an intelligence organisation pursuant to subsection (2), the Commissioner may request the organisation to notify the Commissioner, within a specified time, of the steps (if any) that the organisation proposes to take to give effect to the Commissioner's recommendations.
+(2) If, after completing an investigation, the Commissioner is of the opinion that an action of an intelligence and security agency is an interference with the privacy of an individual, the Commissioner must provide to the intelligence and security agency a report setting out—
 
-(4) If, within a reasonable time after the report is made, no action is taken that seems to the Commissioner to be adequate and appropriate, the Commissioner, in the Commissioner's discretion, after considering the comments (if any) made by or on behalf of the organisation concerned, may send a copy of the report and recommendations to the Prime Minister.
+- (a) his or her opinion; and
+- (b) the reasons for that opinion.
 
-(5) As soon as practicable after receiving a report under subsection (4), the Prime Minister may lay a copy of all or any part of the report before the House of Representatives.
+(3) A report provided under subsection (2) may include any recommendations the Commissioner considers appropriate.
 
-(6) Nothing in [section 76](#DLM297458) or [section 77](#DLM297459) or [sections 82 to 89](#DLM297469) shall apply in relation to any complaint made under this Part in relation to any action of an intelligence organisation, or in relation to any investigation under this Part into any such action.
+(4) When making a report under subsection (2), the Commissioner may request the intelligence and security agency to notify him or her within a specified time of any steps the agency proposes to take in response to the report and to any recommendations included in the report.
+
+(5) If, within a reasonable time after any report is made, no steps are taken by the intelligence and security agency in response to the report that seem to be adequate and appropriate, the Commissioner may send a copy of the report to the Prime Minister.
+
+(6) As soon as practicable after receiving a report under subsection (5), the Prime Minister may present the report, or any part of the report, to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 81: replaced (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 81: replaced, on 28 September 2017, by [section 317](../2017/10-intelligence-and-security-act-2017.md#DLM7119089) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -2163,8 +2182,8 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 
 (3) Nothing in subsection (2) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
-- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
+- (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
 
 (4) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by or proceedings before the Commissioner under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -2175,6 +2194,8 @@ neither the Commissioner nor any employee of the Commissioner shall require the 
 <details><summary>Amendment history</summary>
 
 - Section 96(2)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 96(3)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 96(3)(b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -3814,7 +3835,7 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 
 #### 117B Consultation with Inspector-General of Intelligence and Security
 
-Notwithstanding anything in [section 116](#DLM298411), the Commissioner may from time to time undertake consultation with the Inspector-General of Intelligence and Security under the [Inspector-General of the Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation—
+Notwithstanding anything in [section 116](#DLM298411), the Commissioner may from time to time undertake consultation with the Inspector-General of Intelligence and Security  in relation to any matter relating to the functions of the Commissioner under this Act, including (without limitation) consultation—
 
 - (a) for the purposes of making a determination under [section 72B](#DLM297452):
 - (b) in relation to any matter arising out of or in the course of an investigation under [Part 8](#DLM297439):
@@ -3825,6 +3846,7 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 <details><summary>Amendment history</summary>
 
 - Section 117B: inserted, on 2 July 1996, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+- Section 117B: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -5026,6 +5048,8 @@ Privacy (Information Sharing Agreement between Inland Revenue and Ministry of So
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 396](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668), [397](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 313–317](../2017/10-intelligence-and-security-act-2017.md#DLM7119082), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 (LI 2017/51): [clause 12](../../../secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md#DLM7182133)
 
