@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 16 November 2009
 
@@ -73,13 +73,21 @@ This Act is the Immigration Act 2009.
 - (b) provides for the development of immigration instructions (which set rules and criteria for the grant of visas and entry permission) to meet objectives determined by the Minister, which may include objectives such as—
   - (i) contributing to the New Zealand workforce through facilitating access to skills and labour; and
   - (ii) supporting families; and
-- (c) allows for the management of the immigration aspects of border control, by setting requirements that apply to persons arriving in New Zealand or who are intending to arrive in New Zealand; and
+- (c) allows for the management of persons crossing the border by setting requirements that apply to—
+  - (i) persons arriving, or intending to arrive, in New Zealand; and
+  - (ii) persons departing, or intending to depart, from New Zealand; and
 - (d) provides a process for implementing specified immigration-related international obligations; and
 - (e) includes mechanisms to ensure that those who engage with the immigration system comply with its requirements, including mechanisms that—
   - (i) enable immigration officers to gather information in relation to visa holders, employers, and education providers to determine compliance with obligations in respect of the system; and
   - (ii) prescribe the system for the deportation of people who are not New Zealand citizens and who fail to comply with immigration requirements, commit criminal offences, or are considered to pose a threat or risk to security; and
 - (f) establishes a specialist tribunal to consider appeals against decisions made under this Act and to consider humanitarian appeals; and
 - (g) supports the settlement of migrants, refugees, and protected persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2)(c): replaced, on 28 September 2017, by [section 266](../2017/10-intelligence-and-security-act-2017.md#DLM6921342) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM1440311"></a>
 
@@ -109,7 +117,8 @@ In this Act, unless the context otherwise requires,—
 **approved system** means a system, including an electronic system, approved by the chief executive for the purpose of—
 
 - (a) providing information to the chief executive under [section 96](#DLM1440730); or
-- (b) notifying a person to whom [section 96](#DLM1440730) applies of a decision of the chief executive under [section 97](#DLM1440731)
+- (b) giving notice under [section 97(2)](#DLM1440731) of a decision made under section 97(1); or
+- (c) giving notice under [section 97A(3)](#DLM7454227) of a decision made under section 97A(1)
 
 **arrival hall** means a place licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 for the processing of persons arriving in New Zealand
 
@@ -141,7 +150,7 @@ In this Act, unless the context otherwise requires,—
 **chief executive** means—
 
 - (a) the chief executive of the Department:
-- (b) when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Director of Security, the Chief of Defence Force, the General Manager of the Aviation Security Service, and the Director of the Government Communications Security Bureau)
+- (b) when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Chief of Defence Force, and the General Manager of the Aviation Security Service)
 
 **claim** means a claim by a person in New Zealand for recognition, as the case may be, as—
 
@@ -241,7 +250,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means—
   - (i) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
   - (ii) a Crown entity (within the meaning of [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004); and
-- (b) includes the New Zealand Police, the New Zealand Security Intelligence Service, and the Government Communications Security Bureau
+- (b) includes the New Zealand Police
 
 **grant**, in relation to any visa, or entry permission, includes the situation where this Act or any regulations made under this Act deems a grant of the relevant visa, or entry permission, to occur
 
@@ -370,6 +379,11 @@ In this Act, unless the context otherwise requires,—
 - (b) by way of an application for certiorari, mandamus, or prohibition; or
 - (c) by way of an application for a declaratory judgment
 
+**scheduled international service** means a series of flights or voyages that are—
+
+- (a) performed by a craft for the transport of passengers, cargo, or mail between New Zealand and 1 or more points in any other country or territory, if the flights or voyages are so regular or frequent as to constitute a systematic service, whether or not in accordance with a published timetable; and
+- (b) operated in such a manner that each flight or voyage is open to use by members of the public
+
 **security**—
 
 - (a) means—
@@ -445,17 +459,20 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **address for service**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **approved system**: replaced, on 28 September 2017, by [section 267(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921343) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **biometric information**: replaced, on 22 August 2017, by [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
-- Section 4 **chief executive** paragraph (b): amended, on 7 May 2015, by [section 4(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **chief executive** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **compulsory education** paragraph (a): amended, on 13 June 2013, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 **contact address**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **course of study** paragraph (a)(i): amended, on 13 June 2013, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 **deportation liability notice**: amended, on 7 May 2015, by [section 4(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **deportation order** paragraph (ab): inserted, on 7 May 2015, by [section 4(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **government agency** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **review proceedings** paragraph (a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 4 **scheduled international service**: inserted, on 28 September 2017, by [section 267(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921343) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **transit passenger**: inserted, on 6 November 2015, by [section 4(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **transit period**: replaced, on 6 November 2015, by [section 4(6)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **warrant of commitment**: replaced, on 19 June 2013, by [section 4(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
@@ -615,11 +632,12 @@ In this Act, unless the context otherwise requires,—
 - (b) on board the same group of craft at the same time; or
 - (c) on board the same group of craft and within such a time period or in such circumstances that each person arrived, or intended to arrive, in New Zealand as part of the group.
 
-(2) In subsection (1), **craft** does not include a craft travelling to New Zealand in the course of a scheduled international service (within the meaning of [section 96(4)](#DLM1440730)).
+(2) In subsection (1), **craft** does not include a craft travelling to New Zealand in the course of a scheduled international service.
 
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 19 June 2013, by [section 5](../2013/39-immigration-amendment-act-2013.md#DLM4439223) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 9A(2): amended, on 28 September 2017, by [section 268](../2017/10-intelligence-and-security-act-2017.md#DLM6921349) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -867,7 +885,7 @@ No person who is unlawfully in New Zealand may apply for a visa and, where any s
 A person who is unlawfully in New Zealand may not—
 
 - (a) work in New Zealand or in the exclusive economic zone of New Zealand; or
-- (b) study in New Zealand, except in compulsory education (but subject to the Education Act 1989).
+- (b) study in New Zealand, except in compulsory education (but subject to the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)).
 
 ### Immigration instructions
 
@@ -1098,7 +1116,13 @@ A person who is unlawfully in New Zealand may not—
 
 #### 29 Automated decision making in advance passenger processing
 
-The chief executive may make a decision under [section 97(1)](#DLM1440731) by means of an automated electronic system that analyses the information (if any) about a person that is held by the chief executive or to which the chief executive has access using criteria predetermined by the chief executive.
+The chief executive may make a decision under [section 97(1)](#DLM1440731) or [97A(1)](#DLM7454227) by means of an automated electronic system that analyses the information (if any) about a person that is held by the chief executive or to which the chief executive has access using criteria predetermined by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 28 September 2017, by [section 269](../2017/10-intelligence-and-security-act-2017.md#DLM6921350) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM6471301"></a>
 
@@ -1237,7 +1261,7 @@ Biometric information required from persons in accordance with this Act may be u
 
 (1) The chief executive of the relevant agency may at any time withdraw, update, or add to all or any part of any classified information provided to the Minister under this Act.
 
-(2) If the classified information is updated or added to, the Minister must make a further determination under section 33(1) on whether the information may be relied on.
+(2) If the classified information is updated or added to, the Minister must make a further determination under [section 33(1)](#DLM1440632) on whether the information may be relied on.
 
 (3) If the Minister determines that the information may be—
 
@@ -2409,44 +2433,43 @@ At any time before the transit period of a transit passenger expires, an immigra
 
 <a id="DLM1440730"></a>
 
-#### 96 Responsibilities of carrier, and person in charge, of commercial craft before it departs from another country to travel to New Zealand
+#### 96 Carrier, and person in charge, of commercial craft to provide advance passenger processing information before departure
 
-(1) This section applies to a carrier, and a person in charge, of a commercial craft, if—
+(1) This section applies to a carrier, and a person in charge, of a commercial craft if—
 
-- (a) the carrier or the person is notified by the chief executive that—
-  - (i) the carrier or the person is a person of a kind who must comply with the responsibilities specified in subsection (2) before a craft in relation to which the carrier or the person is the carrier or the person in charge departs from another country to travel to New Zealand; or
-  - (ii) the craft in relation to which the carrier or the person is the carrier or the person in charge is a craft of a kind in relation to which the carrier or the person must comply with the responsibilities specified in subsection (2) before the craft departs from another country to travel to New Zealand; and
-- (b) either—
-  - (i) the craft is scheduled to travel to New Zealand in the course of a scheduled international service; or
-  - (ii) it is proposed that the craft travel to New Zealand from another country.
+- (a) one of the following applies:
+  - (i) the craft is scheduled to travel to New Zealand in the course of a scheduled international service:
+  - (ii) it is proposed that the craft travel to New Zealand from another country:
+  - (iii) the craft is scheduled to travel from New Zealand in the course of a scheduled international service:
+  - (iv) it is proposed that the craft travel from New Zealand to another country; and
+- (b) the chief executive has notified the carrier, or a person in charge, of the craft that the carrier or person in charge of the craft must comply with this section.
 
-(2) The carrier or the person must, before the craft departs from another country to travel to New Zealand,—
+(2) A carrier, or a person in charge, of a commercial craft must—
 
-- (a) obtain from every person who intends to board the craft for the purpose of travelling to New Zealand the information prescribed for the purposes of this subsection:
-- (b) provide to the chief executive, by means of an approved system, the information prescribed for the purposes of this subsection.
+- (a) obtain from every person who intends to board the craft for the purpose of travelling to, or from, New Zealand the advance passenger processing information prescribed for the purposes of this subsection; and
+- (b) provide that information to the chief executive, by means of an approved system, before the departure of the craft to travel to, or from, New Zealand.
 
-(3) The chief executive may, in writing, exempt a carrier or a person to whom this section applies from complying with some or all of the carrier's or the person's responsibilities under this section in all or any specified circumstances.
+(3) The chief executive may, by notice in writing, in any specified circumstances, exempt a carrier, or person in charge, of a commercial craft from complying with some or all of the requirements under subsection (2).
 
-(4) In this section, **scheduled international service** means a series of flights or voyages that are—
+<details><summary>Amendment history</summary>
 
-- (a) performed by a craft for the transport of passengers, cargo, or mail between New Zealand and 1 or more points in any other country or territory, if the flights or voyages are so regular or frequent as to constitute a systematic service, whether or not in accordance with a published timetable; and
-- (b) operated in a manner where each flight or voyage is open to use by members of the public.
+- Section 96: replaced, on 28 September 2017, by [section 270](../2017/10-intelligence-and-security-act-2017.md#DLM6921351) of the Intelligence and Security Act 2017 (2017 No 10).
 
-1987 No 74 [s 125AA(1), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+</details>
 
 <a id="DLM1440731"></a>
 
-#### 97 Chief executive may make decision about person boarding craft for purpose of travelling to New Zealand
+#### 97 Chief executive may make decision about person boarding commercial craft for purpose of travelling to New Zealand
 
-(1) The chief executive may decide that a person in relation to whom information has been received under section 96(2)—
+(1) The chief executive may decide that a person in relation to whom information has been received under [section 96(2)](#DLM1440730) and who intends to board a commercial craft for the purpose of travelling to New Zealand—
 
-- (a) may board a craft for the purpose of travelling to New Zealand; or
-- (b) may not board a craft for the purpose of travelling to New Zealand; or
-- (c) may board a craft for the purpose of travelling to New Zealand only if he or she complies with conditions specified by the chief executive.
+- (a) may board the craft; or
+- (b) may not board the craft; or
+- (c) may board the craft only if he or she complies with conditions specified by the chief executive.
 
 (2) The chief executive—
 
-- (a) must notify a person to whom [section 96](#DLM1440730) applies of a decision made under subsection (1); and
+- (a) must notify a carrier, or a person in charge, of a commercial craft from whom information has been received under [section 96(2)](#DLM1440730) of a decision made under subsection (1); and
 - (b) may do so in any form he or she thinks appropriate, including, but not limited to, by means of an approved system, which may contain code that represents the outcome of the decision; and
 - (c) may do so in any manner he or she thinks appropriate, including, but not limited to, by means of an automated electronic notification.
 
@@ -2470,9 +2493,48 @@ At any time before the transit period of a transit passenger expires, an immigra
 
 (5) The chief executive is not obliged to give reasons for a decision made under subsection (1) other than that subsection (1) applies, and [section 23](../1982/156-official-information-act-1982.md#DLM65628) of the Official Information Act 1982 does not apply in respect of the decision.
 
-(6) To avoid doubt, nothing in [section 305](#DLM1441094) applies to the chief executive when he or she is notifying a carrier, or a person in charge, of a commercial craft to whom [section 96](#DLM1440730) applies of a decision made under subsection (1).
+(6) Nothing in [section 305](#DLM1441094) applies to the chief executive when he or she is giving a notification under subsection (2).
 
 1987 No 74 [s 125AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 97 heading: replaced, on 28 September 2017, by [section 271(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921353) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 97(1): replaced, on 28 September 2017, by [section 271(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921353) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 97(2)(a): replaced, on 28 September 2017, by [section 271(3)](../2017/10-intelligence-and-security-act-2017.md#DLM6921353) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 97(6): replaced, on 28 September 2017, by [section 271(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921353) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
+<a id="DLM7454227"></a>
+
+#### 97A Chief executive may make decision about person boarding commercial craft for purpose of travelling from New Zealand
+
+(1) The chief executive may decide that a person in relation to whom information has been received under [section 96(2)](#DLM1440730) and who intends to board a commercial craft for the purpose of travelling from New Zealand—
+
+- (a) may board the craft; or
+- (b) may not board the craft; or
+- (c) may board the craft only if he or she complies with conditions specified by the chief executive.
+
+(2) The chief executive may make a decision under subsection (1)(b) or (c) only if the chief executive has reason to believe that the person is attempting to travel on—
+
+- (a) a lost, stolen, or invalid passport or certificate of identity; or
+- (b) a forged, false, fraudulently obtained, or improperly altered passport or certificate of identity; or
+- (c) a passport or certificate of identity that does not relate to that person.
+
+(3) The chief executive—
+
+- (a) must notify a carrier, or a person in charge, of a commercial craft from whom information has been received under [section 96(2)](#DLM1440730) of a decision made under subsection (1); and
+- (b) may do so in any form that he or she thinks appropriate, including, but not limited to, by means of an approved system, which may contain code that represents the outcome of the decision; and
+- (c) may do so in any manner that he or she thinks appropriate, including, but not limited to, by means of an automated electronic notification.
+
+(4) Nothing in [section 305](#DLM1441094) applies to the chief executive when he or she is giving a notification under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 97A: inserted, on 28 September 2017, by [section 272](../2017/10-intelligence-and-security-act-2017.md#DLM6921354) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM2386208"></a>
 
@@ -2565,9 +2627,15 @@ At any time before the transit period of a transit passenger expires, an immigra
 
 (4) Subsections (1) to (3) are subject to any applicable special direction or to regulations made under [section 400](#DLM1441233).
 
-(5) In this section, **scheduled international service** has the meaning given to it in [section 96(4)](#DLM1440730).
+(5) *\[Repealed\]*
 
 1987 No 74 [s 125(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(5): repealed, on 28 September 2017, by [section 273](../2017/10-intelligence-and-security-act-2017.md#DLM6921356) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM1440735"></a>
 
@@ -2579,11 +2647,17 @@ At any time before the transit period of a transit passenger expires, an immigra
 - (b) the prevention, detection, investigation, prosecution, and punishment of immigration offences:
 - (c) the protection of border security.
 
-(2) A person (being a carrier, or a person in charge, of a craft) to whom [section 96](#DLM1440730) applies must provide the chief executive with the information prescribed for the purposes of this subsection about every person who intended to board the craft for the purpose of travelling to New Zealand, including persons who did not in fact board the craft for any reason (including because of a decision made by the chief executive under [section 97](#DLM1440731)).
+(2) A carrier, and a person in charge, of a commercial craft who is required under [section 96](#DLM1440730) to provide information to the chief executive must also provide to the chief executive the information prescribed for the purposes of this section about every person who intends or intended to board the craft for the purpose of—
 
-(3) The chief executive may, in writing, exempt a person to whom [section 96](#DLM1440730) applies from providing some or all of the information required under subsection (2) in all or any specified circumstances.
+- (a) travelling to New Zealand, including persons who did not board the craft for any reason (including because of a decision made by the chief executive under [section 97](#DLM1440731)); or
+- (b) travelling from New Zealand, including persons who did not board the craft for any reason (including because of a decision made by the chief executive under [section 97A](#DLM7454227)).
 
-(4) A person granted an exemption under subsection (3) must, despite that exemption, comply with any request made by the chief executive, not more than 14 days before or after the arrival of a craft in New Zealand, for some or all of the information prescribed for the purposes of subsection (2).
+(3) The chief executive may, by notice in writing, in any specified circumstances, exempt a carrier, or a person in charge, of a commercial craft from complying with some or all of the requirements under subsection (2).
+
+(4) Despite being granted an exemption, a carrier, or a person in charge, of a commercial craft must provide to the chief executive—
+
+- (a) some or all of the information required under subsection (2)(a) if requested by the chief executive not more than 14 days before or after the arrival of the craft in New Zealand; or
+- (b) some or all of the information required under subsection (2)(b) if requested by the chief executive not more than 14 days before or after the departure of the craft from New Zealand.
 
 (5) Information required under subsection (2) or (4) must be provided, or otherwise made available,—
 
@@ -2596,6 +2670,9 @@ At any time before the transit period of a transit passenger expires, an immigra
 <details><summary>Amendment history</summary>
 
 - Section 102: replaced, on 6 June 2015, by [section 28](../2015/48-immigration-amendment-act-2015.md#DLM5655072) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 102(2): replaced, on 28 September 2017, by [section 274](../2017/10-intelligence-and-security-act-2017.md#DLM6921357) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 102(3): replaced, on 28 September 2017, by [section 274](../2017/10-intelligence-and-security-act-2017.md#DLM6921357) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 102(4): replaced, on 28 September 2017, by [section 274](../2017/10-intelligence-and-security-act-2017.md#DLM6921357) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -3614,7 +3691,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 - (a) for the purposes of determining the claim or matter, administering this Act, or determining any obligations, requirements, or entitlements of the claimant or other person concerned under any other enactment; or
 - (b) for the purposes of the maintenance of the law, including for the prevention, investigation, and detection of offences in New Zealand or elsewhere; or
 - (c) to the United Nations High Commissioner for Refugees (or a representative of the High Commissioner); or
-- (d) if the particulars relating to a claim are published in a manner that is unlikely to allow identification of the person concerned (whether in a published decision of the Tribunal under clause 19 of Schedule 2 or otherwise); or
+- (d) if the particulars relating to a claim are published in a manner that is unlikely to allow identification of the person concerned (whether in a published decision of the Tribunal under [clause 19](#DLM1441533) of Schedule 2 or otherwise); or
 - (e) if, in the circumstances of the particular case, there is no serious possibility that the safety of the claimant or any other person would be endangered by the disclosure of the information.
 
 (3) In determining whether information may be released under subsection (2)(e), the person considering whether to disclose the information may have regard to the protections that the person, agency, or body to whom the information is disclosed may apply to the information, including—
@@ -4931,7 +5008,7 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 - (a) must first consider the appeal on the facts; and
 - (b) may dispense with its consideration of the humanitarian appeal if the appellant’s appeal on the facts is successful.
 
-(3) This section is subject to s[ections 194(6)](#DLM1440904) and [195(7)](#DLM1440906).
+(3) This section is subject to [sections 194(6)](#DLM1440904) and [195(7)](#DLM1440906).
 
 <a id="DLM1440917"></a>
 
@@ -5939,7 +6016,7 @@ Where any decision on any appeal or review or other proceedings involving classi
 
 #### 260 Ancillary general practices and procedures to protect classified information
 
-(1) Any general practices and procedures that may be necessary to implement the procedures specified in [sections 240 to 244](#DLM1440967), [252 to 270](#DLM1440983), 325, and [326](#DLM1441121) or to ensure that classified information is protected in all proceedings involving classified information must be agreed between—
+(1) Any general practices and procedures that may be necessary to implement the procedures specified in [sections 240 to 244](#DLM1440967), [252 to 270](#DLM1440985), [325](#DLM1441120), and [326](#DLM1441121) or to ensure that classified information is protected in all proceedings involving classified information must be agreed between—
 
 - (a) the chair of the Tribunal and the Attorney-General, in relation to proceedings involving classified information heard by the Tribunal; and
 - (b) the Chief Justice and the Attorney-General, in relation to all other proceedings.
@@ -5967,8 +6044,8 @@ No Judge or member of the Tribunal is disqualified from hearing any proceedings 
 - (a) a determination of the Minister under [section 33](#DLM1440632) that classified information may be relied on in making a decision under this Act:
 - (b) the form or content of a summary prepared and provided under [section 38](#DLM1440637) (including any updated summary):
 - (c) the form or content of information provided under [section 39](#DLM1440639):
-- (d) the form or content of a presentation made by the chief executive of a relevant agency under section 241:
-- (e) the form or content of a summary developed, provided, and approved under [section 242](#DLM1440618) or [256](#DLM1440983) (including any updated summary), including the decision whether to modify, and the nature of any modifications to, the summary:
+- (d) the form or content of a presentation made by the chief executive of a relevant agency under [section 241](#DLM1440969):
+- (e) the form or content of a summary developed, provided, and approved under [section 242](#DLM1440971) or [256](#DLM1440990) (including any updated summary), including the decision whether to modify, and the nature of any modifications to, the summary:
 - (f) a decision to withdraw, update, or add to classified information.
 
 (3) No appeal under [section 245](#DLM1440976) may be brought in relation to any proceedings involving classified information that are before the Tribunal unless the Tribunal has issued final determinations on all matters subject to the proceedings.
@@ -6353,7 +6430,7 @@ The persons and bodies who may be required by certificate under [section 274](#D
 - (a) is not entitled under this Act to work in New Zealand; or
 - (b) is not complying with 1 or more work-related conditions of his or her visa.
 
-(2) An immigration officer may, for any purpose listed in [section 277(1)](#DLM2391001), exercise any 1 or more of the powers in subsection (3) of this section if the officer believes on reasonable grounds that a specified person or a specified employee is at premises—
+(2) An immigration officer may, for any purpose listed in [section 277(1)](#DLM1441018), exercise any 1 or more of the powers in subsection (3) of this section if the officer believes on reasonable grounds that a specified person or a specified employee is at premises—
 
 - (a) that are owned, occupied, or used by an employer; and
 - (b) at which the officer believes on reasonable grounds that work is being done.
@@ -7430,7 +7507,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 (3) The chief executive of the Department may compare the information he or she receives with information that the Department holds about the person.
 
-(4) If the Department holds immigration information about the person, the chief executive of the Department may supply the information described in subsection (5) to an authorised officer under an agreement to which subsection (6) applies.
+(4) If the Department holds immigration information about the person, the chief executive of the Department may supply the information described in subsection (5) to an authorised officer under an agreement entered into in accordance with [section 303C](#DLM7454265).
 
 (5) The information is—
 
@@ -7445,32 +7522,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (i) the person's past travel movements:
 - (j) details of a visa held by the person.
 
-(6) The following provisions apply to an agreement:
-
-**Making**
-
-- (a) it must not be made until the chief executive of the Department has consulted the Privacy Commissioner about it:
-- (b) it must be made between the chief executive of the Department and the chief executive of the specified agency:
-- (c) it must be in writing:
-
-**Contents**
-
-- (d) it must state the criteria for the disclosure under it of information by the Department to the specified agency:
-- (e) it must state the use that the specified agency may make of the information disclosed to it:
-- (f) it must—
-  - (i) state that the specified agency must not disclose the information disclosed to it to any other agencies, bodies, or persons; or
-  - (ii) state the other agencies, bodies, or persons to which the specified agency may disclose information disclosed to it, the extent to which the specified agency may disclose the information, and the conditions subject to which the specified agency may disclose the information:
-- (g) it may state the form in which the information may be disclosed:
-- (h) it may state the method by which the information may be disclosed:
-
-**Varying**
-
-- (i) it may be varied:
-- (j) it must not be varied until the chief executive of the Department has consulted the Privacy Commissioner about the variation:
-
-**Reviews and reports**
-
-- (k) it, and the arrangements for disclosure under it, must be the subject of reviews and reports to the Privacy Commissioner by the chief executive of the specified agency at intervals of no less than 12 months, if the Privacy Commissioner so requires.
+(6) *\[Repealed\]*
 
 (7) The chief executive of the specified agency must ensure that each annual report of the specified agency includes information about agreements between the chief executive of the specified agency and the chief executive of the Department under this section, including—
 
@@ -7507,6 +7559,153 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (c) the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
 - (d) the department of State responsible for the administration of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (e) the department of State responsible for the administration of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 303(4): amended, on 28 September 2017, by [section 275(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921358) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 303(6): repealed, on 28 September 2017, by [section 275(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921358) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
+<a id="DLM7454263"></a>
+
+#### 303A Disclosure of information to specified agencies for purposes of law enforcement, counter-terrorism, and security
+
+(1) The purpose of this section is to enable the disclosure of information by the Department to a specified agency to allow that agency a longer period of time to—
+
+- (a) identify any person of interest who is intending to board a craft for the purpose of travelling from New Zealand; and
+- (b) perform any of its functions, or exercise any of its powers, in relation to an identified person of interest before that person departs from New Zealand.
+
+(2) For the purpose of this section, the chief executive of a specified agency may supply to the chief executive of the Department personal information about a person of interest.
+
+(3) The chief executive of the Department may compare the information received under subsection (2) about a person of interest with APP information that he or she holds.
+
+(4) If the chief executive of the Department holds APP information about the person of interest, he or she may, under an agreement entered into in accordance with [section 303C](#DLM7454265),—
+
+- (a) notify the chief executive of the specified agency that the person of interest intends to board a craft for the purpose of travelling from New Zealand; and
+- (b) disclose to that chief executive—
+  - (i) the APP information held by the chief executive of the Department about the person of interest; and
+  - (ii) any other information held by the chief executive of the Department about the person’s intended travel (for example, when and where the person checked in).
+
+(5) In this section,—
+
+**APP information** means advance passenger processing information that the chief executive of the Department has received under [section 96(2)](#DLM1440730) about persons intending to board a craft for the purpose of travelling from New Zealand
+
+**chief executive of a specified agency** means the head of that specified agency
+
+**person of interest** means a person of interest to the chief executive of a specified agency because the chief executive believes on reasonable grounds that the person may attempt to leave New Zealand and that the person—
+
+- (a) poses a threat or risk to the security of New Zealand or another country because the person intends to engage in, or facilitate,—
+  - (i) a terrorist act within the meaning of [section 5](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002; or
+  - (ii) the proliferation of weapons of mass destruction; or
+  - (iii) any other unlawful activity designed or likely to cause serious economic damage to New Zealand, carried out for the purpose of commercial or economic gain; or
+- (b) is—
+  - (i) a person under control or supervision (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004); or
+  - (ii) on bail with an electronic monitoring condition granted under [section 30B](../2000/38-bail-act-2000.md#DLM5598937) of the Bail Act 2000; or
+  - (iii) liable to be arrested (with or without a warrant) by an employee or agent of a specified agency; or
+  - (iv) suspected of escaping from lawful custody; or
+  - (v) suspected of being a perpetrator or victim of an offence under [section 98D](../1961/43-crimes-act-1961.md#DLM328722) of the Crimes Act 1961 (trafficking in persons); or
+  - (vi) suspected of being involved in the unlawful movement of illegal goods; or
+  - (vii) a person who poses a risk, for any reason, to the safety of other passengers, the crew, or craft
+
+**personal information**, in relation to a person of interest, includes the following information:
+
+- (a) the person’s—
+  - (i) full name; and
+  - (ii) date of birth; and
+  - (iii) place of birth; and
+  - (iv) nationality; and
+  - (v) gender; and
+- (b) the details specified in the person’s passport or certificate of identity, if known, including—
+  - (i) the passport or certificate of identity number; and
+  - (ii) the expiry date; and
+  - (iii) the issuer of the person’s certificate of identity (if any), if it is not the person’s country of nationality
+
+**specified agency** means—
+
+- (a) the New Zealand Police:
+- (b) the department of State responsible for the administration of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
+- (c) the department of State responsible for the administration of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+- (d) the Civil Aviation Authority of New Zealand established under [section 72A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 303A: inserted, on 28 September 2017, by [section 276](../2017/10-intelligence-and-security-act-2017.md#DLM6921359) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
+<a id="DLM7454271"></a>
+
+#### 303B Direct access to information for purposes of law enforcement, counter-terrorism, and security
+
+(1) For the purpose of [section 303A](#DLM7454263), the chief executive of the Department may allow the chief executive of a specified agency to access the APP information database or databases to search for information relating to a person of interest.
+
+(2) Before allowing the chief executive of a specified agency access to the APP information, the chief executive of the Department must enter into an agreement with the specified agency in accordance with [section 303C](#DLM7454265).
+
+(3) The agreement must specify, in addition to the matters set out in [section 303C(2)(d) to (h)](#DLM7454265),—
+
+- (a) the particular information that may be accessed:
+- (b) the particular purpose or purposes for which the information may be accessed:
+- (c) the positions or designations of the persons in the specified agency who may access the database or databases:
+- (d) the records to be kept in relation to each occasion on which a database is accessed:
+- (e) the safeguards that are to be applied for protecting personal information that is accessed:
+- (f) the requirements relating to storage and disposal of information obtained by the specified agency from the database:
+- (g) the requirements for reviewing the agreement.
+
+(4) In this section,—
+
+**access**, in relation to a database, includes remote access to the database
+
+**APP information**, **chief executive of a specified agency**, **specified agency**, and **person of interest** have the meanings given to them by [section 303A(5)](#DLM7454263)
+
+**APP information database** means the database of APP information
+
+**database** means any information recording system or facility used by the Department to store or process information.
+
+<details><summary>Amendment history</summary>
+
+- Section 303B: inserted, on 28 September 2017, by [section 276](../2017/10-intelligence-and-security-act-2017.md#DLM6921359) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
+
+<a id="DLM7454265"></a>
+
+#### 303C Requirements for agreements entered into under section 303, 303A, or 303B
+
+(1) This section applies to an agreement entered into under [section 303](#DLM2391029), [303A](#DLM7454263), or [303B](#DLM7454271).
+
+(2) An agreement—
+
+**Making**
+
+- (a) must not be made until the chief executive of the Department has consulted the Privacy Commissioner:
+- (b) must be made between the chief executive of the Department and the chief executive of the specified agency:
+- (c) must be in writing:
+
+**Contents**
+
+- (d) must state the criteria for the disclosure under it of information by the Department to the specified agency:
+- (e) must state the use that the specified agency may make of the information disclosed to it:
+- (f) must—
+  - (i) state that the specified agency must not disclose the information disclosed to it to any other agencies, bodies, or persons; or
+  - (ii) state the other agencies, bodies, or persons to which the specified agency may disclose information disclosed to it, the extent to which the specified agency may disclose the information, and the conditions subject to which the specified agency may disclose the information:
+- (g) may state the form in which the information may be disclosed:
+- (h) may state the method by which the information may be disclosed:
+
+**Varying**
+
+- (i) may be varied:
+- (j) must not be varied until the chief executive of the Department has consulted the Privacy Commissioner:
+
+**Reviews and reports**
+
+- (k) must, if the Privacy Commissioner requires, provide that the agreement, and the arrangements for disclosure under it, be the subject of reviews and reports to the Privacy Commissioner by the chief executive of the specified agency at intervals of no less than 12 months.
+
+<details><summary>Amendment history</summary>
+
+- Section 303C: inserted, on 28 September 2017, by [section 276](../2017/10-intelligence-and-security-act-2017.md#DLM6921359) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 <a id="DLM1441093"></a>
 
@@ -8733,8 +8932,9 @@ Every person commits an offence against this Act who, not being an immigration o
 (1) Every carrier, or person in charge, of a commercial craft commits an offence who—
 
 - (a) fails without reasonable excuse to comply with any of the carrier's or the person's responsibilities under [section 96(2)](#DLM1440730); or
-- (b) allows a person to travel to New Zealand before a decision has been made by the chief executive under [section 97(1)](#DLM1440731); or
+- (b) allows a person to travel to, or from, New Zealand before a decision has been made by the chief executive under [section 97(1)](#DLM1440731) or [97A(1)](#DLM7454227); or
 - (c) having been notified under [section 97(2)](#DLM1440731) of a decision made by the chief executive under [section 97(1)(b) or (c)](#DLM1440731), without reasonable excuse fails to ensure that the person to whom the decision relates complies with it; or
+- (ca) having been notified under [section 97A(3)](#DLM7454227) of a decision made by the chief executive under section 97A(1)(b) or (c), fails without reasonable excuse to ensure that the person to whom the decision relates complies with it; or
 - (d) fails without reasonable excuse to comply with any of the carrier’s or the person’s obligations under [section 102(2), (4), or (5)](#DLM1440735).
 - (e) *\[Repealed\]*
 
@@ -8757,6 +8957,8 @@ Every person commits an offence against this Act who, not being an immigration o
 
 <details><summary>Amendment history</summary>
 
+- Section 349(1)(b): replaced, on 28 September 2017, by [section 277(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921384) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 349(1)(ca): inserted, on 28 September 2017, by [section 277(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921384) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 349(1)(d): replaced, on 6 June 2015, by [section 85](../2015/48-immigration-amendment-act-2015.md#DLM5655165) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 349(1)(e): repealed, on 6 June 2015, by [section 85](../2015/48-immigration-amendment-act-2015.md#DLM5655165) of the Immigration Amendment Act 2015 (2015 No 48).
 
@@ -9198,7 +9400,9 @@ An immigration officer may, by written notice served on the person to whom the i
 - (20) the person is or is not an excluded person; or
 - (21) the person travelled to New Zealand on a certain commercial craft at a certain time; or
 - (22) the person did or did not travel to New Zealand before a decision was made by the chief executive under section 97(1); or
+- (22A) the person did or did not travel from New Zealand before a decision was made by the chief executive under [section 97A(1)](#DLM7454227); or
 - (23) the person travelled to New Zealand contrary to a decision made by the chief executive under [section 97(1)(b) or (c)](#DLM1440731); or
+- (23A) the person travelled from New Zealand contrary to a decision made by the chief executive under [section 97A(1)(b) or (c)](#DLM7454227); or
 - (24) the person did not provide, or otherwise make available, to the chief executive the information prescribed for the purposes of [section 102(2)](#DLM1440735); or
 - (25) the person has or has not, at any material time,—
   - (a) claimed to be a refugee in New Zealand or elsewhere; or
@@ -9226,6 +9430,8 @@ An immigration officer may, by written notice served on the person to whom the i
 <details><summary>Amendment history</summary>
 
 - Section 366(2)(13A): inserted, on 7 May 2015, by [section 93(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655177) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 366(2)(22A): inserted, on 28 September 2017, by [section 278(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921385) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 366(2)(23A): inserted, on 28 September 2017, by [section 278(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921385) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 366(2)(24): replaced, on 7 May 2015, by [section 93(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655177) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -10237,7 +10443,7 @@ Without limiting [section 400](#DLM1441233), regulations made under that section
 
 Without limiting the generality of [section 400](#DLM1441233), regulations made under that section may—
 
-- (a) prescribe the information that must be obtained for the purposes of [section 96(2)(a)](#DLM1440730) from every person who intends to board a commercial craft for the purposes of travelling to New Zealand:
+- (a) prescribe the information that must be obtained for the purposes of [section 96(2)(a)](#DLM1440730) from every person who intends to board a commercial craft for the purposes of travelling to or from New Zealand:
 - (b) prescribe the information that must be provided to the chief executive for the purposes of [section 96(2)(b)](#DLM1440730), which may include, without limitation,—
   - (i) a description of the location of the information prescribed for the purposes of [section 102(2)](#DLM1440735); and
   - (ii) if applicable, the electronic address for the information referred to in subparagraph (i):
@@ -10260,6 +10466,7 @@ Without limiting the generality of [section 400](#DLM1441233), regulations made 
 
 <details><summary>Amendment history</summary>
 
+- Section 402(a): amended, on 28 September 2017, by [section 279](../2017/10-intelligence-and-security-act-2017.md#DLM6921386) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 402(b): replaced, on 7 May 2015, by [section 105](../2015/48-immigration-amendment-act-2015.md#DLM6419116) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -10356,7 +10563,7 @@ The following regulations are revoked:
 - (a) [Immigration (Refugee Processing) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) (SR 1999/285):
 - (b) [Immigration Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) (SR 1999/284):
 - (c) [Immigration (Special Regularisation) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) (SR 2000/187):
-- (d) [Immigration (Transit Visas) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) (SR 2008/38).
+- (d) [Immigration (Transit Visas) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) (SR 2008/38).
 
 OIC SR 2010/185 2010-11-29
 
@@ -12597,7 +12804,7 @@ Paragraph (c) of the definition of **New Zealand resident** in [section MA 8](..
 
 #### KiwiSaver Act 2006 (2006 No 40)
 
-[Section 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): omit “Immigration Act 1987” and substitute “Immigration Act 2009”.
+[Section 6(1)(b)](../2006/40-kiwisaver-act-2006.md#DLM378821): omit “Immigration Act 1987” and substitute “Immigration Act 2009”.
 
 <a id="DLM1441605"></a>
 
@@ -13375,6 +13582,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Intelligence and Security Act 2017 (2017 No 10): [sections 266–279](../2017/10-intelligence-and-security-act-2017.md#DLM6921342), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
