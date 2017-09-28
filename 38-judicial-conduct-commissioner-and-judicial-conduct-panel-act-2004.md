@@ -9,9 +9,9 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 19 May 2004
 
@@ -893,8 +893,8 @@ The Governor-General, on an address from the House of Representatives, may remov
 
 (4) Nothing in subclause (2) or subclause (3) applies in respect of proceedings for—
 
-- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981; or
-- (b) the offence of attempting or conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981; or
+- (b) the offence of attempting or conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981.
 
 (5) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by, or proceedings before, the Commissioner or the Deputy Commissioner under this Act is privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -904,6 +904,8 @@ The Governor-General, on an address from the House of Representatives, may remov
 
 - Schedule 2 clause 4 heading: amended, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 4(1): substituted, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Schedule 2 clause 4(4)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Schedule 2 clause 4(4)(b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 2 clause 4(5): amended, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 4(6): amended, on 23 March 2010, by [section 9(3)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216624) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 
@@ -1083,6 +1085,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
