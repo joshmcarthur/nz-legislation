@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 28 September 2017
 
 **Assent:** 20 December 1994
 
@@ -8939,6 +8939,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (s) communicating to any person, being a member of the New Zealand Police, any information, being information—
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
+- (sa) allowing the Director-General of an intelligence and security agency (as defined in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017), or an employee of that intelligence and security agency authorised by the Director-General for that purpose, access to information specified in a permission given under [section 137](../2017/10-intelligence-and-security-act-2017.md#DLM6921160) or [138](../2017/10-intelligence-and-security-act-2017.md#DLM6921161) of the Intelligence and Security Act 2017:
 - (sb) communicating, for the purpose of [section 85M](#DLM7227349), information relating to some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to the Registrar of Companies:
 - (sc) communicating, for the purpose of [section 85N](#DLM7227350), information relating to a taxpayer and reportable unpaid tax to an approved credit reporting agency:
 - (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
@@ -9051,6 +9052,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(s): inserted, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)(sa): inserted, on 28 September 2017, by [section 334](../2017/10-intelligence-and-security-act-2017.md#DLM6921473) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 81(4)(sb): inserted, on 1 April 2017, by [section 110](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912646) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 81(4)(sc): inserted, on 1 April 2017, by [section 110](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912646) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 81(4)(t): inserted (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -23130,6 +23132,8 @@ Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmca
 Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regulations 2017 (LI 2017/112): [regulation 3](../../../secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md#DLM7256711)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 298–343](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832862)
+
+Intelligence and Security Act 2017 (2017 No 10): [section 334](../2017/10-intelligence-and-security-act-2017.md#DLM6921473)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
