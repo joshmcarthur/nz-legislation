@@ -2,6 +2,7 @@
 title: "Fisheries (Reporting) Amendment Regulations 2007"
 work: "secondary-legislation/pco-drafted/2007/34"
 number: "SR 2007/34"
+made: "2007-02-26"
 gazetted: "2007-03-01"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2007-03-01"
 
 # Fisheries (Reporting) Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/34/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/34/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Fisheries.
+**Version as at:** 1 October 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Reporting) Amendment Regulations 2007: revoked, on 1 October 2017, pursuant to [regulation 52](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324212) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+
+</details>
 
 <a id="DLM427138"></a>
 
@@ -119,6 +130,20 @@ These regulations, which come into force on 1 April 2007, amend the [Fisheries (
 - • adding, to Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of Schedule 3, a *new Table 21* (which specifies the fishstock codes for oreos):
 - • inserting “\*\*\*\*” after “Oreo”, in Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of Schedule 3, and adding a corresponding note to that Part.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 March 2007.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Reporting) Amendment Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 52](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324212)
