@@ -10,9 +10,9 @@ gazetted: "2001-09-13"
 
 # Radiocommunications Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2015-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/240/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2015
+**Version as at:** 1 October 2017
 
 Silvia Cartwright, Governor-General
 
@@ -54,15 +54,19 @@ In these regulations, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry of Business, Innovation, and Employment
 
+**electronic payment** means a payment by electronic means, including, without limitation, use of an Internet site, a bank transfer, or an electronic funds transfer at point of sale device
+
 **exemption** means exemption from the requirement for a radio licence
 
-**online service** means a service provided by, or on behalf of, the chief executive that allows payment of the fees under these regulations to be made by means of an Internet site.
+**manual payment** means payment made by cash, cheque, or any other kind of payment other than an electronic payment or any payment by credit card
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **chief executive**: amended, on 1 February 2015, by [regulation 4(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314685) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 3 **electronic payment**: inserted, on 1 October 2017, by [regulation 4(1)](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274808) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 - Regulation 3 **e.r.p.**: revoked, on 1 July 2003, by [regulation 3](../2003/145-radiocommunications-amendment-regulations-2003.md#DLM194044) of the Radiocommunications Amendment Regulations 2003 (SR 2003/145).
-- Regulation 3 **online service**: inserted, on 1 February 2015, by [regulation 4(1)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314685) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 3 **manual payment**: inserted, on 1 October 2017, by [regulation 4(1)](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274808) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
+- Regulation 3 **online service**: revoked, on 1 October 2017, by [regulation 4(2)](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274808) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 
 </details>
 
@@ -826,7 +830,7 @@ If a person has installed, used, sold, distributed, manufactured, or imported in
 
 #### 38 Fees payable to chief executive for radio licences
 
-(1) The licensee under a radio licence must pay to the chief executive the annual administration fee set out in the third column of [Schedule 6](#DLM72144)—
+(1) The licensee under a radio licence must pay to the chief executive the annual administration fee set out in the fourth column of [Schedule 6](#DLM72144)—
 
 - (a) by the commencement date of the licence; and
 - (b) annually, within the period of 1 month immediately before each anniversary of the commencement date of the licence.
@@ -836,7 +840,7 @@ If a person has installed, used, sold, distributed, manufactured, or imported in
 <details><summary>Amendment history</summary>
 
 - Regulation 38: substituted, on 1 July 2005, by [regulation 6](../2005/171-radiocommunications-amendment-regulations-2005.md#DLM334387) of the Radiocommunications Amendment Regulations 2005 (SR 2005/171).
-- Regulation 38(1): amended, on 1 February 2008, by [regulation 8](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213822) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Regulation 38(1): amended, on 1 October 2017, by [regulation 5](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274814) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 
 </details>
 
@@ -851,7 +855,7 @@ If a person has installed, used, sold, distributed, manufactured, or imported in
   - (i) were created under [section 48(a) or (b)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM196937) of the Act (as in force immediately before the commencement of the [Radiocommunications Amendment Act 2000](../../../act/public/2000/8-radiocommunications-amendment-act-2000.md#DLM53931)); and
   - (ii) are deemed, under [section 59](../../../act/public/2000/8-radiocommunications-amendment-act-2000.md#DLM54347) of the Radiocommunications Amendment Act 2000, to be spectrum licences.
 
-(2) The rightholder under a licence to which this regulation applies must pay to the chief executive the annual administration fee set out in the third column of [Schedule 6](#DLM72144)—
+(2) The rightholder under a licence to which this regulation applies must pay to the chief executive the annual administration fee set out in the fourth column of [Schedule 6](#DLM72144)—
 
 - (a) by the commencement date of the licence; and
 - (b) annually, within the period of 1 month immediately before each anniversary of the commencement date of the licence.
@@ -861,7 +865,7 @@ If a person has installed, used, sold, distributed, manufactured, or imported in
 <details><summary>Amendment history</summary>
 
 - Regulation 39: substituted, on 1 July 2005, by [regulation 6](../2005/171-radiocommunications-amendment-regulations-2005.md#DLM334387) of the Radiocommunications Amendment Regulations 2005 (SR 2005/171).
-- Regulation 39(2): amended, on 1 February 2008, by [regulation 9](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213823) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Regulation 39(2): amended, on 1 October 2017, by [regulation 6](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274815) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 
 </details>
 
@@ -901,7 +905,13 @@ If a person has installed, used, sold, distributed, manufactured, or imported in
 
 #### 43 Fees inclusive of GST
 
-The fees prescribed in [Schedule 6](#DLM72144) are inclusive of goods and services tax.
+The fees prescribed by these regulations are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: amended, on 1 October 2017, by [regulation 7](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274816) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
+
+</details>
 
 <a id="DLM71599"></a>
 
@@ -923,103 +933,55 @@ The fees prescribed in [Schedule 6](#DLM72144) are inclusive of goods and servic
 
 </details>
 
+<a id="DLM7458325"></a>
+
+#### 44AA Manual payment fee
+
+(1) If a person pays 1 or more annual administration fees by manual payment, the person must pay a manual payment fee in addition to the annual administration fees.
+
+(2) The manual payment fee is $25 (inclusive of GST) per transaction, regardless of the number of annual administration fees the person pays in a transaction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44AA: inserted, on 1 October 2017, by [regulation 8](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274817) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
+
+</details>
+
 <a id="DLM72100"></a>
 
 #### 44A Discount for payment using online service
 
-(1) A person paying an annual administration fee by the due date using an online service is entitled to a 10% discount on the amount of the fee that would otherwise be payable.
-
-(2) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 44A: inserted, on 1 December 2005, by [regulation 7](../2005/171-radiocommunications-amendment-regulations-2005.md#DLM334390) of the Radiocommunications Amendment Regulations 2005 (SR 2005/171).
-- Regulation 44A(1): amended, on 1 February 2015, by [regulation 19(1)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315307) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
-- Regulation 44A(1) example: revoked, on 1 February 2015, by [regulation 19(2)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315307) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
-- Regulation 44A(2): revoked, on 1 February 2015, by [regulation 19(3)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315307) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 44A: revoked, on 1 October 2017, by [regulation 9](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274819) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1219928"></a>
 
 #### 44B Discount for holder of eligible licence who undertakes to provide interference investigation report
 
-(1) This regulation applies to the holder of an eligible licence if the holder—
-
-- (a) elects in writing to the chief executive that the holder will, when making a complaint of harmful interference in relation to any eligible licence, give the chief executive an interference report; and
-- (b) pays the holder's annual administration fees using an online service; and
-- (c) has paid all amounts payable under [regulation 44C](#DLM1219936).
-
-(2) If the holder of an eligible licence holds more than 1 eligible licence, an election under subclause (1) applies to all of those licences.
-
-(3) If this regulation applies, the holder of an eligible licence or eligible licences is entitled to both of the following:
-
-- (a) a 10% discount on the total amount of annual administration fees for eligible licences (because the payments will be made using an online service); and
-- (b) a further 10% discount on the total amount of annual administration fees for eligible licences (because of the election under subclause (1)).
-
-(4) In this regulation and in [regulation 44C](#DLM1219936),—
-
-**eligible licence** means—
-
-- (a) a radio licence:
-- (b) any spectrum licence for which the Crown is the manager except for a licence that is described on its face as “Other \< 10 dBW (Spectrum)”, “Other \> = 10 dBW & \< 20 dBW (Spectrum)”, “Other \> = 20 dBW & \< 30 dBW (Spectrum)”, or “Other \> = 30 dBW (Spectrum)”
-
-**interference** does not include interference that may be the subject of a notice under [section 108](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM197309) of the Act
-
-**interference report** means a written report that identifies, so far as the person making it is reasonably able, the location, source, nature, and ownership of the interfering equipment that is suspected of causing interference to the reception of transmissions made under an eligible licence.
-
-**Example**
-
-**Example**
-
-Radio Licensee Limited is the holder of 2 radio licences and 2 spectrum licences. These licences are for—
-
-- a radio licence for a multiple repeater with bandwidth of 12.5 kHz (licence fee $500):
-- a radio licence for a fixed satellite service with 1 transponder accessed (licence fee $300):
-- a television broadcasting UHF spectrum licence for a radio transmitter with 50 dBW e.i.r.p. (licence fee $500):
-- a spectrum licence for a radio transmitter with 30 dBW (1 000 watts) e.i.r.p or more (licence fee $300).
-
-The first 3 licences are eligible licences; the last one is not as it is described on its face as “Other \> = 30 dBW (Spectrum)”.
-
-Radio Licencee Limited elects to provide an interference report if complaining about harmful interference in relation to any of its eligible licences. It will pay its fees online. All fees are due on the same day.
-
-If Radio Licencee Limited pays over the Ministry of Business, Innovation, and Employment’s website, the correct amount payable would be $1,310 ($500 less 20%, plus $300 less 20%, plus $500 less 20%, plus $300 less 10%).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 44B: inserted, on 1 February 2008, by [regulation 11](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213825) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
-- Regulation 44B example: amended, on 1 February 2015, by [regulation 20(a)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315308) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
-- Regulation 44B example: amended, on 1 February 2015, by [regulation 20(b)](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6315308) of the Radiocommunications Amendment Regulations 2014 (LI 2014/374).
+- Regulation 44B: revoked, on 1 October 2017, by [regulation 9](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274819) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1219936"></a>
 
 #### 44C Obligation to repay discount in certain circumstances
 
-(1) The holder of an eligible licence who has made an election under [regulation 44B(1)(a)](#DLM1219928) must pay the chief executive, on demand, the amount calculated under subclause (2) if either or both of the following apply:
-
-- (a) the holder does not give the chief executive an interference report when making a complaint of harmful interference:
-- (b) the holder cancels the election given under [regulation 44B(1)(a)](#DLM1219928).
-
-(2) The amount payable is the total of the amounts calculated in respect of each eligible licence using the following formula:
-
-![This graphic contains a formula](240-radiocommunications-regulations-2001/radiocommunicationss44c2.jpg)
-
-where—
-
-- (a) is the most recent discount that the holder has received for that particular eligible licence under [regulation 44B(3)(b)](#DLM1219928)
-- (b) is the number of days from either of the following dates until the next annual administration fee is due for that eligible licence:
-  - (a) if subclause (1)(a) applies, the date a complaint of harmful interference is made without an interference report:
-  - (b) if subclause (1)(b) applies, the date the cancellation is given to the chief executive.
-
-(3) If either of the circumstances described in subclause (1) apply to a holder of the eligible licences, the holder may not make another election under [regulation 44B(1)(a)](#DLM1219928) until the next anniversary of the holder's election.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 44C: inserted, on 1 February 2008, by [regulation 11](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213825) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Regulation 44C: revoked, on 1 October 2017, by [regulation 9](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274819) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 
 </details>
+
+*\[Revoked\]*
 
 ### Miscellaneous provisions
 
@@ -1526,83 +1488,22 @@ Payments by cheque or money order should be crossed “a/c payee”.
 
 <a id="DLM72144"></a>
 
-## Schedule 6 Fees payable to chief executive for radio and spectrum licences (GST inclusive)
+## Schedule 6 Annual administration fees payable to chief executive for radio and spectrum licences
 
 [rr 38](#DLM71586), [39](#DLM71589)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: substituted, on 1 February 2008, by [regulation 15](../2007/366-radiocommunications-amendment-regulations-2007.md#DLM1213843) of the Radiocommunications Amendment Regulations 2007 (SR 2007/366).
+- Schedule 6: replaced, on 1 October 2017, by [regulation 10](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274820) of the Radiocommunications Amendment Regulations 2017 (LI 2017/120).
 
 </details>
 
-| **Class of licence code** | **Class of radio or spectrum licence** | **Annual** <br>**administration** <br>**fee**<br>**($)** |
-| --- | --- | --- |
-|  | **Land mobile services (radio licences only)** |  |
-|  | *Repeaters (2-frequency)* |  |
-| LR1 | Multiple repeaters on a common channel throughout New Zealand with bandwidth 12.5 kHz or less | 500 |
-| LR2 | Multiple repeaters on a common channel throughout New Zealand with bandwidth more than 12.5 kHz | 600 |
-| LR3 | Single repeater with 7 dBW (5 watts) e.i.r.p. or less | 300 |
-| LR4 | Single repeater with more than 7 dBW (5 watts) e.i.r.p. | 250 |
-|  | *Simplex (single frequency)* |  |
-| LS1 | Multiple radio transmitters on a common frequency throughout New Zealand with bandwidth 12.5 kHz or less | 250 |
-| LS2 | Multiple radio transmitters on a common frequency throughout New Zealand with bandwidth more than 12.5 kHz but less than or equal to 25 kHz | 300 |
-| LS3 | Multiple radio transmitters on a common frequency throughout New Zealand with bandwidth more than 25 kHz | 300 |
-| LS4 | Other radio transmitters (per licence) | 250 |
-|  | *Paging* |  |
-| LP1 | Multiple radio transmitters on a common frequency throughout New Zealand | 200 |
-| LP2 | Radio transmitters with less than or equal to 7 dBW (5 watts) e.i.r.p. | 250 |
-| LP3 | Radio transmitters with more than 7 dBW (5 watts) e.i.r.p. but less than or equal to 14 dBW (25 watts) e.i.r.p. | 450 |
-| LP4 | Radio transmitters with more than 14 dBW (25 watts) e.i.r.p. | 200 |
-|  | **Fixed services (radio licences only—fee per radio transmitter)** |  |
-| FP1 | Point-to-point—frequency less than or equal to 1 GHz | 200 |
-| FP2 | Point-to-point—frequency more than 1 GHz | 200 |
-| FM1 | Point-to-multipoint and multipoint-to-point | 200 |
-|  | **Broadcasting services (radio and spectrum licences)** |  |
-|  | *Sound broadcasting less than 30 MHz (MF or HF)* |  |
-| BA1 | Radio transmitters with less than 30 dBW e.i.r.p. | 450 |
-| BA2 | Radio transmitters with 30 dBW e.i.r.p. or more but less than 36 dBW e.i.r.p. | 1,200 |
-| BA3 | Radio transmitters with 36 dBW e.i.r.p. or more but less than 40 dBW e.i.r.p. | 1,500 |
-| BA4 | Radio transmitters with 40 dBW e.i.r.p. or more | 1,000 |
-|  | *Sound broadcasting more than 30 MHz (VHF or UHF)* |  |
-| BF1 | Radio transmitters with less than 10 dBW e.i.r.p. | 450 |
-| BF2 | Radio transmitters with 10 dBW e.i.r.p. or more but less than 20 dBW e.i.r.p. | 550 |
-| BF3 | Radio transmitters with 20 dBW e.i.r.p. or more but less than 30 dBW e.i.r.p. | 400 |
-| BF4 | Radio transmitters with 30 dBW e.i.r.p. or more but less than 40 dBW e.i.r.p. | 400 |
-| BF5 | Radio transmitters with 40 dBW e.i.r.p. or more | 400 |
-|  | *Television broadcasting less than 300 MHz (VHF)* |  |
-| BV1 | Radio transmitters with less than 10 dBW e.i.r.p. | 300 |
-| BV2 | Radio transmitters with 10 dBW e.i.r.p. or more but less than 30 dBW e.i.r.p. | 500 |
-| BV3 | Radio transmitters with 30 dBW e.i.r.p. or more but less than 50 dBW e.i.r.p. | 5,000 |
-| BV4 | Radio transmitters with 50 dBW e.i.r.p. or more | 22,000 |
-|  | *Television broadcasting more than 300 MHz (UHF)* |  |
-| BU1 | Radio transmitters with less than 10 dBW e.i.r.p. | 500 |
-| BU2 | Radio transmitters with 10 dBW e.i.r.p. or more but less than 30 dBW e.i.r.p. | 400 |
-| BU3 | Radio transmitters with 30 dBW e.i.r.p. or more but less than 40 dBW e.i.r.p. | 350 |
-| BU4 | Radio transmitters with 40 dBW e.i.r.p. or more but less than 50 dBW e.i.r.p. | 450 |
-| BU5 | Radio transmitters with 50 dBW e.i.r.p. or more | 500 |
-|  | **Other services (radio and spectrum licences)** |  |
-|  | *Maritime and aeronautical (radio licences only)* |  |
-| OM1 | Ship, aircraft, or mobile | 350 |
-| OM2 | Land (including maritime coast stations) | 300 |
-| OM3 | Repeater (2-frequency) | 300 |
-|  | *Amateur (radio and spectrum licences)* |  |
-| OA1 | Beacon, repeater, or fixed link | 50 |
-|  | *Radiodetermination (radio licences only)* |  |
-| OR1 | Radiodetermination (including radiolocation and radionavigation) | 250 |
-|  | *Satellite (radio licences only)* |  |
-| OS1 | Fixed satellite service (per transponder accessed) | 300 |
-| OS2 | Other satellite services (not shared with fixed services) | 300 |
-| OS3 | Other satellite services (shared with fixed services) | 300 |
-|  | *Telemetry or telecommand (radio licences only)* |  |
-| OT1 | Telemetry or telecommand (including space telecommand) | 250 |
-|  | *Reception protection (radio licences only)* |  |
-| OP1 | Co-channel reception protection from terrestrial transmissions | 200 |
-|  | *Miscellaneous (radio and spectrum licences)* |  |
-| OZ1 | Radio transmitters with less than 20 dBW (100 watts) e.i.r.p. | 300 |
-| OZ2 | Radio transmitters with 20 dBW (100 watts) e.i.r.p. or more but less than 30 dBW (1 000 watts) e.i.r.p. | 300 |
-| OZ3 | Radio transmitters with 30 dBW (1 000 watts) e.i.r.p. or more | 300 |
-| ZFC | General user licences | nil |
+| **Fee category** | **Name** | **Description of licences to which fee applies** | **Fee ($) (including GST)** |
+| --- | --- | --- | --- |
+| A | Amateur radio and spectrum licence fee | Licence for an amateur beacon, amateur fixed link, or amateur repeater. | 50 |
+| B | Land mobile radio licence fee (up to 5 repeaters or pagers) | Land mobile radio licence for—<br>- up to 5 land mobile repeater locations on a common frequency throughout New Zealand; or<br>- up to 5 fixed paging radio transmitters on a common frequency throughout New Zealand. | 600 |
+| C | Land mobile radio licence fee (unlimited repeaters or pagers) | Land mobile radio licence for—<br>- an unlimited number of land mobile repeater locations on a common frequency throughout New Zealand; or<br>- an unlimited number of fixed paging radio transmitters on a common frequency throughout New Zealand. | 1,500 |
+| D | Standard licence fee | Every licence for radiocommunications issued under the Act that is not included in fee category A, B, or C, including—<br>- any general user radio licence:<br>- any general user spectrum licence:<br>- a land mobile radio licence with—<br>- 1 land mobile repeater location; or<br>- 1 fixed paging radio transmitter; or<br>- simplex transmission with an unlimited number of radio transmitters on a common frequency throughout New Zealand:<br>- any other spectrum licence:<br>- any other radio licence, including, without limitation, a licence for—<br>- aeronautical services:<br>- broadcasting services:<br>- fixed services (point-to-point, point-to-multipoint, or multipoint-to-point):<br>- maritime services:<br>- meteorological services:<br>- mobile services:<br>- radio astronomy services:<br>- radio determination services:<br>- reception protection services:<br>- satellite services. | 150 |
 
 <a id="DLM72148"></a>
 
@@ -3284,6 +3185,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Radiocommunications Amendment Regulations 2017](../2017/120-radiocommunications-amendment-regulations-2017.md#DLM7274800) (LI 2017/120)
 
 [Radiocommunications Amendment Regulations 2014](../2014/374-radiocommunications-amendment-regulations-2014.md#DLM6314677) (LI 2014/374)
 
