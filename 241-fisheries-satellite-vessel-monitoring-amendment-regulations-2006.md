@@ -2,6 +2,7 @@
 title: "Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/241"
 number: "SR 2006/241"
+made: "2006-08-28"
 gazetted: "2006-08-31"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-08-31"
 
 # Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/241-fisheries-satellite-vessel-monitoring-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/241-fisheries-satellite-vessel-monitoring-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/241-fisheries-satellite-vessel-monitoring-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/241/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/241-fisheries-satellite-vessel-monitoring-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/241-fisheries-satellite-vessel-monitoring-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/241-fisheries-satellite-vessel-monitoring-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/241/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Fisheries.
+**Version as at:** 1 October 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2006: revoked, on 1 October 2017, pursuant to [regulation 12](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7330525) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
+
+</details>
 
 <a id="DLM404949"></a>
 
@@ -63,6 +74,20 @@ These regulations, which come into force on 1 October 2006, amend the [Fisheries
 
 The amendment requires automatic location communicators to be carried by vessels used to fish for deepwater clam.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 August 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155): [regulation 12](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7330525)
