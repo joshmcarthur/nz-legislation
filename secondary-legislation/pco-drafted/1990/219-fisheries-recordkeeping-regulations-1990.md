@@ -10,9 +10,9 @@ gazetted: "1990-08-30"
 
 # Fisheries (Recordkeeping) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2017
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of August 1990
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -68,7 +68,7 @@ Pursuant to [section 89(1)(ka)](https://github.com/joshmcarthur/nz-legislation/b
 
 **keep**, in relation to any record required by these regulations to be kept by any person, includes obtain or generate the record, as the case may require
 
-**offal** means parts of a fish which are routinely discarded
+**offal** means parts of a fish that are routinely discarded
 
 **packaging** means the placing or enclosing of fish in a container
 
@@ -83,7 +83,7 @@ Pursuant to [section 89(1)(ka)](https://github.com/joshmcarthur/nz-legislation/b
 
 **weight** means the net weight in kilograms of the relevant fish, aquatic life, or seaweed.
 
-(2) Terms defined in the Act or in the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) have the meanings so defined.
+(2) Terms defined in the Act or in the [Fisheries (Reporting) Regulations 2017](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324100) have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
@@ -98,6 +98,7 @@ Pursuant to [section 89(1)(ka)](https://github.com/joshmcarthur/nz-legislation/b
 - Regulation 2(1) **registered fish farmer**: inserted, on 1 January 2006, by [regulation 3](../2005/320-fisheries-recordkeeping-amendment-regulations-2005.md#DLM360800) of the Fisheries (Recordkeeping) Amendment Regulations 2005 (SR 2005/320).
 - Regulation 2(1) **weight**: added, on 4 December 1997, by [regulation 2](../1997/290-fisheries-recordkeeping-amendment-regulations-1997.md#DLM241415) of the Fisheries (Recordkeeping) Amendment Regulations 1997 (SR 1997/290).
 - Regulation 2(2): added, on 1 October 2001, by [regulation 3(6)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64844) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
+- Regulation 2(2): amended, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 
 </details>
 
@@ -147,7 +148,7 @@ Every commercial fisher shall keep in accordance with the requirements of these 
   - (ii) the vessel (if any) from which the fish were taken:
   - (iii) the commercial fisher’s client number:
   - (iv) the species and landed state of the fish:
-  - (v) the weight, the greenweight (if required to be calculated for the purposes of the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)), and unit price (if any) of the fish:
+  - (v) the weight, the greenweight (if required to be calculated for the purposes of the [Fisheries (Reporting) Regulations 2017](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324100)), and unit price (if any) of the fish:
   - (vi) the number and type of the containers in which the fish were supplied:
 - (c) a record of all fish sold or otherwise supplied by the commercial fisher to any person other than a licensed fish receiver, which record shall be signed by the commercial fisher and shall include the following information:
   - (i) the date on which the fish were supplied to the person:
@@ -169,7 +170,7 @@ Every commercial fisher shall keep in accordance with the requirements of these 
 - Regulation 4(b): amended, on 1 October 2001, by [regulation 5(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 4(b)(iii): amended, on 1 October 2001, by [regulation 5(3)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 4(b)(v): substituted, on 4 December 1997, by [regulation 3](../1997/290-fisheries-recordkeeping-amendment-regulations-1997.md#DLM241418) of the Fisheries (Recordkeeping) Amendment Regulations 1997 (SR 1997/290).
-- Regulation 4(b)(v): amended, on 1 October 2001, by [regulation 5(4)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
+- Regulation 4(b)(v): amended, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 - Regulation 4(c): amended, on 1 October 2001, by [regulation 5(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 4(c)(iv): amended, on 1 October 2001, by [regulation 5(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 4(c)(iv): amended, on 1 October 2001, by [regulation 5(5)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64852) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
@@ -282,7 +283,7 @@ Any person who is required to keep or who has control of any records required to
 
 #### 10 Chief executive may give directions as to manner of keeping records
 
-Where the chief executive considers that any person who is required to keep records under these regulations is or has not been completing or keeping those records in an appropriate manner,—
+Where the chief executive considers that any person who is required to keep records under these regulations is not or has not been completing or keeping those records in an appropriate manner,—
 
 - (a) the chief executive may, by notice in writing, direct the person as to the manner in which the records are to be completed or kept; and
 - (b) the person shall thereafter ensure that records completed or kept by the person comply with that direction.
@@ -369,12 +370,12 @@ Where the chief executive considers that any person who is required to keep reco
 - (a) the date of the transaction to which it relates:
 - (b) the vessel (if any) from which the fish were taken or received:
 - (c) the client name and number of the permit holder under whose permit the fish were taken:
-- (d) the species, landed state, weight, greenweight (if required to be calculated for the purposes of the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)), and unit price (if any) of the fish:
+- (d) the species, landed state, weight, greenweight (if required to be calculated for the purposes of the [Fisheries (Reporting) Regulations 2017](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324100)), and unit price (if any) of the fish:
 - (e) any deductions (in landed weight and greenweight) for fish received but not paid for, and any allowance in weight for ice:
 - (f) where applicable, a reference to the number of any unloading docket given in respect of the fish:
 - (g) where the purchase invoice contains information from more than 1 unloading docket, the period during which fish to which the purchase invoice relates were received:
 - (h) where an unloading docket has not been kept in respect of the fish, the number and type of the containers in which the fish were received:
-- (i) in relation to any freshwater eel or green-lipped mussel subject to the quota management system, separate greenweight entries for long-finned freshwater eel, short-finned freshwater eel, green-lipped mussel, and green-lipped mussel spat must be made using the codes specified in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of Schedule 3 of the Fisheries (Reporting) Regulations 2001.
+- (i) in relation to any freshwater eel or green-lipped mussel subject to the quota management system, separate greenweight entries for long-finned freshwater eel, short-finned freshwater eel, green-lipped mussel, and green-lipped mussel spat must be made using the codes specified in circulars issued under [regulation 47(1)(a)(v)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324206) of the Fisheries (Reporting) Regulations 2017.
 
 <details><summary>Amendment history</summary>
 
@@ -383,9 +384,10 @@ Where the chief executive considers that any person who is required to keep reco
 - Regulation 13(1)(b): amended, on 1 October 2001, by [regulation 12(1)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64859) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 13(3)(c): substituted, on 1 October 2001, by [regulation 12(2)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64859) Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
 - Regulation 13(3)(d): substituted, on 4 December 1997, by [regulation 4](../1997/290-fisheries-recordkeeping-amendment-regulations-1997.md#DLM241420) of the Fisheries (Recordkeeping) Amendment Regulations 1997 (SR 1997/290).
-- Regulation 13(3)(d): amended, on 1 October 2001, by [regulation 12(3)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64859) of the Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189).
+- Regulation 13(3)(d): amended, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 - Regulation 13(3)(h): added, on 1 October 1991, by regulation 3 of the Fisheries (Recordkeeping) Regulations 1990, Amendment No 1 (SR 1991/157).
 - Regulation 13(3)(i): substituted, on 1 October 2004, by [regulation 3](../2004/285-fisheries-recordkeeping-amendment-regulations-2004.md#DLM285302) of the Fisheries (Recordkeeping) Amendment Regulations 2004 (SR 2004/285).
+- Regulation 13(3)(i): amended, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 
 </details>
 
@@ -523,7 +525,7 @@ A licensed fish receiver who is licensed to export fish shall retain for the pur
 
 - (a) records of accounting codes:
 - (b) accounting instruction manuals:
-- (c) where the accounting system is computerised, the programme documentation which describes the accounting system used in each financial year.
+- (c) where the accounting system is computerised, the programme documentation that describes the accounting system used in each financial year.
 
 (2) Where a licensed fish receiver is also a quota holder or a permit holder or an annual catch entitlement owner, the accounting system and records for the licensed fish receiver’s catching function shall be kept distinct from those for the fish receiving and handling function.
 
@@ -532,7 +534,7 @@ A licensed fish receiver who is licensed to export fish shall retain for the pur
 - (a) may be necessary to allow adequate identification of any fish or particulars relating to fish for the purposes of these regulations; and
 - (b) are reasonable in the light of, and do not exceed the requirements of, sound commercial practice.
 
-(4) The chief executive may—
+(4) The chief executive may,—
 
 - (a) on application by a licensed fish receiver, approve a variation in any requirement made under subclause (3), provided a recognised method of accounting is used to achieve the same ends as the method proposed under that subclause:
 - (b) at any time withdraw a requirement under that subclause.
@@ -572,7 +574,7 @@ A licensed fish receiver who is licensed to export fish shall retain for the pur
 
 - (a) all sales made by the licensed fish receiver, whether the consideration is in cash or otherwise, shall be recorded on an appropriate source document:
 - (b) the licensed fish receiver’s sales system shall provide for adequate identification of the source, species, state, weight, and price of all sales of fish:
-- (c) the systems operated by the licensed fish receiver shall provide an adequate audit trial that links sales records to bank and general ledger accounts, with payments for sales of fish clearly distinguished from other payments:
+- (c) the systems operated by the licensed fish receiver shall provide an adequate audit trail that links sales records to bank and general ledger accounts, with payments for sales of fish clearly distinguished from other payments:
 - (d) records in relation to all fish sold under the heading of bait shall clearly identify the species, state, and weight of such fish:
 - (e) records in relation to any species of fish (other than offal) that is dumped or disposed of by any means other than sale shall record the date, species, state, and weight of the fish.
 
@@ -877,54 +879,27 @@ the chief executive may exempt any person or class of persons from the need to c
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 August 1990.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Recordkeeping) Regulations 1990. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Recordkeeping) Regulations 1990 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
