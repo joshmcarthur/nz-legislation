@@ -10,9 +10,9 @@ gazetted: "2002-02-14"
 
 # Accident Compensation (Ancillary Services) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 October 2017
 
 Silvia Cartwright, Governor-General
 
@@ -252,7 +252,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 #### 11 Non-emergency other transport
 
-(1) In this regulation, **other transport** (such as a taxi, hire car, non-scheduled shuttle, or non-scheduled water taxi) means transport other than transport to which any of [regulations 7 to 10](#DLM109354) applies.
+(1) In this regulation, **other transport** (such as a taxi or other non-scheduled passenger service) means transport other than transport to which any of [regulations 7 to 10](#DLM109354) applies.
 
 (2) The Corporation is liable to pay 29 cents per kilometre towards the cost of other transport to rehabilitation, to the extent specified in subclause (3), if—
 
@@ -286,6 +286,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Regulation 11(2): amended, on 1 October 2010, by [regulation 6(1)](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236518) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
 - Regulation 11(2)(c)(i): amended, on 1 October 2010, by [regulation 6(2)](../2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md#DLM3236518) of the Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010 (SR 2010/328).
 
@@ -435,6 +436,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 [Accident Compensation (Ancillary Services) Amendment Regulations 2014](../2014/29-accident-compensation-ancillary-services-amendment-regulations-2014.md#DLM5935600) (LI 2014/29)
 
