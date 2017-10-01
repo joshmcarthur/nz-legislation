@@ -10,9 +10,9 @@ gazetted: "1997-11-06"
 
 # Fisheries (Licensed Fish Receivers) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/291/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 October 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -128,7 +128,7 @@ Every application for a fish receiver’s licence must be made to the chief exec
 
 (1) The chief executive must issue a fish receiver’s licence to an applicant if—
 
-- (a) the applicant has produced all, or in the opinion of the chief executive, a sufficient amount of the information required under [regulation 5](#DLM241474); and
+- (a) the applicant has produced all or, in the opinion of the chief executive, a sufficient amount of the information required under [regulation 5](#DLM241474); and
 - (b) the chief executive is satisfied that the applicant is operating or intends to operate a fish receiving business.
 
 (2) Notwithstanding subclause (1), the chief executive may not issue a fish receiver’s licence to an applicant if the chief executive is satisfied that—
@@ -238,9 +238,7 @@ Every fish receiver’s licence continues to have effect until the licence is re
 - (a) the holder or any person involved in the management of a fish receiving operation has been convicted of any offence involving fish; or
 - (b) the circumstances of the fish receiving operations or the persons involved have so changed that if the holder were to apply for the licence that licence would not be granted; or
 - (c) the holder has contravened or failed to comply with any condition imposed on the licence under [regulation 6(3)](#DLM241478); or
-- (d) the holder has failed as required by the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md), to complete and provide,—
-  - (i) an annual licensed fish receiver licence confirmation form; or
-  - (ii) any report or return.
+- (d) the holder has failed to provide any report required by the [Fisheries (Reporting) Regulations 2017](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324100).
 
 (2) In considering whether or not to revoke a licence under subclause (1)(a), the chief executive is to have regard to—
 
@@ -261,7 +259,7 @@ Every fish receiver’s licence continues to have effect until the licence is re
 - Regulation 10(1)(a): amended, on 1 October 2001, by [regulation 11(4)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79674) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256) .
 - Regulation 10(1)(b): amended, on 1 October 2001, by [regulation 11(3)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79674) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 - Regulation 10(1)(c): amended, on 1 October 2001, by [regulation 11(5)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79674) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
-- Regulation 10(1)(d): added, on 1 October 2001, by [regulation 11(5)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79674) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
+- Regulation 10(1)(d): replaced, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 - Regulation 10(2): amended, on 1 October 2001, by [regulation 11(6)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79674) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 - Regulation 10(3): amended, on 1 October 2001, by [regulation 11(6)](../2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md#DLM79674) of the Fisheries (Licensed Fish Receivers) Amendment Regulations 2001 (SR 2001/256).
 
@@ -507,6 +505,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211)
 
 Food Act 2014 (2014 No 32): [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621)
 
