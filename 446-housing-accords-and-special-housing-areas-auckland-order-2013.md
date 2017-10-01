@@ -10,9 +10,9 @@ gazetted: "2013-10-31"
 
 # Housing Accords and Special Housing Areas (Auckland) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/446/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/446/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2014
+**Version as at:** 1 October 2017
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Housing Accords and Special Housing Areas (Auckland) Order 2013: revoked, on 1 October 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md) of the Housing Accords and Special Housing Areas Orders Revocation Order 2017 (LI 2017/240).
+
+</details>
 
 Pursuant to [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the Housing Accords and Special Housing Areas Act 2013, His Excellency the Governor-General makes the following order, acting—
 
@@ -312,9 +318,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Alexander Crescent special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less)** |
+| --- | --- | --- |
 | That part of Lot 5 DP 13368 that is not zoned for public open space in the proposed Auckland combined plan | 105D/199 | 6.8488 hectares |
 | Lot 2 DP 175327 | 105D/199 | 1.2824 hectares |
 
@@ -467,9 +472,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Beach Haven Cluster special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 3 DP 46069 | NA1658/23 | 0.0811 |
 | Lot 8 DP 454483 | CT-583544 | 0.0400 |
 | Lot 7 DP 454483 | CT-583543 | 0.0400 |
@@ -606,9 +610,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Bedford Street, Parnell special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 12 DP 31615 | NA43A/258 | 0.0493 |
 | Lot 11 DP 31615 | NA43A/257 | 0.0491 |
 | Lot 10 DP 31615 | NA43A/256 | 0.0481 |
@@ -769,9 +772,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Bristol Road, Mt Roskill special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 4 DP 117344 | NA66D/115 | 0.0823 |
 | Lot 1 DP 198423 | NA127B/222 | 0.0552 |
 | Lot 2 DP 198423 | NA127B/223 | 0.0415 |
@@ -886,9 +888,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Coburg Street, Henderson special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 8 DP 72149 | NA28B/1296 | 0.0674 |
 | Lot 9 DP 72149 | NA28B/1297 | 0.0928 |
 | Lot 10 DP 72149 | NA28B/1298 | 0.0921 |
@@ -947,9 +948,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Crows Road, Swanson special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 3 DP 189404 | CT-119B/554 | 2.4448 |
 | Lot 2 DP 70085 | CT-25D/870 | 11.9409 |
 | Lot 2 DP 68044 | CT-23C/355 | 6.7987 |
@@ -994,9 +994,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Denver Avenue, Henderson special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 24 DP 91502 | NA56A/50 | 0.0953 |
 | Lot 23 DP 91502 | NA48A/216 | 0.0659 |
 | Lot 22 DP 91502 | NA48A/215 | 0.0748 |
@@ -1035,9 +1034,8 @@ All of the land in Albany East that is zoned Mixed Housing Urban, Mixed Housing 
 
 ##### *Description of area declared to be Flat Bush Murphys Road special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less)** |
+| --- | --- | --- |
 | LOT 2 DP 177540 | 109C/89 | 1.9101 hectares |
 | LOT 9 DP 54823 | 6A/1031, NA6A/1027 | 4.0605 hectares |
 | LOT 2 DP 54823 | 6A/1020 | 4.0539 hectares |
@@ -1405,9 +1403,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Haverstock Road, Sandringham special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 15 DP 45495 | CT-49C/850 | 0.2266 |
 | Lot 14 DP 45495 | CT-49C/849 | 0.1252 |
 | Lot 13 DP 45495 | CT-49C/848 | 0.2223 |
@@ -1703,9 +1700,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Hulme Place, Henderson special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 3 DP 183860 | CT-114D/678 | 0.2165 |
 | Lot 4 DP 183860 | CT-114D/679 | 0.1825 |
 | Lot 2 DP 362606 | CT-255450 | 1.4396 |
@@ -1782,9 +1778,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Huapai Triangle special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less)** |
+| --- | --- | --- |
 | Lot 2 DP 318693 | CT 73234 | 4.2206 hectares |
 | Lot 4 DP 116044 | CT 66A/202 | 4.3615 hectares |
 | Lot 5 DP 116044 | CT 66A/203 | 4.379 hectares |
@@ -1839,9 +1834,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Jordan Avenue, Onehunga special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 17 DP 47382 |  | 0.0187 |
 | Lot 16 DP 47382 |  | 0.0218 |
 | Lot 8 DP 47382 | CT-16A/301 | 0.1120 |
@@ -1993,9 +1987,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Kohimarama Road, Kohimarama special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 1 DP 332284 | CT-132397, CT-312220 (Leasehold) | 3.0770 |
 | Lot 51 DP 163242 | CT-98B/894 | 0.0451 |
 
@@ -2092,9 +2085,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Massey Cluster special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 32 DP 81509 | NA38B/545 | 0.0737 |
 | Lot 1 DP 81956 | NA38C/959 | 0.0748 |
 | Lot 2 DP 81956 | NA38C/960 | 0.1180 |
@@ -2156,9 +2148,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be McWhirter Block special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less)** |
+| --- | --- | --- |
 | Lot 2 DP 421151 | CT 480844 | 2.013 hectares |
 | Lot 1 DP 421151 | CT 480843 | 2.8791 hectares |
 | Lot 12 DP 421151 | CT 481770 | 0.4139 hectares |
@@ -2201,9 +2192,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Meadowbank Cluster special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 1 DP 191295 | NA121A/194 | 0.0627 |
 | Lot 2 DP 191295 | NA121A/195 | 0.0640 |
 | Lot 89 DP 41498 | NA45A/525 | 0.0612 |
@@ -2260,9 +2250,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Mt Albert Cluster special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 2 DP 38258 | NA43A/56 | 0.0519 |
 | Lot 3 DP 38258 | NA43A/57 | 0.0554 |
 | Lot 1 DP 189807 | NA119C/404 | 0.0430 |
@@ -2316,9 +2305,8 @@ and including Pt Lot 31 Blk 2 DP 242 and Pt Lot 1 Blk 2 DP 242.
 
 ##### *Description of area declared to be Mt Roskill Cluster special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 1 DP 198085 | NA127A/502 | 0.0662 |
 | Lot 2 DP 198085 | NA127A/503 | 0.0522 |
 | Lot 1 DP 198084 | NA127A/500 | 0.0637 |
@@ -2442,9 +2430,8 @@ but excluding—
 
 ##### *Description of area declared to be New Windsor Cluster special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 27 DP 39320 | NA22C/153 | 0.0840 |
 | Lot 26 DP 39320 | NA22C/152 | 0.0974 |
 | Lot 25 DP 39320 | NA22C/151 | 0.0981 |
@@ -2500,9 +2487,8 @@ but excluding—
 
 ##### *Description of area declared to be Northcote Road, Takapuna special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 68 DP 8306 | CT-838/240 | 0.1011 |
 | Lot 67 DP 8306 | CT-838/240 | 0.1011 |
 | Lot 66 DP 8306 | CT-838/240 | 0.1011 |
@@ -4549,9 +4535,8 @@ All of the land in Northcote that is zoned Terrace Housing and Apartment Buildin
 
 ##### *Description of area declared to be Orakei Cluster special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 1 DP 47143 | NA46C/1409 | 0.1586 |
 | Lot 2 DP 47143 | NA46C/1410 | 0.1722 |
 | Lot 1 DP 180110 | CT-131B/520, CT-131B/521, CT-131B/522, CT-131B/523, CT-131B/524, CT-131B/519, CT-131B/518, CT-131B/517 | 0.2522 |
@@ -4620,9 +4605,8 @@ All of the land in Northcote that is zoned Terrace Housing and Apartment Buildin
 
 ##### *Description of area declared to be Orakei–Ngati Whatua special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less)** |
+| --- | --- | --- |
 | Lot 1 DP 119609 | CT 68D/271 | 944 m<sup>2</sup> |
 | Lot 2 DP 119609 | CT 68D/272 | 521 m<sup>2</sup> |
 | Lot 3 DP 119609 | CT 68D/273 | 507 m<sup>2</sup> |
@@ -4663,9 +4647,8 @@ All of the land in Northcote that is zoned Terrace Housing and Apartment Buildin
 
 ##### *Description of area declared to be Orakei–Ngati Whatua special housing area extension*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 1 DP 205259 | CT-557120 | 0.0146 |
 | Lot 212 DP 37688 | CT-557120 | 0.1343 |
 | Lot 213 DP 37688 | CT-51C/1288, CT-51C/1289, CT-51C/1290, CT-51C/1291 | 0.1690 |
@@ -5349,9 +5332,8 @@ but excluding Lot 1 DP 183540.
 
 ##### *Description of area declared to be St Marks Road, Remuera special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 1 DP 51650 | CT-58B/945 | 0.1317 |
 | Allot 39 sect 11 SBRS of Auckland | CT-69C/654, CT-69C/655, CT-69C/656 | 0.0113 |
 | Lot 1 DP 44832 | CT-69C/654, CT-69C/655, CT-69C/656 | 0.0895 |
@@ -5400,9 +5382,8 @@ but excluding Lot 1 DP 183540.
 
 ##### *Description of area declared to be Surrey Crescent, Grey Lynn special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 14 DP 21100 | NA2029/80 | 0.0647 |
 | Lot 16 DP 21100 | NA2029/80 | 0.0546 |
 | Lot 15 DP 21100 | NA2029/80 | 0.0587 |
@@ -5540,9 +5521,8 @@ All of the land in Takanini that is zoned Mixed Housing Urban, Mixed Housing Sub
 
 ##### *Description of area declared to be Tuata Street, One Tree Hill special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 2 DP 116751 | NA66B/829 | 0.8572 |
 | Lot 2 DP 443129 | CT-553659 | 0.1481 |
 | Lot 1 DP 196317 | NA124C/401 | 0.0588 |
@@ -5595,9 +5575,8 @@ All of the land in Takanini that is zoned Mixed Housing Urban, Mixed Housing Sub
 
 ##### *Description of area declared to be Walmsley Road, Mangere special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 1 DP 99764 | NA54B/1350 | 0.1051 |
 | Lot 1 DP 424026 | 494010 | 0.4605 |
 | Lot 1 DP 59658 | 14C/793 | 0.1765 |
@@ -5712,9 +5691,8 @@ The land in Waterview that is zoned Mixed Housing Suburban in the proposed Auckl
 
 ##### *Description of area declared to be Wesley College special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less)** |
+| --- | --- | --- |
 | Lot 2 DP 211133 | CT 139B/257 | 42.2143 hectares |
 | Lot 6 DEEDS 188 | CT 770/239 | 4.148 hectares |
 | Part Lot 7 DEEDS 188 | CT 31D/122, CT-615874 | 5.5484 hectares |
@@ -5770,9 +5748,8 @@ The land in Waterview that is zoned Mixed Housing Suburban in the proposed Auckl
 
 ##### *Description of area declared to be Wesley College, Paerata special housing area extension*
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** |  | **Land area (more or less) (ha)** |
+| --- | --- | --- | --- |
 | Lot 10 DP 148431 | CT-88B/257 |  | 4.7100 |
 | Lot 1 DP 211133 | CT-139B/256 |  | 2.0000 |
 | Pt Lot 1 DP 49602 | CT-13A/888 |  | 2.4048 |
@@ -5859,9 +5836,8 @@ The land in Waterview that is zoned Mixed Housing Suburban in the proposed Auckl
 
 ##### *Description of area declared to be Whenuapai Village, Whenuapai special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Lot 4 DP 53740 | CT-6B/1265 | 4.7391 |
 | Lot 1 DP 53740 | CT-6B/1262 | 4.0549 |
 | Lot 2 DP 53740 | CT-6B/1262 | 4.0539 |
@@ -5911,9 +5887,8 @@ The land in Waterview that is zoned Mixed Housing Suburban in the proposed Auckl
 
 ##### *Description of area declared to be Wilsher Village, Henderson special housing area*
 
-|  |  |  |
-| --- | --- | --- |
 | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+| --- | --- | --- |
 | Pt Section 8 Plumer HAM | CT-238/27 | 0.3035 |
 | Pt Section 8 Plumer HAM | CT-278/170 | 0.1942 |
 | Lot 1 DP 56094S | CT-9B/857 | 0.0162 |
@@ -5962,6 +5937,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Housing Accords and Special Housing Areas Orders Revocation Order 2017 (LI 2017/240): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md)
 
 [Housing Accords and Special Housing Areas (Auckland) Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) (LI 2014/219)
 
