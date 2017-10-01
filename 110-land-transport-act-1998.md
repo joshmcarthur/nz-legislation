@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 October 2017
 
 **Assent:** 8 December 1998
 
@@ -93,8 +93,6 @@ An Act—
 
 **approved provider**, in relation to alcohol interlock devices, means a person approved by the Agency to install, maintain, or remove alcohol interlock devices
 
-**approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Agency under this Act, the regulations, or the rules
-
 **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
 **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
@@ -134,7 +132,7 @@ An Act—
 
 **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
 
-**control**, in relation to a transport service or a proposed or approved taxi organisation, means direct or indirect control of the management of the whole or part of the transport service or taxi organisation by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service or taxi organisation that gives the person a significant influence on the operation of the whole or part of the service or organisation (whether or not other persons are also involved)
+**control**, in relation to a transport service, means direct or indirect control of the management of the whole or part of the transport service by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service that gives the person a significant influence on the operation of the whole or part of the service (whether or not other persons are also involved)
 
 **court** means the District Court
 
@@ -190,6 +188,21 @@ An Act—
 **evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
 
 **evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
+
+**facilitate**, in relation to a small passenger service,—
+
+- (a) means to enable drivers and passengers to connect by electronic or any other means (for example, by telephone, Internet site, application, or software); but
+- (b) does not include the mere provision of an answering or call centre service
+
+**facilitated cost-sharing arrangement** means a small passenger service that is facilitated by a facilitator (whether or not the facilitator is paid) under which a passenger is carried in return for the driver’s costs being reimbursed, which costs—
+
+- (a) may be up to a maximum amount per kilometre set by the Minister by notice in the *Gazette* (for example, the costs of fuel and reasonable vehicle wear and tear); but
+- (b) may not include—
+  - (i) payment for the driver’s driving or travelling time; or
+  - (ii) any infringement fee incurred in the course of the journey; or
+  - (iii) registration and licensing costs for the driver or the driver’s vehicle
+
+**facilitator** means a person who facilitates a small passenger service
 
 **financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July and ending with the close of 30 June
 
@@ -255,6 +268,10 @@ An Act—
 - (c) an infringement offence specified in regulations made under this Act:
 - (ca) a toll offence:
 - (d) any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence)
+
+**large passenger service** means a passenger service provided in a large passenger service vehicle
+
+**large passenger service licence** means a licence granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A that authorises its holder to carry on a large passenger service
 
 **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
@@ -399,6 +416,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 - (b) includes the carriage of passengers on any road—
   - (i) that involves a specific charge on passengers for transport, including part payments to cover fuel and donations (which are expected as a condition of carriage); or
   - (ii) by a person or an organisation that is funded by another person or organisation specifically for the provision of transport; or
+  - (iia) after a connection between a passenger and a small passenger service facilitated by a facilitator; or
   - (iii) in which the carriage of passengers is an integral part of, or reasonably necessary to provide, another service or activity (other than a transport service) for which payment is made; or
   - (iv) in which the carriage of passengers is made using the vehicle provided by one of the passengers and the driver is paid for the carriage; or
   - (v) that involves the letting on hire of a vehicle by a person who drives the vehicle or provides a driver for the vehicle if, during the hiring, the vehicle is used for the carriage of passengers; but
@@ -406,8 +424,6 @@ in which case **owner** means the person who, but for the bailment or letting on
   - (i) private ambulance services provided by organisations primarily for their employees, being ambulance services that are available to the general public in an emergency only when public ambulance services cannot provide a service; or
   - (ii) any service using a vehicle that is specified as an exempt passenger service vehicle in the regulations or the rules; or
   - (iii) any service specified as an exempt passenger service in the regulations or the rules
-
-**passenger service licence** means a licence granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A that authorises its holder to carry on a passenger service
 
 **passenger service vehicle**—
 
@@ -514,6 +530,11 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **rental service vehicle** means a vehicle used or available for use in a rental service for letting on hire for the carriage of passengers or goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include a vehicle specified as an exempt vehicle in this Act or the regulations or the rules
 
+**representative** means an agent authorised by a small passenger service operator to—
+
+- (a) engage with the Agency on matters relating to the operator’s compliance with the relevant requirements of this Act, the regulations, and the rules; and
+- (b) accept service of legal documents on behalf of the operator
+
 **responsible clinician** has the same meaning as it has in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **rest time** means all time that—
@@ -549,6 +570,20 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **site**, in [section 147](#DLM435170), means a site where a dynamic axle weigher is used
 
+**small passenger service** means a passenger service provided in—
+
+- (a) a small passenger service vehicle; or
+- (b) a vehicle designed or adapted to carry 12 or fewer persons (including the driver) that is provided by one of the passengers being carried; or
+- (c) a vehicle designed or adapted to carry 12 or fewer persons (including the driver) that is being used in a facilitated cost-sharing arrangement
+
+**small passenger service licence** means a licence granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A that authorises its holder to carry on or facilitate a small passenger service
+
+**small passenger service operator**—
+
+- (a) means a person who carries on a small passenger service; and
+- (b) includes a facilitator; but
+- (c) does not include any other person who is a driver in the small passenger service or who otherwise assists in the small passenger service
+
 **small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
 
 **special vehicle lane** has the meaning given to it in clause 1.6 of the [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187)
@@ -565,14 +600,6 @@ in which case **owner** means the person who, but for the bailment or letting on
 - (b) any offence specified as a stationary vehicle offence in regulations made under this Act
 
 **storage provider** means a person who stores vehicles impounded under this Act
-
-**taxi** means a motor vehicle that is—
-
-- (a) a small passenger service vehicle; and
-- (b) fitted with a sign on its roof displaying the word “taxi” and any other signs required by the regulations or the rules; and
-- (c) in use or available for use for hire or reward for the carriage of passengers other than on defined routes
-
-**taxi service** means a passenger service carried on by means of a taxi or taxis
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -608,11 +635,16 @@ used on a road for the purpose of traffic control
 **transport service licence** means any of the following licences granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A:
 
 - (a) a goods service licence:
-- (b) a passenger service licence:
+- (b) a large passenger service licence:
 - (c) a rental service licence:
-- (d) a vehicle recovery service licence
+- (d) a small passenger service licence:
+- (e) a vehicle recovery service licence
 
-**transport service operator** means a person who carries on a transport service, whether or not that person employs personnel to assist in doing so on its behalf; but does not include those personnel
+**transport service operator**—
+
+- (a) means a person who carries on a transport service; and
+- (b) includes, in relation to a small passenger service, a facilitator; but
+- (c) does not include any other person who is a driver in the transport service or who otherwise assists in the transport service
 
 **transport service vehicle** means any goods service vehicle, passenger service vehicle, rental service vehicle, or vehicle recovery service vehicle; but does not include—
 
@@ -722,8 +754,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **alcohol interlock device**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **alcohol interlock licence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **approved provider**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **approved taxi organisation**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **approved taxi organisation**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **approved taxi organisation**: repealed, on 1 October 2017, by [section 61(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **assessment centre**: amended, on 11 August 2017, by [section 89(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **blood specimen collecting instrument**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -736,6 +767,9 @@ used on a road for the purpose of traffic control
 - Section 2(1) **compulsory impairment test**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **conclusive evidential breath-testing device**: repealed, on 29 December 2001, by [section 4(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) **control**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **control**: amended, on 1 October 2017, by [section 61(2)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **control**: amended, on 1 October 2017, by [section 61(2)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **control**: amended, on 1 October 2017, by [section 61(2)(c)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **controlled drug**: repealed (without coming into force), on 1 November 2009, by [section 4(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **cruising**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -752,6 +786,10 @@ used on a road for the purpose of traffic control
 - Section 2(1) **enforcement authority** paragraph (d): substituted, on 10 May 2011, by [section 4(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **facilitate**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **facilitated cost-sharing arrangement**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **facilitated cost-sharing arrangement**: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md#DLM7445906) of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
+- Section 2(1) **facilitator**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **financial year**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **fire brigade**: replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) **goods service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -778,6 +816,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **land transport register** paragraph (a): amended, on 1 October 2007, by [section 4(7)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **land transport register** paragraph (a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **land transport register** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **large passenger service**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **large passenger service licence**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **large passenger service vehicle**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **licensed** paragraph (b): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -818,8 +858,9 @@ used on a road for the purpose of traffic control
 - Section 2(1) **parking warden**: amended, on 10 May 2011, by [section 4(7)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **parking warden** second definition: repealed, on 11 August 2017, by [section 89(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **passenger service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **passenger service** paragraph (b)(iia): inserted, on 1 October 2017, by [section 61(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **passenger service** paragraph (b)(iii): amended, on 10 May 2011, by [section 4(8)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **passenger service licence**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **passenger service licence**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **passenger service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **performance agreement**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **permanent speed limit**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -851,19 +892,23 @@ used on a road for the purpose of traffic control
 - Section 2(1) **rental service** paragraph (b): amended, on 11 August 2017, by [section 46(8)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **rental service licence**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rental service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **representative**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **rest time**: inserted, on 1 October 2007, by [section 4(5)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **road** paragraph (e): amended, on 10 May 2011, by [section 4(11)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **Science Minister**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2(1) **service**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **service charter**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) **small passenger service**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **small passenger service licence**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **small passenger service operator**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **small passenger service vehicle**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **special vehicle lane**: inserted, on 28 June 2006, by [section 4(2)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **speed limit**: amended, on 10 May 2011, by [section 4(12)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **speed limit**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **speed limit**: amended, on 19 December 2001, by [section 4(3)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) **stationary vehicle offence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **taxi**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **taxi service**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **taxi**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **taxi service**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **toll**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **toll offence**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -874,8 +919,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **transport service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **transport service** paragraph (b)(i): substituted, on 10 May 2011, by [section 4(13)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **transport service driver**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **transport service licence**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **transport service operator**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **transport service licence**: replaced, on 1 October 2017, by [section 61(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **transport service operator**: replaced, on 1 October 2017, by [section 61(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **transport service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **transport service vehicle** paragraph (a): substituted, on 10 May 2011, by [section 4(14)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **transport service vehicle** paragraph (f): amended, on 10 May 2011, by [section 4(15)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -2194,22 +2239,38 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 (1) A holder of a transport service licence must ensure that—
 
-- (a) every vehicle to be used in connection with the service is maintained in a fit and proper condition and that the requirements of any Act, regulation, or rule made for this purpose are met:
-- (b) no vehicle is used in connection with the service unless and until all fees payable in respect of the vehicle and the service under any Act, regulation, or bylaw have been duly paid or appropriate arrangements have been made for payment.
+- (a) every vehicle to be used in the service is maintained in a fit and proper condition and that the requirements of any Act, regulation, or rule made for this purpose are met:
+- (b) no vehicle is used in the service unless and until all fees payable in respect of the vehicle and the service under any Act, regulation, or bylaw have been duly paid or appropriate arrangements have been made for payment.
 
-(2) The holder of any transport service licence must, whenever required to do so by the Agency, present for inspection any vehicle that is used in the service.
+(2) The holder of any transport service licence must, whenever required to do so by the Agency, present for inspection any transport service vehicle used in the service.
+
+(2A) The driver of a small passenger service vehicle must, whenever required to do so by the Agency, present the vehicle for inspection.
 
 (3) No evidence of vehicle inspection may be issued in respect of a transport service vehicle unless the person issuing the evidence of vehicle inspection has been notified of the transport service licence number under which the vehicle is being operated.
 
 (4) No person may use a transport service vehicle if that vehicle has suffered serious damage until the vehicle has been inspected and passed as being safe by a person authorised by the Agency, or the owner of the vehicle has been informed by such a person that the vehicle is not to be inspected.
+
+(5) Nothing in subsection (1), (3), or (4) applies to a vehicle used in a small passenger service.
+
+(6) Nothing in this section applies to—
+
+- (a) the facilitator of a facilitated cost-sharing arrangement; or
+- (b) a vehicle used in a facilitated cost-sharing arrangement; or
+- (c) a vehicle designed or adapted to carry 12 or fewer persons (including the driver) provided by one of the passengers being carried.
 
 1989 No 74 [ss 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30A(1)(a): amended, on 1 October 2017, by [section 62(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30A(1)(b): amended, on 1 October 2017, by [section 62(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30A(2): amended, on 1 October 2017, by [section 62(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30A(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30A(2A): inserted, on 1 October 2017, by [section 62(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30A(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30A(5): inserted, on 1 October 2017, by [section 62(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30A(6): inserted, on 1 October 2017, by [section 62(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960857) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2217,17 +2278,13 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 #### 30B Provision of identification information in Braille
 
-The holder of a transport service licence under which a taxi is operated and the driver of that taxi must, in accordance with any regulations or rules, ensure that the following identification information is provided in Braille:
-
-- (a) the name of the approved taxi organisation; and
-- (b) the unique fleet number assigned to the taxi; and
-- (c) the approved taxi organisation's telephone number for complaints.
-
 <details><summary>Amendment history</summary>
 
-- Section 30B: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30B: repealed, on 1 October 2017, by [section 63](../2017/34-land-transport-amendment-act-2017.md#DLM6960858) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM434591"></a>
 
@@ -2290,9 +2347,9 @@ The holder of a transport service licence under which a taxi is operated and the
 
 <a id="DLM434594"></a>
 
-#### 30D Additional criteria for small passenger service vehicles and vehicle recovery service
+#### 30D Additional criteria for small passenger service and vehicle recovery service
 
-Without in any way limiting the matters that the Agency may consider under [section 30C(2)](#DLM434593), when the Agency is assessing whether or not a person is a fit and proper person in relation to any passenger service involving the use of small passenger service vehicles, or to any vehicle recovery service, the Agency must consider, in particular,—
+Without in any way limiting the matters that the Agency may consider under [section 30C(2)](#DLM434593), when the Agency is assessing whether or not a person is a fit and proper person in relation to any small passenger service, or to any vehicle recovery service, the Agency must consider, in particular,—
 
 - (a) any history of serious behavioural problems:
 - (b) any offending in respect of offences of violence, sexual offences, drugs offences, arms offences, or offences involving organised criminal activities:
@@ -2305,15 +2362,17 @@ Without in any way limiting the matters that the Agency may consider under [sect
 <details><summary>Amendment history</summary>
 
 - Section 30D: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30D heading: amended, on 1 October 2017, by [section 64(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960859) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30D: amended, on 1 October 2017, by [section 64(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960859) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30D: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
 <a id="DLM434595"></a>
 
-#### 30E Additional criteria for large passenger service vehicles
+#### 30E Additional criteria for large passenger service
 
-Without in any way limiting the matters that the Agency may have regard to under [section 30C(2)](#DLM434593), when the Agency is assessing whether or not a person is a fit and proper person in relation to any passenger service involving the use of large passenger service vehicles, the Agency must consider, in particular,—
+Without in any way limiting the matters that the Agency may have regard to under [section 30C(2)](#DLM434593), when the Agency is assessing whether or not a person is a fit and proper person in relation to any large passenger service, the Agency must consider, in particular,—
 
 - (a) any history of serious behavioural problems that indicate a propensity for violence:
 - (b) any offending in respect of offences of violence or sexual offences:
@@ -2324,6 +2383,8 @@ Without in any way limiting the matters that the Agency may have regard to under
 <details><summary>Amendment history</summary>
 
 - Section 30E: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30E heading: amended, on 1 October 2017, by [section 65(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960860) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30E: amended, on 1 October 2017, by [section 65(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960860) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30E: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2428,18 +2489,19 @@ If the Agency proposes to take into account any information that is or may be pr
 
 <a id="DLM434602"></a>
 
-#### 30J Transport service operators may not carry on certain transport services unless licensed to do so
+#### 30J Transport service operators must be licensed
 
-A transport service operator may not carry on any of the following transport services unless licensed to do so:
+A transport service operator may not carry on (or, in relation to a small passenger service operator, facilitate) any of the following transport services unless licensed to do so:
 
-- (a) goods service:
-- (b) passenger service:
-- (c) rental service:
-- (d) vehicle recovery service.
+- (a) a goods service:
+- (b) a large passenger service:
+- (c) a rental service:
+- (d) a small passenger service:
+- (e) a vehicle recovery service.
 
 <details><summary>Amendment history</summary>
 
-- Section 30J: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30J: replaced, on 1 October 2017, by [section 66](../2017/34-land-transport-amendment-act-2017.md#DLM6960861) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2469,27 +2531,35 @@ A transport service operator may not carry on any of the following transport ser
 (1) After considering an application for a transport service licence, the Agency may grant the licence only if the Agency is satisfied that—
 
 - (a) the applicant is a fit and proper person to hold a transport service licence; and
-- (b) any person who is to have, or is likely to have, control or involvement in the operation of the transport service is a fit and proper person to have such control or involvement; and
-- (c) the applicant or any person who is to have control of the service is the holder of the appropriate certificate (if any) required by the regulations or the rules; and
-- (d) all relevant requirements of this Act, the regulations, and the rules have been complied with.
+- (b) any person who is to have, or is likely to have, control of the transport service is a fit and proper person to have such control; and
+- (c) any representative meeting the requirements of subsection (1A)(b) is a fit and proper person to be a representative; and
+- (d) the applicant or any person who is to have control of the transport service is the holder of the appropriate certificate (if any) required by the regulations or the rules; and
+- (e) all relevant requirements of this Act, the regulations, and the rules have been complied with.
 
-(2) In determining whether or not a person is a fit and proper person to operate, control, or have an involvement in, a transport service, the Agency must consider the matters specified in [subpart 2](#DLM434591).
+(1A) The Agency may grant a small passenger service licence only if the Agency is satisfied that—
+
+- (a) a person who is to have control of the small passenger service in New Zealand lives in New Zealand; or
+- (b) the small passenger service operator has a representative who lives in New Zealand.
+
+(2) In determining whether or not a person is a fit and proper person in relation to any transport service, the Agency must consider the matters specified in [subpart 2](#DLM434591).
 
 (3) [Subpart 5](#DLM434615) applies to a decision not to grant a transport service licence.
 
-1989 No 74 [s 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), (2)
+1989 No 74 [s 8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30L: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30L(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30L(1): replaced, on 1 October 2017, by [section 67(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960863) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30L(1A): inserted, on 1 October 2017, by [section 67(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960863) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30L(2): amended, on 1 October 2017, by [section 67(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960863) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30L(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
 
 <a id="DLM434605"></a>
 
-#### 30M Conditions of transport service licences
+#### 30M Conditions of goods service licence
 
 Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence on such conditions as the Agency may specify on the licence or in writing to the holder if the applicant applies for a goods service licence and the Agency—
 
@@ -2503,6 +2573,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 <details><summary>Amendment history</summary>
 
 - Section 30M: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30M heading: amended, on 1 October 2017, by [section 68](../2017/34-land-transport-amendment-act-2017.md#DLM6960864) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30M: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2561,53 +2632,40 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 <a id="DLM434608"></a>
 
-#### 30P Agency may grant applications for approved taxi organisations
+#### 30P Driver must have or drive under transport service licence
 
-(1) The Agency may grant an application by a person or an organisation to be an approved taxi organisation.
+A transport service driver must, when using a vehicle in a transport service,—
 
-(2) An application by a person or organisation to be an approved taxi organisation must be made in accordance with the regulations or the rules.
-
-(3) An approved taxi organisation must comply with the requirements relating to an approved taxi organisation specified in the regulations or the rules.
-
-(4) A holder of a passenger service licence may not operate a taxi service under that licence unless the licence holder is a member of an approved taxi organisation.
-
-1989 No 74 [ss 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+- (a) have the relevant transport service licence; or
+- (b) drive on behalf of the holder of the relevant transport service licence; or
+- (c) have been facilitated to connect with passengers by a facilitator who holds a small passenger service licence.
 
 <details><summary>Amendment history</summary>
 
-- Section 30P: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30P heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30P(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30P: replaced, on 1 October 2017, by [section 69](../2017/34-land-transport-amendment-act-2017.md#DLM6960865) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
 <a id="DLM434609"></a>
 
-#### 30Q Circumstances in which Agency must grant applications for approved taxi organisations
+#### 30Q Records to be kept by facilitator of facilitated cost-sharing arrangement
 
-(1) Despite [section 30P(1)](#DLM434608), the Agency must grant an application if the Agency is satisfied that—
+(1) A facilitator of a facilitated cost-sharing arrangement must keep—
 
-- (a) the applicant is—
-  - (i) a person who holds, or has made an application for, a passenger service licence; or
-  - (ii) an organisation that represents operators of taxi services; and
-- (b) any person who will have, or is likely to have, control of the proposed taxi organisation is a fit and proper person, within the meaning of [subpart 2](#DLM434591), to have control of the proposed taxi organisation; and
-- (c) any person who will have, or is likely to have, control of the proposed taxi organisation holds the appropriate certificate (if any) required by the regulations or the rules; and
-- (d) the operating rules, rosters, and other internal operating procedures of the proposed taxi organisation are likely to provide adequate control over the proposed taxi organisation's members and their drivers; and
-- (e) the proposed taxi organisation's members and their drivers have the ability to meet the relevant requirements of the regulations and the rules; and
-- (f) the proposed taxi organisation is likely to be able to meet the relevant requirements of the regulations and the rules; and
-- (g) the signage of the proposed taxi organisation is sufficiently distinguishable from the signage of any other approved taxi organisation operating in the same area.
+- (a) all records of payments to the driver; and
+- (b) all records of payments made by passengers to the facilitator; and
+- (c) a record of the distance travelled on each trip.
 
-(2) Approval of an application includes approval of the proposed operating rules for the proposed taxi organisation.
+(2) The person who keeps the records required under subsection (1) must—
 
-(3) [Subpart 5](#DLM434615) applies to a decision not to grant an application.
+- (a) keep each record for 12 months from the date it is made; and
+- (b) make all records referred to in subsection (1) in the possession or control of that person available for immediate inspection on demand at any reasonable time by the Agency.
 
-1989 No 74 [s 21(3), (3A), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+(3) A person employed by the Agency to whom records are made available for inspection under subsection (2)(b) is entitled to make copies of those records.
 
 <details><summary>Amendment history</summary>
 
-- Section 30Q: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30Q heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30Q(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30Q: replaced, on 1 October 2017, by [section 69](../2017/34-land-transport-amendment-act-2017.md#DLM6960865) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2615,31 +2673,13 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 #### 30R Agency may revoke approval
 
-(1) The Agency may revoke any approval granted under [section 30P(1)](#DLM434608) or [section 30Q(1)](#DLM434609) if—
-
-- (a) the person or organisation has been convicted 3 times or more of an offence against this Act or the regulations; or
-- (b) the person or organisation no longer meets the criteria to be an approved taxi organisation; or
-- (c) the Agency is satisfied that the person or organisation, or any person in control of the organisation,—
-  - (i) is not a fit and proper person, within the meaning of [subpart 2](#DLM434591), to have control of an approved taxi organisation; or
-  - (ii) is not a fit and proper person to have control of an approved taxi organisation because the drivers within that approved taxi organisation have failed to maintain, in accordance with the regulations or the rules,—
-    - (A) an adequate area knowledge; or
-    - (B) an appropriate ability to communicate in the English language; or
-  - (iii) is unable to maintain adequate control over the activities of its members or their drivers in accordance with—
-    - (A) the organisation's operating rules; and
-    - (B) any relevant regulations or rules made under this Act.
-
-(2) [Subpart 5](#DLM434615) applies to a decision to revoke an approval.
-
-1989 No 74 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 30R: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30R heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30R(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30R(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30R: repealed, on 1 October 2017, by [section 69](../2017/34-land-transport-amendment-act-2017.md#DLM6960865) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM434611"></a>
 
@@ -2658,7 +2698,11 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 (1) The Agency may revoke a transport service licence if the Agency is satisfied that—
 
 - (a) the holder of the transport service licence is not a fit and proper person to be the holder of a transport service licence; or
-- (b) any person having control of the service, or any person who has an involvement in the operation of the service, is not a fit and proper person to have control of, or be involved in, the operation of the service.
+- (b) any person who has control of the transport service is not a fit and proper person to have control of the service; or
+- (c) any representative who lives in New Zealand is not a fit and proper person to be a representative; or
+- (d) any driver is not a fit and proper person.
+
+(1A) Subsection (1)(c) does not apply in relation to drivers who are facilitated to connect with passengers under a facilitated cost-sharing arrangement.
 
 (2) [Subpart 5](#DLM434615) applies to a decision to revoke a transport service licence.
 
@@ -2669,6 +2713,10 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 - Section 30S: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30S heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30S(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30S(1)(b): replaced, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30S(1)(c): inserted, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30S(1)(d): inserted, on 1 October 2017, by [section 70(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30S(1A): inserted, on 1 October 2017, by [section 70(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960868) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2676,7 +2724,7 @@ Despite [section 30L(1) and (2)](#DLM434604), the Agency may grant the licence o
 
 #### 30T Procedure Agency must follow before revoking transport service licence
 
-If the proposed revocation of a licence under this section is on the ground that a person other than the licence holder is not a fit and proper person,—
+If the proposed revocation of a licence under [section 30S](#DLM434612) is on the ground that a person other than the licence holder is not a fit and proper person,—
 
 - (a) the notice required to be given to the licence holder by [section 30W](#DLM434617) must specify the steps that the Agency will require to be taken if the licence is not to be revoked, which steps may include a requirement that the person concerned cease all involvement in the service within a specified period; and
 - (b) the licence must not be revoked where the licence holder complies with any such requirements of the Agency.
@@ -2687,6 +2735,7 @@ If the proposed revocation of a licence under this section is on the ground that
 
 - Section 30T: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30T heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30T: amended, on 1 October 2017, by [section 71](../2017/34-land-transport-amendment-act-2017.md#DLM6960869) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30T(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30T(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -2696,9 +2745,15 @@ If the proposed revocation of a licence under this section is on the ground that
 
 #### 30U Suspension of transport service licence
 
-(1) If the holder of a transport service licence, or any person who has control of the service, does not hold a certificate required by the regulations or the rules, the Agency may suspend the licence until the holder of the licence or the person who has control of the service is the holder of such a certificate.
+(1) The Agency may suspend a licence if—
 
-(2) Subject to subsection (1), any such suspension shall cease immediately upon the holder of the licence or any person having control of the service obtaining the appropriate certificate and notifying the Agency accordingly.
+- (a) the holder of a transport service licence, or any person who has control of the service, does not hold a certificate required by the regulations or the rules; or
+- (b) the holder of a small passenger service licence, or any person who has control of the service, does not comply with the applicable requirements in this Part, [Part 4B](#DLM434620), the regulations, or the rules; or
+- (c) the holder of a small passenger service licence does not have—
+  - (i) a person with control of the service in New Zealand who lives in New Zealand; or
+  - (ii) a representative who lives in New Zealand.
+
+(2) A suspension ceases immediately when the Agency is satisfied that subsection (1)(a), (b), or (c) no longer applies.
 
 (3) [Subpart 5](#DLM434615) applies to a decision to suspend a transport service licence.
 
@@ -2707,8 +2762,8 @@ If the proposed revocation of a licence under this section is on the ground that
 <details><summary>Amendment history</summary>
 
 - Section 30U: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30U(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30U(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30U(1): replaced, on 1 October 2017, by [section 72](../2017/34-land-transport-amendment-act-2017.md#DLM6960870) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(2): replaced, on 1 October 2017, by [section 72](../2017/34-land-transport-amendment-act-2017.md#DLM6960870) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2731,21 +2786,15 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 **adverse decision** means any decision of the Agency—
 
 - (a) that a person is not a fit and proper person under [subpart 2](#DLM434591); or
-- (b) to refuse to grant—
-  - (i) a transport service licence under [section 30L](#DLM434604); or
-  - (ii) approval as an approved taxi organisation under [section 30Q(1)](#DLM434609); or
+- (b) to refuse to grant a transport service licence under [section 30L](#DLM434604); or
 - (c) to grant a licence on conditions under [section 30M](#DLM434605); or
-- (d) to revoke—
-  - (i) a transport service licence under [section 30S](#DLM434612); or
-  - (ii) approval of an approved taxi organisation under [section 30R(1)](#DLM434610); or
-- (e) to suspend—
-  - (i) a transport service licence under [section 30U](#DLM434614); or
-  - (ii) *\[Repealed\]*
+- (d) to revoke a transport service licence under [section 30S](#DLM434612); or
+- (e) to suspend a transport service licence under [section 30U](#DLM434614); or
 - (f) to disqualify—
   - (i) a transport service driver under [section 87A](#DLM434899); or
   - (ii) a transport service licence holder or person in control of a transport service under [section 87B](#DLM435000)
 
-**affected licence holder**, in relation to any person directly affected by an adverse decision, means the holder of or the applicant for the transport service licence for the transport service in which that person has or is to have control or is or will be involved, whether as a driver or otherwise
+**affected licence holder**, in relation to any person directly affected by an adverse decision, means the holder of or the applicant for the transport service licence for the transport service in which that person has or is to have control, whether as a driver or otherwise
 
 **person directly affected**, in relation to any adverse decision, means the person who would be entitled under [section 106](#DLM435083) to appeal against that adverse decision
 
@@ -2756,8 +2805,8 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 30V: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30V **adverse decision**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30V **adverse decision** paragraph (e)(ii): repealed, on 10 May 2011, by [section 15](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3435312) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 30V **adverse decision**: replaced, on 1 October 2017, by [section 73(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30V **affected licence holder**: amended, on 1 October 2017, by [section 73(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30V **person on the basis of whose character the adverse decision arises**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -2860,11 +2909,14 @@ After considering the matters referred to in [section 30X(c)](#DLM434618), the A
 
 #### 30Z Application of Part
 
-Nothing in this Part applies in respect of any rail service vehicle.
+Nothing in this Part applies in relation to—
+
+- (a) a vehicle used in a facilitated cost-sharing arrangement; or
+- (b) any rail service vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Section 30Z: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30Z: replaced, on 1 October 2017, by [section 74](../2017/34-land-transport-amendment-act-2017.md#DLM6960876) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2931,9 +2983,12 @@ Nothing in this Part applies in respect of any rail service vehicle.
 - (b) is used within a 50 km radius of the vehicle's normal base of operation; and
 - (c) is not used for hire or reward.
 
+(4) This section is subject to [section 30Z](#DLM434621).
+
 <details><summary>Amendment history</summary>
 
 - Section 30ZB: substituted, on 7 August 2011, by [section 17](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231175) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 30ZB(4): inserted, on 1 October 2017, by [section 75](../2017/34-land-transport-amendment-act-2017.md#DLM7384500) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2968,16 +3023,22 @@ Nothing in this Part applies in respect of any rail service vehicle.
 
 #### 30ZD Records must be kept
 
-(1) A person who employs a person to drive a vehicle referred to in [section 30ZB](#DLM434624), and any self-employed driver who drives a vehicle referred to in section 30ZB, must keep—
+(1AA) Subsection (1) applies to—
 
-- (a) time records, wage records, and other related employment records for the driver; and
-- (b) accommodation records and receipts for the driver that are relevant to the driver's transport service or transport service vehicle; and
+- (a) a person who employs a person to drive a vehicle referred to in [section 30ZB](#DLM434624); and
+- (b) a self-employed driver who drives a vehicle referred to in [section 30ZB](#DLM434624); and
+- (c) a facilitator who facilitates a driver who drives a vehicle referred to in [section 30ZB](#DLM434624) to connect with passengers.
+
+(1) A person to whom this section applies must keep all—
+
+- (a) time records, records of payments to the driver, and employment or contractual records relating to the driver; and
+- (b) accommodation records and receipts for the driver that are relevant to the driver’s transport service or transport service vehicle; and
 - (c) fuel records and receipts for the relevant transport service vehicles.
 
 (2) The person who keeps the records required under subsection (1) must—
 
 - (a) keep each record for 12 months from the date it is made; and
-- (b) make all relevant time records, fuel records and receipts, accommodation records and receipts, wage records, and other related employment records in the possession or control of that person available for immediate inspection on demand at any reasonable time by an enforcement officer.
+- (b) make all relevant records referred to in subsection (1) in the possession or control of that person available for immediate inspection on demand at any reasonable time by an enforcement officer.
 
 (3) Every enforcement officer to whom records are made available for inspection under subsection (2)(b) is entitled to make copies of those records.
 
@@ -2986,6 +3047,9 @@ Nothing in this Part applies in respect of any rail service vehicle.
 <details><summary>Amendment history</summary>
 
 - Section 30ZD: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZD(1AA): inserted, on 1 October 2017, by [section 76(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960878) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30ZD(1): replaced, on 1 October 2017, by [section 76(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960878) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30ZD(2)(b): replaced, on 1 October 2017, by [section 76(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960878) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3021,9 +3085,12 @@ Nothing in this Part applies in respect of any rail service vehicle.
   - (ii) is used within a 50 km radius of the vehicle's normal base of operation; and
   - (iii) is not used for hire or reward.
 
+(3) This section is subject to [section 30Z](#DLM434621).
+
 <details><summary>Amendment history</summary>
 
 - Section 30ZE: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZE(3): inserted, on 1 October 2017, by [section 77](../2017/34-land-transport-amendment-act-2017.md#DLM7384501) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3066,7 +3133,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 (1) A driver must—
 
 - (a) retain a logbook required to be maintained by that driver under [section 30ZF](#DLM434629) for a period of 12 months after the date of the last entry in that logbook; and
-- (b) in the case of a driver who is an employee, deliver a copy of each completed logbook record to the driver's employer within 14 days after completing that record, and the employer must retain the copy of each logbook record for a period of 12 months from the date of the record.
+- (b) in the case of a driver who is an employee, or who is driving on behalf of a transport service operator, or who is facilitated to connect with passengers by a small passenger service operator, deliver a copy of each completed logbook record to the driver's employer or transport service operator within 14 days after completing that record, and the employer or transport service operator must retain the copy of each logbook record for a period of 12 months from the date of the record.
 
 (1A) Despite anything in subsection (1), if the logbook only contains entries for a light RUC vehicle (as defined in [section 5(1)](../2012/1-road-user-charges-act-2012.md#DLM3394838) of the Road User Charges Act 2012), the driver must retain the logbook only for a period of 12 months.
 
@@ -3084,7 +3151,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) to remove that identical copy; or
 - (b) if that identical copy has previously been removed or is illegible, to make a copy of that logbook.
 
-(4) A person who is required to retain a logbook or a copy of a logbook under subsection (1) must make it and all relevant time records, wage records, and other related employment records available for immediate inspection on demand by an enforcement officer at any reasonable time during the period for which it is required to be retained.
+(4) A person who is required to retain a logbook or a copy of a logbook under subsection (1) must make it and all relevant time records, records of payments to the driver, and employment or contractual records relating to the driver available for immediate inspection on demand by an enforcement officer at any reasonable time during the period for which it is required to be retained.
 
 (5) A person to whom a logbook or a copy of a logbook or records are required to be made available for inspection under subsection (4) is entitled to make a copy of that logbook or that copy or those records.
 
@@ -3094,9 +3161,13 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 - Section 30ZH: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30ZH(1)(a): amended, on 17 December 2016, by [section 59](../2016/104-statutes-amendment-act-2016.md#DLM6623828) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 30ZH(1)(b): amended, on 1 October 2017, by [section 78(1)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960879) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30ZH(1)(b): amended, on 1 October 2017, by [section 78(1)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960879) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30ZH(1)(b): amended, on 1 October 2017, by [section 78(1)(c)](../2017/34-land-transport-amendment-act-2017.md#DLM6960879) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30ZH(1)(b): amended, on 17 December 2016, by [section 59](../2016/104-statutes-amendment-act-2016.md#DLM6623828) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 30ZH(1A): inserted, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 30ZH(2)(a): amended, on 1 October 2007, by [section 6](../2007/66-land-transport-amendment-act-2007.md#DLM968377) of the Land Transport Amendment Act 2007 (2007 No 66).
+- Section 30ZH(4): amended, on 1 October 2017, by [section 78(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960879) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5025,11 +5096,11 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 #### 79A Offence to carry on transport service without licence
 
-(1) A person commits an offence if the person carries on any transport service without the appropriate current licence.
+(1) A person commits an offence if the person carries on (or, in relation to a small passenger service operator, facilitates) any transport service without the appropriate current licence.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 
-(3) A person who is convicted of a second or subsequent offence against subsection (1) is liable on conviction to a fine not exceeding $25,000 and the court may, if it thinks appropriate, order any or every vehicle used under the transport service to be immediately impounded and held at a location that the Agency specifies, at the expense of the convicted person (which is in addition to the fine and any other costs (if any) ordered by the court), for a period specified by the court that does not exceed 90 days.
+(3) A person who is convicted of a second or subsequent offence against subsection (1) is liable on conviction to a fine not exceeding $25,000 and the court may, if it thinks appropriate, order any or every transport service vehicle used under the transport service to be immediately impounded and held at a location that the Agency specifies, at the expense of the convicted person (which is in addition to the fine and any other costs (if any) ordered by the court), for a period specified by the court that does not exceed 90 days.
 
 (4) Any fees and charges incurred with respect to an impoundment under subsection (3) are recoverable from the convicted person by the vehicle recovery service operator or storage provider.
 
@@ -5046,9 +5117,29 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79A(1): replaced, on 1 October 2017, by [section 79(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960880) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 79A(3): amended, on 1 October 2017, by [section 79(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960880) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 79A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79A(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79A(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+<a id="DLM7463656"></a>
+
+#### 79AB Offence to drive vehicle used in transport service without licence
+
+(1) A transport service driver commits an offence if the driver uses a vehicle in a transport service and there is no relevant transport service licence held by any of the following:
+
+- (a) the driver:
+- (b) a transport service operator on whose behalf the driver is driving:
+- (c) a facilitator who facilitated the driver to connect with passengers of the service.
+
+(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 79AB: inserted, on 1 October 2017, by [section 80](../2017/34-land-transport-amendment-act-2017.md#DLM6960881) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5072,14 +5163,17 @@ A licence holder or person having control of a transport service who notifies th
 
 #### 79C Failure to present vehicle for inspection
 
-(1) A transport service licence holder commits an offence if he or she fails to present his or her transport service vehicle for inspection when required to do so by the Agency.
+(1) A transport service licence holder commits an offence if the holder fails to present a transport service vehicle used in the service for inspection when required to do so by the Agency.
+
+(1A) A driver of a small passenger service vehicle commits an offence if the driver fails to present the vehicle for inspection when required to do so by the Agency.
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 79C: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 79C(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79C(1): replaced, on 1 October 2017, by [section 81](../2017/34-land-transport-amendment-act-2017.md#DLM6960883) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 79C(1A): inserted, on 1 October 2017, by [section 81](../2017/34-land-transport-amendment-act-2017.md#DLM6960883) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5112,11 +5206,14 @@ A licence holder or person having control of a transport service who notifies th
 - (b) the operator of the transport service was disqualified from holding or obtaining a transport service licence; or
 - (c) the transport service licence of the operator was suspended or revoked.
 
+(1A) Subsection (1) does not apply to an enforcement officer acting in the performance or intended performance of the officer’s official duties as an employee or agent of the Agency.
+
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $25,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 79E: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79E(1A): inserted, on 1 October 2017, by [section 82](../2017/34-land-transport-amendment-act-2017.md#DLM7158315) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5162,7 +5259,7 @@ A licence holder or person having control of a transport service who notifies th
 
 #### 79H Contravention of section 128A
 
-(1) A person who holds a passenger service licence or a driver of a small passenger service vehicle commits an offence if the person or the driver acts in contravention of or fails to comply with any direction given by an enforcement officer under [section 128A](#DLM435129).
+(1) A person who holds a small passenger service licence or a driver of a small passenger service vehicle commits an offence if the person or the driver acts in contravention of or fails to comply with any direction given by an enforcement officer under [section 128A](#DLM435129).
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
 
@@ -5171,6 +5268,21 @@ A licence holder or person having control of a transport service who notifies th
 <details><summary>Amendment history</summary>
 
 - Section 79H: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79H(1): amended, on 1 October 2017, by [section 83](../2017/34-land-transport-amendment-act-2017.md#DLM6960884) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7464533"></a>
+
+#### 79HA Failure to keep or produce records
+
+(1) A person commits an offence if the person fails or refuses to comply with any of the requirements of [section 30Q](#DLM434609).
+
+(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 79HA: inserted, on 1 October 2017, by [section 84](../2017/34-land-transport-amendment-act-2017.md#DLM7158316) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5795,7 +5907,7 @@ If the Agency is satisfied that a transport service driver is not a fit and prop
 
 #### 87B Disqualification of holder of transport service licence from holding transport service licence
 
-If the Agency revokes a transport service licence, the Agency may disqualify, for a period not exceeding 10 years, the holder of the transport service licence, or any other person who was in control of or involved in the transport service and whose fitness and propriety was the basis of, or contributed to, a decision to revoke the transport service licence, from—
+If the Agency revokes a transport service licence, the Agency may disqualify, for a period not exceeding 10 years, the holder of the transport service licence, or any other person who was in control of the transport service and whose fitness and propriety was the basis of, or contributed to, a decision to revoke the transport service licence, from—
 
 - (a) holding or obtaining a transport service licence:
 - (b) having any form of control of a transport service.
@@ -5803,6 +5915,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 <details><summary>Amendment history</summary>
 
 - Section 87B: inserted, on 1 October 2007, by [section 45](../2005/77-land-transport-amendment-act-2005.md#DLM352911) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 87B: amended, on 1 October 2017, by [section 85](../2017/34-land-transport-amendment-act-2017.md#DLM6960885) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 87B: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -8031,13 +8144,14 @@ until the load or part of the load is secured and contained in such a manner tha
 
 #### 128A Enforcement officer's powers in respect of non-complying small passenger service vehicles
 
-An enforcement officer who is in uniform or who produces evidence of identity as an enforcement officer may direct the driver of any small passenger service vehicle that is not in compliance with [section 30B](#DLM434590) or any rule or regulation to cease making the vehicle available for hire and to remove the vehicle from any designated stand until such time as the vehicle is in compliance with the regulations or the rules.
+An enforcement officer who is in uniform or who produces evidence of identity as an enforcement officer may direct the driver of any small passenger service vehicle that is not in compliance with any rule or regulation to cease making the vehicle available for hire and to remove the vehicle from any designated stand until such time as the vehicle is in compliance with the regulations or the rules.
 
 1989 No 74 [s 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 128A: inserted, on 1 October 2007, by [section 69](../2005/77-land-transport-amendment-act-2005.md#DLM352958) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 128A: amended, on 1 October 2017, by [section 86](../2017/34-land-transport-amendment-act-2017.md#DLM6960886) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -9147,19 +9261,19 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (vi) set out the responsibilities and required behaviour of transport service operators, including—
     - (A) the permissible driving hours of persons driving transport service vehicles, including the work time and rest time to be observed by drivers; and
     - (B) the obligations and restrictions in respect of signs on vehicles; and
-    - (C) the fixing and advertising of fares, complaints procedures, and the recording of complaints; and
+    - (C) requirements relating to fares, complaints procedures, and the recording of complaints; and
     - (D) the maintenance of a register of tows and hires; and
     - (E) the obligations of rental service operators; and
     - (F) requirements concerning logbooks; and
     - (G) requirements of a safety management system where required for the issue of land transport documents:
-  - (vii) set out the categories of performance for transport service operators and approved taxi organisations; and
+  - (vii) set out the categories of performance for transport service operators; and
   - (viia) specify the publication requirements for the performance levels for the categories of performance; and
   - (viib) provide the means for assessing and re-assessing levels of performance; and
-  - (viic) provide incentives and rewards for transport service operators and approved taxi organisations that meet specified levels of performance:
-  - (viii) empower the Agency to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or area knowledge certificates or other certificates:
-  - (ix) specify the circumstances in which the Agency can require an applicant for, or the holder of, a certificate of knowledge of law and practice or an area knowledge certificate or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
+  - (viic) provide incentives and rewards for transport service operators that meet specified levels of performance:
+  - (viii) empower the Agency to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or other certificates:
+  - (ix) specify the circumstances in which the Agency can require an applicant for, or the holder of, a certificate of knowledge of law and practice or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
   - (x) specify the drivers involved in transport services that must display or wear a photographic identification card and the details of such a card:
-  - (xi) specify the requirements for approved taxi organisations, including (but not limited to) those required by persons in control of the approved taxi organisation:
+  - (xi) *\[Repealed\]*
   - (xii) provide for the notification of vehicles used in a transport service:
   - (xiii) provide for the issue of certificates of responsibility where a person other than the owner operates a vehicle in a transport service under licence:
   - (xiv) provide for the display of identification on goods service vehicles, vehicle recovery service vehicles, and large passenger service vehicles:
@@ -9178,16 +9292,21 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - Section 158(a)(ix): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 158(b)(vi)(A): amended, on 22 June 2005, by [section 76(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(vi)(C): amended, on 1 October 2017, by [section 87(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(vii): substituted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(b)(vii): amended, on 1 October 2017, by [section 87(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(viia): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)(viib): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)(viic): inserted, on 10 May 2011, by [section 82](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231266) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(b)(viic): amended, on 1 October 2017, by [section 87(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(viii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(viii): amended, on 1 October 2017, by [section 87(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(viii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)(ix): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(ix): amended, on 1 October 2017, by [section 87(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(ix): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)(x): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)(xi): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)(xi): repealed, on 1 October 2017, by [section 87(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)(xii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(xiii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(xiv): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -10238,22 +10357,12 @@ The functions of the Minister under this Act are—
 - (l) information about any order removing a disqualification imposed on the holder under this Act or any former enactment:
 - (m) the dates of any amendments to the licence.
 
-(3) The register of transport service licences must also show the following information for an approved taxi organisation:
-
-- (a) the full name of the approved taxi organisation; and
-- (b) the business address of the approved taxi organisation; and
-- (c) the telephone number by which the services of the approved taxi organisation may be booked; and
-- (d) the full names of the responsible officers of the approved taxi organisation; and
-- (e) the date of approval; and
-- (f) the status of the approval; and
-- (g) the safety rating (if any) of the approved taxi organisation.
+(3) *\[Repealed\]*
 
 (4) A person who applies to the Agency and pays the prescribed fee (if any)—
 
 - (a) is, with the consent of the holder of the transport service licence named in the application, entitled to the information stored in the register in respect of the licence holder; but
-- (b) is, without the consent of the holder of the transport service licence named in the application, entitled only to the information stored in the register in respect of the licence holder that is—
-  - (i) specified in subsection (2)(a) and (g) to (l); and
-  - (ii) in the case of an approved taxi organisation, specified in subsection (3)(a) to (c) and (e) to (g).
+- (b) is, without the consent of the holder of the transport service licence named in the application, entitled only to the information stored in the register in respect of the licence holder that is specified in subsection (2)(a) and (g) to (l).
 
 (5) An application under subsection (4)—
 
@@ -10268,7 +10377,9 @@ The functions of the Minister under this Act are—
 
 - Section 199A: inserted, on 1 October 2007, by [section 83](../2005/77-land-transport-amendment-act-2005.md#DLM352979) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199A(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(3): repealed, on 1 October 2017, by [section 88(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960888) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(4)(b): replaced, on 1 October 2017, by [section 88(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960888) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(5)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -12256,6 +12367,90 @@ In this Part, **amendment Act** means the [Land Transport Amendment Act 2017](..
 
 (2) Subclause (1) applies until the close of the day that is 12 months after [subpart 4](../2017/34-land-transport-amendment-act-2017.md#DLM6960792) of Part 1 of the amendment Act comes into force.
 
+### Small passenger services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2017, by [section 109(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7463663"></a>
+
+#### 7 Transitional arrangement for small passenger service operator
+
+(1) Before the close of the 28th day after the commencement of this clause,—
+
+- (a) [section 30J(d)](#DLM434602) does not apply to a small passenger service operator who is facilitating a small passenger service; and
+- (b) [section 30U(1)(c)](#DLM434614) does not apply to a small passenger service operator.
+
+(2) A small passenger service operator who does not comply with [section 30J(d)](#DLM434602) at the commencement of this clause must, before the close of the 28th day after the commencement of this clause, have a small passenger service licence.
+
+(3) A small passenger service operator whose licence may be suspended under [section 30U(1)(c)](#DLM434614) must, before the close of the 28th day after the commencement of this clause,—
+
+- (a) ensure that—
+  - (i) a person with control of the service in New Zealand lives in New Zealand; or
+  - (ii) the operator has a representative who lives in New Zealand; and
+- (b) in the manner required by the Agency, notify the Agency—
+  - (i) that the operator meets the requirements of paragraph (a); and
+  - (ii) of any address information required under the rules in relation to that person or representative.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 1 October 2017, by [section 109(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7463665"></a>
+
+#### 8 Transitional arrangement for driver using vehicle in small passenger service
+
+(1) Before the close of the 28th day after the commencement of this clause, [sections 30P(c)](#DLM434608) and [79AB(1)(c)](#DLM7463656) do not apply to a driver using a vehicle in a small passenger service who has been facilitated to connect with passengers by a facilitator.
+
+(2) Before the close of the 28th day after the commencement of this clause, a driver using a vehicle in a small passenger service must—
+
+- (a) have a small passenger service licence; or
+- (b) drive on behalf of the holder of a small passenger service licence; or
+- (c) have been facilitated to connect with passengers by a facilitator who holds a small passenger service licence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 1 October 2017, by [section 109(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7464549"></a>
+
+#### 9 Transitional arrangement for taxi stands and transit lanes
+
+Taxi stands, shuttle stands, and transit lanes that may be used by any type of small passenger service vehicle before the commencement of this clause may be used by all small passenger service vehicles until the relevant road controlling authority changes the rules about the vehicles that may use the stands or lanes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 1 October 2017, by [section 109(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="DLM7464551"></a>
+
+#### 10 Existing passenger service licences and applications unaffected by subpart 5 of Part 1 of amendment Act
+
+(1) A person who has an existing passenger service licence when [subpart 5](../2017/34-land-transport-amendment-act-2017.md#DLM6960826) of Part 1 of the amendment Act comes into force is deemed to have—
+
+- (a) a small passenger service licence (as defined in [section 2](#DLM433619) as amended by [subpart 5](../2017/34-land-transport-amendment-act-2017.md#DLM6960826) of Part 1 of the amendment Act); and
+- (b) a large passenger service licence (as defined in [section 2](#DLM433619) as amended by [subpart 5](../2017/34-land-transport-amendment-act-2017.md#DLM6960826) of Part 1 of the amendment Act).
+
+(2) Except as required by [clauses 7](#DLM7463663) and [8](#DLM7463665), [subpart 5](../2017/34-land-transport-amendment-act-2017.md#DLM6960826) of Part 1 of the amendment Act does not affect—
+
+- (a) the existing licensed status of a person who was granted a passenger service licence before that subpart came into force; or
+- (b) any application for a passenger service licence made before that subpart came into force, and the application must be processed as if that subpart had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 1 October 2017, by [section 109(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
 <a id="DLM435679"></a>
 
 ## Schedule 1 Provisions concerning Land Transport Safety Authority of New Zealand
@@ -12601,11 +12796,17 @@ This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009
 
 #### 2 Commencement
 
-(1) Sections 9, 10, 17, 18, 20, 21, and 40(2) come into force on a date appointed by the Governor-General by Order in Council.
+(1) Sections 9, 10, 17, 20, 21, and 40(2) come into force on a date appointed by the Governor-General by Order in Council.
 
 (2) Sections 4(2) and (3), 5, 13 to 16, 34, and 39(2) come into force on 1 November 2009.
 
 (3) The rest of this Act comes into force on 1 December 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 ## Part 2 Transitional provision and consequential amendments
 
@@ -12628,6 +12829,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274): [clause 3](../../../secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md#DLM7445906)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 7](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887940)
 
