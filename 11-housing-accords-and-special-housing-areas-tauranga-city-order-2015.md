@@ -10,9 +10,9 @@ gazetted: "2015-02-05"
 
 # Housing Accords and Special Housing Areas (Tauranga City) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/11/en/2016-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/11/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2016
+**Version as at:** 1 October 2017
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Housing Accords and Special Housing Areas (Tauranga City) Order 2015: revoked, on 1 October 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md) of the Housing Accords and Special Housing Areas Orders Revocation Order 2017 (LI 2017/240).
+
+</details>
 
 Pursuant to [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the Housing Accords and Special Housing Areas Act 2013, His Excellency the Governor-General makes the following order, acting—
 
@@ -345,8 +351,6 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 5 February 2015.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
-
 **Reprints notes**
 
 ### 1 General
@@ -362,5 +366,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Housing Accords and Special Housing Areas Orders Revocation Order 2017 (LI 2017/240): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md)
 
 Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016 (LI 2016/93): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md)
