@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -2088,7 +2088,7 @@ SR 1976/227 [r 30A](../1976/227-traffic-regulations-1976.md#DLM51057)
   - (vi) choke:
   - (vii) driver's sun visor; or
 - (b) is the driver of a vehicle that is travelling in reverse, and would not be able to reverse the vehicle in a safe manner if the driver were to comply with the requirements of those clauses; or
-- (c) is the driver of a taxi plying for hire; or
+- (c) is the driver of a small passenger vehicle plying for hire; or
 - (d) is a person who—
   - (i) is engaged in the course of his or her employment in the delivery or collection of mail or newspapers or other goods, or the servicing of the vehicle, or meter reading or other similar duties, or spraying or other similar duties from the vehicle; and
   - (ii) for that purpose is required to alight from and re-enter the vehicle at frequent intervals, so long as the vehicle is travelling at a speed not exceeding 50 km per hour; or
@@ -2111,6 +2111,7 @@ SR 1976/227 [r 30C](../1976/227-traffic-regulations-1976.md#DLM51063)
 - Clause 7.11(1): amended, on 1 November 2013, by [clause 9(1)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272444) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 7.11(2): substituted, on 1 October 2011, by [clause 16(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 7.11(2A): inserted, on 1 October 2011, by [clause 16(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 7.11(3)(c): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 7.11(4): substituted, on 1 November 2009, by [clause 26](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255796) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 7.11(4): amended, on 1 October 2011, by [clause 16(2)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 7.11(5)(b): revoked, on 1 November 2013, by [clause 9(2)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272444) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
@@ -3123,7 +3124,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Land Transport Amendment Act 2017 (2017 No 34): [section 108](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7387503)
+Land Transport Amendment Act 2017 (2017 No 34): [section 108](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7387503), [110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 [Land Transport (Road User) Amendment Rule 2017](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359810) (LI 2017/171)
 
