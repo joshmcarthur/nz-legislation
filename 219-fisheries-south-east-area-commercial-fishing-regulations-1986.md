@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2013
+**Version as at:** 1 October 2017
 
 Paul Reeves, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -419,12 +419,12 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 (1) A commercial fisher must not use or possess a trawl net for taking queen scallop in the South-East fishery management area with net mesh less than 50 mm.
 
-(2) *\[Revoked\]*
+(2) However, subclause (1) does not prohibit a commercial fisher from using or possessing a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459344) of the Fisheries (Commercial Fishing) Regulations 2001.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2C: inserted, on 1 October 2002, by [regulation 3](../2002/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-2002.md#DLM156387) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/277).
-- Regulation 2C(2): revoked, on 12 May 2011, by [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203) of the Fisheries Regulations Revocation Order 2011 (SR 2011/96).
+- Regulation 2C(2): replaced, on 1 October 2017, by [regulation 14](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331931) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 
 </details>
 
@@ -779,7 +779,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - (35) then proceeds in a straight line to the western side of Haldane Estuary (at 46°39.78′S and 169°01.43′E); and
 - (36) then follows a line in a generally southerly direction by the mean high-water mark to Slope Point (at 46°40.50′S and 169°00.00′E); and
 - (37) then proceeds for 2 nautical miles in a south-easterly direction to a point on the South-East fishery management area boundary (at 46°42.32′S and 169°01.68′E); and
-- (38) then proceeds in a generally northerly direction at a distance of 2 nautical miles from the mean high-water mark to a point on the South-East fishery management area boundary, 2 nautical miles east of Clarence Point (at 42°10.00′S and 173°59.06′E; and
+- (38) then proceeds in a generally northerly direction at a distance of 2 nautical miles from the mean high-water mark to a point on the South-East fishery management area boundary, 2 nautical miles east of Clarence Point (at 42°10.00′S and 173°59.06′E); and
 - (39) then proceeds west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
 
 (1A) A commercial fisher must not use a trawl net for fishing in the waters of the estuary of the Heathcote and Avon Rivers Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E).
@@ -1411,7 +1411,7 @@ No commercial fisher shall take any kina from any of the following waters, or be
 - (c) *Shag River* *(Waihemo)* *to Moeraki Point*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Shag River (Waihemo) (at 45°30.4′S and 170°46.3′E) and Moeraki Point (at 45°21.5′S and 170°51.5′E):
 - (d) *Lookout Bluff to Waianakarua River*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Lookout Bluff (at 45°16.5′S and 170°51.5′E) and Waianakarua River (at 45°15′S and 170°46.3′E):
 - (e) *Bridge Point to All Day Bay*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Bridge Point (at 45°13.5′S and 170°53′E) and the southern end of All Day Bay (at 45°13.1′S and 170°53′E):
-- (f) *Cape Wanbrow to Oamaru Breakwater*—all those waters lying within half a nautical mile seaward of the mean high-water of that part of the coast between Cape Wanbrow (at 45°07.4′S and 170°59′E) and Oamaru Breakwater (at 45°06.7′S and 170°58.8′E).
+- (f) *Cape Wanbrow to Oamaru Breakwater*—all those waters lying within half a nautical mile seaward of the mean high-water mark of that part of the coast between Cape Wanbrow (at 45°07.4′S and 170°59′E) and Oamaru Breakwater (at 45°06.7′S and 170°58.8′E).
 
 <details><summary>Amendment history</summary>
 
@@ -1439,7 +1439,7 @@ No commercial fisher shall take any kina from any of the following waters, or be
 
 (1) No commercial fisher shall, at any time in the period commencing on 1 January in any year and ending with the close of 31 August in that year (both days inclusive), take any oysters from the waters of the Chatham Islands shellfish fishery.
 
-(2) No commercial fisher shall be in possession of any oysters taken in contravention of subclause [(1)](#DLM110770).
+(2) No commercial fisher shall be in possession of any oysters taken in contravention of subclause (1).
 
 (3) Nothing in [regulation 34](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77070) of the [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406) shall apply in relation to the taking of oysters from the waters of the Chatham Islands shellfish fishery or to oysters taken from those waters.
 
@@ -1727,7 +1727,7 @@ and, notwithstanding [regulation 11N(4)](#DLM111023), no minimum weight applies 
 No commercial fisher may—
 
 - (a) take eels from—
-  - (i) the waters of the Ahururi Arm of Lake Benmore, extending westward of a line drawn north-east from Turnagain Point to the south-westernmost part of the Peninsula lying to the north and east of Turnagain Island, including any river or stream or their tributaries that flow into that Arm,; or
+  - (i) the waters of the Ahururi Arm of Lake Benmore, extending westward of a line drawn north-east from Turnagain Point to the south-westernmost part of the Peninsula lying to the north and east of Turnagain Island, including any river or stream or their tributaries that flow into that Arm; or
   - (ii) the waters of the Rangitata Lagoon seaward of the Fish and Game New Zealand white marker posts situated at the upper estuarine area of the Rangitata Lagoon (north bank pole at 44°10.807′S and 171°30.299′E; south bank pole at 44°10.968′S and 171°29.874′E); or
 - (b) be in possession of any eel taken from those waters.
 
@@ -1741,9 +1741,9 @@ No commercial fisher may—
 
 #### 12 Offences
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(1)(c)](#DLM110384), 7(1)(d), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F](#DLM1092701), [4B(4)](#DLM110348), [7(1)(c)](#DLM110384), [7(1)(d)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(1)(a)](#DLM110384) and 7(1)(b), [7A](#DLM110391), [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2) and (3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(1)(a)](#DLM110384) and [7(1)(b)](#DLM110384), [7A](#DLM110391), [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2) and (3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
 
 <details><summary>Amendment history</summary>
 
@@ -1781,7 +1781,7 @@ The following notices are hereby revoked:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -1793,13 +1793,15 @@ This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulati
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [regulation 14](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331931)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544700) (SR 2013/327)
 
