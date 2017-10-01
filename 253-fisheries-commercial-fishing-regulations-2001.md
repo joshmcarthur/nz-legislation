@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2017-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2017
+**Version as at:** 1 October 2017
 
 Silvia Cartwright, Governor-General
 
@@ -60,8 +60,6 @@ In these regulations, unless the context otherwise requires,—
 
 **artificially attached**, in relation to shark fins, means attached to the corresponding body of the shark through some artificial means, for example, the fins are stitched, tied, or stapled to the body of the shark or secured in a bag with the body of the shark
 
-**automatic location communicator** has the same meaning as in [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) of the Fisheries (Satellite Vessel Monitoring) Regulations 1993
-
 **beachcast seaweed**, for the purposes of these regulations, means any beachcast seaweed except,—
 
 - (a) in all fishery management areas, beachcast seaweed of the class *Rhodophyceae* (red seaweed); and
@@ -84,8 +82,6 @@ In these regulations, unless the context otherwise requires,—
 **brown bullhead catfish** (commonly known as catfish) means a fish of the species *Ameiurus nebulosus*
 
 **butterfish** means a fish of the species *Odax pullus* and *Odax cyanoallix*
-
-**catch landing return** has the same meaning as it has in [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of the Fisheries (Reporting) Regulations 2001
 
 **certificate of notification** means a certificate issued by the chief executive on the approved form under [section 104](../../../act/public/1996/88-fisheries-act-1996.md#DLM396980) of the Act
 
@@ -163,6 +159,8 @@ In these regulations, unless the context otherwise requires,—
 
 **garfish** means a fish of the species *Hyporhamphus ihi* (also known as piper)
 
+**geospatial position reporting device** has the same meaning as in [regulation 3](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7330510) of the Fisheries (Geospatial Position Reporting) Regulations 2017
+
 **groper** includes fish of the species *Polyprion oxygeneios* and *Polyprion americanus* (formerly known as *Polyprion moeone*)
 
 **hinaki** means a trap capable of taking eels
@@ -178,6 +176,8 @@ In these regulations, unless the context otherwise requires,—
 **koheru** means a fish of the species *Decapterus koheru*
 
 **koi** means a fish of the species *Cyprinus carpio*
+
+**landing report** means a report required by [regulation 11](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) of the Fisheries (Reporting) Regulations 2017
 
 **length**, unless otherwise specified, means,—
 
@@ -330,9 +330,9 @@ In these regulations, unless the context otherwise requires,—
 
 **trammel net** means a net with more than 1 section of mesh, each section of which is attached to a common frame rope, and that catches fish by enmeshing, entrapping, or entangling them
 
-**trawl net** means—
+**trawl net**—
 
-- (a) a net or part of a net (including any warp, rope, chain, material, or device used in conjunction with, or attached to, that net) that—
+- (a) means a net or part of a net (including any warp, rope, chain, material, or device used in conjunction with, or attached to, that net) that—
   - (i) has a buoyancy system on the top edge; and
   - (ii) is weighted on the bottom edge; and
   - (iii) is operated by being drawn over the bed of waters, or through waters, by 1 or more vessels underway; but
@@ -362,10 +362,13 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **artificially attached**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
-- Regulation 3 **automatic location communicator**: inserted, on 21 February 2014, by [regulation 4(1)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
+- Regulation 3 **automatic location communicator**: revoked, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
 - Regulation 3 **blue shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **brown bullhead catfish**: substituted, on 1 April 2007, by [regulation 4](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426793) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
+- Regulation 3 **catch landing return**: revoked, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 - Regulation 3 **deepwater clam**: inserted, on 1 October 2006, by [regulation 4](../2006/235-fisheries-commercial-fishing-amendment-regulations-no-2-2006.md#DLM404518) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006 (SR 2006/235).
+- Regulation 3 **geospatial position reporting device**: inserted, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
+- Regulation 3 **landing report**: inserted, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
 - Regulation 3 **naturally attached**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **New Zealand authorities**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Regulation 3 **pilchard**: amended, on 21 February 2014, by [regulation 4(2)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
@@ -375,6 +378,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark finning**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark line**: inserted, on 20 December 2015, by [regulation 4](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646028) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+- Regulation 3 **trawl net**: amended, on 1 October 2017, by [regulation 4(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331908) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 3 **trawl net** paragraph (a): amended, on 1 October 2017, by [regulation 4(2)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331908) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 3 **wet**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **wire trace**: inserted, on 20 December 2015, by [regulation 4](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646028) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 
@@ -632,11 +637,17 @@ SR 1986/215 r 18
 
 (8) All fish in each carton of a sling load must be of the same size, weight, and species, and in the same state, unless otherwise approved by the supervising observer or fishery officer.
 
-(9) No vessel may fish or process fish during transhipment or until the transhipment or a catch landing return is completed, whichever is the sooner.
+(9) No vessel may fish or process fish during transhipment or until the transhipment or a landing report is completed, whichever is the sooner.
 
 (10) A transhipment of fish from a foreign-owned New Zealand fishing vessel to a licensed foreign fish carrier must be carried out within the exclusive economic zone, but only within that part of the exclusive economic zone that lies outside the territorial sea, as defined in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
 
 (11) In a transhipment or landing, all embarkation and disembarkation, accommodation, and food costs of the Ministry observer or fishery officer must be supplied free of charge to the Ministry, and the operator must pay the transhipment supervision fee specified in [Schedule 2](#DLM78084).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(9): amended, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+
+</details>
 
 <a id="DLM77043"></a>
 
@@ -748,7 +759,7 @@ The operator, notified user, or master of a vessel used for tuna longline fishin
 
 (1) The operator, notified user, or master of a foreign-owned New Zealand fishing vessel that is a skipjack tuna purse seiner must provide notice to the Fisheries Communication Centre 24 hours in advance of an intention to enter or leave New Zealand fisheries waters.
 
-(2) A skipjack tuna purse seiner must not fish in the New Zealand territorial sea or in the area between a line due east of Cape Brett (at 3510.46′S and 17420.05′E) and a line due north of North Cape (at 3424.80′S and 17302.80′E), extending an additional 6 nautical miles beyond the outer limits of the New Zealand territorial sea.
+(2) A skipjack tuna purse seiner must not fish in the New Zealand territorial sea or in the area between a line due east of Cape Brett (at 35°10.46′S and 174°20.05′E) and a line due north of North Cape (at 34°24.80′S and 173°02.80′E), extending an additional 6 nautical miles beyond the outer limits of the New Zealand territorial sea.
 
 <details><summary>Amendment history</summary>
 
@@ -773,7 +784,7 @@ The operator, notified user, or master of a vessel used for tuna longline fishin
 Foreign-owned New Zealand fishing vessels that are squid jiggers must not fish in the following areas:
 
 - (a) the New Zealand territorial sea; and
-- (b) the area of Tasman Bay enclosed by a line commencing at a point at 40°19.4′S and 173°00.5′E; and then proceeding in a south-easterly direction to a point at 40°27.8′S and 174°00′E; and then proceeding in a south-westerly direction along the outer limits of the territorial sea of New Zealand to the first-mentioned point.
+- (b) the area of Tasman Bay enclosed by a line commencing at a point at 40°19.04′S and 173°00.05′E; and then proceeding in a south-easterly direction to a point at 40°27.08′S and 174°00′E; and then proceeding in a south-westerly direction along the outer limits of the territorial sea of New Zealand to the first-mentioned point.
 
 <a id="DLM77058"></a>
 
@@ -807,9 +818,11 @@ SR 1986/215 r 20A
 
 #### 31 Minimum finfish length and net mesh size
 
-(1) Commercial fishers must not use or possess nets whose mesh size is smaller than that specified for each species in the table in subclause (6), measured in accordance with the requirements of [Part 2](#DLM78649) of Schedule 3.
+(1) Commercial fishers must not use or possess nets whose net mesh size is smaller than that specified for each species in the table in subclause (6).
 
 (2) The restriction in subclause (1) does not apply if purse seine or lampara nets are used by commercial fishers to take albacore, anchovy, blue mackerel, jack mackerel, garfish, kahawai, koheru, pilchard, saury, skipjack tuna, trevally, or yellowfin tuna.
+
+(2A) The restriction in subclause (1) does not apply to trawl nets (*see* [regulation 71](#DLM78038)).
 
 (3) Despite subclause (1), commercial fishers may take koi or brown bullhead catfish with fyke nets, so long as the mesh of the nets is not less than 12 mm.
 
@@ -848,6 +861,9 @@ SR 1986/215 r 21
 <details><summary>Amendment history</summary>
 
 - Regulation 31 heading: amended, on 20 December 2015, by [regulation 5(1)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+- Regulation 31(1): amended, on 1 October 2017, by [regulation 5(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331911) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 31(1): amended, on 1 October 2017, by [regulation 5(2)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331911) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 31(2A): inserted, on 1 October 2017, by [regulation 5(3)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331911) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 31(4): revoked, on 20 December 2015, by [regulation 5(2)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 31(5): amended, on 20 December 2015, by [regulation 5(3)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 31(6) table Eels: revoked, on 1 October 2004, by [regulation 4(2)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284689) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
@@ -1599,14 +1615,16 @@ SR 1986/215 r 46
 
 #### 71 Trawl net restrictions
 
-(1) Commercial fishers must not use for fishing, or have on board a fishing vessel, trawl nets.
+(1) A commercial fisher must not use for fishing, or have on board a fishing vessel, a trawl net if,—
 
-(2) Subclause (1) applies only if the trawl net has—
+- (a) in the case of a trawl net that includes mesh, the trawl net has any 1 or more of the following features:
+  - (i) more than 1 layer of mesh:
+  - (ii) liners, sleeves, or flappers of any material:
+  - (iii) a method of strengthening with centres less than 1 m:
+  - (iv) net mesh size less than 100 mm unless a fishing permit authorises the use or possession of the mesh:
+- (b) in any other case, the chief executive has not approved the trawl net for use under [regulation 71A](#DLM7459338).
 
-- (a) more than 1 layer of mesh:
-- (b) liners, sleeves, or flappers of any material:
-- (c) a method of strengthening with centres less than 1 m:
-- (d) mesh less than 100 mm unless a fishing permit authorises the use or possession of the mesh.
+(2) Subclause (1)(a) does not prohibit a commercial fisher from using for fishing or possessing on a vessel a trawl net that has been approved for use under [regulation 71A](#DLM7459338).
 
 (3) Subclause (1) does not prohibit the use of chafer gear on the underside of a trawl net if the after end of the chafer or chafing gear—
 
@@ -1627,9 +1645,100 @@ SR 1986/215 r 47
 
 <details><summary>Amendment history</summary>
 
+- Regulation 71(1): replaced, on 1 October 2017, by [regulation 6](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330588) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 71(2): replaced, on 1 October 2017, by [regulation 6](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330588) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 71(5): added, on 1 October 2004, by [regulation 3](../2004/329-fisheries-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290808) of the Fisheries (Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/329).
 - Regulation 71(5)(a): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
 - Regulation 71(5)(b): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
+
+</details>
+
+<a id="DLM7459338"></a>
+
+#### 71A Approval of trawl nets
+
+(1) The chief executive may, on application by any person, approve the use of a trawl net (**A**) if the chief executive is satisfied that—
+
+- (a) A performs at least as well as a specified net in providing for the utilisation of fisheries resources while ensuring sustainability (*see* [regulation 71B](#DLM7459341)); and
+- (b) the use of A is consistent with relevant fisheries plans approved under [section 11A](../../../act/public/1996/88-fisheries-act-1996.md#DLM395502) of the Act.
+
+(2) In this regulation and [regulation 71B](#DLM7459341), **specified net**, in relation to an application for a net that is proposed to be used for taking 1 or more particular species in 1 or more areas, means a trawl net that,—
+
+- (a) at the time of the application, may be used for fishing under [regulation 71](#DLM78038) or under other regulations in force under the Act that relate to commercial fishing in a specified area of New Zealand fisheries waters; and
+- (b) the chief executive otherwise considers is appropriate to use for the comparison under subclause (1), having regard to the kinds of net that are commonly used, or are approved for use under this regulation, for taking at least 1 of those species in at least 1 of those areas or in a similar area.
+
+(3) The approval—
+
+- (a) must be notified on an Internet site maintained by or on behalf of the Ministry; and
+- (b) may be given on the terms and conditions that the chief executive thinks fit (for example, relating to the areas in which the net may be used and the species that may be targeted); and
+- (c) is no longer in effect if any of those terms and conditions are not complied with.
+
+(4) A person who has been given an approval for the use of a trawl net may apply to vary 1 or more of the terms or conditions of the approval.
+
+(5) *See* [clause 13A](#DLM7459358) of Schedule 2 for the fee that must be paid in relation to an application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71A: inserted, on 1 October 2017, by [regulation 7](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330591) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+
+</details>
+
+<a id="DLM7459341"></a>
+
+#### 71B Consideration of application for approval
+
+(1) This regulation applies when the chief executive is comparing the performance of the trawl net that is the subject of the application (**A**) with that of a specified net (**B**) under [regulation 71A](#DLM7459338).
+
+(2) The comparison must be made by assessing the following matters:
+
+**Species composition**
+
+- (a) how A compares (or is likely to compare) with B with respect to the relative species composition (including both quota management system and non-quota management system species):
+
+**Size composition**
+
+- (b) how A compares (or is likely to compare) with B with respect to the relative size composition (including both quota management system and non-quota management system species):
+
+**Impact on protected species**
+
+- (c) how the number of protected species injured or killed by A compares (or is likely to compare) with the number of protected species injured or killed by B:
+
+**Impact on benthic species**
+
+- (d) how the weight of benthic species, or the area of seabed, impacted by A compares (or is likely to compare) with the weight of benthic species, or the area of seabed, impacted by B.
+
+(3) The comparison may also include assessing any other matter that the chief executive considers relevant, including—
+
+- (a) matters relating to ensuring sustainability other than those described in subclause (2); and
+- (b) matters relating to utilisation (for example, the value of the catch).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71B: inserted, on 1 October 2017, by [regulation 7](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330591) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+
+</details>
+
+<a id="DLM7459344"></a>
+
+#### 71C Notices relating to approval of trawl net
+
+(1) The chief executive may issue, amend, or revoke a notice that specifies technical details relating to—
+
+- (a) the manner in which a comparison must be made under [regulation 71B](#DLM7459341), including—
+  - (i) matters that the chief executive must have regard to when deciding whether information from trials is required:
+  - (ii) what information from trials is required (if any):
+- (b) information that must be included in an application under [regulation 71A(1) or (4)](#DLM7459338).
+
+(2) Before issuing, amending, or revoking a notice, the chief executive must consult, to the extent practicable, any persons considered by the chief executive to be representative of the classes of persons likely to be substantially affected by the notice.
+
+(3) The chief executive must publish, on an Internet site maintained by or on behalf of the Ministry,—
+
+- (a) notification of the issue, amendment, or revocation of a notice; and
+- (b) an up-to-date version of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71C: inserted, on 1 October 2017, by [regulation 7](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330591) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 
 </details>
 
@@ -1719,7 +1828,7 @@ SR 1986/215 r 51
 - (d) kina, if taken from quota management area SUR4:
 - (e) paua, if taken from quota management area PAU4.
 
-(2) If a commercial fisher is carrying and operating an automatic location communicator on board a New Zealand fishing vessel that is being used for fishing for any of the species to which subclause (1) applies (the **specified species**), the commercial fisher may—
+(2) If a commercial fisher is using a New Zealand fishing vessel for fishing for any of the species to which subclause (1) applies (the **specified species**), the commercial fisher may—
 
 - (a) use or have underwater breathing apparatus when taking the specified species:
 - (b) have underwater breathing apparatus when in possession of the specified species:
@@ -1743,6 +1852,7 @@ SR 1986/215 r 51
 <details><summary>Amendment history</summary>
 
 - Regulation 76A: replaced, on 1 October 2013, by [regulation 6](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548020) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
+- Regulation 76A(2): amended, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
 
 </details>
 
@@ -2015,7 +2125,7 @@ The Fisheries (Commercial Fishing) Regulations 1986 (SR 1986/215) are revoked.
 
 [r 39](#DLM77078)
 
-- (1) Tailwidth measuring device
+- (1) Tail-width measuring device
 
 ![Graphic of Tailwidth measuring device](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g1.jpg)
 
@@ -2107,6 +2217,7 @@ The fees payable in respect of an application for a special permit under [sectio
 
 |  |  |
 | --- | --- |
+|  | **$** |
 | The fee payable in respect of an application for approval by the chief executive under [section 110(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act | 190.79 |
 
 <a id="DLM78099"></a>
@@ -2115,6 +2226,7 @@ The fees payable in respect of an application for a special permit under [sectio
 
 |  |  |
 | --- | --- |
+|  | **$** |
 | The fee payable in respect of an application for approval by the chief executive under [section 113(1)(a)(ii)](../../../act/public/1996/88-fisheries-act-1996.md#DLM397303) of the Act | 190.79 |
 
 <a id="DLM78601"></a>
@@ -2123,6 +2235,7 @@ The fees payable in respect of an application for a special permit under [sectio
 
 |  |  |
 | --- | --- |
+|  | **$** |
 | The fee payable in respect of an application for approval by the chief executive under [section 191(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act | 18 |
 
 <a id="DLM78603"></a>
@@ -2131,6 +2244,7 @@ The fees payable in respect of an application for a special permit under [sectio
 
 |  |  |
 | --- | --- |
+|  | **$** |
 | The fee payable in respect of an application for approval by the chief executive under [section 192(7)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398390) of the Act | 18 |
 
 <a id="DLM78605"></a>
@@ -2211,6 +2325,18 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 </details>
 
+<a id="DLM7459358"></a>
+
+#### 13A Approval of trawl net
+
+The fee payable in respect of an application for approval under [regulation 71A(1)](#DLM7459338), or an application under regulation 71A(4), is $150.65 per hour or part hour taken to process the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 clause 13A: inserted, on 1 October 2017, by [regulation 8](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330593) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+
+</details>
+
 <a id="DLM78617"></a>
 
 #### 14 Supervision of transhipments
@@ -2239,15 +2365,13 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 #### 16 Automatic location communicators
 
-|  | **$** |
-| --- | --- |
-| - (1) The fee payable in respect of the grant of a type approval for an automatic location communicator must be calculated as follows:<br>- (a) labour supplied by the Ministry in respect of the approval must be charged at the rate of $50 per hour; and<br>- (b) the actual and reasonable costs of the Ministry for equipment and materials supplied or used in relation to the approval must be added to the amount payable under paragraph (a)<br>- (2) *\[Revoked\]* |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 4 clause 16(2): revoked, on 1 October 2007, by [regulation 6](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972175) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
+- Schedule 2 Part 4 clause 16: revoked, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM78624"></a>
 
@@ -2613,6 +2737,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2017](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395906) (LI 2017/230)
+
+Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [Part 1](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331905)
+
+Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155): [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793)
+
+Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2016](../2016/135-fisheries-commercial-fishing-amendment-regulations-2016.md#DLM6864469) (LI 2016/135)
 
