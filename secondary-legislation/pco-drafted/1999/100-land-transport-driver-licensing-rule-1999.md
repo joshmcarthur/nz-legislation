@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 October 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -161,7 +161,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **L**, when following a licence class number, is an abbreviation for a learner licence
 
-**large passenger service vehicle** means any passenger service vehicle other than a small passenger service vehicle
+**large passenger service vehicle** has the same meaning as in the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
 **learner licence** means a learner driver licence issued under [Part 4](#DLM281340)
 
@@ -212,12 +212,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means a civil union partner or a de facto partner
 
-**passenger service** means, subject to [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989,—
-
-- (a) the carriage of passengers on any road for hire or reward by means of a motor vehicle; and includes the letting on hire of a vehicle by a person who drives the vehicle or provides a driver for the vehicle if, during the hiring, the vehicle is used for the carriage of passengers; and
-- (b) the carriage of passengers on any road, whether or not for hire or reward, by means of a large passenger service vehicle;—
-
-but does not include any service specified as an exempt service in the Act or in regulations or rules made under the Act
+**passenger service** has the same meaning as in the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)
 
 **passenger service vehicle** means a vehicle used or available for use in a passenger service for the carriage of passengers; but does not include a vehicle specified as an exempt vehicle in the Act or in regulations or rules made under the Act
 
@@ -240,7 +235,7 @@ but does not include any service specified as an exempt service in the Act or in
 - (e) all bridges, culverts, ferries, and fords forming part of a road or street or motorway, or a place referred to in paragraph (d); and
 - (f) all sites at which vehicles may be weighed for the purposes of the Act or any other enactment
 
-**small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
+**small passenger service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **special-type vehicle** means any motor vehicle that—
 
@@ -330,6 +325,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **driver identification card**: substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **guardian**: inserted, on 1 October 2011, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **highest class**: amended, on 1 June 2006, by [clause 3(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 2(1) **large passenger service vehicle**: replaced, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 2(1) **licensing agent**: amended, on 1 October 2011, by [clause 6(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **licensing agent**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **light trailer**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -352,7 +348,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **parent**: inserted, on 1 October 2011, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **parent**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Clause 2(1) **partner**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Clause 2(1) **passenger service**: amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 2(1) **passenger service**: replaced, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 2(1) **passenger service vehicle**: amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **pivot steer vehicle**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **registered health professional**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -360,6 +356,7 @@ but does not include any service specified as an exempt service in the Act or in
 - Clause 2(1) **registered occupational therapist**: revoked, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 2(1) **registered optometrist**: revoked, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 2(1) **rigid vehicle**: amended, on 1 June 2006, by [clause 3(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 2(1) **small passenger service vehicle**: replaced, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 2(1) **special-type vehicle** paragraph (c)(ii): amended, on 4 October 1999, by [clause 2(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293670) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 2(1) **spouse**: revoked, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Clause 2(1) **trade vehicle** paragraph (b)(v): added, on 1 June 2006, by [clause 3(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -1268,7 +1265,8 @@ The holder of a driving instructor endorsement must—
   - (i) to service or test the vehicle; or
   - (ii) to instruct or test the driver; or
   - (iii) to receive instruction; or
-- (h) when the driver is a private chauffeur.
+- (h) when the driver is a private chauffeur; or
+- (i) when the motor vehicle is being used in a facilitated cost-sharing arrangement.
 
 (3) In subclause (2)(f),—
 
@@ -1284,6 +1282,8 @@ The holder of a driving instructor endorsement must—
 - Clause 26(2)(f): replaced, on 1 November 2012, by [clause 7(1)](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773437) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
 - Clause 26(2)(g): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(2)(h): added, on 1 June 2006, by [clause 12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 26(2)(h): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Clause 26(2)(i): inserted, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 26(3): added, on 1 June 2006, by [clause 12(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 26(3) **personal guard**: inserted, on 1 April 2011, by [section 121(2)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 - Clause 26(3) **Police employee**: inserted, on 1 November 2012, by [clause 7(2)](../2012/302-land-transport-driver-licensing-amendment-rule-2012.md#DLM4773437) of the Land Transport (Driver Licensing) Amendment Rule 2012 (SR 2012/302).
@@ -1300,8 +1300,8 @@ The holder of a driving instructor endorsement must—
 
 - (a) the person has made an application in accordance with [Part 3](#DLM281323); and
 - (b) the person holds, and has held for at least 2 years, a New Zealand full licence of a class other than Class 6; and
-- (c) the person passes a full licence test under  [clause 48](#DLM281540) unless, in the 5 years immediately preceding the date of application, the person has passed a full licence test required for a Class 1 licence; and
-- (d) the person provides evidence of his or her successful completion of an approved course of a type specified in [clause 93(b)(i)](#DLM281990); and
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
 - (e) the person produces a medical certificate in accordance with [clause 44](#DLM281522); and
 - (f) the person consents to the carrying out of checks as to whether or not the person is a fit and proper person to be the holder of a passenger endorsement, and consents to the carrying out of those checks from time to time during the period of validity of the endorsement; and
 - (g) the Agency is satisfied in accordance with [clause 35(1)](#DLM281504) that the person is a fit and proper person to be the holder of a passenger endorsement.
@@ -1315,8 +1315,8 @@ The holder of a driving instructor endorsement must—
 
 - Clause 27(1)(a): replaced, on 1 December 2014, by [clause 13](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216926) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 27(1)(b): amended, on 1 October 2011, by [clause 18](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956723) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 27(1)(c): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 27(1)(c): amended, on 1 June 2006, by [clause 13(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376102) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 27(1)(c): revoked, on 1 October 2017, by [clause 6](../2017/265-land-transport-driver-licensing-amendment-rule-2017.md#DLM7420930) of the Land Transport (Driver Licensing) Amendment Rule 2017 (LI 2017/265).
+- Clause 27(1)(d): revoked, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Clause 27(1)(f): amended, on 4 October 1999, by [clause 10(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293678) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 27(1)(g): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 27(2): added, on 4 October 1999, by [clause 10(2)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293678) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
@@ -1496,13 +1496,15 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 #### 36 Application for driver identification card
 
-(1) An application for a driver identification card required under clauses 3.2, 10.3, and 11.3 of Land Transport Rule: Operator Licensing 2007 must be in accordance with [Part 3](#DLM281323).
+(1) An application for a driver identification card required under clauses 3.2(1)(c), 3.5, and 5.2 of Land Transport Rule: Operator Licensing 2017 must be in accordance with [Part 3](#DLM281323).
 
-(2) The applicant must provide a unique identifier as described in clauses 3.2, 10.3, and 11.3 of Land Transport Rule: Operator Licensing 2007.
+(2) The applicant must provide a unique identifier as described in clauses 3.5 and 5.2 of Land Transport Rule: Operator Licensing 2017.
 
 <details><summary>Amendment history</summary>
 
 - Clause 36: replaced, on 1 December 2014, by [clause 18](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216931) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 36(1): amended, on 1 October 2017, by [clause 7(1)](../2017/265-land-transport-driver-licensing-amendment-rule-2017.md#DLM7420931) of the Land Transport (Driver Licensing) Amendment Rule 2017 (LI 2017/265).
+- Clause 36(2): amended, on 1 October 2017, by [clause 7(2)](../2017/265-land-transport-driver-licensing-amendment-rule-2017.md#DLM7420931) of the Land Transport (Driver Licensing) Amendment Rule 2017 (LI 2017/265).
 
 </details>
 
@@ -1518,14 +1520,14 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 #### 37 Driver identification card property of Agency
 
-(1) A driver identification card issued to a person under clauses 3.2, 10.3, and 11.3 of Land Transport Rule: Operator Licensing 2007 is the property of the Agency.
+(1) A driver identification card issued to a person under clauses 3.2(1)(c), 3.5, and 5.2 of Land Transport Rule: Operator Licensing 2017 is the property of the Agency.
 
 (2) A person must surrender his or her driver identification card as and when required under this rule.
 
 <details><summary>Amendment history</summary>
 
 - Clause 37 heading: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 37(1): amended, on 1 December 2014, by [clause 19](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216933) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 37(1): amended, on 1 October 2017, by [clause 8](../2017/265-land-transport-driver-licensing-amendment-rule-2017.md#DLM7420932) of the Land Transport (Driver Licensing) Amendment Rule 2017 (LI 2017/265).
 - Clause 37(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -3226,7 +3228,7 @@ The Agency may approve the following courses:
 
 - (a) courses teaching advanced driving skills, to reduce the period of time for which a person must hold a Class 1R licence before being allowed to apply for a Class 1 full licence:
 - (b) courses teaching specialist knowledge and skills required to obtain—
-  - (i) a passenger endorsement; or
+  - (i) *\[Revoked\]*
   - (ii) a vehicle recovery endorsement; or
   - (iii) a dangerous goods endorsement; or
   - (iv) a driving instructor endorsement; or
@@ -3248,6 +3250,7 @@ The Agency may approve the following courses:
 
 - Clause 93: substituted, on 1 October 2011, by [clause 39](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956519) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 93(d), (e), (j), and (k): brought into force, on 1 October 2012, by [clause 2(1)(j)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956578) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 93(b)(i): revoked, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4175,9 +4178,9 @@ This rule is the [Land Transport (Driver Licensing) Amendment Rule 2011](../2011
 (1) The following clauses come into force on 1 October 2012:
 
 - (a) clause 6(3) as far as it relates to the definition of approved motorcycle:
-- (b) clause 10(2) as far as it relates to clause 16(1)(d)(i)(A) of the principal rule (as amended by this rule):
+- (b) *\[Revoked\]*
 - (c) clause 11:
-- (d) clause 12(2) as far as it relates to clause 18(1)(b)(i) of the principal rule (as amended by this rule):
+- (d) *\[Revoked\]*
 - (e) clause 13:
 - (f) clause 14:
 - (g) clause 16:
@@ -4188,6 +4191,13 @@ This rule is the [Land Transport (Driver Licensing) Amendment Rule 2011](../2011
 (2) Clause 44 comes into force on 1 April 2012.
 
 (3) The rest of this rule comes into force on 1 October 2011.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1)(b): revoked, on 7 October 2011, by [clause 7](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067013) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+- Clause 2(1)(d): revoked, on 7 October 2011, by [clause 7](../2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md#DLM4067013) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2011 (SR 2011/346).
+
+</details>
 
 <a id="DLM4104527"></a>
 
@@ -4253,6 +4263,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Driver Licensing) Amendment Rule 2017](../2017/265-land-transport-driver-licensing-amendment-rule-2017.md#DLM7420922) (LI 2017/265)
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
