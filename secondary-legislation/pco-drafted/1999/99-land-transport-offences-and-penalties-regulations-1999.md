@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 1 October 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -357,12 +357,12 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [57(1A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her breath contains alcohol but the proportion of alcohol does not exceed 150 micrograms of alcohol per litre of breath | — | — | 200 | — |
 | [57(2A)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696) | Person younger than 20 who drives or attempts to drive if his or her blood contains alcohol but the proportion of alcohol does not exceed 30 milligrams of alcohol per 100 millilitres of blood | — | — | 200 | — |
 | [79M(1) or (2)(a)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to pay passenger service fare or public transport service fare | — | — | 150 | — |
-| [79M(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to provide evidence of having paid public transport service fare (in response to enforcement officer’s direction made in accordance with section 128F(1)) | — | — | 150 | — |
+| [79M(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) | Failing to provide evidence of having paid public transport service fare (in response to enforcement officer’s direction made in accordance with [section 128F(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM7417194)) | — | — | 150 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 1 to 5 omissions | — | — | 150 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 6 to 10 omissions | — | — | 300 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person produces logbook with 11 or more omissions | — | — | 500 | — |
 | [79R](../../../act/public/1998/110-land-transport-act-1998.md#DLM434878) | Person fails to produce logbook | — | — | 500 | — |
-| 128E(5) | Failure to release vehicle towed away, in certain circumstances | — | — | 280 | — |
+| [128E(5)](../../../act/public/1998/110-land-transport-act-1998.md#DLM3812421) | Failure to release vehicle towed away, in certain circumstances | — | — | 280 | — |
 | *Land Transport Management Act 2003:* |  |  |  |  |  |
 | [54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) | Person fails or refuses to pay toll | — | — | 40 | 40 |
 | *Heavy Motor Vehicle Regulations 1974:* |  |  |  |  |  |
@@ -477,8 +477,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | *Land Transport (Driver Licensing) Rule 1999 (91001):* |  |  |  |  |  |
 | [16(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281347) | Drives in breach of various specified conditions | — | — | 100 | — |
 | [18(1)](100-land-transport-driver-licensing-rule-1999.md#DLM281353) | Drives in breach of various specified conditions | — | — | 100 | — |
-| 19H(3) | Drives in breach of conditions applying to stage 2 of accelerated licensing process | — | — | 100 | — |
-| 19K(3) | Drives in breach of conditions applying to stage 3 of accelerated licensing process | — | — | 100 | — |
+| [19H(3)](100-land-transport-driver-licensing-rule-1999.md#DLM4786454) | Drives in breach of conditions applying to stage 2 of accelerated licensing process | — | — | 100 | — |
+| [19K(3)](100-land-transport-driver-licensing-rule-1999.md#DLM4786458) | Drives in breach of conditions applying to stage 3 of accelerated licensing process | — | — | 100 | — |
 | [37(2)](100-land-transport-driver-licensing-rule-1999.md#DLM281510) | Person must surrender driver identification card as and when required under the Driver Licensing rule | 500 | — | — | — |
 | [57](100-land-transport-driver-licensing-rule-1999.md#DLM281566) | Drives in breach of automatic transmission condition | — | — | 100 | — |
 | [105](100-land-transport-driver-licensing-rule-1999.md#DLM282207) | Person must not deface, alter, or tamper with the characteristics, or features of, or information displayed on, a driver licence or driver identification card | 500 | — | — | — |
@@ -557,7 +557,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [4.2(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver of vehicle changing lanes or turning fails to give way to vehicle not changing lanes or turning | 1,000 | — | 150 | — |
 | [4.2(2A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver of right-turning vehicle fails to give way to an approaching left-turning vehicle | 1,000 | — | 150 | — |
 | [4.2(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver at intersection fails to give way to vehicle approaching or crossing from right | 1,000 | — | 150 | — |
-| 4.2(4) | Driver on terminating road approaching or crossing T-intersection fails to give way to vehicle on continuing road | 1,000 | — | 150 | — |
+| [4.2(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303076) | Driver on terminating road approaching or crossing T-intersection fails to give way to vehicle on continuing road | 1,000 | — | 150 | — |
 | [4.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to road user on footpath, cycle path, or shared path when entering/exiting driveway | 1,000 | — | 150 | — |
 | [4.4(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303078) | Driver fails to give way to vehicle on roadway when exiting driveway | 1,000 | — | 150 | — |
 | [4.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303079) | Increase speed when approaching intersection | 1,000 | — | 150 | — |
@@ -744,179 +744,58 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of vehicle inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *Operator Licensing 2007 (81001):* |  |  |  |  |  |
-| 2.3 | Holder of transport service licence must notify the Agency of specified changes, and within specified time | 1,000 | 5,000 | 200 | 1,000 |
-| 2.5(3) | Licensee must return recovered original licence or other document for which a duplicate has been issued | 1,000 | 5,000 | 200 | 1,000 |
-| 2.6(1) | Licensee must return amended, revoked, or surrendered licence and any associated transport service licence card within 7 days of a request by the Agency | 2,000 | 10,000 | 400 | 2,000 |
-| 2.6(2) | Failure to surrender a transport service licence card on demand to an enforcement officer | 2,000 | 10,000 | 400 | 2,000 |
-| 2.8 | Use special interest vehicle in a transport service | 2,000 | 10,000 | 400 | 2,000 |
-| 3.2(1) | Person must not drive a small passenger service vehicle, except for an ambulance operated by an ambulance service, unless holding and displaying a current driver identification card | 2,000 | 10,000 | 400 | 2,000 |
-| 3.2(7) | Holder of a passenger service licence operating a small passenger service vehicle, and every driver of the vehicle, must ensure driver’s identification card is compliant and is displayed in the vehicle | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(3) | Driver of small passenger service vehicle must state correct scale or basis of fare | 2,000 | 10,000 | 400 | 2,000 |
-| 3.3(4) | Driver of small passenger service vehicle must, at end of hire, demand no more than exact fare and other charges, less any prepayment | 2,000 | 10,000 | 400 | 2,000 |
-| 3.3(5) | Driver of small passenger service vehicle must, on request by a hirer, issue an itemised receipt that indicates specified particulars | 2,000 | 10,000 | 400 | 2,000 |
-| 3.3(6) | Driver of small passenger service vehicle must on request carry certain luggage and take care of luggage carried | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(8) | Driver of small passenger service vehicle must check vehicle for left property immediately after each hire | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(9) | Driver of small passenger service vehicle must notify office immediately of any left property and deliver it to Police within 24 hours | 2,000 | 10,000 | 400 | 2,000 |
-| 3.3(10) | Driver of small passenger service vehicle must not place or carry in vehicle any offensive substance | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(11) | Driver of small passenger service vehicle not immediately for hire must not park so as to impede a vehicle that is available for hire | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(12) | Driver of small passenger service vehicle must not stop on a road longer than necessary to load or unload passengers or luggage or for other lawful purpose | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(15) | Driver of small passenger service vehicle must be clean and behave in orderly and civil manner | 2,000 | 10,000 | 400 | 2,000 |
-| 3.3(16) | Driver of small passenger service vehicle at designated stand must remain in attendance of vehicle | 1,000 | 5,000 | 200 | 1,000 |
-| 3.3(17) | Driver of small passenger service vehicle must not carry more than prescribed number of passengers | 2,000 | 10,000 | 400 | 2,000 |
-| 3.4 | Holder of a passenger service licence must not allow vehicle to be used with prohibited advertising | 1,000 | 5,000 | 200 | 1,000 |
-| 3.5(1) | Holder of a passenger service licence operating a small passenger service vehicle must ensure complaints register is maintained | 4,000 | 20,000 | 750 | 3,750 |
-| 3.5(2) | Complaints register must be maintained in respect of specified information | 2,000 | 10,000 | 400 | 2,000 |
-| 3.5(4) | Entries in complaints register must be retained in register for 2 years | 2,000 | 10,000 | 400 | 2,000 |
-| 3.5(5) | Complaints register must be available for inspection by enforcement officer | 2,000 | 10,000 | 400 | 2,000 |
-| 3.5(6) | Complaints register must record specified information | 2,000 | 10,000 | 400 | 2,000 |
-| 3.5(7) | Original written complaints must be retained as part of complaints register | 2,000 | 10,000 | 400 | 2,000 |
-| 4.1(2) | Holder of a passenger service licence operating a taxi service without being a member of an approved taxi organisation | 2,000 | 10,000 | 400 | 2,000 |
-| 4.2(1) | Holder of passenger service licence operating a taxi must ensure specified information is displayed on inside and outside of vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 4.2(2) | Holder of passenger service licence operating a taxi service must ensure that every taxi used under the licence displays transport service licence card in prescribed manner on taxi | 2,000 | 10,000 | 400 | 2,000 |
-| 4.2(5) | Name of approved taxi organisation and unique fleet number must be positioned in prescribed position inside vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 4.2(6) | Specified information must be positioned in prescribed position on outside of vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 4.2(8) | Holder of a passenger service licence operating a taxi service and driver must ensure that prescribed information is provided in Braille | 2,000 | 10,000 | 400 | 2,000 |
-| 4.3(1) & (2) | Holder of passenger service licence must ensure every taxi used under the licence has approved roof sign | 2,000 | 10,000 | 400 | 2,000 |
-| 4.3(3) | Driver of taxi available for hire at night must ensure roof sign is illuminated | 2,000 | 10,000 | 400 | 2,000 |
-| 4.4(1)(a) | Taxi driver cruising for hire must drive at a speed that does not impede traffic | 1,000 | 5,000 | 200 | 1,000 |
-| 4.4(1)(b) | Taxi driver cruising for hire must display a for hire sign | 1,000 | 5,000 | 200 | 1,000 |
-| 4.4(2) | Taxi driver, while available for hire, must, with certain exceptions, accept any offered hire and passenger up to the prescribed maximum | 1,000 | 5,000 | 200 | 1,000 |
-| 4.4(3) | Taxi driver may allow only the hirer and persons permitted by the hirer to ride in the vehicle | 1,000 | 5,000 | 200 | 1,000 |
-| 4.4(4) | Taxi driver must not pick up or set down a passenger if traffic hazard created or traffic flow impeded | 2,000 | 10,000 | 400 | 2,000 |
-| 4.4(5) | Taxi driver must not accept a hire within 20 metres of a designated stand except in specified circumstances | 1,000 | 5,000 | 200 | 1,000 |
-| 4.4(6) | Taxi driver must inform hirer when a change of tariff setting is made on a multiple tariff meter | 1,000 | 5,000 | 200 | 1,000 |
-| 4.5(1) | Taxi not available for hire must not take up position at a designated stand | 1,000 | 5,000 | 200 | 1,000 |
-| 4.5(2) | Taxi driver must take up first vacant position at a designated stand | 1,000 | 5,000 | 200 | 1,000 |
-| 4.5(3) | Taxi must immediately move to position on stand vacated by vehicle in front | 1,000 | 5,000 | 200 | 1,000 |
-| 4.5(4) | Taxi driver must accept first hire offered unless lawful reason to refuse | 2,000 | 10,000 | 400 | 2,000 |
-| 4.6(2) | Taxi driver wishing to undertake multiple hire must first request existing hirer to share | 1,000 | 5,000 | 200 | 1,000 |
-| 4.6(3) | Taxi driver must not include prospective hirer or other person if existing hirer objects | 2,000 | 10,000 | 400 | 2,000 |
-| 4.6(5) | Taxi driver undertaking a multiple hire must not charge each hirer more than the metered fare otherwise payable | 4,000 | 20,000 | 750 | 3,750 |
-| 4.7(1) & (2) | Holder of a passenger service licence operating a taxi must ensure compliant schedule of fares, charges, and multiple hire discounts is displayed on outside of taxi | 2,000 | 10,000 | 400 | 2,000 |
-| 4.7(3) | Fare schedule must be clearly displayed on outside front passenger door | 2,000 | 10,000 | 400 | 2,000 |
-| 4.7(4) | Person must not drive taxi if fare schedule not displayed | 2,000 | 10,000 | 400 | 2,000 |
-| 4.8(1) | Holder of a passenger service licence operating a taxi must display a schedule of fares, charges, and multiple hire discounts containing specified information in prescribed manner | 1,000 | 5,000 | 200 | 1,000 |
-| 4.8(4) | Person must not drive taxi hired or available for hire if schedule not displayed | 2,000 | 10,000 | 400 | 2,000 |
-| 4.9(2) | Person must not display fares, charges, or multiple hire discounts not registered with the Agency | 2,000 | 10,000 | 400 | 2,000 |
-| 4.10(1) | Taxi driver must not charge a fare that exceeds fare stated in registered fare schedule | 4,000 | 20,000 | 750 | 3,750 |
-| 4.11(1) | A meter must not be used until tested, sealed and certificated by the Agency or authorised person | 4,000 | 20,000 | 750 | 3,750 |
-| 4.11(3) | Taxi driver must carry taxi meter certificate in vehicle and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
-| 4.11(4) | Taxi driver or operator of taxi service must not operate taxi, or allow taxi to be operated, unless taxi fitted with compliant meter in good working order | 2,000 | 10,000 | 400 | 2,000 |
-| 4.11(5) | Taxi driver must operate meter in prescribed manner | 2,000 | 10,000 | 400 | 2,000 |
-| 4.11(6) | Taxi driver must not use meter with intent to deceive, or operate vehicle if meter has been tampered with | 10,000 | 50,000 | — | — |
-| 4.11(7)(a) | Holder of a passenger service licence operating a taxi service must maintain meter in good working order and have it regularly tested, sealed, and certificated | 4,000 | 20,000 | 750 | 3,750 |
-| 4.11(7)(b) | Holder of a passenger service licence operating a taxi service must ensure driver ceases to ply for hire if meter is out of order or its seal is broken, and ensure meter is repaired, tested, sealed, and certificated | 4,000 | 20,000 | 750 | 3,750 |
-| 4.11(7)(c) | Holder of a passenger service licence operating a taxi service must ensure meter is retested, sealed and certificated in prescribed circumstances before carrying passengers for hire | 4,000 | 20,000 | 750 | 3,750 |
-| 4.11(8) | Holder of a passenger service licence operating a taxi service must ensure vehicle is not available for hire if meter found to be not registering or registering incorrectly, until meter repaired, sealed, and certificated | 4,000 | 20,000 | 750 | 3,750 |
-| 4.12 | Taxi driver must use most advantageous route to hirer’s destination, unless hirer requests otherwise | 2,000 | 10,000 | 400 | 2,000 |
-| 4.13(2) | Person must not cause or permit taxi driver to accept a hire in specified area unless driver holds area knowledge certificate for that area | 2,000 | 10,000 | 400 | 2,000 |
-| 4.13(6) | Taxi driver in Auckland or Wellington must hold all applicable area knowledge certificates | 2,000 | 10,000 | 400 | 2,000 |
-| 4.13(9) | Taxi driver must not accept a hire in specified area unless driver holds area knowledge certificate for that area | 2,000 | 10,000 | 400 | 2,000 |
-| 4.13(15) | Taxi driver must take an English language test or complete a course if required to do so by the Agency | 2,000 | 10,000 | 400 | 2,000 |
-| 4.13(17) | Area knowledge certificate must not be issued unless applicant has passed approved test | 4,000 | 20,000 | 750 | 3,750 |
-| 4A.1(2) | Person must not cause or permit taxi driver to accept hire in specified area unless taxi is fitted with an in-vehicle security camera system that complies with prescribed requirements | 2,000 | 10,000 | 400 | 2,000 |
-| 4A.1(3) | Taxi driver must not accept hire in specified area unless taxi is fitted with an in-vehicle security camera system that complies with prescribed requirements | 2,000 | — | 400 | — |
-| 4A.3(2) | Person must not access material in an in-vehicle security camera system unless they are a person described in 4A.3(3), (4), or (5) | 10,000 | 10,000 | 2,000 | 2,000 |
-| 5.1(3) | A shuttle must not be fitted with a roof sign | 2,000 | 10,000 | 400 | 2,000 |
-| 5.1(4) | A shuttle must not use taxi meter to determine fares | 2,000 | 10,000 | 400 | 2,000 |
-| 5.1(5) | A shuttle must not cruise for hire | 2,000 | 10,000 | 400 | 2,000 |
-| 5.1(6) | A shuttle must be available for shared use of unassociated passengers | 2,000 | 10,000 | 400 | 2,000 |
-| 5.2(1) | Holder of passenger service licence operating a shuttle service must ensure specified information is displayed on inside and outside of vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 5.2(2) | Holder of passenger service licence operating a shuttle service must ensure transport service licence card is displayed in prescribed manner on shuttle | 2,000 | 10,000 | 400 | 2,000 |
-| 5.2(4) | Specified information must be displayed inside vehicle in prescribed position | 2,000 | 10,000 | 400 | 2,000 |
-| 5.2(5) | Specified information must be positioned in prescribed positions on outside of vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 5.3 | Shuttle driver, while available for hire, must accept any hire for shared use and the hirer as a passenger | 2,000 | 10,000 | 400 | 2,000 |
-| 5.4(1) | Shuttle service must be operated to or from a registered starting or end point | 2,000 | 10,000 | 400 | 2,000 |
-| 5.4(3) | Holder of passenger service licence operating a shuttle service must register service and general area of operation with the Agency before commencing service | 2,000 | 10,000 | 400 | 2,000 |
-| 5.4(5) | Shuttle driver must carry copy of Agency’s registration of acknowledgement, and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
-| 5.4(6) | Shuttle passenger must be uplifted or set down at registered transit point | 2,000 | 10,000 | 400 | 2,000 |
-| 5.5(1) | Shuttle driver must only charge fare registered with the Agency or agreed with passenger | 2,000 | 10,000 | 400 | 2,000 |
-| 5.5(2) | Holder of passenger service licence operating a shuttle service must ensure detailed fare schedule is carried in shuttle | 2,000 | 10,000 | 400 | 2,000 |
-| 5.5(4) | Shuttle driver must produce detailed fare schedule to passenger upon request | 2,000 | 10,000 | 400 | 2,000 |
-| 5.5(7) | Person must not drive shuttle available for hire unless notice containing specified information is displayed inside or outside shuttle and driver carries detailed fare schedule | 2,000 | 10,000 | 400 | 2,000 |
-| 5.6(1) | Shuttle driver available for hire must take up position at a designated shuttle stand or area designated for small passenger service vehicles (except areas designated for taxis only) | 1,000 | 5,000 | 200 | 1,000 |
-| 5.6(2) | Shuttle driver must take up first vacant position at a stand | 1,000 | 5,000 | 200 | 1,000 |
-| 5.6(3) | Shuttle driver must immediately move to position on stand vacated by vehicle in front | 1,000 | 5,000 | 200 | 1,000 |
-| 5.7(1) | Shuttle service must not be commenced until fare schedule registered with and acknowledged by the Agency | 2,000 | 10,000 | 400 | 2,000 |
-| 5.7(3) | Shuttle driver must not charge a fare that exceeds fare stated in registered fare schedule | 4,000 | 20,000 | 750 | 3,750 |
-| 6.1(2) | Private hire vehicle must not cruise for hire | 2,000 | 10,000 | 400 | 2,000 |
-| 6.1(3) | Private hire vehicle must not be fitted with a roof sign | 2,000 | 10,000 | 400 | 2,000 |
-| 6.1(4) | Private hire vehicle must be booked in advance | 2,000 | 10,000 | 400 | 2,000 |
-| 6.1(5) | Driver of private hire vehicle must not use taxi meter to determine fares | 2,000 | 10,000 | 400 | 2,000 |
-| 6.1(6) | Driver of private hire vehicle must charge only a set fare or an hourly rate agreed with passenger when booking | 2,000 | 10,000 | 400 | 2,000 |
-| 6.1(7) | Private hire service operator must register details of nature of service and area of operation with Agency before commencing service | 2,000 | 10,000 | 400 | 2,000 |
-| 6.2 | Driver of private hire vehicle must carry specified information and a copy of the Agency’s acknowledgement of registration in vehicle and produce them on demand | 2,000 | 10,000 | 400 | 2,000 |
-| 6.3(1) | Driver of private hire vehicle must not take up position at a stand designated for small passenger service vehicles (not being for taxis or shuttles only) unless waiting for pre-booked passenger | 1,000 | 5,000 | 200 | 1,000 |
-| 7.1(2) | Operator of passenger service using small passenger service vehicle not operated in taxi, shuttle or private hire service must register service with, and seek approval of, the Agency | 2,000 | 10,000 | 400 | 2,000 |
-| 7.1(4) | Driver of small passenger service vehicle not operated in taxi, shuttle or private hire service must carry a copy of Agency’s approval and produce it on demand | 2,000 | 10,000 | 400 | 2,000 |
-| 7.3 | Driver of small passenger service vehicle not operated in taxi, shuttle, or private hire service must be clean and behave in orderly and civil manner while operating vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 8.3(2) | At least one person in control of approved taxi organisation must hold certificate of knowledge of law and practice | 10,000 | 20,000 | 2,000 | 3,750 |
-| 8.4(1) | Approved taxi organisation must submit proposed amendment to approved operating rules to Agency for approval | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.4(3) | Approved taxi organisation must ensure members and drivers comply with approved operating rules | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(a) | Approved taxi organisation must ensure each member operating a taxi service holds a passenger service licence | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(b) | Approved taxi organisation must ensure members’ services are available to public for specified period or in specified manner | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(c) | Approved taxi organisation must ensure that, as soon as signage approved, telephone numbers are advertised in White Pages | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(d) | Approved taxi organisation must assign unique fleet numbers to members’ vehicles | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(e) | Approved taxi organisation must maintain a member and driver register containing prescribed information | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(f) | Approved taxi organisation must maintain a complaints register and comply with specified requirements | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(g) | Approved taxi organisation must ensure members and drivers hold appropriate area knowledge certificates | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(h) | Approved taxi organisation must ensure members and drivers maintain adequate knowledge of current operating area, and have appropriate ability to speak English | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(i) | Approved taxi organisation must ensure each driver holds a current driver licence, P endorsement, and driver identification card | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(j) | Approved taxi organisation must notify the Agency of change in person in control within 14 days | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(k) | Approved taxi organisation must notify the Agency of change in business address or telephone number within 14 days | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(l) | Approved taxi organisation must report promptly to the Agency details of driver whose employment is terminated for improper behaviour | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(m) | Approved taxi organisation must report promptly to the Agency serious complaints and follow-up action | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(n) | Approved taxi organisation must provide to the Agency all information relevant to serious complaints | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(o) | Approved taxi organisation must record log-on and log-off times of drivers and retain records for specified period | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(p) | Approved taxi organisation must make member and driver register available for inspection on demand | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(q) | Approved taxi organisation must ensure members display only signage currently approved by the Agency, and display the fare schedule and telephone number for that signage | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(r) | Approved taxi organisation must ensure members discontinue use of replaced signage | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(s) | Approved taxi organisation must ensure changes to approved signage, or additional signage, are approved by the Agency | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(t) | Approved taxi organisation must ensure that if taxi driver accepts hire in specified area, telecommunications system complies with prescribed requirements | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(u)(i) | Approved taxi organisation must ensure taxi is fitted with two-way telecommunications that complies with prescribed requirements | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.5(1)(u)(ii) | Approved taxi organisation must ensure taxi is fitted with in-vehicle security camera system that is fit for purpose | 2,000 | 10,000 | 400 | 2,000 |
-| 8.5(1)(y) | Approved taxi organisation must ensure driver is provided with emergency alert and response facility that complies with prescribed requirements | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.6(1) | Approved taxi organisation must register fare, charge, and multiple hire discount schedules with the Agency | 10,000 | 10,000 | 2,000 | 2,000 |
-| 8.7(1) | Approved taxi organisation must notify the Agency of changes to its operating areas | 10,000 | 10,000 | 2,000 | 2,000 |
-| 9.1(1) | Holder of rental service licence must keep register of vehicles and hirers containing prescribed information | 2,000 | 10,000 | 400 | 2,000 |
-| 9.1(2) | Holder of rental service licence must produce register for inspection | 2,000 | 10,000 | 400 | 2,000 |
-| 9.2(1) | Holder of rental service licence and hirer of vehicle must enter into written rental agreement | 2,000 | 10,000 | 400 | 2,000 |
-| 9.2(2) | Rental agreement must include prescribed terms | 2,000 | 10,000 | 400 | 2,000 |
-| 9.2(3) | Holder of rental service licence must ensure hirer receives copy of rental agreement | 2,000 | 10,000 | 400 | 2,000 |
-| 9.2(4) | Holder of rental service licence must explain provisions of rental agreement if requested by hirer | 1,000 | 5,000 | 200 | 1,000 |
-| 9.2(5) | Holder of rental service licence must ensure hirer or driver holds current valid licence appropriate for vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 9.3(2) | Hirer of vehicle must ensure copy of rental agreement is kept in vehicle and produced on demand for inspection | 1,000 | 5,000 | 200 | 1,000 |
-| 9.4(1) | Holder of rental service licence must offer vehicle insurance before agreeing to hire | 1,000 | 5,000 | 200 | 1,000 |
-| 9.5(3) | Holder of rental service licence must not charge infringement fee to hirer’s credit card unless rental agreement contains specified notices | 2,000 | 10,000 | 400 | 2,000 |
-| 9.5(5) & 9.5(6) | Holder of rental service licence must provide specified documents and information to hirer before debiting hirer’s credit card for infringement fee | 2,000 | 10,000 | 400 | 2,000 |
-| 9.5(8) | Holder of rental service licence must keep copies of documents for specified period | 2,000 | 10,000 | 400 | 2,000 |
-| 9.5(9) | Holder of rental service licence must remit infringement fee to enforcement authority as soon as practicable | 2,000 | 10,000 | 400 | 2,000 |
-| 10.1(1) | Holder of vehicle recovery service licence must ensure prescribed information is clearly displayed in approved form on and in vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 10.1(2) | Holder of vehicle recovery service licence must ensure transport service licence card is displayed in prescribed manner on vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 10.1(4) | Specified information must be positioned in prescribed position on outside of vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 10.3(1) | Driver of vehicle recovery service vehicle must wear a readily visible driver identification card | 2,000 | 10,000 | 400 | 2,000 |
-| 10.4 | Driver of vehicle recovery service vehicle must behave in orderly and civil manner | 2,000 | 10,000 | 400 | 2,000 |
-| 10.5(1) | Driver of vehicle recovery service vehicle must ensure passengers do not behave threateningly or improperly | 4,000 | 20,000 | 750 | 3,750 |
-| 10.6(1) | Driver of vehicle recovery service vehicle must comply with directions of specified officers | 2,000 | 10,000 | 400 | 2,000 |
-| 10.6(2) | Driver of vehicle recovery service vehicle must ensure removal of passengers if directed by specified officers | 2,000 | 10,000 | 400 | 2,000 |
-| 10.7 | Holder of vehicle recovery service licence must not allow vehicle to be used with prohibited advertising | 1,000 | 5,000 | 200 | 1,000 |
-| 10.8(1) | Holder of vehicle recovery service licence and vehicle driver must not allow animal to be transported | 4,000 | 20,000 | 750 | 3,750 |
-| 10.9(1) | Tow authority must be completed, carried, and produced on demand if vehicle being towed | 2,000 | 10,000 | 400 | 2,000 |
-| 10.9(2) | Tow authority must be in approved form and contain prescribed information | 2,000 | 10,000 | 400 | 2,000 |
-| 10.10(1) | Person may not move vehicle using a vehicle recovery service vehicle unless tow authority signed by specified person | 2,000 | 10,000 | 400 | 2,000 |
-| 10.11 | Driver of vehicle recovery service vehicle must tow a vehicle to destination without unreasonable delay or deviation | 2,000 | 10,000 | 400 | 2,000 |
-| 10.12 | Holder of vehicle recovery service licence and vehicle driver must prevent loss or damage to towed vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 10.13(1) | Holder of vehicle recovery service licence must maintain chronological register of all tow authorities for each vehicle operated | 2,000 | 10,000 | 400 | 2,000 |
-| 10.13(3) | Tow authority register must be made available for inspection | 2,000 | 10,000 | 400 | 2,000 |
-| 10.14(1) | Holder of vehicle recovery service licence operating a vehicle recovery service vehicle must ensure complaints register is maintained and specified requirements are complied with | 4,000 | 20,000 | 750 | 3,750 |
-| 11.1 | Holder of goods service licence operating a goods service vehicle must ensure transport service licence card is displayed in prescribed manner on vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 11.2(1) | Holder of passenger service licence operating a large passenger service vehicle must ensure transport service licence card is displayed in prescribed manner on vehicle | 2,000 | 10,000 | 400 | 2,000 |
-| 11.2(6) | Holder of passenger service licence operating a large passenger service vehicle must ensure complaints register is maintained and specified requirements are complied with | 4,000 | 20,000 | 750 | 3,750 |
-| 11.3(1) | Driver of a dial-a-driver service must carry and produce on demand specified information | 2,000 | 10,000 | 400 | 2,000 |
-| 11.3(2) | Driver of a dial-a-driver service must hold, and wear, a readily visible current driver identification card | 2,000 | 10,000 | 400 | 2,000 |
-| 11.3(7) | Holder of passenger service licence operating a dial-a-driver service must ensure driver’s identification card is compliant and is worn by driver | 2,000 | 10,000 | 400 | 2,000 |
-| 11.3(8) | Holder of passenger service licence operating a dial-a-driver service must ensure complaints register is maintained and specified requirements are complied with | 4,000 | 20,000 | 750 | 3,750 |
+| *Operator Licensing 2017 (81001):* |  |  |  |  |  |
+| 2.4 | Holder of transport service licence must notify the Agency of specified changes, and within specified time | 1,000 | 2,000 | 500 | 1,000 |
+| 2.5(2) | Failure to display current transport service licence card | 2,000 | 10,000 | 400 | 2,000 |
+| 2.6(2) | Holder of transport service licence must ensure transport service licence card is displayed on vehicle | 2,000 | 10,000 | 400 | 2,000 |
+| 2.6(3) | Holder of vehicle recovery service licence must ensure certain information is displayed on vehicle in an approved form | 2,000 | 10,000 | 400 | 2,000 |
+| 2.8(2) | Failure to surrender a transport service licence card on demand to an enforcement officer | 2,000 | 10,000 | 400 | 2,000 |
+| 2.10 | Use of special interest vehicle in a transport service | 2,000 | 10,000 | 400 | 2,000 |
+| 2.11 | Holder of large passenger service licence or a vehicle recovery service licence must ensure that a complaints register is maintained and specified requirements are complied with | 4,000 | 20,000 | 750 | 3,750 |
+| 3.2(1) | Failure of small passenger service operator to comply with duties in relation to drivers | 4,000 | 20,000 | 750 | 3,750 |
+| 3.3(1) | Failure of small passenger service operator to keep a record of complaints | 4,000 | 20,000 | 750 | 3,750 |
+| 3.3(2) | Failure to keep a record of complaints for 2 years | 2,000 | 10,000 | 400 | 2,000 |
+| 3.3(3) | Complaints record must be available for inspection by enforcement officer | 2,000 | 10,000 | 400 | 2,000 |
+| 3.5(1) | Person must not drive a vehicle used in a small passenger service, except for an ambulance operated by an ambulance service, unless holding and displaying a current driver identification card | 2,000 | 10,000 | 400 | 2,000 |
+| 3.5(6) | Holder of small passenger service licence operating a vehicle used in that service and every person driving under that licence must ensure that the driver identification card is compliant and displayed in the manner prescribed | 1,000 | 5,000 | 200 | 1,000 |
+| 3.6(1) | Driver of small passenger service vehicle may only take up position at a small passenger service vehicle stand if the vehicle is available for hire | 1,000 | 5,000 | 200 | 1,000 |
+| 3.6(2) | Driver of small passenger service vehicle must accept first hire offered unless there is a lawful reason to refuse or the small passenger service only provides services to registered passengers | 2,000 | 10,000 | 400 | 2,000 |
+| 3.7(2) | Driver of small passenger service vehicle must use most advantageous route to hirer’s destination unless hirer requests or agrees otherwise | 2,000 | 10,000 | 400 | 2,000 |
+| 3.7(3) | Driver of small passenger service vehicle must agree with the prospective hirer on the scale or basis of fare prior to start of trip | 2,000 | 10,000 | 400 | 2,000 |
+| 3.7(4) | Driver of small passenger service vehicle must, at end of a hiring, demand no more than exact fare and other applicable charges, less any prepayment | 2,000 | 10,000 | 400 | 2,000 |
+| 3.7(5) | Driver of small passenger service vehicle must, on request by a hirer, issue a receipt or cause a receipt to be issued | 2,000 | 10,000 | 400 | 2,000 |
+| 3.8(2) | Small passenger service operator operating in specified area who elects not to operate vehicles fitted with approved in-vehicle security camera system must ensure all prescribed requirements are complied with | 2,000 | 10,000 | 400 | 2,000 |
+| 3.9(2) | Small passenger service driver must not accept a hire in specified area, unless covered by an exception in 3.8(3) or 3.9(3) and all prescribed requirements are complied with | 2,000 | 10,000 | 400 | 2,000 |
+| 3.10(2) | Small passenger service operator must not cause or permit a driver of a small passenger service vehicle to accept a hire in specified area without satisfying the prescribed requirements | 2,000 | 10,000 | 400 | 2,000 |
+| 3.10(4) | In-vehicle security camera must be visible to passengers and fitted so it records facial images of persons sitting in the vehicle | 2,000 | — | 400 | — |
+| 3.12(2) | Person must not access material in an in-vehicle camera system unless covered by an exception in 3.12(2) | 10,000 | 10,000 | 2,000 | 2,000 |
+| 4.1(1) | Holder of rental service licence must keep register of vehicles and hirers containing prescribed information | 2,000 | 10,000 | 400 | 2,000 |
+| 4.1(2) | Holder of rental service licence must produce register for inspection if requested | 2,000 | 10,000 | 400 | 2,000 |
+| 4.2(1) | Holder of rental service licence and hirer of vehicle must enter into written agreement for the hire | 2,000 | 10,000 | 400 | 2,000 |
+| 4.2(2) | Hire agreement must include prescribed terms | 2,000 | 10,000 | 400 | 2,000 |
+| 4.2(3) | Holder of rental service licence must ensure hirer receives copy of the hire agreement | 2,000 | 10,000 | 400 | 2,000 |
+| 4.2(4) | Holder of rental service licence must explain provisions of hire agreement if requested by hirer | 1,000 | 5,000 | 200 | 1,000 |
+| 4.2(5) | Holder of rental service licence must ensure that prospective hirer or driver holds current valid driver licence appropriate for vehicle to be hired | 2,000 | 10,000 | 400 | 2,000 |
+| 4.3(2) | Hirer of vehicle must ensure that copy of hire agreement is kept in the vehicle and produced for inspection on demand by an enforcement officer | 1,000 | 5,000 | 200 | 1,000 |
+| 4.4(1) | Holder of rental service licence must offer vehicle insurance to prospective hirer before entering into agreement for hire | 1,000 | 5,000 | 200 | 1,000 |
+| 4.5(3) | Holder of rental service licence must not charge infringement fee to hirer’s credit card unless hirer has been notified in rental service agreement of the specified matters | 2,000 | 10,000 | 400 | 2,000 |
+| 4.5(5) and (6) | Holder of rental service licence must provide specified documents and information to hirer before debiting hirer’s credit card for infringement fee | 2,000 | 10,000 | 400 | 2,000 |
+| 4.5(8) | Holder of rental service licence must keep copies of documents for 6 months | 2,000 | 10,000 | 400 | 2,000 |
+| 4.5(9) | Holder of rental service licence must remit infringement fee to enforcement authority as soon as practicable | 2,000 | 10,000 | 400 | 2,000 |
+| 5.2(1) | Driver of vehicle recovery service vehicle must wear a readily visible driver identification card that complies with 5.2(3) and (4) | 2,000 | 10,000 | 400 | 2,000 |
+| 5.3 | Driver of vehicle recovery service vehicle must behave in an orderly and civil manner | 2,000 | 10,000 | 400 | 2,000 |
+| 5.4(1) | Driver of vehicle recovery service vehicle must ensure passengers do not behave threateningly or improperly | 4,000 | 20,000 | 750 | 3,750 |
+| 5.5(1) | Driver of vehicle recovery service vehicle must comply with directions of specified officers to move away, or move vehicle away, from a crash scene | 2,000 | 10,000 | 400 | 2,000 |
+| 5.5(2) | Driver of vehicle recovery service vehicle must ensure removal of person who has arrived at a crash scene as a passenger if directed by specified officers | 2,000 | 10,000 | 400 | 2,000 |
+| 5.6 | Holder of vehicle recovery service licence must not allow a vehicle recovery service vehicle to be used with prohibited advertising | 1,000 | 5,000 | 200 | 1,000 |
+| 5.7(1) | Holder of vehicle recovery service licence and vehicle driver must not allow an animal to be transported in vehicle | 4,000 | 20,000 | 750 | 3,750 |
+| 5.8(1) | Tow authority must be completed, carried, and produced on demand if vehicle is being towed | 2,000 | 10,000 | 400 | 2,000 |
+| 5.8(2) | Tow authority must be in approved form and contain prescribed information | 2,000 | 10,000 | 400 | 2,000 |
+| 5.9(1) | Person may not move vehicle using a vehicle recovery service vehicle unless the tow authority has been signed by a specified person | 2,000 | 10,000 | 400 | 2,000 |
+| 5.10 | Driver of vehicle recovery service vehicle must tow vehicle to destination without unnecessary delay or deviation from the shortest available route | 2,000 | 10,000 | 400 | 2,000 |
+| 5.11 | Holder of vehicle recovery service licence and vehicle driver must take all reasonable precautions to prevent loss of or from, or damage to, a towed vehicle | 2,000 | 10,000 | 400 | 2,000 |
+| 5.12(1) | Holder of vehicle recovery service licence must maintain a register comprising, in chronological order, all tow authorities completed for each vehicle operated under the licence | 2,000 | 10,000 | 400 | 2,000 |
+| 5.12(3) | Tow authority register must be made available for inspection by an enforcement officer or authorised person | 2,000 | 10,000 | 400 | 2,000 |
 | *Passenger Service Vehicles 1999 (31001):* |  |  |  |  |  |
 | 10.1 | Responsibilities of operators | 500 | 500 | 370 | 370 |
 | 10.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
@@ -999,8 +878,6 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 11.8(4) | Selling vehicle required to have VIN without VIN or with VIN removed, erased, or altered | 1,000 | 1,000 | — | — |
 | *Work Time and Logbooks 2007 (62001):* |  |  |  |  |  |
 | 1.3(2) | Driver must carry exemption document and produce without delay on demand by enforcement officer | 1,000 | 5,000 | 200 | 1,000 |
-| 2.1(4) | Taxi driver must not drive during rest break | 2,000 | 10,000 | 400 | 2,000 |
-| 2.1(4) | Taxi driver must not display sign indicating taxi is available for hire during rest break | 1,000 | 5,000 | 200 | 1,000 |
 | 2.2(16) | Employer of essential service driver to record details of variation | 1,000 | 5,000 | 200 | 1,000 |
 | 2.2(17) | Record in 2.2(16) to be retained for 12 months and produced to an enforcement officer on demand | 1,000 | 5,000 | 200 | 1,000 |
 | 2.4(2)(c) | Commanding officer or other person in command of driver must carry a copy of work time hours variation | 1,000 | 5,000 | 200 | 1,000 |
@@ -1022,6 +899,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2017, by [regulation 4(1)](../2017/252-land-transport-offences-and-penalties-amendment-regulations-2017.md#DLM7417069) of the Land Transport (Offences and Penalties) Amendment Regulations 2017 (LI 2017/252).
+- Schedule 1: amended, on 1 October 2017, by [regulation 4(2)](../2017/252-land-transport-offences-and-penalties-amendment-regulations-2017.md#DLM7417069) of the Land Transport (Offences and Penalties) Amendment Regulations 2017 (LI 2017/252).
 - Schedule 1: amended, on 11 August 2017, by [section 107(5)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 1: amended, on 11 August 2017, by [section 110(5)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Schedule 1: amended, on 1 February 2017, by [regulation 6](../2016/277-land-transport-offences-and-penalties-amendment-regulations-no-2-2016.md#DLM7037312) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2016 (LI 2016/277).
@@ -1050,14 +929,12 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 - Schedule 1: amended, on 20 October 2011, by [regulation 4(5)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, on 20 October 2011, by [regulation 4(6)](../2011/324-land-transport-offences-and-penalties-amendment-regulations-no-2-2011.md#DLM4001155) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2011 (SR 2011/324).
 - Schedule 1: amended, on 7 August 2011, by [section 100(1)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Schedule 1: amended, on 1 August 2011, by [regulation 7](../2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md#DLM3825811) of the Land Transport (Offences and Penalties) Amendment Regulations 2011 (SR 2011/233).
 - Schedule 1: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Schedule 1: amended, on 1 April 2010, by [regulation 5](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756905) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
 - Schedule 1: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Schedule 1: amended, on 1 November 2009, by [regulation 4](../2009/290-land-transport-offences-and-penalties-amendment-regulations-2009.md#DLM2379441) of the Land Transport (Offences and Penalties) Amendment Regulations 2009 (SR 2009/290).
 - Schedule 1: amended, on 23 January 2009, by [regulation 5](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776109) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008 (SR 2008/455).
 - Schedule 1: amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule 1: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1: amended, on 26 June 2008, by [regulation 4(3)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
@@ -1067,7 +944,6 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 - Schedule 1: amended, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1: amended, on 1 October 2007, by [regulation 7(2)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1: amended, on 1 October 2007, by [regulation 7(3)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
-- Schedule 1: amended, on 1 October 2007, by [regulation 7(4)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1: amended, on 1 October 2007, by [regulation 7(5)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1: amended, on 1 March 2007, by [regulation 4(1)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) of the Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6).
 - Schedule 1: amended, on 1 March 2007, by [regulation 4(2)](../2007/6-land-transport-offences-and-penalties-amendment-regulations-2007.md#DLM425807) of the Land Transport (Offences and Penalties) Amendment Regulations 2007 (SR 2007/6).
@@ -2412,6 +2288,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2017](../2017/252-land-transport-offences-and-penalties-amendment-regulations-2017.md#DLM7417076) (LI 2017/252)
 
 Land Transport Amendment Act 2017 (2017 No 34): [sections 107](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325), [110(5), (6), (7)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
