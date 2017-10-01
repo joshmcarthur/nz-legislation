@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 October 2017
 
 **Assent:** 8 November 1974
 
@@ -11105,7 +11105,7 @@ The council may, by notice in writing, require the owner of any pipe, drain, or 
 
 #### 339 Transport shelters
 
-(1) The council may erect on the footpath of any road a shelter for use by intending public-transport passengers or taxi passengers:
+(1) The council may erect on the footpath of any road a shelter for use by intending public-transport passengers or small passenger service vehicle passengers:
 
 provided that no such shelter may be erected so as to unreasonably prevent access to any land having a frontage to the road.
 
@@ -11128,6 +11128,7 @@ provided that no such shelter may be erected so as to unreasonably prevent acces
 <details><summary>Amendment history</summary>
 
 - Section 339: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 339(1): amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -23560,6 +23561,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
