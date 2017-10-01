@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2015
+**Version as at:** 1 October 2017
 
 Paul Reeves, Governor-General
 
@@ -62,7 +62,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (b) then proceeds west along the line of this latitude to the exclusive economic zone boundary (longitude 162°12.90′E); and
 - (c) then proceeds in a generally north-easterly direction along the exclusive economic zone boundary to the easternmost point of the exclusive economic zone boundary nearest (at 37°35.60′S and 170°05.70′E); and
 - (d) then proceeds in a generally south-easterly direction directly to a point (at 40°32.00′S and 174°20.00′E); and
-- (e) then proceeds in a generally southerly direction directly to the Brothers Island light (at 41°06.20′S and 174°26.50′E; and
+- (e) then proceeds in a generally southerly direction directly to the Brothers Island light (at 41°06.20′S and 174°26.50′E); and
 - (f) then proceeds in a generally southerly direction directly to a point (at 42°10.00′S and 174°42.00′E); and
 - (g) then proceeds west along the 42°10.00′S line of latitude to the mean high-water mark of the South Island near Clarence Point (longitude 173°56.50′E); and
 - (h) then proceeds along the mean high-water mark of the South Island in a generally northerly, westerly, and south-westerly direction to the point of commencement
@@ -81,7 +81,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 - (a) any person who takes any fish, aquatic life, or seaweed for the purposes of sale:
 - (b) any person who is engaged in any capacity on a New Zealand fishing vessel:
-- (c) any person who has a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Fisheries Act 1996 entitling the person to take any species or class of fish, aquatic life, or seaweed
+- (c) any person who has a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act entitling the person to take any species or class of fish, aquatic life, or seaweed
 
 **crab** means the paddle or swimming crab that has the scientific name *Ovalipes catharus*
 
@@ -671,7 +671,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 (1) A commercial fisher must not use a trawl net for fishing in the waters lying within an area bounded by a line that—
 
 - (a) extends from Clarence Point (at 42°10.00′S and 173°56.00′E); and
-- (b) then proceeds due east 2 nautical miles to a point (at 42°10.00′S and 173°59.06′E; and
+- (b) then proceeds due east 2 nautical miles to a point (at 42°10.00′S and 173°59.06′E); and
 - (c) then proceeds in a northerly direction 2 nautical miles from the mean high-water mark to a point north-west of Cape Koamaru (at 41°03.53′S and 174°21.56′E); and
 - (d) then proceeds south-east to Cape Koamaru (at 41°05.50′S and 174°23.00′E); and
 - (e) then proceeds south along the mean high-water mark to the east head of Tory Channel (at 42°12.60′S and 174°19.40′E); and
@@ -814,15 +814,18 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 #### 8 Pair trawling restricted in Tasman Bay
 
-No commercial fisher shall use a pair trawl net with a cod-end mesh size of less than 125 mm within those waters of Tasman Bay lying inside a straight line drawn from the north-westernmost point of Pepin Island (at 41°08.50′S and 173°24.80′E) to the easternmost extremity of Jules Point (at 40°58.58′S and 173°04.11′E); then by the mean high-water mark in a westerly direction to the northernmost point of Adele Island (at 40°58.50′S and 173°03.50′E); then to the nearest part of the mainland (at 40°58.43′S and 173°02.88′E), during the period commencing with 1 October in any year and expiring with the last day of February in the following year.
+(1) No commercial fisher shall use a pair trawl net with a cod-end mesh size of less than 125 mm within those waters of Tasman Bay lying inside a straight line drawn from the north-westernmost point of Pepin Island (at 41°08.50′S and 173°24.80′E) to the easternmost extremity of Jules Point (at 40°58.58′S and 173°04.11′E); then by the mean high-water mark in a westerly direction to the northernmost point of Adele Island (at 40°58.50′S and 173°03.50′E); then to the nearest part of the mainland (at 40°58.43′S and 173°02.88′E), during the period commencing with 1 October in any year and expiring with the last day of February in the following year.
+
+(2) However, subclause (1) does not prohibit a commercial fisher from using a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8: amended, on 1 October 2008, by [regulation 16(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 8: amended, on 1 October 2008, by [regulation 16(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 8: amended, on 1 October 2008, by [regulation 16(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 8: amended, on 1 October 2008, by [regulation 16(d)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
-- Regulation 8: amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 8(1): amended, on 1 October 2008, by [regulation 16(a)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 8(1): amended, on 1 October 2008, by [regulation 16(b)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 8(1): amended, on 1 October 2008, by [regulation 16(c)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 8(1): amended, on 1 October 2008, by [regulation 16(d)](../2008/271-fisheries-challenger-area-commercial-fishing-amendment-regulations-2008.md#DLM1563527) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/271).
+- Regulation 8(1): amended, on 1 October 2001, by [regulation 4](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83219) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 8(2): inserted, on 1 October 2017, by [regulation 12](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331927) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 
 </details>
 
@@ -1092,7 +1095,7 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 (2) In this section,—
 
 - (a) **Tapu Bay** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 41°04.7′S and approximately 173°00.6′E; then proceeding in a generally northerly direction along the mean high-water mark to the southernmost point of Anawere Point at 41°03.1′S and 173°01.1′E; then proceeding in a southerly direction along the line of longitude 173°01.1′E to a point at 41°04.01′S; then proceeding in a straight line to the point of origin:
-- (b) **Ferry Point** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°38.42′S and approximately 172°40.86′E; then proceeding generally in an easterly direction along the line of latitude 40°38.42′S to a point at 172°41.04′E; then proceeding generally north to a point at 40°37.76′S and 172°41.04′0′E; then proceeding west to the mean high-water mark at 40°37.76′S and approximately 172°40.86′E; then proceeding generally in a southerly direction along the mean high-water mark to the point of origin:
+- (b) **Ferry Point** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°38.42′S and approximately 172°40.86′E; then proceeding generally in an easterly direction along the line of latitude 40°38.42′S to a point at 172°41.04′E; then proceeding generally north to a point at 40°37.76′S and 172°41.04′E; then proceeding west to the mean high-water mark at 40°37.76′S and approximately 172°40.86′E; then proceeding generally in a southerly direction along the mean high-water mark to the point of origin:
 - (c) **Pakawau Beach** is the water within the area defined by a line commencing at the mean high-water mark of the South Island at 40°31.1′S and approximately 172°44.33′E (the mouth of Puponga Inlet, Golden Bay); then proceeding south along the boundary of the Farewell Spit Nature Reserve to a point at 40°32.55′S and 172°44.67′E; then proceeding generally in a south-westerly direction to a point at 40°35.27′S and 172°42.13′E; then proceeding generally in an easterly direction to a point at 40°35.67′S and 172°41.33′E (Pakawau Inlet, Golden Bay); then proceeding generally in a north-easterly direction along the mean high-water mark to the point of origin.
 
 (3) A commercial fisher must not take cockle, or possess cockle taken, from within 150 metres of the mean high-water mark of Outer (Goat) Island in Tapu Bay.
@@ -1133,7 +1136,7 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 #### 13B Pacific oyster
 
-Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77070) of the Fisheries (Commercial Fishing) Regulations 2001, any commercial fisher may take pacific oysters from the waters of the Challenger Fishery Management Area at anytime on any day.
+Notwithstanding anything in [regulation 34](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77070) of the Fisheries (Commercial Fishing) Regulations 2001, any commercial fisher may take pacific oysters from the waters of the Challenger Fishery Management Area at any time on any day.
 
 <details><summary>Amendment history</summary>
 
@@ -1239,13 +1242,13 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 <a id="DLM109219"></a>
 
-#### 14F Restriction on method of taking of octopus, or hagfish
+#### 14F Restriction on method of taking of octopus or hagfish
 
-(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock lobster pot) to fish for any, octopus, or hagfish in the waters of quota management area 7.
+(1) No commercial fisher shall use any methods other than hand-gathering or the use of a pot (not being a rock lobster pot) to fish for any octopus or hagfish in the waters of quota management area 7.
 
 (2) Nothing in subclause (1) shall apply to any commercial fisher who is lawfully fishing for any rock lobster in those waters.
 
-(3) Nothing in subclause (1) shall apply to any commercial fisher who takes any, octopus, or hagfish as an inevitable consequence of the lawful taking of other fish, acquatic life, or seaweed.
+(3) Nothing in subclause (1) shall apply to any commercial fisher who takes any octopus or hagfish as an inevitable consequence of the lawful taking of other fish, aquatic life, or seaweed.
 
 <details><summary>Amendment history</summary>
 
@@ -1381,6 +1384,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [regulation 12](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331927)
 
 [Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2015](../2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md#DLM6645610) (LI 2015/272)
 
