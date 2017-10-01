@@ -10,15 +10,21 @@ gazetted: "2016-09-08"
 
 # Sports Fish Licences, Fees, and Forms Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/202/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/202/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Department of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Sports Fish Licences, Fees, and Forms Notice 2016: revoked, on 1 October 2017, by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/168-sports-fish-licences-fees-and-forms-notice-2017.md) of the Sports Fish Licences, Fees, and Forms Notice 2017 (LI 2017/168).
+
+</details>
 
 Pursuant to [section 48A(2A)](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Conservation Act 1987, the Minister of Conservation gives the following notice.
 
@@ -439,5 +445,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Sports Fish Licences, Fees, and Forms Notice 2017 (LI 2017/168): [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/168-sports-fish-licences-fees-and-forms-notice-2017.md)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
