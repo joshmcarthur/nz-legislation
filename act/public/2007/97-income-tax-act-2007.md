@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2017
 
 **Assent:** 1 November 2007
 
@@ -28038,12 +28038,18 @@ building, Commissioner, depreciable property, diminishing value rate, economic r
 
 - (a) is not available for hire:
 - (b) is available for hire for a hire period of more than 1 month:
-- (c) is a taxi:
+- (c) is a small passenger service vehicle:
 - (d) is a minibus.
 
-diminishing value rate, economic rate, international aircraft, minibus, straight-line rate
+diminishing value rate, economic rate, international aircraft, minibus, small passenger service vehicle, straight-line rate
 
 2004 No 35 s [EE 25D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 29(3)(c): amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM1514600"></a>
 
@@ -98015,7 +98021,7 @@ In this Act, unless the context requires otherwise,—
 - (b) in the FBT rules, and in the definition of **work-related vehicle**,—
   - (i) means a motor vehicle designed exclusively or mainly to carry people:
   - (ii) includes such a motor vehicle that has rear doors or collapsible rear seats:
-  - (iii) does not include a minibus, moped, motorcycle, or taxi
+  - (iii) does not include a minibus, moped, motorcycle, or small passenger service vehicle
 
 **cash accounting method** is defined in [section EG 2(4)](#DLM1514799) (Adjustment for changes to accounting practice) for the purposes of that section
 
@@ -102295,6 +102301,8 @@ In this Act, unless the context requires otherwise,—
 
 **small partnership** means a partnership that is not a limited partnership and has 5 or less partners, none of whom are companies or partnerships
 
+**small passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
 **social assistance payment** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **social assistance suspensory loan** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
@@ -102632,7 +102640,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) has a relationship with the host country meeting the requirements of paragraphs (a) to (c); and
   - (iii) because of the parent company's domicile, residence, place of incorporation, or centre of management, is liable in the host country to tax on the FIF's income in the same period that the FIF would be liable on its income if it were a company liable for tax
 
-**taxi** is defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+**taxi**
 
 **taxicab**
 
@@ -103054,7 +103062,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **capital contribution** paragraph (a)(iv): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(9)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **capital contribution** paragraph (a)(v): inserted (with effect on 1 October 2010), on 2 November 2012, by [section 154(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **capital contribution property**: inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(10)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 **car**: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section YA 1 **car** paragraph (b)(iii): amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section YA 1 **charitable or other public benefit gift**: amended (with effect on 1 April 2008), on 7 September 2010, by [section 117(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **charitable or other public benefit gift**: amended, on 6 January 2010, by [section 557(26)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by [section 550(7)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -103933,6 +103941,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **significant capital activity**: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(40)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **significant financial hardship**: repealed, on 1 April 2011, by [section 117(27)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **small passenger service vehicle**: inserted, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **source in New Zealand**: amended, on 21 December 2010, by [section 132(43)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **special account**: repealed, on 2 June 2016, by [section 71(11)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -103973,7 +103982,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **taxed CFC connection**: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(34)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **taxed CFC connection** paragraph (a): amended (with effect on 1 July 2009), on 2 November 2012, by [section 154(40)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **taxed FIF connection**: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(34)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section YA 1 **taxi**: inserted, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section YA 1 **taxi**: repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section YA 1 **taxicab**: repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section YA 1 **technology**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(112)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **telecommunications service**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(211)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -124927,6 +124936,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md)
 
