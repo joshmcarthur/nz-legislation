@@ -10,7 +10,9 @@ gazetted: "2014-07-03"
 
 # Housing Accords and Special Housing Areas (Auckland) Amendment Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/219/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/219/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,18 @@ Jerry Mateparae, Governor-General
 At Wellington this 30th day of June 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Housing Accords and Special Housing Areas (Auckland) Amendment Order 2014: revoked, on 1 October 2017, pursuant to [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md) of the Housing Accords and Special Housing Areas Orders Revocation Order 2017 (LI 2017/240).
+
+</details>
 
 Pursuant to [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the Housing Accords and Special Housing Areas Act 2013, His Excellency the Governor-General makes the following order, acting—
 
@@ -122,7 +136,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/akepiro2014v1.jpg) Akepiro Street, Mt Eden special housing area
+> ![Akepiro Street, Mt Eden special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/akepiro2014v1.jpg) Akepiro Street, Mt Eden special housing area
 >
 > ##### *Description of area declared to be Akepiro Street, Mt Eden special housing area*
 >
@@ -150,7 +164,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasalbany2014v1.jpg) Albany East Strategic special housing area
+> ![Albany East Strategic special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasalbany2014v1.jpg) Albany East Strategic special housing area
 >
 > ##### *Description of area declared to be Albany East Strategic special housing area*
 >
@@ -180,7 +194,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/albany2014v1.jpg) Albany Highway, Albany special housing area
+> ![Albany Highway, Albany special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/albany2014v1.jpg) Albany Highway, Albany special housing area
 >
 > ##### *Description of area declared to be Albany Highway, Albany special housing area*
 >
@@ -208,7 +222,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/alexander2014v1.jpg) Alexander Crescent special housing area extension
+> ![Alexander Crescent special housing area extension](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/alexander2014v1.jpg) Alexander Crescent special housing area extension
 >
 > ##### *Description of area declared to be Alexander Crescent special housing area extension*
 >
@@ -231,7 +245,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/asquith2014v1.jpg) Asquith Avenue, Mt Albert special housing area
+> ![Asquith Avenue, Mt Albert special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/asquith2014v1.jpg) Asquith Avenue, Mt Albert special housing area
 >
 > ##### *Description of area declared to be Asquith Avenue, Mt Albert special housing area*
 >
@@ -259,13 +273,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/beach2014v1.jpg) Beach Haven Cluster special housing area
+> ![Beach Haven Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/beach2014v1.jpg) Beach Haven Cluster special housing area
 >
 > ##### *Description of area declared to be Beach Haven Cluster special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 3 DP 46069 | NA1658/23 | 0.0811 |
 > | Lot 8 DP 454483 | CT-583544 | 0.0400 |
 > | Lot 7 DP 454483 | CT-583543 | 0.0400 |
@@ -384,13 +397,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/bedford2014v1.jpg) Bedford Street, Parnell special housing area
+> ![Bedford Street, Parnell special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/bedford2014v1.jpg) Bedford Street, Parnell special housing area
 >
 > ##### *Description of area declared to be Bedford Street, Parnell special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 12 DP 31615 | NA43A/258 | 0.0493 |
 > | Lot 11 DP 31615 | NA43A/257 | 0.0491 |
 > | Lot 10 DP 31615 | NA43A/256 | 0.0481 |
@@ -422,13 +434,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/bristol2014v1.jpg) Bristol Road, Mt Roskill special housing area
+> ![Bristol Road, Mt Roskill special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/bristol2014v1.jpg) Bristol Road, Mt Roskill special housing area
 >
 > ##### *Description of area declared to be Bristol Road, Mt Roskill special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 4 DP 117344 | NA66D/115 | 0.0823 |
 > | Lot 1 DP 198423 | NA127B/222 | 0.0552 |
 > | Lot 2 DP 198423 | NA127B/223 | 0.0415 |
@@ -454,13 +465,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/coburg2014v1.jpg) Coburg Street, Henderson special housing area
+> ![Coburg Street, Henderson special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/coburg2014v1.jpg) Coburg Street, Henderson special housing area
 >
 > ##### *Description of area declared to be Coburg Street, Henderson special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 8 DP 72149 | NA28B/1296 | 0.0674 |
 > | Lot 9 DP 72149 | NA28B/1297 | 0.0928 |
 > | Lot 10 DP 72149 | NA28B/1298 | 0.0921 |
@@ -501,13 +511,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/crows2014v1.jpg) Crows Road, Swanson special housing area
+> ![Crows Road, Swanson special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/crows2014v1.jpg) Crows Road, Swanson special housing area
 >
 > ##### *Description of area declared to be Crows Road, Swanson special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 3 DP 189404 | CT-119B/554 | 2.4448 |
 > | Lot 2 DP 70085 | CT-25D/870 | 11.9409 |
 > | Lot 2 DP 68044 | CT-23C/355 | 6.7987 |
@@ -534,13 +543,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/denver2014v1.jpg) Denver Avenue, Henderson special housing area
+> ![Denver Avenue, Henderson special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/denver2014v1.jpg) Denver Avenue, Henderson special housing area
 >
 > ##### *Description of area declared to be Denver Avenue, Henderson special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 24 DP 91502 | NA56A/50 | 0.0953 |
 > | Lot 23 DP 91502 | NA48A/216 | 0.0659 |
 > | Lot 22 DP 91502 | NA48A/215 | 0.0748 |
@@ -567,7 +575,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasflatbush2014v1.jpg) Flat Bush Stages 2 and 3 Strategic special housing area
+> ![Flat Bush Stages 2 and 3 Strategic special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasflatbush2014v1.jpg) Flat Bush Stages 2 and 3 Strategic special housing area
 >
 > ##### *Description of area declared to be Flat Bush Stages 2 and 3 Strategic special housing area*
 >
@@ -605,13 +613,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/fredtaylor2014v1.jpg) Fred Taylor Drive, Massey special housing area
+> ![Fred Taylor Drive, Massey special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/fredtaylor2014v1.jpg) Fred Taylor Drive, Massey special housing area
 >
 > ##### *Description of area declared to be Fred Taylor Drive, Massey special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | That part of Pt Lot 43 DP 2088 within Westgate sub-precincts C and D | CT-67C/473 | 16.6806 |
 > | Pt Allotment 381 PSH of Waipareira | CT-67C/473 | 0.0994 |
 > | Lot 1 DP 121134 | CT-70B/593 | 0.4981 |
@@ -639,7 +646,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/glendale2014v1.jpg) Glendale Road, Glen Eden special housing area
+> ![Glendale Road, Glen Eden special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/glendale2014v1.jpg) Glendale Road, Glen Eden special housing area
 >
 > ##### *Description of area declared to be Glendale Road, Glen Eden special housing area*
 >
@@ -667,7 +674,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasgreatnorth2014v1.jpg) Great North Road Strategic special housing area
+> ![Great North Road Strategic special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasgreatnorth2014v1.jpg) Great North Road Strategic special housing area
 >
 > ##### *Description of area declared to be Great North Road Strategic special housing area*
 >
@@ -712,13 +719,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/haverstock2014v1.jpg) Haverstock Road, Sandringham special housing area
+> ![Haverstock Road, Sandringham special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/haverstock2014v1.jpg) Haverstock Road, Sandringham special housing area
 >
 > ##### *Description of area declared to be Haverstock Road, Sandringham special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 15 DP 45495 | CT-49C/850 | 0.2266 |
 > | Lot 14 DP 45495 | CT-49C/849 | 0.1252 |
 > | Lot 13 DP 45495 | CT-49C/848 | 0.2223 |
@@ -746,7 +752,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/hulme2014v1.jpg) Hulme Place, Henderson special housing area
+> ![Hulme Place, Henderson special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/hulme2014v1.jpg) Hulme Place, Henderson special housing area
 >
 > ##### *Description of area declared to be Hulme Place, Henderson special housing area*
 >
@@ -776,13 +782,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/jordan2014v1.jpg) Jordan Avenue, Onehunga special housing area
+> ![Jordan Avenue, Onehunga special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/jordan2014v1.jpg) Jordan Avenue, Onehunga special housing area
 >
 > ##### *Description of area declared to be Jordan Avenue, Onehunga special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 17 DP 47382 |  | 0.0187 |
 > | Lot 16 DP 47382 |  | 0.0218 |
 > | Lot 8 DP 47382 | CT-16A/301 | 0.1120 |
@@ -864,7 +869,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/kohimarama2014v1.jpg) Kohimarama Road, Kohimarama special housing area
+> ![Kohimarama Road, Kohimarama special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/kohimarama2014v1.jpg) Kohimarama Road, Kohimarama special housing area
 >
 > ##### *Description of area declared to be Kohimarama Road, Kohimarama special housing area*
 >
@@ -893,13 +898,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/massey2014v1.jpg) Massey Cluster special housing area
+> ![Massey Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/massey2014v1.jpg) Massey Cluster special housing area
 >
 > ##### *Description of area declared to be Massey Cluster special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 32 DP 81509 | NA38B/545 | 0.0737 |
 > | Lot 1 DP 81956 | NA38C/959 | 0.0748 |
 > | Lot 2 DP 81956 | NA38C/960 | 0.1180 |
@@ -949,13 +953,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/meadowbank2014v1.jpg) Meadowbank Cluster special housing area
+> ![Meadowbank Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/meadowbank2014v1.jpg) Meadowbank Cluster special housing area
 >
 > ##### *Description of area declared to be Meadowbank Cluster special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 1 DP 191295 | NA121A/194 | 0.0627 |
 > | Lot 2 DP 191295 | NA121A/195 | 0.0640 |
 > | Lot 89 DP 41498 | NA45A/525 | 0.0612 |
@@ -994,13 +997,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/mtalbert2014v1.jpg) Mt Albert Cluster special housing area
+> ![Mt Albert Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/mtalbert2014v1.jpg) Mt Albert Cluster special housing area
 >
 > ##### *Description of area declared to be Mt Albert Cluster special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 2 DP 38258 | NA43A/56 | 0.0519 |
 > | Lot 3 DP 38258 | NA43A/57 | 0.0554 |
 > | Lot 1 DP 189807 | NA119C/404 | 0.0430 |
@@ -1036,13 +1038,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/mtroskill2014v1.jpg) Mt Roskill Cluster special housing area
+> ![Mt Roskill Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/mtroskill2014v1.jpg) Mt Roskill Cluster special housing area
 >
 > ##### *Description of area declared to be Mt Roskill Cluster special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 1 DP 198085 | NA127A/502 | 0.0662 |
 > | Lot 2 DP 198085 | NA127A/503 | 0.0522 |
 > | Lot 1 DP 198084 | NA127A/500 | 0.0637 |
@@ -1074,7 +1075,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasnewlynn2014v1.jpg) New Lynn Strategic special housing area
+> ![New Lynn Strategic special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasnewlynn2014v1.jpg) New Lynn Strategic special housing area
 >
 > ##### *Description of area declared to be New Lynn Strategic special housing area*
 >
@@ -1134,13 +1135,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/newwindsor2014v1.jpg) New Windsor Cluster special housing area
+> ![New Windsor Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/newwindsor2014v1.jpg) New Windsor Cluster special housing area
 >
 > ##### *Description of area declared to be New Windsor Cluster special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 27 DP 39320 | NA22C/153 | 0.0840 |
 > | Lot 26 DP 39320 | NA22C/152 | 0.0974 |
 > | Lot 25 DP 39320 | NA22C/151 | 0.0981 |
@@ -1178,13 +1178,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/northcote2014v1.jpg) Northcote Road, Takapuna special housing area
+> ![Northcote Road, Takapuna special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/northcote2014v1.jpg) Northcote Road, Takapuna special housing area
 >
 > ##### *Description of area declared to be Northcote Road, Takapuna special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 68 DP 8306 | CT-838/240 | 0.1011 |
 > | Lot 67 DP 8306 | CT-838/240 | 0.1011 |
 > | Lot 66 DP 8306 | CT-838/240 | 0.1011 |
@@ -1222,7 +1221,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasnorthcote2014v1.jpg) Northcote Strategic special housing area
+> ![Northcote Strategic special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasnorthcote2014v1.jpg) Northcote Strategic special housing area
 >
 > ##### *Description of area declared to be Northcote Strategic special housing area*
 >
@@ -1252,7 +1251,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/oraha2014v1.jpg) Oraha Road, Kumeu special housing area
+> ![Oraha Road, Kumeu special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/oraha2014v1.jpg) Oraha Road, Kumeu special housing area
 >
 > ##### *Description of area declared to be Oraha Road, Kumeu special housing area*
 >
@@ -1282,13 +1281,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/orakeicluster2014v1.jpg) Orakei Cluster special housing area
+> ![Orakei Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/orakeicluster2014v1.jpg) Orakei Cluster special housing area
 >
 > ##### *Description of area declared to be Orakei Cluster special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 1 DP 47143 | NA46C/1409 | 0.1586 |
 > | Lot 2 DP 47143 | NA46C/1410 | 0.1722 |
 > | Lot 1 DP 180110 | CT-131B/520, CT-131B/521, CT-131B/522, CT-131B/523, CT-131B/524, CT-131B/519, CT-131B/518, CT-131B/517 | 0.2522 |
@@ -1345,13 +1343,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/orakeingati2014v1.jpg) Orakei—Ngati Whatua special housing area extension
+> ![Orakei—Ngati Whatua special housing area extension](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/orakeingati2014v1.jpg) Orakei—Ngati Whatua special housing area extension
 >
 > ##### *Description of area declared to be Orakei–Ngati Whatua special housing area extension*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 1 DP 205259 | CT-557120 | 0.0146 |
 > | Lot 212 DP 37688 | CT-557120 | 0.1343 |
 > | Lot 213 DP 37688 | CT-51C/1288, CT-51C/1289, CT-51C/1290, CT-51C/1291 | 0.1690 |
@@ -1409,7 +1406,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/oruarangi2014v1.jpg) Oruarangi Road, Mangere special housing area
+> ![Oruarangi Road, Mangere special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/oruarangi2014v1.jpg) Oruarangi Road, Mangere special housing area
 >
 > ##### *Description of area declared to be Oruarangi Road, Mangere special housing area*
 >
@@ -1437,7 +1434,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasotahuhucoast2014v2.jpg) Otahuhu Coast Strategic special housing area
+> ![Otahuhu Coast Strategic special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareasotahuhucoast2014v2.jpg) Otahuhu Coast Strategic special housing area
 >
 > ##### *Description of area declared to be Otahuhu Coast Strategic special housing area*
 >
@@ -1537,7 +1534,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/chevalier2014v1.jpg) Pt Chevalier Road, Pt Chevalier special housing area
+> ![Pt Chevalier Road, Pt Chevalier special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/chevalier2014v1.jpg) Pt Chevalier Road, Pt Chevalier special housing area
 >
 > ##### *Description of area declared to be Pt Chevalier Road, Pt Chevalier special housing area*
 >
@@ -1566,7 +1563,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/rautawhiri2014v1.jpg) Rautawhiri Road, Helensville special housing area
+> ![Rautawhiri Road, Helensville special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/rautawhiri2014v1.jpg) Rautawhiri Road, Helensville special housing area
 >
 > ##### *Description of area declared to be Rautawhiri Road, Helensville special housing area*
 >
@@ -1599,7 +1596,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/sandylane2014v1.jpg) Sandy Lane, Avondale special housing area
+> ![Sandy Lane, Avondale special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/sandylane2014v1.jpg) Sandy Lane, Avondale special housing area
 >
 > ##### *Description of area declared to be Sandy Lane, Avondale special housing area*
 >
@@ -1627,13 +1624,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stmarksremuera2014v1.jpg) St Marks Road, Remuera special housing area
+> ![St Marks Road, Remuera special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stmarksremuera2014v1.jpg) St Marks Road, Remuera special housing area
 >
 > ##### *Description of area declared to be St Marks Road, Remuera special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 1 DP 51650 | CT-58B/945 | 0.1317 |
 > | Allot 39 sect 11 SBRS of Auckland | CT-69C/654, CT-69C/655, CT-69C/656 | 0.0113 |
 > | Lot 1 DP 44832 | CT-69C/654, CT-69C/655, CT-69C/656 | 0.0895 |
@@ -1664,13 +1660,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/surry2014v1.jpg) Surrey Crescent, Grey Lynn special housing area
+> ![Surrey Crescent, Grey Lynn special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/surry2014v1.jpg) Surrey Crescent, Grey Lynn special housing area
 >
 > ##### *Description of area declared to be Surrey Crescent, Grey Lynn special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 14 DP 21100 | NA2029/80 | 0.0647 |
 > | Lot 16 DP 21100 | NA2029/80 | 0.0546 |
 > | Lot 15 DP 21100 | NA2029/80 | 0.0587 |
@@ -1697,7 +1692,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareastakanini2014v2.jpg) Takanini Strategic special housing area
+> ![Takanini Strategic special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/stratareastakanini2014v2.jpg) Takanini Strategic special housing area
 >
 > ##### *Description of area declared to be Takanini Strategic special housing area*
 >
@@ -1728,13 +1723,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/tuata2014v1.jpg) Tuata Street, One Tree Hill special housing area
+> ![Tuata Street, One Tree Hill special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/tuata2014v1.jpg) Tuata Street, One Tree Hill special housing area
 >
 > ##### *Description of area declared to be Tuata Street, One Tree Hill special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 2 DP 116751 | NA66B/829 | 0.8572 |
 > | Lot 2 DP 443129 | CT-553659 | 0.1481 |
 > | Lot 1 DP 196317 | NA124C/401 | 0.0588 |
@@ -1769,13 +1763,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/walmsley2014v1.jpg) Walmsley Road, Mangere special housing area
+> ![Walmsley Road, Mangere special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/walmsley2014v1.jpg) Walmsley Road, Mangere special housing area
 >
 > ##### *Description of area declared to be Walmsley Road, Mangere special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 1 DP 99764 | NA54B/1350 | 0.1051 |
 > | Lot 1 DP 424026 | 494010 | 0.4605 |
 > | Lot 1 DP 59658 | 14C/793 | 0.1765 |
@@ -1824,7 +1817,7 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/waterview2014v1.jpg) Waterview Cluster special housing area
+> ![Waterview Cluster special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/waterview2014v1.jpg) Waterview Cluster special housing area
 >
 > ##### *Description of area declared to be Waterview Cluster special housing area*
 >
@@ -1864,13 +1857,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/wesley2014v1.jpg) Wesley College, Paerata special housing area extension
+> ![Wesley College, Paerata special housing area extension](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/wesley2014v1.jpg) Wesley College, Paerata special housing area extension
 >
 > ##### *Description of area declared to be Wesley College, Paerata special housing area extension*
 >
-> |  |  |  |  |
-> | --- | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** |  | **Land area (more or less) (ha)** |
+> | --- | --- | --- | --- |
 > | Lot 10 DP 148431 | CT-88B/257 |  | 4.7100 |
 > | Lot 1 DP 211133 | CT-139B/256 |  | 2.0000 |
 > | Pt Lot 1 DP 49602 | CT-13A/888 |  | 2.4048 |
@@ -1908,13 +1900,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/whenuapaivillage2014v1.jpg) Whenuapai Village, Whenuapai special housing area
+> ![Whenuapai Village, Whenuapai special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/whenuapaivillage2014v1.jpg) Whenuapai Village, Whenuapai special housing area
 >
 > ##### *Description of area declared to be Whenuapai Village, Whenuapai special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Lot 4 DP 53740 | CT-6B/1265 | 4.7391 |
 > | Lot 1 DP 53740 | CT-6B/1262 | 4.0549 |
 > | Lot 2 DP 53740 | CT-6B/1262 | 4.0539 |
@@ -1946,13 +1937,12 @@ In [Schedules 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 >
 > ### Part 1 *Map of special housing area*
 >
-> ![Image](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/wilshervillage2014v1.jpg) Wilsher Village, Henderson special housing area
+> ![Wilsher Village, Henderson special housing area](219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014/wilshervillage2014v1.jpg) Wilsher Village, Henderson special housing area
 >
 > ##### *Description of area declared to be Wilsher Village, Henderson special housing area*
 >
-> |  |  |  |
-> | --- | --- | --- |
 > | **Lot and Deposited Plan** | **Title document** | **Land area (more or less) (ha)** |
+> | --- | --- | --- |
 > | Pt Section 8 Plumer HAM | CT-238/27 | 0.3035 |
 > | Pt Section 8 Plumer HAM | CT-278/170 | 0.1942 |
 > | Lot 1 DP 56094S | CT-9B/857 | 0.0162 |
@@ -2037,4 +2027,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 3 July 2014.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Housing Accords and Special Housing Areas (Auckland) Amendment Order 2014 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Housing Accords and Special Housing Areas Orders Revocation Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md) (LI 2017/240)
