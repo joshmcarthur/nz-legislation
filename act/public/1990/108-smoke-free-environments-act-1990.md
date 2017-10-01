@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2017
 
 **Assent:** 28 August 1990
 
@@ -162,21 +162,9 @@ Title
 
 **open area**, in relation to any premises, means a part of the premises that is not an internal area
 
-**operating taxi** means a taxi at a time when—
-
-- (a) it is carrying a passenger; or
-- (b) its driver is—
-  - (i) travelling to begin plying for hire; or
-  - (ii) plying for hire; or
-  - (iii) travelling to pick up a passenger; or
-  - (iv) returning from carrying a passenger (otherwise than at the end of a shift); or
-  - (v) resting, eating, or drinking before beginning or resuming plying for hire
-
 **organised activity** means any cultural, educational, sporting, or recreational activity or event
 
 **package** means a pack, carton, wrapping, or other container in which tobacco products, or (as the case may be) herbal smoking products, are customarily sold at retail
-
-**passenger service vehicle** and **small passenger service vehicle** have the same meaning as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **point of sale**—
 
@@ -340,9 +328,9 @@ and **advertise** has a corresponding meaning
 - Section 2(1) **New Zealand ship**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **of the same kind**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **open area**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) **operating taxi**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) **operating taxi**: repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **package**: substituted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) **passenger service vehicle** and **small passenger service vehicle**: amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **passenger service vehicle** and **small passenger service vehicle**: repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **permitted smoking area**: repealed, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **point of sale**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **pouch pack**: repealed, on 23 July 2012, by [section 7(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
@@ -573,21 +561,36 @@ An employer may permit smoking in a vehicle provided by the employer and normall
 
 #### 9 Smoking restricted in passenger service vehicles
 
-(1) Subject to subsection (3), the operator of a passenger service vehicle shall not permit any person to smoke in that vehicle while it is carrying passengers.
+(1) This section applies to the following (**passenger service vehicles**):
 
-(1A) The operator of an operating taxi must not permit any person to smoke in it.
+- (a) a large passenger service vehicle while it is carrying passengers:
+- (b) a small passenger service vehicle at all times except when it is returning from carrying a passenger at the end of a shift:
+- (c) a vehicle being used in a small passenger service.
 
-(1B) No person may smoke in an operating taxi, whether or not it is carrying passengers.
+(1A) *\[Repealed\]*
 
-(2) Subject to subsection (3), no person shall smoke in any passenger service vehicle while it is carrying passengers.
+(1B) *\[Repealed\]*
 
-(3) Nothing in this section shall apply to any small passenger service vehicle (other than an operating taxi) where the driver and every passenger in the vehicle agree that smoking shall be permitted.
+(2) The operator of a passenger service vehicle must not permit any person to smoke in the vehicle.
+
+(3) No person may smoke in a passenger service vehicle.
+
+(4) In this section,—
+
+**large passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**small passenger service** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**small passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1A): inserted, on 10 December 2004, by [section 7(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235542) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 9(1B): inserted, on 10 December 2004, by [section 7(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235542) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 9(3): amended, on 10 December 2004, by [section 7(2)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235542) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 9(1): replaced, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(1A): repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(1B): repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(2): replaced, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(3): replaced, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(4): inserted, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -813,7 +816,7 @@ This Act applies to a ship if, and only if, it is—
 
 (3) The operator of an aircraft who, without reasonable excuse, permits a person to smoke in contravention of [section 8(1)](#DLM223935) commits an offence.
 
-(4) The operator of a passenger service vehicle who, without reasonable excuse, permits a person to smoke in contravention of subsection (1) or subsection (1A) of [section 9](#DLM223937) commits an offence.
+(4) The operator of a passenger service vehicle who, without reasonable excuse, permits a person to smoke in contravention of [section 9(2)](#DLM223937) commits an offence.
 
 (6) The owner or occupier of an area to which [section 11](#DLM223942) applies who, without reasonable excuse, permits any person to smoke in the area commits an offence.
 
@@ -832,6 +835,7 @@ This Act applies to a ship if, and only if, it is—
 <details><summary>Amendment history</summary>
 
 - Section 17: substituted, on 10 December 2004, by [section 12](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235555) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 17(4): amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -2622,6 +2626,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
+
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
@@ -2647,8 +2653,6 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
-
-Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
