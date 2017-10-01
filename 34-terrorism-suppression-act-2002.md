@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 October 2017
 
 **Assent:** 17 October 2002
 
@@ -185,7 +185,7 @@ The purpose of this Act is—
 - (a) means real or personal property of any description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and
 - (b) includes an interest in any real or personal property of that kind
 
-**public transportation system** means all conveyances (for example, aircraft, trains, ships, ferries, trucks, buses, or taxis), facilities, buildings, and objects (whether publicly or privately owned) used in or for services that are available to the public for the transportation of persons or cargo
+**public transportation system** means all conveyances (for example, aircraft, trains, ships, ferries, trucks, buses, or small passenger vehicles), facilities, buildings, and objects (whether publicly or privately owned) used in or for services that are available to the public for the transportation of persons or cargo
 
 **radioactive device** means—
 
@@ -216,7 +216,7 @@ The purpose of this Act is—
 
 **specified terrorism convention** means any treaty specified in [Schedule 3](#DLM154155)
 
-**State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties:
+**State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, small passenger vehicle, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties:
 
 - (a) representatives of a State:
 - (b) members of the executive, legislative, or judicial branch of the Government of a State:
@@ -284,11 +284,13 @@ The purpose of this Act is—
 - Section 4(1) **nuclear terrorism offence**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **plastic explosives**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **Plastic Explosives Convention**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **public transportation system**: amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 4(1) **radioactive device**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **radioactive material**: replaced, on 8 March 2016, by [section 98(2)](../2016/6-radiation-safety-act-2016.md#DLM6339758) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 4(1) **Resolution 1267**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1333**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1390**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) **State or government facility**: amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 4(1) **Taliban**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Taliban entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **United Nations listed terrorist entity**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -4230,6 +4232,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
