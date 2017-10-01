@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Jury Rules 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2013-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2013
+**Version as at:** 1 October 2017
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 3rd day of September 1990
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
 
@@ -517,12 +517,12 @@ During any trial, the Registrar shall provide the jurors with such accommodation
 
 (4) The following expenses are payable to a juror for travelling from home to attend the court when duly summoned, or returning home after attending the court when duly summoned:
 
-- (a) the actual cost of travelling by public transport (other than a taxi):
-- (b) the actual cost of travelling by taxi, if the Registrar is satisfied that there was no reasonably convenient other public transport available to the juror, and either—
+- (a) the actual cost of travelling by public transport (other than a small passenger service vehicle):
+- (b) the actual cost of travelling by small passenger service vehicle, if the Registrar is satisfied that there was no reasonably convenient other public transport available to the juror, and either—
   - (i) that the juror did not have convenient access to a private motor vehicle; or
-  - (ii) that the use of a taxi and avoidance of parking costs was, in the circumstances, more convenient than the use of a private motor vehicle:
+  - (ii) that the use of a small passenger service vehicle and avoidance of parking costs was, in the circumstances, more convenient than the use of a private motor vehicle:
 - (c) an allowance of 38 cents per kilometre or part of a kilometre if—
-  - (i) the juror does not travel between the court and the juror’s home by taxi or other public transport; and
+  - (i) the juror does not travel between the court and the juror’s home by small passenger service vehicle or other public transport; and
   - (ii) the distance between the court and the juror’s home by the most convenient route is more than 3 kilometres.
 
 (5) The actual and reasonable costs of car-parking are payable to a juror who attends the court when duly summoned if the Registrar—
@@ -544,6 +544,10 @@ During any trial, the Registrar shall provide the jurors with such accommodation
 
 - Rule 28: substituted, on 13 September 2004, by [rule 3](../2004/233-jury-amendment-rules-2004.md#DLM276714) of the Jury Amendment Rules 2004 (SR 2004/233).
 - Rule 28(3): substituted, on 4 October 2010, by [rule 13](../2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md#DLM3126152) of the Jury (Deferral of Jury Service) Amendment Rules 2010 (SR 2010/230).
+- Rule 28(4)(a): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Rule 28(4)(b): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Rule 28(4)(b)(ii): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Rule 28(4)(c)(i): amended, on 1 October 2017, by [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -683,54 +687,27 @@ Jury Rules 1982, Amendment No 6 (SR 1989/17)
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 September 1990.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Jury Rules 1990. The reprint incorporates all the amendments to the rules as at 29 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Jury Rules 1990 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 [Jury (Jury Service and Protection of Particulars of Jury List Information) Amendment Rules 2013](../2013/43-jury-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM5074627) (SR 2013/43)
 
