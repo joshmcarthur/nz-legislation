@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2017
 
 **Assent:** 12 November 2003
 
@@ -331,8 +331,6 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (a) in the case of the Agency, a function specified in [section 95(2)](#DLM228046):
 - (b) a matter in respect of which this Act provides must be carried out independently
 
-**taxi service** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
-
 **territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **toll** means a toll that is payable under [Part 2](#DLM227127), and includes different levels of tolls if more than 1 level is set in respect of the same road
@@ -461,7 +459,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 August 2008, by [section 6(9)(b)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **statutorily independent function** paragraph (a): amended, on 1 December 2004, by [section 16](../2004/97-land-transport-management-amendment-act-2004.md#DLM321835) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **statutorily independent function** paragraph (b): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) **taxi service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **taxi service**: repealed, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) **toll payment point**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **traffic management**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **Transfund**: repealed, on 1 December 2004, by [section 3(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -4201,9 +4199,7 @@ A regional public transport plan is not invalid merely because the regional coun
 (1) A regional council must, by resolution on or before 1 July 2015, adopt a regional public transport plan unless it does not intend to—
 
 - (a) enter into any contract for the supply of any public transport service:
-- (b) provide any financial assistance to any operator or user of—
-  - (i) a taxi service:
-  - (ii) a shuttle service.
+- (b) provide any financial assistance to any operator or user of any other passenger service in a small passenger service vehicle.
 
 (2) A regional council may, by resolution at any time, vary or renew a regional public transport plan previously adopted by it.
 
@@ -4216,6 +4212,7 @@ A regional public transport plan is not invalid merely because the regional coun
 <details><summary>Amendment history</summary>
 
 - Section 119: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 119(1)(b): replaced, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4232,7 +4229,7 @@ A regional public transport plan is not invalid merely because the regional coun
   - (iv) indicate the date by which a unit is expected to start operating; and
   - (v) indicate the date by which any exempt service that is to be replaced by a unit is to be deregistered; and
   - (vi) identify any units for which the regional council intends to provide financial assistance; and
-  - (vii) identify any taxi services or shuttle services for which the regional council intends to provide financial assistance; and
+  - (vii) identify any passenger services in small passenger service vehicles for which the regional council intends to provide financial assistance; and
   - (viii) describe how the network of public transport services and the services referred to in subparagraph (vii) will assist the transport-disadvantaged; and
 - (b) must specify any objectives and policies that are to apply to—
   - (i) any units; and
@@ -4263,6 +4260,7 @@ A regional public transport plan is not invalid merely because the regional coun
 <details><summary>Amendment history</summary>
 
 - Section 120: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 120(1)(a)(vii): amended, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5580,6 +5578,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
