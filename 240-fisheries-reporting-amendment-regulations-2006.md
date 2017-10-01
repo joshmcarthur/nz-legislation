@@ -2,6 +2,7 @@
 title: "Fisheries (Reporting) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/240"
 number: "SR 2006/240"
+made: "2006-08-28"
 gazetted: "2006-08-31"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-08-31"
 
 # Fisheries (Reporting) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/240/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/240/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Fisheries.
+**Version as at:** 1 October 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Reporting) Amendment Regulations 2006: revoked, on 1 October 2017, pursuant to [regulation 52](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324212) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+
+</details>
 
 <a id="DLM404908"></a>
 
@@ -188,9 +199,9 @@ Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-leg
 
 > ### 5B Netting Catch Effort Landing Return Form
 >
-> ![Image](240-fisheries-reporting-amendment-regulations-2006/reg_nzl_pub.2006_240_end_sch.1_gph.5_v3.jpg)
+> ![Netting Catch Effort Landing Return Form](240-fisheries-reporting-amendment-regulations-2006/reg_nzl_pub.2006_240_end_sch.1_gph.5_v3.jpg)
 >
-> ![Image](240-fisheries-reporting-amendment-regulations-2006/reg_nzl_pub.2006_240_end_sch.1_gph.6_v6.jpg)
+> ![Netting Catch Effort Landing Return Form](240-fisheries-reporting-amendment-regulations-2006/reg_nzl_pub.2006_240_end_sch.1_gph.6_v6.jpg)
 
 <a id="DLM404934"></a>
 
@@ -293,6 +304,20 @@ These regulations, which come into force on 1 October 2006, amend the [Fisheries
 - • add fishstock codes for species newly introduced into the quota management system: deepwater clam and knobbed whelk:
 - • add a new landed state code for rays and skates that are landed as wings.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 August 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Reporting) Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 52](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324212)
