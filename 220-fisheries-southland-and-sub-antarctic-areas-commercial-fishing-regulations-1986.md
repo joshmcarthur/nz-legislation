@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2015-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 July 2015
+**Version as at:** 1 October 2017
 
 Paul Reeves, Governor-General
 
@@ -525,11 +525,14 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 (1) A commercial fisher must not use or possess a trawl net for taking queen scallop in the Southland and Sub-Antarctic fishery management area with net mesh less than 50 mm.
 
+(1A) However, subclause (1) does not prohibit a commercial fisher from using or possessing a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
+
 (2) [Regulation 4](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77022) of the Fisheries (Commercial Fishing) Regulations 2001 ensures that subclause (1) overrides [regulation 71](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of those regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3BA: inserted, on 1 October 2002, by [regulation 3](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM157504) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/278).
+- Regulation 3BA(1A): inserted, on 1 October 2017, by [regulation 16](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331935) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 
 </details>
 
@@ -649,16 +652,20 @@ are held in a container that complies with subclause (2).
 
 #### 4A Use of 60 mm mesh trawl net permitted south of 48°S at certain times
 
-(1) Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes, any commercial fisher entitled to use a trawl net in the Southland fishery management area (as defined in a notice published in the *Gazette* of 1986 at page 412) may use a trawl net with a mesh size of not less than 60 mm in that part of the area south of latitude 48°S (excluding the territorial sea) during the period commencing with 1 January in any year and ending with the close of 31 May in that year.
+(1) Notwithstanding [regulation 71(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulation made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes, any commercial fisher entitled to use a trawl net in the Southland fishery management area (as defined in a notice published in the *Gazette* of 1986 at page 412) may use a trawl net with a mesh size of not less than 60 mm in that part of the area south of latitude 48°S (excluding the territorial sea) during the period commencing with 1 January in any year and ending with the close of 31 May in that year.
+
+(1A) However, subclause (1) does not prohibit a commercial fisher from using a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
 (2) No commercial fisher shall have on board any fishing vessel in any waters other than those described in subclause (1) or [regulation 15A](#DLM112466) any trawl net permitted by those provisions unless the net is stowed in such a manner that it cannot readily be made available for fishing.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 October 1986, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/255).
+- Regulation 4A(1): amended, on 1 October 2017, by [regulation 17(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331936) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 4A(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 4A(1): amended, on 1 October 2001, by [regulation 5](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83288) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 4A(1): amended, on 1 October 2001, by [regulation 15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 4A(1A): inserted, on 1 October 2017, by [regulation 17(2)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331936) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 4A(2): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 
 </details>
@@ -1130,16 +1137,20 @@ No commercial fisher shall take, or be in possession of any fish or aquatic life
 
 #### 15A Use of 60 mm mesh trawl net permitted
 
-(1) Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77062) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes any commercial fisher entitled to use a trawl net in the Sub-Antarctic fishery management area (as defined in a notice published in the *Gazette* of 1986 at page 412) may use a trawl net with a mesh size of not less than 60 mm in that area at any time.
+(1) Notwithstanding [regulation 71(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78038) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to net mesh sizes any commercial fisher entitled to use a trawl net in the Sub-Antarctic fishery management area (as defined in a notice published in the *Gazette* of 1986 at page 412) may use a trawl net with a mesh size of not less than 60 mm in that area at any time.
+
+(1A) However, subclause (1) does not prohibit a commercial fisher from using a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
 (2) No commercial fisher shall have on board any fishing vessel in any waters other than those described in subclause (1) or [regulation 4A](#DLM112275) any trawl net permitted by those provisions unless the net is stowed in such a manner that it cannot readily be made available for fishing.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15A: inserted, on 1 October 1986, by regulation 4 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 1 (SR 1986/255).
+- Regulation 15A(1): amended, on 1 October 2017, by [regulation 18(1)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331937) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 15A(1): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 15A(1): amended, on 1 October 2001, by [regulation 10](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83293) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 15A(1): amended, on 1 October 2001, by [regulation 15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 15A(1A): inserted, on 1 October 2017, by [regulation 18(2)](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331937) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
 - Regulation 15A(2): amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 
 </details>
@@ -1807,6 +1818,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [regulations 16–18](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331935)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485917) (LI 2015/138)
 
