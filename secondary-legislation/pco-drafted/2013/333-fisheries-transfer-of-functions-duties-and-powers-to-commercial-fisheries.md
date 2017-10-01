@@ -10,7 +10,9 @@ gazetted: "2013-08-29"
 
 # Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/333/en/2013-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/333/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 26th day of August 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the Fisheries Act 1996, His Excellency the Governor-General makes the following order, acting—
 
@@ -178,20 +186,26 @@ The functions, duties, and powers in the following regulations:
   - (b) [regulations 7 to 9](../2001/191-fisheries-order-of-transactions-regulations-2001.md#DLM1752757):
   - (c) [regulations 13 to 16](../2001/191-fisheries-order-of-transactions-regulations-2001.md#DLM1752766):
   - (d) [regulations 18 to 20](../2001/191-fisheries-order-of-transactions-regulations-2001.md#DLM1752802):
-- (6) in the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md),—
-  - (a) [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md), in relation to client numbers:
-  - (b) [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) (except paragraph (d)), (4), and (5):
-  - (c) [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md), in relation to the persons specified in [section 189(a) to (e)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398377) of the Act, but excluding holders of special permits and masters and owners of vessels:
-  - (d) [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md):
-  - (e) [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md):
-  - (f) [regulation 19(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md):
-  - (g) [regulation 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md):
-  - (h) [regulation 29(2)(c) and (j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md):
-  - (i) [regulations 30(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md), [32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md), and [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md), in relation to returns that are the responsibility of FishServe under this order:
-- (7) in the [Fisheries (Satellite Vessel Monitoring) Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md),—
-  - (a) [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md):
-  - (b) [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md), but only to cancel the registration of an automatic location communicator:
+- (6) in the [Fisheries (Reporting) Regulations 2017](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324100),—
+  - (a) [regulation 3](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324106), in relation to client numbers:
+  - (b) [regulation 13](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324156) (except subclause (1)(d)):
+  - (c) [regulations 14 to 16](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324157):
+  - (d) [regulations 19](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324162) and [20](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324164):
+  - (e) [regulations 23 to 25](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324169):
+  - (f) [regulation 34](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324189), in relation to the persons specified in [section 189(a) to (e)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398377) of the Act, but excluding holders of special permits and masters and owners of vessels:
+  - (g) [regulation 35](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324190):
+  - (h) [regulation 44](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324203), in relation to reports that are the responsibility of FishServe under this order:
+- (7) in the [Fisheries (Geospatial Position Reporting) Regulations 2017](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7330539),—
+  - (a) [regulation 7(1)](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329761):
+  - (b) the power in [regulation 7(4)](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329761) to cancel the registration of a geospatial position reporting device:
   - (c) the function, duty, or power to receive applications and notify decisions, amendments, and revocations under the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 item (6): replaced, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+- Schedule Part 2 item (7): replaced, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
+
+</details>
 
 <a id="DLM5549049"></a>
 
@@ -222,9 +236,9 @@ The following functions, duties, and powers:
 - (15) to notify the relevant persons when conditions imposed under [section 78(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396562) or [78A(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396569) of the Act cease to apply:
 - (16) to administer approvals granted, or conditions imposed, under [section 78(6)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396562) of the Act:
 - (17) to notify applicants of a consent given under [section 103(4)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396970) of the Act:
-- (18) to receive applications to register automatic location communicators:
-- (19) to receive applications for dispensations under the [Fisheries (Satellite Vessel Monitoring) Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md):
-- (20) to notify the holder of a registered automatic location communicator of the cancellation of the registration:
+- (18) to receive applications to register geospatial position reporting devices:
+- (19) to receive applications for exemptions under the [Fisheries (Geospatial Position Reporting) Regulations 2017](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7330539):
+- (20) to notify the holder of a registered geospatial position reporting device of the cancellation of the registration:
 - (21) to provide the Minister with statements, reports, agreements, particulars, performance reports, or other information in respect of the transferred functions, duties, and powers to assure the Minister that the functions, duties, and powers are being delivered in accordance with—
   - (a) the Act and regulations made under it; and
   - (b) the standards and specifications issued by the Minister:
@@ -269,24 +283,36 @@ The following functions, duties, and powers:
 - (42) to notify eligible commercial fishers of catch in relation to catch limits imposed under the Act:
 - (43) to collect, process, and maintain statements of reported catch from commercial fishers for the purpose of monitoring catch limits imposed under the Act.
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 item (18): replaced, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
+- Schedule Part 2 item (19): replaced, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
+- Schedule Part 2 item (20): replaced, on 1 October 2017, by [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793) of the Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM5549051"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order is the Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013. It comes into force on 1 October 2013.
-
-The order—
-
-- declares Commercial Fisheries Services Limited (**FishServe**) to be an approved service delivery organisation for the period starting on 1 October 2013 and ending on 30 September 2023:
-- transfers to FishServe certain functions, duties, and powers of the chief executive of the Ministry for Primary Industries:
-- provides that related information and data are the property of the Crown and subject to certain rights of the Crown.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 August 2013.
 
-This order is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Fisheries (Geospatial Position Reporting) Regulations 2017 (LI 2017/155): [regulation 13](../2017/155-fisheries-geospatial-position-reporting-regulations-2017.md#DLM7329793)
+
+Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211)
