@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2017-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2017-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2017
+**Version as at:** 4 October 2017
 
 **Assent:** 28 April 1989
 
@@ -2367,28 +2367,24 @@ When a species is included in this schedule, all parts and derivatives of the sp
 |  |  | *Ambystoma mexicanum* |  | Axolotl |  |  |
 |  | Salamandridae—<br>Newts and salamanders |  | *Paramesotriton hongkongensis* |  | Hong Kong Warty Newt |  |
 
-<a id="DLM7126741"></a>
+<a id="DLM7473900"></a>
 
 ###### Class—Elasmobranchii (sharks)
 
-| **Order** | **Family** |  | **Genus, species, or subspecies** |  | **Common name** | **Exceptions/limitations** |
-| --- | --- | --- | --- | --- | --- | --- |
-| Carcharhiniformes | Carcharhinidae—<br>Requiem sharks |  | *Carcharhinus longimanus* |  | Oceanic Whitetip Shark |  |
-|  | Sphyrnidae—<br>Hammerhead sharks |  | *Sphyrna lewini* |  | Scalloped Hammerhead |  |
-|  |  | *Sphyrna mokarran* |  | Great Hammerhead |  |  |
-|  |  |  | *Sphyrna zygaena* |  | Smooth Hammerhead |  |
-| Lamniformes | Cetorhinidae—Basking sharks |  | *Cetorhinus maximus* |  | Basking Shark |  |
-|  | Lamnidae—Mackerel sharks |  | *Carcharodon carcharias* |  | Great White Shark |  |
-|  |  |  | *Lamna nasus* |  | Porbeagle |  |
-| Myliobatiformes | Myliobatidae—<br>Eagle and mobulid rays |  | *Manta* spp |  | Manta Rays |  |
-|  |  |  | *Mobula* spp |  | Devil Rays |  |
-| Orectolobiformes | Rhincodontidae—Whale sharks |  | *Rhincodon typus* |  | Whale Shark |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 1 Myliobatiformes: replaced, on 4 April 2017, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/22-trade-in-endangered-species-order-2017.md) of the Trade in Endangered Species Order 2017 (LI 2017/22).
-
-</details>
+| **Order** | **Family** | **Genus, species, or subspecies** | **Common name** | **Exceptions/limitations** |
+| --- | --- | --- | --- | --- |
+| Carcharhiniformes | Carcharhinidae—Requiem sharks | *Carcharhinus falciformis* | Silky Shark |  |
+|  |  | *Carcharhinus longimanus* | Oceanic Whitetip Shark |  |
+|  | Sphyrnidae—Hammerhead sharks | *Sphyrna lewini* | Scalloped Hammerhead |  |
+|  |  | *Sphyrna mokarran* | Great Hammerhead |  |
+|  |  | *Sphyrna zygaena* | Smooth Hammerhead |  |
+| Lamniformes | Alopiidae—Thresher sharks | *Alopias* spp | Thresher Sharks |  |
+|  | Cetorhinidae—Basking sharks | *Cetorhinus maximus* | Basking Shark |  |
+|  | Lamnidae—Mackerel sharks | *Carcharodon carcharias* | Great White Shark |  |
+|  |  | *Lamna nasus* | Porbeagle |  |
+| Myliobatiformes | Myliobatidae—Eagle and mobulid rays | *Manta* spp | Manta Rays |  |
+|  |  | *Mobula* spp | Devil Rays |  |
+| Orectolobiformes | Rhincodontidae—Whale sharks | *Rhincodon typus* | Whale Shark |  |
 
 <a id="DLM7126743"></a>
 
@@ -2517,6 +2513,12 @@ When a species is included in this schedule, all parts and derivatives of the sp
 | Milleporina | Milleporidae—Fire corals | Milleporidae spp | Fire Corals, Yellow Fire Corals, Stinging Corals | Excluding fossils |
 | Stylasterina | Stylasteridae—Lace corals | Stylasteridae spp | Lace Corals | Excluding fossils |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: amended, on 4 October 2017, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/22-trade-in-endangered-species-order-2017.md) of the Trade in Endangered Species Order 2017 (LI 2017/22).
+
+</details>
+
 <a id="DLM7126767"></a>
 
 ### Part 2 Flora (plants)
@@ -2628,7 +2630,7 @@ When a species is included in this schedule, all parts and derivatives of the sp
 | 1 | All parts and derivatives except—<br>- (a) seeds, spores, and pollen (including pollinia); and<br>- (b) seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers; and<br>- (c) cut flowers of artificially propagated plants; and<br>- (d) fruits, and parts and derivatives thereof, of artificially propagated plants of the genus *Vanilla*. |
 | 2 | All parts and derivatives except—<br>- (a) seeds and pollen; and<br>- (b) finished products packaged and ready for the retail trade. |
 | 3 | Whole and sliced roots and parts of roots, excluding manufactured parts or derivatives, such as powders, pills, extracts, tonics, teas, and confectionery. |
-| 4 | All parts and derivatives except—<br>- (a) seeds (including seedpods of Orchidaceae), spores, and pollen (including pollinia). The exemption does not apply to seeds from Cactaceae spp exported from Mexico, or to seeds from *Beccariophoenix madagascariensis*  and *Dypsis decaryi* exported from Madagascar; and<br>- (b) seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers; and<br>- (c) cut flowers of artificially propagated plants; and<br>- (d) fruits, and parts and derivatives thereof, of naturalised or artificially propagated plants of the genus *Vanilla* (Orchidaceae) and of the family Cactaceae; and<br>- (e) stems, flowers, and parts and derivatives thereof of naturalised or artificially propagated plants of the genera *Opuntia*, subgenus *Opuntia* and *Selenicereus* (Cactaceae); and<br>- (f) finished products of *Euphorbia antisyphilitica* packaged and ready for retail trade. |
+| 4 | All parts and derivatives except—<br>- (a) seeds (including seedpods of Orchidaceae), spores, and pollen (including pollinia). The exemption does not apply to seeds from Cactaceae spp exported from Mexico, or to seeds from *Beccariophoenix madagascariensis* and *Dypsis decaryi* exported from Madagascar; and<br>- (b) seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers; and<br>- (c) cut flowers of artificially propagated plants; and<br>- (d) fruits, and parts and derivatives thereof, of naturalised or artificially propagated plants of the genus *Vanilla* (Orchidaceae) and of the family Cactaceae; and<br>- (e) stems, flowers, and parts and derivatives thereof of naturalised or artificially propagated plants of the genera *Opuntia*, subgenus *Opuntia* and *Selenicereus* (Cactaceae); and<br>- (f) finished products of *Euphorbia antisyphilitica* packaged and ready for retail trade. |
 | 5 | Logs, sawn wood, and veneer sheets. |
 | 6 | Logs, sawn wood, veneer sheets, and plywood. |
 | 7 | Logs, wood chips, powder, and extracts. |
@@ -2912,7 +2914,7 @@ When a species is included in this schedule, all parts and derivatives of the sp
 | 1 | All parts and derivatives except—<br>- (a) seeds, spores, and pollen (including pollinia); and<br>- (b) seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers; and<br>- (c) cut flowers of artificially propagated plants; and<br>- (d) fruits, and parts and derivatives thereof, of artificially propagated plants of the genus *Vanilla*. |
 | 2 | All parts and derivatives except—<br>- (a) seeds and pollen; and<br>- (b) finished products packaged and ready for the retail trade. |
 | 3 | Whole and sliced roots and parts of roots, excluding manufactured parts or derivatives, such as powders, pills, extracts, tonics, teas, and confectionery. |
-| 4 | All parts and derivatives except—<br>- (a) seeds (including seedpods of Orchidaceae), spores, and pollen (including pollinia). The exemption does not apply to seeds from Cactaceae spp exported from Mexico, or to seeds from *Beccariophoenix madagascariensis*  and *Dypsis decaryi* exported from Madagascar; and<br>- (b) seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers; and<br>- (c) cut flowers of artificially propagated plants; and<br>- (d) fruits, and parts and derivatives thereof, of naturalised or artificially propagated plants of the genus *Vanilla* (Orchidaceae) and of the family Cactaceae; and<br>- (e) stems, flowers, and parts and derivatives thereof of naturalised or artificially propagated plants of the genera *Opuntia*, subgenus *Opuntia* and *Selenicereus* (Cactaceae); and<br>- (f) finished products of *Euphorbia antisyphilitica* packaged and ready for retail trade. |
+| 4 | All parts and derivatives except—<br>- (a) seeds (including seedpods of Orchidaceae), spores, and pollen (including pollinia). The exemption does not apply to seeds from Cactaceae spp exported from Mexico, or to seeds from *Beccariophoenix madagascariensis* and *Dypsis decaryi* exported from Madagascar; and<br>- (b) seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers; and<br>- (c) cut flowers of artificially propagated plants; and<br>- (d) fruits, and parts and derivatives thereof, of naturalised or artificially propagated plants of the genus *Vanilla* (Orchidaceae) and of the family Cactaceae; and<br>- (e) stems, flowers, and parts and derivatives thereof of naturalised or artificially propagated plants of the genera *Opuntia*, subgenus *Opuntia* and *Selenicereus* (Cactaceae); and<br>- (f) finished products of *Euphorbia antisyphilitica* packaged and ready for retail trade. |
 | 5 | Logs, sawn wood, and veneer sheets. |
 | 6 | Logs, sawn wood, veneer sheets, and plywood. |
 | 7 | Logs, wood chips, powder, and extracts. |
