@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2017-10-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 9 October 2017
 
 Silvia Cartwright, Governor-General
 
@@ -63,15 +63,17 @@ These regulations come into force on 4 October 2004.
 
 **approved early-childhood education programme** means a programme of early-childhood education that—
 
-- (a) is provided by any of the following (within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (a) is provided by either of the following (within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
   - (i) a licensed early childhood service:
-  - (ii) a playgroup that is a certificated playgroup under the [Education (Playgroups) Regulations 2008](../2008/205-education-playgroups-regulations-2008.md#DLM1396400):
-  - (iii) a licence-exempt early childhood education and care centre that is continued under [section 319O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is exempt until a date that is no later than 1 December 2014; and
+  - (ii) a playgroup that is a certificated playgroup under the [Education (Playgroups) Regulations 2008](../2008/205-education-playgroups-regulations-2008.md#DLM1396400); and
+  - (iii) *\[Revoked\]*
 - (b) charges a uniform monetary fee for the participation of children in the programme
 
 **childcare assistance** means a childcare subsidy or an OSCAR subsidy
 
 **childcare subsidy** means the subsidy of the kind provided for in Part [2](#DLM282544)
+
+**cohort entry policy**, in relation to a school, means a cohort entry policy adopted by the school under [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **eligible child**—
 
@@ -122,8 +124,12 @@ These regulations come into force on 4 October 2004.
 
 - Regulation 3(1) **approved early-childhood care arranger**: revoked, on 20 August 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
 - Regulation 3(1) **approved early-childhood education programme**: inserted, on 20 August 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
+- Regulation 3(1) **approved early-childhood education programme** paragraph (a): amended, on 9 October 2017, by [regulation 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
+- Regulation 3(1) **approved early-childhood education programme** paragraph (a)(ii): amended, on 9 October 2017, by [regulation 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
+- Regulation 3(1) **approved early-childhood education programme** paragraph (a)(iii): revoked, on 9 October 2017, by [regulation 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
 - Regulation 3(1) **approved early-childhood education service**: revoked, on 20 August 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
 - Regulation 3(1) **approved early-childhood programme**: revoked, on 20 August 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
+- Regulation 3(1) **cohort entry policy**: inserted, on 9 October 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
 - Regulation 3(1) **job seeker agreement**: revoked, on 15 July 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/246-social-security-childcare-assistance-amendment-regulations-no-2-2013.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2013 (SR 2013/246).
 - Regulation 3(2): replaced, on 20 August 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
 
@@ -261,11 +267,22 @@ No person can be granted a childcare subsidy or an OSCAR subsidy unless he or sh
 
 #### 12 Eligibility of child for payment of childcare subsidy
 
-A childcare subsidy may be paid for a child only if he or she is a dependent child—
+(1) A childcare subsidy may be paid for a child only if he or she is a dependent child—
 
-- (a) who is under 5; or
+- (a) *\[Revoked\]*
 - (b) who is no older than 5 years and 28 days, and is not yet attending school; or
+- (ba) who is 5, whose parent, principal caregiver, or guardian intends to enrol the child in a school that has a cohort entry policy in place, and who (under [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) may not be enrolled in that school until the term start date of the next term; or
 - (c) who is under 6, and for whom a child disability allowance is payable.
+
+(2) Eligibility under subclause (1)(ba) ends on the term start date of that term.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(a): revoked, on 9 October 2017, by [regulation 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
+- Regulation 12(1)(ba): inserted, on 9 October 2017, by [regulation 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
+- Regulation 12(2): inserted, on 9 October 2017, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
+
+</details>
 
 <a id="DLM282546"></a>
 
@@ -432,11 +449,14 @@ An OSCAR subsidy may be paid for a child only if he or she—
 - (b) is participating in (or will participate in) one or more OSCAR programmes for a total of 3 or more hours a week; and
 - (c) is—
   - (i) at least 5, and under 14; or
-  - (ii) 14 or older, and for whom a child disability allowance is payable.
+  - (ia) at least 4, and enrolled in and attending a school that has a cohort entry policy in place; or
+  - (ii) 14 or older, and is a child for whom a child disability allowance is payable.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: substituted, on 1 April 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
+- Regulation 20(c)(ia): inserted, on 9 October 2017, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
+- Regulation 20(c)(ii): amended, on 9 October 2017, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
 
 </details>
 
@@ -559,7 +579,7 @@ An OSCAR subsidy may be paid to the provider of the OSCAR programme concerned, o
 
 #### 25 Approval of programmes
 
-The chief executive, if satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that an out-of-school programme or proposed out-of-school programme is or will be properly run, may, by written notice to the provider, approve it for the purposes of this Part.
+(1) The chief executive, if satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that an out-of-school programme or proposed out-of-school programme is or will be properly run, may, by written notice to the provider, approve it for the purposes of this Part.
 
 (2) An approval—
 
@@ -752,6 +772,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) (LI 2017/256)
 
 [Social Security (Childcare Assistance) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) (LI 2017/31)
 
