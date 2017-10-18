@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2017-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2017
+**Version as at:** 18 October 2017
 
 Silvia Cartwright, Governor-General
 
@@ -171,13 +171,20 @@ In the following table, the forms listed in column 1 must generally be followed 
 
 #### 8 Requirements for serving notices of appeal against decision on requirement in plan or proposed plan
 
-(1) A person who appeals a decision under [clause 14(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241261) of Schedule 1 of the Act must, after lodging [form 8](#DLM195873) with the Environment Court, serve a copy of that form on—
+(1) A person who appeals a decision under [clause 14(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241261) or [92](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239727) of Schedule 1 of the Act must, after lodging either [form 7C](#DLM7445856) or [8](#DLM195873) (as appropriate) with the Environment Court, serve a copy of that form on—
 
 - (a) the requiring authority or heritage protection authority that made the decision, within 30 working days of being served with a notice of the decision; and
 - (b) the territorial authority that made the recommendation, within 30 working days of being served with a notice of the decision; and
 - (c) every person who made a submission on the requirement, within 5 working days after the notice is lodged.
 
 (2) [Regulations 5](#DLM195274) and [26](#DLM195827) apply to the service and notification of the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 18 October 2017, by [regulation 8(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399120) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Regulation 8(1): amended, on 18 October 2017, by [regulation 8(2)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399120) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+
+</details>
 
 ### Forms and procedure for resource consents
 
@@ -190,8 +197,12 @@ In the following table, the forms listed in column 1 must generally be followed 
 | **Form** | **Relevant section of Act** | **Matter** |
 | --- | --- | --- |
 | [7A](#DLM3399621) | [87D](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414715) | Request for application relating to resource consent to be determined by Environment Court |
-| [9](#DLM195878) | [88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858), [145](../../../act/public/1991/69-resource-management-act-1991.md#DLM235409) | Application for resource consent |
 | [8A](#DLM3400701) | [95E(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416413) | Affected person's written approval to an activity that is the subject of a resource consent application |
+| [8B](#DLM7476829) | [87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) | Written approval for deemed permitted boundary activity |
+| [9](#DLM195878) | [88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858), [145](../../../act/public/1991/69-resource-management-act-1991.md#DLM235409) | Application for resource consent |
+| [9A](#DLM7476832) | [87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) | Application for deemed permitted boundary activity |
+| [9B](#DLM7476842) | [87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) | Written notice of deemed permitted boundary activity |
+| [9C](#DLM7476849) | [87BB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471367) | Written notice of deemed permitted marginal or temporary activity |
 | [10](#DLM195882) | [127](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [145](../../../act/public/1991/69-resource-management-act-1991.md#DLM235409) | Application for change or cancellation of resource consent condition |
 | [11](#DLM195885) | [136(2)(b)(ii)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [(4)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(3)(b), (5)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268) | Application for transfer of water permit or discharge permit |
 | [12](#DLM195888) | [95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416409), [95C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416411) | Public notice of application concerning resource consent or esplanade strip |
@@ -210,6 +221,7 @@ In the following table, the forms listed in column 1 must generally be followed 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9 table: amended, on 18 October 2017, by [regulation 9](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399121) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Regulation 9 table: amended, on 1 November 2010, by [regulation 5(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134108) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 9 table: amended, on 1 November 2010, by [regulation 5(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134108) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 9 table: amended, on 1 November 2010, by [regulation 5(3)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134108) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
@@ -244,10 +256,10 @@ In the following table, the forms listed in column 1 must generally be followed 
 
 (2) The consent authority must serve that notice on—
 
-- (a) every person who, in the opinion of the consent authority, is an affected person within the meaning of [section 95E](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416413) in relation to the activity that is the subject of the application or review:
+- (a) every person who the consent authority decides is an affected person under [section 95B](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416410) of the Act in relation to the activity that is the subject of the application or review:
 - (b) every person, other than the applicant, who the consent authority knows is an owner or occupier of land to which the application or review relates:
 - (c) the regional council or territorial authority for the region or district to which the application or review relates:
-- (d) any other iwi authorities, local authorities, persons, or bodies that the consent authority considers should have notice of the application or review:
+- (d) any other iwi authorities, local authorities, persons with a relevant statutory acknowledgement, persons, or bodies that the consent authority considers should have notice of the application or review:
 - (e) the Minister of Conservation, if the application or review relates to an activity in a coastal marine area or on land that adjoins a coastal marine area:
 - (f) the Minister of Fisheries, the Minister of Conservation, and the relevant Fish and Game Council, if an application relates to fish farming (as defined in the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)) other than in the coastal marine area:
 - (g) Heritage New Zealand Pouhere Taonga, if the application or review—
@@ -265,7 +277,8 @@ In the following table, the forms listed in column 1 must generally be followed 
 
 - Regulation 10(1): amended, on 1 November 2010, by [regulation 6(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134109) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 10(1)(b): amended, on 1 November 2010, by [regulation 6(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134109) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
-- Regulation 10(2)(a): substituted, on 1 November 2010, by [regulation 6(3)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134109) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Regulation 10(2)(a): replaced, on 18 October 2017, by [regulation 10(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399123) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Regulation 10(2)(d): amended, on 18 October 2017, by [regulation 10(2)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399123) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Regulation 10(2)(f): substituted, on 1 January 2005, by [section 34](../../../act/public/2004/103-resource-management-amendment-act-no-2-2004.md#DLM324106) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Regulation 10(2)(g): amended, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Regulation 10(2)(g)(ii): amended, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -284,12 +297,16 @@ In the following table, the forms listed in column 1 must generally be followed 
 
 (1) This regulation applies if an application for a resource consent must be publicly notified under [section 95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416409) or [95C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416411) of the Act.
 
-(2) A consent authority may require the notice (which must be in the form provided for by [form 12](#DLM195888)) to be affixed in a conspicuous place on or adjacent to the site to which the application relates.
+(2) A consent authority may require the following to be affixed to a conspicuous place on or adjacent to the site to which the application relates:
+
+- (a) a short summary of the notice; and
+- (b) details of the Internet site where the full public notice in [form 12](#DLM195888) can be accessed.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10A: inserted, on 1 June 2006, by [regulation 5](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378548) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
 - Regulation 10A(1): amended, on 1 November 2010, by [regulation 7](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134110) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Regulation 10A(2): replaced, on 18 October 2017, by [regulation 11](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399124) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -1039,7 +1056,7 @@ The Minister for the Environment has also appointed a board of inquiry to inquir
 - *the proposed national direction; or*
 - *the proposal to review, change, or revoke the existing national direction.*\]
 
-The proposal may be inspected or purchased at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the proposal.
+The proposal may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the proposal, please contact \[*name of person handling queries and contact details*\].
 
 Any person may make a submission on the proposal. You may do so by sending a written or electronic submission in [form 3](#DLM195854) to the board of inquiry at \[*address and other contact details*\].
 
@@ -1053,9 +1070,12 @@ Your submission must state whether or not you wish to be heard on the submission
 
 \_\_\_\_ <br>Date
 
+(A signature is not required if notice is given by electronic means.)
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 1 heading: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 1: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 1: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 1: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -1078,7 +1098,7 @@ The Minister of Conservation has also appointed a board of inquiry to inquire in
 - *the proposed New Zealand coastal policy statement; or*
 - *the proposal to review, change, or revoke the existing New Zealand coastal policy statement.*\]
 
-The proposal may be inspected or purchased at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the proposal.
+The proposal may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the application, please contact \[*name of person handling queries and contact details*\].
 
 Any person may make a submission on the proposal. You may do so by sending a written or electronic submission in [form 3](#DLM195854) to the board of inquiry at \[*address and other contact details*\].
 
@@ -1092,24 +1112,27 @@ Your submission must state whether or not you wish to be heard on the submission
 
 \_\_\_\_ <br>Date
 
+(A signature is not required if notice is given by electronic means.)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 2: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 2: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
 </details>
 
 <a id="DLM195854"></a>
 
-### 3 Submission on proposal concerning national policy statement or New Zealand coastal policy statement
+### 3 Submission on proposal concerning direction or New Zealand coastal policy statement
 
 [Sections 49](../../../act/public/1991/69-resource-management-act-1991.md#DLM233360), [53](../../../act/public/1991/69-resource-management-act-1991.md#DLM233369), and [57](../../../act/public/1991/69-resource-management-act-1991.md#DLM233379), Resource Management Act 1991
 
 - (To) the Chairperson
 - Board of Inquiry
 
-This is a submission on the following proposed national policy statement (*or* on a review of *or* a change to *or* a revocation of the following national policy statement *or* on the following proposed New Zealand coastal policy statement *or* on a review of *or* a change to *or* a revocation of the following New Zealand coastal policy statement) (the **proposal**):
+This is a submission on the following proposed direction (*or* on a review of *or* a change to *or* a revocation of the following direction *or* on the following proposed New Zealand coastal policy statement *or* on a review of *or* a change to *or* a revocation of the following New Zealand coastal policy statement) (the **proposal**):
 
-\[*name of proposed or existing national policy statement or New Zealand coastal policy statement, with date of notice*\].
+\[*name of proposed or existing direction or New Zealand coastal policy statement, with date of notice*\].
 
 The specific provisions of the proposal that my submission relates to are:
 
@@ -1138,11 +1161,13 @@ I wish (*or* do not wish) to be heard in support of my submission.
 
 \_\_\_\_ <br>Date<br>(A signature is not required if you make your submission by electronic means.)
 
-Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of submitter:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 3 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 3 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 3: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 3: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Schedule 1 form 3: amended, on 1 June 2006, by [regulation 10(2)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
 
@@ -1164,7 +1189,7 @@ Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person:
 - *the change proposed to the existing policy statement or plan; or*
 - *the variation to the proposed policy statement or the proposed plan or the variation to a change proposed to the existing policy statement or plan*.\]
 
-The proposal may be inspected or purchased at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the proposal.
+The proposal may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the application, please contact \[*name of person handling queries and contact details*\].
 
 The following persons may make a submission on the proposal:
 
@@ -1192,9 +1217,15 @@ The process for public participation in the consideration of the proposal under 
 
 \_\_\_\_ <br>Signature on behalf of<br>\[*name of local authority*\]
 
-\_\_\_\_ <br>Date<br>
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
-\*Address for service of local authority:<br>\*Telephone:<br>\*Fax/email:<br>\*Contact person: \[*name and designation, if applicable*\]
+<a id="DLM7399156"></a>
+
+###### Note to local authority
+
+You must publish this notice in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
+
+\*Electronic address for service of local authority:<br>\*Telephone:<br>\*Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>\*Contact person: \[*name and designation, if applicable*\]
 
 |  |
 | --- |
@@ -1203,6 +1234,7 @@ The process for public participation in the consideration of the proposal under 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 4 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 4: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 4: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 4: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -1412,7 +1444,7 @@ Date:
 
 <a id="DLM195860"></a>
 
-### 5 Submission on publicly notified proposal for policy statement or plan, change or variation
+### 5 Submission on notified proposal for policy statement or plan, change or variation
 
 [Clause 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM241221) of Schedule 1, Resource Management Act 1991
 
@@ -1483,7 +1515,7 @@ I seek the following decision from the local authority:
 
 \_\_\_\_ <br>Date<br>(A signature is not required if you make your submission by electronic means.)
 
-Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of submitter:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 <a id="DLM3134137"></a>
 
@@ -1491,9 +1523,19 @@ Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person:
 
 If you are making a submission to the Environmental Protection Authority, you should use [form 16B](#DLM3400717). If you are a person who could gain an advantage in trade competition through the submission, your right to make a submission may be limited by [clause 6(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241221) of Part 1 of Schedule 1 of the Resource Management Act 1991.
 
+Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
+
+- it is frivolous or vexatious:
+- it discloses no reasonable or relevant case:
+- it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+- it contains offensive language:
+- it is supported only by material that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert advice on the matter.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 5 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 5 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 5: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 5: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 5: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Schedule 1 form 5: amended, on 1 June 2006, by [regulation 10(2)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
@@ -1502,7 +1544,7 @@ If you are making a submission to the Environmental Protection Authority, you sh
 
 <a id="DLM195863"></a>
 
-### 6 Further submission in support of, or in opposition to, submission on publicly notified proposed policy statement or plan, change or variation
+### 6 Further submission in support of, or in opposition to, submission on notified proposed policy statement or plan, change or variation
 
 [Clause 8](../../../act/public/1991/69-resource-management-act-1991.md#DLM241225) of Schedule 1, Resource Management Act 1991
 
@@ -1554,17 +1596,27 @@ I wish (*or* do not wish) to be heard in support of my further submission.
 
 \_\_\_\_ <br>Date<br>(A signature is not required if you make your submission by electronic means.)
 
-Address for service of person making further submission:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of person making further submission:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to person making further submission
 
 A copy of your further submission must be served on the original submitter within 5 working days after it is served on the local authority.
 
+Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
+
+- it is frivolous or vexatious:
+- it discloses no reasonable or relevant case:
+- it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+- it contains offensive language:
+- it is supported only by material that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert advice on the matter.
+
 If you are making a submission to the Environmental Protection Authority, you should use [form 16C](#DLM3400725).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 6 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 6 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 6: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 6: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 6: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Schedule 1 form 6: amended, on 1 June 2006, by [regulation 10(2)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
@@ -1719,11 +1771,11 @@ Date:
 
 \*Signature of requester or person authorised to sign on behalf of requester:
 
-Address for service of requester:
+Electronic address for service of requester:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name (and designation, if applicable)*\]
 
@@ -1740,6 +1792,7 @@ You may make this request only in the period starting on the day on which the ap
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 7A: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 7A: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -2181,11 +2234,11 @@ Date:
 
 \*Signature of person giving written approval (or person authorised to sign on behalf of person giving written approval):
 
-Address for service of person giving written approval:
+Electronic address for service of person giving written approval:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name and designation, if applicable*\]
 
@@ -2203,17 +2256,84 @@ If this form is not signed, the application may be notified with an opportunity 
 
 If signing on behalf of a trust or company, please provide additional written evidence that you have signing authority.
 
+<a id="DLM7399163"></a>
+
+###### Note to local authority
+
+If the consent authority determines that the activity is a deemed permitted boundary activity under [section 87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) of the Act, your written approval cannot be withdrawn if this process is followed instead.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 8A: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 8A: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+
+</details>
+
+<a id="DLM7476829"></a>
+
+### 8B Written approval for deemed permitted boundary activity
+
+[Section 87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366), Resource Management Act 1991
+
+###### To \[*name of consent authority*\]
+
+Name of person giving written approval: \[*full name*\]
+
+\*I am the owner of the following property: \[*address of the property*\]
+
+|  |
+| --- |
+| \*Omit this paragraph if it does not apply. |
+
+I have authority to sign on behalf of all the other owners of the property.
+
+This is written approval for the proposed activity that is the subject of a deemed permitted boundary activity application.
+
+I have read the description of the activity at the following property \[*address of the property with the boundary activity*\] and seen and signed the site plans attached.
+
+In signing this written approval, I confirm that I understand the proposal and understand that the consent authority will permit the applicant to undertake the activity (provided they have supplied the correct information, including all other written approvals required).
+
+I understand that I may not withdraw my written approval.
+
+Date:
+
+\*Signature of person giving written approval (*or* person authorised to sign on behalf of person giving written approval):
+
+Electronic address for service of person giving written approval:
+
+Telephone:
+
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Resource Management Act 1991):
+
+Contact person: \[*name and designation, if applicable*\]
+
+|  |
+| --- |
+| \*A signature is not required if you give your written approval by electronic means (note that the plans do need to be signed). |
+
+###### Note to person signing written approval
+
+You should only sign this form if you fully understand the proposal. You should seek expert or legal advice if you need the proposal or deemed permitted boundary activity process explained to you.
+
+Conditional written approvals cannot be accepted, and written approvals cannot be withdrawn once provided.
+
+There is no obligation to sign this form, and no reasons need to be given.
+
+If you do not sign this form, resource consent may be required for the activity and you may have the opportunity to submit on the application.
+
+If signing on behalf of a trust or company, please provide additional written evidence that you have signing authority.
+
+<details><summary>Amendment history</summary>
+
+- Form 8B: inserted, on 18 October 2017, by [regulation 15(3)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
 <a id="DLM195878"></a>
 
-### 9 Application for resource consent
+### 9 Application for resource consent or fast-track resource consent
 
-[Sections 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) and [145](../../../act/public/1991/69-resource-management-act-1991.md#DLM235409), Resource Management Act 1991
+[Sections 87AAC](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471363), [88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858), and [145](../../../act/public/1991/69-resource-management-act-1991.md#DLM235409), Resource Management Act 1991
 
 **To** \[*name of local authority*\]/the Environmental Protection Authority\*
 
@@ -2221,7 +2341,15 @@ If signing on behalf of a trust or company, please provide additional written ev
 | --- |
 | \*Select one. |
 
-- (1) I, \[*full name, full address*\], apply for the following type(s) of resource consent: \[*for any activity in the coastal marine area, state coastal permit. Otherwise, state 1 or more of the following: land use consent, subdivision consent, water permit, or discharge permit*\].
+- (1) I, \[*full name, full address*\], apply for the following type(s) of resource consent: \[*for any activity in the coastal marine area, state coastal permit. Otherwise, state 1 or more of the following: fast-track resource consent application, land use consent, subdivision consent, water permit, or discharge permit*\].
+- (1A) *Omit this paragraph if the application does not qualify as a fast-track application under [section 87AAC](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471363).*
+
+  I opt out/do not opt out\* of the fast-track consent process.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (2) The activity to which the application relates (the **proposed activity**) is as follows: \[*describe the proposed activity*\].
 - (3) The site at which the proposed activity is to occur is as follows:
 
@@ -2301,17 +2429,21 @@ Signature:
 | --- |
 | \*Select one. |
 
+(A signature is not required if the application is made by electronic means.)
+
 ###### Contact details
 
-Address for service of applicant:
+\*Electronic address for service of applicant:
 
 Telephone:
 
-Fax:
-
-Email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name and designation, if applicable*\]
+
+|  |
+| --- |
+| Note an electronic address for service must be provided if you are applying for a fast-track resource consent application. |
 
 ###### Note to applicant
 
@@ -2321,11 +2453,175 @@ You may apply for 2 or more resource consents that are needed for the same activ
 
 You must pay the charge payable to the consent authority for the resource consent application under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (if any).
 
-If your application is to the Environmental Protection Agency, you may be required to pay actual and reasonable costs incurred in dealing with this matter (*see* [section 149ZD](../../../act/public/1991/69-resource-management-act-1991.md#DLM2418406) of the Resource Management Act 1991).
+If your application is to the Environmental Protection Authority, you may be required to pay actual and reasonable costs incurred in dealing with this matter (*see* [section 149ZD](../../../act/public/1991/69-resource-management-act-1991.md#DLM2418406) of the Resource Management Act 1991).
+
+<a id="DLM7399167"></a>
+
+###### Fast-track application
+
+Under the fast-track resource consent process, notice of the decision must be given within 10 working days after the date the application was first lodged with the authority, unless the applicant opts out of that process at the time of lodgement.
+
+A fast-track application may cease to be a fast-track application under [section 87AAC(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471363) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 9: replaced, on 3 March 2015, by [regulation 7](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327641) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
+- Schedule 1 form 9 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 9: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+
+</details>
+
+<a id="DLM7476832"></a>
+
+### 9A Application for deemed permitted boundary activity
+
+[Section 87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366), Resource Management Act 1991
+
+###### To \[*name of consent authority*\]
+
+I, \[*full name, full address*\] supply the information required for a deemed permitted boundary activity under [section 87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) of the Resource Management Act 1991 (the **Act**) to be undertaken at \[*full legal address of the property where the boundary activity is to occur*\]. The description of the boundary activity is: \[*insert description of the activity in sufficient detail for the consent authority to be satisfied that the activity is a permitted boundary activity under under [section 87AAB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471355) of the Act*\]
+
+I attach a plan (drawn to scale) of the site at which the activity is to occur, showing the height, shape, and location on the site of the proposed activity.
+
+The full name and address of each owner (other than the applicant) of the site to which the proposed activity relates are as follows: \[*list full names and addresses*\]
+
+The full name and address of each owner of an allotment with an infringed boundary to which the proposed activity relates are as follows: \[*list full names and addresses*\]
+
+I attach written approval and a signed plan from each owner of an allotment with an infringed boundary.
+
+Date:
+
+Signature:
+
+(Applicant/person authorised to sign on behalf of applicant\*)
+
+|  |
+| --- |
+| \*Select one. A signature is not required if you provide your information by electronic means (note that the plans do need to be signed). |
+
+###### Contact details
+
+Electronic address for service of applicant:
+
+Telephone:
+
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
+
+Contact person: \[*name and designation, if applicable*\]
+
+###### Note to applicant
+
+You must include all information required by this form. If all information is not included, the consent authority will return this to you and the correct information must be supplied before a written notice permitting your activity can be provided.
+
+In order to be eligible for a deemed permitted boundary activity, the activity must meet the definition of boundary activity under [section 87AAB(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471355) of the Act.
+
+You must provide written approval from all owners of allotments with infringed boundaries under [section 87BA(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) of the Act 1991.
+
+If all of the information required under [section 87BA(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) of the Act is provided to the consent authority, the consent authority must notify you of your permitted boundary activity within 10 working days after the date on which it receives the information.
+
+You must pay the charge (if any) payable to the consent authority for the deemed permitted boundary activity under the Act.
+
+If signing on behalf of a trust or company, please provide additional written evidence that you have signing authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 9A: inserted, on 18 October 2017, by [regulation 15(3)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+
+</details>
+
+<a id="DLM7476842"></a>
+
+### 9B Written notice of deemed permitted boundary activity
+
+[Section 87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366), Resource Management Act 1991
+
+###### To \[*name of person proposing to undertake boundary activity*\]
+
+###### The site and activity
+
+\[*Describe the location and details of the site at which the activity is to occur.*\]
+
+\[*Describe the proposed activity.*\]
+
+\[*Provide references of plans that have been signed by the owner/all owners of allotments with infringed boundaries.*\]
+
+###### Boundary activity is permitted
+
+The \[*consent authority*\] is satisfied that the proposed activity described above meets the requirements of [sections 87AAB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471355) and [87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) of the Resource Management Act 1991 (the **Act**) and is therefore a permitted activity under section 87BA(1) of the Act.
+
+Date:
+
+\*Signature *or* \[*authorised by*\]:
+
+|  |
+| --- |
+| \*A signature is not required if you give your written notice by electronic means. |
+
+Position:
+
+On behalf of:
+
+###### Note
+
+This notice will lapse 5 years after the date it is given unless the activity permitted by this notice is undertaken.
+
+A certificate of compliance (under [section 139](../../../act/public/1991/69-resource-management-act-1991.md#DLM235278) of the Act) cannot be applied for in respect of this activity.
+
+This notice is valid only for the activity described above and shown on signed plans referenced. If the activity changes, a resource consent may be required.
+
+<details><summary>Amendment history</summary>
+
+- Form 9B: inserted, on 18 October 2017, by [regulation 15(3)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+
+</details>
+
+<a id="DLM7476849"></a>
+
+### 9C Written notice of deemed permitted marginal or temporary activity
+
+[Section 87BB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471367), Resource Management Act 1991
+
+###### To \[*name of person proposing to undertake activity*\]
+
+###### The site and activity
+
+\[*Describe the location and details of the site at which the activity is to occur.*\]
+
+\[*Describe the proposed activity.*\]
+
+The \[*consent authority*\] has decided that the activity described above is a permitted activity under [section 87BB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471367) of the Resource Management Act 1991 (the **Act**).
+
+The consent authority’s reasons for considering that the activity meets the criteria in [section 87BB(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471367) of the Act are:
+
+\[*List reasons*\].
+
+The information relied on by the consent authority in making this decision is:
+
+\[*List information*\]:
+
+Date:
+
+\*Signature *or* \[*authorised by*\]:
+
+|  |
+| --- |
+| \*A signature is not required if you give your written notice by electronic means. |
+
+Position:
+
+On behalf of:
+
+###### Note
+
+This notice will lapse 5 years after the date it is given unless the activity permitted by this notice is undertaken.
+
+A certificate of compliance (under [section 139](../../../act/public/1991/69-resource-management-act-1991.md#DLM235278) of the Act) cannot be applied for in respect of this activity.
+
+This notice is valid only for the activity described. If the activity changes, a resource consent may be required.
+
+<details><summary>Amendment history</summary>
+
+- Form 9C: inserted, on 18 October 2017, by [regulation 15(3)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -2414,15 +2710,15 @@ Signature:
 | --- |
 | \*Select one. |
 
+(A signature is not required if the application is made by electronic means.)
+
 ###### Contact details
 
-Address for service of applicant:
+Electronic address for service of applicant:
 
 Telephone:
 
-Fax:
-
-Email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name and designation, if applicable*\]
 
@@ -2434,11 +2730,12 @@ If you lodge the application with the Environmental Protection Authority, you mu
 
 You must pay the charge payable to the consent authority for the application to change or cancel a condition of a resource consent under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (if any).
 
-If your application is to the Environmental Protection Agency, you may be required to pay actual and reasonable costs incurred in dealing with this matter (*see* [section 149ZD](../../../act/public/1991/69-resource-management-act-1991.md#DLM2418406) of the Resource Management Act 1991).
+If your application is to the Environmental Protection Authority, you may be required to pay actual and reasonable costs incurred in dealing with this matter (*see* [section 149ZD](../../../act/public/1991/69-resource-management-act-1991.md#DLM2418406) of the Resource Management Act 1991).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 10: replaced, on 3 March 2015, by [regulation 7](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327641) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
+- Schedule 1 form 10: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -2511,6 +2808,8 @@ Signature:
 | --- |
 | \*Select one. |
 
+(A signature is not required if the application is made by electronic means.)
+
 Date:
 
 Signature:
@@ -2521,29 +2820,27 @@ Signature:
 | --- |
 | \*Select one. |
 
+(A signature is not required if the application is made by electronic means.)
+
 ###### Contact details
 
 ###### Permit holder
 
-Address for service:
+Electronic address for service:
 
 Telephone:
 
-Fax:
-
-Email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name and designation, if applicable*\]
 
 ###### Transferee
 
-Address for service:
+Electronic address for service:
 
 Telephone:
 
-Fax:
-
-Email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name and designation, if applicable*\]
 
@@ -2556,6 +2853,7 @@ You must pay the charge payable to the consent authority for an application to t
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 11: replaced, on 3 March 2015, by [regulation 7](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327641) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
+- Schedule 1 form 11: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -2563,7 +2861,7 @@ You must pay the charge payable to the consent authority for an application to t
 
 ### 12 Public notice of application concerning resource consent or esplanade strip
 
-Sections [95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416409), [95C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416411), [127](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [136(4)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(5)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268), and [234(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237263), Resource Management Act 1991
+Sections [2AB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471351), [95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416409), [95C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416411), [127](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [136(4)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(5)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268), and [234(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237263), Resource Management Act 1991
 
 \[*Name of consent authority*\] has received an application from \[*name of applicant*\] for a resource consent (*or* for a change *or* cancellation of a condition of a resource consent *or* for a transfer of a water permit *or* for a transfer of a discharge permit *or* for a variation *or* cancellation of an instrument creating an esplanade strip).
 
@@ -2576,7 +2874,7 @@ Sections [95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM24
 
 The application includes an assessment of environmental effects.
 
-The application may be inspected at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the application.
+The application may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the application, please contact \[*name of person handling queries and contact details*\].
 
 Any person may make a submission on the application, but a person who is a trade competitor of the applicant may do so only if that person is directly affected by an effect of the activity to which the application relates that—
 
@@ -2593,9 +2891,21 @@ You must serve a copy of your submission on \[*name of applicant*\] (the **appli
 
 \_\_\_\_ <br>Date
 
+(A signature is not required if the application is made by electronic means.)
+
+<a id="DLM7399171"></a>
+
+###### Note to local authority
+
+Please note this notice must be clear and concise.
+
+You must publish this notice in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 12 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 12 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 12: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 12: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 12: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -2630,11 +2940,11 @@ Date:
 
 \*Signature of requester or person authorised to sign on behalf of requester:
 
-Address for service of requester:
+Electronic address for service of requester:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name (and designation, if applicable)*\]
 
@@ -2651,6 +2961,7 @@ In making this request, you may incur charges for the hearing and the deciding o
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 12A: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 12A: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -2658,7 +2969,7 @@ In making this request, you may incur charges for the hearing and the deciding o
 
 ### 13 Submission on application concerning resource consent or esplanade strip that is subject to public notification or limited notification by consent authority
 
-Sections [95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416409), [95B](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416410), [95C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416411), [96](../../../act/public/1991/69-resource-management-act-1991.md#DLM234329), [127(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [136(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(5)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268), and [234(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237263), Resource Management Act 1991
+Sections [41D](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471354), [95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416409), [95B](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416410), [95C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416411), [96](../../../act/public/1991/69-resource-management-act-1991.md#DLM234329), [127(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [136(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(5)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268), and [234(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237263), Resource Management Act 1991
 
 **To** \[*name of consent authority*\]
 
@@ -2713,17 +3024,17 @@ I wish (*or* do not wish) to be heard in support of my submission.
 | --- |
 | \*Delete if you would not consider presenting a joint case. |
 
-\*Pursuant to [section 100A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416444) of the Resource Management Act 1991 I request that you delegate your functions, powers, and duties required to hear and decide the application to 1 or more hearings commissioners who are not members of the local authority.
+I request/do not request\*, pursuant to [section 100A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416444) of the Act, that you delegate your functions, powers, and duties to hear and decide the application to 1 or more hearings commissioners who are not members of the local authority.
 
 |  |
 | --- |
-| \*Delete if you do not wish to make a request under section 100A. |
+| \*Select one. |
 
 \_\_\_\_ <br>Signature of submitter<br>(*or* person authorised to sign<br>on behalf of submitter)
 
 \_\_\_\_ <br>Date<br>(A signature is not required if you make your submission by electronic means.)
 
-Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of submitter:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to submitter
 
@@ -2737,10 +3048,20 @@ If you are a trade competitor, your right to make a submission may be limited by
 
 If you make a request under [section 100A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416444) of the Resource Management Act 1991, you must do so in writing no later than 5 working days after the close of submissions and you may be liable to meet or contribute to the costs of the hearings commissioner or commissioners. You may not make a request under section 100A of the Resource Management Act 1991 in relation to an application for a coastal permit to carry out an activity that a regional coastal plan describes as a restricted coastal activity.
 
+Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
+
+- it is frivolous or vexatious:
+- it discloses no reasonable or relevant case:
+- it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+- it contains offensive language:
+- it is supported only by material that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert advice on the matter.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 13: substituted, on 1 June 2006, by [regulation 10(7)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
+- Schedule 1 form 13 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 13 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 13: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 13: amended, on 3 March 2015, by [regulation 8(1)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327661) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 13: amended, on 3 March 2015, by [regulation 8(2)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327661) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 13: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
@@ -2751,7 +3072,7 @@ If you make a request under [section 100A](../../../act/public/1991/69-resource-
 
 ### 14 Public notice of review of resource consent conditions by consent authority
 
-[Section 130](../../../act/public/1991/69-resource-management-act-1991.md#DLM235244), Resource Management Act 1991
+[Sections 2AB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471351) and [130](../../../act/public/1991/69-resource-management-act-1991.md#DLM235244), Resource Management Act 1991
 
 \[*Name of consent authority*\] has served notice on \[*name of consent holder*\], the consent holder, of its intention to review the conditions of the following resource consent (the **review**):
 
@@ -2785,7 +3106,7 @@ The reasons for the review are:
 | --- |
 | \*Delete if consent holder was not invited to propose new consent conditions. |
 
-The resource consent under review may be inspected at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the review.
+The resource consent under review may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the review, please contact \[*name of person handling queries and contact details*\].
 
 You may make a submission by sending a written or electronic submission to \[*name of consent authority*\] at \[*address and other contact details*\]. The submission must be in [form 15](#DLM195897). Copies of this form are available from \[*name of consent authority*\].
 
@@ -2796,6 +3117,16 @@ You must serve a copy of your submission on the consent holder, whose address fo
 \_\_\_\_ <br>Signature on behalf of<br>\[*name of consent authority*\]
 
 \_\_\_\_ <br>Date
+
+(A signature is not required if notice is given by electronic means.)
+
+<a id="DLM7399176"></a>
+
+###### Note to local authority
+
+Please note this notice must be clear and concise.
+
+You must publish this notice in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
 
 <a id="DLM3134152"></a>
 
@@ -2808,6 +3139,8 @@ Any person may make a submission on the review, but a person who is a trade comp
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 14 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 14: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 14: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
 </details>
@@ -2869,17 +3202,26 @@ I wish (*or* do not wish) to be heard in support of my submission.
 
 \_\_\_\_ <br>Date<br>(A signature is not required if you make your submission by electronic means.)
 
-Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of submitter:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to submitter
 
 You must serve a copy of your submission on the consent holder as soon as reasonably practicable after you have served your submission on the consent authority.
+
+Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
+
+- it is frivolous or vexatious:
+- it discloses no reasonable or relevant case:
+- it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+- it contains offensive language:
+- it is supported only by material that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert advice on the matter.
 
 If you are a trade competitor, your right to make a submission may be limited by the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 15 heading: substituted, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 15: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 15: amended, on 3 March 2015, by [regulation 9](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327664) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 15: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Schedule 1 form 15: amended, on 1 June 2006, by [regulation 10(2)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
@@ -2890,7 +3232,7 @@ If you are a trade competitor, your right to make a submission may be limited by
 
 ### 16 Notice to Environment Court of appeal on decision on application concerning resource consent, transfer of water permit or discharge permit, certificate of compliance, or esplanade strip
 
-[Sections 121](../../../act/public/1991/69-resource-management-act-1991.md#DLM234897), [127(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [132(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235254), [136(4)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(5)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268), [139(12)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235278), and [234(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237263), Resource Management Act 1991
+[Sections 41D](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471354), [120](../../../act/public/1991/69-resource-management-act-1991.md#DLM234891), [121](../../../act/public/1991/69-resource-management-act-1991.md#DLM234897), [127(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [132(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235254), [136(4)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(5))c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268), [139(12)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235278), [234(4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237263), [267](../../../act/public/1991/69-resource-management-act-1991.md#DLM237730), and [268](../../../act/public/1991/69-resource-management-act-1991.md#DLM237732), Resource Management Act 1991
 
 - (To) the Registrar
 - Environment Court
@@ -2905,6 +3247,8 @@ I am the applicant (*or* I am the consent holder *or* I made a submission on tha
 I received notice of the decision on \[*date*\].
 
 The decision was made by \[*name of consent authority or, in relation to a certificate of compliance, the Environmental Protection Authority*\].
+
+I have a right to appeal this decision under [section 120](../../../act/public/1991/69-resource-management-act-1991.md#DLM234891) of the Resource Management Act 1991. The decision to which this appeal relates is not one of those activities excluded by section 120(1A) or (1B) of that Act.
 
 I am/am not\* a trade competitor for the purposes of [section 308D](../../../act/public/1991/69-resource-management-act-1991.md#DLM238503) of the Resource Management Act 1991.
 
@@ -2951,7 +3295,7 @@ I attach the following documents\* to this notice:
 
 \_\_\_\_ <br>Signature of appellant<br>(*or* person authorised to sign<br>on behalf of appellant)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
 Address for service of appellant:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
 
@@ -2960,6 +3304,10 @@ Address for service of appellant:<br>Telephone:<br>Fax/email:<br>Contact person:
 You may use this form to lodge an appeal.
 
 Your right to appeal may be limited by the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Resource Management Act 1991.
+
+If you are appealing as a submitter on an application for a resource consent, or an application for a change of consent conditions, or on a review of consent conditions, your appeal must be related to a matter raised in your submission, and must not be related to any submission or part of a submission that has been struck out under [section 41A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233082) of the Resource Management Act 1991.
+
+The Environment Court may require any parties to the appeal, anyone that intends to join under [section 274](../../../act/public/1991/69-resource-management-act-1991.md#DLM237755) of the Resource Management Act, a council, or a Minister to attend a conference. The Environment Court may also ask one of its members, or another person, to conduct an alternative dispute resolution process at any time after the lodgement of proceedings.
 
 You must lodge the original and 1 copy of this notice with the Environment Court within 15 working days of receiving notice of the decision. The notice must be signed by you or on your behalf. You must pay the filing fee required by [regulation 35](#DLM195842) of the Resource Management (Forms, Fees, and Procedure) Regulations 2003.
 
@@ -2998,7 +3346,9 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 16 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 16 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 16: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 16: amended, on 3 March 2015, by [regulation 10](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327665) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 16: amended, on 10 October 2013, by [regulation 4](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569257) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
 - Schedule 1 form 16: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
@@ -3071,11 +3421,11 @@ Date:
 
 \*Signature of applicant or person authorised to sign on behalf of requester:
 
-Address for service of applicant:
+Electronic address for service of applicant:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name (and designation, if applicable)*\]
 
@@ -3094,6 +3444,7 @@ You must serve the relevant local authority with notice of this matter, together
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 16A: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 16A: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -3113,7 +3464,7 @@ You must serve the relevant local authority with notice of this matter, together
   | \*Select one. |
 
 - (3) The matter is: \[*set out the matter and its description from the public notice*\].
-- (4) I am/am not\* a trade competitor of the applicant.
+- (4) I would/would not\* gain an advantage in trade competition through this submission.
 
   |  |
   | --- |
@@ -3155,11 +3506,11 @@ Date:
 
 \*Signature of submitter or person authorised to sign on behalf of submitter:
 
-Address for service of submitter:
+Electronic address for service of submitter:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name (and designation, if applicable)*\]
 
@@ -3172,10 +3523,17 @@ Contact person: \[*name (and designation, if applicable)*\]
 - (1) You may make a submission to the Environmental Protection Authority even if you have already made a submission to the local authority on the matter.
 - (2) If you are a trade competitor, your right to make a submission may be limited by [section 149E](../../../act/public/1991/69-resource-management-act-1991.md#DLM2417771) of the Resource Management Act 1991.
 - (3) You must serve a copy of your submission on the applicant as soon as practicable after you have served your submission on the Environmental Protection Authority.
+- (4) Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission or (part of the submission):
+  - it is frivolous or vexatious:
+  - it discloses no reasonable or relevant case:
+  - it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+  - it is supported only by evidence that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert evidence on the matter:
+  - it contains offensive language.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 16B: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 16B: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -3236,11 +3594,11 @@ Date:
 
 \*Signature of person making further submission or person authorised to sign on behalf of person making further submission:
 
-Address for service of submitter:
+Electronic address for service of submitter:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name (and designation, if applicable)*\]
 
@@ -3252,9 +3610,18 @@ Contact person: \[*name (and designation, if applicable)*\]
 
 You must serve a copy of your further submission on the applicant and the original submitter no later than 5 working days after the date on which you provide the Environmental Protection Authority with the further submission.
 
+Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
+
+- it is frivolous or vexatious:
+- it discloses no reasonable or relevant case:
+- it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+- it contains offensive language:
+- it is supported only by material that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert advice on the matter.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 16C: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 16C: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -3288,9 +3655,9 @@ Approval of this application is appropriate for the purposes of carrying out tha
 
 \_\_\_\_ <br>Signature of applicant<br>(*or* person authorised to sign<br>on behalf of applicant)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if the application is made by electronic means.)
 
-Address for service of applicant:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of applicant:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to applicant
 
@@ -3298,6 +3665,7 @@ You must pay the application fee set out in [Schedule 2](#DLM196631) of the Reso
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 17: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 17: amended, on 10 October 2013, by [regulation 5](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569258) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
 - Schedule 1 form 17: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -3359,7 +3727,7 @@ The following consultation (*or* No consultation) has been undertaken with parti
 
 \_\_\_\_ <br>Signature of person giving notice<br>(*or* person authorised to sign<br>on behalf of person giving notice)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
 ###### Note to person giving notice
 
@@ -3376,6 +3744,7 @@ If this notice is to the Environmental Protection Authority, you may be required
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 18: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 18: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
 </details>
@@ -3396,7 +3765,7 @@ The site to which the requirement applies is as follows:
 
 \[*describe the site as it is commonly known and in a way that will enable it to be easily identified*\].
 
-The notice of requirement may be inspected at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the notice of requirement.
+The notice of requirement may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the notice of requirement, please contact \[*name of person handling queries and contact details*\].
 
 Any person may make a submission on the notice of requirement, but a person who is a trade competitor of the requiring authority may do so only if that person is directly affected by an effect of the activity to which the requirement relates that—
 
@@ -3417,9 +3786,18 @@ Submissions close on \[*closing date, which must be the 20th working day after t
 
 \_\_\_\_ <br>Date
 
+(A signature is not required if notice is given by electronic means.)
+
+<a id="DLM7399186"></a>
+
+###### Note to local authority
+
+You must publish this notice in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 19 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 19: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 19: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 19: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -3479,11 +3857,12 @@ The following consultation (*or* No consultation) has been undertaken with parti
 
 \_\_\_\_ <br>Signature on behalf of<br>\[*name of territorial authority*\]
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 20 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 20: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 20: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
 </details>
@@ -3549,7 +3928,7 @@ I wish (*or* do not wish) to be heard in support of my submission.
 
 \_\_\_\_ <br>Date<br>(A signature is not required if you make your submission by electronic means.)
 
-Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of submitter:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to submitter
 
@@ -3562,9 +3941,18 @@ If your submission relates to a notice of requirement for a designation or an al
 
 You must serve a copy of your submission on the person who gave the notice of requirement as soon as reasonably practicable after you have served your submission on the territorial authority (unless the territorial authority itself gave the notice of requirement).
 
+Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
+
+- it is frivolous or vexatious:
+- it discloses no reasonable or relevant case:
+- it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+- it contains offensive language:
+- it is supported only by material that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert advice on the matter.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 21 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 21: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 21: amended, on 3 March 2015, by [regulation 11(1)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327666) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 21: amended, on 3 March 2015, by [regulation 11(2)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327666) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 21: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
@@ -3712,9 +4100,15 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 \_\_\_\_ <br>Signature on behalf of requiring authority<br>(*or* heritage protection authority)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
-Address for service of requiring authority (*or* heritage protection authority):<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of requiring authority (*or* heritage protection authority):<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 23: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+
+</details>
 
 <a id="DLM196429"></a>
 
@@ -3790,7 +4184,7 @@ You must serve a copy of this application and the affidavit on the requiring aut
 
 ### 25 Application to become heritage protection authority
 
-[Section 188](../../../act/public/1991/69-resource-management-act-1991.md#DLM236712), Resource Management Act 1991
+[Sections 188](../../../act/public/1991/69-resource-management-act-1991.md#DLM236712) and [189(1A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM236720), Resource Management Act 1991
 
 - (To) the Minister of the Environment
 - c/- Ministry for the Environment
@@ -3816,9 +4210,9 @@ Approval of this application is appropriate for the protection of that place bec
 
 \_\_\_\_ <br>Signature of applicant<br>(*or* person authorised to sign<br>on behalf of applicant)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if the application is made by electronic means.)
 
-Address for service of applicant:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of applicant:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to applicant
 
@@ -3826,6 +4220,8 @@ You must pay the application fee set out in [Schedule 2](#DLM196631) of the Reso
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 25 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 25: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 25: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 25: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -3895,7 +4291,7 @@ The following consultation has been undertaken with parties that are likely to b
 
 \_\_\_\_ <br>Signature on behalf of<br>heritage protection authority
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
 ###### Note to heritage protection authority
 
@@ -3914,6 +4310,7 @@ You must pay any charge payable to the territorial authority, the Environmental 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 26 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 26: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 26: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
 </details>
@@ -3934,7 +4331,7 @@ The place to which the requirement applies is as follows:
 
 \[*describe the place as it is commonly known and in a way that will enable it to be easily identified*\].
 
-The notice of requirement may be inspected at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the notice of requirement.
+The notice of requirement may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the notice of requirement, please contact \[*name of person handling queries and contact details*\].
 
 Any person may make a submission on the notice of requirement. You may do so by sending a written or electronic submission to \[*name of territorial authority*\] at \[*address and other contact details*\]. The submission must be in [form 21](#DLM196418). Copies of this form are available from \[*name of territorial authority*\].
 
@@ -3950,9 +4347,18 @@ Submissions close on \[*closing date, which must be the 20th working day after t
 
 \_\_\_\_ <br>Date
 
+(A signature is not required if notice is given by electronic means.)
+
+<a id="DLM7399193"></a>
+
+###### Note to local authority
+
+You must publish this notice in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 27 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 27: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 27: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 27: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -3978,11 +4384,11 @@ Date:
 
 \*Signature of requiring authority or heritage protection authority or person authorised to sign on behalf of authority:
 
-Address for service of requiring authority or heritage protection authority:
+Electronic address for service of requiring authority or heritage protection authority:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name (and designation, if applicable)*\]
 
@@ -3999,6 +4405,7 @@ You may make this request only in the period starting on the day on which you gi
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 27A: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 27A: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -4056,11 +4463,12 @@ The following consultation has been undertaken with parties that are likely to b
 
 \_\_\_\_ <br>Signature on behalf of<br>\[*name of territorial authority*\]
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 28 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 28: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 28: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
 </details>
@@ -4077,11 +4485,13 @@ The Minister for the Environment has received an application for a water conserv
 
 The Minister for the Environment has appointed a special tribunal to hear and report on the application. The special tribunal may consider matters wider than the matters raised in the application.
 
-The application and any relevant information held by the special tribunal may be inspected at \[*place*\]. Please contact \[*name of person handling queries and contact phone number*\] if you have any questions about the application.
+The application and any relevant information held by the special tribunal may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the application, please contact \[*name of person handling queries and contact details*\].
 
-Any person may make a submission on the application. You may do so by sending a written or electronic submission to the special tribunal at \[*address and other contact details*\]. The submission must be in [form 30](#DLM196448). Copies of this form are available from the special tribunal.
+Any person may make a submission on the application. You may do so by sending a written or electronic submission in [form 30](#DLM196448) to the special tribunal at \[*address and other contact details*\].
 
 \*If you support the order but you prefer to preserve a different but related water body in the same catchment or if you prefer to preserve different features and qualities of the water body, your submission must state your preference and give reasons for your preferences. In giving reasons, you must refer, if practicable, to the matters set out in [sections 199](../../../act/public/1991/69-resource-management-act-1991.md#DLM236752), [200](../../../act/public/1991/69-resource-management-act-1991.md#DLM236753), and [207](../../../act/public/1991/69-resource-management-act-1991.md#DLM236761) of the Resource Management Act 1991. You must also describe the provisions that you think should be included in the order and the effects that those provisions would have on the water body.
+
+\*If you oppose the making of an order, your submission must specify the reasons why you consider the order is not justified under [sections 199](../../../act/public/1991/69-resource-management-act-1991.md#DLM236752) and [207](../../../act/public/1991/69-resource-management-act-1991.md#DLM236761) of the Act.
 
 |  |
 | --- |
@@ -4095,7 +4505,21 @@ You must serve a copy of your submission on \[*name of applicant*\], whose addre
 
 \_\_\_\_ <br>Date
 
-\*Address for service of special tribunal:<br>\*Telephone:<br>\*Fax/email:<br>\*Contact person: \[*name and designation, if applicable*\]
+(A signature is not required if notice is given by electronic means.)
+
+<a id="DLM7399197"></a>
+
+###### Note to local authority
+
+You must publish this notice in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
+
+\*Electronic address for service of special tribunal:<br>\*Telephone:<br>\*Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>\*Contact person: \[*name and designation, if applicable*\]
+
+<a id="DLM7399198"></a>
+
+###### Note to submitters
+
+The special tribunal may, by notice in writing, require any person making a submission to supply any further information about the submission that the special tribunal considers necessary.
 
 |  |
 | --- |
@@ -4103,7 +4527,7 @@ You must serve a copy of your submission on \[*name of applicant*\], whose addre
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 29: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 29: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -4138,13 +4562,9 @@ My submission is:
 
 \*\[*In giving reasons for these preferences, you must refer, if practicable, to the matters set out in [sections 199](../../../act/public/1991/69-resource-management-act-1991.md#DLM236752), [200](../../../act/public/1991/69-resource-management-act-1991.md#DLM236753), [207](../../../act/public/1991/69-resource-management-act-1991.md#DLM236761) of the Resource Management Act 1991. You must also describe the provisions that you think should be included in the order and the effects that those provisions would have on the water body.*\]
 
-|  |
-| --- |
-| \*Not applicable if your support for the order is unqualified. |
-
 \[*If you oppose the order, you must give reasons why the order is not justified in terms of [sections 199](../../../act/public/1991/69-resource-management-act-1991.md#DLM236752) and [207](../../../act/public/1991/69-resource-management-act-1991.md#DLM236761) of the Resource Management Act 1991.*\]
 
-I seek the following decision from the special tribunal:
+I seek the following recommendation from the special tribunal:
 
 \[*give precise details, including the general nature of any changes sought to the order*\].
 
@@ -4160,7 +4580,7 @@ I wish (*or* do not wish) to be heard in support of my submission.
 
 \_\_\_\_ <br>Date<br>(A signature is not required if you make your submission by electronic means.)
 
-Address for service of submitter:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of submitter:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to submitter
 
@@ -4168,8 +4588,17 @@ You must serve a copy of your submission on the applicant as soon as reasonably 
 
 The special tribunal may require you to provide further information on your submission.
 
+Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
+
+- it is frivolous or vexatious:
+- it discloses no reasonable or relevant case:
+- it would be an abuse of the hearing process to allow the submission (or the part) to be taken further:
+- it contains offensive language:
+- it is supported only by material that purports to be independent expert evidence, but has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert advice on the matter.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 30: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 30: amended, on 1 June 2006, by [regulation 10(2)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
 
 </details>
@@ -4307,11 +4736,11 @@ Date:
 
 \*Signature of applicant or person authorised to sign on behalf of applicant:
 
-Address for service of applicant:
+Electronic address for service of applicant:
 
 Telephone:
 
-Fax/email:
+Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):
 
 Contact person: \[*name (and designation, if applicable)*\]
 
@@ -4342,6 +4771,7 @@ Contact person: \[*name (and designation, if applicable)*\]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 31A: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 31A: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 31A: amended, on 3 March 2015, by [regulation 14(1)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327672) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 31A: amended, on 3 March 2015, by [regulation 14(2)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327672) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 31A: amended, on 3 March 2015, by [regulation 14(3)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327672) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
@@ -4912,7 +5342,7 @@ You must attend the hearing to give evidence at \[*place*\] on \[*date*\] from \
 
 This summons is issued on behalf of \[*name*\].
 
-You are entitled to receive from \[*name of party on whose behalf summons is issued*\] witness fees, allowances, and travelling expenses according to the scale of allowances for witnesses in civil cases under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+You are entitled to receive from \[*name of party on whose behalf summons is issued*\] witness fees, allowances, and travelling expenses according to the scale of allowances for witnesses in civil cases under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200).
 
 If you fail to attend in accordance with this summons, you may commit an offence under [section 338(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) of the Resource Management Act 1991 and you may be liable to a fine under [section 339(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239042) of that Act.
 
@@ -4931,6 +5361,12 @@ I, \[*full name*\], swear that I served \[*full name of person served*\] with a 
 \_\_\_\_ <br>Signature of \[*name of deponent*\], deponent<br>Sworn at \[*place*\] on \[*date*\]<br>before me
 
 \_\_\_\_ <br>Signature of \[*full name*\], Registrar<br>(*or* Justice of the Peace *or* solicitor)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 40: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+
+</details>
 
 <a id="DLM196489"></a>
 
@@ -5010,9 +5446,9 @@ The following documents were attached to the application and are available on re
 
 \_\_\_\_ <br>Signature of applicant<br>(*or* person authorised to sign<br>on behalf of applicant)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
-Address for service of applicant:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of applicant:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Advice to recipient of notice of application
 
@@ -5024,6 +5460,7 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 42: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 42: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Schedule 1 form 42: amended, on 1 June 2006, by [regulation 10(4)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
 - Schedule 1 form 42: amended, on 1 June 2006, by [regulation 10(11)(a)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
@@ -5121,9 +5558,9 @@ I, \[*full name*\], give notice that I applied to the Environment Court for the 
 
 \_\_\_\_ <br>Signature of applicant<br>(*or* person authorised to sign<br>on behalf of applicant)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
-Address for service of applicant:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of applicant:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Advice to recipient of notice of application
 
@@ -5152,6 +5589,7 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 44: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 44: amended, on 10 October 2013, by [regulation 10(1)](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569263) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
 - Schedule 1 form 44: amended, on 10 October 2013, by [regulation 10(2)](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569263) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
 - Schedule 1 form 44: amended, on 10 October 2013, by [regulation 10(3)](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569263) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
@@ -5282,9 +5720,9 @@ I, \[*full name*\], give notice that I applied to the Environment Court to chang
 
 \_\_\_\_ <br>Signature of applicant<br>(*or* person authorised to sign<br>on behalf of applicant)
 
-\_\_\_\_ <br>Date
+\_\_\_\_ <br>Date<br>(A signature is not required if notice is given by electronic means.)
 
-Address for service of applicant:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
+Electronic address for service of applicant:<br>Telephone:<br>Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act):<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Advice to recipient of notice of application
 
@@ -5311,6 +5749,7 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 47: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 47: amended, on 10 October 2013, by [regulation 11(1)](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569264) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
 - Schedule 1 form 47: amended, on 10 October 2013, by [regulation 11(2)](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569264) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
 - Schedule 1 form 47: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
