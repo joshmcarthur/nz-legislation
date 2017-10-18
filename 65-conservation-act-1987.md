@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 18 October 2017
 
 **Assent:** 31 March 1987
 
@@ -331,7 +331,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
-- (c) a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
+- (c) a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
 (2) In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under [section 18AA(1)](#DLM5223604) or [18(1)](#DLM104682).
 
@@ -415,6 +415,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **warranted officer**: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **wildlife**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(1) **working day** paragraph (c): amended, on 18 October 2017, by [section 200](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132724) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(2): amended, on 24 May 2013, by [section 4(2)](../2013/15-conservation-amendment-act-2013.md#DLM5137311) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by [section 3(2)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -425,6 +426,18 @@ but does not include any person who has seized or taken custody of the dog under
 #### 3 Act to bind the Crown
 
 This Act binds the Crown.
+
+<a id="DLM7475502"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions (if any) set out in [Schedule 1AA](#DLM7475552) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 18 October 2017, by [section 201](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669543) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM104078"></a>
 
@@ -1830,72 +1843,161 @@ The following provisions shall apply to the preparation and approval of draft co
 
 #### 17S Contents of application
 
-(1) Every application for a concession shall include the following information:
+Every application for a concession must include the following information:
 
 - (a) a description of the proposed activity:
-- (b) a description identifying the places where the proposed activity will be carried out and indicating the status of such places:
-- (c) a description of the potential effects of the proposed activity, and any actions which the applicant proposes to take to avoid, remedy, or mitigate any adverse effects:
-- (d) details of the proposed type of concession for which the applicant is applying:
-- (e) a statement of the proposed duration of the concession and the reasons for the proposed duration:
-- (f) relevant information relating to the applicant, including any information relevant to the applicant's ability to carry out the proposed activity.
-
-(2) Where an applicant applies for—
-
-- (a) a lease; or
-- (b) a *profit à prendre* or a licence granting an interest in land; or
-- (c) an easement;—
-
-the applicant, in addition to supplying the information required by subsection (1), shall supply reasons for the request and sufficient information to satisfy the Minister, in terms of [section 17U](#DLM104648), that it is both appropriate to grant the lease, *profit à prendre*, licence, or easement and lawful to grant it.
-
-(3) The Minister may require an applicant for a concession to supply such further information as the Minister considers necessary to enable a decision to be made, including the preparation of an environmental impact assessment in the form set out in [Schedule 4](../1991/69-resource-management-act-1991.md#DLM242008) of the Resource Management Act 1991 or in such other form as the Minister may require.
-
-(4) The Minister may, at the expense of the applicant,—
-
-- (a) commission a report or seek advice from any person (including the Director-General) on any matters raised in relation to the application, including a review of any information provided by the applicant:
-- (b) obtain from any source any existing relevant information on the proposed activity or structure that is the subject of the application.
-
-(5) Any information obtained by the Minister under subsection (4) shall be supplied to the applicant who may comment on it within such time as may be specified by the Minister.
-
-(6) An application is incomplete where the Minister—
-
-- (a) has advised the applicant that the applicant has not supplied any specified information required by or under this section, which information has not been received by the Minister; or
-- (b) has not received any report commissioned or advice sought under subsection (4); or
-- (c) has supplied information to the applicant under subsection (5) and the time limit specified under that subsection has not expired.
+- (b) a description identifying the places where the proposed activity will be carried out (including the status of those places):
+- (c) a description of—
+  - (i) the potential effects of the proposed activity:
+  - (ii) any actions that the applicant proposes to take to avoid, remedy, or mitigate any adverse effects of the proposed activity:
+- (d) details of the type of concession for which the applicant is applying:
+- (e) a statement of—
+  - (i) the proposed duration of the concession; and
+  - (ii) the reasons for the proposed duration:
+- (f) relevant information relating to the applicant, including any information relevant to the applicant's ability to carry out the proposed activity:
+- (g) if the applicant applies for a lease, a licence granting an interest in land, or an easement,—
+  - (i) reasons for the request; and
+  - (ii) sufficient information to satisfy the Minister that, in terms of [section 17U](#DLM104648), it is both lawful and appropriate to grant the lease, licence, or easement (as the case may be).
 
 <details><summary>Amendment history</summary>
 
-- Section 17S: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17S: replaced, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7475507"></a>
+
+#### 17SA Minister may return application that lacks required information
+
+(1) If the Minister is satisfied that an application does not contain all of the information required by [section 17S](#DLM104644), he or she may return the application to the applicant.
+
+(2) The Minister may only do so within 10 working days after receiving the application.
+
+(3) If the Minister returns an application, he or she must give the applicant reasons for the decision to do so.
+
+(4) If an application is resubmitted after having been returned, the application is to be treated as a new application.
+
+<details><summary>Amendment history</summary>
+
+- Section 17SA: inserted, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7475508"></a>
+
+#### 17SB Minister may decline application that is obviously inconsistent with Act, etc
+
+(1) If the Minister is satisfied that an application obviously does not comply with, or is obviously inconsistent with, the provisions of this Act or any relevant conservation management strategy or conservation management plan, he or she may decline the application.
+
+(2) The Minister may make his or her decision on the basis of the information provided in or with the application, and without making further inquiry.
+
+(3) The Minister may only do so within 20 working days after the expiry of the period referred to in [section 17SA(2)](#DLM7475507).
+
+(4) If the Minister declines an application, he or she must inform the applicant and give the applicant reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 17SB: inserted, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7475509"></a>
+
+#### 17SC Public notification of application for leases, licences, permits, or easements
+
+(1) The Minister must publicly notify every application for—
+
+- (a) a lease; or
+- (b) a licence for a term (including renewals) of more than 10 years.
+
+(2) The Minister may publicly notify any other application for a licence if, having regard to the effects of the licence, he or she considers it appropriate to do so.
+
+(3) The Minister may publicly notify any application for a permit or an easement if, having regard to the effects of the permit or easement, he or she considers it appropriate to do so.
+
+(4) However, this section does not apply to—
+
+- (a) an application that—
+  - (i) does not comply with [section 17R(2)](#DLM104642); or
+  - (ii) is returned under [section 17SA](#DLM7475507) or [17SD](#DLM7475510); or
+  - (iii) is declined under [section 17SB](#DLM7475508):
+- (b) an application for the grant of a lease or licence resulting from the exercise of a right of renewal or extension, or a right to a new lease or licence, that is contained in a lease or licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 17SC: inserted, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7475510"></a>
+
+#### 17SD Minister may require applicant to provide further information
+
+(1) The Minister may, by notice in writing, require an applicant for a concession to supply any further information (including an environmental impact assessment) that the Minister considers necessary to enable a decision to be made.
+
+(2) The applicant must provide the information within any reasonable time that is specified in the notice.
+
+(3) An environmental impact assessment that is provided for the purposes of this section must be—
+
+- (a) in the form set out in [Schedule 4](../1991/69-resource-management-act-1991.md#DLM242008) of the Resource Management Act 1991; or
+- (b) in any other form that the Minister requires.
+
+(4) If the applicant does not provide all of the information within the specified time and the Minister determines that the information not provided is necessary to enable a decision to be made on the application, the Minister may return the application to the applicant with the reasons for the determination.
+
+(5) However, the Minister cannot return the application under subsection (4) if—
+
+- (a) the applicant, within the specified time, advises the Minister that some or all of the requested information will not be provided and requests that the application be considered anyway; or
+- (b) the application has been publicly notified.
+
+<details><summary>Amendment history</summary>
+
+- Section 17SD: inserted, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7475511"></a>
+
+#### 17SE Minister may commission report or advice
+
+(1) The Minister may, at the applicant’s expense,—
+
+- (a) commission a report or seek advice from any person (including the Director-General) on any matters raised in relation to an application:
+- (b) obtain, from any source, any existing relevant information on the proposed activity (or structure) that is the subject of the application.
+
+(2) The Minister must—
+
+- (a) provide the applicant with a copy of any information obtained under subsection (1); and
+- (b) provide the applicant with any reasonable time that the Minister considers appropriate in which to comment on the information provided.
+
+(3) To avoid doubt, the report or advice under subsection (1) may include a review of the application and any information provided by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 17SE: inserted, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 <a id="DLM104646"></a>
 
-#### 17T Process for complete application
+#### 17T Minister to consider applications
 
-(1) The Minister shall consider every complete application for a concession that is received by him or her.
+(1) The Minister must consider an application for a concession if the application—
 
-(1A) However, the Minister must not consider an application made in breach of [section 17R(2)](#DLM104642).
+- (a) complies with [section 17R(2)](#DLM104642); and
+- (b) is not returned under [section 17SA](#DLM7475507); and
+- (c) is not declined under [section 17SB](#DLM7475508); and
+- (d) is not returned under [section 17SD(4)](#DLM7475510).
 
-(2) If the Minister is satisfied that the complete application does not comply with or is inconsistent with the provisions of this Act or any relevant conservation management strategy or conservation management plan, he or she shall, within 20 working days after receipt of the application, decline the application and inform the applicant that he or she has declined the application and the reasons for declining the application.
+(2) The Minister must consider the application when,—
 
-(3) Nothing in this Act or any other Act shall require the Minister to grant any concession if he or she considers that the grant of a concession is inappropriate in the circumstances of the particular application having regard to the matters set out in [section 17U](#DLM104648).
-
-(4) Before granting a lease, or a licence with a term (including all renewals) exceeding 10 years, in respect of a conservation area, the Minister must give public notice of the intention to do so.
-
-(5) Before granting a licence with a term (including all renewals) not exceeding 10 years, or a permit or easement, in respect of a conservation area, the Minister may give public notice of the intention to do so if, having regard to the effects of the licence, permit, or easement, he or she considers it appropriate to give the notice.
-
-(6) Subsections (4) and (5) do not apply to the grant of a lease or licence resulting from the exercise of a right of renewal, or a right to a new lease or licence, that is contained in a lease or licence.
-
-(7) [Section 49](#DLM106907) applies to a public notice given under subsection (4) or (5).
+- (a) if public notification is required or the Minister considers it appropriate under [section 17SC](#DLM7475509), [section 49](#DLM106907) has been complied with; and
+- (b) if the Minister sought further information under [section 17SD](#DLM7475510),—
+  - (i) the information has been provided; or
+  - (ii) the time specified in the notice for providing the information has expired and the information has not been provided; and
+- (c) if the Minister obtained any information under [section 17SE](#DLM7475511), section 17SE(2) has been complied with.
 
 <details><summary>Amendment history</summary>
 
-- Section 17T: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 17T(1A): inserted, on 20 April 2010, by [section 5(1)](../2010/14-conservation-amendment-act-2010.md#DLM2853108) of the Conservation Amendment Act 2010 (2010 No 14).
-- Section 17T(4): substituted, on 20 April 2010, by [section 5(2)](../2010/14-conservation-amendment-act-2010.md#DLM2853108) of the Conservation Amendment Act 2010 (2010 No 14).
-- Section 17T(5): substituted, on 20 April 2010, by [section 5(2)](../2010/14-conservation-amendment-act-2010.md#DLM2853108) of the Conservation Amendment Act 2010 (2010 No 14).
-- Section 17T(6): added, on 20 April 2010, by [section 5(2)](../2010/14-conservation-amendment-act-2010.md#DLM2853108) of the Conservation Amendment Act 2010 (2010 No 14).
-- Section 17T(7): added, on 20 April 2010, by [section 5(2)](../2010/14-conservation-amendment-act-2010.md#DLM2853108) of the Conservation Amendment Act 2010 (2010 No 14).
+- Section 17T: replaced, on 18 October 2017, by [section 202](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669545) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1908,7 +2010,7 @@ the applicant, in addition to supplying the information required by subsection (
 - (a) the nature of the activity and the type of structure or facility (if any) proposed to be constructed:
 - (b) the effects of the activity, structure, or facility:
 - (c) any measures that can reasonably and practicably be undertaken to avoid, remedy, or mitigate any adverse effects of the activity:
-- (d) any information received by the Minister under [section 17S](#DLM104644) or [section 17T](#DLM104646):
+- (d) any information received by the Minister under [sections 17S](#DLM104644), [17SD](#DLM7475510), and [17SE](#DLM7475511):
 - (e) any relevant environmental impact assessment, including any audit or review:
 - (f) any relevant oral or written submissions received as a result of any relevant public notice issued under [section 49](#DLM106907):
 - (g) any relevant information which may be withheld from any person in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
@@ -1944,9 +2046,13 @@ the applicant, in addition to supplying the information required by subsection (
 
 (7) For the purposes of subsection (6), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
 
+(8) Nothing in this Act or any other Act requires the Minister to grant any concession if he or she considers that the grant of a concession is inappropriate in the circumstances of the particular application having regard to the matters set out in this section.
+
 <details><summary>Amendment history</summary>
 
 - Section 17U: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17U(1)(d): amended, on 18 October 2017, by [section 203(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669554) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 17U(8): inserted, on 18 October 2017, by [section 203(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669554) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -5641,10 +5747,13 @@ A court may sentence any individual who commits an offence against this Act to a
 
 (1) Where this Act requires any thing to be publicly notified, the Minister shall publish a notice of the thing in some newspaper circulating in the area in which the subject matter of the notice is situated and at least once in each of 4 daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively; but if satisfied that the thing is of local or regional interest only, the Minister may limit the publication of the notice to a newspaper or newspapers circulating throughout the locality or region in which the subject matter is situated.
 
-(2) Where the Minister gives public notice of intention to exercise any power conferred by this Act—
+(2) Where the Minister gives public notice of intention to exercise any power conferred by this Act or gives public notice of an application for a concession—
 
 - (a) any person or organisation may object in writing to the Director-General against the proposal, or make written submissions on the proposal; and
-- (b) every objection or submission shall be sent to the Director-General at the place and before the date specified in the notice in that behalf, being a date not less than 40 working days after the date of publication of the notice; and
+- (b) the Minister must give persons and organisations wishing to make objections or submissions the following time to do so:
+  - (i) in the case of the exercise of a power, at least 40 working days:
+  - (ii) in the case of an application for a concession, at least 20 working days; and
+- (ba) every objection or submission must be sent to the Director-General at the place, and by the date, specified in the notice; and
 - (c) where a person or organisation making an objection or submission so requests in the objection or submission, the Director-General shall give the person or organisation a reasonable opportunity of appearing before the Director-General in support of the objection or submission; and
 - (d) the Director-General shall send to the Minister with a recommendation a summary of all objections and comments received and a recommendation as to the extent to which they should be allowed or accepted; and
 - (e) the Minister shall consider the recommendation and the contents of the summary before deciding whether or not to proceed with the proposal.
@@ -5653,7 +5762,10 @@ A court may sentence any individual who commits an offence against this Act to a
 
 <details><summary>Amendment history</summary>
 
+- Section 49(2): amended, on 18 October 2017, by [section 204(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669555) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 49(2): amended, on 10 April 1990, by [section 13(3)](../1990/31-conservation-law-reform-act-1990.md#DLM208330) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 49(2)(b): replaced, on 18 October 2017, by [section 204(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669555) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 49(2)(ba): inserted, on 18 October 2017, by [section 204(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669555) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -6431,6 +6543,30 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 </details>
 
+<a id="DLM7475552"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 3A](#DLM7475502)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 18 October 2017, by [section 205](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669556) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7475553"></a>
+
+## Part 1 Provisions relating to Part 4 of Resource Legislation Amendment Act 2017
+
+<a id="DLM7475554"></a>
+
+#### 1 Pending applications for concessions
+
+(1) All pending applications for a concession under [section 17R](#DLM104642) must be dealt with and determined as if this Act had not been amended by [Part 4](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669540) of the Resource Legislation Amendment Act 2017.
+
+(2) In this clause, an application is **pending** if it was received by the Minister before the commencement of [Part 4](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669540) of the Resource Legislation Amendment Act 2017 and, as at that commencement, it had not been finally determined.
+
 <a id="DLM107200"></a>
 
 ## Schedule 1 Other enactments administered by Department
@@ -7161,6 +7297,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [sections 200–205](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132724)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 122](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831741)
 
