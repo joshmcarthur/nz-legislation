@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 18 October 2017
 
 **Assent:** 22 July 1991
 
@@ -86,7 +86,7 @@ An Act to restate and reform the law relating to the use of land, air, and water
 
 **applicant**,—
 
-- (a) in [sections 37A](#DLM233050), [40](#DLM233077), [41B](#DLM233084), [41C](#DLM233086), and [42A](#DLM233089) means—
+- (a) in [sections 37A](#DLM233050), [40](#DLM233077), [41B](#DLM233084), [41C](#DLM233086), and [42A](#DLM233096) means—
   - (i) for the purposes of a review of consent conditions, the consent holder; or
   - (ii) for any matter described in [section 39(1)](#DLM233065) except for section 39(1)(c), the person who initiates the matter:
 - (b) in [section 96](#DLM234329), means the person who—
@@ -126,6 +126,8 @@ An Act to restate and reform the law relating to the use of land, air, and water
 - (c) the current state of technical knowledge and the likelihood that the option can be successfully applied
 
 **biological diversity** means the variability among living organisms, and the ecological complexes of which they are a part, including diversity within species, between species, and of ecosystems
+
+**boundary activity** and **boundary rule** have the meanings given in [section 87AAB](#DLM7471355)
 
 **certificate of compliance** means a certificate granted by a consent authority or the Environmental Protection Authority under [section 139](#DLM235278)
 
@@ -268,6 +270,8 @@ but does not include the disposal of waste or other matter incidental to, or der
 
 **exploration** has the same meaning as in the [Crown Minerals Act 1991](70-crown-minerals-act-1991.md#DLM242535)
 
+**fast-track application** has the meaning given in [section 87AAC](#DLM7471363)
+
 **fish** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **fisheries resources** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
@@ -337,6 +341,8 @@ but does not include any production land
 - (j) a navigation installation as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (k) facilities for the loading or unloading of cargo or passengers carried by sea, including a port related commercial undertaking as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988:
 - (l) anything described as a network utility operation in regulations made for the purposes of the definition of network utility operator in [section 166](#DLM236206)
+
+**infringed boundary**, in relation to a boundary activity, has the meaning given in [section 87AAB](#DLM7471355)
 
 **interim enforcement order** means an order made under [section 320](#DLM238555)
 
@@ -515,10 +521,9 @@ and **production** has a corresponding meaning
   - (ii) a statutory body; and
   - (iii) the Crown
 
-**public notice**—
+**public boundary** has the meaning given in [section 87AAB](#DLM7471355)
 
-- (a) means a notice published in a newspaper circulating in the entire area likely to be affected by the proposal to which the notice relates; and
-- (b) if a local authority also publishes a notice on an Internet site to which the public have free access, includes that notice
+**public notice** has the meaning given in [section 2AB](#DLM7471351)
 
 **public work** has the same meaning as in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and includes any existing or proposed public reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) and any national park purposes under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
@@ -682,6 +687,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **biological diversity**: inserted, on 1 August 2003, by [section 3(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **board**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **board of inquiry**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **boundary activity** and **boundary rule**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
 - Section 2(1) **certificate of compliance**: amended, on 1 October 2009, by [section 4(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **change**: replaced, on 1 October 2009, by [section 4(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **climate change**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
@@ -722,6 +728,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **esplanade strip**: inserted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **existing use certificate**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **exploration**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 2(1) **fast-track application**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
 - Section 2(1) **fish**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **fisheries resources**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **fishing**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
@@ -738,6 +745,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **infrastructure**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **infrastructure**: amended, on 19 April 2017, by section 4(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 2(1) **infringed boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
 - Section 2(1) **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **iwi participation legislation**: inserted, on 19 April 2017, by [section 4(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669141) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **joint management agreement**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -787,8 +795,9 @@ and **production** has a corresponding meaning
 - Section 2(1) **protected customary rights group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **protected customary rights order**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **public authority**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 2(1) **public boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
 - Section 2(1) **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) **public notice**: replaced, on 1 October 2009, by [section 4(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **public notice**: replaced, on 18 October 2017, by [section 124(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
 - Section 2(1) **raft**: inserted, on 7 July 1993, by [section 2(15)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **recognised customary activity**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **region**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -846,24 +855,47 @@ and **production** has a corresponding meaning
   - (v) an application or proposal to vary or cancel an instrument creating an esplanade strip:
   - (vi) a matter of creating an esplanade strip by agreement.
 
-(2) In this Act, unless the context requires another meaning,—
+(2) In this Act, unless the context otherwise requires,—
 
-**affected person** means a person who, under [section 95E](#DLM2416413), is decided to be an affected person in relation to the application or matter
+**affected customary marine title group** has the meaning given in [section 95G](#DLM3688785)
 
-**limited notification** means serving notice of the application or matter on any affected person  within the time limit specified by [section 95](#DLM234326)
+**affected person** means a person who, under [section 95E](#DLM2416413) or [149ZCF](#DLM7471379), is an affected person in relation to the application or matter
+
+**affected protected customary rights group** has the meaning given in [section 95F](#DLM2416414)
+
+**limited notification** means serving notice of the application or matter on any affected person within the time limit specified by [section 95](#DLM234326), [169(1)](#DLM236237), or [190(1)](#DLM236725)
 
 **notification** means public notification or limited notification of the application or matter
 
-**public notification** means doing the following within the time limit specified by [section 95](#DLM234326):
+**public notification** means giving public notice by—
 
-- (a) giving public notice of the application or matter in the prescribed form; and
-- (b) serving notice of the application or matter on every prescribed person.
+- (a) giving notice of the application or matter in the manner required by [section 2AB](#DLM7471351); and
+- (b) giving that notice within the time limit specified by [section 95](#DLM234326), [169(1)](#DLM236237), or [190(1)](#DLM236725); and
+- (c) serving notice of the application or matter on every prescribed person.
 
 <details><summary>Amendment history</summary>
 
 - Section 2AA: inserted, on 1 October 2009, by [section 5](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285913) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2AA(2) **affected order holder**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2AA(2) **limited notification**: amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2AA(2): replaced, on 18 October 2017, by [section 125](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981202) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471351"></a>
+
+#### 2AB Meaning of public notice
+
+(1) If this Act requires a person to give **public notice** of something, the person must—
+
+- (a) publish on an Internet site to which the public has free access a notice that—
+  - (i) includes all the information that is required to be publicly notified; and
+  - (ii) is in the prescribed form (if any); and
+- (b) publish a short summary of the notice, along with details of the Internet site where the notice can be accessed, in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
+
+(2) The notice and the short summary of the notice must be worded in a way that is clear and concise.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AB: inserted, on 18 October 2017, by [section 126](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669385) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1245,10 +1277,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 
 (1) No person may subdivide land, within the meaning of [section 218](#DLM236787), unless the subdivision is—
 
-- (a) both, first, expressly allowed by a national environmental standard, a rule in a district plan as well as a rule in a proposed district plan for the same district (if there is one), or a resource consent and, second, shown on one of the following:
-  - (i) a survey plan, as defined in paragraph (a)(i) of the definition of survey plan in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
-  - (ii) a survey plan, as defined in paragraph (a)(ii) of the definition of survey plan in [section 2(1)](#DLM230272), approved as described in [section 228](#DLM237248) by the Chief Surveyor; or
-  - (iii) a survey plan, as defined in paragraph (b) of the definition of survey plan in [section 2(1)](#DLM230272), deposited under [Part 10](#DLM236786) by the Registrar-General of Land; or
+- (a) a subdivision permitted by subsection (1A); or
 - (b) effected by the acquisition, taking, transfer, or disposal of part of an allotment under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (except that, in the case of the disposition of land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), each existing separate parcel of land shall, unless otherwise provided by that Act, be disposed of without further division of that parcel of land); or
 - (c) effected by the establishment, change, or cancellation of a reserve under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of Te Ture Whenua Maori Act 1993; or
 - (ca) effected by a transfer under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or a resumption under [section 27D](../1986/124-state-owned-enterprises-act-1986.md#DLM98405) of that Act; or
@@ -1256,11 +1285,20 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - (cc) effected by transfer or gift of any land to Heritage New Zealand Pouhere Taonga or the Queen Elizabeth the Second National Trust for the purposes of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) or the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800); or
 - (d) effected by any transfer, exchange, or other disposition of land made by an order under [subpart 3](../2007/91-property-law-act-2007.md#DLM969578) of Part 6 of the Property Law Act 2007 (which relates to the granting of access to landlocked land).
 
+(1A) A person may subdivide land under subsection (1)(a) if—
+
+- (a) either—
+  - (i) the subdivision is expressly allowed by a resource consent; or
+  - (ii) the subdivision does not contravene a national environmental standard, a rule in a district plan, or a rule in a proposed district plan for the same district (if there is one); and
+- (b) the subdivision is shown on a survey plan that is—
+  - (i) deposited under [Part 10](#DLM236786) by the Registrar-General of Land, in the case of a survey plan described in paragraph (a)(i) or (b) of the definition of survey plan in [section 2(1)](#DLM230272); or
+  - (ii) approved as described in [section 228](#DLM237248) by the Chief Surveyor, in the case of a survey plan described in paragraph (a)(ii) of the definition of survey plan in [section 2(1)](#DLM230272).
+
 (2) Subsection (1) does not apply in respect of Maori land within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) unless that Act otherwise provides.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1)(a): replaced, on 1 October 2009, by [section 11](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218490) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 11(1)(a): replaced, on 18 October 2017, by [section 127(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669389) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 11(1)(c): amended, on 7 July 1993, by [section 9(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(c): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 11(1)(ca): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -1268,6 +1306,7 @@ In achieving the purpose of this Act, all persons exercising functions and power
 - Section 11(1)(cc): inserted, on 7 July 1993, by [section 9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 11(1)(cc): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 11(1A): inserted, on 18 October 2017, by [section 127(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669389) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 11(2): amended, on 7 July 1993, by [section 9(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) of the Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
@@ -2008,7 +2047,7 @@ The Minister of Aquaculture has the following functions under this Act:
 
 - (a) suspending the receipt of applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZD](#DLM236088):
 - (b) making a direction to process and hear together applications for coastal permits authorising aquaculture activities to be undertaken in the coastal marine area under [section 165ZFA](#DLM4119120):
-- (c) recommending the making of regulations under s[ections 360A to 360C](#DLM4119186) that amend regional coastal plans in relation to aquaculture activities in the coastal marine area.
+- (c) recommending the making of regulations under [sections 360A to 360C](#DLM4119186) that amend regional coastal plans in relation to aquaculture activities in the coastal marine area.
 
 <details><summary>Amendment history</summary>
 
@@ -2118,7 +2157,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 <details><summary>Amendment history</summary>
 
-- Section 29A: inserted, on 1 July 2011, by [section 6](../2011/19-resource-management-amendment-act-2011.md#DLM3719714) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 29A: inserted, on 1 July 2011, by [section 6](../2011/19-resource-management-amendment-act-2011.md#DLM3719713) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -2381,7 +2420,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 #### 32A Failure to carry out evaluation
 
-(1) A challenge to an objective, policy, rule, or other method on the ground that an evaluation report required under this Act has not been prepared or regarded, a further evaluation required under this Act has not been undertaken or regarded, or [section 32](#DLM232582) or [32AA](#DLM5602511) has not been complied with may be made only in a submission under [section 49](#DLM233360), [149E](#DLM2417771), [149F](#DLM2417772), or [149O](#DLM2417772) or under [Schedule 1](#DLM240686).
+(1) A challenge to an objective, policy, rule, or other method on the ground that an evaluation report required under this Act has not been prepared or regarded, a further evaluation required under this Act has not been undertaken or regarded, or [section 32](#DLM232582) or [32AA](#DLM5602511) has not been complied with may be made only in a submission under [section 49](#DLM233360), [149E](#DLM2417771), [149F](#DLM2417772), or [149O](#DLM2417783) or under [Schedule 1](#DLM240686).
 
 (2) Subsection (1) does not prevent a person who is hearing a submission or an appeal on a proposal from having regard to the matters stated in [section 32](#DLM232582).
 
@@ -2571,7 +2610,7 @@ and take appropriate action (having regard to the methods available to it under 
 - (e) in the case of a regional council, a copy of every Order in Council served on it under [section 154(a)](#DLM235481); and
 - (f) copies of any national environmental standard or national policy statement or New Zealand coastal policy statement; and
 - (g) records of all applications for resource consents received by it; and
-- (ga) records of all decisions under any of [sections 37](#DLM233046), [87E](#DLM2414716), [95 to 95G](#DLM234326), [198C](#DLM2420485), and [198H](#DLM2420490); and
+- (ga) records of all decisions under any of [sections 37](#DLM233046), [87BA](#DLM7471366), [87BB](#DLM7471367), [87E](#DLM2414716), [95 to 95G](#DLM234326), [198C](#DLM2420485), and [198H](#DLM2420490); and
 - (gb) records of all resource consents granted within the local authority's region or district; and
 - (gc) records of the transfer of any resource consent; and
 - (h) *\[Repealed\]*
@@ -2597,6 +2636,7 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 35(5)(f): amended, on 1 October 2009, by [section 29(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(g): replaced, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(ga): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 35(5)(ga): amended, on 18 October 2017, by [section 128](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669391) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 35(5)(ga): amended, on 4 September 2013, by [section 7(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463506) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 35(5)(ga): amended, on 1 October 2009, by [section 29(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(gb): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2674,6 +2714,8 @@ and take appropriate action (having regard to the methods available to it under 
 - (ad) charges payable if 1 or more submitters make a request under [section 100A](#DLM2416444) in relation to a notice of requirement, but the requiring authority or heritage protection authority does not also make a request, as follows:
   - (i) charges payable by the requiring authority or heritage protection authority for the amount that the local authority estimates it would cost for the requirement to be heard and decided or recommended on if the request had not been made; and
   - (ii) charges payable by the submitters who made a request for equal shares of any amount by which the cost of the requirement being heard and decided or recommended on in accordance with the request exceeds the amount payable by the authority under subparagraph (i):
+- (ae) charges payable by persons proposing to undertake an activity, for the carrying out by the local authority of its functions in relation to issuing a notice under [section 87BA](#DLM7471366) or [87BB](#DLM7471367) stating whether the activity is a permitted activity:
+- (af) charges payable by a person making an objection under [section 357A(1)(f) or (g)](#DLM239356), if the person requests under [section 357AB](#DLM7471380) that the objection be considered by a hearings commissioner, for the cost of the objection being considered and decided in accordance with the request:
 - (b) charges payable by applicants for resource consents, for the carrying out by the local authority of any 1 or more of its functions in relation to the receiving, processing, and granting of resource consents (including certificates of compliance and existing use certificates):
 - (c) charges payable by holders of resource consents, for the carrying out by the local authority of its functions in relation to the administration, monitoring, and supervision of resource consents (including certificates of compliance and existing use certificates), and for the carrying out of its resource management functions under [section 35](#DLM233009):
 - (ca) charges payable by persons seeking authorisations under [Part 7A](#DLM236003), for the carrying out by the local authority of its functions in relation to the allocation of authorisations (whether by tender or any other method), including its functions preliminary to the allocation of authorisations:
@@ -2725,6 +2767,8 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 36(1)(ab): inserted, on 1 October 2009, by [section 31(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(ac): inserted, on 1 October 2009, by [section 31(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(ad): inserted, on 1 October 2009, by [section 31(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 36(1)(ae): inserted, on 18 October 2017, by [section 129](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669392) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 36(1)(af): inserted, on 18 October 2017, by [section 129](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669392) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 36(1)(b): amended, on 1 October 2009, by [section 31(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218513) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 36(1)(b): amended, on 10 August 2005, by [section 17(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359942) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 36(1)(c): amended, on 10 August 2005, by [section 17(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359942) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -3238,11 +3282,12 @@ fails to appear at the hearing, the authority may nevertheless proceed with the 
 
 #### 41A Control of hearings
 
-An authority conducting a hearing on a matter described in [section 39(1)](#DLM233065) may exercise a power under [section 41B](#DLM233084) or [section 41C](#DLM233086), after considering whether the scale and significance of the hearing makes the exercise of the power appropriate.
+An authority conducting a hearing on a matter described in [section 39(1)](#DLM233065) may exercise a power under any of [sections 41B to 41D](#DLM233084), after considering whether the scale and significance of the hearing makes the exercise of the power appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 10 August 2005, by [section 25(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 41A: amended, on 18 October 2017, by [section 130](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669393) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -3319,15 +3364,11 @@ An authority conducting a hearing on a matter described in [section 39(1)](#DLM2
 - (a) the whole submission, if all of it is irrelevant or not in dispute; or
 - (b) any part of it that is irrelevant or not in dispute.
 
-(7) Before or at the hearing, the authority may direct that the whole, or a part, of a submission be struck out if the authority considers—
+(7) *\[Repealed\]*
 
-- (a) that the whole submission, or the part, is frivolous or vexatious; or
-- (b) that the whole submission, or the part, discloses no reasonable or relevant case; or
-- (c) that it would otherwise be an abuse of the hearing process to allow the whole submission, or the part, to be taken further.
+(8) *\[Repealed\]*
 
-(8) If the authority gives a direction under subsection (7), it must record its reasons for the direction.
-
-(9) A person whose submission, or part of whose submission, is struck out has a right of objection under [section 357](#DLM239342).
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -3336,9 +3377,34 @@ An authority conducting a hearing on a matter described in [section 39(1)](#DLM2
 - Section 41C(5A): inserted, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 41C(5B): inserted, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 41C(5C): inserted, on 1 October 2009, by [section 38](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218525) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 41C(7): inserted, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41C(8): inserted, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 41C(9): inserted, on 9 August 2007, by [section 25(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359960) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 41C(7): repealed, on 18 October 2017, by [section 131](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669394) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 41C(8): repealed, on 18 October 2017, by [section 131](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669394) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 41C(9): repealed, on 18 October 2017, by [section 131](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669394) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471354"></a>
+
+#### 41D Striking out submissions
+
+(1) An authority conducting a hearing on a matter described in [section 39(1)](#DLM233065) may direct that a submission or part of a submission be struck out if the authority is satisfied that at least 1 of the following applies to the submission or the part:
+
+- (a) it is frivolous or vexatious:
+- (b) it discloses no reasonable or relevant case:
+- (c) it would be an abuse of the hearing process to allow the submission or the part to be taken further:
+- (d) it is supported only by evidence that, though purporting to be independent expert evidence, has been prepared by a person who is not independent or who does not have sufficient specialised knowledge or skill to give expert evidence on the matter:
+- (e) it contains offensive language.
+
+(2) An authority—
+
+- (a) may make a direction under this section before, at, or after the hearing; and
+- (b) must record its reasons for any direction made.
+
+(3) A person whose submission is struck out, in whole or in part, has a right of objection under [section 357](#DLM239342).
+
+<details><summary>Amendment history</summary>
+
+- Section 41D: inserted, on 18 October 2017, by [section 132](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981217) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -4183,11 +4249,10 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 #### 48 Public notification of proposal for national direction and inquiry
 
-(1) As soon as practicable after its appointment, a board of inquiry shall ensure that notice of the proposed national direction and the inquiry is—
+(1) As soon as practicable after its appointment, a board of inquiry must ensure that—
 
-- (a) published in a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin; and
-- (b) served on every local authority in New Zealand and such other persons and authorities as the board of inquiry considers appropriate; and
-- (c) given such other public notification as the board of inquiry considers appropriate.
+- (a) public notice of the proposed national policy statement and inquiry is given; and
+- (b) a copy of the short summary of the notice referred to in [section 2AB(1)(b)](#DLM7471351), along with details of the Internet site where the notice can be accessed, is published in a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin.
 
 (2) Every notice for the purposes of this section shall be in the prescribed form and shall state—
 
@@ -4199,8 +4264,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 <details><summary>Amendment history</summary>
 
 - Section 48 heading: replaced, on 19 April 2017, by [section 40(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 48(1): amended, on 19 April 2017, by [section 40(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 48(1): amended, on 20 May 2003, by [section 21(2)](../2003/23-resource-management-amendment-act-2003.md#DLM195968) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 48(1): replaced, on 18 October 2017, by [section 133](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132698) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 48(2)(a): amended, on 19 April 2017, by [section 40(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 48(2)(ab): inserted, on 20 May 2003, by [section 21(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195968) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 48(2)(ab): amended, on 19 April 2017, by [section 40(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -6681,6 +6745,93 @@ This Part applies subject to [Part 6A](#DLM235427).
 
 </details>
 
+<a id="DLM7471355"></a>
+
+#### 87AAB Meaning of boundary activity and related terms
+
+(1) An activity is a **boundary activity** if—
+
+- (a) the activity requires a resource consent because of the application of 1 or more boundary rules, but no other district rules, to the activity; and
+- (b) no infringed boundary is a public boundary.
+
+(2) In this section,—
+
+**boundary rule** means a district rule, or part of a district rule, to the extent that it relates to—
+
+- (a) the distance between a structure and 1 or more boundaries of an allotment; or
+- (b) the dimensions of a structure in relation to its distance from 1 or more boundaries of an allotment
+
+**infringed boundary**, in relation to a boundary activity,—
+
+- (a) means a boundary to which an infringed boundary rule applies:
+- (b) if there is an infringement to a boundary rule when measured from the corner point of an allotment (regardless of where the infringement is to be measured from under the district plan), means every allotment boundary that intersects with the point of that corner:
+- (c) if there is an infringement to a boundary rule that relates to a boundary that forms part of a private way, means the allotment boundary that is on the opposite side of the private way (regardless of where the infringement is to be measured from under the district plan)
+
+**public boundary** means a boundary between an allotment and any road, river, lake, coast, esplanade reserve, esplanade strip, other reserve, or land owned by the local authority or by the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AAB: inserted, on 18 October 2017, by [section 134](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669398) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471363"></a>
+
+#### 87AAC Meaning of fast-track application
+
+(1) An application is a **fast-track application** if—
+
+- (a) the application is for a resource consent for 1 or both of the following, but no other, activities:
+  - (i) a controlled activity that requires consent under a district plan (other than a subdivision of land):
+  - (ii) an activity prescribed, or identified in the manner prescribed, under [section 360G(1)(a)](#DLM7471382); and
+- (b) the application includes an address for service that is an electronic address.
+
+(2) An application described in subsection (1) ceases to be a fast-track application if—
+
+- (a) a consent authority gives public or limited notification of the application; or
+- (b) a hearing is to be held for the application; or
+- (c) at the time the application is lodged, the applicant notifies the consent authority that the applicant wishes to opt out of the fast track process.
+
+(3) To avoid doubt, if an application ceases to be a fast-track application under subsection (2)(a) or (b),—
+
+- (a) the application is not incomplete by reason only that it does not include the information referred to in [section 88(2)(c)](#DLM233858); but
+- (b) a consent authority may, under [section 92](#DLM233884), request the applicant to provide any of the information referred to in [section 88(2)(c)](#DLM233858).
+
+(4) To avoid doubt, when an application ceases to be a fast-track application,—
+
+- (a) the application becomes subject to the standard processing requirements (including any time periods for doing anything) under this Act that would have applied if the application had not been a fast-track application; and
+- (b) those time periods are deemed to have been running from the time they would have begun if this section had not applied and are not reset as from the time the application ceases to be fast-track.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AAC: inserted, on 18 October 2017, by [section 134](#DLM235262) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471365"></a>
+
+#### 87AAD Overview of application of this Part to boundary activities and fast-track applications
+
+(1) If an activity is a boundary activity,—
+
+- (a) the activity may be a permitted activity if the requirements of [section 87BA](#DLM7471366) are satisfied:
+- (b) there are restrictions on who may be notified of an application for a resource consent for the activity (*see* [sections 95A(4) and (5)](#DLM2416409) and [95B(7)](#DLM2416410)):
+- (c) the right of appeal under [section 120](#DLM234891) against the whole or any part of a decision of a consent authority is excluded unless the decision relates to a resource consent for a non-complying activity.
+
+(2) If an application is a fast-track application,—
+
+- (a) a consent authority must, within the time limit specified in [section 95](#DLM234326) for fast-track applications, decide whether to give public or limited notification of the application; and
+- (b) notice of a decision on the application must be given within the time limit specified in [section 115(4A)](#DLM234861); and
+- (c) except as provided for in paragraphs (a) and (b), this Act applies to the application in the same way as it applies to any other application for a resource consent.
+
+(3) This overview is by way of explanation only. If any provision of this Act conflicts with this overview, that provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 87AAD: inserted, on 18 October 2017, by [section 134](#DLM235262) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM233848"></a>
 
 #### 87 Types of resource consents
@@ -6765,6 +6916,73 @@ In this Act, the term **resource consent** means any of the following:
 
 - Section 87B: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 87B(4): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+</details>
+
+<a id="DLM7471366"></a>
+
+#### 87BA Boundary activities approved by neighbours on infringed boundaries are permitted activities
+
+(1) A boundary activity is a permitted activity if—
+
+- (a) the person proposing to undertake the activity provides to the consent authority—
+  - (i) a description of the activity; and
+  - (ii) a plan (drawn to scale) of the site at which the activity is to occur, showing the height, shape, and location on the site of the proposed activity; and
+  - (iii) the full name and address of each owner of the site; and
+  - (iv) the full name and address of each owner of an allotment with an infringed boundary; and
+- (b) each owner of an allotment with an infringed boundary—
+  - (i) gives written approval for the activity; and
+  - (ii) signs the plan referred to in paragraph (a)(ii); and
+- (c) the consent authority notifies the person proposing to undertake the activity that the activity is a permitted activity.
+
+(2) If a person proposing to undertake an activity provides information to a consent authority under this section, the consent authority must,—
+
+- (a) if subsection (1)(a) and (b) are satisfied, give a notice under subsection (1)(c); or
+- (b) if subsection (1)(a) and (b) are not satisfied, notify the person of that fact and return the information to the person.
+
+(3) The consent authority must take the appropriate action under subsection (2) within 10 working days after the date on which it receives the information it needs to make a decision under subsection (2)(a) or (b).
+
+(4) A notice given under this section must be in writing.
+
+(5) If a person has submitted an application for a resource consent for a boundary activity that is a permitted activity under this section, the application need not be further processed, considered, or decided and must be returned to the applicant.
+
+(6) A notice given under subsection (1)(c) lapses 5 years after the date of the notice unless the activity permitted by the notice is given effect to.
+
+<details><summary>Amendment history</summary>
+
+- Section 87BA: inserted, on 18 October 2017, by [section 135](#DLM235263) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471367"></a>
+
+#### 87BB Activities meeting certain requirements are permitted activities
+
+(1) An activity is a permitted activity if—
+
+- (a) the activity would be a permitted activity except for a marginal or temporary non-compliance with requirements, conditions, and permissions specified in this Act, regulations (including any national environmental standard), a plan, or a proposed plan; and
+- (b) any adverse environmental effects of the activity are no different in character, intensity, or scale than they would be in the absence of the marginal or temporary non-compliance referred to in paragraph (a); and
+- (c) any adverse effects of the activity on a person are less than minor; and
+- (d) the consent authority, in its discretion, decides to notify the person proposing to undertake the activity that the activity is a permitted activity.
+
+(2) A consent authority may give a notice under subsection (1)(d)—
+
+- (a) after receiving an application for a resource consent for the activity; or
+- (b) on its own initiative.
+
+(3) The notice must be in writing and must include—
+
+- (a) a description of the activity; and
+- (b) details of the site at which the activity is to occur; and
+- (c) the consent authority’s reasons for considering that the activity meets the criteria in subsection (1)(a) to (c), and the information relied on by the consent authority in making that decision.
+
+(4) If a person has submitted an application for a resource consent for an activity that is a permitted activity under this section, the application need not be further processed, considered, or decided and must be returned to the applicant.
+
+(5) A notice given under subsection (1)(d) lapses 5 years after the date of the notice unless the activity permitted by the notice is given effect to.
+
+<details><summary>Amendment history</summary>
+
+- Section 87BB: inserted, on 18 October 2017, by [section 135](#DLM235263) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -6960,10 +7178,10 @@ The consent authority that would have determined the application had the Environ
 
 (1) This section applies when—
 
-- (a) an applicant receives a report under [section 87F(5)](#DLM2414472); and
+- (a) an applicant receives a report under [section 87F(5)](#DLM2414717); and
 - (b) either—
-  - (i) the applicant advises the authority that the applicant does not intend to lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414473); or
-  - (ii) the applicant does not lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414473).
+  - (i) the applicant advises the authority that the applicant does not intend to lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414718); or
+  - (ii) the applicant does not lodge a notice of motion with the Environment Court under [section 87G(2)](#DLM2414718).
 - (c) *\[Repealed\]*
 
 (2) The application must be determined by the consent authority.
@@ -6992,14 +7210,15 @@ The consent authority that would have determined the application had the Environ
 (2) An application must—
 
 - (a) be made in the prescribed form and manner; and
-- (b) include the information relating to the activity, including an assessment of the activity's effects on the environment, as required by [Schedule 4](#DLM242008).
+- (b) in the case of a fast-track application, include the prescribed information relating to the activity (if any) (*see* [section 360G(1)(b)](#DLM7471382)); and
+- (c) in the case of any other application or a fast-track application where there are no prescribed information requirements relating to the activity, include the information relating to the activity, including an assessment of the activity's effects on the environment, that is required by [Schedule 4](#DLM242008).
 
 (2A) An application for a coastal permit to undertake an aquaculture activity must include a copy for the Ministry of Fisheries.
 
 (3) A consent authority may, within 10 working days after an application was first lodged, determine that the application is incomplete if the application does not—
 
 - (a) include the information prescribed by regulations; or
-- (b) include the information required by [Schedule 4](#DLM242008).
+- (b) include the information required by subsection (2)(b) or (c) (as applicable).
 
 (3A) The consent authority must immediately return an incomplete application to the applicant, with written reasons for the determination.
 
@@ -7018,8 +7237,11 @@ The consent authority that would have determined the application had the Environ
 - Section 88(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88(1A): inserted, on 19 April 2017, by [section 188(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 88(2): replaced, on 3 March 2015, by [section 92(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88(2)(b): replaced, on 18 October 2017, by [section 136(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669413) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 88(2)(c): inserted, on 18 October 2017, by [section 136(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669413) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 88(2A): inserted, on 1 October 2011, by [section 21](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959744) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 88(3): replaced, on 3 March 2015, by [section 92(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88(3)(b): replaced, on 18 October 2017, by [section 136(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669413) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 88(3A): inserted, on 3 March 2015, by [section 92(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463719) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 88(5): amended, on 10 August 2005, by [section 50](../2005/87-resource-management-amendment-act-2005.md#DLM360103) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -7644,64 +7866,139 @@ then the authority may hear and decide the application as if the application rel
 
 #### 95 Time limit for public notification or limited notification
 
-A consent authority must, within 20 working days after the day an application for a resource consent is first lodged,—
+(1) A consent authority must, within the time limit specified in subsection (2),—
 
-- (a) decide whether to give public or limited notification of the application; and
+- (a) decide, in accordance with [sections 95A](#DLM2416409) and [95B](#DLM2416410), whether to give public or limited notification of an application for a resource consent; and
 - (b) notify the application if it decides to do so.
+
+(2) The time limit is,—
+
+- (a) in the case of a fast-track application, 10 working days after the day the application is first lodged; and
+- (b) in the case of any other application, 20 working days after the day the application is first lodged.
 
 <details><summary>Amendment history</summary>
 
-- Section 95: replaced, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 95: amended, on 3 March 2015, by [section 99](../2013/63-resource-management-amendment-act-2013.md#DLM5463732) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 95: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 <a id="DLM2416409"></a>
 
-#### 95A Public notification of consent application at consent authority's discretion
+#### 95A Public notification of consent applications
 
-(1) A consent authority may, in its discretion, decide whether to publicly notify an application for a resource consent for an activity.
+(1) A consent authority must follow the steps set out in this section, in the order given, to determine whether to publicly notify an application for a resource consent.
 
-(2) Despite subsection (1), a consent authority must publicly notify the application if—
+**Step 1: mandatory public notification in certain circumstances**
 
-- (a) it decides (under [section 95D](#DLM2416412)) that the activity will have or is likely to have adverse effects on the environment that are more than minor; or
-- (b) the applicant requests public notification of the application; or
-- (ba) the application is made jointly with an application to exchange recreation reserve land under [section 15AA](../1977/66-reserves-act-1977.md#DLM7234104) of the Reserves Act 1977; or
-- (c) a rule or national environmental standard requires public notification of the application.
+(2) Determine whether the application meets any of the criteria set out in subsection (3) and,—
 
-(3) Despite subsections (1) and (2)(a), a consent authority must not publicly notify the application if—
+- (a) if the answer is yes, publicly notify the application; and
+- (b) if the answer is no, go to step 2.
 
-- (a) a rule or national environmental standard precludes public notification of the application; and
-- (b) subsection (2)(b) does not apply.
+(3) The criteria for step 1 are as follows:
 
-(4) Despite subsection (3), a consent authority may publicly notify an application if it decides that special circumstances exist in relation to the application.
+- (a) the applicant has requested that the application be publicly notified:
+- (b) public notification is required under [section 95C](#DLM2416411):
+- (c) the application is made jointly with an application to exchange recreation reserve land under [section 15AA](../1977/66-reserves-act-1977.md#DLM7234104) of the Reserves Act 1977.
+
+**Step 2: if not required by step 1, public notification precluded in certain circumstances**
+
+(4) Determine whether the application meets either of the criteria set out in subsection (5) and,—
+
+- (a) if the answer is yes, go to step 4 (step 3 does not apply); and
+- (b) if the answer is no, go to step 3.
+
+(5) The criteria for step 2 are as follows:
+
+- (a) the application is for a resource consent for 1 or more activities, and each activity is subject to a rule or national environmental standard that precludes public notification:
+- (b) the application is for a resource consent for 1 or more of the following, but no other, activities:
+  - (i) a controlled activity:
+  - (ii) a restricted discretionary or discretionary activity, but only if the activity is a subdivision of land or a residential activity:
+  - (iii) a restricted discretionary, discretionary, or non-complying activity, but only if the activity is a boundary activity:
+  - (iv) a prescribed activity (*see* [section 360H(1)(a)(i)](#DLM7471384)).
+
+(6) In subsection (5), **residential activity** means an activity that requires resource consent under a regional or district plan and that is associated with the construction, alteration, or use of 1 or more dwellinghouses on land that, under a district plan, is intended to be used solely or principally for residential purposes.
+
+**Step 3: if not precluded by step 2, public notification required in certain circumstances**
+
+(7) Determine whether the application meets either of the criteria set out in subsection (8) and,—
+
+- (a) if the answer is yes, publicly notify the application; and
+- (b) if the answer is no, go to step 4.
+
+(8) The criteria for step 3 are as follows:
+
+- (a) the application is for a resource consent for 1 or more activities, and any of those activities is subject to a rule or national environmental standard that requires public notification:
+- (b) the consent authority decides, in accordance with [section 95D](#DLM2416412), that the activity will have or is likely to have adverse effects on the environment that are more than minor.
+
+**Step 4: public notification in special circumstances**
+
+(9) Determine whether special circumstances exist in relation to the application that warrant the application being publicly notified and,—
+
+- (a) if the answer is yes, publicly notify the application; and
+- (b) if the answer is no, do not publicly notify the application, but determine whether to give limited notification of the application under [section 95B](#DLM2416410).
 
 <details><summary>Amendment history</summary>
 
-- Section 95A: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 95A(2)(ba): inserted, on 19 April 2017, by [section 188(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95A: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 <a id="DLM2416410"></a>
 
-#### 95B Limited notification of consent application
+#### 95B Limited notification of consent applications
 
-(1) If a consent authority does not publicly notify an application for a resource consent for an activity, it must decide (under [sections 95E to 95G](#DLM2416413)) whether there is any affected person, affected protected customary rights group, or affected customary marine title group in relation to the activity.
+(1) A consent authority must follow the steps set out in this section, in the order given, to determine whether to give limited notification of an application for a resource consent, if the application is not publicly notified under [section 95A](#DLM2416409).
 
-(2) The consent authority must give limited notification of the application to any affected person unless a rule or national environmental standard precludes limited notification of the application.
+**Step 1: certain affected groups and affected persons must be notified**
 
-(3) The consent authority must give limited notification of the application to an affected protected customary rights group or affected customary marine title group even if a rule or national environmental standard precludes public or limited notification of the application.
+(2) Determine whether there are any—
 
-(4) In subsections (1) and (3), the requirements relating to an affected customary marine title group apply only in the case of applications for accommodated activities.
+- (a) affected protected customary rights groups; or
+- (b) affected customary marine title groups (in the case of an application for a resource consent for an accommodated activity).
+
+(3) Determine—
+
+- (a) whether the proposed activity is on or adjacent to, or may affect, land that is the subject of a statutory acknowledgement made in accordance with an Act specified in [Schedule 11](#DLM242504); and
+- (b) whether the person to whom the statutory acknowledgement is made is an affected person under [section 95E](#DLM2416413).
+
+(4) Notify the application to each affected group identified under subsection (2) and each affected person identified under subsection (3).
+
+**Step 2: if not required by step 1, limited notification precluded in certain circumstances**
+
+(5) Determine whether the application meets either of the criteria set out in subsection (6) and,—
+
+- (a) if the answer is yes, go to step 4 (step 3 does not apply); and
+- (b) if the answer is no, go to step 3.
+
+(6) The criteria for step 2 are as follows:
+
+- (a) the application is for a resource consent for 1 or more activities, and each activity is subject to a rule or national environmental standard that precludes limited notification:
+- (b) the application is for a resource consent for either or both of the following, but no other, activities:
+  - (i) a controlled activity that requires consent under a district plan (other than a subdivision of land):
+  - (ii) a prescribed activity (*see* [section 360H(1)(a)(ii)](#DLM7471384)).
+
+**Step 3: if not precluded by step 2, certain other affected persons must be notified**
+
+(7) Determine whether, in accordance with [section 95E](#DLM2416413), the following persons are affected persons:
+
+- (a) in the case of a boundary activity, an owner of an allotment with an infringed boundary; and
+- (b) in the case of any activity prescribed under [section 360H(1)(b)](#DLM7471384), a prescribed person in respect of the proposed activity.
+
+(8) In the case of any other activity, determine whether a person is an affected person in accordance with [section 95E](#DLM2416413).
+
+(9) Notify each affected person identified under subsections (7) and (8) of the application.
+
+**Step 4: further notification in special circumstances**
+
+(10) Determine whether special circumstances exist in relation to the application that warrant notification of the application to any other persons not already determined to be eligible for limited notification under this section (excluding persons assessed under [section 95E](#DLM2416413) as not being affected persons), and,—
+
+- (a) if the answer is yes, notify those persons; and
+- (b) if the answer is no, do not notify anyone else.
 
 <details><summary>Amendment history</summary>
 
-- Section 95B: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 95B(1): replaced, on 4 September 2013, by [section 16(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463520) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 95B(3): amended, on 4 September 2013, by [section 16(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463520) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 95B(3): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 95B(4): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95B: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -7709,7 +8006,7 @@ A consent authority must, within 20 working days after the day an application fo
 
 #### 95C Public notification of consent application after request for further information or report
 
-(1) Despite [section 95A(1)](#DLM2416409), a consent authority must publicly notify an application for a resource consent if—
+(1) A consent authority must publicly notify an application for a resource consent (*see* [section 95A(2) and (3)](#DLM2416409)) if—
 
 - (a) it has not already decided whether to give public or limited notification of the application; and
 - (b) subsection (2) or (3) applies.
@@ -7729,6 +8026,7 @@ A consent authority must, within 20 working days after the day an application fo
 <details><summary>Amendment history</summary>
 
 - Section 95C: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 95C(1): amended, on 18 October 2017, by [section 138](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669427) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -7736,19 +8034,22 @@ A consent authority must, within 20 working days after the day an application fo
 
 #### 95D Consent authority decides if adverse effects likely to be more than minor
 
-A consent authority that is deciding, for the purpose of [section 95A(2)(a)](#DLM2416409), whether an activity will have or is likely to have adverse effects on the environment that are more than minor—
+A consent authority that is deciding, for the purpose of [section 95A(8)(b)](#DLM2416409), whether an activity will have or is likely to have adverse effects on the environment that are more than minor—
 
 - (a) must disregard any effects on persons who own or occupy—
   - (i) the land in, on, or over which the activity will occur; or
   - (ii) any land adjacent to that land; and
 - (b) may disregard an adverse effect of the activity if a rule or national environmental standard permits an activity with that effect; and
-- (c) in the case of a controlled or restricted discretionary activity, must disregard an adverse effect of the activity that does not relate to a matter for which a rule or national environmental standard reserves control or restricts discretion; and
+- (c) in the case of a restricted discretionary activity, must disregard an adverse effect of the activity that does not relate to a matter for which a rule or national environmental standard restricts discretion; and
 - (d) must disregard trade competition and the effects of trade competition; and
 - (e) must disregard any effect on a person who has given written approval to the relevant application.
 
 <details><summary>Amendment history</summary>
 
 - Section 95D: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 95D: amended, on 18 October 2017, by [section 139(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669428) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95D(c): amended, on 18 October 2017, by [section 139(2)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669428) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95D(c): amended, on 18 October 2017, by [section 139(2)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669428) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -7756,30 +8057,32 @@ A consent authority that is deciding, for the purpose of [section 95A(2)(a)](#DL
 
 #### 95E Consent authority decides if person is affected person
 
-(1) A consent authority must decide that a person is an affected person, in relation to an activity, if the activity's adverse effects on the person are minor or more than minor (but are not less than minor).
+(1) For the purpose of giving limited notification of an application for a resource consent for an activity to a person under [section 95B(4) and (9)](#DLM2416410) (as applicable), a person is an **affected person** if the consent authority decides that the activity's adverse effects on the person are minor or more than minor (but are not less than minor).
 
-(2) The consent authority, in making its decision,—
+(2) The consent authority, in assessing an activity's adverse effects on a person for the purpose of this section,—
 
-- (a) may disregard an adverse effect of the activity on the person if a rule or national environmental standard permits an activity with that effect; and
-- (b) in the case of a controlled or restricted discretionary activity, must disregard an adverse effect of the activity on the person that does not relate to a matter for which a rule or national environmental standard reserves control or restricts discretion; and
+- (a) may disregard an adverse effect of the activity on the person if a rule or a national environmental standard permits an activity with that effect; and
+- (b) must, if the activity is a controlled activity or a restricted discretionary activity, disregard an adverse effect of the activity on the person if the effect does not relate to a matter for which a rule or a national environmental standard reserves control or restricts discretion; and
 - (c) must have regard to every relevant statutory acknowledgement made in accordance with an Act specified in [Schedule 11](#DLM242504).
 
-(3) Despite anything else in this section, the consent authority must decide that a person is not an affected person if—
+(3) A person is not an affected person in relation to an application for a resource consent for an activity if—
 
-- (a) the person has given written approval to the activity and has not withdrawn the approval in a written notice received by the authority before the authority has decided whether there are any affected persons; or
-- (b) it is unreasonable in the circumstances to seek the person's written approval.
+- (a) the person has given, and not withdrawn, approval for the proposed activity in a written notice received by the consent authority before the authority has decided whether there are any affected persons; or
+- (b) the consent authority is satisfied that it is unreasonable in the circumstances for the applicant to seek the person’s written approval.
+
+(4) Subsection (3) prevails over subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 95E: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 95E: replaced, on 18 October 2017, by [section 140](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669435) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 <a id="DLM2416414"></a>
 
-#### 95F Status of protected customary rights group
+#### 95F Meaning of affected protected customary rights group
 
-A consent authority must decide that a protected customary rights group is an affected protected customary rights group, in relation to an activity in the protected customary rights area relevant to that group, if—
+A protected customary rights group is an **affected protected customary rights group**, in relation to an activity in the protected customary rights area relevant to that group, if—
 
 - (a) the activity may have adverse effects on a protected customary right carried out in accordance with the requirements of [Part 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213345) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 - (b) the protected customary rights group has not given written approval for the activity or has withdrawn approval for the activity in a written notice received by the consent authority before the authority has made a decision under this section.
@@ -7787,14 +8090,16 @@ A consent authority must decide that a protected customary rights group is an af
 <details><summary>Amendment history</summary>
 
 - Section 95F: replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95F heading: amended, on 18 October 2017, by [section 141(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669438) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95F: amended, on 18 October 2017, by [section 141(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669438) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 <a id="DLM3688785"></a>
 
-#### 95G Status of customary marine title group
+#### 95G Meaning of affected customary marine title group
 
-A consent authority must decide that a customary marine title group is an affected customary marine title group, in relation to an accommodated activity in the customary marine title area relevant to that group, if—
+A customary marine title group is an **affected customary marine title group**, in relation to an accommodated activity in the customary marine title area relevant to that group, if—
 
 - (a) the activity may have adverse effects on the exercise of the rights applying to a customary marine title group under [subpart 3](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213370) of Part 3 of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 - (b) the customary marine title group has not given written approval for the activity in a written notice received by the consent authority before the authority has made a decision under this section.
@@ -7802,6 +8107,8 @@ A consent authority must decide that a customary marine title group is an affect
 <details><summary>Amendment history</summary>
 
 - Section 95G: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95G heading: amended, on 18 October 2017, by [section 142(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669440) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95G: amended, on 18 October 2017, by [section 142(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669440) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -8140,6 +8447,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 (1) When considering an application for a resource consent and any submissions received, the consent authority must, subject to [Part 2](#DLM231904), have regard to–
 
 - (a) any actual and potential effects on the environment of allowing the activity; and
+- (ab) any measure proposed or agreed to by the applicant for the purpose of ensuring positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from allowing the activity; and
 - (b) any relevant provisions of—
   - (i) a national environmental standard:
   - (ii) other regulations:
@@ -8182,6 +8490,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 104: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 104(1)(ab): inserted, on 18 October 2017, by [section 143](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981201) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 104(1)(b): replaced, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -8264,7 +8573,7 @@ After considering an application for a resource consent for a discretionary acti
 
 #### 104D Particular restrictions for non-complying activities
 
-(1) Despite any decision made for the purpose of [section 95A(2)(a)](#DLM2416409) in relation to adverse effects, a consent authority may grant a resource consent for a non-complying activity only if it is satisfied that either—
+(1) Despite any decision made for the purpose of notification in relation to adverse effects, a consent authority may grant a resource consent for a non-complying activity only if it is satisfied that either—
 
 - (a) the adverse effects of the activity on the environment (other than any effect to which [section 104(3)(a)(ii)](#DLM234355) applies) will be minor; or
 - (b) the application is for an activity that will not be contrary to the objectives and policies of—
@@ -8277,6 +8586,7 @@ After considering an application for a resource consent for a discretionary acti
 <details><summary>Amendment history</summary>
 
 - Section 104D: inserted, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 104D(1): amended, on 18 October 2017, by [section 144](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669442) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 104D(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104D(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -8348,9 +8658,15 @@ If a national environmental standard is made to control the effects on climate c
 
 (1) A consent authority may refuse to grant a subdivision consent, or may grant a subdivision consent subject to conditions, if it considers that—
 
-- (a) the land in respect of which a consent is sought, or any structure on the land, is or is likely to be subject to material damage by erosion, falling debris, subsidence, slippage, or inundation from any source; or
-- (b) any subsequent use that is likely to be made of the land is likely to accelerate, worsen, or result in material damage to the land, other land, or structure by erosion, falling debris, subsidence, slippage, or inundation from any source; or
+- (a) there is a significant risk from natural hazards; or
+- (b) *\[Repealed\]*
 - (c) sufficient provision has not been made for legal and physical access to each allotment to be created by the subdivision.
+
+(1A) For the purpose of subsection (1)(a), an assessment of the risk from natural hazards requires a combined assessment of—
+
+- (a) the likelihood of natural hazards occurring (whether individually or in combination); and
+- (b) the material damage to land in respect of which the consent is sought, other land, or structures that would result from natural hazards; and
+- (c) any likely subsequent use of the land in respect of which the consent is sought that would accelerate, worsen, or result in material damage of the kind referred to in paragraph (b).
 
 (2) Conditions under subsection (1) must be—
 
@@ -8361,6 +8677,9 @@ If a national environmental standard is made to control the effects on climate c
 
 - Section 106: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 106(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 106(1)(a): replaced, on 18 October 2017, by [section 145(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669443) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 106(1)(b): repealed, on 18 October 2017, by [section 145(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669443) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 106(1A): inserted, on 18 October 2017, by [section 145(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669443) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -8505,7 +8824,7 @@ and that it is consistent with the purpose of this Act to do so.
 
 #### 108 Conditions of resource consents
 
-(1) Except as expressly provided in this section and subject to any regulations, a resource consent may be granted on any condition that the consent authority considers appropriate, including any condition of a kind referred to in subsection (2).
+(1) Except as expressly provided in this section and subject to [section 108AA](#DLM7471372) and any regulations, a resource consent may be granted on any condition that the consent authority considers appropriate, including any condition of a kind referred to in subsection (2).
 
 (2) A resource consent may include any 1 or more of the following conditions:
 
@@ -8559,6 +8878,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 <details><summary>Amendment history</summary>
 
 - Section 108(1): replaced, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 108(1): amended, on 18 October 2017, by [section 146](../2017/15-resource-legislation-amendment-act-2017.md#DLM6911302) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 108(2): replaced, on 17 December 1997, by [section 24(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(2)(b): replaced, on 1 August 2003, by [section 45(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(2)(f): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -8574,6 +8894,32 @@ the inclusion of that condition is the most efficient and effective means of pre
 - Section 108(10): inserted, on 17 December 1997, by [section 24(5)](../1997/104-resource-management-amendment-act-1997.md#DLM421730) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 108(10)(a): amended, on 1 August 2003, by [section 45(4)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 108(10)(b): amended, on 1 August 2003, by [section 45(5)](../2003/23-resource-management-amendment-act-2003.md#DLM196325) of the Resource Management Amendment Act 2003 (2003 No 23).
+
+</details>
+
+<a id="DLM7471372"></a>
+
+#### 108AA Requirements for conditions of resource consents
+
+(1) A consent authority must not include a condition in a resource consent for an activity unless—
+
+- (a) the applicant for the resource consent agrees to the condition; or
+- (b) the condition is directly connected to 1 or both of the following:
+  - (i) an adverse effect of the activity on the environment:
+  - (ii) an applicable district or regional rule, or a national environmental standard; or
+- (c) the condition relates to administrative matters that are essential for the efficient implementation of the relevant resource consent.
+
+(2) Subsection (1) does not limit this Act or regulations made under it.
+
+(3) This section does not limit [section 77A](#DLM233699) (power to make rules to apply to classes of activities and specify conditions), [106](#DLM234389) (consent authority may refuse subdivision consent in certain circumstances), or [220](#DLM237201) (condition of subdivision consents).
+
+(4) For the purpose of this section, a district or regional rule or a national environmental standard is **applicable** if the application of that rule or standard to the activity is the reason, or one of the reasons, that a resource consent is required for the activity.
+
+(5) Nothing in this section affects [section 108(2)(a)](#DLM234810) (which enables a resource consent to include a condition requiring a financial contribution).
+
+<details><summary>Amendment history</summary>
+
+- Section 108AA: inserted, on 18 October 2017, by [section 147](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981219) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -8819,11 +9165,14 @@ there shall be implied a condition that the holder shall at all times throughout
 
 (4) If the application was notified and a hearing is not held, notice of the decision must be given within 20 working days after the closing date for submissions on the application.
 
+(4A) Despite anything else in this section, if the application is a fast-track application, notice of the decision must be given within 10 working days after the date the application was first lodged with the authority.
+
 (5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 115: replaced, on 1 October 2009, by [section 87](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285964) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 115(4A): inserted, on 18 October 2017, by [section 148](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669444) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 115(5): repealed, on 3 March 2015, by [section 104](../2013/63-resource-management-amendment-act-2013.md#DLM5463743) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
@@ -9039,14 +9388,25 @@ If a resource consent is subject to the grant of an application to exchange recr
 - (b) any person who made a submission on the application or review of consent conditions:
 - (c) in relation to a coastal permit for a restricted coastal activity, the Minister of Conservation.
 
-(2) This section is in addition to the rights provided for in [sections 357A](#DLM239356), [357C](#DLM239360), and [357D](#DLM239362) (which provide for objections to the consent authority).
+(1A) However, there is no right of appeal under this section against the whole or any part of a decision of a consent authority referred to in subsection (1) to the extent that the decision relates to 1 or more of the following, but no other, activities:
+
+- (a) a boundary activity, unless the boundary activity is a non-complying activity:
+- (b) a subdivision, unless the subdivision is a non-complying activity:
+- (c) a residential activity as defined in [section 95A(6)](#DLM2416409), unless the residential activity is a non-complying activity.
+
+(1B) A person who has a right of appeal under subsection (1)(b) may appeal only in respect of a matter raised in the person’s submission (excluding any part of the submission that is struck out under [section 41D](#DLM7471354)).
+
+(2) This section is in addition to the rights provided for in [sections 357A](#DLM239356), [357AB](#DLM7471380), [357C](#DLM239360), and [357D](#DLM239362) (which provide for objections to the consent authority).
 
 <details><summary>Amendment history</summary>
 
 - Section 120(1): amended, on 1 October 2009, by [section 92(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 120(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 120(1)(c): inserted, on 1 October 2009, by [section 92(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 120(1A): inserted, on 18 October 2017, by [section 149(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669445) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 120(1B): inserted, on 18 October 2017, by [section 149(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669445) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 120(2): inserted, on 7 July 1993, by [section 68(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303388) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 120(2): amended, on 18 October 2017, by [section 149(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669445) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 120(2): amended, on 10 August 2005, by [section 65](../2005/87-resource-management-amendment-act-2005.md#DLM360124) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -9796,7 +10156,9 @@ that including a condition in the permit requiring the holder to adopt the best 
 - (a) the request for a certificate is made after a proposed plan is notified; and
 - (b) the activity could not be done lawfully in the particular location without a resource consent under the proposed plan.
 
-(9) [Sections 357A](#DLM239356) and [357C to 358](#DLM239360) apply to a request for a certificate.
+(8A) The authority must not issue a certificate if a notice for the activity is in force under [section 87BA(1)(c)](#DLM7471366) or [87BB(1)(d)](#DLM7471367).
+
+(9) [Sections 357A](#DLM239356), [357AB](#DLM7471380), and [357C to 358](#DLM239360) apply to a request for a certificate.
 
 (10) A certificate is treated as if it were an appropriate resource consent that—
 
@@ -9805,7 +10167,7 @@ that including a condition in the permit requiring the holder to adopt the best 
 
 (11) A certificate treated as a resource consent is subject to [sections 10](#DLM231927), [10A](#DLM231936), and [20A(2)](#DLM232526).
 
-(12) A certificate treated as a resource consent is subject to this Act as if it were a resource consent, except that the only sections in this Part that apply to it are [sections 120](#DLM234891), [121](#DLM234897), [122](#DLM235201), [125](#DLM235211), [134](#DLM235262), [135](#DLM235263), [136](#DLM235265), and [137](#DLM235268).
+(12) A certificate treated as a resource consent is subject to this Act as if it were a resource consent, except that the only sections in this Part that apply to it are [sections 120(1) or (2)](#DLM234891), [121](#DLM234897), [122](#DLM235201), [125](#DLM235211), [134](#DLM235262), [135](#DLM235263), [136](#DLM235265), and [137](#DLM235268).
 
 (13) If an activity relates to a matter that is or is part of a proposal of national significance for which a direction has been made under [section 142(2)](#DLM235402) or [147(1)(a) or (b)](#DLM235413), a person may request a certificate from the Environmental Protection Authority and this section applies with the following modifications:
 
@@ -9819,6 +10181,9 @@ that including a condition in the permit requiring the holder to adopt the best 
 <details><summary>Amendment history</summary>
 
 - Section 139: replaced, on 1 October 2009, by [section 99](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285970) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 139(8A): inserted, on 18 October 2017, by [section 150(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669446) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 139(9): amended, on 18 October 2017, by [section 150(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669446) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 139(12): amended, on 18 October 2017, by [section 150(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669446) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 139(13)(c): amended, on 19 April 2017, by [section 79(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669274) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 139(13)(d): inserted, on 19 April 2017, by [section 79(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669274) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
@@ -9863,13 +10228,15 @@ that including a condition in the permit requiring the holder to adopt the best 
 
 (8) The authority must revoke the certificate, if it is satisfied that the inaccuracies were material in satisfying the authority that it must issue the certificate.
 
-(9) An existing use certificate is treated as an appropriate resource consent. The provisions of this Act apply to the certificate, except for [sections 87AA to 119](#DLM233846) and [123 to 150](#DLM235205).
+(9) An existing use certificate is treated as an appropriate resource consent. The provisions of this Act apply to the certificate, except for [sections 87AA to 119](#DLM233846), [120(1A) and (1B)](#DLM234891), and [123 to 150](#DLM235205).
 
-(10) [Sections 357A](#DLM239356) and [357C to 358](#DLM239360) apply in relation to the issue or revocation of an existing use certificate.
+(10) [Sections 357A](#DLM239356), [357AB](#DLM7471380), and [357C to 358](#DLM239360) apply in relation to the issue or revocation of an existing use certificate.
 
 <details><summary>Amendment history</summary>
 
 - Section 139A: inserted, on 10 August 2005, by [section 78](../2005/87-resource-management-amendment-act-2005.md#DLM360143) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 139A(9): amended, on 18 October 2017, by [section 151(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669447) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 139A(10): amended, on 18 October 2017, by [section 151(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669447) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -10808,7 +11175,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (b) the local authority must prepare the proposed plan or change in accordance with [section 149N](#DLM2417782); and
 - (c) the EPA must do anything required of it by [sections 149F](#DLM2417772) and [149O](#DLM2417783); and
 - (d) the board must—
-  - (i) conduct an inquiry on the proposed plan or change in accordance with [sections 149L](#DLM235419) and [149P(1)](#DLM2417784); and
+  - (i) conduct an inquiry on the proposed plan or change in accordance with [sections 149L](#DLM2417780) and [149P(1)](#DLM2417784); and
   - (ii) apply [section 149P(6) or (7)](#DLM2417784), as the case may be; and
   - (iii) produce a draft report on the proposed plan or change under [section 149Q](#DLM2417785); and
   - (iv) produce a final report on the proposed plan or change under [section 149R](#DLM2417786).
@@ -11192,7 +11559,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
   - (i) cancel the requirement; or
   - (ii) confirm the requirement; or
   - (iii) confirm the requirement, but modify it or impose conditions on it as the court thinks fit; and
-- (c) may waive the requirement for an outline plan to be submitted under [section 176A](#DLM236261).
+- (c) may waive the requirement for an outline plan to be submitted under [section 176A](#DLM236267).
 
 (5) If considering a matter that is a notice of requirement for a heritage order or to alter a heritage order, the court—
 
@@ -11468,12 +11835,12 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (c) a notice of requirement to alter a designation:
 - (d) a notice of requirement to alter a heritage order.
 
-(3) In addition to making a recommendation to the Minister under [section 146](#DLM235411) on whether to make a direction under [section 147(1)(a), (b), or (c)](#DLM235413) in relation to the application or notice, the EPA must also recommend whether the application or notice should be notified under [sections 95A to 95G](#DLM2416409).
+(3) In addition to making a recommendation to the Minister under [section 146](#DLM235411) on whether to make a direction under [section 147(1)(a), (b), or (c)](#DLM235413) in relation to the application or notice, the EPA must also recommend whether the application or notice should be notified under [sections 149ZCB to 149ZCF](#DLM7471375).
 
 <details><summary>Amendment history</summary>
 
 - Section 149ZB: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 149ZB(3): amended, on 4 September 2013, by [section 32](../2013/63-resource-management-amendment-act-2013.md#DLM5463538) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 149ZB(3): amended, on 18 October 2017, by [section 152](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132702) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -11483,11 +11850,11 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (1) If the Minister decides to make a direction under [section 147(1)(a) or (b)](#DLM235413) for an application or notice of requirement to which [section 149ZB](#DLM2418403) applies, the Minister must also decide whether to notify the application or notice.
 
-(2) The Minister must apply [sections 95A to 95G](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), with all necessary modifications, in making his or her decision under subsection (1).
+(2) The Minister must apply [sections 149ZCB to 149ZCF](#DLM7471375) in making his or her decision under subsection (1).
 
 (3) If the Minister decides that the application or notice is to be publicly notified, [sections 149C to 149E](#DLM2417769) apply.
 
-(4) If the Minister decides that the application or notice is not to be publicly notified, but is to be subject to limited notification, the EPA must give limited notification of the application or notice (but ignoring the time limit specified by [section 95](#DLM234326)).
+(4) If the Minister decides that the application or notice is not to be publicly notified, but is to be subject to limited notification, the EPA must give limited notification of the application or notice.
 
 (5) Any person who receives a notice under subsection (4) may make a submission to the EPA and, for that purpose, [section 149E(3) to (6)](#DLM2417771) apply.
 
@@ -11496,7 +11863,135 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149ZC: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 149ZC(2): amended, on 4 September 2013, by [section 33](../2013/63-resource-management-amendment-act-2013.md#DLM5463539) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 149ZC(2): replaced, on 18 October 2017, by [section 153(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132703) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 149ZC(4): amended, on 18 October 2017, by [section 153(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132703) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471374"></a>
+
+#### 149ZCA Application of sections 149ZCB to 149ZCF
+
+[Sections 149ZCB to 149ZCF](#DLM7471375) apply to the EPA’s recommendation under [section 149ZB](#DLM2418403) and the Minister’s decision under [section 149ZC](#DLM2418404) on whether to notify an application or a notice to which section 149ZB relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 149ZCA: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471375"></a>
+
+#### 149ZCB Public notification of application or notice at Minister's discretion
+
+(1) The Minister may, in his or her discretion, decide whether to require the EPA to publicly notify an application or a notice.
+
+(2) Despite subsection (1), the EPA must publicly notify an application or a notice if—
+
+- (a) the Minister decides (under [section 149ZCE](#DLM7471378)) that the activity that is the subject of the application or notice will have, or is likely to have, adverse effects on the environment that are more than minor; or
+- (b) the applicant requests public notification of the application or notice; or
+- (c) a rule or national environmental standard requires public notification of the application or notice.
+
+(3) Despite subsections (1) and (2)(a), the EPA must not publicly notify the application or notice if—
+
+- (a) a rule or national environmental standard precludes public notification of the application or notice; and
+- (b) subsection (2)(b) does not apply.
+
+(4) Despite subsection (3), the EPA may publicly notify an application or a notice if the Minister decides that special circumstances exist in relation to the application or notice.
+
+(5) To avoid doubt, if an application or notice is to be publicly notified in accordance with this section, [sections 149C to 149E](#DLM2417769) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 149ZCB: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471376"></a>
+
+#### 149ZCC Limited notification of application or notice
+
+(1) If the Minister decides not to require the EPA to publicly notify an application or a notice, the Minister must, in relation to the activity,—
+
+- (a) decide if there is any affected person (under [section 149ZCF](#DLM7471379)); and
+- (b) identify any affected protected customary rights group or affected customary marine title group.
+
+(2) The EPA must give limited notification of the application or notice to any affected person unless a rule or national environmental standard precludes limited notification of the application or notice.
+
+(3) The EPA must give limited notification of the application or notice to an affected protected customary rights group or affected customary marine title group even if a rule or national environmental standard precludes public or limited notification of the application or notice.
+
+(4) In subsections (1) and (3), the requirements relating to an affected customary marine title group apply only in the case of applications for accommodated activities.
+
+(5) To avoid doubt, if an application or notice is to be limited notified in accordance with this section, [section 149ZC(4)](#DLM2418404) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 149ZCC: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471377"></a>
+
+#### 149ZCD Public notification of application or notice after request for further information
+
+(1) Despite [section 149ZCB(1)](#DLM7471375), the EPA must publicly notify an application or notice if—
+
+- (a) the Minister has not already required the EPA to give public or limited notification of the application or notice; and
+- (b) subsection (2) applies.
+
+(2) This subsection applies if the EPA requests further information on the application or notice under [section 149(2)(a)](#DLM235417), but the applicant—
+
+- (a) does not provide the information before the deadline concerned; or
+- (b) refuses to provide the information.
+
+(3) This section applies despite any rule or national environmental standard that precludes public or limited notification of the application or notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 149ZCD: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471378"></a>
+
+#### 149ZCE Minister to decide if adverse effects likely to be more than minor
+
+For the purpose of deciding under [section 149ZCB(2)(a)](#DLM7471375) whether an activity will have or is likely to have adverse effects on the environment that are more than minor, the Minister—
+
+- (a) must disregard any effects on persons who own or occupy—
+  - (i) the land in, on, or over which the activity will occur or apply; or
+  - (ii) any land adjacent to that land; and
+- (b) may disregard an adverse effect of the activity if a rule or national environmental standard permits an activity with that effect; and
+- (c) in the case of a controlled activity or a restricted discretionary activity, must disregard an adverse effect of the activity that does not relate to a matter for which a rule or national environmental standard reserves control or restricts discretion; and
+- (d) must disregard trade competition and the effects of trade competition; and
+- (e) must disregard any effect on a person who has given written approval in relation to the relevant application or notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 149ZCE: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471379"></a>
+
+#### 149ZCF Minister to decide if person is affected person
+
+(1) The Minister must decide that a person is an affected person, in relation to an activity, if the adverse effects of the activity on the person are minor or more than minor (but are not less than minor).
+
+(2) The Minister, in making his or her decision,—
+
+- (a) may disregard an adverse effect of the activity on the person if a rule or national environmental standard permits an activity with that effect; and
+- (b) in the case of a controlled activity or a restricted discretionary activity, must disregard an adverse effect of the activity on the person if the activity does not relate to a matter for which a rule or national environmental standard reserves control or restricts discretion; and
+- (c) must have regard to every relevant statutory acknowledgement made in accordance with an Act specified in [Schedule 11](#DLM242504).
+
+(3) Despite anything else in this section, the Minister must decide that a person is not an affected person if—
+
+- (a) the person has given, and not withdrawn, approval for the activity in a written notice received by the authority before the authority has decided whether there are any affected persons; or
+- (b) it is unreasonable in the circumstances to seek the person's written approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 149ZCF: inserted, on 18 October 2017, by [section 154](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132704) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -11528,7 +12023,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (b) the applicant should be required to pay for costs only to the extent that the benefit of the actions of the local authority, EPA, or Minister (as the case may be) to which the costs relate is obtained by the applicant as distinct from the community as a whole:
 - (c) the extent to which any activity by the applicant reduces the cost to the local authority, EPA, or Minister (as the case may be) of carrying out any of its functions, powers, and duties.
 
-(7) A person may object under [section 357B](#DLM239342) to a requirement to pay costs under any of subsections (1) to (4).
+(7) A person may object under [section 357B](#DLM239358) to a requirement to pay costs under any of subsections (1) to (4).
 
 <details><summary>Amendment history</summary>
 
@@ -11820,14 +12315,11 @@ In this Part, unless the context otherwise requires,—
 
 **Order in Council** means an Order in Council made under [section 152](#DLM235468)
 
-**public notice** means—
+<details><summary>Amendment history</summary>
 
-- (a) a notice published in 1 or more daily newspapers circulating in the main metropolitan areas; and
-- (b) a notice published in—
-  - (i) 1 or more daily newspapers circulating in the region to which any Order in Council relates; or
-  - (ii) 1 or more other newspapers that have at least an equivalent circulation in that region to the daily newspapers circulating in that region—
+- Section 151 **public notice**: repealed, on 18 October 2017, by [section 155](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669449) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-together with such other public notice (if any) as the person giving it thinks desirable in the circumstances.
+</details>
 
 <a id="DLM235468"></a>
 
@@ -12212,17 +12704,18 @@ In this subpart, unless the context otherwise requires,—
 
 **Minister** means the Minister of Conservation
 
-**public notice** has the same meaning as in [section 151](#DLM235459)
+**public notice** has the same meaning as in [section 2AB](#DLM7471351)
 
 **tender** means any form of tender (whether public or otherwise)
 
 **trustee** has the same meaning as in [section 4](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324356) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
-1991 No 69 s 165A
+1991 No 69 [s 165A](#DLM4117430)
 
 <details><summary>Amendment history</summary>
 
 - Section 165C: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165C **public notice**: amended, on 18 October 2017, by [section 156](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132712) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -12232,7 +12725,7 @@ In this subpart, unless the context otherwise requires,—
 
 For the purposes of this subpart, a consent authority may refuse to receive an application for a coastal permit to occupy space in the common marine and coastal area for the purpose of an activity if, within 1 year before the application is made, the consent authority has refused to grant an application for a permit for an activity of the same or a similar type in respect of the same space or in respect of space in close proximity to the space concerned.
 
-1991 No 69 s 165B
+1991 No 69 [s 165B](#DLM4117459)
 
 <details><summary>Amendment history</summary>
 
@@ -12870,7 +13363,7 @@ If the regional council accepts an offer or reaches an agreement with a person w
 
 (3) If an authorisation granted to a successful tenderer has lapsed under [section 165T](#DLM236065), the regional council must, as soon as possible, refund the remuneration to the tenderer.
 
-(4) If a tenderer who has failed to obtain an authorisation forwarded a payment to the regional council under [section 165V(3)](#DLM4118220), the regional council must, as soon as possible, refund the payment to the tenderer.
+(4) If a tenderer who has failed to obtain an authorisation forwarded a payment to the regional council under [section 165V(3)](#DLM236069), the regional council must, as soon as possible, refund the payment to the tenderer.
 
 1991 No 69 s 165U
 
@@ -13869,16 +14362,35 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (a) for a public work within its district and for which it has financial responsibility; or
 - (b) in respect of any land, water, subsoil, or airspace where a restriction is necessary for the safe or efficient functioning or operation of a public work.
 
-(1A) The territorial authority must decide whether to notify the notice of requirement under [sections 95A to 95G](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), which apply with all necessary modifications and as if—
+(1A) The territorial authority must decide whether to notify the notice of requirement under—
+
+- (a) subsection (1AA); or
+- (b) [sections 149ZCB(1) to (4)](#DLM7471375), [149ZCC(1) to (4)](#DLM7471376), [149ZCE](#DLM7471378), and [149ZCF](#DLM7471379), which apply with all necessary modifications and as if—
+  - (i) a reference to an application or notice were a reference to the notice of requirement; and
+  - (ii) a reference to an applicant, the Minister, or the EPA were a reference to the territorial authority; and
+  - (iii) a reference to an activity were a reference to the designation.
+
+(1AA) Despite [section 149ZCB(1)](#DLM7471375), a territorial authority must publicly notify the notice if—
+
+- (a) it has not already decided whether to give public or limited notification of the notice; and
+- (b) either—
+  - (i) further information is requested from the territorial authority under [section 92(1)](#DLM233884), but the territorial authority—
+    - (A) does not provide the information before the deadline concerned; or
+    - (B) refuses to provide the information; or
+  - (ii) the territorial authority is notified under [section 92(2)(b)](#DLM233884) in relation to the commissioning of a report, but the territorial authority—
+    - (A) does not respond before the deadline concerned; or
+    - (B) refuses to agree to the commissioning of the report.
+
+(1AB) Subsection (1AA) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
+
+(1B) [Section 168](#DLM236221) applies to the notice of requirement with all necessary modifications.
+
+(2) [Sections 96](#DLM234329), [97](#DLM234332), and [99 to 103](#DLM234338) apply to the notice of requirement with all necessary modifications and as if—
 
 - (a) a reference to a resource consent were a reference to the requirement; and
 - (b) a reference to an applicant or a consent authority were a reference to the territorial authority; and
 - (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
 - (d) a reference to an activity were a reference to the designation.
-
-(1B) [Section 168](#DLM236221) applies to the notice of requirement with all necessary modifications.
-
-(2) [Sections 96](#DLM234329), [97](#DLM234332), and [99 to 103](#DLM234338) apply to the notice of requirement with the modifications described in subsection (1A).
 
 (2AA) However, [section 101(2)](#DLM234345) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
 
@@ -13901,6 +14413,8 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (c) whether the work and designation are reasonably necessary for achieving the objectives of the requiring authority for which the designation is sought; and
 - (d) any other matter the territorial authority considers reasonably necessary in order to make a decision on the requirement.
 
+(3A) The effects to be considered under subsection (3) may include any positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from the activity enabled by the requirement, as long as those effects result from measures proposed or agreed to by the requiring authority.
+
 (4) The territorial authority may decide to—
 
 - (a) confirm the requirement:
@@ -13914,13 +14428,15 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 - Section 168A: inserted, on 7 July 1993, by [section 86](../1993/65-resource-management-amendment-act-1993.md#DLM303508) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 168A(1): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 168A(1A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 168A(1A): amended, on 4 September 2013, by [section 35](../2013/63-resource-management-amendment-act-2013.md#DLM5463541) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 168A(1A): replaced, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 168A(1AA): inserted, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 168A(1AB): inserted, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(1B): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 168A(2): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 168A(2): replaced, on 18 October 2017, by [section 157(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(2AA): inserted, on 3 March 2015, by [section 110](../2013/63-resource-management-amendment-act-2013.md#DLM5463749) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 168A(2A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(3): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 168A(3A): inserted, on 18 October 2017, by [section 157(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(4): replaced, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 168A(5): inserted, on 1 August 2003, by [section 61(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196347) of the Resource Management Amendment Act 2003 (2003 No 23).
 
@@ -13930,19 +14446,36 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 #### 169 Further information, notification, submissions, and hearing for notice of requirement to territorial authority
 
-(1) If a territorial authority is given a notice of requirement under [section 168](#DLM236221), the territorial authority must decide whether to notify the notice under [sections 95 to 95G](#DLM234326), which apply with all necessary modifications and as if—
+(1) If a territorial authority is given notice of a requirement under [section 168](#DLM236221), the territorial authority must, within 10 working days, decide whether to notify the notice under—
+
+- (a) subsection (1A); or
+- (b) [sections 149ZCB(1) to (4)](#DLM7471375), [149ZCC(1) to (4)](#DLM7471376), [149ZCE](#DLM7471378), and [149ZCF](#DLM7471379), which apply with all necessary modifications and as if—
+  - (i) a reference to an application or notice were a reference to the notice of requirement; and
+  - (ii) a reference to an applicant were a reference to the requiring authority; and
+  - (iii) a reference to the Minister or the EPA were a reference to the territorial authority; and
+  - (iv) a reference to an activity were a reference to the designation.
+
+(1A) Despite [section 149ZCB(1)](#DLM7471375), a territorial authority must publicly notify the notice if—
+
+- (a) it has not already decided whether to give public or limited notification of the notice; and
+- (b) either—
+  - (i) the territorial authority requests further information from the requiring authority under [section 92(1)](#DLM233884), but the requiring authority—
+    - (A) does not provide the information before the deadline concerned; or
+    - (B) refuses to provide the information; or
+  - (ii) the territorial authority notifies the requiring authority under [section 92(2)(b)](#DLM233884) that it wants to commission a report, but the requiring authority—
+    - (A) does not respond before the deadline concerned; or
+    - (B) refuses to agree to the commissioning of the report.
+
+(1B) Subsection (1A) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
+
+(2) Unless the territorial authority applies [section 170](#DLM236240), [sections 92 to 92B](#DLM233884) and [96 to 103](#DLM234329) apply to the notice of requirement with all necessary modifications and as if—
 
 - (a) a reference to a resource consent were a reference to the requirement; and
 - (b) a reference to an applicant were a reference to the requiring authority; and
 - (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
 - (d) a reference to a consent authority were a reference to the territorial authority; and
 - (e) a reference to an activity were a reference to the designation; and
-- (f) the time limit specified by [section 95](#DLM234326) were 10 working days.
-
-(2) Unless the territorial authority applies [section 170](#DLM236240), [sections 92 to 92B](#DLM233884) and [96 to 103](#DLM234329) apply to the notice of requirement with all necessary modifications and—
-
-- (a) with the modifications described in subsection (1); and
-- (b) as if a reference to a decision on the application for a resource consent were a reference to a recommendation by the territorial authority under [section 171](#DLM236241).
+- (f) a reference to a decision on the application for a resource consent were a reference to a recommendation by the territorial authority under [section 171](#DLM236241).
 
 (3) However, [section 101(2)](#DLM234345) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
 
@@ -13953,9 +14486,10 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 <details><summary>Amendment history</summary>
 
 - Section 169: replaced, on 1 October 2009, by [section 103](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286120) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 169(1): amended, on 4 September 2013, by [section 36](../2013/63-resource-management-amendment-act-2013.md#DLM5463542) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 169(1)(e): amended, on 3 March 2015, by [section 111(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 169(1)(f): inserted, on 3 March 2015, by [section 111(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 169(1): replaced, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 169(1A): inserted, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 169(1B): inserted, on 18 October 2017, by [section 158(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 169(2): replaced, on 18 October 2017, by [section 158(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132715) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 169(3): inserted, on 3 March 2015, by [section 111(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463750) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
@@ -14029,6 +14563,8 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (c) whether the work and designation are reasonably necessary for achieving the objectives of the requiring authority for which the designation is sought; and
 - (d) any other matter the territorial authority considers reasonably necessary in order to make a recommendation on the requirement.
 
+(1B) The effects to be considered under subsection (1) may include any positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from the activity enabled by the designation, as long as those effects result from measures proposed or agreed to by the requiring authority.
+
 (2) The territorial authority may recommend to the requiring authority that it—
 
 - (a) confirm the requirement:
@@ -14042,6 +14578,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 - Section 171: replaced, on 1 August 2003, by [section 63](../2003/23-resource-management-amendment-act-2003.md#DLM196350) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 171(1A): inserted, on 1 October 2009, by [section 104](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218728) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 171(1B): inserted, on 18 October 2017, by [section 159](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132716) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -14610,14 +15147,28 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 (1) This section applies if a territorial authority decides to issue a notice of requirement for a heritage order within its own district for the purposes described in [section 189(1) and (2)](#DLM236720).
 
-(2) The territorial authority must decide whether to notify the notice of requirement under [sections 95A to 95G](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), which apply with all necessary modifications and as if—
+(2) The territorial authority must decide whether to notify the notice of requirement under—
 
-- (a) a reference to a resource consent were a reference to the requirement; and
-- (b) a reference to an applicant or a consent authority were a reference to the territorial authority; and
-- (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
-- (d) a reference to an activity were a reference to the heritage order.
+- (a) subsection (2A); or
+- (b) [sections 149ZCB(1) to (4)](#DLM7471375), [149ZCC(1) to (4)](#DLM7471376), [149ZCE](#DLM7471378), and [149ZCF](#DLM7471379), which apply with all necessary modifications and as if—
+  - (i) a reference to an application or notice were a reference to the notice of requirement; and
+  - (ii) a reference to an applicant, the Minister, or the EPA were a reference to the territorial authority; and
+  - (iii) a reference to an activity were a reference to the heritage order.
 
-(3) [Section 189](#DLM236702) applies to the notice of requirement with all necessary modifications.
+(2A) Despite [section 149ZCB(1)](#DLM7471375), a territorial authority must publicly notify the notice if—
+
+- (a) it has not already decided whether to give public or limited notification of the notice; and
+- (b) either—
+  - (i) further information is requested from the territorial authority under [section 92(1)](#DLM233884), but the territorial authority—
+    - (A) does not provide the information before the deadline concerned; or
+    - (B) refuses to provide the information; or
+  - (ii) the territorial authority is notified under [section 92(2)(b)](#DLM233884) in relation to the commissioning of a report, but the territorial authority—
+    - (A) does not respond before the deadline concerned; or
+    - (B) refuses to agree to the commissioning of the report.
+
+(2B) Subsection (2A) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
+
+(3) [Section 189](#DLM236720) applies to the notice of requirement with all necessary modifications.
 
 (4) If the requirement is publicly notified, any person may make a submission about it to the territorial authority.
 
@@ -14633,7 +15184,12 @@ all functions, powers, and duties of the body corporate under this Act in relati
 - (b) it opposes the requirement; or
 - (c) it is neutral.
 
-(9) [Sections 99 to 103](#DLM234338) apply to the notice of requirement with the modifications described in subsection (2).
+(9) [Sections 99 to 103](#DLM234338) apply to the notice of requirement with all necessary modifications and as if—
+
+- (a) a reference to a resource consent were a reference to the requirement; and
+- (b) a reference to an applicant or a consent authority were a reference to the territorial authority; and
+- (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
+- (d) a reference to an activity were a reference to the heritage order.
 
 (9A) However, [section 101(2)](#DLM234345) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
 
@@ -14655,7 +15211,10 @@ all functions, powers, and duties of the body corporate under this Act in relati
 <details><summary>Amendment history</summary>
 
 - Section 189A: replaced, on 1 October 2009, by [section 112](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218737) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 189A(2): amended, on 4 September 2013, by [section 37](../2013/63-resource-management-amendment-act-2013.md#DLM5463543) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 189A(2): replaced, on 18 October 2017, by [section 160(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 189A(2A): inserted, on 18 October 2017, by [section 160(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 189A(2B): inserted, on 18 October 2017, by [section 160(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 189A(9): replaced, on 18 October 2017, by [section 160(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132717) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 189A(9A): inserted, on 3 March 2015, by [section 113](../2013/63-resource-management-amendment-act-2013.md#DLM5463752) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
@@ -14664,14 +15223,27 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 #### 190 Further information, notification, submissions, and hearing for notice of requirement to territorial authority
 
-(1) If a territorial authority is given a notice of requirement under [section 189](#DLM236720), the territorial authority must decide whether to notify the notice under [sections 95 to 95G](#DLM234326), which apply with all necessary modifications and as if—
+(1) If a territorial authority is given a notice of requirement under [section 189](#DLM236720), the territorial authority must decide whether to notify the notice under—
 
-- (a) a reference to a resource consent were a reference to the requirement; and
-- (b) a reference to an applicant were a reference to the heritage protection authority; and
-- (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
-- (d) a reference to a consent authority were a reference to the territorial authority; and
-- (e) a reference to an activity were a reference to the heritage order; and
-- (f) the time limit specified by [section 95](#DLM234326) were 10 working days.
+- (a) subsection (1A); or
+- (b) [sections 149ZCB(1) to (4)](#DLM7471375), [149ZCC(1) to (4)](#DLM7471376), [149ZCE](#DLM7471378), and [149ZCF](#DLM7471379), which apply with all necessary modifications and as if—
+  - (i) a reference to an application or notice were a reference to the notice of requirement; and
+  - (ii) a reference to an applicant were a reference to the heritage protection authority; and
+  - (iii) a reference to the Minister or the EPA were a reference to the territorial authority; and
+  - (iv) a reference to an activity were a reference to the heritage order.
+
+(1A) Despite [section 149ZCB(1)](#DLM7471375), a territorial authority must publicly notify the notice if—
+
+- (a) it has not already decided whether to give public or limited notification of the notice; and
+- (b) either—
+  - (i) the territorial authority requests further information from the heritage protection authority under section 92(1), but the heritage protection authority—
+    - (A) does not provide the information before the deadline concerned; or
+    - (B) refuses to provide the information; or
+  - (ii) the territorial authority notifies the heritage protection authority under [section 92(2)(b)](#DLM233884) that it wants to commission a report, but the heritage protection authority—
+    - (A) does not respond before the deadline concerned; or
+    - (B) refuses to agree to the commissioning of the report.
+
+(1B) Subsection (1A) applies despite any rule or national environmental standard that precludes public or limited notification of the notice of requirement.
 
 (2) If the requirement is publicly notified, any person may make a submission about it to the territorial authority.
 
@@ -14687,12 +15259,16 @@ all functions, powers, and duties of the body corporate under this Act in relati
 - (b) it opposes the requirement; or
 - (c) it is neutral.
 
-(7) [Sections 92 to 92B](#DLM233884) and [98 to 103](#DLM234335) apply to the notice of requirement with all necessary modifications and—
+(7) [Sections 92 to 92B](#DLM233884) and [98 to 103](#DLM234335) apply to the notice of requirement with all necessary modifications and as if—
 
-- (a) with the modifications described in subsection (1); and
-- (b) as if a reference to a decision on the application for a resource consent were a reference to a recommendation by the territorial authority under [section 191](#DLM236729).
+- (a) a reference to a resource consent were a reference to the requirement; and
+- (b) a reference to an applicant were a reference to the heritage protection authority; and
+- (c) a reference to an application for a resource consent were a reference to the notice of requirement; and
+- (d) a reference to a consent authority were a reference to the territorial authority; and
+- (e) a reference to an activity were a reference to the heritage order; and
+- (f) a reference to a decision on the application for a resource consent were a reference to a recommendation by the territorial authority under [section 191](#DLM236729).
 
-(8) However, [section 101(2)](#DLM234350) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
+(8) However, [section 101(2)](#DLM234345) does not apply to the notice of requirement, and the date for the commencement of the hearing is as follows:
 
 - (a) if the notice of requirement was not notified, the date must be within 25 working days after the date the notice of requirement was given to the territorial authority:
 - (b) if the notice of requirement was notified and the territorial authority gives a direction under [section 41B](#DLM233084), the date must be within 40 working days after the closing date for submissions on the notice of requirement:
@@ -14701,9 +15277,10 @@ all functions, powers, and duties of the body corporate under this Act in relati
 <details><summary>Amendment history</summary>
 
 - Section 190: replaced, on 1 October 2009, by [section 113](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286128) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 190(1): amended, on 4 September 2013, by [section 38](../2013/63-resource-management-amendment-act-2013.md#DLM5463544) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 190(1)(e): amended, on 3 March 2015, by [section 114(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463753) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 190(1)(f): inserted, on 3 March 2015, by [section 114(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463753) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 190(1): replaced, on 18 October 2017, by [section 161(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 190(1A): inserted, on 18 October 2017, by [section 161(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 190(1B): inserted, on 18 October 2017, by [section 161(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 190(7): replaced, on 18 October 2017, by [section 161(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132718) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 190(8): inserted, on 3 March 2015, by [section 114(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463753) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
@@ -15166,7 +15743,7 @@ the Environment Court may make an order giving the heritage protection authority
 
 **Approval sought from affected persons or groups**
 
-(1) Subsection (2) applies when a requiring authority or heritage protection authority tries, for the purposes of [section 95E(3)](#DLM2416413), [95F](#DLM2416414), or [95G](#DLM3688785), to obtain approval for an activity from any person or group that may otherwise be considered an affected person, affected protected customary rights group, or affected customary marine title group in relation to the activity.
+(1) Subsection (2) applies when a requiring authority or heritage protection authority tries, for the purposes of [section 149ZCF(3)](#DLM7471379), [95F](#DLM2416414), or [95G](#DLM3688785), to obtain approval for an activity from any person or group that may otherwise be considered an affected person, affected protected customary rights group, or affected customary marine title group in relation to the activity.
 
 (2) The period that must be excluded from every applicable time limit under [section 198AA](#DLM6398659) is the time taken by the requiring authority or heritage protection authority in trying to obtain the approvals, whether or not they are obtained.
 
@@ -15184,6 +15761,7 @@ the Environment Court may make an order giving the heritage protection authority
 <details><summary>Amendment history</summary>
 
 - Section 198AD: inserted, on 3 March 2015, by [section 116](../2013/63-resource-management-amendment-act-2013.md#DLM5463755) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198AD(1): amended, on 18 October 2017, by [section 162](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669452) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -15270,9 +15848,9 @@ the Environment Court may make an order giving the heritage protection authority
 
 #### 198D Territorial authority's subsequent processing
 
-(1) If the territorial authority does not grant the request under [section 198B](#DLM236746), it must continue to process the requirement.
+(1) If the territorial authority does not grant the request under [section 198B](#DLM2420484), it must continue to process the requirement.
 
-(2) If the territorial authority decides to grant the request under [section 198B](#DLM236746), it must continue to process the requirement and must comply with subsections (3) to (7).
+(2) If the territorial authority decides to grant the request under [section 198B](#DLM2420484), it must continue to process the requirement and must comply with subsections (3) to (7).
 
 (3) The territorial authority must prepare a report on the requirement within the longer of the following periods:
 
@@ -15410,9 +15988,9 @@ The territorial authority that would have dealt with the requirement had the Env
 (1) [Sections 198I to 198M](#DLM2420491) apply when a territorial authority makes a decision that one of the following requirements is to be the subject of a decision by the Environment Court instead of a decision by the territorial authority:
 
 - (a) a requirement for a designation under [section 168A](#DLM236227) that has been notified:
-- (b) a requirement for a heritage order under [section 189A](#DLM2420483) that has been notified:
+- (b) a requirement for a heritage order under [section 189A](#DLM236722) that has been notified:
 - (c) a requirement under [section 181](#DLM236282) (other than a notice to which section 181(3) applies) for an alteration to a designation to which [section 168A](#DLM236227) applied that has been notified:
-- (d) a requirement under [section 195A](#DLM2420460) (other than a notice to which section 195A(3) applies) for an alteration to a heritage order to which [section 189A](#DLM2420483) applied that has been notified.
+- (d) a requirement under [section 195A](#DLM2420460) (other than a notice to which section 195A(3) applies) for an alteration to a heritage order to which [section 189A](#DLM236722) applied that has been notified.
 
 (2) If the notice of requirement is called in under [section 142(2)](#DLM235402), [sections 198I to 198M](#DLM2420491) cease to apply to it.
 
@@ -15653,9 +16231,8 @@ and the provisions of that Act apply accordingly.
 
 (1) As soon as practicable after its appointment, a special tribunal shall ensure that—
 
-- (a) notice of the application is published in—
-  - (i) a newspaper circulating in the area in which the water body to which the application relates is situated; and
-  - (ii) a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin; and
+- (a) public notice of the application is given; and
+- (ab) a copy of the short summary of the notice referred to in [section 2AB(1)(b)](#DLM7471351), along with details of the Internet site where the notice can be accessed, is published in a daily newspaper in each of the cities of Auckland, Wellington, Christchurch, and Dunedin; and
 - (b) such other public notification of the application as the tribunal considers appropriate is given; and
 - (c) notice of the application is served on—
   - (i) the applicant; and
@@ -15677,6 +16254,13 @@ and the provisions of that Act apply accordingly.
 
 - (a) every reference therein to a consent authority were a reference to the special tribunal; and
 - (b) every reference therein to a consent were a reference to the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 204(1)(a): replaced, on 18 October 2017, by [section 163](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669454) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 204(1)(ab): inserted, on 18 October 2017, by [section 163](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669454) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM236759"></a>
 
@@ -16033,7 +16617,7 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
   - (iii) amalgamated, whether the specified parts are adjoining or not, for any purpose specified in a district plan or necessary to comply with any requirement of the district plan; or
   - (iv) held in the same ownership, or by tenancy-in-common in the same ownership, for the purpose of providing legal access or part of the legal access to any proposed allotment or allotments in the subdivision:
 - (c) a condition that any allotment be subject to a requirement as to the bulk, height, location, foundations, or height of floor levels of any structure on the allotments:
-- (d) a condition that provision be made to the satisfaction of the territorial authority for the protection of the land or any part thereof, or of any land not forming part of the subdivision, against erosion, subsidence, slippage, or inundation from any source (being, in the case of land not forming part of the subdivision, subsidence, slippage, erosion, or inundation arising or likely to arise as a result of the subdividing of the land the subject of the subdivision consent):
+- (d) a condition that provision be made to the satisfaction of the territorial authority for the protection of the land or any part thereof, or of any land not forming part of the subdivision, against natural hazards from any source (being, in the case of land not forming part of the subdivision, natural hazards arising or likely to arise as a result of the subdividing of the land the subject of the subdivision consent):
 - (e) a condition that filling and compaction of the land and earthworks be carried out to the satisfaction of the territorial authority:
 - (f) a condition requiring that any easements be duly granted or reserved:
 - (g) a condition requiring that any existing easements in respect of which the land is the dominant tenement and which the territorial authority considers to be redundant, be extinguished, or be extinguished in relation to any specified allotment or allotments.
@@ -16051,6 +16635,8 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 - Section 220(1)(aa): inserted, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 220(1)(ab): inserted, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 220(1)(ac): inserted, on 7 July 1993, by [section 116](../1993/65-resource-management-amendment-act-1993.md#DLM303541) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 220(1)(d): amended, on 18 October 2017, by [section 164(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669456) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 220(1)(d): amended, on 18 October 2017, by [section 164(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669456) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 220(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -18633,7 +19219,7 @@ A decision of the Environment Court under this Act, or another Act, or regulatio
 
 If there is a right to refer any matter for inquiry to the Environment Court or to appeal to the court against a decision of a local authority, consent authority or any person under this Act or under any other Act or regulation—
 
-- (a) no application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) may be made; and
+- (a) no application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) may be made; and
 - (b) no proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, may be heard by the High Court—
 
 unless the right has been exercised by the applicant in the proceedings and the court has made a decision.
@@ -18818,7 +19404,7 @@ The High Court may dismiss an appeal if—
 
 (2) The notice under subsection (1) shall be lodged within 20 working days of the date on which the respondent is served with a copy of the notice of appeal.
 
-(3) [Sections 299](#DLM238272), [300(3)](#DLM238277) and [(4)](#DLM238277), [303](#DLM238292), and [304](#DLM238296) apply to a notice lodged under subsection (1) with all necessary modifications.
+(3) [Sections 299](#DLM238272), [300(3) and (4)](#DLM238277), [303](#DLM238292), and [304](#DLM238296) apply to a notice lodged under subsection (1) with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
@@ -20541,17 +21127,18 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 #### 352 Service of documents
 
-(1) Where a notice or other document is to be served on a person for the purposes of this Act, it may be served—
+(1) Where a notice or other document is to be served on a person for the purposes of this Act,—
 
-- (a) by delivering it personally to the person (other than a Minister of the Crown); or
-- (b) by delivering it at the usual or last known place of residence or business of the person; or
-- (c) by sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person; or
-- (ca) *\[Repealed\]*
-- (d) by posting it to the Post Office box address that the person has specified as an address for service; or
-- (e) by leaving it at a document exchange for direction to the document exchange box number that the person has specified as an address for service; or
-- (f) by sending it to the fax number that the person has specified as an address for service; or
-- (g) by sending it to the email address that the person has specified as an address for service; or
-- (h) by serving it in the manner that the Environment Court directs in the particular case.
+- (a) if the person has specified an electronic address as an address for service for the matter to which the document relates, and has not requested a method of service listed in paragraph (b), the document must be served by sending it to the electronic address:
+- (b) if the person has not specified an electronic or other address as an address for service or if the person has requested any of the following methods of service, the document may be served by the requested method or any of the following methods:
+  - (i) delivering it personally to the person (other than a Minister of the Crown):
+  - (ii) delivering it at the usual or last known place of residence or business of the person:
+  - (iii) sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person:
+  - (iv) posting it to the PO box address that the person has specified as an address for service:
+  - (v) leaving it at a document exchange for direction to the document exchange box number that the person has specified as an address for service:
+  - (vi) sending it to the fax number that the person has specified as an address for service.
+
+(1AA) However, if the document is to be served on a person to commence, or in the course of, court proceedings, subsection (1) does not apply if the court, whether expressly or in its rules or practices, requires a different method of service.
 
 (1A) Nothing in subsection (1) overrides the provisions of the [Electronic Courts and Tribunals Act 2016](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943505).
 
@@ -20564,24 +21151,19 @@ A local authority shall be entitled to retain all infringement fees received by 
 (4A) Despite subsection (1), if a notice or other document is to be served on a Crown organisation for the purposes of this Act, it may be served—
 
 - (a) by delivering it at the organisation's head office or principal place of business; or
-- (b) by sending it to the fax number or email address that the organisation has specified for its head office or principal place of business; or
+- (b) by sending it to the fax number or electronic address that the organisation has specified for its head office or principal place of business; or
 - (c) by a method agreed between the organisation and the person serving the notice or document.
 
-(5) Where a notice or other document is sent by post to a person in accordance with subsection (1)(c) or (d), it shall be deemed, in the absence of proof to the contrary, to be received by the person at the time at which the letter would have been delivered in the ordinary course of the post.
+(5) Where a notice or other document is sent by post to a person in accordance with subsection (1)(b)(iii) or (iv), it shall be deemed, in the absence of proof to the contrary, to be received by the person at the time at which the letter would have been delivered in the ordinary course of the post.
 
 <details><summary>Amendment history</summary>
 
-- Section 352(1)(b): amended, on 1 October 2009, by [section 141(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(ca): repealed, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(d): replaced, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(e): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(f): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(g): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(1)(h): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 352(1): replaced, on 18 October 2017, by [section 165(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 352(1AA): inserted, on 18 October 2017, by [section 165(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 352(1A): inserted, on 1 March 2017, by [section 36(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943563) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
 - Section 352(4A): inserted, on 1 October 2009, by [section 141(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(5): amended, on 1 October 2009, by [section 141(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 352(5): amended, on 7 July 1993, by [section 157(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303586) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 352(4A)(b): amended, on 18 October 2017, by [section 165(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 352(5): amended, on 18 October 2017, by [section 165(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -20816,7 +21398,7 @@ any of those persons may apply to the Environment Court for an order authorising
 
 (1) A person whose application to a territorial authority is not granted under [section 10(2)](#DLM231927) has a right of objection to the territorial authority.
 
-(2) A person whose submission to an authority is struck out under [section 41C(7)](#DLM233086) has a right of objection to the authority.
+(2) A person whose submission to an authority is struck out under [section 41D](#DLM7471354) has a right of objection to the authority.
 
 (3) A person whose application to a consent authority is determined to be incomplete under [section 88(3)](#DLM233858) has a right of objection to the consent authority.
 
@@ -20837,6 +21419,7 @@ any of those persons may apply to the Environment Court for an order authorising
 <details><summary>Amendment history</summary>
 
 - Section 357: replaced, on 1 October 2009, by [section 142](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286143) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357(2): amended, on 18 October 2017, by [section 166](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669459) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 357(3A): inserted, on 3 March 2015, by [section 122](../2013/63-resource-management-amendment-act-2013.md#DLM5463767) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 357(8): amended, on 4 September 2013, by [section 59](../2013/63-resource-management-amendment-act-2013.md#DLM5463571) of the Resource Management Amendment Act 2013 (2013 No 63).
 
@@ -20888,6 +21471,20 @@ any of those persons may apply to the Environment Court for an order authorising
 
 </details>
 
+<a id="DLM7471380"></a>
+
+#### 357AB Objection under section 357A(1)(f) or (g) may be considered by hearings commissioner
+
+(1) An applicant for a resource consent who has a right of objection under [section 357A(1)(f) or (g)](#DLM239356) (as applied by section 357A(2) to (5)) may, when making the objection, request that the objection be considered by a hearings commissioner.
+
+(2) If a consent authority receives a request under this section, the authority must, under [section 34A(1)](#DLM233006), delegate its functions, powers, and duties under [sections 357C](#DLM239360) and [357D](#DLM239362) to 1 or more hearings commissioners who are not members of the consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 357AB: inserted, on 18 October 2017, by [section 167](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669460) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM239358"></a>
 
 #### 357B Right of objection in relation to imposition of additional charges or recovery of costs
@@ -20916,6 +21513,8 @@ There is a right of objection,—
 
 (2) A notice of objection must set out the reasons for the objection.
 
+(2A) A notice of an objection made under [section 357A(1)(f) or (g)](#DLM239356) may include a request that the objection be considered by a hearings commissioner instead of by the consent authority.
+
 (3) In the case of an objection made under [section 357](#DLM239342) or section [357A](#DLM239356), the person or body to which the objection is made must—
 
 - (a) consider the objection within 20 working days; and
@@ -20930,10 +21529,31 @@ There is a right of objection,—
 
 - Section 357C: inserted, on 10 August 2005, by [section 124](../2005/87-resource-management-amendment-act-2005.md#DLM360624) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 357C(1): replaced, on 1 October 2009, by [section 144(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357C(2A): inserted, on 18 October 2017, by [section 168](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669462) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 357C(3): amended, on 1 October 2009, by [section 144(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357C(3)(b): amended, on 4 September 2013, by [section 61](../2013/63-resource-management-amendment-act-2013.md#DLM5463573) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 357C(4): amended, on 1 October 2009, by [section 144(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357C(4)(b): amended, on 4 September 2013, by [section 61](../2013/63-resource-management-amendment-act-2013.md#DLM5463573) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM7471381"></a>
+
+#### 357CA Powers of hearings commissioner considering objection under section 357A(1)(f) or (g)
+
+(1) This section applies if a hearings commissioner is considering an objection made under [section 357A(1)(f) or (g)](#DLM239356) (*see* [section 357AB](#DLM7471380)).
+
+(2) The hearings commissioner may do 1 or more of the following:
+
+- (a) require the person or body making the objection to provide further information:
+- (b) require the consent authority to provide further information:
+- (c) commission a report on any matter raised in the objection.
+
+(3) However, the hearings commissioner must not require further information or commission a report unless he or she considers that the information or report will assist the hearings commissioner to make a decision on the objection.
+
+<details><summary>Amendment history</summary>
+
+- Section 357CA: inserted, on 18 October 2017, by [section 169](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669463) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -20964,7 +21584,14 @@ There is a right of objection,—
 
 #### 358 Appeals against certain decisions or objections
 
-(1) Any person who has made an objection under [section 357](#DLM239342) or [section 357A(1)(a), (d), (f), or (g)](#DLM239356) or [section 357B](#DLM239358) may appeal to the Environment Court against the decision on the objection. Appeals from objections under [section 357(3A), (4), or (8)](#DLM239342) or, for objections only to a board of inquiry, under section 357(2) are excluded.
+(1) Any person who has made an objection under [section 357](#DLM239342) or [section 357A(1)(a), (d), (f), or (g)](#DLM239356) or [section 357B](#DLM239358) may appeal to the Environment Court against the decision on the objection.
+
+(1A) However, appeals from the following objections are excluded:
+
+- (a) an objection under [section 357A(1)(f) or (g)](#DLM239356) in respect of a decision of a consent authority or hearings commissioner on an application or a review described in section 357A(2) to (5), if the right of appeal against the decision to the Environment Court in the first instance is excluded by [section 120(1A)](#DLM234891):
+- (b) an objection to an authority under [section 357(2)](#DLM239342), if the submission relates to an application for a resource consent, a review of a resource consent, or an application to change or cancel a condition of a resource consent:
+- (c) an objection to an authority under [section 357(3A) or (8)](#DLM239342):
+- (d) an objection to a board of inquiry under [section 357(2) or (4)](#DLM239342).
 
 (2) Notice of an appeal under this section shall be in the prescribed form, stating the reasons for the appeal, and shall be lodged with the court within 15 working days after the decision on the objection being notified to that person under [section 357D(2)](#DLM239362) or within such further time as the Environment Court may in any case allow.
 
@@ -20975,11 +21602,11 @@ There is a right of objection,—
 <details><summary>Amendment history</summary>
 
 - Section 358(1): replaced, on 7 July 1993, by [section 162](../1993/65-resource-management-amendment-act-1993.md#DLM303591) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 358(1): amended, on 3 March 2015, by [section 123](../2013/63-resource-management-amendment-act-2013.md#DLM5463768) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 358(1): amended, on 18 October 2017, by [section 170(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669466) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 358(1): amended, on 1 October 2009, by [section 146(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218788) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 358(1): amended, on 1 October 2009, by [section 146(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218788) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 358(1): amended, on 10 August 2005, by [section 125(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360631) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 358(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 358(1A): inserted, on 18 October 2017, by [section 170(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669466) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 358(2): amended, on 10 August 2005, by [section 125(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360631) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 358(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 358(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -21042,8 +21669,8 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - (hf) prohibiting or permitting a discharge to which [section 15B](#DLM231985) applies, or controlling a discharge to which that section applies, by prescribing conditions, limitations, or by other means, including describing the discharge by referring to the circumstances, quantities, components, or sources of the discharge:
 - (hg) prohibiting or permitting with or without conditions the making of a rule or the granting of a resource consent for a discharge to which [section 15B](#DLM231985) applies, including describing the discharge by referring to the circumstances, quantities, components, or sources of the discharge:
 - (hh) prescribing any operations of a ship, aircraft, or offshore installation as a normal operation:
-- (hi) prescribing criteria for the exercise, in a particular hearing or class of hearing, of any of the powers specified in [sections 41B](#DLM233084) and [41C](#DLM233086):
-- (hj) providing for discounts on administrative charges imposed under [section 36](#DLM233023) when local authorities are responsible for applications for a resource consent and applications to change or cancel conditions under [section 127](#DLM235220) not being processed within the time limits in this Act:
+- (hi) prescribing criteria for the exercise, in a particular hearing or class of hearing, of any of the powers specified in [sections 41B to 41D](#DLM233084):
+- (hj) providing for discounts on administrative charges imposed under [section 36](#DLM233023) when local authorities are responsible for applications for a resource consent and applications to change or cancel conditions under [section 127](#DLM235220), or for decisions on activities permitted under [section 87BA(1)(c)](#DLM7471366), not being processed within the time limits in this Act:
 - (hk) prescribing, for the purposes of [section 35(2) and (2AA)](#DLM233009),—
   - (i) indicators or other matters by reference to which a local authority is required to monitor the state of the environment of its region or district:
   - (ia) matters by reference to which monitoring must be carried out:
@@ -21130,7 +21757,9 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(1)(hg): inserted, on 17 December 1997, by [section 60(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(1)(hh): inserted, on 17 December 1997, by [section 60(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(1)(hi): inserted, on 10 August 2005, by [section 127](../2005/87-resource-management-amendment-act-2005.md#DLM360633) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 360(1)(hi): amended, on 18 October 2017, by [section 171(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669467) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hj): inserted, on 1 October 2009, by [section 147(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 360(1)(hj): amended, on 18 October 2017, by [section 171(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669467) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hk): replaced, on 4 September 2013, by [section 62(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463574) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 360(1)(hk): amended, on 19 April 2017, by [section 114(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 360(1)(hk)(ia): inserted, on 19 April 2017, by [section 114(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669338) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -21307,7 +21936,8 @@ Before recommending that regulations be made under [section 360D](#DLM7238538), 
 - (b) may require local authorities—
   - (i) to fix charges for hearings commissioners determining plan changes or resource consent applications, in accordance with a delegation from the local authority under [section 34A(1)](#DLM233006), where a hearing is held:
   - (ii) before a hearing commences, to set the overall charge payable by the applicant for a plan change or resource consent hearing:
-- (c) may require local authorities to fix charges for the functions referred to in [section 36(1)(b)](#DLM233023).
+- (c) may require local authorities to fix charges for the functions referred to in [section 36(1)(b)](#DLM233023):
+- (d) may require local authorities to fix charges listed in [section 36(1)](#DLM233023) for notices issued under [section 87BA](#DLM7471366) or [87BB](#DLM7471367) stating whether an activity is a permitted activity.
 
 (3) Regulations that relate to a function referred to in [section 36(1)(b)](#DLM233023)—
 
@@ -21320,6 +21950,60 @@ Before recommending that regulations be made under [section 360D](#DLM7238538), 
 <details><summary>Amendment history</summary>
 
 - Section 360F: inserted, on 19 April 2017, by [section 116](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669340) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 360F(2)(d): inserted, on 18 October 2017, by [section 172](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669468) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471382"></a>
+
+#### 360G Regulations relating to fast-track applications
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+
+- (a) prescribing, for the purpose of [section 87AAC](#DLM7471363) (meaning of fast-track application), particular activities or classes of activities, or the methods or criteria that a consent authority must use to identify particular activities or classes of activities; and
+- (b) prescribing, for the purpose of [section 88(2)(b)](#DLM233858) (making an application), the information that an application for a resource consent must include if it is a fast-track application.
+
+(2) The Minister—
+
+- (a) must not recommend that regulations be made under subsection (1)(a) unless he or she is satisfied that the scale and complexity of the activities are unlikely to warrant a consent authority taking more than 10 working days to notify an applicant of the authority's decision on a relevant application; and
+- (b) must not recommend that regulations be made under subsection (1)(b) unless he or she is satisfied that the prescribed information requirements are proportional to the likely effects of activities that may be the subject of a fast-track application.
+
+(3) In subsection (2), **relevant application**, in relation to an activity, means an application for a resource consent for the activity.
+
+(4) [Section 360(2) and (4)](#DLM239372) applies to regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 360G: inserted, on 18 October 2017, by [section 173](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669469) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7471384"></a>
+
+#### 360H Regulations relating to notification of consent applications
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+- (a) prescribing particular activities or classes of activities, or the methods or criteria that a consent authority must use to identify particular activities or classes of activities,—
+  - (i) for the purpose of [section 95A(5)(b)(iv)](#DLM2416409) (to preclude public notification of an application for a resource consent for the activity):
+  - (ii) for the purpose of [section 95B(6)(b)(ii)](#DLM2416410) (to preclude limited notification of an application for a resource consent for the activity):
+- (b) prescribing, for the purpose of [section 95B(7)](#DLM2416410) (to limit who may be considered an affected person in respect of an application for a resource consent),—
+  - (i) particular activities or classes of activities, or the methods or criteria that a consent authority must use to identify particular activities or classes of activities:
+  - (ii) particular persons or classes of persons, or the methods or criteria that a consent authority must use to identify particular persons or classes of persons.
+
+(2) The Minister must not—
+
+- (a) make a recommendation for the purpose of subsection (1)(a)(i) unless the Minister is satisfied that the nature and likely effects of the activities are unlikely to warrant public notification of a relevant application or review in accordance with [section 95D](#DLM2416412); or
+- (b) make a recommendation for the purpose of subsection (1)(a)(ii) unless the Minister is satisfied that the nature and likely effects of the activities are unlikely to warrant limited notification of a relevant application or review in accordance with [section 95B(1) to (9)](#DLM2416410); or
+- (c) make a recommendation for the purpose of subsection (1)(b) unless the Minister is satisfied that the nature and likely effects of the activities referred to in subsection (1)(b)(i) are unlikely to warrant limited notification of a relevant application or review in accordance with [section 95B](#DLM2416410) to affected persons referred to in section 95B(8) other than persons or classes of persons referred to in subsection (1)(b)(ii).
+
+(3) In subsection (2), **relevant application or review**, in relation to an activity, means an application for a resource consent for the activity, a review of a resource consent for the activity, or an application to change or cancel a condition of a resource consent for the activity.
+
+(4) [Section 360(2) and (4)](#DLM239372) applies to regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 360H: inserted, on 18 October 2017, by [section 173](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669469) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -21957,7 +22641,7 @@ to determine the extent to which a coastal permit authorising occupation is requ
 
 (7) The Minister of Transport shall approve the draft coastal permit and any plan, with or without modification, but the proposed expiry date shall not be altered.
 
-(8) The Minister of Transport's decision, which shall be a coastal permit, shall be sent to the Minister of Conservation, the appropriate regional council, territorial authority, and port company before 31 March 1994; and that decision shall be final unless an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157), or proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, is made.
+(8) The Minister of Transport's decision, which shall be a coastal permit, shall be sent to the Minister of Conservation, the appropriate regional council, territorial authority, and port company before 31 March 1994; and that decision shall be final unless an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), or proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, is made.
 
 (9) The appropriate regional council shall ensure that a record of the coastal permit, as decided by the Minister of Transport, is available to the public as required under [section 35](#DLM233009).
 
@@ -23819,7 +24503,7 @@ A local authority is not required to comply with [clause 3](#DLM240695) to the e
 
 (1C) Subclause (1A) applies before the territorial authority—
 
-- (a) notifies the district plan, change, or variation under [clause 5](#DLM241208); or
+- (a) notifies the district plan, change, or variation under [clause 5](#DLM241213); or
 - (b) notifies a decision to use a collaborative planning process under [clause 38](#DLM7239171); or
 - (c) applies to the Minister for a direction under [section 80C](#DLM7236574) to enter the streamlined planning process.
 
@@ -24255,6 +24939,40 @@ Where submissions are made but no person indicates they wish to be heard, or the
 - Schedule 1 clause 10: replaced, on 1 October 2009, by [section 149(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 10(2)(ab): inserted, on 3 December 2013, for all purposes, by [section 84(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 10(4)(aaa): inserted, on 3 December 2013, for all purposes, by [section 84(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM7471386"></a>
+
+#### 10A Application to Minister for extension of time
+
+(1) A local authority must, before the time for making its decision under [clause 10](#DLM241242), apply to the Minister for an extension of the time for giving a decision under that clause if the local authority is unable, or is likely to be unable, to meet the requirement of clause 10(4)(a) (under which decisions must be given within 2 years of notification of a proposed policy statement or plan).
+
+(2) An application under subclause (1) must be in writing, and must set out—
+
+- (a) the reasons for the request for an extension; and
+- (b) the duration of the extension required.
+
+(3) Before applying for an extension, a local authority must take into account—
+
+- (a) the interests of any person who, in its opinion, may be directly affected by an extension; and
+- (b) the interests of the community in achieving adequate assessment of the effects of the proposed policy statement or plan or change to a policy statement or plan; and
+- (c) its duty under [section 21](#DLM232530) to avoid unreasonable delay.
+
+(4) The Minister—
+
+- (a) may decline or agree to an extension applied for under subclause (1); but
+- (b) in the case of a regional coastal plan, must consider the views of the Minister of Conservation before granting an extension.
+
+(5) The Minister must serve notice of his or her decision on the local authority.
+
+(6) If the Minister grants an extension, the local authority must give public notice of that extension.
+
+(7) This clause applies instead of [section 37](#DLM233046) if the time limit prescribed by [clause 10(4)(a)](#DLM241242) is to be extended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10A: inserted, on 18 October 2017, by [section 174(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669475) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -25925,7 +26643,13 @@ The function of every panel is—
 - (d) [section 41](#DLM233079) (which provides for the application of certain provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130)):
 - (e) [section 41A](#DLM233082) (which relates to the control of hearings):
 - (f) [section 41B](#DLM233084) (which provides for the giving of directions as to the time for providing evidence in relation to a hearing):
-- (g) [section 41C](#DLM233086) (which sets out the directions and requests that may be given before or at a hearing), except section 41C(4).
+- (g) [section 41C](#DLM233086) (which sets out the directions and requests that may be given before or at a hearing), except section 41C(4):
+- (h) [section 41D](#DLM7471354) (which provides for submissions to be struck out before or at a hearing).
+
+(1A) If a panel exercises a power under [section 41D](#DLM7471354),—
+
+- (a) a person whose submission is struck out has a right to objection under [section 357](#DLM239342) as if the references in that section to an authority were references to the panel; and
+- (b) [sections 357C to 358](#DLM239360) apply to the panel as the body to which the objection is made under [section 357](#DLM239342).
 
 (2) A panel may exercise the powers conferred by [clause 8AA](#DLM241229), except that in clause 8AA(2) to (6) the references to a local authority are to be read as references to a panel.
 
@@ -25936,6 +26660,8 @@ The function of every panel is—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 70: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 1 clause 70(1)(h): inserted, on 18 October 2017, by [section 174(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669475) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 1 clause 70(1A): inserted, on 18 October 2017, by [section 174(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669475) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -28144,7 +28870,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Te Kawerau ā Maki Claims Settlement Act 2015: inserted, on 15 September 2015, by [section 40(2)](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055390) of the Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75).
 - Schedule 11 Te Rarawa Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 135(2)](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577847) of the Te Rarawa Claims Settlement Act 2015 (2015 No 79).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
-- Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
+- Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155854) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
 - Schedule 11 Waitaha Claims Settlement Act 2013: inserted, on 13 June 2013, by [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523) of the Waitaha Claims Settlement Act 2013 (2013 No 38).
 
 </details>
@@ -28458,11 +29184,15 @@ An amendment made by the amendment Act does not apply to any proceeding lodged w
 
 see section 2
 
+<a id="LMS47865"></a>
+
 #### 1 Title
 
 (1) This Act is the [Resource Management Amendment Act 2003](../2003/23-resource-management-amendment-act-2003.md#DLM194996).
 
 (2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
+
+<a id="LMS47866"></a>
 
 #### 2 Commencement
 
@@ -28470,21 +29200,33 @@ see section 2
 
 (2) The rest of this Act comes into force on 1 August 2003.
 
+<a id="LMS47873"></a>
+
 ## Part 2 Amendments and repeals of other enactments, transitional provisions, and savings
 
+<a id="LMS47872"></a>
+
 ### Subpart 3 Transitional and savings provisions
+
+<a id="LMS47867"></a>
 
 #### 109 Transitional provisions relating to New Zealand coastal policy statements
 
 Despite sections 62(3), 67(2), and 75(2) of the principal Act (as substituted by this Act), a regional policy statement or a plan in force on the date of the commencement of this section does not need to give effect to a New Zealand coastal policy statement, but must not be inconsistent with it.
 
+<a id="LMS47868"></a>
+
 #### 110 Transitional provisions for restricted discretionary activities
 
 If on the date of commencement of this section a plan or proposed plan includes any rule specifying an activity as a discretionary activity and restricting any discretion under section 68(3B) or section 76(3B) of the principal Act, an application for that activity must be treated as an application for a restricted discretionary activity.
 
+<a id="LMS47869"></a>
+
 #### 111 Transitional provisions for certain rules
 
 Despite sections 68(5)(e) and 76(4)(e) of the principal Act (as repealed and substituted by this Act), a rule included in accordance with those provisions before the commencement of this section is to be treated as if those provisions had not been repealed and substituted.
+
+<a id="LMS47870"></a>
 
 #### 112 Continuation and completion of matters under principal Act
 
@@ -28507,6 +29249,8 @@ the continuation and completion of that matter (including any rights of appeal) 
 
 (6) For the purposes of this section, an appeal includes a reference to, or an inquiry by, the Environment Court.
 
+<a id="LMS47871"></a>
+
 #### 113 Exercise of authority granted under Historic Places Act 1993
 
 (1) An authority given under section 9F, section 9H, or section 9L of the Historic Places Act 1954, or section 44, section 46, or section 48 of the Historic Places Act 1980 that has not been wholly or partially exercised on or before the date of commencement of this section lapses.
@@ -28519,17 +29263,25 @@ the continuation and completion of that matter (including any rights of appeal) 
 
 see section 2
 
+<a id="LMS47874"></a>
+
 #### 1 Title
 
 (1) This Act is the [Resource Management (Energy and Climate Change) Amendment Act 2004](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237583).
 
 (2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
 
+<a id="LMS47877"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS47875"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS47876"></a>
 
 #### 3 Purpose
 
@@ -28543,7 +29295,11 @@ The purpose of this Act is to amend the principal Act—
   - (i) to plan for the effects of climate change; but
   - (ii) not to consider the effects on climate change of discharges into air of greenhouse gases.
 
+<a id="LMS47880"></a>
+
 ## Part 2 Amendments to principal Act and transitional provisions
+
+<a id="LMS47878"></a>
 
 #### 8 Transitional provision relating to applications made before commencement of Act
 
@@ -28556,6 +29312,8 @@ The purpose of this Act is to amend the principal Act—
 
 (3) For the purposes of subsection (1), an application is made, or a notice is given, on the day on which the local authority receives the application, or the notice is given, in accordance with the requirements of the principal Act.
 
+<a id="LMS47879"></a>
+
 #### 9 Transitional provision relating to rules made before commencement of Act
 
 On the commencement of this Act, an existing rule or part of a rule in a regional plan that controls the discharge into air of greenhouse gases solely for its effects on climate change is revoked.
@@ -28566,17 +29324,23 @@ On the commencement of this Act, an existing rule or part of a rule in a regiona
 
 see section 2
 
+<a id="LMS47881"></a>
+
 #### 1 Title
 
 (1) This Act is the [Resource Management (Foreshore and Seabed) Amendment Act 2004](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320711).
 
 (2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
 
+<a id="LMS47882"></a>
+
 #### 2 Commencement
 
 (1) This section and sections 3, 13, 27, 28, 33, 34, 35, 42, and 43 come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on 17 January 2005.
+
+<a id="LMS47883"></a>
 
 #### 40 Continuation and completion of applications, etc, under principal Act
 
@@ -28589,6 +29353,8 @@ see section 2
 
 (3) However, a submission, request, or application made under section 85B(1) in relation to a rule in a plan or a proposed plan must be undertaken in accordance with the principal Act as amended by this Act.
 
+<a id="LMS47884"></a>
+
 #### 41 Continuation and completion of appeals, etc, under principal Act
 
 (1) If, before the commencement of this section, an appeal has been lodged or an objection made, the continuation and completion of that appeal or objection must be in accordance with the principal Act as if this Act had not been enacted.
@@ -28598,6 +29364,8 @@ see section 2
 (3) If, before 17 January 2005, an application for a subdivision consent has been made, the continuation and completion of all proceedings in relation to that subdivision, including the approval and deposit of a survey plan, must be in accordance with the principal Act as if this Act had not been enacted.
 
 (4) If, before 17 January 2005, a declaration, enforcement, or abatement action under Part 12 of the principal Act has been commenced, the continuation and completion of that action (including any appeals) must be in accordance with the principal Act as if this Act had not been enacted.
+
+<a id="LMS47886"></a>
 
 #### 42 Coastal permits relating to public foreshore and seabed
 
@@ -28618,6 +29386,8 @@ see section 2
 
 (4) Despite section 17 of the Foreshore and Seabed Act 2004, a right of renewal under an authorisation referred to in subsection (3) does not apply.
 
+<a id="LMS47887"></a>
+
 #### 43 Activities carried out without authorisation
 
 If an activity that involves an occupation of land in, or the removal of sand, shingle, shell, or other natural material from, the public foreshore and seabed is being carried out without an authorisation granted by the relevant local authority, as the land owner, section 12(2) of the principal Act does not apply until 1 January 2008.
@@ -28628,11 +29398,15 @@ If an activity that involves an occupation of land in, or the removal of sand, s
 
 see section 2
 
+<a id="LMS47888"></a>
+
 #### 1 Title
 
 (1) This Act is the [Resource Management Amendment Act 2005](../2005/87-resource-management-amendment-act-2005.md#DLM359901).
 
 (2) In this Act, the Resource Management Act 1991 is called “the principal Act”.
+
+<a id="LMS47889"></a>
 
 #### 2 Commencement
 
@@ -28653,6 +29427,8 @@ see section 2
 - (b) section 115(2) to (4):
 - (c) section 117.
 
+<a id="LMS47890"></a>
+
 #### 3 Purpose
 
 The purpose of this Act is to amend the Resource Management Act 1991
@@ -28665,6 +29441,8 @@ The purpose of this Act is to amend the Resource Management Act 1991
   - (v) consultation with iwi and resource planning by iwi; and
   - (vi) the allocation of natural resources; and
 - (b) to make related and other amendments of a minor or technical nature.
+
+<a id="LMS47891"></a>
 
 #### 131 Transitional provisions relating to provisions of principal Act
 
@@ -28703,6 +29481,8 @@ The purpose of this Act is to amend the Resource Management Act 1991
 
 (10) Any material incorporated into a plan by reference before the commencement of this Act is treated as if it had been incorporated under clause 30 of Schedule 1 of the principal Act, and clauses 31 to 35 of Schedule 1 of the principal Act apply accordingly, with any necessary modifications.
 
+<a id="LMS47892"></a>
+
 #### 133 Transitional provision for service of notice
 
 (1) Subsection (2) applies—
@@ -28715,9 +29495,13 @@ The purpose of this Act is to amend the Resource Management Act 1991
 - (a) that such an application does not need to be notified; or
 - (b) that notice of such an application does not need to be served.
 
+<a id="LMS47893"></a>
+
 #### 134 Transitional provision on allocation plans
 
 The enactment of section 30(1)(fa) and (fb) and (4) of the principal Act by this Act has no effect on any plan made before the day after the date on which this Act receives the Royal assent.
+
+<a id="LMS47894"></a>
 
 #### 135 Transitional provisions relating to regulations made under provisions of principal Act
 
@@ -28731,21 +29515,33 @@ The enactment of section 30(1)(fa) and (fb) and (4) of the principal Act by this
 
 see section 2
 
+<a id="LMS47895"></a>
+
 #### 1 Title
 
 This Act is the [Resource Management (Simplifying and Streamlining) Amendment Act 2009](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218400).
+
+<a id="LMS47896"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 October 2009.
 
+<a id="LMS47897"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Resource Management Act 1991.
 
+<a id="LMS47911"></a>
+
 ## Part 2 Transitional provisions and amendments to other enactments
 
+<a id="LMS47910"></a>
+
 ### Subpart 1 Transitional provisions
+
+<a id="LMS47898"></a>
 
 #### 151 Legal effect of rules
 
@@ -28755,6 +29551,8 @@ This Act amends the Resource Management Act 1991.
 - (b) a rule in a change, if the change was notified under clause 26(b) of Schedule 1 of the principal Act before 1 October 2009.
 
 (2) The legal effect of the rule must be determined as if the amendments made by this Act had not been made.
+
+<a id="LMS47900"></a>
 
 #### 152 Existing rules providing for protection of trees
 
@@ -28776,13 +29574,19 @@ This Act amends the Resource Management Act 1991.
 
 (5) In this section, **urban environment** has the meaning given in section 76(4B) of the principal Act.
 
+<a id="LMS47901"></a>
+
 #### 153 National environmental standards
 
 The amendments made by this Act apply to a national environmental standard whether the standard was in force before or after the commencement of this section.
 
+<a id="LMS47902"></a>
+
 #### 154 National policy statements
 
 The amendments made by this Act apply to a national policy statement whether the statement was issued before or after the commencement of this section.
+
+<a id="LMS47903"></a>
 
 #### 155 Proposals of national significance called in
 
@@ -28793,6 +29597,8 @@ The amendments made by this Act apply to a national policy statement whether the
 - (c) had not proceeded to the stage at which no further appeal was possible.
 
 (2) The application, notice of requirement, or request must be determined as if the amendments made by this Act had not been made.
+
+<a id="LMS47904"></a>
 
 #### 156 Restricted coastal activities
 
@@ -28813,6 +29619,8 @@ The amendments made by this Act apply to a national policy statement whether the
 
 (4) The application or review must be determined as if the amendments made by this Act had not been made.
 
+<a id="LMS47905"></a>
+
 #### 157 Notices of requirement
 
 (1) Subsection (2) applies to a requirement for a designation or heritage order if, immediately before the commencement of this section,—
@@ -28828,6 +29636,8 @@ The amendments made by this Act apply to a national policy statement whether the
 (2) The requirement must be determined as if the amendments made by this Act had not been made.
 
 (3) Subsections (1) and (2) also apply as if a requirement to alter a designation or heritage order were a requirement for a designation or heritage order.
+
+<a id="LMS47906"></a>
 
 #### 158 Enforcement proceedings
 
@@ -28852,6 +29662,8 @@ The amendments made by this Act apply to a national policy statement whether the
 
 </details>
 
+<a id="LMS47907"></a>
+
 #### 159 Outstanding applications for resource consent where further information requested
 
 (1) A consent authority must determine that an application for a resource consent has lapsed if—
@@ -28863,6 +29675,8 @@ The amendments made by this Act apply to a national policy statement whether the
   - (ii) the date on which the request was made.
 
 (2) An application that is lodged again with a consent authority after lapsing under subsection (1) must be treated for the purposes of the principal Act as if it were a new application for a resource consent.
+
+<a id="LMS47908"></a>
 
 #### 160 Applications and matters lodged before commencement
 
@@ -28883,6 +29697,8 @@ The amendments made by this Act apply to a national policy statement whether the
 (3) The application or matter must be determined as if the amendments made by this Act had not been made.
 
 (4) This section is subject to sections 156 and 159.
+
+<a id="LMS47909"></a>
 
 #### 161 Certain proposed policy statements or plans, changes, and variations publicly notified before commencement
 
@@ -28917,7 +29733,7 @@ Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
-Resource Legislation Amendment Act 2017 (2017 No 15): [Part 1 subpart 1](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669139), [section 188](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501)
+Resource Legislation Amendment Act 2017 (2017 No 15): [Part 1 subpart 1](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669139), [Part 1 subpart 2](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669357), [section 188](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669501)
 
 Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100): [section 41](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680095)
 
@@ -28937,7 +29753,7 @@ Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicia
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(b),(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Hineuru Claims Settlement Act 2016 (2016 No 33): [section 46](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491800)
 
@@ -29097,7 +29913,7 @@ Ngati Ruanui Claims Settlement Act 2003 (2003 No 20): [section 107](../2003/20-n
 
 Local Government Act 2002 (2002 No 84): [sections 262](../2002/84-local-government-act-2002.md#DLM174088), 266
 
-Te Uri o Hau Claims Settlement Act 2002 (2002 No 36): [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024)
+Te Uri o Hau Claims Settlement Act 2002 (2002 No 36): [section 74](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155854)
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
