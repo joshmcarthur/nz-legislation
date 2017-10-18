@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 18 October 2017
 
 **Assent:** 22 July 1991
 
@@ -2595,7 +2595,7 @@ all situated in the Mercury Islands.
 
 (3) If the Minister of Conservation determines the proposed mining activities to be significant mining activities,—
 
-- (a) he or she must ensure that the application is publicly notified in accordance with [section 49](../1987/65-conservation-act-1987.md#DLM106907) of the Conservation Act 1987 as if the application were required to be publicly notified under that Act; and
+- (a) he or she must ensure that the application is publicly notified in accordance with [section 49](../1987/65-conservation-act-1987.md#DLM106907) of the Conservation Act 1987 as if the application were an application for a concession that is required to be publicly notified under that Act; and
 - (b) [section 49](../1987/65-conservation-act-1987.md#DLM106907) of that Act applies with the necessary modifications; and
 - (c) the Director-General of Conservation must perform the duties required by that section as if the application were a proposal, including sending a recommendation and summary of objections and comments received to the Minister of Conservation and, if the application relates to a matter to which [section 61(1AA)](#DLM246714) applies, to the Minister.
 
@@ -2604,6 +2604,7 @@ all situated in the Mercury Islands.
 <details><summary>Amendment history</summary>
 
 - Section 61C: inserted, on 24 May 2013, by [section 42](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756252) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61C(3)(a): amended, on 18 October 2017, by [section 206(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132729) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -5257,6 +5258,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 206](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132729)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
