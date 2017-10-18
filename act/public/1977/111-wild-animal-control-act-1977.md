@@ -9,15 +9,15 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 18 October 2017
 
 **Assent:** 23 December 1977
 
 **Commencement:** 23 December 1977
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -594,7 +594,7 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 
 (3) Before giving a notice under subsection (2), the Minister shall,—
 
-- (a) in any case where the notice does anything specified in any of paragraphs (a) to (d) of that subsection, publicly notify the intention to give the notice; and, in that case, [section 49](../1987/65-conservation-act-1987.md#DLM106907) of the Conservation Act 1987 shall apply with any necessary modifications:
+- (a) in any case where the notice does anything specified in any of paragraphs (a) to (d) of that subsection, publicly notify the intention to give the notice; and, in that case, [section 49](../1987/65-conservation-act-1987.md#DLM106907) of the Conservation Act 1987 shall apply with any necessary modifications as if the giving of the notice under subsection (2) were an exercise of power under that Act:
 - (b) in every case, have regard to—
   - (i) whether feral deer of the same species are already established in the area concerned; and
   - (ii) whether deer-induced modification of the environment is likely to differ from the modification of the environment caused by introduced animal species that are already present; and
@@ -637,6 +637,7 @@ shall remain the property of the owner if that deer is identified in accordance 
 
 - Section 12A: substituted, on 25 November 1994, by [section 5(1)](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341468) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12A(2A): inserted, on 1 October 1997, by [section 7(1)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413172) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 12A(3)(a): amended, on 18 October 2017, by [section 207(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132730) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 12A(8): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 12A(8): amended, on 7 May 1999, by [section 4](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25230) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 12A(11): added, on 1 October 1997, by [section 7(2)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413172) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
@@ -1534,13 +1535,15 @@ This is a reprint of the Wild Animal Control Act 1977 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 207](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132730)
 
 Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
