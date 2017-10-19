@@ -10,7 +10,13 @@ gazetted: "2017-07-27"
 
 # Local Government Members (2017/18) (Local Authorities) Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2017-07-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2017-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 October 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002, and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -86,12 +92,21 @@ In this determination, **hearing** means—
   - (i) a resource consent application under [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of Part 2 of HASHA; or
   - (ii) a request for a plan change or for a variation to a proposed plan under [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of Part 2 of HASHA; or
 - (b) a hearing arising from a resource consent application made under [section 88](../../../act/public/1991/69-resource-management-act-1991.md#DLM233858) of the RMA; or
+- (ba) a meeting for determining a resource consent application without a formal hearing; or
 - (c) a hearing arising from a notice of requirement (including one initiated by the local authority); or
 - (d) a pre-hearing meeting held under [section 99](../../../act/public/1991/69-resource-management-act-1991.md#DLM234338) of the RMA in relation to a hearing referred to in paragraph (b) or (c); or
-- (e) a hearing of submissions as part of the process of the preparation of a district or regional plan or regional policy statement; or
-- (f) a hearing relating to a request for a change to a district or regional plan or policy statement (including one requested by the local authority or a board); or
+- (e) a hearing as part of the process of the preparation, change, variation, or review of a district or regional plan or regional policy statement; or
+- (f) *\[Revoked\]*
 - (g) a mediation hearing in the Environment Court as part of an appeal from a decision of a local authority; or
 - (h) a hearing on an objection against a charge fixed by a local authority under [section 36](../../../act/public/1991/69-resource-management-act-1991.md#DLM233023) of the RMA.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(ba): inserted (with effect on 1 July 2017), on 19 October 2017, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+- Clause 5(e): replaced (with effect on 1 July 2017), on 19 October 2017, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+- Clause 5(f): revoked (with effect on 1 July 2017), on 19 October 2017, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+
+</details>
 
 <a id="DLM7359841"></a>
 
@@ -105,7 +120,15 @@ In this determination, **hearing time** means the time spent—
 - (d) determining a resource consent application where a formal hearing does not take place; and
 - (e) up to a maximum of the aggregate of the time referred to in paragraphs (a) and (b),—
   - (i) preparing for a hearing; and
-  - (ii) participating in an inspection of a site for the purposes of a hearing, other than an official group site inspection under paragraph (c).
+  - (ii) participating in an inspection of a site for the purposes of a hearing, other than an official group site inspection under paragraph (c); and
+- (f) writing a decision arising from a hearing or communicating for the purpose of the written decision.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(e)(ii): amended (with effect on 1 July 2017), on 19 October 2017, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+- Clause 6(f): inserted (with effect on 1 July 2017), on 19 October 2017, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+
+</details>
 
 ### Entitlement to remuneration, allowances, and hearing fees
 
@@ -382,7 +405,7 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
-| Chairperson | 100,750 |
+| Chairperson | 97,048 |
 | Deputy Chairperson | 44,158 |
 | Committee Chairperson (4) | 44,158 |
 | Councillor | 36,798 |
@@ -440,7 +463,7 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 | Portfolio Leader (1) | 76,295 |
 | Chairperson, Hutt Valley Flood Management Subcommittee and Portfolio Leader | 79,631 |
 | Committee Chairperson, Chief Executive Employment Review Committee | 76,295 |
-| Chairperson, Wairarapa Committee | 76,925 |
+| Chairperson, Wairarapa Committee | 76,295 |
 | Councillor | 63,691 |
 
 |  |
@@ -462,6 +485,13 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 | --- |
 | **Chairperson car** |
 | N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 Southland Regional Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+- Schedule Part 1 Wellington Regional Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+
+</details>
 
 <a id="DLM7359955"></a>
 
@@ -2225,7 +2255,7 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
-| Mayor | 110,080 |
+| Mayor | 106,229 |
 | Deputy Mayor | 46,440 |
 | Committee Chairperson (3) | 42,106 |
 | Councillor with external appointment (3) | 35,295 |
@@ -2479,7 +2509,7 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
-| Mayor | 114,317 |
+| Mayor | 114,489 |
 | Deputy Mayor | 53,493 |
 | Committee Chairperson (4) | 40,525 |
 | Councillor | 32,420 |
@@ -2747,8 +2777,14 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 | --- | --- |
 | Mayor | 112,014 |
 | Deputy Mayor | 42,051 |
-| Chairperson (4) | 38,402 |
-| Deputy Chairperson (4) | 33,945 |
+| Chair, Strategy and Finance Committee | 38,402 |
+| Chair, Property and Community Services Committee | 38,402 |
+| Chair, Infrastructure and Special Projects Committee | 38,402 |
+| Chair, Forestry Joint Committee | 38,402 |
+| Deputy Chair, Strategy and Finance Committee | 33,945 |
+| Deputy Chair, Property and Community Services Committee | 33,945 |
+| Deputy Chair, Infrastructure and Special Projects Committee | 33,945 |
+| Deputy Chair, Forestry Joint Committee | 33,945 |
 | Councillor | 32,420 |
 
 |  |
@@ -2781,6 +2817,14 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 | **Mayoral car** |
 | Private use |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 Thames–Coromandel District Council: amended (with effect on 5 September 2017), on 19 October 2017, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+- Schedule Part 2 Waipa District Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+- Schedule Part 2 Whanganui District Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+
+</details>
+
 Dated at Wellington this 19th day of July 2017.
 
 Fran Wilde,<br>Chairperson.
@@ -2792,6 +2836,10 @@ Len Cook,<br>Member.
 <a id="DLM7360418"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -2826,6 +2874,28 @@ Because of the highly technical and legal nature of plans considered under the [
 
 This determination clarifies that when a member is acting in the role of mayor or regional council chairperson during a period when the mayor’s or chairperson’s salary and allowances are not being paid, the member must be paid the remuneration and allowances of the mayor or chairperson instead of the person’s usual remuneration or allowances. The Authority considers that a member formally acting as a mayor or chairperson assumes the responsibilities of the role and should receive the total remuneration attached to it for the period concerned.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 July 2017.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Members (2017/18) (Local Authorities) Determination 2017 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) (LI 2017/278)
