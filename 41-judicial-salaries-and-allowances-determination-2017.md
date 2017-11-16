@@ -10,9 +10,9 @@ gazetted: "2017-03-02"
 
 # Judicial Salaries and Allowances Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/41/en/2017-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/41-judicial-salaries-and-allowances-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/41/en/2017-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2017
+**Version as at:** 16 November 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Judicial Salaries and Allowances Determination 2017: expired, on 30 September 2017, by [clause 3](#DLM7125806).
+- Judicial Salaries and Allowances Determination 2017: revoked (with effect on 1 October 2017 and after expiring on 30 September 2017), on 16 November 2017, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md) of the Judicial Salaries and Allowances (2017/18) Determination 2017 (LI 2017/280).
 
 </details>
 
@@ -193,5 +193,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Salaries and Allowances (2017/18) Determination 2017 (LI 2017/280): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md)
 
 Judicial Salaries and Allowances Determination 2017 (LI 2017/41): [clause 3](#DLM7125806)
