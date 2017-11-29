@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2017-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2017
+**Version as at:** 29 November 2017
 
 Michael Hardie Boys, Governor General
 
@@ -4116,7 +4116,7 @@ where—
 - (aa) any tobacco products, that is, any goods specified in headings 24.02, 24.03, 99.60 and 99.65 of the Excise and Excise-equivalent Duties Table (as defined by [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act); or
 - (ab) any alcoholic beverages, that is any goods specified in headings 22.03, 22.04, 22.05, 22.06, 22.08, 99.10, 99.20, 99.25, 99.30, 99.45, and 99.50 of the Excise and Excise-equivalent Duties Table (as defined by [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act); or
 - (a) any goods in respect of which a cause of forfeiture has arisen under the Act; or
-- (b) goods on which a determination under the [Dumping and Countervailing Duties Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) has been made, except with the permission of the Minister of Commerce.
+- (b) goods on which a determination under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) has been made, except with the permission of the Minister of Commerce.
 
 <details><summary>Amendment history</summary>
 
@@ -4126,6 +4126,7 @@ where—
 - Regulation 70(3)(aa): amended, on 24 June 2014, by [regulation 18](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089862) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 70(3)(ab): inserted, on 1 September 2007, by [regulation 4](../2007/225-customs-and-excise-amendment-regulations-2007.md#DLM445317) of the Customs and Excise Amendment Regulations 2007 (SR 2007/225).
 - Regulation 70(3)(ab): amended, on 24 June 2014, by [regulation 18](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089862) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 70(3)(b): amended, on 29 November 2017, by [section 26(2)](../../../act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 
 </details>
 
@@ -5504,6 +5505,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): [section 26(2)](../../../act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144)
 
 [Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017](../2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md#DLM7252800) (LI 2017/114)
 
