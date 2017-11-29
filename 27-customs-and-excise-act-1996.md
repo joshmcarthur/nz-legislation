@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 29 November 2017
 
 **Assent:** 4 June 1996
 
@@ -42,7 +42,7 @@ An Act to—
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): this Act brought into force, on 1 October 1996, by the [Customs and Excise Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md#DLM220011) (SR 1996/229).
+- Section 1(2): this Act brought into force, on 1 October 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md#DLM220011) of the Customs and Excise Act Commencement Order 1996 (SR 1996/229).
 
 </details>
 
@@ -218,7 +218,7 @@ are within that Customs controlled area or are being carried on such a craft fro
 - (a) excise duty and excise-equivalent duty imposed under [Part 7](#DLM378607):
 - (b) a duty imposed under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767):
 - (ba) provisional safeguard duty, safeguard duty, and extended safeguard duty imposed under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400):
-- (c) a duty imposed pursuant to [sections 14](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138348), [16](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138364), [17](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138371), [17A](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138384), or [17B](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138386) of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of [section 18](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138388) or [section 19](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138392) of that Act:
+- (c) a duty imposed pursuant to the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947):
 - (d) a duty or tax imposed by [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985:
 - (e) levies imposed by [section 213(2)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) of the Accident Compensation Act 2001:
 - (f) levies imposed by the [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753)
@@ -399,7 +399,7 @@ are within that Customs controlled area or are being carried on such a craft fro
 - Section 2(1) **Customs seal** paragraph (a): amended, on 8 December 2009, by [section 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) **dangerous item**: inserted, on 6 March 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 2(1) **duty** paragraph (ba): inserted, on 12 November 2014, by [section 29(2)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
-- Section 2(1) **duty** paragraph (c): amended, on 22 November 2006, by [section 6(2)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- Section 2(1) **duty** paragraph (c): replaced, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 2(1) **duty** paragraph (e): added, on 1 July 2003, by [section 13(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198344) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 2(1) **duty** paragraph (e): amended, on 1 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 2(1) **duty** paragraph (f): added, on 1 October 2008, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
@@ -825,7 +825,7 @@ The purpose of [sections 19B to 19H](#DLM378177) is to enable an area to be lice
 
 (2) [Section 14](#DLM378166) (revocation or suspension of licence) applies to a licence for a CASE that is granted under [section 12(1)](#DLM378164) (as applied by [section 19C(2)](#DLM378179)) as if it were a licence for a Customs controlled area.
 
-(3) However, for the purposes of subsection (2), [section 14(1)(b)](#DLM378166) must be read as if for the words “any of the purposes described in paragraphs (a) to (f) of [section 10](#DLM378162) for which the area is licensed” there were substituted the words “the purpose in [section 19B](#DLM378172) (whether or not it is used for any other purpose)”.
+(3) However, for the purposes of subsection (2), [section 14(1)(b)](#DLM378166) must be read as if for the words “any of the purposes described in paragraphs (a) to (f) of [section 10](#DLM378162) for which the area is licensed” there were substituted the words “the purpose in [section 19B](#DLM378177) (whether or not it is used for any other purpose)”.
 
 <details><summary>Amendment history</summary>
 
@@ -2752,17 +2752,11 @@ The explanatory note of an Order in Council made under [section 54(2)](#DLM37846
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2018-01-01
+2020-01-01
 
-[Customs Import Prohibition (Southern Bluefin Tuna) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/198-customs-import-prohibition-southern-bluefin-tuna-order-2016.md)
+[Customs Import Prohibition (Trout) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/165-customs-import-prohibition-trout-order-2018.md)
 
-This order is revoked at the close of 31 December 2017 unless it is earlier confirmed by Act of Parliament.
-
-2018-07-01
-
-[Customs Import Prohibition (High-power Laser Pointers) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md)
-
-This order is revoked at the close of 30 June 2018 unless it is earlier confirmed by an Act of Parliament.
+This order is revoked at the close of 31 December 2019 unless it is earlier confirmed by Act of Parliament.
 
 2019-01-01
 
@@ -2803,6 +2797,12 @@ expires 3 years after the date on which it comes into force
 [Customs Import Prohibition (High-power Laser Pointers) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md)
 
 If this order is confirmed, it will expire on the close of 29 February 2020 unless it is revoked or extended before then.
+
+2021-09-30
+
+[Customs Import Prohibition (Trout) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/165-customs-import-prohibition-trout-order-2018.md)
+
+If this order is confirmed, it will expire on the close of 29 September 2021 unless it is revoked or extended before then.
 
 <a id="DLM378465"></a>
 
@@ -3240,7 +3240,7 @@ Without limiting the power to make regulations conferred by [section 286](#DLM38
 
 #### 68B Exemption for alcohol manufactured for personal use
 
-[Section 68](#DLM2642605) does not apply to the manufacture of beer, wine, or spirits in an individual's private house or dwelling place, but only if and as long as the beer, wine, or spirits are manufactured exclusively for the individual's personal use and not for sale or other disposition to any other person.
+[Section 68](#DLM378608) does not apply to the manufacture of beer, wine, or spirits in an individual's private house or dwelling place, but only if and as long as the beer, wine, or spirits are manufactured exclusively for the individual's personal use and not for sale or other disposition to any other person.
 
 <details><summary>Amendment history</summary>
 
@@ -3847,6 +3847,12 @@ Applies to section 79AD only. Section 79AD of this Act (as inserted by section 5
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2020-01-01
+
+[Excise and Excise-equivalent Duties Table (Motor Spirits) Amendment Order 2018](../../../secondary-legislation/pco-drafted/2018/136-excise-and-excise-equivalent-duties-table-motor-spirits-amendment-order-2018.md#LMS71444)
+
+This Order revoked on close of 31 December 2019, unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 80: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -4424,12 +4430,13 @@ the chief executive shall be taken to have surrendered the charge to the Officia
 
 (3) In any case where the chief executive considers that undue hardship would result from the payment of duty as required by this section, the chief executive may, subject to such conditions as he or she may think fit to impose, direct the release of the goods from the control of the Customs and accept payment of duty by instalment over a specified period.
 
-(4) Subsection (3) does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
+(4) Subsection (3) does not apply to duties imposed under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 1966 No 19 s 155
 
 <details><summary>Amendment history</summary>
 
+- Section 102(4): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 102(4): amended, on 12 November 2014, by [section 29(3)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 
 </details>
@@ -4612,13 +4619,14 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 (4) A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-(5) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
+(5) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 1966 No 19 ss 168, 173; 1977 No 85 s 31; 1986 No 182 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 113(3): substituted, on 27 September 2001, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/61-customs-and-excise-amendment-act-2001.md) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 113(5): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 113(5): amended, on 12 November 2014, by [section 29(4)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 113(5): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
@@ -4669,7 +4677,7 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 - (a) any sum secured by way of deposit of money must be retained by the Crown; or
 - (b) any sum otherwise so secured must be paid to the Crown by the importer within 10 working days after the expiry of that period or such longer period as the chief executive may allow, and on such payment the security shall be released.
 
-(7) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
+(7) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 (8) This section does not apply to any goods that are, by regulations made under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), declared to be goods to which this section does not apply.
 
@@ -4678,6 +4686,7 @@ Money refunded by the Customs in error of fact or law is recoverable by action a
 <details><summary>Amendment history</summary>
 
 - Section 116(3A): inserted, on 6 April 2012, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 116(7): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 116(7): amended, on 12 November 2014, by [section 29(5)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 116(7): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
@@ -4712,7 +4721,7 @@ the chief executive may, for the purposes of this section, if he or she thinks f
 
 (7) Where under this section drawback is allowed to any person, the chief executive may, in his or her discretion, apply the whole or any part of the sum allowed towards the payment of any duty that is payable by that person.
 
-(8) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
+(8) Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) or under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400).
 
 (9) This section does not apply to any goods that are, by regulations made under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767), declared to be goods to which this section does not apply.
 
@@ -4720,6 +4729,7 @@ the chief executive may, for the purposes of this section, if he or she thinks f
 
 <details><summary>Amendment history</summary>
 
+- Section 117(8): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 117(8): amended, on 12 November 2014, by [section 29(6)](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 117(8): amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
@@ -5006,7 +5016,7 @@ In this Part,—
   - (i) as a result of the error or omission, an amount of duty payable under this Act has not been paid or declared for payment or would not have been paid or declared for payment; or
   - (ii) the entry is otherwise materially incorrect.
 
-(2) The penalty notice may require the person to pay to the chief executive by way of penalty and in addition to the duty payable under this Act (if any) the amount referred to in [section 128B(1)](#DLM378923).
+(2) The penalty notice may require the person to pay to the chief executive by way of penalty and in addition to the duty payable under this Act (if any) the amount referred to in [section 128B(1)](#DLM4415847).
 
 (3) Within 20 working days after the date on which the penalty notice is issued by the chief executive under subsection (1) (the **due date**), the person to whom it was issued—
 
@@ -5015,7 +5025,7 @@ In this Part,—
 
 (4) However, [section 129(2)](#DLM378931) applies if the person to whom the penalty notice was issued requests the chief executive to review the decision to issue the notice under subsection (3)(b).
 
-(5) The amount of the penalty, including any additional penalty imposed under [section 128C](#DLM378923), constitutes a debt due to the Crown and is recoverable by the chief executive in a court of competent jurisdiction.
+(5) The amount of the penalty, including any additional penalty imposed under [section 128C](#DLM4415848), constitutes a debt due to the Crown and is recoverable by the chief executive in a court of competent jurisdiction.
 
 (6) A person who pays the amount of the penalty, or for whom that amount is paid, is not liable to prosecution for an offence in relation to the error or omission and the goods in relation to which the error or omission occurred are not liable to seizure under this Act.
 
@@ -5468,7 +5478,7 @@ A Customs officer or other person in charge of any craft employed in the service
 
 (5) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power conferred by subsection (1)(d).
 
-(6) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379911) of this Act.
+(6) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
 
 1966 No 19 s 205(1), (2); 1983 No 41 s 12
 
@@ -5499,7 +5509,7 @@ for the purpose of performing any function or exercising any power that the offi
 
 (3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the power conferred by subsection (1)(d).
 
-(4) Despite subsection (3), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379911) of this Act.
+(4) Despite subsection (3), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
 
 1966 No 19 s 206; 1983 No 41 s 13
 
@@ -5607,7 +5617,7 @@ may stop the vehicle and search it and may detain the vehicle for such period as
 
 (6) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of a search undertaken under this section.
 
-(7) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379911) of this Act.
+(7) Despite subsection (5), [sections 125(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2136824), [131(5)(f)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838), and [133](../2012/24-search-and-surveillance-act-2012.md#DLM2136839), and [subparts 6](../2012/24-search-and-surveillance-act-2012.md#DLM2136860) and [8](../2012/24-search-and-surveillance-act-2012.md#DLM2136883) of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under [section 225](#DLM379912) of this Act.
 
 1966 No 19 s 215
 
@@ -7605,7 +7615,7 @@ the person so acting and the person in charge of the craft each commits an offen
 (1) Every person commits an offence who—
 
 - (a) fails to comply with subsection (1) or subsection (4) of [section 18](#DLM378170) (which relates to Customs facilities in Customs controlled areas):
-- (ab) fails to comply with subsection (1) or subsection (3) of [section 19H](#DLM378172) (which relates to Customs facilities in CASEs):
+- (ab) fails to comply with subsection (1) or subsection (3) of [section 19H](#DLM378189) (which relates to Customs facilities in CASEs):
 - (b) acts in contravention of [section 46](#DLM378421) (which relates to transportation of imported goods):
 - (c) acts in contravention of [section 47](#DLM378422) (which relates to the removal of goods from a Customs controlled area):
 - (d) takes goods out of a Customs controlled area or does any act in relation to goods taken out of a Customs controlled area that constitutes a contravention of the permission granted by the chief executive under [section 48](#DLM378423) (which relates to the temporary removal of goods from a Customs controlled area):
@@ -12939,6 +12949,8 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) f
 
 3 December 1985
 
+<a id="LMS74705"></a>
+
 #### 1 Short Title, etc
 
 (1) This Act may be cited as the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
@@ -12961,9 +12973,13 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) f
 
 see section 2
 
+<a id="LMS74706"></a>
+
 #### 1 Title
 
 This Act is the [Customs and Excise Amendment Act (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md).
+
+<a id="LMS74707"></a>
 
 #### 2 Commencement
 
@@ -12979,13 +12995,19 @@ This Act is the [Customs and Excise Amendment Act (No 3) 2008](https://github.co
 
 </details>
 
+<a id="LMS74711"></a>
+
 ## Part 2 Consequential amendments and transitional provisions
 
 ### Transitional provisions
 
+<a id="LMS74709"></a>
+
 #### 23 Transitional provision relating to exemption for tobacco manufactured for personal use
 
 Until the close of 30 June 2009, section 68A(2)(d) of the principal Act, as inserted by section 8 of this Act, must be read as if for “any year ending with 30 June” there were substituted “the period commencing on 1 October 2008 and ending with the close of 30 June 2009”.
+
+<a id="LMS74710"></a>
 
 #### 24 Transitional provision relating to appeals against seizure
 
@@ -13008,6 +13030,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 3](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887870)
+
+Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144)
 
 Intelligence and Security Act 2017 (2017 No 10): [sections 257](../2017/10-intelligence-and-security-act-2017.md#DLM7119066), [258](../2017/10-intelligence-and-security-act-2017.md#DLM7119080)
 
@@ -13104,8 +13128,6 @@ Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 41](https://github
 [Customs and Excise Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) (2007 No 9)
 
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
-
-Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63): [section 6(2)](../2006/69-evidence-act-2006.md#DLM394552)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
