@@ -9,11 +9,19 @@ assent: "2014-11-11"
 
 # Trade (Safeguard Measures) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/66/en/2014-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/66/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2017
 
 **Assent:** 11 November 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -52,11 +60,18 @@ The purpose of this Act is to enable New Zealand to apply safeguard measures and
 
 (3) New Zealand's other trade remedies are—
 
-- (a) anti-dumping duties under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) in relation to goods that are imported into New Zealand at less than their normal value in the exporting country:
-- (b) countervailing duties under the [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) in relation to goods imported into New Zealand that are subsidised by a foreign government:
+- (a) anti-dumping duties under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) in relation to goods that are imported into New Zealand at less than their normal value in the exporting country:
+- (b) countervailing duties under the [Trade (Anti-dumping and Countervailing Duties) Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947) in relation to goods imported into New Zealand that are subsidised by a foreign government:
 - (c) transitional safeguard measures (including provisional ones) under [sections 15A to 15H](../1988/155-tariff-act-1988.md#DLM137500) of the Tariff Act 1988 in relation to imports from a country that is a party to certain free trade agreements with New Zealand.
 
 (4) This section is intended as a guide only.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3)(a): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21)
+- Section 4(3)(b): amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21)
+
+</details>
 
 <a id="DLM1587417"></a>
 
@@ -518,8 +533,6 @@ The following apply in relation to an inquiry by a Temporary Safeguard Authority
 
 > - (ba) provisional safeguard duty, safeguard duty, and extended safeguard duty imposed under the Trade (Safeguard Measures) Act 2014:
 
-.
-
 (3) [Section 102(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by adding “or under the Trade (Safeguard Measures) Act 2014”.
 
 (4) [Section 113(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by adding “or under the Trade (Safeguard Measures) Act 2014”.
@@ -566,22 +579,20 @@ The [Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/n
 
 [Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md)
 
-**Legislative history**
+**Reprints notes**
 
-2008-09-09 Introduction (Bill 294–1)
+### 1 General
 
-2009-03-11 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a reprint of the Trade (Safeguard Measures) Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2009-07-07 Report of the Foreign Affairs, Defence and Trade Committee (Bill 294–2)
+### 2 Legal status
 
-2012-03-28 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2012-05-02 Committee of the whole House
+### 3 Editorial and format changes
 
-2014-04-08 Reported from committee of the whole House (Bill 294–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-11-04 Third reading
+### 4 Amendments incorporated in this reprint
 
-2014-11-11 Royal assent
-
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144)
