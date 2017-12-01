@@ -10,7 +10,9 @@ gazetted: "2009-08-27"
 
 # Queenstown Airport Bylaws Approval Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/236/en/2009-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/236/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2017
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 24th day of August 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Transport.
 
 Pursuant to [section 9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -628,10 +636,16 @@ A person must not store flammable material in any part of the airport in a manne
 (1) All filling tanks, storage tanks, installations, safety equipment, pumps, and associated facilities must be installed and operated at the airport in compliance with—
 
 - (a) the requirements of the airport manager; and
-- (b) any applicable enactments (for example, regulations made under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)); and
+- (b) any applicable enactments (for example, regulations and instruments made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)); and
 - (c) any applicable bylaws.
 
 (2) A fuel storage tank may be installed at the airport only with the written approval of the airport manager.
+
+<details><summary>Amendment history</summary>
+
+- Schedule bylaw 49(1)(b): amended, on 1 December 2017, by [section 55](../../../act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM2283020"></a>
 
@@ -647,18 +661,24 @@ If these bylaws conflict with the [Civil Aviation Act 1990](https://github.com/j
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2283023"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order approves bylaws made by Queenstown Airport Corporation Limited for the Queenstown Airport. [Section 9(5)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966 provides that, until the bylaws are approved, they do not have any force or effect. The bylaws are set out in the *[Schedule](#DLM2282401)* of the order.
-
-This order comes into force on the 28th day after the date of its notification in the *Gazette*.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 August 2009.
 
-This order is administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Queenstown Airport Bylaws Approval Order 2009 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../../../act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
