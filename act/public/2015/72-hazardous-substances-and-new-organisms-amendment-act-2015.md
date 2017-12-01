@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Hazardous Substances and New Organisms Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/72/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/72/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 December 2017
 
 **Former title:** Health and Safety Reform Bill
 
@@ -53,6 +53,7 @@ This Act is the Hazardous Substances and New Organisms Amendment Act 2015.
 <details><summary>Amendment history</summary>
 
 - Section 2(3): section 10 brought into force, on 1 July 2016, by the [Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/110-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md#DLM6840206) (LI 2016/110).
+- Section 2(3): the remaining provisions that have not earlier been brought into force, come into force, on 1 December 2017, by the [Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/232-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md#DLM7390103) (LI 2017/232).
 
 </details>
 
@@ -1562,5 +1563,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/232-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md#DLM7390103) (LI 2017/232)
 
 [Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/110-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md#DLM6840206) (LI 2016/110)
