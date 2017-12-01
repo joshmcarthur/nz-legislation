@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Major Hazard Facilities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 1 December 2017
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [212](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977215), [213](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977216), [215](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544173), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
+These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [212](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977215), [213](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977216), [215](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544173), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety made after complying with sections [217](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977219) and [219](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977221) of that Act.
@@ -68,8 +68,8 @@ These regulations come into force on 4 April 2016.
 - (a) an installation to which the [Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016](18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md#DLM6728800) apply; or
 - (b) a mining operation to which the [Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016](17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732828) apply; or
 - (c) a pipeline to which the [Health and Safety in Employment (Pipelines) Regulations 1999](../1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298847) apply; or
-- (d) transit depots, as defined in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001; or
-- (e) designated transfer zones, as defined in [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001; or
+- (d) transit depots, as defined in [regulation 3(1)](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309406) of the Health and Safety at Work (Hazardous Substances) Regulations 2017; or
+- (e) designated transfer zones, as defined in [regulation 3(1)](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309406) of the Health and Safety at Work (Hazardous Substances) Regulations 2017; or
 - (ea) a facility operated by the Armed Forces where munitions are stored; or
 - (f) the transport of specified hazardous substances by road, rail, internal waterways, sea, or air to a facility.
 
@@ -82,6 +82,8 @@ These regulations come into force on 4 April 2016.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(2)(d): amended, on 1 December 2017, by [regulation 4(1)](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389620) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017 (LI 2017/222).
+- Regulation 3(2)(e): amended, on 1 December 2017, by [regulation 4(2)](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389620) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017 (LI 2017/222).
 - Regulation 3(2)(ea): inserted, on 1 September 2016, by [regulation 5](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907709) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
 
 </details>
@@ -576,7 +578,7 @@ Model Work Health and Safety Regulations (Aust) r 547
 
 (2) Hazardous substances that meet the following criteria must be assigned to the most analogous category or named specified hazardous substance falling within the scope of these regulations:
 
-- (a) substances that are not subject to the [Hazardous Substances (Classification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) (including waste); and
+- (a) substances that are not subject to the Hazardous Substances (Classification) Notice 2017 (including waste); and
 - (b) substances that are present, or are likely to be present, in a facility; and
 - (c) substances that possess, or are likely to possess, under the conditions found at the facility, equivalent properties in relation to their potential to cause a major incident.
 
@@ -585,6 +587,12 @@ Model Work Health and Safety Regulations (Aust) r 547
 (4) If there is no applicable group standard for the hazardous substance, the operator must apply to the EPA so that the EPA may determine the classification of the substance for the purposes of these regulations.
 
 Model Work Health and Safety Regulations (Aust) Schedule 15 cl 2
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(2)(a): amended, on 1 December 2017, by [regulation 5](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389621) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017 (LI 2017/222).
+
+</details>
 
 <a id="DLM6243965"></a>
 
@@ -692,7 +700,7 @@ Model Work Health and Safety Regulations (Aust) r 556
 (2) An emergency plan for a lower tier major hazard facility may form part of any other management documentation for an emergency, including, without limitation, documentation required under—
 
 - (a) the [Health and Safety at Work (General Risk and Workplace Management) Regulations 2016](13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727529); or
-- (b) the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md).
+- (b) the [Part 5](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309757) of the Health and Safety at Work (Hazardous Substances) Regulations 2017.
 
 (3) The operator must, when developing and revising the emergency plan,—
 
@@ -725,6 +733,12 @@ Model Work Health and Safety Regulations (Aust) r 556
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations (Aust) r 557, Schedule 16
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(2)(b): amended, on 1 December 2017, by [regulation 6](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389622) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017 (LI 2017/222).
+
+</details>
 
 <a id="DLM6243978"></a>
 
@@ -1882,12 +1896,14 @@ rr [5](#DLM6698514), [6](#DLM6698516), [7](#DLM6698517), [8](#DLM6698518), [26](
 
 |  |
 | --- |
-| <sup>1</sup> **HSNO classification** means a classification under the classification system described in [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of the Hazardous Substances (Classification) Regulations 2001.<br><sup>2</sup> **GHS classification** means the United Nations *Globally Harmonized System of Classification and Labelling of Chemicals*, fifth revised edition. In this schedule, a reference to a GHS classification is for information only.<br><sup>3</sup> Hazardous substances that fall within HSNO classification acutely toxic 6.1C via the oral route (H301) must fall under hazard category H2 acutely toxic in those cases where neither acute inhalation toxicity classification nor acute dermal toxicity classification can be derived, for example, due to lack of conclusive inhalation and dermal toxicity data.<br><sup>4</sup> The hazard category explosives includes explosive substances and articles.<br><sup>5</sup> If the quantity of the explosive substance contained in the article is known, that quantity must be considered for the purposes of these regulations. If the quantity of the explosive substance contained in the article is not known, then, for the purposes of these regulations, the whole article must be treated as explosive.<br><sup>6</sup> The threshold quantity of fireworks, within the meaning of [regulation 3](../2001/121-hazardous-substances-fireworks-regulations-2001.md#DLM42476) of the Hazardous Substances (Fireworks) Regulations 2001, is calculated using the net weight of pyrotechnic substances, within the meaning of [regulation 3](../2001/121-hazardous-substances-fireworks-regulations-2001.md#DLM42476) of the Hazardous Substances (Fireworks) Regulations 2001, but excluding the weight of any construction, packaging, or other inert material used in the fireworks.<br><sup>7</sup> If explosives of Division 1.4 are unpacked or repacked, they must be assigned to the hazard category P1a, unless the hazard is shown to still correspond to Division 1.4, in accordance with the [Hazardous Substances (Classification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md).<br><sup>8</sup> Flammable aerosols are classified in accordance with HSNO classification 2.1.2A and are assigned to this category if they contain flammable gas 2.1.1A or 2.1.1B or flammable liquids 3.1A.<br><sup>9</sup> In order to use this hazard category, it must be documented that the aerosol dispenser does not contain flammable gas 2.1.1A or 2.1.1B or flammable liquids 3.1A. |
+| <sup>1</sup> **HSNO classification** means a classification under the classification system described in the Hazardous Substances (Classification) Notice 2017.<br><sup>2</sup> **GHS classification** means the United Nations *Globally Harmonized System of Classification and Labelling of Chemicals*, fifth revised edition. In this schedule, a reference to a GHS classification is for information only.<br><sup>3</sup> Hazardous substances that fall within HSNO classification acutely toxic 6.1C via the oral route (H301) must fall under hazard category H2 acutely toxic in those cases where neither acute inhalation toxicity classification nor acute dermal toxicity classification can be derived, for example, due to lack of conclusive inhalation and dermal toxicity data.<br><sup>4</sup> The hazard category explosives includes explosive substances and articles.<br><sup>5</sup> If the quantity of the explosive substance contained in the article is known, that quantity must be considered for the purposes of these regulations. If the quantity of the explosive substance contained in the article is not known, then, for the purposes of these regulations, the whole article must be treated as explosive.<br><sup>6</sup> The threshold quantity of fireworks, within the meaning of [regulation 3](../2001/121-hazardous-substances-fireworks-regulations-2001.md#DLM42476) of the Hazardous Substances (Fireworks) Regulations 2001, is calculated using the net weight of pyrotechnic substances, within the meaning of [regulation 3](../2001/121-hazardous-substances-fireworks-regulations-2001.md#DLM42476) of the Hazardous Substances (Fireworks) Regulations 2001, but excluding the weight of any construction, packaging, or other inert material used in the fireworks.<br><sup>7</sup> If explosives of Division 1.4 are unpacked or repacked, they must be assigned to the hazard category P1a, unless the hazard is shown to still correspond to Division 1.4, in accordance with the Hazardous Substances (Classification) Notice 2017.<br><sup>8</sup> Flammable aerosols are classified in accordance with HSNO classification 2.1.2A and are assigned to this category if they contain flammable gas 2.1.1A or 2.1.1B or flammable liquids 3.1A.<br><sup>9</sup> In order to use this hazard category, it must be documented that the aerosol dispenser does not contain flammable gas 2.1.1A or 2.1.1B or flammable liquids 3.1A. |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 table 1: amended, on 15 May 2017, by [regulation 5(1)](../2017/60-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2017.md#DLM7187509) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2017 (LI 2017/60).
+- Schedule 2 table 1 footnote 1: amended, on 1 December 2017, by [regulation 7(1)](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389623) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017 (LI 2017/222).
 - Schedule 2 table 1 footnote 6: amended, on 15 May 2017, by [regulation 5(2)](../2017/60-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2017.md#DLM7187509) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2017 (LI 2017/60).
+- Schedule 2 table 1 footnote 7: amended, on 1 December 2017, by [regulation 7(2)](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389623) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017 (LI 2017/222).
 
 </details>
 
@@ -1936,7 +1952,7 @@ rr [5](#DLM6698514), [6](#DLM6698516), [7](#DLM6698517), [8](#DLM6698518), [26](
 | (b) |  | kerosenes (including jet fuels): |  |  |  |  |
 | (c) |  | alternative fuels serving the same purposes as, and with similar properties as regards flammability to, the products referred to in paragraph (a) or (b) |  |  |  |  |
 | 35 | Anhydrous ammonia |  |  | 7664-41-7 | 50 | 200 |
-| 36 | Boron trifluoride |  |  | 7367-07-2 | 5 | 20 |
+| 36 | Boron trifluoride |  |  | 7637-07-2 | 5 | 20 |
 | 37 | Hydrogen sulphide |  |  | 7783-06-4 | 5 | 20 |
 | 38 | Piperidine |  |  | 110-89-4 | 50 | 200 |
 | 39 | Bis(2-dimethylaminoethyl) (methyl)amin |  |  | 3030-47-5 | 50 | 200 |
@@ -2433,6 +2449,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Health and Safety at Work (Major Hazard Facilities) Amendment Regulations (No 2) 2017](../2017/222-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-no-2.md#DLM7389612) (LI 2017/222)
 
 [Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2017](../2017/60-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2017.md#DLM7187500) (LI 2017/60)
 
