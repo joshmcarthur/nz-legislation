@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # WorkSafe New Zealand Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 December 2017
 
 **Assent:** 18 November 2013
 
@@ -65,7 +65,7 @@ In this Act, unless the context otherwise requires,—
 
 **relevant health and safety legislation** has the same meaning as in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
 
-**transferred employee** means a person referred to in [section 11](#DLM5302058) who has been offered and has accepted employment in WorkSafe New Zealand
+**transferred employee** means a person referred to in [section 11](#DLM5302058) or [clause 1](#DLM7501108) of Schedule 2 who has been offered and has accepted employment in WorkSafe New Zealand
 
 **worker** has the same meaning as in [section 19](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976853) of the Health and Safety at Work Act 2015
 
@@ -78,6 +78,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 **EPA**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 **PCBU**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 **relevant health and safety legislation**: replaced, on 4 April 2016, by [section 4(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 **transferred employee**: amended, on 1 December 2017, by [section 4(2)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 **worker**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 **workplace**: replaced, on 4 April 2016, by [section 4(3)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 
@@ -371,10 +372,30 @@ The employment of a transferred employee by WorkSafe New Zealand is to be treate
 
 #### 21 Continuation and renaming of departmental medical practitioners
 
-A person's appointment as a departmental medical practitioner before the commencement of this Act for the purposes of section 34 of the Health and Safety in Employment Act 1992 continues on and after that commencement as if—
+A person's appointment as a departmental medical practitioner before the commencement of this Act for the purposes of [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 continues on and after that commencement as if—
 
 - (a) WorkSafe New Zealand appointed the person; and
 - (b) the person were appointed as a health and safety medical practitioner under that Act.
+
+### Transfer of EPA employees and contracts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2017, by [section 9](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565426) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
+
+<a id="DLM7501102"></a>
+
+#### 21A Transfer of EPA employees and contracts to WorkSafe New Zealand
+
+[Schedule 2](#DLM7501106) contains provisions relating to the transfer of EPA employees and contracts to WorkSafe New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 1 December 2017, by [section 9](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565426) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
 
 ### Amendments to other enactments
 
@@ -390,7 +411,7 @@ Amend the enactments specified in the [Schedule](#DLM5302295) as set out in that
 
 <a id="DLM5302295"></a>
 
-## Schedule Amendments relating to WorkSafe New Zealand
+## Schedule 1 Amendments relating to WorkSafe New Zealand
 
 [s 22](#DLM5302071)
 
@@ -1030,6 +1051,96 @@ In the headings to [regulations 28](../../../secondary-legislation/pco-drafted/1
 In regulations 19, [28](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202771), [39](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202784), and 65, replace “The Secretary” with “WorkSafe” in each place.
 
 In regulations 19, [28](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202771), [29](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202772), [36](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202781), [37](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202782), [38](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202783), [39](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202784), [40](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202785), [42](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202788), [43](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202789), and [65](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM203135), replace “the Secretary” with “WorkSafe” in each place.
+
+<a id="DLM7501106"></a>
+
+## Schedule 2 Transfer of EPA employees, contracts, and information to WorkSafe New Zealand
+
+[s 21A](#DLM7501102)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 December 2017, by [section 10](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565429) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
+
+### Transfer of employees
+
+<a id="DLM7501108"></a>
+
+#### 1 Restriction on compensation for technical redundancy
+
+(1) An employee of the EPA is not entitled to receive any payment or other benefit on the ground that the position held by the employee in the EPA has ceased to exist if—
+
+- (a) the position ceases to exist as a result of a transfer of functions from the EPA to WorkSafe New Zealand; and
+- (b) in connection with that transfer of functions,—
+  - (i) the employee is offered equivalent employment in WorkSafe New Zealand (whether or not the employee accepts the offer); or
+  - (ii) the employee is offered, and accepts, other employment in WorkSafe New Zealand.
+
+(2) In subclause (1), **equivalent employment** to the employee's employment in the EPA is employment in WorkSafe New Zealand that is—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions of employment that are no less favourable than those that applied to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
+- (d) on terms that treat the period of service with the EPA (and any other period of service recognised by the EPA as continuous service) as if it were continuous service with WorkSafe New Zealand.
+
+(3) This section overrides [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
+
+<a id="DLM7501110"></a>
+
+#### 2 Employment of transferred employee to be treated as continuous employment
+
+The employment of a transferred employee by WorkSafe New Zealand is to be treated as continuous employment for the purposes of any enactment.
+
+<a id="DLM7501111"></a>
+
+#### 3 Transferred employees bound by collective agreement
+
+(1) This section applies to a transferred employee who was bound by a collective agreement with the EPA immediately before the employee transferred to WorkSafe New Zealand.
+
+(2) On and after the commencement of this clause,—
+
+- (a) the employee continues to be bound by the collective agreement and may enforce the collective agreement against WorkSafe New Zealand; and
+- (b) WorkSafe New Zealand must be treated as if it were a party to the collective agreement instead of the EPA; and
+- (c) unless the context otherwise requires, every reference in the collective agreement to the EPA must be read as a reference to WorkSafe New Zealand.
+
+<a id="DLM7501112"></a>
+
+#### 4 Government Superannuation fund
+
+(1) Any person who, immediately before becoming an employee of WorkSafe New Zealand, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed, for the purposes of that Act, to be employed in the Government service as long as the person continues to be an employee of WorkSafe New Zealand.
+
+(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies in all respects as if the person's service as an employee of WorkSafe were Government service.
+
+(3) Subclause (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
+
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of WorkSafe New Zealand is the controlling authority.
+
+### Transfer of contracts
+
+<a id="DLM7501114"></a>
+
+#### 5 Transfer of contracts to WorkSafe New Zealand
+
+(1) This section applies to a contract (other than an employment agreement) that—
+
+- (a) was made between the EPA and another person; and
+- (b) is identified by the EPA and WorkSafe New Zealand and relates solely to a function or power of the EPA before the commencement of this clause that becomes a function or power of WorkSafe New Zealand on that commencement.
+
+(2) On and after the commencement of this clause,—
+
+- (a) the contract must be treated as if WorkSafe New Zealand were the party to the contract instead of the EPA; and
+- (b) unless the context otherwise requires, every reference in the contract to the EPA must be read as a reference to WorkSafe New Zealand.
+
+### Transfer of information
+
+<a id="DLM7501116"></a>
+
+#### 6 Transfer of information to WorkSafe New Zealand
+
+(1) Despite anything in any other Act, the EPA may transfer to WorkSafe New Zealand any information held by the EPA under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (including information referred to in [section 20](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383136), [82A](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384495), or [85](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384610) of that Act) that is necessary to enable WorkSafe New Zealand to perform functions or duties under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) that correspond to functions or duties that were formerly performed by the EPA.
+
+(2) The transfer of information from the EPA to WorkSafe New Zealand under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
 **Reprints notes**
 
