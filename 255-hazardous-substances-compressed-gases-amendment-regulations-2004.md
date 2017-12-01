@@ -2,6 +2,7 @@
 title: "Hazardous Substances (Compressed Gases) Amendment Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/255"
 number: "SR 2004/255"
+made: "2004-08-23"
 gazetted: "2004-08-26"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2004-08-26"
 
 # Hazardous Substances (Compressed Gases) Amendment Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/255/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/255-hazardous-substances-compressed-gases-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/255/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry for the Environment.
+**Version as at:** 1 December 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Hazardous Substances (Compressed Gases) Amendment Regulations 2004: revoked, on 1 December 2017, pursuant to [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+
+</details>
 
 Pursuant to section [140(1)(c)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385106) of the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -328,6 +339,20 @@ The amendments, which aim to make the regulations operate more effectively,—
 - • provide that only approved fillers may charge compressed gas containers:
 - • make technical corrections about reference temperatures, standards, and other matters.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 August 2004.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Hazardous Substances (Compressed Gases) Amendment Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233): [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md)
