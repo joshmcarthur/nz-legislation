@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 December 2017
 
 **Assent:** 17 July 2013
 
@@ -2047,9 +2047,15 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 (3) However, in the event of any inconsistency—
 
 - (a) between the provisions of this Act and the provisions of the HSNO Act, the provisions of this Act prevail:
-- (b) between the provisions of regulations made under this Act and the provisions of regulations made under the HSNO Act, the provisions of regulations made under this Act prevail.
+- (b) between the provisions of regulations made under this Act and the provisions of regulations made or EPA notices issued under the HSNO Act, the provisions of regulations made under this Act prevail.
 
 1981 No 118 [ss 5A](../1981/118-medicines-act-1981.md#DLM55005), [110](../1981/118-medicines-act-1981.md#DLM56588)
+
+<details><summary>Amendment history</summary>
+
+- Section 104(3)(b): amended, on 1 December 2017, by [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM5043139"></a>
 
@@ -2616,6 +2622,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
