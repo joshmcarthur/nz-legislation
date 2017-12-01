@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 December 2017
 
 **Assent:** 24 August 2004
 
@@ -1932,13 +1932,14 @@ If a project information memorandum contains information previously supplied to 
   - (i) if it complied with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the building work began, continues to comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); or
   - (ii) if it did not comply with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) immediately before the building work began, continues to comply at least to the same extent as it did then comply:
 - (c) the building work does not breach any other enactment:
-- (d) the building to which the building work relates is not a building that is required to be licensed under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+- (d) the building to which the building work relates is not a hazardous substance location that is required to be authorised under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) or any regulations made under that Act.
 
 (3) In subsection (1)(b), **authorised person** means a person who is authorised under the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) to do the work, except for a person who is authorised under [section 15](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397089), [16](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397090), [19](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397093), or [25](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397101) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 28 November 2013, by [section 18](../2013/100-building-amendment-act-2013.md#DLM3957275) of the Building Amendment Act 2013 (2013 No 100).
+- Section 42A(2)(d): replaced, on 1 December 2017, by [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -13836,6 +13837,8 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 [Building (Earthquake-prone Buildings) Amendment Act 2016](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616100) (2016 No 22) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
