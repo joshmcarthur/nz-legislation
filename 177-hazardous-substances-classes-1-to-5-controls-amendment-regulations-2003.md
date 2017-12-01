@@ -2,6 +2,7 @@
 title: "Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003"
 work: "secondary-legislation/pco-drafted/2003/177"
 number: "SR 2003/177"
+made: "2003-07-28"
 gazetted: "2003-07-31"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2003-07-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/177/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/177/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry for the Environment.
+**Version as at:** 1 December 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003: revoked, on 1 December 2017, pursuant to [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+
+</details>
 
 Pursuant to sections [75](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384464) and [76](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384466) of the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment made in compliance with section [141(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385119) of that Act), makes the following regulations.
 
@@ -495,23 +506,37 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, amend the [Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md). The effect of the amendments is to—
 
-- • exempt additional low hazard explosive substances from requirements to be under the control of an approved handler, to be secured in a magazine, to have a hazardous substance location established and test certified, to have a designated use zone for their detonation, and to have restrictions on transport:
-- • restrict the display of explosives for sale:
-- • correct limits on stimuli that can cause an accidental explosion or fire:
-- • add requirements for containers that hold smaller quantities of explosives:
-- • delete the provision for a hazardous substance location to be notified to the Civil Aviation Authority:
-- • specify a 2 kPa standard of protection to vulnerable facilities from unintended explosions at new explosive sites:
-- • provide the same flexibility for managing unintended effects around a hazardous substance location as is provided for managing effects at a transfer zone:
-- • add a requirement for managing a misfired charge during intended detonations:
-- • allow the ground vibration limits for intended detonations to be varied for vibration frequency effects:
-- • specifically prohibit steel and PVC mortars from use in public pyrotechnic displays:
-- • add a separation distance between containers of class 1 substances and containers of other hazardous substances when held in a (transport) transfer zone:
-- • extend the time limit in a transfer zone to 24 hours for explosives in class 1.4 (minor fire hazard) and for fireworks:
-- • add requirements for vehicles transporting explosives:
-- • add requirement for vehicles transporting more than specified quantities of explosives to have a minimum of 2 people present:
-- • add quantity limits for safety ammunition, emergency distress flares, and model rocket motors able to be carried on public service vehicles:
-- • extend the exemption for combat to include training for combat for all explosives and for national security duties including training of explosives detector dogs.
+- exempt additional low hazard explosive substances from requirements to be under the control of an approved handler, to be secured in a magazine, to have a hazardous substance location established and test certified, to have a designated use zone for their detonation, and to have restrictions on transport:
+- restrict the display of explosives for sale:
+- correct limits on stimuli that can cause an accidental explosion or fire:
+- add requirements for containers that hold smaller quantities of explosives:
+- delete the provision for a hazardous substance location to be notified to the Civil Aviation Authority:
+- specify a 2 kPa standard of protection to vulnerable facilities from unintended explosions at new explosive sites:
+- provide the same flexibility for managing unintended effects around a hazardous substance location as is provided for managing effects at a transfer zone:
+- add a requirement for managing a misfired charge during intended detonations:
+- allow the ground vibration limits for intended detonations to be varied for vibration frequency effects:
+- specifically prohibit steel and PVC mortars from use in public pyrotechnic displays:
+- add a separation distance between containers of class 1 substances and containers of other hazardous substances when held in a (transport) transfer zone:
+- extend the time limit in a transfer zone to 24 hours for explosives in class 1.4 (minor fire hazard) and for fireworks:
+- add requirements for vehicles transporting explosives:
+- add requirement for vehicles transporting more than specified quantities of explosives to have a minimum of 2 people present:
+- add quantity limits for safety ammunition, emergency distress flares, and model rocket motors able to be carried on public service vehicles:
+- extend the exemption for combat to include training for combat for all explosives and for national security duties including training of explosives detector dogs.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 July 2003.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233): [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md)
