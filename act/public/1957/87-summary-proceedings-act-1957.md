@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 December 2017
 
 **Assent:** 24 October 1957
 
@@ -99,6 +99,7 @@ Title
 - (d) [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990; or
 - (da) [section 129](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397732) of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 - (e) [section 159](../1993/95-biosecurity-act-1993.md#DLM316728) or [section 159A](../1993/95-biosecurity-act-1993.md#DLM316729) of the Biosecurity Act 1993; or
+- (ea) [section 112](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384916) of the Hazardous Substances and New Organisms Act 1996; or
 - (f) [section 66](../1996/13-dog-control-act-1996.md#DLM375433) of the Dog Control Act 1996; or
 - (fa) [section 165B](../1992/122-electricity-act-1992.md#DLM2864910) of the Electricity Act 1992; or
 - (fb) [section 40D](../1986/121-fair-trading-act-1986.md#DLM6156683) of the Fair Trading Act 1986; or
@@ -142,6 +143,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (ca): inserted, on 4 May 2010, by [section 18](../2006/71-gas-amendment-act-2006.md#DLM396751) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) **infringement notice** paragraph (da): inserted, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) **infringement notice** paragraph (e): replaced, on 7 May 1999, by [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933) of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 2(1) **infringement notice** paragraph (ea): inserted, on 1 December 2017, by [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **infringement notice** paragraph (f): replaced, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (fa): replaced, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **infringement notice** paragraph (fb): replaced, on 17 June 2014, by [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -7597,6 +7599,8 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
+
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
