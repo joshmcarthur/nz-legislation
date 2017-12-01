@@ -10,7 +10,9 @@ gazetted: "2015-10-01"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects—Discharge and Dumping) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/228/en/2015-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/228/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 28th day of September 2015
 
 Present:<br>The Hon Bill English presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [sections 29A](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965677) and [29D](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965681) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for the Environment made in compliance with [sections 32](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956179) and 34A of that Act, makes the following regulations.
 
@@ -166,10 +174,16 @@ In these regulations, unless the context otherwise requires,—
 
 For the purposes of the Act, unless the context otherwise requires, **harmful substance** means any of the following:
 
-- (a) a substance that is ecotoxic to aquatic organisms and is hazardous for the purposes of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md):
+- (a) a substance that is ecotoxic to aquatic organisms and is hazardous for the purposes of the Hazardous Substances (Minimum Degrees of Hazard) Notice 2017:
 - (b) oil:
 - (c) garbage:
 - (d) sediments from mining activities other than petroleum extraction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(a): amended, on 1 December 2017, by [regulation 4](../2017/234-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md#DLM7389816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Discharge and Dumping) Amendment Regulations 2017 (LI 2017/234).
+
+</details>
 
 <a id="DLM6594128"></a>
 
@@ -524,7 +538,7 @@ The discharge of harmful substances from a structure is classified as a permitte
 
 (3) The ESRP must contain emergency spill response procedures for harmful substances described in regulation 4(a) that are held on board the offshore installation in volumes exceeding the following:
 
-- (a) 20 litres, if the substance is ecotoxic or very ecotoxic in the aquatic environment (as those terms are defined in the table in [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of the Hazardous Substances (Classification) Regulations 2001):
+- (a) 20 litres, if the substance is ecotoxic or very ecotoxic in the aquatic environment (as those terms are defined in the Hazardous Substances (Classification) Notice 2017):
 - (b) 100 litres, for any other harmful substance described in [regulation 4(a)](#DLM6593951).
 
 (4) Emergency spill response procedures must include—
@@ -565,6 +579,12 @@ The discharge of harmful substances from a structure is classified as a permitte
 (7) If the EPA is satisfied that the ESRP complies with the requirements of this regulation, the EPA may approve the ESRP for a period not exceeding 3 years.
 
 (8) All changes to the approved ESRP must be submitted to the EPA for re-approval, except changes to the information required by subclause (4)(i) and (j). Any changes to the information required by subclause (4)(i) and (j) must instead be notified to the EPA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(3)(a): amended, on 1 December 2017, by [regulation 5](../2017/234-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md#DLM7389817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Discharge and Dumping) Amendment Regulations 2017 (LI 2017/234).
+
+</details>
 
 <a id="DLM6593977"></a>
 
@@ -1028,101 +1048,24 @@ Signature of officer:
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6594487"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 31 October 2015, regulate discharges and dumping in the waters of the exclusive economic zone, above the continental shelf, and above the continental shelf beyond the outer limits of the exclusive economic zone.
-
-*[Regulation 1](#DLM6594122)* relates to the Title.
-
-*[Regulation 2](#DLM6594124)* provides for the commencement of the regulations.
-
-*[Regulation 3](#DLM6594105)* defines certain terms used in the regulations.
-
-*[Regulation 4](#DLM6593951)* defines harmful substance.
-
-*[Regulation 5](#DLM6594128)* relates to the application of the regulations.
-
-*[Regulation 6](#DLM6593992)* provides that the transitional, savings, and related provisions set out in *[Schedule 1](#DLM6593910)* have effect for the purpose of the regulations.
-
-*[Regulation 7](#DLM6593927)* provides that the discharge of sediments from iron sand prospecting and exploration other than trial mining is classified as a permitted activity if certain conditions are met.
-
-*[Regulation 8](#DLM6593929)* provides that the discharge of sediments from phosphate nodule or placer gold prospecting and exploration is classified as a permitted activity if the discharge is incidental and certain conditions are met.
-
-*[Regulation 9](#DLM6593931)* provides that the discharge of sediments from seafloor massive sulphide prospecting and exploration is classified as a permitted activity if certain conditions are met.
-
-*[Regulation 10](#DLM6594137)* provides that any other discharge of sediments from mineral operations other than petroleum operations is classified as a discretionary activity.
-
-*[Regulation 11](#DLM6593917)* provides that the discharge of sediments that are prohibited radioactive material is classified as a prohibited activity unless the discharge is within the limits set out in *Schedule 2* or is an incidental discharge. The limits set out in *[Schedule 2](#DLM6226400)* are based on the relevant limits that apply under [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/72-radiation-protection-regulations-1982.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/72-radiation-protection-regulations-1982.md) of the Radiation Protection Regulations 1982.
-
-*[Regulation 12](#DLM6593912)* sets out pre-activity reporting requirements that apply for the purposes of *[regulations 7 to 9](#DLM6593927)*.
-
-*[Regulation 13](#DLM5896701)* sets out a pre-activity requirement to notify every relevant iwi, hapū, customary marine title group, and protected customary rights group.
-
-*[Regulation 14](#DLM6593915)* sets out post-activity reporting requirements for the purposes of *[regulations 7 to 9](#DLM6593927)*. Reports must be provided in *[form 1](#DLM6593949)* of *Schedule 3*.
-
-*[Regulation 15](#DLM6594115)* provides that the discharge of harmful substances described in *[regulation 4(a) and (b)](#DLM6593951)* into a petroleum well is classified as a permitted activity if certain conditions are met. *[Form 2](#DLM6593953)* of *Schedule 3* is prescribed for the purpose of this regulation. However, this regulation does not apply to a discharge that involves hydraulic fracturing.
-
-*[Regulation 16](#DLM6593956)* provides that the discharge of harmful substances described in *[regulation 4(a) and (b)](#DLM6593951)* from offshore processing drainage, displacement water, and production water is ordinarily classified as a discretionary activity.
-
-*[Regulation 17](#DLM6593969)* provides that the discharge of oil mixed with water from a machinery space on an offshore installation is classified as a permitted activity if certain conditions are met.
-
-*[Regulation 18](#DLM6593994)* provides that the discharge of seawater used for operational purposes and contaminated with oil is classified as a permitted activity if certain conditions are met.
-
-*[Regulation 19](#DLM6594156)* provides that the discharge of segregated ballast water contaminated with oil is classified as a prohibited activity.
-
-*[Regulation 20](#DLM6593958)* provides that the discharge of harmful substances described in *[regulation 4(a)](#DLM6593951)* from mining activities is classified as a non-notified activity.
-
-*[Regulation 21](#DLM6593960)* provides that the discharge of drilling fluids is classified as a non-notified activity.
-
-*[Regulation 22](#DLM6594161)* provides that the discharge of harmful substances from a structure is classified as a permitted activity if the discharge results from the normal operation of the structure’s systems for disposal of grey water and sewage.
-
-*[Regulation 23](#DLM6593965)* requires an oil record book to be kept for every offshore installation.
-
-*[Regulation 24](#DLM6594103)* provides for emergency spill response procedures for harmful substances described in [regulation 4(a)](#DLM6593951).
-
-*[Regulation 25](#DLM6593977)* provides for the reporting of spills into the sea of harmful substances described in [regulation 4(a)](#DLM6593951).
-
-*[Regulation 26](#DLM6593981)* provides that the discharge of food waste from an offshore installation is classified as a permitted activity if certain conditions are met.
-
-*[Regulation 27](#DLM6594169)* provides that the discharge of garbage (including food waste discharged otherwise than in accordance with the conditions in *[regulation 26](#DLM6593981)*) from an offshore installation is classified as a prohibited activity except in specified cases.
-
-*[Regulation 28](#DLM6594171)* requires an owner of an offshore installation to ensure that placards in the working language of the crew and in English are displayed to notify discharge requirements.
-
-*[Regulation 29](#DLM6594173)* requires an owner of an offshore installation to ensure that the installation has a garbage management plan.
-
-*[Regulation 30](#DLM6594117)* requires an owner of an offshore installation to keep a garbage record book for the installation (as set out in *[form 3](#DLM6593983)* of *Schedule 3*).
-
-*[Regulation 31](#DLM6593988)* provides that the dumping of certain things (such as fish waste) is classified as a non-notified activity.
-
-*[Regulation 32](#DLM6593985)* provides that the dumping of dredged material or vessels in an authorised location is classified as a non-notified activity.
-
-*[Regulation 33](#DLM6594180)* provides that the dumping of certain things (such as dredged material that is not dumped in an authorised location) is classified as a discretionary activity.
-
-*[Regulation 34](#DLM6594182)* provides that the dumping of waste or other matter that is not classified as a non-notified activity or a discretionary activity is classified as a prohibited activity.
-
-*[Regulation 35](#DLM6594184)* provides that an impact assessment included in an application for a marine discharge consent must describe the effects on human health of the activity.
-
-*[Regulation 36](#DLM6594186)* provides that an impact assessment included in an application for a marine dumping consent must describe the effects on human health of the activity and certain other matters.
-
-*[Regulation 37](#DLM6594188)* requires the EPA to monitor permitted activities.
-
-*[Regulation 38](#DLM6594190)* provides that the use of a form for the purposes of these regulations is not invalid just because the form used contains minor differences from a form prescribed or required by these regulations as long as the form that is used has the same effect as the prescribed form and is not misleading.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 14 September 2015 to help inform the decisions taken by the Government relating to the contents of this legislative instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mfe.govt.nz/legislation-search
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 October 2015.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Discharge and Dumping) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects—Discharge and Dumping) Amendment Regulations 2017](../2017/234-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md#DLM7389808) (LI 2017/234)
