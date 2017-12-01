@@ -9,11 +9,9 @@ assent: "2015-09-04"
 
 # WorkSafe New Zealand Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/74/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/74/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
-
-**Former title:** Health and Safety Reform Bill
+**Version as at:** 1 December 2017
 
 **Assent:** 4 September 2015
 
@@ -44,6 +42,7 @@ This Act is the WorkSafe New Zealand Amendment Act 2015.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 4(1), (3), and (4), and 5–8 brought in force, on 4 April 2016, by the [WorkSafe New Zealand Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/12-worksafe-new-zealand-amendment-act-2015-commencement-order-2016.md#DLM6727445) (LI 2016/12).
+- Section 2(1): sections 4(2), 9, 10 and the Schedule brought into force, on 1 December 2017, by the [WorkSafe New Zealand Amendment Act 2015 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/130-worksafe-new-zealand-amendment-act-2015-commencement-order-2017.md#DLM7298037) (LI 2017/130).
 
 </details>
 
@@ -242,5 +241,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[WorkSafe New Zealand Amendment Act 2015 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/130-worksafe-new-zealand-amendment-act-2015-commencement-order-2017.md#DLM7298037) (LI 2017/130)
 
 [WorkSafe New Zealand Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/12-worksafe-new-zealand-amendment-act-2015-commencement-order-2016.md#DLM6727445) (LI 2016/12)
