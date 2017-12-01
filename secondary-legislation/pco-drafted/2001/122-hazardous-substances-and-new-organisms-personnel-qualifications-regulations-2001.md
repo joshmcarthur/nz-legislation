@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/122/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/122/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 December 2017
 
 Silvia Cartwright, Governor-General
 
@@ -52,115 +52,67 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
-**approved handler** means a person who holds a current test certificate certifying that the person has met the requirements of these regulations in relation to an approved handler for 1 or more hazard classifications or hazardous substances
+**emergency response plan** means an emergency response plan prescribed under the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md).
 
-**average eyesight** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001
+<details><summary>Amendment history</summary>
 
-**electro-explosive device** has the same meaning as in [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
+- Regulation 3 **approved handler**: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+- Regulation 3 **average eyesight**: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+- Regulation 3 **electro-explosive device**: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+- Regulation 3 **test certifier**: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+- Regulation 3 **tracked substance**: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
-**emergency response plan** means an emergency response plan prescribed under the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md)
-
-**test certifier** means a person who has a current approval as such under [section 84](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384608) of the Act
-
-**tracked substance** has the same meaning as in the [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md).
+</details>
 
 ### Approved handlers
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+
+</details>
 
 <a id="DLM43138"></a>
 
 #### 4 Test certificates for approved handlers
 
-(1) A test certificate as an approved handler must be issued on the condition that it applies only in respect of particular phases of the life cycles of—
-
-- (a) a hazardous substance, or combination of hazardous substances; or
-- (b) hazardous substances with 1 or more hazard classifications—
-
-as specified in the certificate.
-
-(2) A test certificate as an approved handler must state the name of the approved handler, and his or her residential and work contact information (such as a street address and telephone number).
-
-(3) A test certificate as an approved handler remains valid for a period of 5 years from the date of issue.
-
-(4) Before issuing a test certificate as an approved handler, the test certifier must be satisfied that the handler meets the qualifications specified in [regulation 5](#DLM43140).
-
-(5) Before renewing an existing test certificate as an approved handler, the test certifier must be satisfied that the handler meets the qualifications specified in [regulation 5](#DLM43140) in respect of any changes to working practices, regulations, or codes of practice which have occurred since the previous certificate was issued.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4(3): amended, on 23 September 2004, by [regulation 3](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280905) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 4: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM43140"></a>
 
 #### 5 Qualifications for approved handlers
 
-(1) Before being appointed as an approved handler, a person must know and be able to describe the following matters:
-
-- (a) the hazard classifications of those hazardous substances for which he or she is to be an approved handler:
-- (b) the adverse effects that could be caused by each of those substances:
-- (c) the controls that are imposed under the Act in respect of those substances:
-- (d) his or her obligations and liabilities under the Act as an approved handler, including—
-  - (i) the purpose and principles of the Act; and
-  - (ii) the offence and defence provisions of the Act; and
-  - (iii) the penalties and liabilities imposed by the Act; and
-  - (iv) the effect of a compliance order:
-- (e) which regulations apply in respect of those substances, and where those regulations can be obtained:
-- (f) any conditions of his or her test certificate as an approved handler:
-- (g) if regulations require a person handling a hazardous substance to comply with a code of practice approved by the Authority, that code of practice:
-- (h) the precautions required to prevent injury to a person or damage to the environment by any of those substances:
-- (i) the procedures to adopt in an emergency involving those substances.
-
-(2) The person must also know and be able to demonstrate a working knowledge of the operating equipment (including protective clothing and equipment) necessary to manage those hazardous substances for which he or she is to be an approved handler.
-
-(3) A written record that—
-
-- (a) is signed by the provider of a course of instruction or a work supervisor; and
-- (b) describes the method used to assess a person's knowledge and practical skills and the results of that assessment—
-
-is sufficient evidence on which a test certifier may decide whether or not to issue a test certificate as an approved handler to that person.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1)(g): substituted, on 23 September 2004, by [regulation 4](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280906) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 5: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM43142"></a>
 
 #### 6 Transitional qualification for approved handlers
 
-(1) This regulation applies to a person who establishes that he or she, during the whole of a qualifying period referred to in subclause (2), has been handling a hazardous substance, or any other substance with similar hazardous properties, in the relevant phase of its life cycle under 1 or more of the following enactments:
-
-- (a) Animal Remedies Act 1967:
-- (b) Dangerous Goods Act 1974:
-- (c) Explosives Act 1957:
-- (d) [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411):
-- (e) [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839):
-- (f) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md):
-- (g) [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612):
-- (h) Pesticides Act 1979:
-- (i) Toxic Substances Act 1979:
-- (j) [Parts 12 to 15](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385413) of the Act.
-
-(2) For the purposes of subclause (1), a **qualifying period** is any consecutive 2-year period commencing on or after the date that is 2 years before the commencement of these regulations and ending on or before the date that is 5 years after the commencement of these regulations.
-
-(3) A person to whom this regulation applies is regarded as an approved handler of the hazardous substance concerned, and also of any substance with similar hazardous properties, for 2 years from—
-
-- (a) the date specified in a transfer notice made under [section 160A](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385402) of the Act for the transfer of the substance; or
-- (b) the commencement date of the [Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md), if those regulations apply to the substance.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6: substituted, on 23 September 2004, by [regulation 5](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280907) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 6: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 ### Licences for approved handlers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Heading: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
 
@@ -168,121 +120,61 @@ is sufficient evidence on which a test certifier may decide whether or not to is
 
 #### 6A Licence applications
 
-An applicant for a licence under [section 95B](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384628) of the Act must—
-
-- (a) be 17 years or over; and
-- (b) be a fit and proper person to possess the substance concerned; and
-- (c) meet the relevant test certification requirements that apply to the substance under [section 82](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384492) of the Act; and
-- (d) require possession of the substance to carry out his or her work.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6A: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 6A: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM43149"></a>
 
 #### 6B Criteria for fit and proper person test
 
-(1) For the purposes of determining whether or not an applicant is a fit and proper person to possess the substance concerned (as required by [section 95B(3)(a)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384628) of the Act), the Authority must have regard, and give such weight as the Authority considers appropriate, to the following matters:
-
-- (a) the applicant's criminal history (if any), whether in New Zealand or elsewhere:
-- (b) any pending criminal proceedings against the applicant, whether in New Zealand or elsewhere:
-- (c) any protection order made against the applicant under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
-- (d) any other court order made against the applicant, whether in New Zealand or elsewhere, that is, or may be, relevant to the application:
-- (e) the applicant's behavioural history, including any history of violence, drug abuse, or alcohol abuse:
-- (f) any information collected in the course of a Police investigation that relates to the applicant's conduct:
-- (g) any matters disclosed to the Authority by the Police in relation to the application, including any objection to the issue of a licence.
-
-(2) In the case of proceedings referred to in subclause (1)(b), the Authority may defer consideration of the application until the proceedings have been determined.
-
-(3) The Authority is not limited to the matters specified in subclause (1), and may seek, receive, and take into account any other information or evidence that the Authority considers relevant.
-
-(4) If the Authority proposes to take into account any information that is, or may be, prejudicial to the applicant, the Authority must give the applicant a reasonable opportunity to refute or comment on it.
-
-(5) Subclause (4) does not require the Authority to disclose any information that would be likely to endanger the safety of any person.
-
-(6) If, in reliance on subclause (5), the Authority decides to withhold information from the applicant, the Authority must inform the applicant of his or her right to seek a review of that decision by an Ombudsman under the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6B: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 6B: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM43151"></a>
 
 #### 6C Expiry of licence
 
-(1) A licence issued under [section 95B](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384628) of the Act expires on whichever of the following dates occurs first:
-
-- (a) the date specified in the licence as the date of expiry:
-- (b) 5 years from the date on which the licence was issued:
-- (c) the date on which the applicant's test certificate as an approved handler expires:
-- (d) the date of notification referred to in subclause (2):
-- (e) the date on which the licence was revoked under [regulation 6E](#DLM43155).
-
-(2) A person may surrender his or her licence at any time, by forwarding written notification to that effect, together with the licence, to the Authority.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6C: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 6C: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM43153"></a>
 
 #### 6D Suspension of licence
 
-(1) The Authority may, by written notice to the licence holder, suspend the person's licence if satisfied that—
-
-- (a) the licence application, or any declaration made in respect of the application, included information that may have been false or misleading; or
-- (b) the licence holder has become the subject of a Police investigation; or
-- (c) the licence holder has been charged with an offence under any enactment, whether in New Zealand or elsewhere; or
-- (d) the licence holder is the subject of, or is referred to in, advice and information given to the Authority by the Director-General of the New Zealand Security Intelligence Service under [section 11](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6920930) or [104](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM7061305) of the Intelligence and Security Act 2017; or
-- (e) the licence holder's actions indicate that the person may no longer be a fit and proper person to hold the licence.
-
-(2) On notice of the suspension of the licence—
-
-- (a) the licence holder must immediately return the licence to the Authority; and
-- (b) the licence ceases to have effect for the period of suspension.
-
-(3) The period of suspension must be no longer than is reasonably necessary to enable the Authority to—
-
-- (a) investigate the accuracy of the information; and
-- (b) consider whether, in light of that investigation, the licence holder continues to meet the requirements of [regulation 6A](#DLM43147).
-
-(4) On completion of the Authority's investigation and consideration, the Authority must either—
-
-- (a) return the licence to the licence holder (if satisfied that the holder continues to meet the requirements of [regulation 6A](#DLM43147)); or
-- (b) revoke the licence under [regulation 6E](#DLM43155).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6D: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
-- Regulation 6D(1)(d): replaced, on 28 September 2017, by [section 335](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
-- Regulation 6D(4)(a): amended, on 1 November 2012, by [regulation 4](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741308) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
+- Regulation 6D: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM43155"></a>
 
 #### 6E Revocation of licence
 
-(1) The Authority may, by written notice to the licence holder, revoke the person's licence if satisfied that—
-
-- (a) the licence application, or any declaration made in respect of the application, included false or misleading information; or
-- (b) the licence holder has been convicted of an offence under any enactment, whether in New Zealand or elsewhere; or
-- (c) the licence holder's actions indicate that the person is no longer a fit and proper person to hold the licence.
-
-(2) On notice of the revocation of the licence, the licence holder must immediately return the licence to the Authority.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6E: inserted, on 23 September 2004, by [regulation 6](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280910) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004 (SR 2004/257).
+- Regulation 6E: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 ### Hazardous substances enforcement officers
 
@@ -369,47 +261,23 @@ An applicant for a licence under [section 95B](../../../act/public/1996/30-hazar
 
 ### Test certifiers
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+
+</details>
+
 <a id="DLM43167"></a>
 
 #### 11 Qualifications for test certifiers
 
-(1) Before being appointed as a test certifier, a person must know and be able to describe the following matters:
-
-- (a) the hazard classifications of any hazardous substances in relation to which he or she issues test certificates:
-- (b) the adverse effects that could be caused by each of those substances:
-- (c) the controls that are imposed under the Act on those substances:
-- (d) his or her obligations and liabilities under the Act, including—
-  - (i) the purpose and principles of the Act; and
-  - (ii) the offence and defence provisions of the Act; and
-  - (iii) the penalties and liabilities imposed by the Act; and
-  - (iv) the effect of a compliance order; and
-  - (v) the provisions applicable to test certificates:
-- (e) the requirements or conditions imposed in accordance with [Part 3](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386583) of Schedule 3 of the Act for which the test certifier may issue a test certificate:
-- (f) any codes of practice relating to any hazardous substances for which he or she issues test certificates.
-
-(2) The person must also know and be able to describe and demonstrate—
-
-- (a) the use of any testing equipment or procedures (including normal operations, calibration, and record keeping) required for the issue of test certificates; and
-- (b) the use of commonly used operating equipment and systems (including protective clothing and equipment) that is necessary to meet any requirement for which a test certificate is to be issued.
-
-(3) The person must also have either—
-
-- (a) a minimum of 2 years of practical experience of actively undertaking—
-  - (i) the testing, inspection, enforcement, or handling of substances or equipment, or the design of equipment, regulated under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
-  - (ii) the operation of systems or equipment for which the test certifier may issue test certificates; or
-- (b) a minimum period of between 3 months and 24 months (to be specified by the Authority) of practical experience under the supervision of a test certifier covering the types of equipment or qualifications or situations for which the person will issue test certificates.
-
-(4) In deciding whether or not to approve a person as a test certifier, the Authority may regard as sufficient evidence a written record,—
-
-- (a) in the case of the requirements specified in subclause (1) or (2), signed by a person who has trained or assessed the person and describing the method of assessment of the knowledge and practical skills of the person, and the results of that assessment; or
-- (b) in the case of the requirements specified in subclause (3)(a), signed by the person's supervisor or an enforcement officer, or included in a statutory declaration by the person describing the person's practical experience; or
-- (c) in the case of the requirements specified in subclause (3)(b), signed by the person's supervisor describing the person's practical experience.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11(3)(a): replaced, on 1 November 2012, by [regulation 9](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741313) of the Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012 (SR 2012/283).
+- Regulation 11: revoked, on 1 December 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
 
 </details>
+
+*\[Revoked\]*
 
 ### Miscellaneous
 
@@ -441,10 +309,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Intelligence and Security Act 2017 (2017 No 10): [section 335](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6921475)
+Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233): [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md)
 
 [Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2016](../2016/79-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM6743408) (LI 2016/79)
 
 [Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2012](../2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM4741300) (SR 2012/283)
-
-[Hazardous Substances and New Organisms (Personnel Qualifications) Amendment Regulations 2004](../2004/257-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md#DLM280398) (SR 2004/257)
