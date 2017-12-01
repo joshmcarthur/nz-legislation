@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (General Risk and Workplace Management) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [213](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977216), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
 
@@ -105,7 +113,7 @@ These regulations come into force on 4 April 2016.
 
 - (a) regulations; or
 - (b) a safe work instrument; or
-- (c) an approval or a reassessment in accordance with [section 77B](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384473) of the Hazardous Substances and New Organisms Act 1996; or
+- (c) a control under [section 77](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384467) or [77A](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384471), or an exposure limit under [section 77B](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384473), of the Hazardous Substances and New Organisms Act 1996; or
 - (d) a group standard approval issued under [section 96B](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384637) of the Hazardous Substances and New Organisms Act 1996
 
 **remote or isolated work**, in relation to a worker, means work that is isolated from the assistance of other persons because of location, time, or the nature of the work
@@ -119,6 +127,12 @@ These regulations come into force on 4 April 2016.
   - (iii) a substance specified in a safe work instrument as requiring health monitoring.
 
 (2) Terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **prescribed exposure standard** paragraph (c): replaced, on 1 December 2017, by [regulation 20.1(2)](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7311106) of the Health and Safety at Work (Hazardous Substances) Regulations 2017 (LI 2017/131).
+
+</details>
 
 <a id="DLM6727375"></a>
 
@@ -1145,54 +1159,24 @@ Revoke [Parts 5 to 7](../1995/167-health-and-safety-in-employment-regulations-19
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6727621"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 April 2016, are made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (the **Act**).
-
-*Part 2* of the Act imposes general duties on persons conducting a business or undertaking (**PCBUs**) to ensure, so far as is reasonably practicable, that the workplace is without risks to the health and safety of any person. The effect of these regulations, which are based on corresponding provisions in the Model Work Health and Safety Regulations (Aust), the [Health and Safety in Employment Regulations 1995](../1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202256) (the **1995 regulations**), and the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (the **former Act**), is to impose additional duties on PCBUs to ensure, so far as is reasonably practicable, health and safety in the workplace.
-
-*[Part 1](#DLM6727375)* (*[regulations 4 to 20](#DLM6727377)*) imposes general duties relating to the management of risks to health and safety in the workplace, including—
-
-- imposing a duty on PCBUs to identify hazards in the workplace that could give rise to risks to health and safety (*[regulation 5](#DLM6727310)*):
-- setting out a hierarchy of control measures that a PCBU must implement where it is not reasonably practicable to eliminate risks to health and safety (*[regulation 6](#DLM6727382)*):
-- imposing a duty on PCBUs to maintain and review the control measures to ensure that they are, and remain, fit for purpose, suitable for the nature and duration of the work, and installed, set up, and used correctly (*[regulations 7 and 8](#DLM6727384)*):
-- imposing a duty on PCBUs to provide information, supervision, training, and instruction to workers (*[regulation 9](#DLM6727386)*):
-- imposing duties on PCBUs regarding the general working environment and facilities for workers at the workplace, including duties to provide first aid, to prepare, maintain, and implement an emergency plan, and to provide personal protective equipment and ensure that it is worn or used in the workplace (*[regulations 10 to 20](#DLM6727388)*).
-
-*[Part 2](#DLM6727391)* (*[regulations 21 to 31](#DLM6727393)*) relates to the management of particular risks and imposes duties on PCBUs in relation to the management of risks associated with certain work, including—
-
-- imposing duties in relation to workers performing remote or isolated work (*[regulation 21](#DLM6727393)*):
-- imposing duties in relation to hazardous atmospheres and the risks associated with ignition sources (*[regulations 22](#DLM6727396) and [23](#DLM6727398)*):
-- imposing a duty to manage or minimise the risks associated with raised and falling objects (*[regulations 24](#DLM6727500) and [25](#DLM6727502)*):
-- imposing duties in relation to containers of liquids (*[regulation 26](#DLM6727504)*):
-- imposing duties in relation to working with loose but enclosed materials (*[regulation 27](#DLM6727506)*).
-
-*[Part 3](#DLM6727508)* (*[regulations 32 to 42](#DLM6727337)*) expands on the duties of PCBUs that relate to monitoring in the workplace, including—
-
-- exposure monitoring (*[regulation 32](#DLM6727337)*):
-- health monitoring of workers (*[regulations 33 to 42](#DLM6727339)*).
-
-*[Part 4](#DLM6727514)* (*[regulations 43 to 48](#DLM6727516)*) imposes specific duties on PCBUs in relation to young persons in the workplace. The provisions carry forward into these regulations various provisions of [Part 5](../1995/167-health-and-safety-in-employment-regulations-1995.md#DLM203112) of the 1995 regulations.
-
-*[Part 5](#DLM6727519)* (*[regulations 49 to 52](#DLM6727521)*) imposes specific duties on PCBUs who operate limited-attendance child-care centres to obtain a Police vet in respect of workers at the centre. The provisions carry forward into these regulations duties previously set out in the former Act.
-
-*[Part 6](#DLM6727523)* (*[regulations 53 to 56](#DLM6727525)*) consequentially amends the 1995 regulations to revoke provisions that are now included in these regulations.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 21 September 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-cabinet-paper-phase-one-regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work (Hazardous Substances) Regulations 2017 (LI 2017/131): [regulation 20.1](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7311106)
