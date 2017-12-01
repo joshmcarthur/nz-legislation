@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 December 2017
 
 **Assent:** 10 June 1996
 
@@ -35,7 +35,10 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Hazardous Substances and New Organisms Act 1996 brought into force for all purposes, on 2 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) of the Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
+- Section 1(2): Parts 1 and 2, and sections 11, 14, 15, 16, 17, 18, 19, 145, 146, 147, 148, and Schedule 1 brought into force, on 8 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217344) of the Hazardous Substances and New Organisms Act Commencement Order 1996 (SR 1996/217).
+- Section 1(2): sections 10, 12, 13, 20–24, 25, 26, 27, 34–45, 46, 47, 48, 49, 50, 51, 52–61, 62, 63–65, 67, 68–73, 82, 83–86, 97–103, 104, 105–108, 109(1)(b)–(f), (i)–(l), (2), 114, 115, 116, 117, 118, 119, 120, 123, 125(1)(d)–(g), (i), (2)–(7), Part 8, Part 9, 140(1)(a), (b), (d), (h), (k)–(m), (o), (s), 141, 142(1), 149, 150, 151–158, 160–162, Part 16, and Schedules 2, 3, 4, 5, 6 brought into force, on 29 July 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) (and see [clause 2](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255897) for application) of the Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998 (SR 1998/220).
+- Section 1(2): section 152 brought into force, on 30 December 1999, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/403-hazardous-substances-and-new-organisms-act-commencement-of-section-152-order.md) (and see [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/403-hazardous-substances-and-new-organisms-act-commencement-of-section-152-order.md) for application) of the Hazardous Substances and New Organisms Act (Commencement of Section 152) Order 1999 (SR 1999/403).
+- Section 1(2): Hazardous Substances and New Organisms Act 1996 brought into force, on 2 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) (and see [clause 2](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59548) for application) of the Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
 
 </details>
 
@@ -67,6 +70,8 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 **carrier**, in relation to a craft, means the owner or charterer of the craft; and, where the owner or charterer is not in New Zealand, includes the agent in New Zealand of the owner or charterer or, if there is no such agent in New Zealand, the person in charge
 
+**classification control** means a control imposed under this Act for any hazardous substance in any place that specifies any requirements for advertising, identification, labelling, packaging, or safety data sheets
+
 **code of practice** means any document issued or approved in accordance with [section 78](#DLM384481)
 
 **compound** means any chemical combination of chemical elements
@@ -74,14 +79,6 @@ An Act to restate and reform the law relating to the management of hazardous sub
 **conditional release approval** means an approval under [section 38BA](#DLM2914227) or [38C](#DLM383539)
 
 **conditionally released new organism** means a new organism that is subject to a conditional release approval
-
-**container** means any vessel or structure, whether moveable or fixed, in which hazardous substances may be cased, covered, enclosed, contained, or packed; and—
-
-- (a) includes,—
-  - (i) any vessel (other than part of a vehicle's fuel system) which forms an integral part of any vehicle; and
-  - (ii) any stationary container; and
-  - (iii) any package; and
-- (b) does not include any landfill
 
 **containment** means restricting an organism or substance to a secure location or facility to prevent escape; and includes, in respect of genetically modified organisms, field testing and large-scale fermentation
 
@@ -92,9 +89,19 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 **containment structure** means a containment facility that is a vehicle, room, building, or other structure, set aside and equipped for the development of genetically modified organisms
 
+**content control** means a control imposed under this Act that—
+
+- (a) specifies the allowable limits for the content of any—
+  - (i) substance contained in any substance or product; or
+  - (ii) element or compound that makes up any substance contained in any substance or product; or
+- (b) specifies the allowable limits for the properties of any substance or product; or
+- (c) prohibits the presence of any—
+  - (i) substance contained in any substance or product; or
+  - (ii) element or compound that makes up any substance contained in any substance or product
+
 **controller** means the person for the time being in charge of a location or facility
 
-**controls** means any obligations or restrictions imposed on any hazardous substance or new organism, or on any person in relation to any hazardous substance or new organism, by this or any other Act or any regulations, rules, codes, or other documents made in accordance with the provisions of this or any other Act for the purposes of controlling the adverse effects of that substance or organism on people or the environment
+**controls** means any obligations or restrictions imposed on any hazardous substance or new organism, or on any person in relation to any hazardous substance or new organism, by this or any other Act or any regulations, rules, EPA notices, codes, or other instruments or documents made in accordance with the provisions of this or any other Act for the purposes of controlling the adverse effects of that substance or organism on people or the environment
 
 **craft** means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any substance to or from New Zealand from or to any country outside New Zealand
 
@@ -133,7 +140,11 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 **distribution system** has the same meaning as in [section 2](../1992/124-gas-act-1992.md#DLM285420) of the Gas Act 1992
 
+**document** has the same meaning as in [section 4(1)](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006
+
 **ecotoxic** means capable of causing ill health, injury, or death to any living organism
+
+**ecotoxic control** means a control imposed under this Act for the purposes of controlling the ecotoxic effects of a hazardous substance
 
 **effect** includes—
 
@@ -164,6 +175,11 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 **environmentally sound disposal**, in relation to a substance that is a persistent organic pollutant, means disposal in accordance with directions given by the Authority by notice in the *Gazette*, being directions that are not inconsistent with Article 6 of the Stockholm Convention
 
+**EPA control**—
+
+- (a) means any control imposed by the Authority under this Act for the purpose of controlling the adverse effects of hazardous substances on people or on the environment; and
+- (b) includes, but is not limited to, classification controls, content controls, disposal controls, and ecotoxic controls
+
 **EPA notice** means a notice issued in the *Gazette* by the Authority under [Part 6](#DLM384461) or under any other provision of this Act that applies [section 76C](#DLM6582768)
 
 **explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
@@ -175,7 +191,7 @@ and **explosion** has a corresponding meaning
 
 **exportation** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and **to export** has a corresponding meaning
 
-**exposure limit** means an environmental exposure limit, a tolerable exposure limit, or a workplace exposure standard (as these terms are defined in [section 77B(6)](#DLM384473))
+**exposure limit** means an environmental exposure limit or a tolerable exposure limit (as these terms are defined in [section 77B(6)](#DLM384473))
 
 **field test** means, in relation to an organism, the carrying on of trials on the effects of the organism under conditions similar to those of the environment into which the organism is likely to be released, but from which the organism, or any heritable material arising from it, could be retrieved or destroyed at the end of the trials
 
@@ -184,6 +200,13 @@ and **explosion** has a corresponding meaning
 **gas appliance** has the same meaning as in [section 2](../1992/124-gas-act-1992.md#DLM285420) of the Gas Act 1992
 
 **gas installation** has the same meaning as in [section 2](../1992/124-gas-act-1992.md#DLM285420) of the Gas Act 1992
+
+**gases under pressure** means—
+
+- (a) a compressed gas; or
+- (b) a liquefied gas; or
+- (c) a refrigerated liquefied gas; or
+- (d) a dissolved gas
 
 **genetic element**, in relation to a new organism, means—
 
@@ -197,7 +220,7 @@ and **explosion** has a corresponding meaning
 
 **hazard classification** means a combination of the hazardous property of a substance and the level or type of hazard related to that property prescribed in accordance with [section 74](#DLM384463)
 
-**hazardous substance** means, unless expressly provided otherwise by regulations, any substance—
+**hazardous substance** means, unless expressly provided otherwise by regulations or an EPA notice, any substance—
 
 - (a) with 1 or more of the following intrinsic properties:
   - (i) explosiveness:
@@ -251,8 +274,6 @@ and **explosion** has a corresponding meaning
 
 **laboratory** means a vehicle, room, building, or any other structure set aside and equipped for scientific experiments or research, for teaching science, or for the development of chemical or medicinal products
 
-**landfill** means any premises used for the lawful deposit or disposal of waste materials into or onto land
-
 **life cycle**, in relation to a substance, means the time for which the substance is in existence from (and including) its manufacture or importation to its disposal
 
 **light rail vehicle** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
@@ -288,10 +309,6 @@ and **explosion** has a corresponding meaning
 - (c) does not include a substance occurring in quantities as unintentional trace contaminants in products and articles
 
 **person** includes the Crown
-
-**place of work** has the same meaning as in [section 2(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
-
-**port of entry** has the same meaning as in the Customs Act 1966
 
 **premises** includes a dwelling, building, aircraft, ship, carriage, vehicle, box, receptacle, and place
 
@@ -336,11 +353,7 @@ and **explosion** has a corresponding meaning
 
 **serious environmental damage** means any environmental damage prescribed under [section 140](#DLM385106)
 
-**serious harm** has the same meaning as in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
-
 **ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
-
-**stationary container** means any building or part of a building, or vessel supported by or incorporated in any building, which is expressly designed to contain any hazardous substance
 
 **Stockholm Convention**—
 
@@ -358,11 +371,7 @@ and **explosion** has a corresponding meaning
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**test certificate** means a certificate issued by a test certifier in accordance with [section 82](#DLM384492)
-
 **toxic** means capable of causing ill health in, or injury to, human beings
-
-**tracking system** means a system established under regulations made under [section 76](#DLM384466)
 
 **transferable permit** means any permit to import or manufacture a hazardous substance issued in accordance with a transferable permit scheme
 
@@ -380,6 +389,8 @@ and **explosion** has a corresponding meaning
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing on 20 December in any year and ending with 15 January in the following year
 
+**workplace** has the same meaning as in [section 20](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976855) of the Health and Safety at Work Act 2015
+
 **WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 (2) For the purposes of paragraph (a) of the definition of the term substance in [section 2(1)](#DLM381228), the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.
@@ -391,22 +402,32 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **approved form**: amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) **Authority** or **EPA**: substituted, on 1 July 2011, by [section 4](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719008) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) **building**: amended, on 31 March 2005, pursuant to [section 415(1)](../2004/72-building-act-2004.md#DLM309091) of the Building Act 2004 (2004 No 72).
+- Section 2(1) **classification control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **conditional release approval**: substituted, on 20 April 2010, by [section 4(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852881) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 2(1) **conditionally released new organism**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2(1) **container**: repealed, on 1 December 2017, by [section 4(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **containment facility** paragraph (b): amended, on 30 October 2003, by [section 4(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **containment structure**: inserted, on 28 May 2002, by [section 5](../2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md#DLM143110) of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
+- Section 2(1) **content control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) **controls**: amended, on 1 December 2017, by [section 4(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **Crown entity**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown entity** paragraph (b): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Customs officer**: amended, on 1 October 1996, pursuant to [section 294(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **department**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) **develop**: substituted, on 9 April 2008, by [section 4(1)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) **document**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) **ecotoxic control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **environmental medium**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **environmentally sound disposal**: inserted, on 23 December 2004, by [section 4](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198992) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 2(1) **EPA control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **EPA notice**: inserted, on 5 September 2015, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **exportation**: amended, on 1 October 1996, pursuant to [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **exposure limit**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 2(1) **exposure limit**: amended, on 1 December 2017, by [section 4(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **field test**: amended, on 30 October 2003, by [section 4(4)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2(1) **gases under pressure**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **genetic element**: inserted, on 28 May 2002, by [section 5](../2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md#DLM143110) of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
+- Section 2(1) **hazardous substance**: amended, on 1 December 2017, by [section 4(5)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **heritable material**: inserted, on 28 May 2002, by [section 5](../2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md#DLM143110) of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
 - Section 2(1) **host organism**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **human cells**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -415,6 +436,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **innovative medicine application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) **innovative TNP application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) **laboratory**: inserted, on 31 December 2000, by [section 3(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79506) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 2(1) **landfill**: repealed, on 1 December 2017, by [section 4(6)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **local authority**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **motor vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
@@ -425,8 +447,8 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **persistent organic pollutant**: inserted, on 23 December 2004, by [section 4](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198992) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) **persistent organic pollutant** paragraph (b): amended, on 5 September 2015, by [section 4(7)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **persistent organic pollutant** paragraph (ba): inserted, on 5 September 2015, by [section 4(8)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) **place of work**: amended, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 2(1) **place of work**: amended, on 5 May 2003, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) **place of work**: repealed, on 1 December 2017, by [section 4(9)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) **port of entry**: repealed, on 1 December 2017, by [section 4(9)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **premises**: substituted, on 31 December 2000, by [section 3(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79506) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) **prescribed**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **prescribed**: amended, on 5 September 2015, by [section 4(10)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -442,11 +464,15 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **research and development**: substituted, on 22 December 2005, by [section 3(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **responsible chief executive**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **road**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) **serious harm**: repealed, on 1 December 2017, by [section 4(12)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) **stationary container**: repealed, on 1 December 2017, by [section 4(13)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **Stockholm Convention**: inserted, on 23 December 2004, by [section 4](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198992) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) **taxonomic classification**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **test certificate**: substituted, on 7 May 1999, by [section 2(2)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23981) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 2(1) **test certificate**: repealed, on 1 December 2017, by [section 4(14)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) **tracking system**: repealed, on 1 December 2017, by [section 4(15)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(1) **workplace**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -508,27 +534,27 @@ and **explosion** has a corresponding meaning
 
 (2) Subject to subsections (3) to (8), this Act shall not apply to any hazardous substance controlled by the Minister of Defence.
 
-(3) The Chief of Defence Force shall develop codes of practice for hazardous substances controlled by the Minister of Defence and contained in any weapons system.
+(3) The Chief of Defence Force shall develop codes of practice for EPA controls for hazardous substances controlled by the Minister of Defence and contained in any weapons system.
 
 (4) The codes of practice developed under subsection (3)—
 
 - (a) must—
-  - (i) be based on the relevant controls (including any group standard conditions) imposed by the Authority on hazardous substances that have been approved by the Authority (including a deemed approval under [section 96E](#DLM384643) or [section 160A](#DLM385402)) for any purpose under this Act; or
-  - (ii) meet the relevant requirements prescribed by regulations made in accordance with [section 75](#DLM384464); and
+  - (i) be based on the relevant EPA controls (including any group standard conditions) imposed by the Authority on hazardous substances that have been approved by the Authority (including a deemed approval under [section 96E](#DLM384643) or [section 160A](#DLM385402)) for any purpose under this Act; or
+  - (ii) meet the relevant requirements prescribed by EPA notices issued in accordance with [section 75](#DLM384464); and
 - (b) may incorporate or adapt any relevant international code of practice.
 
 (5) The Chief of Defence Force—
 
 - (a) must ensure that methods of controlling all hazardous substances not contained in any weapons system and controlled by the Minister of Defence—
-  - (i) are based on the relevant controls (including any group standard conditions) imposed by the Authority on hazardous substances that have been approved by the Authority (including a deemed approval under [section 96E](#DLM384643) or [section 160A](#DLM385402)) for any purpose under this Act; or
-  - (ii) meet the relevant requirements prescribed by regulations made in accordance with [section 75](#DLM384464); and
+  - (i) are based on the relevant EPA controls (including any group standard conditions) imposed by the Authority on hazardous substances that have been approved by the Authority (including a deemed approval under [section 96E](#DLM384643) or [section 160A](#DLM385402)) for any purpose under this Act; or
+  - (ii) meet the relevant requirements prescribed by EPA notices issued in accordance with [section 75](#DLM384464); and
 - (b) may comply with the relevant requirements in paragraph (a) by following the relevant code of practice approved under [section 79](#DLM384484).
 
-(6) The Secretary of Defence shall audit the controls on hazardous substances under the control of the Minister of Defence in accordance with [section 24(2)(e)](../1990/28-defence-act-1990.md#DLM206017) of the Defence Act 1990, and report the results to the Minister and the Minister of Defence.
+(6) The Secretary of Defence shall audit the EPA controls on hazardous substances under the control of the Minister of Defence in accordance with [section 24(2)(e)](../1990/28-defence-act-1990.md#DLM206017) of the Defence Act 1990, and report the results to the Minister and the Minister of Defence.
 
-(7) Any person may report to the Authority a breach of the requirements required to be met by any regulations in relation to hazardous substances under the control of the Minister of Defence.
+(7) Any person may report to the Authority a breach of the requirements required to be met by any regulations or EPA notices in relation to hazardous substances under the control of the Minister of Defence.
 
-(8) Where an incident occurs which involves any hazardous substance under the control of the Minister of Defence and the incident is not being investigated under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), the Authority may, after consultation with the Minister and the Minister of the Crown who is responsible for the Ministry of Justice, direct an inquiry to be held before a District Court Judge.
+(8) Where an incident occurs which involves any breach of an EPA control relating to a hazardous substance under the control of the Minister of Defence and the incident is not being investigated under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), the Authority may, after consultation with the Minister and the Minister of the Crown who is responsible for the Ministry of Justice, direct an inquiry to be held before a District Court Judge.
 
 (9) To assist the Judge, the Authority may appoint 2 or more people with skills or knowledge relevant to the subject matter of the inquiry.
 
@@ -538,8 +564,16 @@ and **explosion** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 3(3): amended, on 1 December 2017, by [section 5(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 3(4): substituted, on 22 December 2005, by [section 4](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363413) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 3(4)(a)(i): amended, on 1 December 2017, by [section 5(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 3(4)(a)(ii): amended, on 1 December 2017, by [section 5(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 3(5): substituted, on 22 December 2005, by [section 4](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363413) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 3(5)(a)(i): amended, on 1 December 2017, by [section 5(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 3(5)(a)(ii): amended, on 1 December 2017, by [section 5(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 3(6): amended, on 1 December 2017, by [section 5(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 3(7): amended, on 1 December 2017, by [section 5(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 3(8): amended, on 1 December 2017, by [section 5(5)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564943) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 3(8): amended, on 1 October 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
@@ -674,6 +708,8 @@ and the Minister shall have regard to those submissions and comments.
 - (b) monitor and review—
   - (i) the extent to which the Act reduces adverse effects on the environment or people from hazardous substances or new organisms:
   - (ii) the enforcement of this Act including, but not limited to, the exercise of any power under [section 103](#DLM384687) by any enforcement officer:
+- (ba) carry out its enforcement functions under this Act:
+- (bb) issue certificates in accordance with [section 82](#DLM384492) and revoke certificates in accordance with [section 82C](#DLM384600):
 - (c) promote awareness of the adverse effects of hazardous substances and new organisms on people or the environment and awareness of the prevention or safe management of those effects:
 - (d) contribute to and co-operate with international forums and carry out international requirements as directed by the Minister:
 - (e) enquire into any incident or emergency involving a hazardous substance or a new organism:
@@ -685,10 +721,14 @@ and the Minister shall have regard to those submissions and comments.
 
 (2) The Authority must, before exercising the function specified in subsection (1)(fc), consult the persons whom the Authority considers are representative of the classes of person who are likely to have an interest in the standards.
 
+(2A) In carrying out its powers, functions, and duties conferred on it by or under this Act that relate to hazardous substances, the Authority must foster a co-operative and consultative relationship with WorkSafe.
+
 (3) This section does not limit [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1)(ba): inserted, on 1 December 2017, by [section 7(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564946) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 11(1)(bb): inserted, on 1 December 2017, by [section 7(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564946) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 11(1)(fa): inserted, on 31 December 2000, by [section 5](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79518) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 11(1)(fb): inserted, on 23 December 2004, by [section 5](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198999) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 11(1)(fc): inserted, as section 11(1)(fb), on 30 October 2003, by [section 7(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214996) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -696,6 +736,7 @@ and the Minister shall have regard to those submissions and comments.
 - Section 11(1)(g): amended, on 1 July 2011, by [section 5](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719013) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 11(2): added, on 30 October 2003, by [section 7(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214996) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 11(2): amended, on 20 April 2010, by [section 6](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852887) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 11(2A): inserted, on 1 December 2017, by [section 7(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564946) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 11(3): added, as section 11(2), on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(3) subsection number: substituted, on 20 September 2007, by [section 4(2)](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968315) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
 
@@ -869,13 +910,13 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 - (cb) the power to decide any application under [section 28](#DLM383190), if it is not publicly notified under [section 53(2)](#DLM384054), to its chief executive:
 - (d) the power to conduct a rapid assessment under [section 28A](#DLM383193) to its chief executive:
 - (e) the power to hear and decide any application made under [section 31](#DLM383510) to its chief executive:
-- (f) the power to hear and decide an application made under [section 83](#DLM384607) for approval as a test certifier to any person, whether or not that person is a member of the Authority:
+- (f) *\[Repealed\]*
 - (g) the power to appoint an enforcement officer under [section 99(3)(a)](#DLM384675) to its chief executive:
-- (h) the power to decide any application for any permission or licence under [Part 6](#DLM384461), or the revocation of any permission or licence under that Part, to—
-  - (i) any employee of the Ministry of Agriculture and Forestry, any Medical Officer of Health (as defined in [section 2(1)](../1956/65-health-act-1956.md#DLM305845) of the Health Act 1956), or any employee of any person specified in [section 97](#DLM384649), or any enforcement officer, with relevant experience in the subject matter of the application or the permission or licence; or
+- (h) the power to decide any application for any permission under [Part 6](#DLM384461), or the revocation of any permission under that Part, to—
+  - (i) any employee of the department for the time being responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), any Medical Officer of Health (as defined in [section 2(1)](../1956/65-health-act-1956.md#DLM305845) of the Health Act 1956), or any employee of any person specified in [section 97](#DLM384649), or any enforcement officer, with relevant experience in the subject matter of the application or the permission or licence; or
   - (ii) if there is no employee or enforcement officer with the relevant experience, any other person with the relevant experience, whether or not that person is a member of the Authority:
 - (ha) the power to revoke a certificate under [section 82C](#DLM384600) to its chief executive:
-- (i) the power to decide any application for any licence under [Part 6](#DLM384461), or the revocation of any licence under that Part, to any test certifier approved under [section 84](#DLM384608).
+- (i) *\[Repealed\]*
 
 (3) Every decision made in accordance with a delegation under this section shall be treated in all respects as though it were a decision of the Authority.
 
@@ -913,13 +954,15 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 - Section 19(2)(cb): inserted, on 20 April 2010, by [section 7(5)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2)(d): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)(e): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 19(2)(f): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 19(2)(f): repealed, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(2)(g): added, on 31 December 2000, by [section 6(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79519) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)(h): added, on 24 March 2004, by [section 4](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239403) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 19(2)(h): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 19(2)(h)(i): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(2)(ha): inserted, on 22 December 2005, by [section 6(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363415) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 19(2)(ha): amended, on 5 September 2015, by [section 8(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564947) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(2)(ha): amended, on 20 April 2010, by [section 7(6)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 19(2)(i): added, on 24 March 2004, by [section 4](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239403) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 19(2)(i): repealed, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(3): amended, on 20 April 2010, by [section 7(7)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852888) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(5A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(5B): inserted, on 5 September 2015, by [section 8(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564947) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -933,7 +976,7 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 
 #### 20 Obligation to prepare and maintain register
 
-(1) The Authority shall keep a register of all applications made to the Authority.
+(1) The Authority must keep a register of all applications for approvals for hazardous substances and new organisms made to the Authority, including pending and withdrawn applications.
 
 (2) The register shall specify—
 
@@ -942,10 +985,14 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 - (c) the purpose of the application:
 - (ca) if applicable, the project concerned:
 - (d) whether the application was approved or declined:
-- (e) any controls attached to the approval by the Authority, including any associated permissions granted under [section 95A](#DLM384626) and any associated licences granted under [section 95B](#DLM384628):
-- (f) all the controls on a hazardous substance, whether the controls are imposed under this Act or any other Act.
+- (e) any controls attached to the approval by the Authority, including any associated permissions granted under [section 95A](#DLM384626):
+- (f) all the controls on a hazardous substance imposed under this Act.
 
 (3) The register shall also record the details of any list of low-risk organisms issued by the Authority.
+
+(3A) The register must also include reference to controls on a hazardous substance imposed under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+
+(3B) The register may also include reference to controls on a hazardous substance imposed under any other Act.
 
 (4) Any decision by the Authority to approve the importation for release or development of any organism as a low-risk organism (other than an organism which is listed as a low-risk organism), shall also be included in the register.
 
@@ -955,8 +1002,13 @@ A committee or subcommittee appointed for the purpose of [section 19(2)(b)](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1): replaced, on 1 December 2017, by [section 9(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564948) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 20(2)(ca): inserted, on 30 October 2003, by [section 10](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215400) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 20(2)(e): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 20(2)(e): amended, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 20(2)(f): replaced, on 1 December 2017, by [section 9(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564948) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 20(3A): inserted, on 1 December 2017, by [section 9(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564948) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 20(3B): inserted, on 1 December 2017, by [section 9(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564948) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 20(6): inserted, on 5 September 2015, by [section 9(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564948) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
@@ -1036,7 +1088,13 @@ Any local authority may prescribe fees by bylaw or resolution in accordance with
 
 #### 24 Power to request information
 
-The Authority may from time to time request any person who in the Authority's opinion is able to give any information relating to any significant incident or emergency or likely significant incident or emergency involving a hazardous substance or new organism which is the subject of an inquiry by the Authority under [section 11(e)](#DLM383104), to furnish to the Authority any such information and to produce any documents or papers or things which in the Authority's opinion relate to any such matter and which may be in the possession or under the control of that person.
+The Authority may from time to time request any person who in the Authority's opinion is able to give any information relating to any significant incident or emergency or likely significant incident or emergency involving a hazardous substance or new organism which is the subject of an inquiry by the Authority under [section 11(1)(e)](#DLM383104), to furnish to the Authority any such information and to produce any documents or papers or things which in the Authority's opinion relate to any such matter and which may be in the possession or under the control of that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM383147"></a>
 
@@ -1508,7 +1566,7 @@ any hazardous substance shall, before importation or manufacture, apply to the A
 
 (1) Nothing in this Act applies to any small-scale use of hazardous substances in research and development or teaching if—
 
-- (a) the use occurs in a laboratory that meets the prescribed requirements; and
+- (a) the use occurs in a laboratory that meets the requirements prescribed under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); and
 - (b) the use does not create or involve a hazardous substance for which any application for approval has been declined under this Act; and
 - (ba) the use does not create or involve a persistent organic pollutant; and
 - (c) the importation, storage, and transportation of the hazardous substances each meets the prescribed requirements; and
@@ -1516,17 +1574,20 @@ any hazardous substance shall, before importation or manufacture, apply to the A
 
 (2) A hazardous substance, or any substance created from the use of that hazardous substance, referred to in subsection (1) may be sold as a substance or in a product containing or derived from that substance only if it is sold to—
 
-- (a) a laboratory in New Zealand that meets the prescribed requirements:
+- (a) a laboratory in New Zealand that meets the requirements prescribed under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
 - (b) a laboratory outside New Zealand, but only if—
-  - (i) the hazardous substance or the substance has been sold to the laboratory outside New Zealand by a laboratory in New Zealand that meets the prescribed requirements; and
+  - (i) the hazardous substance or the substance has been sold to the laboratory outside New Zealand by a laboratory in New Zealand that meets the requirements prescribed under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); and
   - (ii) the laboratory in New Zealand holds evidence that the hazardous substance or the substance will be used by the laboratory outside New Zealand in research and development or training, and produces that evidence if requested to do so by the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 33: substituted, on 2 July 2001, by [section 14](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79529) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 33(1)(a): amended, on 1 December 2017, by [section 11](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564951) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 33(1)(ba): inserted, on 23 December 2004, by [section 10](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199409) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 33(1)(d): amended, on 22 December 2005, by [section 13(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363423) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 33(2): added, on 22 December 2005, by [section 13(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363423) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 33(2)(a): amended, on 1 December 2017, by [section 11](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564951) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 33(2)(b)(i): amended, on 1 December 2017, by [section 11](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564951) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -2281,7 +2342,7 @@ The Authority may, for a deemed approval under [section 255](#DLM385736),—
 - (b) import any new organism for release in an emergency; or
 - (c) release any new organism from containment in an emergency; or
 - (d) release any hazardous substance from containment in an emergency; or
-- (e) use any hazardous substance in an emergency in a manner which would otherwise contravene the provisions of this Act or any regulations—
+- (e) use any hazardous substance in an emergency in a manner which would otherwise contravene the provisions of this Act or any regulations or any EPA notice—
 
 shall, before importation or release or use, apply to the Authority for approval to import or release or use.
 
@@ -2299,6 +2360,7 @@ shall, before importation or release or use, apply to the Authority for approval
 
 <details><summary>Amendment history</summary>
 
+- Section 47(1)(e): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 47(2): amended, on 31 December 2000, by [section 18](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79534) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 
 </details>
@@ -2436,7 +2498,7 @@ In [sections 49B to 49K](#DLM384019),—
 - (a) import any agricultural compound or medicine for release; or
 - (b) manufacture an agricultural compound or medicine that is a hazardous substance otherwise in containment; or
 - (c) release any agricultural compound or medicine from containment; or
-- (d) use any agricultural compound or medicine in a manner that would contravene this Act or any regulations.
+- (d) use any agricultural compound or medicine in a manner that would contravene this Act or any regulations or any EPA notice.
 
 (3) For the purposes of subsection (1),—
 
@@ -2446,6 +2508,7 @@ In [sections 49B to 49K](#DLM384019),—
 <details><summary>Amendment history</summary>
 
 - Section 49D: inserted, on 30 October 2003, by [section 29](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215448) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 49D(2)(d): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -2864,7 +2927,9 @@ Any information withheld from any person in accordance with [section 9(2)(b)](..
 
 - (a) may commission a report or seek advice from any person on any matters raised in relation to the application, including a review of any information provided by the applicant:
 - (b) may obtain any existing relevant information on the substance or organism which is the subject of the application from any source:
-- (c) shall consult with all departments or Crown entities notified of the application in accordance with [section 53(4)](#DLM384054) and, where any application is for approval to import, develop, field test, conditionally release, or release a new organism, have particular regard to any submissions made by the Department of Conservation.
+- (c) must consult with all departments or Crown entities notified of the application in accordance with [section 53(4)](#DLM384054) and,—
+  - (i) if any application is for approval to import, develop, field test, conditionally release, or release a new organism, have particular regard to any submissions made by the Department of Conservation; and
+  - (ii) if any application is for approval to import or manufacture a hazardous substance, have particular regard to any submissions made by WorkSafe.
 
 (1A) Any report, advice, or other information obtained under subsection (1) may be considered at any hearing conducted by the Authority.
 
@@ -2874,7 +2939,7 @@ Any information withheld from any person in accordance with [section 9(2)(b)](..
 
 <details><summary>Amendment history</summary>
 
-- Section 58(1)(c): amended, on 30 October 2003, by [section 35](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215480) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 58(1)(c): replaced, on 1 December 2017, by [section 14](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564954) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 58(1A): inserted, on 31 December 2000, by [section 21(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79538) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 58(2): amended, on 31 December 2000, by [section 21(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79538) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 
@@ -2992,6 +3057,7 @@ may at any time request the Authority to decide whether there are grounds for re
 (2) Where any request has been made under subsection (1), the Authority may decide that grounds exist to reassess that substance or organism after taking into account that—
 
 - (a) significant new information relating to the effects of the substance or the organism has become available; or
+- (aa) a change in any controls under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); or
 - (b) another substance with similar or improved beneficial effects and reduced adverse effects has become available; or
 - (c) information showing a significant change of use, or a significant change in the quantity manufactured, imported, or developed has become available.
 
@@ -3003,6 +3069,7 @@ may at any time request the Authority to decide whether there are grounds for re
 
 - Section 62(1): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 62(1): amended, on 30 October 2003, by [section 37(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215482) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 62(2)(aa): inserted, on 1 December 2017, by [section 16](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564956) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 62(4): amended, on 20 April 2010, by [section 16(a)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852899) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 62(4): amended, on 20 April 2010, by [section 16(b)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852899) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 62(4): amended, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
@@ -3051,7 +3118,7 @@ may at any time request the Authority to decide whether there are grounds for re
 
 (2) A reassessment under this section—
 
-- (a) may vary the controls that attach to a hazardous substance, or the description of a hazardous substance, or both; but
+- (a) may vary the EPA controls that attach to a hazardous substance, or the description of a hazardous substance, or both; but
 - (b) may not revoke an approval given to a hazardous substance under this Act to import or manufacture the substance.
 
 (3) A reassessment under this section is deemed to be an application, and [sections 55 to 61](#DLM384069) apply with all necessary modifications.
@@ -3069,13 +3136,15 @@ may at any time request the Authority to decide whether there are grounds for re
 - (a) all the effects associated with the reassessment; and
 - (b) the best international practices and standards for the safe management of hazardous substances.
 
-(7) [Section 77](#DLM384467) applies to any hazardous substance that is approved under this section.
+(7) [Sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473) apply to any hazardous substance that is approved under this section and, for the purposes of this section, controls previously imposed under section 77A have effect as other specified controls under that section.
 
 (8) [Section 65(e)](#DLM384418) applies, with all necessary modifications, to a reassessment under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 63A: inserted, on 22 December 2005, by [section 16](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363428) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 63A(2)(a): amended, on 1 December 2017, by [section 17(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564957) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 63A(7): replaced, on 1 December 2017, by [section 17(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564957) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -3103,6 +3172,51 @@ may at any time request the Authority to decide whether there are grounds for re
 
 </details>
 
+<a id="DLM7498100"></a>
+
+#### 63C Modified reassessment to change controls in other cases
+
+(1) Despite anything to the contrary in this Act, the Authority may reassess a hazardous substance in accordance with this section if the Authority considers that—
+
+- (a) a reassessment of the hazardous substance under [section 63](#DLM384411) is not appropriate because the reassessment will involve only a specific aspect of the approval; and
+- (b) the amendment is not a minor or technical amendment to which [section 67A](#DLM384423) applies; and
+- (c) the reassessment is necessary because of a change in the hazard classification system, controls in regulations, EPA controls, or controls under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+
+(2) A reassessment under this section—
+
+- (a) may vary 1 or more of the following:
+  - (i) the EPA controls that attach to a hazardous substance:
+  - (ii) the description of a hazardous substance:
+  - (iii) the hazard classification of a hazardous substance; but
+- (b) may not revoke an approval given to import or manufacture a hazardous substance under this Act.
+
+(3) A reassessment under this section is deemed to be an application, and [sections 55 to 61](#DLM384069) apply with all necessary modifications.
+
+(4) The Authority may reassess a hazardous substance under this section without publicly notifying the reassessment in accordance with [section 53](#DLM384054).
+
+(5) If the Authority does not publicly notify the reassessment in accordance with [section 53](#DLM384054), the Authority must—
+
+- (a) do everything reasonably practicable on its part to consult with all persons who, in its opinion, may be affected by the reassessment; and
+- (b) give those persons a reasonable opportunity to make submissions and comments to the Authority on the reassessment; and
+- (c) consider all submissions and comments received.
+
+(6) The Authority may approve or decline an application for reassessment under this section as it considers appropriate after taking into account—
+
+- (a) all the effects associated with the reassessment; and
+- (b) the best international practices and standards for the safe management of hazardous substances.
+
+(7) [Section 65(e)](#DLM384418) applies, with all necessary modifications, to a reassessment under this section.
+
+(8) [Sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473) apply to any hazardous substance that is approved under this section and, for the purposes of this section, controls previously imposed under section 77A have effect as other specified controls under that section.
+
+(9) This section does not limit the operation of [section 77(2)(a)](#DLM384467).
+
+<details><summary>Amendment history</summary>
+
+- Section 63C: inserted, on 1 December 2017, by [section 18](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564958) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
 <a id="DLM384417"></a>
 
 #### 64 Suspension of approvals during reassessment
@@ -3113,13 +3227,19 @@ Where a decision to reassess any hazardous substance has been publicly notified 
 
 #### 65 No compensation following reassessment
 
-Where any hazardous substance or new organism is reassessed in accordance with [section 63](#DLM384411), no compensation shall be payable to any person for any loss where the Authority—
+Where any hazardous substance or new organism is reassessed in accordance with [section 63](#DLM384411), [63A](#DLM384415), or [63C](#DLM7498100) or a group standard is amended or revoked under [section 96B(3)](#DLM384637), no compensation shall be payable to any person for any loss where the Authority—
 
 - (a) declines to allow any further importation or manufacture of that substance; or
 - (b) declines to approve the release of any new organism from containment; or
 - (c) declines to approve any further importation, field testing, or development of any new organism in containment; or
 - (d) suspends any approval in accordance with [section 64](#DLM384417); or
 - (e) varies the controls on any substance or organism.
+
+<details><summary>Amendment history</summary>
+
+- Section 65: amended, on 1 December 2017, by [section 19](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564960) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM384419"></a>
 
@@ -3167,6 +3287,23 @@ The Authority may, of its own motion, amend any approval given by it under this 
 
 </details>
 
+<a id="DLM7498905"></a>
+
+#### 67B Revoking duplicated approvals
+
+(1) The Authority may, by notice in the *Gazette*, revoke an approval, a deemed approval, or a group standard for a substance if the Authority is satisfied that a corresponding approval to the same or a substantially similar effect applies to the substance under—
+
+- (a) a group standard; or
+- (b) a [Part 5](#DLM383157) approval that is not a deemed approval.
+
+(2) The Authority may, but is not required to, consult any person or organisation before revoking an approval, a deemed approval, or a group standard under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: inserted, on 1 December 2017, by [section 20](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564961) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
 ### Minister's call-in powers
 
 <a id="DLM384426"></a>
@@ -3177,6 +3314,8 @@ The Authority may, of its own motion, amend any approval given by it under this 
 
 - (a) significant cultural, economic, environmental, ethical, health, international, or spiritual effects; or
 - (b) significant effects in an area in which the Authority lacks sufficient knowledge or experience.
+
+(1A) However, a direction under this section applies to an application that relates to any hazardous substances only if the application is one referred to in [section 53](#DLM384054).
 
 (2) The direction shall include the Minister's reasons for giving it.
 
@@ -3189,6 +3328,7 @@ The Authority may, of its own motion, amend any approval given by it under this 
 <details><summary>Amendment history</summary>
 
 - Section 68(1): substituted, on 30 October 2003, by [section 39](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215484) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 68(1A): inserted, on 1 December 2017, by [section 21](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564963) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 68(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(2B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -3363,7 +3503,13 @@ Where the Minister directs that the Minister will decide any application in acco
 
 <a id="DLM384461"></a>
 
-## Part 6 Controls
+## Part 6 EPA controls
+
+<details><summary>Amendment history</summary>
+
+- Part 6 heading: amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 ### Hazard classification system
 
@@ -3371,16 +3517,24 @@ Where the Minister directs that the Minister will decide any application in acco
 
 #### 74 Establishment of hazard classification system
 
-Subject to [section 141](#DLM385119), the Governor-General may, from time to time, by Order in Council make regulations establishing a hazard classification system by—
+The Authority may from time to time, in accordance with [section 76C](#DLM6582768), issue an EPA notice establishing a hazard classification system by—
 
-- (a) prescribing for each intrinsic hazardous substance property a number of degrees or types of hazard:
-- (b) prescribing, for each intrinsic hazardous substance property, a degree of hazard below which any substance is not considered hazardous.
+- (a) prescribing, for each intrinsic hazardous substance property, a number of degrees or types of hazard, which may be done by reference to an international system or by incorporation of material under [section 141A](#DLM385122):
+- (b) prescribing, for each intrinsic hazardous substance property, a degree of hazard below which any substance is not considered hazardous, which may be done by reference to an international system or by incorporation of material under [section 141A](#DLM385122):
+- (c) prescribing, for gases under pressure, a physical state when packaged:
+- (d) prescribing substances as substances that are not hazardous for the purpose of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 74: replaced, on 1 December 2017, by [section 22](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564964) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM384464"></a>
 
-#### 75 Regulations prescribing hazard classification control
+#### 75 Authority may prescribe hazardous property controls
 
-(1) Subject to [section 141](#DLM385119), the Governor-General may, from time to time, by Order in Council make regulations prescribing controls for each hazard classification for the following purposes:
+(1) The Authority may from time to time, in accordance with [section 76C](#DLM6582768), issue an EPA notice prescribing any EPA controls for each hazard classification for the following purposes:
 
 - (a) for substances with explosive properties:
   - (i) to reduce the likelihood of an unintended explosion:
@@ -3397,50 +3551,61 @@ Subject to [section 141](#DLM385119), the Governor-General may, from time to tim
 - (e) for substances with toxic properties:
   - (i) to reduce the likelihood of any unintended exposure to any such substances:
   - (ii) to control the adverse effects of any exposure to such substances:
-- (f) for substances with ecotoxic properties:
+- (f) for substances with ecotoxic properties—
   - (i) to reduce the likelihood of unintended exposure to any such substance:
-  - (ii) to control the adverse effects of any exposure to such substances:
-- (g) prescribing substances as substances which are not hazardous for the purpose of this Act.
+  - (ii) to control the adverse effects of any exposure to such substances.
+- (g) *\[Repealed\]*
 
-(2) Any regulations made under this section may require any specified person to obtain a test certificate at any specified time certifying that any prescribed requirement has been met.
+(2) *\[Repealed\]*
 
-(3) Any regulations made under subsection (1)(e) or (f) may—
+(3) Any notice made under subsection (1)(e) or (f) may—
 
 - (a) set, or provide for the setting of, exposure limits within a range of values, or according to a methodology:
 - (b) set, or provide for the setting of, exposure limits by adopting international values or international methodologies.
 
 <details><summary>Amendment history</summary>
 
+- Section 75 heading: replaced, on 1 December 2017, by [section 23(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564966) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 75(1): amended, on 1 December 2017, by [section 23(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564966) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 75(1)(f): replaced, on 1 December 2017, by [section 23(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564966) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 75(1)(g): repealed, on 1 December 2017, by [section 23(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564966) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 75(2): repealed, on 1 December 2017, by [section 23(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564966) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 75(3): added, on 22 December 2005, by [section 17](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363430) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 75(3): amended, on 1 December 2017, by [section 23(5)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564966) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
 <a id="DLM384466"></a>
 
-#### 76 Requirements for containers, identification, disposal, emergencies, tracking, and fireworks
+#### 76 Authority may prescribe controls and requirements relating to hazardous substances
 
-(1) Subject to [section 141](#DLM385119), the Governor-General may from time to time, by Order in Council, make regulations prescribing controls in respect of any hazard classifications for the following purposes:
+(1) The Authority may, from time to time, in accordance with [section 76C](#DLM6582768), issue an EPA notice prescribing EPA controls that do 1 or more of the following:
 
-- (a) prescribing requirements for packages or containers for hazardous substances:
-- (b) prescribing requirements for specifying the identification, labelling, or advertising of hazardous substances:
-- (c) prescribing requirements for disposal of hazardous substances:
-- (d) prescribing requirements to manage any emergency involving a hazardous substance:
-- (e) prescribing systems for tracking hazardous substances which may include requirements that—
-  - (i) the whereabouts of the substance be recorded at all times or from time to time:
-  - (ii) the quantity of the substance be recorded:
-  - (iii) a person be identified as being in charge of the substance:
-  - (iv) any person handling the substance holds prescribed qualifications:
-- (f) prescribing qualifications, including requirements that a person be a member of any specified professional body or organisation, for any person handling a hazardous substance.
+- (a) prescribe requirements for packages or containers for hazardous substances:
+- (b) prescribe requirements for the identification, labelling, and advertising of hazardous substances, and requirements for safety data sheets:
+- (c) prescribe requirements for disposal of hazardous substances:
+- (d) prescribe qualifications and other requirements that persons must hold or meet in order to obtain or handle—
+  - (i) hazardous substances other than in a workplace:
+  - (ii) hazardous substances with ecotoxic properties:
+- (e) prescribe requirements for content controls:
+- (f) prescribe EPA controls on any gases under pressure, whether or not the properties of any gas that is under pressure are intrinsically hazardous:
+- (g) prescribe EPA controls for any hazardous substance to avoid or mitigate any adverse effects on the physical or chemical nature of the environment:
+- (h) prescribe EPA controls to avoid or mitigate illness or injury to people or damage to the environment or chattels from any hazardous substance:
+- (i) prescribe EPA controls for by-products with hazardous properties, which result from the manufacture or use of any substance:
+- (j) prescribe technical restrictions and prohibitions on the sale of specified fireworks.
 
-(2) Any requirements prescribed in accordance with paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) shall comply with any relevant requirements prescribed by regulations made under [section 75](#DLM384464).
+(2) Gases under pressure that are subject to EPA controls under subsection (1)(f) must be treated as hazardous substances for the purposes of [Part 7](#DLM384647), regardless of their properties.
 
-(3) Any regulations made under this section may require any person to obtain a test certificate at any specified time certifying that any specified requirement has been met.
+(3) EPA controls may be prescribed under subsection (1)(i) only if the Authority is satisfied that the controls on any by-product with hazardous properties under this Act or any other Act are not sufficient to achieve the purposes of this Act.
 
-(4) Despite [section 18(1)](../2004/72-building-act-2004.md#DLM306339) of the Building Act 2004, regulations may be made prescribing requirements for stationary containers that require a person to achieve performance criteria that are additional to or more restrictive in relation to any building work than the performance criteria specified in the building code as defined in [section 7](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004.
+(4) The Authority may, in any EPA notice,—
+
+- (a) prescribe EPA controls for any specified hazardous substance or hazardous substances of a specified class:
+- (b) prescribe or provide for EPA controls by reference to controls prescribed under any other Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 76(4): substituted, on 20 September 2007, by [section 5](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968316) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
+- Section 76: replaced, on 1 December 2017, by [section 24](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564967) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -3464,12 +3629,8 @@ The Authority may, in accordance with [section 76C](#DLM6582768), issue an EPA n
 
 <details><summary>Amendment history</summary>
 
-- Section 76A: inserted, on 5 September 2015, by [section 24](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564967) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 76A(a): not yet in force.
-- Section 76A(b): not yet in force.
-- Section 76A(c): not yet in force.
-- Section 76A(e): not yet in force.
-- Section 76A(i): not yet in force.
+- Section 76A: inserted, on 5 September 2015 (paragraphs (a), (b), (c), (e), (i) not yet in force), by [section 24](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564967) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 76A(a), (b), (c), (e), (i): brought into force, on 1 December 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/232-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md#DLM7390108) of the Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2017 (LI 2017/232).
 
 </details>
 
@@ -3546,16 +3707,16 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 <a id="DLM384467"></a>
 
-#### 77 Controls on hazardous substances
+#### 77 EPA controls on hazardous substances
 
-(1) Where the Authority has approved the importation or manufacture of any substance under [section 28A](#DLM383193) or [section 29](#DLM383198), the Authority shall give that substance 1 or more hazard classifications in accordance with the intrinsic properties of that substance and the degree of hazard of that substance.
+(1) Where the Authority has approved the importation or manufacture of any substance under [section 28A](#DLM383193) or [section 29](#DLM383198), the Authority shall give that substance 1 or more hazard classifications in accordance with the intrinsic properties of that substance and the degree or type of hazard of that substance, if applicable.
 
-(2) The controls prescribed for each hazard classification shall attach to the substance, but may be varied,—
+(2) The controls prescribed by any regulations, and the EPA controls prescribed by any EPA notice, for each hazard classification attach to the substance, but may be varied,—
 
-- (a) from time to time by amendments to the regulations prescribing controls for the relevant hazard classification:
-- (b) at the time the substance is approved, in accordance with subsections (3), (4) and (5).
+- (a) from time to time, by amendments to the regulations or notice prescribing the controls for the relevant hazard classification:
+- (b) at the time the substance is approved, in accordance with subsections (3), (4), and (5).
 
-(2A) If regulations referred to in subsection (2)(a) are made, then, unless the Authority otherwise determines, the regulations do not affect any variations made by the Authority under subsections (3) to (5) before the commencement of the regulations.
+(2A) Nothing in any regulations or EPA notice referred to in subsection (2)(a) affects any variations made by the Authority under subsections (3) to (5) before the commencement of the regulations or notice, unless the Authority determines otherwise.
 
 (3) The Authority may substitute or add any controls prescribed for any classification,—
 
@@ -3572,30 +3733,34 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 (6) Where any controls are varied or deleted in accordance with subsection (3) or subsection (4), the Authority shall ensure that the controls remain consistent over the whole life cycle of the substance concerned.
 
-(7) Any restrictions and prohibitions on the sale of fireworks prescribed under [section 140(1)(r)](#DLM385106) shall be in addition to any controls placed on fireworks under this section to control their explosive properties.
+(7) Any restrictions and prohibitions on the sale of fireworks prescribed under [section 76(1)(j)](#DLM384466) or [140(1)(r) or (s)](#DLM385106) are in addition to any EPA controls placed on fireworks under this section to control their explosive properties.
 
 (8) The powers under [sections 77A](#DLM384471) and [77B](#DLM384473) are in addition to the powers conferred by this section.
 
 <details><summary>Amendment history</summary>
 
+- Section 77 heading: amended, on 1 December 2017, by [section 25(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564974) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77(1): amended, on 1 December 2017, by [section 25(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564974) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 77(1): amended, on 2 July 2001, by [section 27](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79545) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 77(2A): inserted, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 77(2): replaced, on 1 December 2017, by [section 25(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564974) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77(2A): replaced, on 1 December 2017, by [section 25(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564974) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77(7): replaced, on 1 December 2017, by [section 25(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564974) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 77(8): added, on 22 December 2005, by [section 18](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363431) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
 </details>
 
 <a id="DLM384471"></a>
 
-#### 77A Authority's power to impose controls and vary specified controls
+#### 77A Authority's power to impose EPA controls and vary specified controls
 
-(1) The Authority may, at the time it approves a substance for any purpose under this Act, impose as controls under this section any obligations and restrictions that the Authority thinks fit.
+(1) The Authority may, at the time it approves a substance for any purpose under this Act, impose as controls under this section any obligations and restrictions that the Authority thinks fit for the purpose of setting EPA controls.
 
-(2) Without limiting anything in subsection (1), the Authority may,—
+(2) Without limiting anything in subsection (1), the Authority may, in approving a substance, specify as an EPA control under this section—
 
-- (a) in approving a substance, specify as a control under this section an obligation to obtain a permission under [section 95A](#DLM384626) for general or particular use of the substance:
-- (b) in approving a substance, specify as a control under this section an obligation to obtain a licence under [section 95B](#DLM384628) for possession of the substance.
+- (a) an obligation to obtain a permission under [section 95A](#DLM384626) for general or particular use of the substance; or
+- (b) a restriction on the use of a substance.
 
-(3) Obligations and restrictions imposed under this section are controls for the purposes of this Act, and such controls may—
+(3) Obligations and restrictions imposed under this section are EPA controls for the purposes of this Act, and such controls may—
 
 - (a) be additional to other specified controls; or
 - (b) vary other specified controls; or
@@ -3603,17 +3768,25 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 - (d) combine other specified controls; or
 - (e) delete other specified controls.
 
-(4) Before imposing a control under this section, the Authority must be satisfied that, against any other specified controls that apply to the substance,—
+(4) Before imposing a control under this section, the Authority must be satisfied that, either—
 
-- (a) the proposed control is more effective in terms of its effect on the management, use, and risks of the substance; or
-- (b) the proposed control is more cost-effective in terms of its effect on the management, use, and risks of the substance; or
-- (c) the proposed control is more likely to achieve its purpose.
+- (a) against any other specified controls that apply to the substance,—
+  - (i) the proposed control is more effective in terms of its effect on the management, use, and risks of the substance; or
+  - (ii) the proposed control is more cost-effective in terms of its effect on the management, use, and risks of the substance; or
+  - (iii) the proposed control is more likely to achieve its purpose; or
+- (b) in the case of a control that is a restriction on the use of a hazardous substance, the positive effects of the substance when restricted to that use outweigh the adverse effects.
 
-(5) In this section, **other specified controls** means controls imposed by or under any other section of this Act, and includes controls imposed by regulations made under this Act.
+(5) In this section, **other specified controls** means controls imposed by or under any other section of this Act, and includes controls imposed by regulations made under this Act or EPA controls made under an EPA notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 24 March 2004, by [section 5](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239404) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 77A heading: amended, on 1 December 2017, by [section 26(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564975) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77A(1): amended, on 1 December 2017, by [section 26(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564975) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77A(2): replaced, on 1 December 2017, by [section 26(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564975) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77A(3): amended, on 1 December 2017, by [section 26(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564975) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77A(4): replaced, on 1 December 2017, by [section 26(5)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564975) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77A(5): replaced, on 1 December 2017, by [section 26(6)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564975) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -3630,7 +3803,7 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 - (a) environmental exposure limits:
 - (b) tolerable exposure limits:
-- (c) workplace exposure standards.
+- (c) *\[Repealed\]*
 
 (3) Without limiting anything in subsection (1), the Authority may—
 
@@ -3638,7 +3811,7 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 - (b) set, or provide for the setting of, exposure limits within a range of values or according to a methodology:
 - (c) set, or provide for the setting of, exposure limits by adopting international values or international methodologies.
 
-(4) Exposure limits imposed under this section are controls for the purposes of this Act, and such exposure limits may—
+(4) Exposure limits imposed under this section are EPA controls for the purposes of this Act, and such exposure limits may—
 
 - (a) be additional to other specified exposure limits; or
 - (b) vary other specified exposure limits; or
@@ -3659,15 +3832,18 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 (6) In this section,—
 
-**environmental exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with ecotoxic properties in an environmental medium as set in accordance with this section or regulations made under [section 75](#DLM384464)
+**environmental exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with ecotoxic properties in an environmental medium as set in accordance with this section or EPA notices
 
-**tolerable exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with toxic properties in an environmental medium as set in accordance with this section or regulations made under [section 75](#DLM384464)
-
-**workplace exposure standard** means the limit on the concentration of a substance (or any element or compound making up the substance) with toxic properties in air set in accordance with this section or regulations made under [section 75](#DLM384464) for the purpose of protecting persons in a workplace from the adverse effects of toxic substances.
+**tolerable exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with toxic properties in an environmental medium as set in accordance with this section or EPA notices
 
 <details><summary>Amendment history</summary>
 
 - Section 77B: inserted, on 22 December 2005, by [section 19](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363432) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 77B(2)(c): repealed, on 1 December 2017, by [section 27(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564977) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(4): amended, on 1 December 2017, by [section 27(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564977) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(6) **environmental exposure limit**: amended, on 1 December 2017, by [section 27(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564977) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(6) **tolerable exposure limit**: amended, on 1 December 2017, by [section 27(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564977) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(6) **workplace exposure standard**: repealed, on 1 December 2017, by [section 27(5)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564977) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -3675,7 +3851,7 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 #### 78 Codes of practice
 
-(1) The Authority may from time to time issue, amend, approve, or revoke any code of practice for hazardous substances for the purpose of implementing any requirement included in controls or in regulations in force under this Act.
+(1) The Authority may from time to time issue, amend, approve, or revoke any code of practice for hazardous substances for the purpose of implementing any requirement included in EPA controls or in regulations or an EPA notice in force under this Act.
 
 (2) Every code of practice, and every amendment or revocation of a code of practice for hazardous substances, shall show the date on which it was issued.
 
@@ -3685,17 +3861,18 @@ An EPA notice is a disallowable instrument, but not a legislative instrument, fo
 
 (5) A code of practice issued or approved under this Act that is also a code of practice approved under any other Act or a document prepared by another person, consists of the contents of that code or document as that code or document existed on the date that it was approved or issued as a code of practice under this Act.
 
-(6) The Authority shall not—
+(6) The Authority must not, without the written consent of the relevant Minister,—
 
-- (a) adopt with modification any documents previously approved by a Minister of the Crown (or by the Building Industry Authority established by section 10(1) of the Building Act 1991); or
-- (b) approve any amendment of any part of a code of practice that comprises a document approved by a Minister of the Crown (or by the Building Industry Authority) and later adopted by the Authority—
-
-without the written consent of the relevant Minister or the Building Industry Authority.
+- (a) adopt with modification any documents previously approved by a Minister of the Crown; or
+- (b) approve any amendment of any part of a code of practice that comprises a document approved by a Minister of the Crown and later adopted by the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 78(1): substituted, on 2 July 2001, by [section 28](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79546) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 78(1): amended, on 1 December 2017, by [section 28(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564981) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 78(1): amended, on 1 December 2017, by [section 28(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564981) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 78(5): substituted, on 7 May 1999, by [section 7](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23986) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 78(6): replaced, on 1 December 2017, by [section 28(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564981) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -3755,52 +3932,17 @@ Without affecting any other method of proof, the production in any proceedings o
 
 <a id="DLM384492"></a>
 
-#### 82 Issue of test certificates by test certifiers
+#### 82 Certificates
 
-(1) Where—
+Regulations made under this Act, EPA notices, approvals granted by the Authority, and requirements imposed in accordance with [Part 3](#DLM386583) of Schedule 3 may require a person to obtain a certificate—
 
-- (a) any regulations made under this Act; or
-- (aa) any approval granted by the Authority under this Act; or
-- (b) any requirements imposed in accordance with [Schedule 3](#DLM386562),—
-
-require any person to obtain a test certificate, that person shall obtain the test certificate from a test certifier who has been approved to issue such a test certificate in accordance with [sections 83](#DLM384607) and [84](#DLM384608).
-
-(2) A test certifier may, if he or she is authorised to issue a test certificate for any prescribed requirement and is satisfied on reasonable grounds that the prescribed requirement has been met, issue a test certificate.
-
-(3) A test certifier shall not issue any test certificate in respect of any matter if the test certifier is or has been responsible for, or has a financial interest in, the design, planning, or construction of anything relating to the matter.
-
-(4) Where any test certifier considers, on reasonable grounds that any matter does not comply with the relevant requirement, he or she shall, unless a conditional test certificate is issued under subsection (4A),—
-
-- (a) refuse to issue a test certificate; and
-- (b) notify the applicant, in writing, with reasons, of the refusal; and
-- (c) notify the appropriate enforcement agency unless the test certifier is satisfied that any potential adverse effect from failure to comply with the relevant requirements has been satisfactorily avoided.
-
-(4A) A test certifier may issue a conditional test certificate for a hazardous substance location if he or she considers, on reasonable grounds, that the failure to meet the relevant requirements for the hazardous substance location is minor and technical in nature.
-
-(4B) A conditional test certificate must—
-
-- (a) specify the requirements that have not been met; and
-- (b) specify the date by which the requirements must be met; and
-- (c) state that the certificate expires on the close of the day specified under paragraph (b) if the requirements have not been met by then.
-
-(4C) A conditional test certificate expires on the close of the day specified under subsection (4B)(b) if the requirements specified under subsection (4B)(a) have not been met by then.
-
-(4D) In all other respects, a conditional test certificate is a test certificate for the purposes of this Act.
-
-(4E) In subsection (4A), **hazardous substance location** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001.
-
-(5) A test certifier must, as soon as practicable after issuing a test certificate under this section, forward a copy of that test certificate to the Authority.
+- (a) from a certifier authorised under [section 211(1)(k)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977214) of the Health and Safety at Work Act 2015 that certifies that any specified requirement has been met; or
+- (b) from the Authority under this Act that certifies that any specified requirement has been met; or
+- (c) under any other relevant enactment that certifies that any specified requirement has been met.
 
 <details><summary>Amendment history</summary>
 
-- Section 82(1)(aa): inserted, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 82(4): amended, on 20 April 2010, by [section 19(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853403) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82(4A): inserted, on 20 April 2010, by [section 19(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853403) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82(4B): inserted, on 20 April 2010, by [section 19(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853403) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82(4C): inserted, on 20 April 2010, by [section 19(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853403) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82(4D): inserted, on 20 April 2010, by [section 19(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853403) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82(4E): inserted, on 20 April 2010, by [section 19(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853403) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82(5): added, on 22 December 2005, by [section 20](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363440) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82: replaced, on 1 December 2017, by [section 29](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564982) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -3808,98 +3950,44 @@ require any person to obtain a test certificate, that person shall obtain the te
 
 #### 82A Register of test certificates
 
-(1) The Authority must keep and maintain a register of test certificates issued by test certifiers under [section 82](#DLM384492).
-
-(2) The purpose of the register is to facilitate compliance with, and enforcement of,—
-
-- (a) this Act, the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-- (b) any regulations or notices in force under those Acts.
-
-(3) The register must specify—
-
-- (a) the date on which each test certificate was issued, and the expiry date or (if applicable) the date of the revocation of the test certificate; and
-- (b) the name of the test certifier who issued the certificate; and
-- (c) the matter for which each test certificate has been issued; and
-- (d) details of the prescribed requirements for which each test certificate was issued; and
-- (e) in the case of a test certificate issued in respect of a place, the street address of the place; and
-- (f) in the case of a test certificate issued in respect of a person,—
-  - (i) the name of the person; and
-  - (ii) the name and address of the person's place of work; and
-- (g) in the case of a conditional test certificate issued for a hazardous substance location,—
-  - (i) details of the hazardous substance location; and
-  - (ii) the relevant requirements for the hazardous substance location that have not been met; and
-  - (iii) the date by which the requirements must be met.
-
-(4) A search of the register may be carried out by the Authority, and by the following persons for the following purposes:
-
-- (a) an individual, or a person with the written consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
-- (b) a test certifier for the purpose of searching for information that the test certifier has provided under [section 82(5)](#DLM384492):
-- (c) an approved person for a purpose that—
-  - (i) relates to the purpose of the register; or
-  - (ii) is necessary to prevent or lessen a serious and imminent threat to public health, public safety, or the life or health of any person; or
-  - (iii) is necessary to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences); or
-  - (iv) has been authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
-  - (v) is necessary to plan for responses to any emergency (as defined in [section 46](#DLM383593)).
-
-(5) In this section, **approved person** means—
-
-- (a) the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
-- (b) a person specified in [section 97](#DLM384649):
-- (ba) the board of Fire and Emergency New Zealand:
-- (c) an enforcement officer.
-
 <details><summary>Amendment history</summary>
 
-- Section 82A: inserted, on 22 December 2005, by [section 21](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363441) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 82A(3)(f)(ii): amended, on 20 April 2010, by [section 20(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(3)(g): added, on 20 April 2010, by [section 20(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(4)(c)(iv): amended, on 20 April 2010, by [section 20(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(4)(c)(v): added, on 20 April 2010, by [section 20(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853405) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(5)(ba): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 82A: repealed, on 1 December 2017, by [section 30](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564984) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM384498"></a>
 
 #### 82B Delegation by approved person
 
-(1) An approved person described in [section 82A(5)(a), (b), or (ba)](#DLM384495) may, in writing, delegate to any person the approved person's power to search the register in accordance with section 82A(4).
-
-(2) The approved person may delegate the power to search the register on such terms and conditions as the approved person thinks fit.
-
-(3) Every decision made in accordance with a delegation under subsection (1) must be treated in all respects as though it were a decision of the approved person.
-
-(4) Every person purporting to act under a delegation under this section is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
-
-(5) A delegation under this section is revocable at will and does not prevent the exercise of the power to search the register by the approved person.
-
-(6) Every delegation under subsection (1) must be available for public inspection at the office of the relevant approved person during ordinary office hours.
-
 <details><summary>Amendment history</summary>
 
-- Section 82B: inserted, on 22 December 2005, by [section 21](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363441) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 82B(1): amended, on 20 April 2010, by [section 21](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853406) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82B: repealed, on 1 December 2017, by [section 30](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564984) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM384600"></a>
 
-#### 82C Revocation of test certificates
+#### 82C Revocation of certificates
 
-(1) The Authority may, at any time and by notice in writing to the person to whom the test certificate was issued (the **certificate holder**), revoke a test certificate if the Authority is satisfied that the certificate holder—
+(1) The Authority may, at any time and by notice in writing to the person to whom the certificate was issued (the **certificate holder**), revoke a certificate if the Authority is satisfied that the certificate holder—
 
-- (a) obtained the test certificate by fraud, misrepresentation, or concealment of facts; or
+- (a) obtained the certificate by fraud, misrepresentation, or concealment of facts; or
 - (b) has been negligent as a certificate holder; or
 - (c) is incompetent to act as a certificate holder; or
-- (d) has not met, or continued to meet, any requirement for which the test certificate was issued.
+- (d) has not met, or continued to meet, any requirement for which the certificate was issued.
 
-(2) The Authority may not revoke a test certificate under subsection (1) unless the Authority—
+(2) The Authority may not revoke a certificate under subsection (1) unless the Authority—
 
-- (a) has notified the certificate holder in writing of its intention to investigate whether to revoke the test certificate; and
+- (a) has notified the certificate holder in writing of its intention to investigate whether to revoke the certificate; and
 - (b) has given the certificate holder reasons in writing for the Authority's investigation; and
 - (c) has given the certificate holder a reasonable opportunity to make submissions to the Authority in respect of the investigation; and
 - (d) has considered all submissions and any other information received; and
-- (e) is, as a result of the investigation, satisfied that there are grounds for revoking the test certificate under subsection (1).
+- (e) is, as a result of the investigation, satisfied that there are grounds for revoking the certificate under subsection (1).
 
 (3) The Authority may seek, receive, or take into account any other information or evidence that the Authority considers relevant for the purposes of this section.
 
@@ -3921,17 +4009,25 @@ require any person to obtain a test certificate, that person shall obtain the te
 - (a) the Authority's decision; and
 - (b) the certificate holder's right of appeal against that decision.
 
-(8) A test certificate that is revoked under this section is deemed to have expired on the date on which the test certificate was revoked.
+(8) A certificate that is revoked under this section is deemed to have expired on the date on which the certificate was revoked.
 
 (9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 82C: inserted, on 22 December 2005, by [section 21](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363441) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82C heading: amended, on 1 December 2017, by [section 31(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C heading: amended, on 20 April 2010, by [section 22(1)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853407) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(1): amended, on 20 April 2010, by [section 22(2)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853407) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)(a): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(1)(c): amended, on 20 April 2010, by [section 22(3)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853407) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82C(1)(d): added, on 20 April 2010, by [section 22(3)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853407) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)(d): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(2): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(2)(a): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(2)(e): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(8): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(9): repealed, on 20 April 2010, by [section 22(4)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853407) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 
 </details>
@@ -3940,82 +4036,49 @@ require any person to obtain a test certificate, that person shall obtain the te
 
 #### 83 Applications for approval as test certifier
 
-(1) Any person may apply to the Authority for approval as a test certifier.
+<details><summary>Amendment history</summary>
 
-(2) Every application shall be in the form specified or provided by the Authority and shall specify the requirements in respect of which the applicant wishes to be approved as a test certifier.
+- Section 83: repealed, on 1 December 2017, by [section 30](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564984) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
-(3) Except as provided by subsection (4), each application shall include—
+</details>
 
-- (a) information that will enable the Authority to decide whether or not the applicant has appropriate qualifications, sufficient knowledge of the relevant requirement, and appropriate equipment to test for the relevant requirements, and, if so,—
-  - (i) the specific requirements in respect of which the applicant should be approved; and
-  - (ii) any limitations which should be placed on the approval:
-- (b) where required by the Authority, evidence that a scheme of insurance, approved by the Authority, will apply in respect of any insurable civil liability of the applicant that might arise out of the issuing by the applicant of a test certificate under this Act or any regulations.
-
-(4) In the case of an applicant who is or has been a test certifier and who is applying for continuation or renewal of approval in respect of the same requirements, the application need not be accompanied by the documentation required by subsection (3)(a), but instead shall be accompanied by—
-
-- (a) a list of any additional qualifications that the applicant has acquired since that person's previous application; and
-- (b) a request for any changes to any limitations imposed on the previous approval, with reasons for the request; and
-- (c) in the case of an application for renewal, reasons why the approval lapsed.
+*\[Repealed\]*
 
 <a id="DLM384608"></a>
 
 #### 84 Processing applications for approval as test certifier
 
-(1) The Authority may require the applicant for approval as a test certifier to provide further information in support of the application.
-
-(2) If the applicant is unable to comply with any requirement of the Authority under subsection (1), the applicant shall inform the Authority of the reasons why the applicant is unable to comply.
-
-(3) The application shall be considered by the Authority within 20 working days of receipt of all information required under subsection (1) or notification by the applicant under subsection (2) that he or she is unable to comply with a request for further information.
-
-(4) The Authority shall notify the applicant not less than 10 days before any meeting at which it is intended to consider the application. The applicant may, and if the Authority so requires, the applicant shall appear and be heard at that meeting of the Authority.
-
-(5) After considering an application for approval as a test certifier the Authority shall grant the approval if it is satisfied—
-
-- (a) that the applicant has—
-  - (i) the prescribed qualifications; and
-  - (ii) sufficient knowledge of the relevant requirements; and
-  - (iii) complied with any other prescribed conditions; and
-- (b) where required by the Authority, that a scheme of insurance approved by the Authority will apply in respect of any insurable civil liability of the applicant that might arise out of the issuing by the applicant of a test certificate under this Act or any regulations, except in respect of a test certificate issued by a territorial authority.
-
-(6) If the Authority declines an application it shall notify the applicant in writing specifying the reasons.
-
-(7) An approval expires on the earlier of the following dates:
-
-- (a) 5 years after the date on which it is given:
-- (b) the date of expiry (if any) specified by the Authority in the approval.
-
 <details><summary>Amendment history</summary>
 
-- Section 84(7): substituted, on 2 July 2001, by[section 31](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79549) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 84: repealed, on 1 December 2017, by [section 30](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564984) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM384610"></a>
 
 #### 85 Register of test certifiers
 
-(1) The Authority shall establish and maintain a register of test certifiers.
+<details><summary>Amendment history</summary>
 
-(2) Whenever the Authority approves a person as a test certifier, it shall enter on the register—
+- Section 85: repealed, on 1 December 2017, by [section 30](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564984) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
-- (a) the date of approval; and
-- (b) the name and address of the person approved; and
-- (c) the specific requirements in respect of, or in connection with which, the person may issue test certificates; and
-- (d) any limitation on the matters in respect of which the person may issue test certificates; and
-- (e) the date of expiry of the approval; and
-- (f) such other matters relating to the approval as the Authority directs.
+</details>
 
-(3) A test certificate purporting to be under the hand of a person duly authorised by the Authority to issue such a certificate shall, in the absence of proof to the contrary, and without proof of the signature appended to the certificate, be sufficient evidence of the matters specified in the certificate.
-
-(4) Every person shall have the right to inspect the register during the ordinary office hours of the Authority.
+*\[Repealed\]*
 
 <a id="DLM384611"></a>
 
 #### 86 Complaints to Authority
 
-(1) If the Authority receives any complaint about, or has cause to query the conduct or ability of, a test certifier, the Authority may investigate the complaint or query and, if it considers the complaint or query to be justified, may amend or cancel the approval.
+<details><summary>Amendment history</summary>
 
-(2) The Authority may, if it thinks fit, after the receipt of any complaint or query, suspend all or any part of the approval given under [section 84](#DLM384608) until the investigation under subsection (1) is complete.
+- Section 86: repealed, on 1 December 2017, by [section 30](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564984) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+*\[Repealed\]*
 
 ### Transferable permits
 
@@ -4047,12 +4110,13 @@ The Authority may recommend to the Minister that a transferable permit scheme be
 
 - (a) that a reduction in the likely occurrence of adverse effects similar to that achieved by the controls attached to any substance in accordance with [sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473) could be achieved by—
   - (i) any transferable permit scheme; or
-  - (ii) any combination of a transferable permit scheme and controls prescribed in accordance with [sections 75](#DLM384464) and [76](#DLM384466); and
+  - (ii) any combination of a transferable permit scheme and EPA controls prescribed in accordance with [sections 75](#DLM384464) and [76](#DLM384466); and
 - (b) that such a scheme will be cost effective to implement, having regard to the costs associated with the transferable permit scheme, including the costs of monitoring and the costs of alternative methods of controls, and the benefits provided from the ability to transfer permits.
 
 <details><summary>Amendment history</summary>
 
 - Section 88(a): amended, on 22 December 2005, by [section 22](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363451) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 88(a)(ii): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4060,12 +4124,13 @@ The Authority may recommend to the Minister that a transferable permit scheme be
 
 #### 89 Transferable permit scheme and variation of controls
 
-(1) Where any transferable permit scheme is established for any hazardous substance in accordance with [section 87](#DLM384613), the Authority may substitute or delete any controls attached to that substance if the combination of controls and transferable permit scheme reduce the likely adverse effects of that substance to a level similar to that achieved by the controls attached to that substance in accordance with [sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473).
+(1) Where any transferable permit scheme is established for any hazardous substance in accordance with [section 87](#DLM384613), the Authority may substitute or delete any EPA controls attached to that substance if the combination of controls and transferable permit scheme reduce the likely adverse effects of that substance to a level similar to that achieved by the controls attached to that substance in accordance with [sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473).
 
 (2) Any substitution or deletion of controls on any substance in accordance with subsection (1) shall remain in force so long as the transferable permit scheme in place at the time of the substitution or deletion of controls remains the same.
 
 <details><summary>Amendment history</summary>
 
+- Section 89(1): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 89(1): amended, on 22 December 2005, by [section 23](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363452) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 
 </details>
@@ -4089,7 +4154,13 @@ Every transferable permit shall specify—
 - (a) the substance in respect of which it is issued; and
 - (b) the dates of issue and expiry of the permit; and
 - (c) the amount of the substance which the permit holder is permitted to import or manufacture under the permit; and
-- (d) any other controls on the importation or manufacture of substances as the Authority thinks fit.
+- (d) any other EPA controls on the importation or manufacture of substances as the Authority thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 91(d): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM384620"></a>
 
@@ -4127,11 +4198,12 @@ Where a transferable permit scheme exists for a substance,—
 - (a) no person shall manufacture or import that hazardous substance unless any relevant transferable permit has been obtained for the amount of substance being manufactured or imported; and
 - (b) any Customs officer may permit the importation of any hazardous substance upon production by the importer of a relevant transferable permit for the amount of substance being imported.
 
-### Permissions and licences
+### Permissions
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 24 March 2004, by [section 6](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239406) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Heading: amended, on 1 December 2017, by [section 32](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564986) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4169,35 +4241,13 @@ Where a transferable permit scheme exists for a substance,—
 
 #### 95B Licences
 
-(1) This section applies if the Authority approves a substance subject to an obligation referred to in [section 77A(2)(b)](#DLM384471) (namely, that a person must obtain a licence under this section before possessing the substance).
-
-(2) An application for a licence under this section must—
-
-- (a) be made in a form prescribed by regulations referred to in subsection (4) or (in the absence of such regulations) in a form determined by the Authority; and
-- (b) be accompanied by the appropriate charge (if any) fixed under [section 21](#DLM383141).
-
-(3) The Authority—
-
-- (a) must grant a licence under this section if satisfied that the applicant—
-  - (i) is a fit and proper person to possess the substance concerned; and
-  - (ii) meets the relevant test certification requirements that apply to the substance under [section 82](#DLM384492); and
-- (b) may make the licence subject to any conditions it may specify in the licence.
-
-(4) Regulations made under [section 76](#DLM384466) or [section 140](#DLM385106), or both, may (without limitation)—
-
-- (a) specify the criteria the Authority must consider in determining whether the applicant is a fit and proper person:
-- (b) specify any other matters that the Authority may consider in determining whether to grant a licence under this section:
-- (c) prescribe the form of an application for a licence under this section:
-- (d) provide for the variation of licences under this section and provide for their revocation:
-- (e) provide for any other matters necessary for the administration of licences under this section.
-
-(5) The holder of a licence granted under this section is authorised to possess the substance specified in the licence in accordance with the approval of the substance and the holder's licence.
-
 <details><summary>Amendment history</summary>
 
-- Section 95B: inserted, on 24 March 2004, by [section 6](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239406) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 95B: repealed, on 1 December 2017, by [section 33](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564987) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 ### Environmental user charges
 
@@ -4205,10 +4255,10 @@ Where a transferable permit scheme exists for a substance,—
 
 #### 96 Report on environmental user charges
 
-(1) Where the Authority considers that a reduction in the likely occurrence of adverse effects similar to that achieved by the controls attached to any substance in accordance with [sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473) could be achieved by—
+(1) Where the Authority considers that a reduction in the likely occurrence of adverse effects similar to that achieved by the EPA controls attached to any substance in accordance with [sections 77](#DLM384467), [77A](#DLM384471), and [77B](#DLM384473) could be achieved by—
 
 - (a) any environmental user charge; or
-- (b) any combination of an environmental user charge and controls prescribed in accordance with [section 75](#DLM384464) or [section 76](#DLM384466),—
+- (b) any combination of an environmental user charge and EPA controls prescribed in accordance with [section 75](#DLM384464) or [section 76](#DLM384466),—
 
 the Authority may report to the Minister on such a charge or any combination of such controls and an environmental user charge.
 
@@ -4220,12 +4270,16 @@ the Authority may report to the Minister on such a charge or any combination of 
 - (b) the duration of any environmental user charge; and
 - (c) any matters relevant to the implementation of environmental user charges; and
 - (d) use of the revenue from environmental user charges; and
-- (e) any procedure for adjusting or removing any controls already imposed upon a substance at the time of imposition of the environmental user charge; and
-- (f) any procedure for adjusting or removing any combination of controls and environmental user charge or an environmental user charge, after a reassessment of the substance under [section 62](#DLM384404).
+- (e) any procedure for adjusting or removing any EPA controls already imposed upon a substance at the time of imposition of the environmental user charge; and
+- (f) any procedure for adjusting or removing any combination of EPA controls and environmental user charge or an environmental user charge, after a reassessment of the substance under [section 62](#DLM384404).
 
 <details><summary>Amendment history</summary>
 
+- Section 96(1): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 96(1): amended, on 22 December 2005, by [section 24](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363453) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 96(1)(b): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 96(3)(e): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 96(3)(f): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4258,7 +4312,7 @@ The purpose of this Part is to enable the Authority to issue, amend, and revoke 
 (1) The Authority may, by notice in the *Gazette*, issue group standards that—
 
 - (a) identify the group of hazardous substances or products (described in subsection (2)) concerned; and
-- (b) impose as conditions under this section any obligations and restrictions that the Authority thinks fit on the identified group of hazardous substances or products.
+- (b) impose as conditions that apply to the identified group of hazardous substances or products any obligations and restrictions that the Authority thinks fit for the purpose of setting EPA controls.
 
 (2) A group standard may apply to 1 or more of the following hazardous substances or products:
 
@@ -4285,6 +4339,7 @@ The purpose of this Part is to enable the Authority to issue, amend, and revoke 
 <details><summary>Amendment history</summary>
 
 - Section 96B: inserted, on 22 December 2005, by [section 25](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363455) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 96B(1)(b): replaced, on 1 December 2017, by [section 34](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564988) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 96B(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -4381,11 +4436,12 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 (1) The following persons shall ensure the provisions of this Act (including any controls imposed on approvals granted under this Act) are enforced in the following situations:
 
-- (a) WorkSafe must ensure that the provisions of this Act are enforced in any place of work:
+- (a) WorkSafe must ensure that the provisions of this Act in respect of disposal and ecotoxic controls, and equivalent conditions in group standards issued under [section 96B](#DLM384637) that relate to hazardous substances, are enforced in any workplace:
 - (b) WorkSafe must ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
 - (c) the New Zealand Transport Agency may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 - (d) the Commissioner of Police (after consultation with the New Zealand Transport Agency) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
-- (e) the Director of the Civil Aviation Authority shall ensure that the provisions of this Act are enforced in or on any aircraft:
+- (da) in relation to the retail sale of fireworks, the Commissioner of Police must ensure that any restrictions and prohibitions imposed under this Act are enforced:
+- (e) the Director of the Civil Aviation Authority shall ensure that the provisions of this Act are enforced in or on any aircraft and that the provisions of this Act relating to the discharge of hazardous substances from an aircraft are enforced:
 - (f) the Director of Maritime New Zealand shall ensure that the provisions of this Act are enforced in or on any ship:
 - (g) the chief executive of the Ministry of Health shall ensure that the provisions of this Act are enforced where it is necessary to protect public health:
 - (h) the chief executive of any territorial authority—
@@ -4399,20 +4455,33 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 - (a) enforce the provisions of this Act in or on those premises specified in subsection (1)(a) to (g) if the regional council is in or on those premises for the purposes of enforcing the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) enforce the provisions of this Act in or on those premises specified in subsection (1)(a) to (g) if the function, power, or duty is transferred to the regional council in accordance with [section 98](#DLM384669).
 
+(3) The Authority must ensure that the following matters are enforced:
+
+- (a) provisions of this Act in respect of classification controls and content controls, and equivalent conditions in group standards issued under [section 96B](#DLM384637) that relate to hazardous substances:
+- (b) the requirement for a hazardous substance to have an approval before being imported or manufactured:
+- (c) prohibitions relating to persistent organic pollutants and hazardous substances prohibited by regulations:
+- (d) requirements imposed under any EPA notice made under [section 76A](#DLM6582757).
+
+(4) The Authority must ensure the provisions of this Act in respect of any regulations, EPA controls, and equivalent conditions in group standards issued under [section 96B](#DLM384637) that relate to hazardous substances are enforced in any workplace to the extent that responsibility for enforcement is not provided for in subsection (1)(a) to (g).
+
 <details><summary>Amendment history</summary>
 
 - Section 97(1): amended, on 30 October 2003, by [section 44](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215489) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 97(1)(a): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97(1)(a): replaced, on 1 December 2017, by [section 37(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(1)(b): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(c): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 97(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(d): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 97(1)(da): inserted, on 1 December 2017, by [section 37(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 97(1)(e): amended, on 1 December 2017, by [section 37(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 97(1)(e): amended, on 20 April 2010, by [section 24](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853409) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 97(1)(f): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(1)(h)(iii): amended, on 22 December 2005, by [section 27(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363465) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 97(1)(h)(iv): repealed, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(2): added, on 22 December 2005, by [section 27(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363465) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 97(3): inserted, on 1 December 2017, by [section 37(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 97(4): inserted, on 1 December 2017, by [section 37(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564991) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4492,26 +4561,43 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 <a id="DLM384663"></a>
 
-#### 97B Enforcement of Act in respect of hazardous substances in place of work
+#### 97B Enforcement of Act in respect of hazardous substances in workplace
 
-(1) The enforcement agency must ensure that the provisions of this Act are enforced in respect of hazardous substances in a place of work.
-
-(2) For the purpose of complying with subsection (1), the enforcement agency may appoint enforcement officers in accordance with this Act who may exercise the powers of inspectors under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), and the provisions of that Act apply with all necessary modifications.
-
-(3) In this section,—
-
-**enforcement agency**—
-
-- (a) means WorkSafe:
-- (b) includes, in relation to a particular industry, sector, or type of work, the chief executive of an agency designated under [section 28B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of that Act to administer that Act for the particular industry, sector, or type of work
-
-**inspector** and **place of work** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992.
+An inspector appointed under [section 163](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147) of the Health and Safety at Work Act 2015 may also exercise the powers of an enforcement officer under this Act in relation to hazardous substances in any workplace, whether or not the person is appointed as an enforcement officer under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 97B: inserted, on 22 December 2005, by [section 28](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363466) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 97B(3) **enforcement agency**: replaced, on 20 April 2010, by [section 26](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853411) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 97B(3) **enforcement agency** paragraph (a): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97B: replaced, on 1 December 2017, by [section 38](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564992) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7499972"></a>
+
+#### 97C Sharing of information between Authority and enforcement agencies
+
+(1) Subject to any enactment,—
+
+- (a) the Authority may provide an enforcement agency with any information, or a copy of any document, that it—
+  - (i) holds in relation to the performance or exercise of its functions, duties, or powers under or in relation to this Act; and
+  - (ii) considers may assist the enforcement agency in the performance or exercise of the enforcement agency's functions, duties, or powers under or in relation to any enactment; and
+- (b) an enforcement agency may provide the Authority with any information, or a copy of any document, that it—
+  - (i) holds in relation to the performance or exercise of its functions, duties, or powers under or in relation to any enactment; and
+  - (ii) considers may assist the Authority in the performance or exercise of its functions, duties, or powers under or in relation to this Act.
+
+(2) If subsection (1)(a) or (b) applies, the Authority or enforcement agency (as the case may be) may impose conditions that it thinks fit relating to the provision of the information or document, including conditions relating to—
+
+- (a) the storage and use of, or access to, anything provided:
+- (b) the copying, returning, or disposing of copies of any documents provided.
+
+(3) In this section, **enforcement agency** means the New Zealand Customs Service and any entity referred to in [section 97](#DLM384649).
+
+(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+(5) This section applies despite anything to the contrary in any contract, deed, or document.
+
+<details><summary>Amendment history</summary>
+
+- Section 97C: inserted, on 1 December 2017, by [section 39](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564994) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4590,13 +4676,14 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 to appoint enforcement officers to enforce the provisions of this Act in or on any premises specified by the Authority.
 
-(4) In this section, **hazardous substance** includes compressed gases, whether intrinsically hazardous or not.
+(4) In this section, **hazardous substance** includes gases under pressure, whether intrinsically hazardous or not.
 
 <details><summary>Amendment history</summary>
 
 - Section 99(1): amended, on 30 October 2003, by [section 48](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215800) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 99(3)(b)(ii): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 99(4): added, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 99(4): amended, on 1 December 2017, by [section 40](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564997) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4636,21 +4723,23 @@ to appoint enforcement officers to enforce the provisions of this Act in or on a
 
 #### 102 Building Act 2004
 
-(1) Where an enforcement officer believes that any building or sitework does not comply with the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the enforcement officer shall, by notice in writing, give to the appropriate territorial authority details of the respects in which the building or sitework is believed not to comply.
+(1) Where an enforcement officer believes that any building or building work does not comply with the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the enforcement officer shall, by notice in writing, give to the appropriate territorial authority details of the respects in which the building or building work is believed not to comply.
 
-(2) For the purposes of this section, the terms **building**, **sitework**, and **territorial authority** have the meanings ascribed to them by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
+(2) For the purposes of this section, the terms **building**, **building work**, and **territorial authority** have the meanings ascribed to them by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
 <details><summary>Amendment history</summary>
 
 - Section 102 heading: substituted, on 31 March 2005, pursuant to [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 102(1): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 102(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 102(2): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 102(2): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
 
 <a id="DLM384687"></a>
 
-#### 103 Powers of entry for inspection
+#### 103 Powers of entry for inspection relating to new organisms
 
 (1) Any enforcement officer may, at any reasonable time,—
 
@@ -4659,8 +4748,8 @@ to appoint enforcement officers to enforce the provisions of this Act in or on a
 
 for the purpose of inspection to—
 
-- (c) monitor compliance with the conditions or controls on any hazardous substance or new organism in any premises where a hazardous substance or new organism approved under this Act is located; or
-- (d) determine the nature of any substance or organism in the premises; or
+- (c) monitor compliance with the conditions or controls on any new organism in any premises where a new organism approved under this Act is located; or
+- (d) determine the nature of any organism in the premises; or
 - (e) determine whether or not any person is complying with a compliance order.
 
 (2) For the purposes of subsection (1), an enforcement officer may—
@@ -4695,12 +4784,80 @@ for the purpose of inspection to—
 
 <details><summary>Amendment history</summary>
 
+- Section 103 heading: amended, on 1 December 2017, by [section 41(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564998) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 103(1)(a): amended, on 31 December 2000, by [section 33(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79551) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 103(1)(c): amended, on 1 December 2017, by [section 41(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564998) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 103(1)(c): amended, on 30 October 2003, by [section 49](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215801) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 103(1)(d): amended, on 1 December 2017, by [section 41(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564998) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 103(2)(c): substituted, on 31 December 2000, by [section 33(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79551) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 103(2)(ea): inserted, on 31 December 2000, by [section 33(3)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79551) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 103(2)(eb): inserted, on 31 December 2000, by [section 33(3)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79551) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 103(6): substituted, on 31 December 2000, by [section 33(4)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79551) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+
+</details>
+
+<a id="DLM7499986"></a>
+
+#### 103A Powers of entry for inspection relating to hazardous substances
+
+(1) Any enforcement officer may, at any reasonable time, for the purposes referred to in subsection (2),—
+
+- (a) go on, into, under, and over any premises (excluding dwellings); or
+- (b) with the consent of the occupier, go on, into, under, and over a dwelling.
+
+(2) The purposes concerned are to—
+
+- (a) monitor or enforce compliance with this Act and any conditions, controls, or requirements on any hazardous substance; or
+- (b) determine the nature of any hazardous substance; or
+- (c) determine whether or not any person is complying with a compliance order.
+
+(3) For the purposes of this section, an enforcement officer may—
+
+- (a) take samples of water, air, soil, any substance, or any organism; and
+- (b) open containers or packages (including secured or sealed containers or packages) to inspect the contents; and
+- (c) take photographs and measurements and make sketches and recordings; and
+- (d) take or remove any thing for analysis or testing; and
+- (e) conduct examinations, tests, inquiries, demonstrations, and inspections; and
+- (f) require that any place or thing specified by the enforcement officer is not disturbed for a reasonable time pending any examination, test, inquiry, demonstration, or inspection; and
+- (g) require any person in charge of relevant premises to—
+  - (i) make statements, in any form or manner specified by the enforcement officer, about conditions, material, or equipment relevant to the purpose of the inspection; or
+  - (ii) produce information relevant to the purpose of the inspection, and take copies of the information or extracts from the information.
+
+(4) An enforcement officer may do any of the things referred to in subsection (3) whether or not—
+
+- (a) the enforcement officer or the person whom the enforcement officer is dealing with has gone on, into, under, or over premises or a dwelling described in subsection (1)(a) or (b); or
+- (b) in respect of any information, the information is—
+  - (i) on premises or in a dwelling that is described in subsection (1)(a) or (b); or
+  - (ii) in the place where the enforcement officer is; or
+  - (iii) in another place.
+
+(5) If any enforcement officer has taken any thing in accordance with subsection (3)(d), the enforcement officer must give the occupier of the premises written notice of the things that have been taken, the reason for taking the things, and where the things will be kept.
+
+(6) Within 5 working days of removing a thing, the enforcement officer must give the person in charge of the premises written notice stating—
+
+- (a) whether or not the thing will be returned or destroyed; and
+- (b) either—
+  - (i) the time and date of the return of the thing to the premises; or
+  - (ii) the results of the analysis of the thing and why it is being destroyed.
+
+(7) Every enforcement officer exercising any of the powers conferred under this section must, at the time of exercising that power, and after that on request, produce—
+
+- (a) evidence of that person's appointment as an enforcement officer; and
+- (b) evidence of that person's identity.
+
+(8) An enforcement officer may take any person with relevant experience or expertise on to the premises to assist the officer with the inspection.
+
+(9) Nothing in this section limits or affects the privilege against self-incrimination.
+
+(10) In this section,—
+
+**information** includes any document
+
+**relevant premises** means premises where hazardous substances are located or that are used or are likely to be used for activities related to the manufacture, import, or supply of hazardous substances, including the keeping of documents related to those activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 1 December 2017, by [section 42](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564999) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4713,13 +4870,20 @@ for the purpose of inspection to—
 (1) A compliance order may be served on any person by an enforcement officer—
 
 - (a) requiring that person to cease, or prohibiting that person from commencing, anything done or to be done by or on behalf of that person that, in the opinion of the enforcement officer,—
-  - (i) contravenes or is likely to contravene this Act, any regulations, or a control imposed by an approval under this Act; or
+  - (i) contravenes or is likely to contravene this Act, any regulations, any EPA notice, or a control imposed by an approval under this Act; or
   - (ii) relates to any hazardous substance or new organism and is or is likely to be dangerous, to such an extent that it has or is likely to have an adverse effect on the health and safety of people or the environment; or
-- (b) requiring that person to do something that, in the opinion of the enforcement officer, is necessary to ensure that person complies with this Act, any regulations, controls imposed by an approval granted under this Act, or is necessary to avoid, remedy, or mitigate any actual or likely adverse effects on people or the environment resulting from any breach of any regulations or any controls imposed by an approval granted under this Act—
+- (b) requiring that person to do something that, in the opinion of the enforcement officer, is necessary to ensure that person complies with this Act, any regulations, any EPA notice, or any controls imposed by an approval granted under this Act, or is necessary to avoid, remedy, or mitigate any actual or likely adverse effects on people or the environment resulting from any breach of any regulations, any EPA notice, or any controls imposed by an approval granted under this Act—
   - (i) caused by or on behalf of the person; or
   - (ii) relating to any land of which the person is the owner or occupier.
 
 (2) A compliance order may be made subject to such conditions as are reasonable in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(1)(a)(i): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 104(1)(b): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM384695"></a>
 
@@ -4746,7 +4910,7 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
 
 (2) The period referred to in subsection (1)(d) must—
 
-- (a) commence at the time the notice is served; and
+- (a) commence at the time the compliance order is served; and
 - (b) be reasonable, having regard to the circumstances giving rise to the compliance order.
 
 <details><summary>Amendment history</summary>
@@ -4754,6 +4918,7 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
 - Section 106(1)(d): amended, on 30 October 2003, by [section 50(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215802) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 106(1)(f): amended, on 30 October 2003, by [section 50(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215802) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 106(2): added, on 30 October 2003, by [section 50(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215802) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 106(2)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4805,7 +4970,7 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
 
 (1) Every person commits an offence against this Act who—
 
-- (a) manufactures any hazardous substance in contravention of this Act; or
+- (a) imports or manufactures any hazardous substance in contravention of this Act; or
 - (aa) imports, manufactures, uses, or stores a persistent organic pollutant in contravention of this Act; or
 - (b) develops or field tests a new organism in contravention of this Act; or
 - (c) knowingly imports or releases a new organism in contravention of this Act; or
@@ -4814,11 +4979,14 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
   - (ii) possesses or disposes of any hazardous substance or new organism imported, manufactured, developed, or released in contravention of this Act; or
 - (da) fails to comply with any requirements in an EPA notice made under [section 76A(d) or (f)](#DLM6582757); or
 - (e) fails to comply with—
-  - (i) any controls imposed by any approval granted under this Act; or
-  - (ii) any controls specified in any regulations; or
-  - (iii) any requirement to obtain a test certificate specified in any regulations; or
-- (ea) fails to comply with a condition on a licence or permission granted under [section 95A](#DLM384626) or [section 95B](#DLM384628); or
-- (eb) fails to comply with a condition imposed under [section 96B(1)(b)](#DLM384637) on an identified group of hazardous substances; or
+  - (i) any controls imposed by an approval relating to a new organism granted under this Act; or
+  - (ii) any EPA controls imposed by an approval relating to a hazardous substance granted under this Act; or
+  - (iii) any controls specified in any regulations relating to a new organism; or
+  - (iv) any prohibition specified in any regulations; or
+  - (v) any controls specified in any regulations or an EPA notice relating to a hazardous substance; or
+  - (vi) any requirement to obtain a certificate specified in any regulations or an EPA notice; or
+- (ea) fails to comply with a condition on a permission granted under [section 95A](#DLM384626); or
+- (eb) fails to comply with a condition imposed under [section 96B(1)(b)](#DLM384637) on an identified group of hazardous substances or products; or
 - (f) fails to comply with any compliance order served under [section 107](#DLM384900); or
 - (g) fails to comply with any of the requirements of [section 124](#DLM384945); or
 - (h) fails without any lawful justification or excuse to obtain any transferable permit when required to do so by any Order in Council in force under this Act; or
@@ -4832,11 +5000,15 @@ Subject to the rights of appeal in [section 125](#DLM384977), any person on whom
 
 <details><summary>Amendment history</summary>
 
+- Section 109(1)(a): amended, on 1 December 2017, by [section 43(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565005) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)(aa): inserted, on 23 December 2004, by [section 12](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199412) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 109(1)(b): amended, on 7 May 1999, by [section 9](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23988) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 109(1)(da): inserted, on 5 September 2015, by [section 43(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565005) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 109(1)(e): replaced, on 1 December 2017, by [section 43(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565005) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)(ea): inserted, on 24 March 2004, by [section 7](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239410) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 109(1)(ea): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)(eb): inserted, on 22 December 2005, by [section 29](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363472) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 109(1)(eb): amended, on 1 December 2017, by [section 43(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565005) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)(m): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 109(1)(m): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 109(2): repealed, on 20 April 2010, by [section 27](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853415) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
@@ -4914,14 +5086,17 @@ In [sections 111 to 113](#DLM384915)—
 
 #### 111 Commission of infringement offence
 
-Where any person is alleged to have committed an infringement offence, that person may either—
+(1) Where any person is alleged to have committed an infringement offence, that person may either—
 
 - (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided for in [section 112](#DLM384916).
 
+(2) Proceedings commenced in the way described in subsection (1)(a) do not require the leave of a District Court Judge or Registrar under [section 21(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
 <details><summary>Amendment history</summary>
 
-- Section 111(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 111(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 111(2): inserted, on 1 December 2017, by [section 44](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565006) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4956,7 +5131,18 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 #### 113 Entitlement to infringement fees
 
-A territorial authority shall be entitled to retain all infringement fees received by it in respect of infringement offences where the infringement notice was issued by an enforcement officer employed by that authority.
+(1) A territorial authority shall be entitled to retain all infringement fees received by it in respect of infringement offences where the infringement notice was issued by an enforcement officer employed by that authority.
+
+(2) A regional council is entitled to retain all infringement fees received by it in respect of infringement offences where the infringement notice was issued by an enforcement officer employed by that council.
+
+(3) Except as provided in subsections (1) and (2), all infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2): inserted, on 1 December 2017, by [section 45](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565007) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 113(3): inserted, on 1 December 2017, by [section 45](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565007) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM384918"></a>
 
@@ -5041,21 +5227,20 @@ Where any body corporate is convicted of an offence against this Act, every dire
 (3) It is a defence to prosecution for any offence specified in [section 109(1)(e)(ii) or (iii)](#DLM384904) that the defendant—
 
 - (a) complied with any code of practice approved under [section 79](#DLM384484) as a method of achieving the controls that it is alleged that the defendant failed to comply with; or
-- (b) was the holder of any current test certificate issued by any test certifier in accordance with [section 82](#DLM384492), certifying that the controls that it is alleged that the defendant failed to comply with had been met,—
+- (b) was the holder of any current certificate issued by any certifier in accordance with [section 82](#DLM384492), certifying that the controls that it is alleged that the defendant failed to comply with had been met,—
 
-unless the defendant had reason to believe that the code of practice or the structure or goods covered by the test certificate did not meet the relevant controls.
+unless the defendant had reason to believe that the code of practice or the structure or goods covered by the certificate did not meet the relevant controls.
 
-(4) It is a defence to prosecution for any offence specified in [section 109(1)(e)(ii) or (iii)](#DLM384904) that, at the time of the alleged offence, the defendant was the holder of a conditional test certificate issued under [section 82(4A)](#DLM384492) that—
-
-- (a) specified, as requirements that had not been met, the controls that it is alleged that the defendant failed to comply with; and
-- (b) had not expired under [section 82(4C)](#DLM384492).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 117(1): amended, on 22 December 2005, by [section 31](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363474) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 117(1): amended, on 23 December 2004, by [section 14](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM199414) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 117(3): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 117(3): amended, on 7 May 1999, by [section 10](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23989) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 117(4): added, on 20 April 2010, by [section 29](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853419) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 117(3)(b): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 117(4): repealed, on 1 December 2017, by [section 46](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565008) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -5086,7 +5271,7 @@ unless the defendant had reason to believe that the code of practice or the stru
 
 (1) Any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who is satisfied, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, that there are reasonable grounds for believing that there is, in or on or under or over any premises or any dwelling,—
 
-- (a) any substance or organism that has been imported, manufactured, developed, released, held, transported, or disposed of in contravention of this Act; or
+- (a) any substance or organism that has been imported, manufactured, developed, supplied, released, held, transported, or disposed of in contravention of this Act; or
 - (b) any documents or other records which there are reasonable grounds to believe may be evidence of the commission of any offence under this Act to which paragraph (a) applies,—
 
 may issue a search warrant.
@@ -5109,6 +5294,7 @@ may issue a search warrant.
 
 - Section 119(1): amended, on 1 October 2012, by [section 255(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2136993) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(1): amended, on 1 October 2012, by [section 255(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136993) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 119(1)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 119(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 119(3): replaced, on 1 October 2012, by [section 255(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136993) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(4): replaced, on 1 October 2012, by [section 255(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136993) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -5178,13 +5364,21 @@ Any inspector (as defined in [section 2(1)](../1993/95-biosecurity-act-1993.md#D
 
 (1) For the purposes of this Act, the carrier and the person in charge of any craft that berths, lands, or otherwise arrives in New Zealand from another country, or that is to so berth, land, or arrive, shall—
 
-- (a) ensure that any documentation, required by regulations, in relation to all hazardous substances loaded onto that craft is available:
-- (b) on arrival of the craft at a port of entry or Customs airport, produce for inspection such documentation as a Customs officer may lawfully specify.
+- (a) ensure that any documentation, required by regulations or any EPA notice, in relation to all hazardous substances loaded onto that craft is available:
+- (b) on arrival of the craft at a port or airport of entry, produce for inspection such documentation as a Customs officer may lawfully specify.
 
 (2) The carrier and the person in charge of a craft leaving New Zealand shall—
 
-- (a) provide transportation from New Zealand, at the cost in respects of the carrier, of any hazardous substance on board the craft, or any other craft operated by the carrier when it arrived in New Zealand, which was not accompanied by the documentation required by regulations:
+- (a) provide transportation from New Zealand, at the cost in respects of the carrier, of any hazardous substance on board the craft, or any other craft operated by the carrier when it arrived in New Zealand, which was not accompanied by the documentation required by regulations or any EPA notice:
 - (b) in respect of any hazardous substance for which the carrier is obliged to provide transportation or the cost of transportation under paragraph (a), to pay all the costs (if any) incurred by the Crown in holding that substance before the removal of that substance from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 124(1)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 124(1)(b): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 124(2)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM384946"></a>
 
@@ -5432,23 +5626,19 @@ In proceedings for an order under [section 124B](#DLM384955),—
 - (b) declines any application for a transferable permit; or
 - (c) revokes any transferable permit; or
 - (d) imposes any charge on any person to recover costs in accordance with [section 21](#DLM383141); or
-- (da) revokes a test certificate under [section 82C](#DLM384600); or
-- (e) declines any application for approval as a test certifier in respect of any relevant controls in accordance with [section 84](#DLM384608); or
-- (f) revokes any approval to act as a test certifier in respect of any relevant controls in accordance with [section 86](#DLM384611); or
-- (g) suspends all or any part of any approval to act as a test certifier in accordance with [section 86](#DLM384611); or
+- (da) revokes a certificate under [section 82C](#DLM384600); or
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
 - (h) *\[Repealed\]*
 - (i) declines any application under [section 51](#DLM384050) to tranship a substance or organism,—
 
 any person directly affected may appeal against that decision to the District Court.
 
-(1A) A person may appeal to the District Court against—
+(1A) A person may appeal to the District Court against a decision of the Authority, under [section 95A](#DLM384626),—
 
-- (a) a decision of the Authority, under [section 95A](#DLM384626),—
-  - (i) about the terms and conditions of a permission held by the person; or
-  - (ii) declining to grant the person a permission or revoking a permission held by the person; or
-- (b) a decision of the Authority, under [section 95B](#DLM384628),—
-  - (i) about the terms and conditions of a licence held by the person; or
-  - (ii) declining to grant the person a licence or revoking a licence held by the person.
+- (a) about the terms and conditions of a permission held by the person; or
+- (b) declining to grant the person a permission or revoking a permission held by the person.
 
 (2) In any case where—
 
@@ -5468,20 +5658,28 @@ the person directly affected may appeal against that decision to the District Co
 
 (5) The District Court shall not confirm a compliance order against which an appeal has been lodged where the person on whom the order was served was acting in accordance with—
 
-- (a) controls on any hazardous substance under this Act; or
+- (a) EPA controls on any hazardous substance under this Act; or
 - (b) conditions imposed on an approval granted under this Act.
 
 (6) Subject to subsection (7), the decision of the court on any appeal under this Act shall be final.
 
 (7) Any party to an appeal under this section may further appeal to the High Court on a question of law.
 
+(8) An appeal under this section must be made and determined in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
+
 <details><summary>Amendment history</summary>
 
 - Section 125(1)(da): inserted, on 22 December 2005, by [section 34(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363483) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 125(1)(da): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(1)(e): repealed, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(1)(f): repealed, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(1)(g): repealed, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 125(1)(h): repealed, on 7 May 1999, by [section 12(1)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23991) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 125(1A): inserted, on 24 March 2004, by [section 9](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239412) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 125(1A): replaced, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 125(2A): inserted, on 7 May 1999, by [section 12(2)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23991) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 125(2B): inserted, on 22 December 2005, by [section 34(2)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363483) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 125(5)(a): amended, on 1 December 2017, by [section 47(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565009) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(8): inserted, on 1 December 2017, by [section 47(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565009) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -5739,60 +5937,62 @@ No action or proceedings shall be brought against any enforcement officer or any
 
 #### 140 Regulations
 
-(1) Subject to [section 141](#DLM385119), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) Subject to [section 141](#DLM385119), the Governor-General may from time to time, by Order in Council, make regulations for 1 or more of the following purposes:
 
 - (a) prescribing organisms as genetically modified organisms for the purpose of this Act:
-- (b) prescribing organisms as organisms which are not genetically modified for the purposes of this Act:
-- (ba) prescribing organisms that are not new organisms for the purposes of this Act:
-- (c) prescribing or providing for controls on compressed gases, whether intrinsically hazardous or not:
-- (d) prescribing the method of estimating the quantity of any substance or organism to be imported or manufactured:
-- (e) prescribing controls for any hazardous substance to avoid or mitigate any adverse effects on the physical or chemical nature of the environment:
-- (f) prescribing controls to avoid or mitigate illness or injury to people or damage to the environment or chattels from any hazardous substance:
-- (fa) prescribing controls for any conditionally released new organism or any qualifying organism released with controls, to avoid or mitigate any adverse effects on the physical or chemical nature of the environment:
-- (fb) prescribing controls for any conditionally released new organism or any qualifying organism released with controls, to avoid or mitigate illness or injury to people or animals (other than the persons or animals referred to in [section 38I(4)(a) and (b)](#DLM383553)) or damage to the environment or chattels:
-- (g) prescribing requirements to be met by a laboratory, and during the storage, importation, or transportation of any hazardous substance, for the purposes of [section 33](#DLM383514):
-- (h) prescribing—
+- (b) prescribing organisms as organisms that are not genetically modified for the purpose of this Act:
+- (c) prescribing organisms that are not new organisms for the purpose of this Act:
+- (d) prescribing the method of estimating the quantity of any organism to be imported:
+- (e) prescribing controls for any conditionally released new organism or any qualifying organism released with controls, to avoid or mitigate any adverse effects on the physical or chemical nature of the environment:
+- (f) prescribing controls for any conditionally released new organism or any qualifying organism released with controls, to avoid or mitigate illness or injury to people or animals (other than the persons or animals referred to in [section 38I(4)(a) and (b)](#DLM383553)) or damage to the environment or chattels:
+- (g) prescribing—
   - (i) any species as a risk species where any subspecies, infrasubspecies, variety, strain, or cultivar of that species may have adverse effects on the health and safety of people or the environment; or
   - (ii) any subspecies, infrasubspecies, variety, strain, or cultivar as a risk species where that subspecies, infrasubspecies, variety, strain, or cultivar may have adverse effects on the health and safety of people or the environment:
-- (i) prescribing those offences under this Act that constitute infringement offences against this Act:
-- (j) prescribing forms of infringement notices, and prescribing the infringement fees (not exceeding $1,000) for each infringement offence, which may be different fees for different offences:
-- (k) prescribing countries or organisations for the purposes of [sections 28](#DLM383190), [31](#DLM383510), [34](#DLM383520), [38A](#DLM383535), and [40](#DLM383566):
-- (l) prescribing information to be provided with any application for approval:
-- (m) prescribing forms for the purposes of this Act:
-- (n) prescribing documentation to be issued in respect of any hazardous substance before importation into New Zealand:
-- (o) prescribing qualifications for—
-  - (i) enforcement officers appointed under [section 100](#DLM384680):
-  - (ii) test certifiers appointed under [section 84](#DLM384608):
-- (p) prescribing controls for by-products with hazardous properties, which result from the manufacture of any substance:
-- (q) prescribing damage as serious environmental damage for the purposes of [section 144](#DLM385147):
-- (r) prescribing restrictions and prohibitions on the sale of specified fireworks:
-- (s) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- (h) prescribing offences under this Act that constitute infringement offences against this Act:
+- (i) prescribing forms of infringement notices, and prescribing the infringement fees (not exceeding $3,000) for each infringement offence, which may be different fees for different offences:
+- (j) prescribing countries or organisations for the purpose of [sections 34](#DLM383520), [38A](#DLM383535), and [40](#DLM383566) (which relate to new organisms):
+- (k) prescribing information to be provided with any application for approval relating to new organisms:
+- (l) prescribing forms for the purpose of this Act that relate to new organisms and prescribing forms of search warrants under this Act:
+- (m) prescribing qualifications for enforcement officers appointed under [section 100](#DLM384680) who perform functions relating to new organisms:
+- (n) prescribing controls for by-products with hazardous properties, which result from the manufacture of any substance:
+- (o) prescribing damage as serious environmental damage for the purpose of [section 144](#DLM385147):
+- (p) prescribing prohibitions on the possession, importation, and manufacture of any hazardous substance:
+- (q) prescribing restrictions on the access to or use of a hazardous substance outside the workplace:
+- (r) prescribing restrictions on the sale of any hazardous substance:
+- (s) prescribing prohibitions on the sale of specified fireworks:
+- (t) providing for any matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) Regulations may only be made under subsection (1)(p) where the Authority has notified the Minister that the Authority has reviewed the controls on any by-product with hazardous properties under this Act or any other Act and has satisfied itself that those controls are not sufficient to achieve the purposes of this Act.
-
-(2A) Regulations may be made under subsection (1)(ba) only if the Minister has considered—
+(2) Regulations may be made under subsection (1)(c) only if the Minister has considered—
 
 - (a) whether the organism has formed a self-sustaining population in New Zealand; and
 - (b) whether any person is attempting to manage, control, or eradicate the organism under any Act.
 
-(3) Any regulations made under this Act may provide for controls by reference to controls in regulations under any other Act:
+(3) Regulations made under subsection (1)(h) may (without limitation) prescribe as an infringement offence the failure to comply with—
 
-(4) Any regulations made under subsection (1) may require any person to obtain a test certificate at any specified time certifying that a specified requirement has been met.
+- (a) any control referred to in [section 109(1)(e)(ii) or (v)](#DLM384904) that is specified or described in the regulations:
+- (b) any requirement referred to in [section 109(1)(e)(vi)](#DLM384904):
+- (c) any condition referred to in [section 109(1)(eb)](#DLM384904) that is specified or described in the regulations, including any condition that is referred to as being equivalent to a control.
 
-(5) Regulations made under subsection (1)(c) may prescribe or provide for controls on any compressed gases, whether or not the properties of any gas that is compressed are intrinsically hazardous, and those compressed gases must all be treated as hazardous substances for the purposes of [Part 7](#DLM384647) regardless of their properties.
+(4) Regulations may be made under subsection (1)(p), (q), or (r) only if the Minister—
+
+- (a) is satisfied that the proposed regulations are desirable in the public interest; and
+- (b) has consulted the Authority and the Minister for Workplace Relations and Safety.
+
+(5) Any regulations or other instrument made under this Act may provide for controls by reference to controls in regulations under any other Act.
+
+(6) Regulations made under this section may—
+
+- (a) be of general or limited application:
+- (b) differ according to differences in time, place, or circumstance, or on any other basis:
+- (c) impose prohibitions:
+- (d) impose obligations and restrictions on persons:
+- (e) apply differently to people of a differing age or health status, and may apply only to people of a particular age or health status.
+
+(7) Any regulation made under this section is not invalid merely because it confers a discretion on, or allows a matter to be determined or approved by, any person.
 
 <details><summary>Amendment history</summary>
 
-- Section 140(1)(ba): inserted, on 30 October 2003, by [section 53(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215825) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 140(1)(c): amended, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 140(1)(fa): inserted, on 30 October 2003, by [section 53(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215825) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 140(1)(fb): inserted, on 30 October 2003, by [section 53(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215825) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 140(1)(g): substituted, on 2 July 2001, by [section 34(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79552) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 140(1)(k): amended, on 20 September 2007, by [section 8](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968319) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
-- Section 140(1)(k): amended, on 7 May 1999, by [section 15(f)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23994) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 140(2A): inserted, on 30 October 2003, by [section 53(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215825) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 140(4): added, on 2 July 2001, by [section 34(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79552) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 140(5): added, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 140: replaced, on 1 December 2017, by [section 48](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565011) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -6159,15 +6359,20 @@ where that resource consent was granted before the coming into force of any regu
 
 (5) For the purposes of this section, **resource consent** has the same meaning as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(6) Any controls prescribed under any other Act for any hazardous substance shall not contravene the provisions of regulations made under [sections 75](#DLM384464) and [76](#DLM384466) unless—
+(6) Any controls prescribed under any other Act for any hazardous substance shall not contravene the provisions of EPA notices issued under [sections 75](#DLM384464) and [76](#DLM384466) unless—
 
-- (a) there is a provision in that other Act that expressly provides that controls made under that other Act for specified purposes may contravene the provisions of regulations made under this Act; and
+- (a) there is a provision in that other Act that expressly provides that controls made under that other Act for specified purposes may contravene the provisions of EPA notices issued under this Act; and
 - (b) the controls are made for the purposes provided for in that Act.
+
+(7) Nothing in this Act affects the requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or of any regulations or safe work instruments made under that Act, that relate to hazardous substances in a workplace.
 
 <details><summary>Amendment history</summary>
 
 - Section 142(2): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 142(3): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 142(6): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 142(6)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 142(7): inserted, on 1 December 2017, by [section 50](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565014) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -6211,9 +6416,15 @@ where that resource consent was granted before the coming into force of any regu
 
 #### 144 Reporting of incidents
 
-(1) Every person in charge of a substance involved in an incident resulting in serious harm to any person or serious environmental damage shall, unless an enforcement officer attended the incident or subsection (2) applies, report that incident to an enforcement officer.
+(1) Every person in charge of a substance involved in an incident resulting in death, or a notifiable injury or illness as defined by [section 23](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976868) of the Health and Safety at Work Act 2015, or serious environment damage must, unless an enforcement officer attended the incident or subsection (2) applies, report that incident to an enforcement officer.
 
 (2) No person shall be obliged to report an incident to an enforcement officer under this Act where the incident is required to be reported under any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 144(1): replaced, on 1 December 2017, by [section 51](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565015) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
 
 <a id="DLM385148"></a>
 
@@ -8954,9 +9165,15 @@ An evaluation should be undertaken regarding possible control measures for chemi
 
 <a id="DLM386583"></a>
 
-### Part 3 Matters to be addressed by containment controls for contained hazardous substances
+### Part 3 Matters to be addressed by EPA containment controls for contained hazardous substances
 
-- (1) To limit the likelihood of escape of any contained hazardous substances or contamination of the facility by hazardous substances, the controls imposed by an approval shall specify—
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 heading: amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+- (1) To limit the likelihood of escape of any contained hazardous substances or contamination of the facility by hazardous substances, the EPA controls imposed by an approval shall specify—
   - (a) requirements for treatment and decontamination to prevent escape by way of expelled air, discharge of water or liquid waste, removal of solid waste, or breaches in facility boundary:
   - (b) equipment and requirements for facility construction to enable the requirements for treatment and decontamination to be readily met:
   - (c) requirements to be complied with for the access of persons to the facility:
@@ -8964,14 +9181,35 @@ An evaluation should be undertaken regarding possible control measures for chemi
   - (e) requirements for the disposal of any hazardous substance:
   - (f) requirements for facility construction:
   - (g) requirements to secure the facility and openings, including securing against failure in the event of foreseeable hazards.
-- (2) To exclude organisms from a facility or to control organisms within a facility, the controls shall specify—
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 clause 1: amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+- (2) To exclude organisms from a facility or to control organisms within a facility, the EPA controls shall specify—
   - (a) phytosanitary requirements:
   - (b) requirements to secure the facility and openings against likely unwanted organisms:
   - (c) monitoring requirements to establish the presence of organisms.
-- (3) To exclude unauthorised people from the facility, controls imposed by an approval shall specify—
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 clause 2: amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+- (3) To exclude unauthorised people from the facility, EPA controls imposed by an approval shall specify—
   - (a) means of identification of all entrances to the facility:
   - (b) the numbers of entrances and access to the facility:
   - (c) security requirements for the entrance and the facility.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 3 clause 3: amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
 - (4) To prevent unintended release of the substance by experimenters working with the substance, the controls shall specify—
   - (a) requirements to prevent the contamination of work surfaces, equipment, clothing, and the facility generally:
   - (b) procedures to ensure that no person in the facility is exposed to a sufficient level of the substance to cause harm to that person.
@@ -9431,11 +9669,169 @@ An evaluation should be undertaken regarding possible control measures for chemi
 
 ## Schedule 7 Transitional and savings provisions relating to amendments to Act
 
-s 3A
+[s 3A](#DLM6582733)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7: replaced, on 5 September 2015, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7503924"></a>
+
+#### 1 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**deemed approval** means an approval for a hazardous substance or group of hazardous substances deemed to have been given under [section 29](#DLM383198) by—
+
+- (a) the [Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md); or
+- (b) a notice issued under [section 160A](#DLM385402) that is in force immediately before the commencement of this schedule
+
+**existing classification system**—
+
+- (a) means the hazard classification system that is provided for in the [Hazardous Substances (Classification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) and the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md), as in force immediately before the establishment of the new classification system; and
+- (b) if a hazardous substance has been given a hazard classification by the Authority for the purposes of an approval or is deemed to have a hazard classification under a deemed approval, includes the classification of that hazardous substance that it has been given or is deemed to have
+
+**existing prescribed controls**—
+
+- (a) means controls prescribed by regulations made under this Act that apply to an individual approval or a deemed approval (as varied in the approval in accordance with [section 77](#DLM384467), [77A](#DLM384471), or [77B](#DLM384473)) and that are in force immediately before the commencement of this schedule; and
+- (b) includes any conditions imposed on a hazardous substance by a group standard in force immediately before the commencement of this schedule
+
+**further transitional measures** means transitional arrangements related to the existing classification system or existing prescribed controls, as provided for in—
+
+- (a) any approval or group standard that has been reissued in accordance with this schedule; or
+- (b) any EPA notice or regulations made under [clause 8](#DLM7503978) or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
+
+**new classification system** means the hazard classification system provided for in an EPA notice issued under [section 74](#DLM384463) on or after the commencement of this schedule
+
+**new controls** means the controls prescribed in an EPA notice issued under this Act on or after the commencement of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 1: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7503937"></a>
+
+#### 2 Existing classification system applies for the purpose of applying existing prescribed controls
+
+Despite any hazard classification under the new classification system, a hazardous substance may be classified under the existing classification system for the purpose of applying existing prescribed controls in accordance with—
+
+- (a) this schedule; or
+- (b) further transitional measures.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 2: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7503938"></a>
+
+#### 3 Limitation on effect of existing prescribed controls
+
+An existing prescribed control has no legal effect to the extent that it is replaced by any regulations or safe work instruments made under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7503939"></a>
+
+#### 4 Existing prescribed controls applying to approvals (including deemed approvals)
+
+(1) This clause applies to—
+
+- (a) approvals for a hazardous substance or group of hazardous substances given under [Part 5](#DLM383157) that are in force immediately before the commencement of this schedule; and
+- (b) deemed approvals.
+
+(2) All existing prescribed controls continue to apply to the approval according to their terms, but subject to [clause 3](#DLM7503938), until the Authority has—
+
+- (a) reissued the approval under subclause (3); or
+- (b) revoked the approval under [section 67B](#DLM7498905).
+
+(3) Despite [sections 62](#DLM384404) and [63](#DLM384411), the Authority may review and, by public notice, amend and reissue the approval for the purpose of updating the approval to—
+
+- (a) take into account the new classification system, the revocation of existing prescribed controls or the replacement of existing prescribed controls with new controls; or
+- (b) omit any control if it is reasonable to conclude that the purpose of the control is to address the adverse effects on people in the workplace and that any other aspect of the control is only incidental to that purpose.
+
+(4) The amendment and reissue of the approval under this clause is not a reassessment of a hazardous substance to which [section 63](#DLM384411) applies or a modified reassessment of a hazardous substance to which [section 63A](#DLM384415) or [63C](#DLM7498100) applies.
+
+(5) If an approval is reissued in accordance with this clause, it must be treated, without further need for a decision under the relevant provision referred to in paragraph (a) or (b), as if it has been reissued—
+
+- (a) under the provision under which the approval was granted; or
+- (b) in the case of an approval described in subclause (1)(b), under [section 29](#DLM383198).
+
+(6) If the Authority reviews an approval under subclause (3) and considers it appropriate to identify a group of substances with approvals or deemed approvals that should be replaced with a group standard, the Authority may revoke the approvals or deemed approvals under [section 67B](#DLM7498905) and, by notice in the *Gazette*, issue a new group standard.
+
+(7) If the Authority issues a group standard in accordance with this clause—
+
+- (a) [sections 53](#DLM384054) and [96C](#DLM384639) do not apply to the amendment or reissue of the group standard under this clause; and
+- (b) the group standard must be treated as if it has been issued under [section 96B](#DLM384637) in accordance with the requirements of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 4: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7503940"></a>
+
+#### 5 Existing group standards
+
+(1) This clause applies to group standards issued under [section 96B](#DLM384637) that are in force immediately before the commencement of this schedule.
+
+(2) The existing prescribed controls in a group standard continue to apply to the hazardous substances concerned according to the terms of the group standard, but subject to [clause 3](#DLM7503938), until the Authority has—
+
+- (a) reissued the group standard under subclause (3); or
+- (b) revoked the group standard under [section 67B](#DLM7498905).
+
+(3) The Authority may review and, by notice in the *Gazette*, amend and reissue a group standard for the purpose of updating the group standard to—
+
+- (a) take into account the new classification system, the revocation of existing prescribed controls, or the replacement of existing prescribed controls with new controls; or
+- (b) omit any condition imposed by the Authority under [section 96B](#DLM384637) if it is reasonable to conclude that the purpose of the condition is to address the adverse effects on people in the workplace and that any other aspect of the condition is only incidental to that purpose.
+
+(4) The Authority may, if it considers appropriate, reissue a group standard under this clause that excludes hazardous substances or products that it formerly covered if those hazardous substances or products are moved to a different group standard that is also reissued under this clause or issued under [clause 4(6)](#DLM7503939).
+
+(5) If the Authority reissues a group standard in accordance with this clause,—
+
+- (a) [sections 53](#DLM384054) and [96C](#DLM384639) do not apply to the amendment of a group standard under this clause; and
+- (b) the group standard must be treated as if it has been issued under [section 96B](#DLM384637) in accordance with the requirements of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 5: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7503941"></a>
+
+#### 6 Existing regulations and codes of practice
+
+(1) This clause applies to—
+
+- (a) regulations in force under this Act immediately before the commencement of this schedule that include any requirements that apply in relation to hazardous substances in workplaces; and
+- (b) codes of practice issued or approved by the Authority for the purpose of implementing any requirement included in those regulations that are in force immediately before the commencement of this schedule.
+
+(2) The regulations, codes of practice, and approvals of codes of practice to which this clause applies—
+
+- (a) continue in force until revoked or replaced; and
+- (b) even if revoked, continue in force for the purpose of applying any existing prescribed controls in accordance with—
+  - (i) this schedule; or
+  - (ii) further transitional measures.
+
+(3) The Authority may revoke any code or approval of a code to which this clause applies without complying with [section 79(2)](#DLM384484) if satisfied that, as applicable, a corresponding code or guidance has been or is to be issued by—
+
+- (a) WorkSafe under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); or
+- (b) the Authority, under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 6: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -9445,11 +9841,48 @@ s 3A
 
 Subsections (1) and (2) of [section 76C](#DLM6582768) are satisfied in relation to any EPA notice if action of the kind described in those subsections was taken before their commencement for the purpose of facilitating the making of the notice.
 
+<a id="DLM7503978"></a>
+
+#### 8 Transitional matters may be provided for in regulations
+
+(1) The Governor-General may, by Order in Council, make regulations providing for transitional and savings matters that are in addition to, or in place of, the provisions of this schedule and that are necessary because of the coming into force of the [Hazardous Substances and New Organisms Amendment Act 2015](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564902).
+
+(2) Transitional and savings provisions enacted under this clause are revoked at the close of whichever of the following periods ends first:
+
+- (a) the period during which the provisions are stated to be in force:
+- (b) the period of 3 years from the commencement of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 8: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
+<a id="DLM7503980"></a>
+
+#### 9 Expiry of clause 8
+
+[Clause 8](#DLM7503978) expires at the close of 3 years after the commencement of this schedule and is then repealed.
+
+2020-12-01
+
+[Hazardous Substances and New Organisms Act 1996](#DLM381221)
+
+Clause 8 of Schedule 7 expires and is repealed on this date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 9: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
 **Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002**
 
 2002-05-27
 
 see section 2
+
+<a id="LMS46665"></a>
 
 #### 1 Title
 
@@ -9457,13 +9890,21 @@ see section 2
 
 (2) In this Act, the Hazardous Substances and New Organisms Act 1996 is called “the principal Act”.
 
+<a id="LMS46667"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS46666"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS46671"></a>
+
 ## Part 2 Amendments to principal Act
+
+<a id="LMS46668"></a>
 
 #### 7 New section 44A inserted
 
@@ -9471,11 +9912,15 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) This section does not apply in relation to applications for approvals to develop new organisms in containment made before 1 April 2002.
 
+<a id="LMS46669"></a>
+
 #### 8 New section 45A inserted
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) This section does not apply in relation to applications for approvals to develop new organisms in containment made before 1 April 2002.
+
+<a id="LMS46670"></a>
 
 #### 10 Transitional provision
 
@@ -9508,17 +9953,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 see section 2
 
+<a id="LMS46672"></a>
+
 #### 1 Title
 
 (1) This Act is the [Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363095).
 
 (2) In this Act, the Hazardous Substances and New Organisms Act 1996 is called “the principal Act”.
 
+<a id="LMS46673"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS46675"></a>
+
 ## Part 2 New Part 6A inserted in principal Act
+
+<a id="LMS46674"></a>
 
 #### 26 Pre-commencement consultation on group standards
 
@@ -9530,23 +9983,33 @@ Consultation on group standards completed in accordance with sections 53 to 61 o
 
 see section 2
 
+<a id="LMS46676"></a>
+
 #### 1 Title
 
 This Act is the [Hazardous Substances and New Organisms Amendment Act 2010](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852876).
+
+<a id="LMS46677"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS46678"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Hazardous Substances and New Organisms Act 1996.
+
+<a id="LMS46679"></a>
 
 #### 34 Transitional provision for applications
 
 (1) This section applies to an application under section 28, 34, 38A, or 40 of the principal Act received by the Authority before the commencement of this Act.
 
 (2) The application must be dealt with as if this Act had not been enacted.
+
+<a id="LMS46680"></a>
 
 #### 35 Transitional provision for reassessment of hazardous substance
 
@@ -9557,9 +10020,13 @@ This Act amends the Hazardous Substances and New Organisms Act 1996.
 
 (2) The decision and proposal must be dealt with as if this Act had not been enacted.
 
+<a id="LMS46681"></a>
+
 #### 36 Transitional provision for aerodromes
 
 Anything done, before the commencement of this Act, in enforcing the principal Act in relation to an aerodrome may be completed as if this Act had not been enacted.
+
+<a id="LMS46682"></a>
 
 #### 37 Transitional provision for cost recovery
 
@@ -9569,6 +10036,8 @@ Anything done, before the commencement of this Act, in enforcing the principal A
 
 - (a) must be dealt with as if this Act had not been enacted, if they were incurred before the commencement of this Act; or
 - (b) may be recovered in accordance with the principal Act as amended by this Act, if they were incurred on or after the commencement of this Act, regardless of when the enforcement to which the costs relate occurred.
+
+<a id="LMS46683"></a>
 
 #### 38 Transitional provision for filing charging document
 
@@ -9673,8 +10142,6 @@ State Sector Amendment Act 2003 (2003 No 41): [section 12(2)](https://github.com
 
 [Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198983) (2003 No 37)
 
-Health and Safety in Employment Amendment Act 2002 (2002 No 86): [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md)
-
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
@@ -9689,11 +10156,17 @@ New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)]
 
 Explosives Amendment Act 2000 (2000 No 63): section 4
 
+[Hazardous Substances and New Organisms Act (Commencement of Section 152) Order 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/403-hazardous-substances-and-new-organisms-act-commencement-of-section-152-order.md) (SR 1999/403)
+
 [Hazardous Substances and New Organisms Amendment Act 1999](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23975) (1999 No 35)
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
+[Hazardous Substances and New Organisms Act (New Organisms) Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/220-hazardous-substances-and-new-organisms-act-new-organisms-commencement-order-1998.md#DLM255892) (SR 1998/220)
+
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+[Hazardous Substances and New Organisms Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217339) (SR 1996/217)
 
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): [sections 142A(6)](#DLM385136), [152(1)](#DLM385166)
 
