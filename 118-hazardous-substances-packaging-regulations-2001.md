@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Packaging) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/118/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/118/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 December 2017
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Hazardous Substances (Packaging) Regulations 2001: revoked, on 1 December 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md) of the Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233).
+
+</details>
 
 Pursuant to [section 76(1)(a)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384466) of the Hazardous Substances and New Organisms Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment made in compliance with [section 141(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385119) of that Act), makes the following regulations.
 
@@ -627,6 +633,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Hazardous Substances (Health and Safety Reform Revocations) Regulations 2017 (LI 2017/233): [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/233-hazardous-substances-health-and-safety-reform-revocations-regulations-2017.md)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
