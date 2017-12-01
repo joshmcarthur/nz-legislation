@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2017
+**Version as at:** 1 December 2017
 
 **Assent:** 23 October 1981
 
@@ -3862,11 +3862,12 @@ Medicines Act 1968 s 103(1), (2), (5) (UK)
 
 (1) Subject to subsection (2), nothing in this Act shall affect or derogate from the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
-(2) In the event of any inconsistency between the provisions of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) and the provisions of this Act, or between the provisions of any regulations made under that Act and the provisions of any regulations made under this Act, in the case of a medicine that is also a hazardous substance within the meaning of that Act, the provisions of this Act and of the regulations made under this Act shall prevail.
+(2) In the event of any inconsistency between the provisions of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) and the provisions of this Act, or between the provisions of any regulations made or EPA notices issued under that Act and the provisions of any regulations made under this Act, in the case of a medicine that is also a hazardous substance within the meaning of that Act, the provisions of this Act and of the regulations made under this Act shall prevail.
 
 <details><summary>Amendment history</summary>
 
 - Section 110: substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 110(2): amended, on 1 December 2017, by [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4313,6 +4314,8 @@ Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): [clause 3](h
 Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
 
 [Medicines Amendment Act 2013](../2013/141-medicines-amendment-act-2013.md#DLM4096102) (2013 No 141)
 
