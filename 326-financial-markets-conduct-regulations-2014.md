@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2017
+**Version as at:** 1 December 2017
 
 Jerry Mateparae, Governor-General
 
@@ -3218,7 +3218,8 @@ For the purpose of [section 175(1)(b)](../../../act/public/2013/69-financial-mar
 - (b) the unregistered scheme is a trust that is used for the purpose of facilitating investment and reporting for registered schemes; and
 - (c) the manager of the unregistered scheme is an investment business (as defined in [clause 37](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092469) of Schedule 1 of the Act); and
 - (d) the manager of the unregistered scheme has in place ongoing arrangements that can reasonably be expected to ensure that, in exercising any powers or performing any duties as a manager, it exercises the care, diligence, and skill that a prudent person engaged in the business of managing a registered scheme would exercise in the same circumstances; and
-- (e) the manager of the unregistered scheme has in place ongoing arrangements that can reasonably be expected to ensure that [section 174](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091176) of the Act applies to the relevant transactions or all related party benefits to be given under those transactions.
+- (e) the manager of the unregistered scheme has in place ongoing arrangements that can reasonably be expected to ensure that [section 174](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091176) of the Act applies to the relevant transactions or all related party benefits to be given under those transactions; and
+- (f) in the case of a scheme that is identified on the scheme register as an employer-related scheme, the requirement specified in [regulation 106B](#DLM7500802) is satisfied.
 
 (2) For the purposes of subclause (1)(e),—
 
@@ -3231,11 +3232,61 @@ For the purpose of [section 175(1)(b)](../../../act/public/2013/69-financial-mar
 
 **relevant transactions** means transactions entered into for or on behalf of the unregistered scheme that provide for 1 or more related party benefits to be given (as defined in this subclause).
 
-(3) Any term or expression that is defined in [section 172](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091171) or [176(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702204) of the Act and used, but not defined, in this regulation has the same meaning as in those provisions.
+(3) Any term or expression that is defined in [section 172](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091171) or [176(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702204) of the Act and used, but not defined, in this regulation or [regulation 106B](#DLM7500802) has the same meaning as in those provisions.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 106A: inserted, on 30 June 2016, by [regulation 5](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848058) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+- Regulation 106A(1)(e): replaced, on 1 December 2017, by [regulation 6(1)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848051) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+- Regulation 106A(1)(f): inserted, on 1 December 2017, by [regulation 6(1)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848051) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+- Regulation 106A(3): amended, on 1 December 2017, by [regulation 6(2)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848051) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
+
+<a id="DLM7500802"></a>
+
+#### 106B Additional requirement for employer-related scheme
+
+(1) The requirement for the purposes of [regulation 106A(1)(f)](#DLM6889521) is that, immediately after the investment referred to in regulation 106A is made, the restricted scheme must not have an in-house assets ratio of 5% or more (where the ratio is calculated in accordance with [section 176(2) and (4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702204) of the Act (applied with all necessary modifications)).
+
+(2) Subclause (3) applies if the unregistered scheme has or acquires an asset that—
+
+- (a) is a loan to, or an investment in,—
+  - (i) a contributor to the restricted scheme who is not a scheme participant (other than the Crown); or
+  - (ii) an associated person of a contributor referred to in subparagraph (i); or
+- (b) is subject to a lease or lease arrangement with a person referred to in paragraph (a)(i) or (ii).
+
+(3) For the purposes of subclause (1), the restricted scheme must be treated as having or acquiring that asset in proportion to the restricted scheme’s interest in the unregistered scheme.
+
+(4) For the purposes of subclause (1), the restricted scheme’s investment in the unregistered scheme must not be treated as an in-house asset (but this subclause does not limit subclause (3)).
+
+**Example**
+
+**Example**
+
+ABC scheme (**ABC**) makes regular investments into an unregistered scheme called XYZ scheme (**XYZ**).
+
+ABC currently has in-house assets that are valued at $200,000.
+
+ABC is preparing to make another investment in XYZ and intends to rely on regulation 106A. To rely on that regulation, the requirement in this regulation must be satisfied.
+
+After the investment is made, ABC will own 20% of XYZ’s units.
+
+Employer Limited is a contributor to ABC on behalf of its employees. It is a related party of ABC.
+
+XYZ currently holds shares in Employer Limited that have a value of $10 million. Under subclause (3), 20% of this asset is attributed to ABC as if ABC holds the shares (that is, $2 million worth of shares). This asset is treated as an in-house asset because it is an investment in ABC’s related party.
+
+The sum of the in-house assets directly held by ABC and the assets it is treated as holding is $2,200,000 ($200,000 plus $2 million).
+
+The net asset value of ABC’s scheme property is $20 million.
+
+Applying section 176(2) of the Act, the in-house assets ratio of ABC would be 11% (the ratio of $2.2 million to $20 million).
+
+ABC does not satisfy the requirement in this regulation and cannot make a further investment in XYZ in reliance on regulation 106A. (Investments may resume once XYZ divests itself of enough shares in Employer Limited to reduce ABC’s in-house assets ratio below 5%.)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106B: inserted, on 1 December 2017, by [regulation 7](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848053) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
 
 </details>
 
@@ -3409,29 +3460,6 @@ The following provisions are implied into the trust deed of a [Schedule 3](#DLM6
 
 #### 114A Exemption involving acquiring certain products by way of issue
 
-(1) Conduct by a person, to the extent that it is conduct falling within [section 241(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091310) of the Act, is exempt from being insider conduct if—
-
-- (a) the conduct is a trade in a quoted debt security, equity security, or managed investment product; and
-- (b) the trade is an acquisition of the debt security, equity security, or managed investment product by way of issue.
-
-(2) Conduct by a person (**A**), to the extent that it is conduct falling within [section 242(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091312) of the Act, is exempt from being insider conduct if—
-
-- (a) the conduct is directly or indirectly disclosing inside information to another person (**B**) where A knows or ought reasonably to know or believes that B will, or is likely to,—
-  - (i) trade in a quoted debt security, equity security, or managed investment product; or
-  - (ii) advise or encourage another person (**C**) to trade in a quoted debt security, equity security, or managed investment product; and
-- (b) the trade would be an acquisition of the debt security, equity security, or managed investment product by way of issue.
-
-(3) Conduct by a person (**A**), to the extent that it is conduct falling within [section 243(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091319) of the Act, is exempt from being insider conduct if—
-
-- (a) the conduct is—
-  - (i) advising or encouraging another person (**B**) to trade a quoted debt security, equity security, or managed investment product; or
-  - (ii) advising or encouraging B to advise or encourage another person (**C**) to trade a quoted debt security, equity security, or managed investment product; and
-- (b) the trade would be an acquisition of the debt security, equity security, or managed investment product by way of issue.
-
-(4) Despite subclauses (1) to (3), this regulation does not apply if the trade referred to in any of those subclauses is an acquisition of a debt security, equity security, or managed investment product under an offer made in reliance on [clause 19](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Act.
-
-(5) This regulation is revoked on the close of 30 November 2017.
-
 2017-12-01
 
 [Financial Markets Conduct Regulations 2014](#DLM6292900)
@@ -3440,9 +3468,11 @@ r 114A to be revoked (see r 114A(5)).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 114A: inserted, on 1 December 2016, by [regulation 11](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984846) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 114A: revoked, on the close of 30 November 2017, by regulation 114A(5).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6293320"></a>
 
