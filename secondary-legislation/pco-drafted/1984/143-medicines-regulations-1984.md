@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2015-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2015
+**Version as at:** 1 December 2017
 
 David Beattie, Governor-General
 
@@ -2125,7 +2125,7 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (122) Amrinone
 - (123) Amsacrine
 - (124) Amygdalin; at all strengths
-- (125) Amyl nitrite; except when sold to a person who holds a controlled substances licence (issued under [section 95B](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384628) of the Hazardous Substances and New Organisms Act 1996) authorising the person to possess cyanide; except when sold to an exempt laboratory covered by a Hazardous Substances and New Organisms Act 1996 approved code of practice
+- (125) Amyl nitrite, except when sold to a person who is appropriately authorised under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 - (126) Amylocaine
 - (127) Anabolic steroids
 - (128) Anagrelide
@@ -4030,6 +4030,12 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (2027) Zoxazolamine
 - (2028) Zuclopenthixol
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 item 125: replaced, on 1 December 2017, by [section 55](../../../act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+
+</details>
+
 <a id="DLM96879"></a>
 
 ### Part 2 Restricted medicines
@@ -5265,6 +5271,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../../../act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
 
 [Medicines Amendment Regulations (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/180-medicines-amendment-regulations-no-2-2015.md) (LI 2015/180)
 
