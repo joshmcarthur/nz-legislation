@@ -10,9 +10,9 @@ gazetted: "1999-05-27"
 
 # Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 December 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -971,9 +971,9 @@ In these regulations, unless the context otherwise requires,—
 - (n) repair:
 - (o) testing
 
-**aerosol** has the meaning given to it by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Regulations 2004
+**aerosol** has the meaning given to it by [regulation 15.1](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7310451) of the Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-**aerosol dispenser** has the meaning given to it by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Regulations 2004
+**aerosol dispenser** has the meaning given to it by [regulation 15.1](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7310451) of the Health and Safety at Work (Hazardous Substances) Regulations 2017
 
 **alteration**—
 
@@ -1026,7 +1026,7 @@ In these regulations, unless the context otherwise requires,—
 
 **current** means for the time being in force; and **currently** has a corresponding meaning
 
-**cylinder** has the meaning given to it by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Regulations 2004
+**cylinder** has the meaning given to it by [regulation 3(1)](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309406) of the Health and Safety at Work (Hazardous Substances) Regulations 2017
 
 **design** includes redesign
 
@@ -1269,19 +1269,23 @@ and **redesign** as a noun has a corresponding meaning
 - (a) the control of the boiler management system; and
 - (b) the monitoring of the safety system
 
-**water capacity** has the meaning given to it by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) of the Hazardous Substances (Compressed Gases) Regulations 2004.
+**water capacity** has the meaning given to it by [regulation 15.1](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7310451) of the Health and Safety at Work (Hazardous Substances) Regulations 2017.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 **Act**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Schedule 1 **aerosol**: inserted, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
+- Schedule 1 **aerosol**: amended, on 1 December 2017, by [regulation 4(1)](../2017/223-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM7389118) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2017 (LI 2017/223).
 - Schedule 1 **aerosol dispenser**: inserted, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
+- Schedule 1 **aerosol dispenser**: amended, on 1 December 2017, by [regulation 4(1)](../2017/223-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM7389118) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2017 (LI 2017/223).
 - Schedule 1 **cylinder**: inserted, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
+- Schedule 1 **cylinder**: amended, on 1 December 2017, by [regulation 4(2)](../2017/223-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM7389118) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2017 (LI 2017/223).
 - Schedule 1 **manufacture**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Schedule 1 **manufacturer**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Schedule 1 **supplier** paragraph (a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Schedule 1 **supplier** paragraph (b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Schedule 1 **water capacity**: added, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
+- Schedule 1 **water capacity**: amended, on 1 December 2017, by [regulation 4(1)](../2017/223-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM7389118) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2017 (LI 2017/223).
 
 </details>
 
@@ -1389,6 +1393,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2017](../2017/223-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM7389110) (LI 2017/223)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
