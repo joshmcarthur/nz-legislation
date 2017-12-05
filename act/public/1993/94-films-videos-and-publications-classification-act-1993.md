@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 5 December 2017
 
 **Assent:** 26 August 1993
 
@@ -820,7 +820,7 @@ For the purposes of this Act, the classification given to a publication under [s
 
 #### 29 Character of publications arising in court proceedings
 
-(1) Except as provided in subsections (2) and (3), where in any civil or criminal proceedings before a court (including any proceedings under [section 116](#DLM314114)) a question arises whether any publication—
+(1) Except as provided in subsections (2) and (3), where in any civil or criminal proceedings before a court (including any proceedings under [section 116](#DLM314114) but not including proceedings under [section 67](#DLM313828)) a question arises whether any publication—
 
 - (a) is objectionable; or
 - (b) is objectionable except in any 1 or more of the following circumstances:
@@ -840,6 +840,12 @@ the court may accept that admission and dispense with a reference to the Classif
 (3) Where the Classification Office or the Board has classified a publication under this Act, the production in any proceedings of a copy, certified by the Classification Office, of the entry in the register recording that decision, together with a certificate from the Classification Office that the decision is still in force, shall be sufficient proof in any court of the decision, and if that decision is conclusive proof of the classification of that publication under [section 41](#DLM313484), the court shall dispense with a reference to the Classification Office in those proceedings.
 
 1963 No 22 s 12; 1987 No 85 s 20; 1990 No 59 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 5 December 2017, by [section 7](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282309) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
+
+</details>
 
 <a id="DLM313464"></a>
 
@@ -1342,15 +1348,33 @@ The deadline referred to in [section 48(1)(b)](#DLM313499) is,—
 
 <a id="DLM313805"></a>
 
-#### 49 Interim restriction orders
+#### 49 Interim restriction orders on review
 
-(1) Any person who is entitled, under [section 53(2)](#DLM313810), to make written submissions to the Board in relation to a publication submitted for review under [section 47](#DLM313496) may, at any time before the review is completed, apply to the President of the Board for an interim restriction order in respect of the publication to which the review relates, and the President may, if satisfied that it is in the public interest to do so, make such an order accordingly.
+(1) A person who is entitled, under [section 53(2)](#DLM313810), to make written submissions to the Board in relation to a publication submitted for review under [section 47](#DLM313496) may, at any time before the review is completed, apply to the President of the Board for an interim restriction order in respect of the publication.
 
-(2) Every application under subsection (1) shall be dealt with as soon as practicable.
+(2) The President must, as soon as practicable,—
 
-(3) While an interim restriction order is in force, no person who has knowledge of the making of that order shall do any act or thing in relation to the publication to which the order relates that would be an offence against paragraph (c) or paragraph (d) or paragraph (e) of [section 123(1)](#DLM314143) or against [section 127](#DLM314155) or [section 129](#DLM314159) if that publication were an objectionable publication.
+- (a) grant the application, if he or she is satisfied that it is in the public interest to do so; or
+- (b) decline the application.
 
-1963 No 22 s 14B; 1977 No 79 s 3; 1983 No 130 s 45
+(3) If the President grants the application, he or she must make an interim restriction order in respect of the publication that—
+
+- (a) prohibits the doing of any act or thing in relation to the publication that, if the publication were an objectionable publication, would be an offence against any of the following:
+  - (i) [section 123(1)(c), (d), or (e)](#DLM314143):
+  - (ii) [section 127](#DLM314155):
+  - (iii) [section 129](#DLM314159); or
+- (b) restricts the availability of the publication to—
+  - (i) persons who have attained the age of 18 years or a specified younger age; or
+  - (ii) specified persons or classes of persons; or
+- (c) restricts the use of the publication to 1 or more specified purposes (which may be made in conjunction with an order made under paragraph (b)).
+
+(4) When determining whether to make an order under subsection (3)(b) or (c), the President need not take into account the matters referred to in [sections 3(4)(a) to (f)](#DLM313407), [3A](#DLM313410), and [3B](#DLM313413) that apply when determining whether a publication is to be classified as a restricted publication.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: replaced, on 5 December 2017, by [section 4](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282302) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
+
+</details>
 
 <a id="DLM313806"></a>
 
@@ -1661,15 +1685,33 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 <a id="DLM313828"></a>
 
-#### 67 Imposition of interim restrictions on appeal
+#### 67 Interim restriction orders on appeal
 
-(1) Any party to an appeal under [section 58](#DLM313818) may apply on notice to the High Court or a Judge of that court for an interim restriction order in respect of the publication that is the subject of the appeal, and the court or Judge may, if satisfied that it is in the public interest to do so, make such an order accordingly.
+(1) A party to an appeal under [section 58](#DLM313818) may, at any time before the appeal is determined, apply on notice to the High Court or a Judge of that court for an interim restriction order in respect of the publication that is the subject of the appeal.
 
-(2) Every application under subsection (1) shall be dealt with as soon as practicable.
+(2) The High Court or Judge must, as soon as practicable,—
 
-(3) While an interim restriction order is in force, no person who has knowledge of the making of that order shall do any act or thing in relation to the publication to which the order relates that would be an offence against paragraph (c) or paragraph (d) or paragraph (e) of [section 123(1)](#DLM314143) or against [section 127](#DLM314155) or [section 129](#DLM314159) if that publication were an objectionable publication.
+- (a) grant the application, if the High Court or Judge is satisfied that it is in the public interest to do so; or
+- (b) decline the application.
 
-1963 No 22 ss 14A, 14B; 1972 No 136 s 3; 1977 No 79 s 3; 1983 No 130 s 45; 1987 No 85 s 49
+(3) If the High Court or Judge grants the application, the High Court or Judge must make an interim restriction order in respect of the publication that—
+
+- (a) prohibits the doing of any act or thing in relation to the publication that, if the publication were an objectionable publication, would be an offence against any of the following:
+  - (i) [section 123(1)(c), (d), or (e)](#DLM314143):
+  - (ii) [section 127](#DLM314155):
+  - (iii) [section 129](#DLM314159); or
+- (b) restricts the availability of the publication to—
+  - (i) persons who have attained the age of 18 years or a specified younger age; or
+  - (ii) specified persons or classes of persons; or
+- (c) restricts the use of the publication to 1 or more specified purposes (which may be made in conjunction with an order made under paragraph (b)).
+
+(4) When determining whether to make an order under subsection (3)(b) or (c), the High Court or Judge need not take into account the matters referred to in [sections 3(4)(a) to (f)](#DLM313407), [3A](#DLM313410), and [3B](#DLM313413) that apply in determining whether a publication is to be classified as a restricted publication.
+
+<details><summary>Amendment history</summary>
+
+- Section 67: replaced, on 5 December 2017, by [section 5](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282304) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
+
+</details>
 
 <a id="DLM313829"></a>
 
@@ -2329,7 +2371,7 @@ the Inspector may seize the film, and any cassette, case, or other container in 
 - (a) an Inspector discovers any person publicly displaying any publication; and
 - (b) the Inspector believes, on reasonable grounds,—
   - (i) that the publication is a restricted publication or, by virtue of a serial publication order, is to be treated as a restricted publication; and
-  - (ii) that the publication is being publicly displayed in contravention of [section 130](#DLM314162) or [section 133](#DLM314177),—
+  - (ii) that the public display of the publication constitutes an offence under [section 130](#DLM314162), [133](#DLM314177), or [133A](#DLM7510626),—
 
 the Inspector may seize the publication and deliver it to the Secretary.
 
@@ -2341,7 +2383,7 @@ the Inspector may seize the publication and deliver it to the Secretary.
 
   relating to a restricted publication or a publication that, by virtue of a serial publication order, is to be treated as a restricted publication; and
 
-- (b) the Inspector believes, on reasonable grounds, that the poster is being publicly displayed in contravention of [section 130](#DLM314162) or [section 133](#DLM314177),—
+- (b) the Inspector believes, on reasonable grounds, that the public display of the poster constitutes an offence under [section 130](#DLM314162), [133](#DLM314177), or [133A](#DLM7510626),—
 
 the Inspector may seize the poster and deliver it to the Secretary.
 
@@ -2350,6 +2392,13 @@ the Inspector may seize the poster and deliver it to the Secretary.
 (5) The Secretary may, at any time, return the publication, advertising poster, or film poster to the person entitled to it, subject to any such conditions relating to compliance with the provisions of this Act with respect to the publication, advertising poster, or film poster as the Secretary may specify.
 
 1983 No 130 s 69(6), (7); 1987 No 85 s 68(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 107(2)(b)(ii): amended, on 5 December 2017, by [section 8(1)](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282310) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
+- Section 107(3)(b): amended, on 5 December 2017, by [section 8(2)](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282310) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
+
+</details>
 
 <a id="DLM313895"></a>
 
@@ -3126,20 +3175,40 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 
 <a id="DLM314177"></a>
 
-#### 133 Contravention of serial publication order or interim restriction order
+#### 133 Contravention of serial publication order
 
-Every person commits an offence and is liable on conviction to a fine not exceeding,—
+(1) A person commits an offence who fails to comply with [section 37(5) or (6)](#DLM313477).
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
 - (a) in the case of an individual, $3,000; or
-- (b) in the case of a body corporate, $10,000,—
-
-who acts in contravention of, or fails to comply with, [section 37(5)](#DLM313477) or section 37(6) or [section 49(3)](#DLM313805) or [section 67(3)](#DLM313828).
-
-1963 No 22 s 15A(5); 1972 No 136 s 5; 1986 No 90 s 2(3)
+- (b) in the case of a body corporate, $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 133: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 133: replaced, on 5 December 2017, by [section 9](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282311) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
+
+</details>
+
+<a id="DLM7510626"></a>
+
+#### 133A Contravention of interim restriction order
+
+(1) A person commits an offence who, having knowledge of an order made in respect of a publication under [section 49(3)(a)](#DLM313805) or [67(3)(a)](#DLM313828), fails to comply with that order.
+
+(2) A person commits an offence who, having knowledge of an order made in respect of a publication under [section 49(3)(b) or (c)](#DLM313805) or [67(3)(b) or (c)](#DLM313828),—
+
+- (a) fails to comply with that order; or
+- (b) delivers the publication to any other person with the intention that it be dealt with by any person in contravention of the order.
+
+(3) A person who commits an offence under subsection (1) or (2) is liable on conviction to a fine not exceeding,—
+
+- (a) in the case of an individual, $3,000; or
+- (b) in the case of a body corporate, $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A: inserted, on 5 December 2017, by [section 6](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282306) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
 
 </details>
 
@@ -3293,11 +3362,14 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 - (a) [sections 123 to 129](#DLM314143) (offences involving objectionable or restricted publications):
 - (b) [section 131](#DLM314163) (offence to possess objectionable publication):
 - (c) [section 131A](#DLM314171) (offences relating to possession of objectionable publications and involving knowledge):
-- (d) [section 133](#DLM314177) (contravention of serial publication order or interim restriction order).
+- (d) [section 133](#DLM314177) (contravention of serial publication order):
+- (e) [section 133A](#DLM7510626) (contravention of interim restriction order).
 
 <details><summary>Amendment history</summary>
 
 - Section 144: replaced, on 7 May 2015, by [section 8](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219226) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 144(d): replaced, on 5 December 2017, by [section 10](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282313) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
+- Section 144(e): inserted, on 5 December 2017, by [section 10](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7282313) of the Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017 (2017 No 43).
 
 </details>
 
@@ -4347,6 +4419,8 @@ see section 2
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS16498"></a>
+
 ## Part 1 Amendments to principal Act
 
 <a id="DLM3535304"></a>
@@ -4361,6 +4435,8 @@ see section 2
 (2) No person may be convicted of an offence against section 125(1) or section 126(1) of the principal Act in respect of conduct before the commencement of this section if the conviction would rely solely on a classification made under any of the new provisions.
 
 (3) Without limiting section 42(3) of the principal Act, the Chief Censor may be satisfied under that subsection that there are special circumstances justifying reconsideration of a decision made in respect of a publication if the Chief Censor considers that the decision may be altered because of the new provisions.
+
+<a id="LMS16496"></a>
 
 #### 10 New section 19 substituted
 
@@ -4389,6 +4465,8 @@ see section 2
 
 (2) The amendment in this section applies only in respect of a decision of the Classification Office made on or after the commencement of this section.
 
+<a id="LMS16497"></a>
+
 #### 18 Applications for review
 
 (1), (2) *Amendment(s) incorporated in the Act(s).*
@@ -4410,6 +4488,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7029800) (2017 No 43)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
@@ -4441,7 +4521,7 @@ National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 
 
 Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
-Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13)
+[Films, Videos, and Publications Classification Amendment Act 1999](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20874) (1999 No 13)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
