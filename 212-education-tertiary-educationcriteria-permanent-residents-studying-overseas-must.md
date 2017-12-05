@@ -10,7 +10,9 @@ gazetted: "2016-09-29"
 
 # Education (Tertiary Education—Criteria Permanent Residents Studying Overseas must Satisfy to be Domestic Students) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/212/en/2016-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/212/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2017
 
 Hon Sir William Young, Administrator of the Government
 
@@ -19,6 +21,12 @@ Hon Sir William Young, Administrator of the Government
 At Wellington this 26th day of September 2016
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Education.
 
 These regulations are made under [section 159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 on the advice and with the consent of the Executive Council.
 
@@ -35,6 +43,12 @@ These regulations are the Education (Tertiary Education—Criteria Permanent Res
 #### 2 Commencement
 
 These regulations come into force on 1 January 2017.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 5 December 2017, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/47-subordinate-legislation-confirmation-act-2017.md) of the Subordinate Legislation Confirmation Act 2017 (2017 No 47).
+
+</details>
 
 <a id="DLM6964868"></a>
 
@@ -133,4 +147,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 29 September 2016.
 
-These regulations are administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (Tertiary Education—Criteria Permanent Residents Studying Overseas must Satisfy to be Domestic Students) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation Conformation Act 2017 (2017 No 47): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/47-subordinate-legislation-confirmation-act-2017.md)
