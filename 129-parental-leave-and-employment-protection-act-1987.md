@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 5 December 2017
 
 **Assent:** 10 July 1987
 
@@ -3646,11 +3646,57 @@ s 2C
 - (a) give notice of a request to take parental leave, in which case the person may begin his or her parental leave before 1 April 2016 as if those amendments were already in force; and
 - (b) apply for a parental leave payment under [Part 7A](#DLM121500) as if those amendments were already in force.
 
+<a id="DLM7510203"></a>
+
+## Part 4 Provisions relating to Part 1 of Parental Leave and Employment Protection Amendment Act 2017
+
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 3 clause 3: inserted, on 18 March 2016, by [section 81](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553893) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Schedule 1AA Part 4: inserted, on 5 December 2017, by [section 4](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480814) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 
 </details>
+
+<a id="DLM7510204"></a>
+
+#### 4 Application of Part 1 of Parental Leave and Employment Protection Amendment Act 2017
+
+(1) This Act, as amended by [Part 1](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480815) of the Parental Leave and Employment Protection Amendment Act 2017, applies to a person who takes parental leave or applies for a parental leave payment in respect of a child if,—
+
+- (a) in the case of a child born to the person or to the person’s spouse or partner,—
+  - (i) the expected date of delivery of the child is on or after 1 July 2018; or
+  - (ii) the child is born on or after 1 July 2018; or
+- (b) in any other case, the person or his or her spouse or partner becomes the primary carer in respect of a child on or after 1 July 2018.
+
+(2) A person referred to in subclause (1) may, before 1 July 2018,—
+
+- (a) give notice of a request to take parental leave, in which case the person may begin the parental leave before 1 July 2018 as if those amendments were already in force; and
+- (b) apply for a parental leave payment under [Part 7A](#DLM121500) as if those amendments were already in force.
+
+<a id="DLM7510205"></a>
+
+## Part 5 Provisions relating to Part 2 of Parental Leave and Employment Protection Amendment Act 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 5 December 2017, by [section 4](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480814) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+
+</details>
+
+<a id="DLM7510206"></a>
+
+#### 5 Application of Part 2 of Parental Leave and Employment Protection Amendment Act 2017
+
+(1) This Act, as amended by [Part 2](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480827) of the Parental Leave and Employment Protection Amendment Act 2017, applies to a person who takes parental leave or applies for a parental leave payment in respect of a child if,—
+
+- (a) in the case of a child born to the person or to the person’s spouse or partner,—
+  - (i) the expected date of delivery of the child is on or after 1 July 2020; or
+  - (ii) the child is born on or after 1 July 2020; or
+- (b) in any other case, the person or his or her spouse or partner becomes the primary carer in respect of a child on or after 1 July 2020.
+
+(2) A person referred to in subclause (1) may, before 1 July 2020,—
+
+- (a) give notice of a request to take parental leave, in which case the person may begin the parental leave before 1 July 2020 as if those amendments were already in force; and
+- (b) apply for a parental leave payment under [Part 7A](#DLM121500) as if those amendments were already in force.
 
 <a id="DLM121795"></a>
 
@@ -3899,6 +3945,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parental Leave and Employment Protection Amendment Act 2017](../2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480802) (2017 No 45)
 
 Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13): [Part 2](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972015)
 
