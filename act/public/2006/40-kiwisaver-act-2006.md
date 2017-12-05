@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 5 December 2017
 
 **Assent:** 6 September 2006
 
@@ -599,8 +599,9 @@ The automatic rules apply to an employee who—
 
 (1) Despite [sections 10 to 13](#DLM378830), the following are not new employment, and the automatic enrolment rules do not apply:
 
-- (a) if the person is an employee only because they are in receipt of payments of salary or wages of a type referred to in any of the following sections in the Income Tax Act 2007:
+- (a) if the person is an employee only because they are in receipt of payments of salary or wages of a type referred to in any of the following sections in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
   - (i) [section RD 5(1)(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to certain ACC payments):
+  - (ia) [section RD 5(1)(b)(iiib)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to payments paid under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824)):
   - (ii) [section RD 5(3)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to payments to working partners):
   - (iib) [section RD 5(3B)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relates to payments to working owners):
   - (iic) [section RD 5(6)(be) to (bg)](../2007/97-income-tax-act-2007.md#DLM1519947) (which relate to payments made under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)):
@@ -614,6 +615,7 @@ The automatic rules apply to an employee who—
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(a): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(1)(a)(ia): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 14(1)(a)(iib): inserted, on 1 April 2011, by [section 172](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425836) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 14(1)(a)(iic): inserted, on 31 March 2015, by [section 5](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320712) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 14(1)(b): substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6745,6 +6747,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+
+Compensation for Live Organ Donors Act 2016 (2016 No 96): [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 209–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267)
 
