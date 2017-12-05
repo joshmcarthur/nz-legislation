@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 5 December 2017
 
 **Assent:** 17 December 1986
 
@@ -5770,6 +5770,12 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 
 ## Part 1 Provisions relating to Residential Tenancies Amendment Act 2016
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 3 June 2016, by [section 45](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681473) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
 <a id="DLM6866598"></a>
 
 #### 1 Interpretation
@@ -5828,14 +5834,14 @@ An amendment made by [section 35(2)](../2016/26-residential-tenancies-amendment-
 
 (1) The amendment made by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Amendment Act applies subject to subclauses (2) and (3) of this clause.
 
-(2) A landlord is not required under section 123A(1)(a) to (d) (as inserted by the amendment) to retain any of the following (or copies of any of the following):
+(2) A landlord is not required under [section 123A(1)(a) to (d)](#DLM6895256) (as inserted by the amendment) to retain any of the following (or copies of any of the following):
 
 - (a) a tenancy agreement, or a variation or renewal of a tenancy agreement, made before the commencement date:
 - (b) reports of inspections carried out before the commencement date:
 - (c) records of maintenance or repair work carried out before the commencement date:
 - (d) notices given, or letters, emails, or other forms of correspondence sent, before the commencement date.
 
-(3) A notice under section 123A(2) (as inserted by the amendment) may require a landlord to produce to the chief executive any document covered by subclause (2)(b) to (d) of this clause that, at the time the landlord receives the notice, is in the landlord’s possession or under the landlord’s control.
+(3) A notice under [section 123A(2)](#DLM6895256) (as inserted by the amendment) may require a landlord to produce to the chief executive any document covered by subclause (2)(b) to (d) of this clause that, at the time the landlord receives the notice, is in the landlord’s possession or under the landlord’s control.
 
 <a id="DLM6866813"></a>
 
@@ -5852,6 +5858,74 @@ An amendment made by [section 35(2)](../2016/26-residential-tenancies-amendment-
 (1) The amendments made by [section 46(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Amendment Act in relation to [sections 30(2)](#DLM95067) and [48(4)(b)](#DLM95504) of this Act apply only to unlawful acts that occur on or after the commencement date.
 
 (2) The amendments made by [section 46(3) and (5)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Amendment Act apply only to unlawful acts that occur on or after the commencement date.
+
+<a id="DLM7510400"></a>
+
+## Part 2 Provisions relating to Healthy Homes Guarantee Act 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 5 December 2017, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
+
+<a id="DLM7510401"></a>
+
+#### 11 Interpretation
+
+In this Part, **HHG Act** means the [Healthy Homes Guarantee Act 2017](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6627700).
+
+<a id="DLM7510403"></a>
+
+#### 12 Application of HHG Act
+
+**General**
+
+(1) An amendment made by the HHG Act applies to a tenancy whether the tenancy commences before, on, or after the date on which the amendment comes into force.
+
+**Landlords’ statements**
+
+(2) Subclauses (3) and (4) apply to a tenancy agreement that is made before 1 July 2019.
+
+(3) [Section 13A(1CA)](#DLM95024), as inserted by [section 4(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the HHG Act, does not apply to the tenancy agreement.
+
+(4) [Section 13A(1CB)](#DLM95024), as inserted by [section 4(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the HHG Act, applies to the tenancy agreement only if the written variation or renewal is signed by the landlord on or after 1 July 2019.
+
+**Application of sections 45(1)(bb) and 66I(1)(bb) (compliance with healthy homes standards)**
+
+(5) If a tenancy commences before 1 July 2019, [section 45(1)(bb)](#DLM95099) or [66I(1)(bb)](#DLM3283910), as replaced by [section 5(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) or [8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the HHG Act, applies to the landlord only at and after the prescribed time (which may be the beginning of 1 July 2019 but must be no later than the beginning of 1 July 2024).
+
+(6) If a tenancy commences on or after 1 July 2019 but before 1 July 2024, [section 45(1)(bb)](#DLM95099) or [66I(1)(bb)](#DLM3283910), as replaced by [section 5(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) or [8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the HHG Act, applies to the landlord only at and after the prescribed time (which may be the commencement of the tenancy but must be no later than the beginning of 1 July 2024).
+
+(7) In subclauses (5) and (6), **prescribed** means prescribed by, or determined in accordance with, regulations under subsection (1) of [section 138B](#DLM6866586), as replaced by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the HHG Act, and regulations under that subsection may include provision as contemplated by this subclause accordingly.
+
+(8) Without limiting subsection (6) of [section 138B](#DLM6866586), as replaced by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the HHG Act, different times may be prescribed in relation to different standards included in the healthy homes standards.
+
+**Other provisions**
+
+(9) The following apply before 1 July 2019 as if they were in force:
+
+- (a) the definition of healthy homes standards in [section 2(1)](#DLM94283), as inserted by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the HHG Act:
+- (b) [sections 48(2)(cb)](#DLM95504) and [66S(1)(cb)](#DLM3283922), as inserted by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the HHG Act:
+- (c) the powers to make regulations (including to amend and revoke regulations made) under [section 138B](#DLM6866586), as replaced by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the HHG Act.
+
+(10) [Sections 48(2)(ca)](#DLM95504) and [66S(1)(ca)](#DLM3283922), as in force on the date this subclause comes into force, apply before 1 July 2019 in relation to insulation disregarding the HHG Act.
+
+<a id="DLM7510405"></a>
+
+#### 13 Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016
+
+(1) Regulations under subsection (1) of [section 138B](#DLM6866586), as replaced by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the HHG Act, may—
+
+- (a) revoke the 2016 insulation regulations at the beginning of 1 July 2019; or
+- (b) provide for the 2016 insulation regulations to continue in force on and after 1 July 2019, and (as applicable) to come into force on or after that date, as if they had been made under subsection (1) of [section 138B](#DLM6866586), as replaced by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the HHG Act.
+
+(2) If provision is made under subclause (1)(b), the 2016 insulation regulations—
+
+- (a) are, accordingly, standards included in the healthy homes standards; and
+- (b) may be amended or revoked accordingly by regulations under subsection (1) of [section 138B](#DLM6866586), as replaced by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the HHG Act.
+
+(3) In this clause, **2016 insulation regulations** means the [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md#DLM6856200) to the extent that those regulations are regulations under [section 138B](#DLM6866586) disregarding the HHG Act.
 
 <a id="DLM96428"></a>
 
@@ -6218,6 +6292,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Healthy Homes Guarantee Act 2017](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6627700) (2017 No 46)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
