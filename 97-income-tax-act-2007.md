@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 5 December 2017
 
 **Assent:** 1 November 2007
 
@@ -5362,6 +5362,7 @@ amount, corresponding income year, income, income year, personal service rehabil
 - (d) *\[Repealed\]*
 - (e) a New Zealand superannuation payment:
 - (f) a parental leave payment or preterm baby payment paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
+- (fb) a payment of earnings compensation under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824):
 - (g) a pension:
 - (h) a veteran’s pension:
 - (i) a retirement lump sum paid under Part 5, [subpart 7](../2014/56-veterans-support-act-2014.md#DLM6209607) of the Veterans’ Support Act 2014:
@@ -5405,6 +5406,7 @@ accident compensation payment, amount, chief executive of the administering depa
 
 - Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1(1)(f): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section CF 1(1)(fb): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section CF 1(1)(h): replaced (with effect on 7 December 2014), on 31 March 2015, by [section 11(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(1)(i): replaced, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(1)(j): inserted, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
@@ -74267,6 +74269,7 @@ tax credit
 
 - (a) a person who is employed in a pay period that is longer than 1 week is treated as undertaking the employment activities to a uniform daily extent for the period:
 - (b) a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) and (b) is treated as having been employed for the hours referred to:
+- (bb) a person who has a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824) and is employed at the start of the period is treated as being employed during the period for the hours for which the person would have been employed during the period but for the organ donation:
 - (c) a person is treated as employed in any week in relation to which the person receives parental leave payments or preterm baby payments under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 for the number of hours that the person would have worked in a week that the person normally worked in their last period of employment before that week:
 - (d) a person who receives or will receive weekly compensation from the Accident Compensation Corporation, Veterans' Affairs New Zealand, or both, as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity. The number of hours under this paragraph are in addition to the person's own hours.
 
@@ -74288,6 +74291,7 @@ accident compensation earnings-related payment, civil union partner, de facto pa
 
 - Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MA 7(2)(bb): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section MA 7(2)(c): replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
@@ -89969,6 +89973,7 @@ amount, amount of tax, Commissioner, employee, employer, employer monthly schedu
   - (i) a bonus, commission, gratuity, overtime pay, or other pay of any kind; and
   - (ii) a payment described in subsections (2) to (8); and
   - (iii) an accident compensation earnings-related payment; and
+  - (iiib) a payment of earnings compensation under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); and
   - (iv) *\[Repealed\]*
 - (c) does not include—
   - (i) an amount of exempt income:
@@ -90041,6 +90046,7 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 <details><summary>Amendment history</summary>
 
 - Section RD 5(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 504(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)(b)(iiib): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section RD 5(1)(b)(iv): repealed (with effect on 7 December 2014), on 31 March 2015, by [section 14(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(1)(c)(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 126(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123539) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 504(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -124956,6 +124962,8 @@ Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 
 Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/282-income-tax-minimum-family-tax-credit-order-2016.md)
 
 [Taxation (Thresholds for Community Housing Entities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958714) (LI 2016/220)
+
+Compensation for Live Organ Donors Act 2016 (2016 No 96): [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [Part 1](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516014)
 
