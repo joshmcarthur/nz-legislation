@@ -9,11 +9,19 @@ assent: "2016-06-02"
 
 # Residential Tenancies Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/26-residential-tenancies-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/26-residential-tenancies-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/26-residential-tenancies-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/26/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/26-residential-tenancies-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/26-residential-tenancies-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/26-residential-tenancies-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/26/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2017
 
 **Assent:** 2 June 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Housing and Urban Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,9 +39,16 @@ This Act is the Residential Tenancies Amendment Act 2016.
 
 (2) [Sections 3](#DLM6681414), [5](#DLM6681421), [15(2)](#DLM6681433), [20](#DLM6809503), [43](#DLM6681468), [44(1)](#DLM6681470), and [45](#DLM6681473) and the [Schedule](#DLM6681476) come into force on the day after the date on which this Act receives the Royal assent.
 
-(3) [Sections 6(4)](#DLM6681423), [14(2) and (3)](#DLM6681432), [18(2)](#DLM6681436), and [44(2)](#DLM6681470) come into force on 1 July 2019.
+(3) *\[Repealed\]*
 
-(4) [Sections 4(2)](#DLM6681417) and [14(5)](#DLM6681432) come into force on 1 October 2019.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 2(4): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
 
 <a id="DLM6681414"></a>
 
@@ -82,7 +97,7 @@ Sections 4(2) and 14(5) come into force on 1 October 2019.
 >
 > **New Zealand Standard** has the meaning given in section 4(1) of the Standards and Accreditation Act 2015
 
-(2) In [section 2(1)](../1986/120-residential-tenancies-act-1986.md#DLM94283), repeal the definitions of **income-related rent tenancy** and **New Zealand Standard** (as inserted by subsection (1) of this section).
+(2) *\[Repealed\]*
 
 (3) In [section 2(1)](../1986/120-residential-tenancies-act-1986.md#DLM94283), replace the definition of **work order** with:
 
@@ -90,6 +105,12 @@ Sections 4(2) and 14(5) come into force on 1 October 2019.
 >
 > - (a) means an order by the Tribunal to carry out any repairs to any premises or to any chattels, or to rectify any deficiency in the performance of any services, by doing such work or attending to such matters (including the replacement of chattels) as may be specified in the order; and
 > - (b) includes (without limiting the generality of paragraph (a)), an order by the Tribunal requiring a party to carry out any work, as specified in the order, for the purpose of complying with any requirement in respect of smoke alarms or insulation imposed on the party by regulations made under section 138A or 138B
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
 
 <a id="DLM6681421"></a>
 
@@ -140,9 +161,13 @@ After [section 2](../1986/120-residential-tenancies-act-1986.md#DLM94283), inser
 > - (a) the landlord fails to comply with subsection (1A); or
 > - (b) the landlord’s statement under subsection (1A) includes anything that the landlord knows to be false or misleading.
 
-(4) Replace [section 13A(1A)(c)](../1986/120-residential-tenancies-act-1986.md#DLM95024) (as inserted by subsection (3) of this section) with:
+(4) *\[Repealed\]*
 
-> - (c) if requirements in respect of insulation are imposed on the landlord as referred to in section 45(1)(bb) or 66I(1)(bb), an explanation of how the landlord will comply with those requirements.
+<details><summary>Amendment history</summary>
+
+- Section 6(4): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
 
 <a id="DLM6681424"></a>
 
@@ -232,9 +257,9 @@ After [section 40(1)(c)](../1986/120-residential-tenancies-act-1986.md#DLM95088)
 >   - (ii) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
 >   - (iii) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
 
-(2) In [section 45(1)(bb)](../1986/120-residential-tenancies-act-1986.md#DLM95099) (as inserted by subsection (1) of this section), delete “if the tenancy is an income-related rent tenancy,”.
+(2) *\[Repealed\]*
 
-(3) Repeal [section 45(1)(bc)](../1986/120-residential-tenancies-act-1986.md#DLM95099) (as inserted by subsection (1) of this section).
+(3) *\[Repealed\]*
 
 (4) After [section 45(1A)](../1986/120-residential-tenancies-act-1986.md#DLM95099), insert:
 
@@ -246,7 +271,15 @@ After [section 40(1)(c)](../1986/120-residential-tenancies-act-1986.md#DLM95088)
 > - (b) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
 > - (c) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy.
 
-(5) Repeal [section 45(1B) and (1C)](../1986/120-residential-tenancies-act-1986.md#DLM95099) (as inserted by subsection (4) of this section).
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 14(3): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 14(5): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
 
 <a id="DLM6681433"></a>
 
@@ -301,9 +334,13 @@ After [section 61(5)](../1986/120-residential-tenancies-act-1986.md#DLM95530), i
 >   - (ii) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
 >   - (iii) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
 
-(2) Replace [section 66I(1)(bb)](../1986/120-residential-tenancies-act-1986.md#DLM3283910) (as inserted by subsection (1) of this section) with:
+(2) *\[Repealed\]*
 
-> - (bb) comply with all requirements in respect of insulation imposed on the landlord by regulations made under section 138B; and
+<details><summary>Amendment history</summary>
+
+- Section 18(2): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
 
 <a id="DLM6809502"></a>
 
@@ -816,7 +853,13 @@ After [section 138](../1986/120-residential-tenancies-act-1986.md#DLM96416), ins
 > - (b) requirements about the inspection, maintenance, or replacement of insulation (or any material or other item related to insulation) that is installed in connection with ceilings, floors, or walls that are at premises:
 > - (c) requirements about the quantities, locations, condition, types, or technical specifications of insulation (or any material or other item related to insulation) that is installed in connection with ceilings, floors, or walls that are at premises and requirements about methods of installation.
 
-(2) In section 138B(1) (as inserted by subsection (1) of this section), delete “or (bc)”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 44(2): repealed, on 5 December 2017, by [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
 
 <a id="DLM6681472"></a>
 
@@ -927,20 +970,20 @@ Insert the Schedule 1AA set out in the [Schedule](#DLM6681476) of this Act as th
 >
 > (2) The amendments made by section 46(3) and (5) of the Amendment Act apply only to unlawful acts that occur on or after the commencement date.
 
-**Legislative history**
+**Reprints notes**
 
-2015-12-03 Introduction (Bill 109–1)
+### 1 General
 
-2015-12-08 First reading and referral to Social Services Committee
+This is a reprint of the Residential Tenancies Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-04-08 Reported from Social Services Committee (Bill 109–2)
+### 2 Legal status
 
-2016-05-11 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-05-24 Committee of the whole House (Bill 109–3)
+### 3 Editorial and format changes
 
-2016-05-31 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-06-02 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Healthy Homes Guarantee Act 2017 (2017 No 46): [section 8(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911)
