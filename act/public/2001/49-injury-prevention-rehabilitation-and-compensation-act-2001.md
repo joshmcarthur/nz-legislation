@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 5 December 2017
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -213,7 +213,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 **earner**—
 
 - (a) means a natural person who engages in employment, whether or not as an employee; and
-- (b) includes a person to whom [clause 43](#DLM104879) or [clause 44](#DLM104883) of Schedule 1 applies
+- (b) includes a person to whom [clause 43](#DLM104879), [44](#DLM104883), or [44A](#DLM7509533) of Schedule 1 applies
 
 **Earners' Account** means the Account described in [section 218](#DLM102831)
 
@@ -554,6 +554,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 6(1) **dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **dentist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **earner** paragraph (b): amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 6(1) **Earners' Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **employee** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **employee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -708,9 +709,10 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 - (a) any income-tested benefit, veteran's pension, New Zealand superannuation, or schedular payment; or
 - (aa) any parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987; or
+- (ab) any payment paid under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); or
 - (b) any student allowance established in accordance with regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
 - (c) any amount allocated to a person or persons, other than the person who is the employee in question, under [sections CD 11](../2007/97-income-tax-act-2007.md#DLM1512564), [CW 63](../2007/97-income-tax-act-2007.md#DLM1513322), [DB 58](../2007/97-income-tax-act-2007.md#DLM1513753), [GB 23](../2007/97-income-tax-act-2007.md#DLM1516959), and [GB 24](../2007/97-income-tax-act-2007.md#DLM1516961) of the Income Tax Act 2007; or
-- (cb) any benefit arising from a share purchase agreement under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 when the employer makes an election under section RD 7B of that Act to withhold and pay tax in relation to the benefit; or
+- (cb) any benefit arising from a share purchase agreement under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 when the employer makes an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold and pay tax in relation to the benefit; or
 - (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under [section GB 25](../2007/97-income-tax-act-2007.md#DLM1516963) of the Income Tax Act 2007; or
 - (e) any redundancy payment; or
 - (f) any retiring allowance; or
@@ -730,6 +732,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(a): amended, on 2 September 2013, by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 11(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 11(1)(ab): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(cb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years, or as described in [s 228(2)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016), by [section 228](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -2783,10 +2786,12 @@ First week compensation is salary or wages payable to the employee for the purpo
 
 (1) A claimant who has cover and who lodges a claim for weekly compensation—
 
-- (a) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 103(2)](#DLM101458) and the claimant is eligible under [clause 32](#DLM104829) or [clause 44](#DLM104883) of Schedule 1 for weekly compensation:
+- (a) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 103(2)](#DLM101458) and the claimant is eligible under [clause 32](#DLM104829), [44](#DLM104883), or [44A](#DLM7509533) of Schedule 1 for weekly compensation:
 - (b) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 103(2)](#DLM101458) and the claimant is eligible under [section 210](#DLM102812) for weekly compensation:
 - (c) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462) and if the claimant is eligible under [section 224](#DLM102846) or [clause 43](#DLM104883) of Schedule 1 for weekly compensation:
 - (d) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462) and if the claimant is eligible under [clause 47](#DLM104891) of Schedule 1 for weekly compensation.
+
+(1A) If a claimant is eligible for weekly compensation under [clause 44A](#DLM7509533) of Schedule 1 because of the operation of [clause 43](#DLM104879) of that schedule, the Corporation must determine whether the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462).
 
 (2) While a claimant is receiving weekly compensation,—
 
@@ -2798,6 +2803,13 @@ First week compensation is salary or wages payable to the employee for the purpo
 (3) The claimant may lose his or her entitlement to weekly compensation through the operation of [sections 103 to 112](#DLM101458).
 
 1998 No 114 s 82
+
+<details><summary>Amendment history</summary>
+
+- Section 100(1)(a): amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+- Section 100(1A): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+
+</details>
 
 <a id="DLM101454"></a>
 
@@ -2833,12 +2845,13 @@ First week compensation is salary or wages payable to the employee for the purpo
 
 <a id="DLM101458"></a>
 
-#### 103 Corporation to determine incapacity of claimant who, at time of personal injury, was earner or on unpaid parental leave
+#### 103 Corporation to determine incapacity of claimant who, at time of personal injury, was earner, on unpaid parental leave, or recuperating organ donor
 
 (1) The Corporation must determine under this section the incapacity of—
 
 - (a) a claimant who was an earner at the time he or she suffered the personal injury:
-- (b) a claimant who was on unpaid parental leave at the time he or she suffered the personal injury.
+- (b) a claimant who was on unpaid parental leave at the time he or she suffered the personal injury:
+- (c) a claimant who was within a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824) at the time he or she suffered the personal injury.
 
 (2) The question that the Corporation must determine is whether the claimant is unable, because of his or her personal injury, to engage in employment in which he or she was employed when he or she suffered the personal injury.
 
@@ -2852,7 +2865,9 @@ First week compensation is salary or wages payable to the employee for the purpo
 
 <details><summary>Amendment history</summary>
 
+- Section 103 heading: amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 103 heading: amended, on 11 May 2005, by [section 21(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347205) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 103(1)(c): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 103(4): added, on 11 May 2005, by [section 21(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347205) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 103(5): added, on 11 May 2005, by [section 21(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347205) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
@@ -5749,6 +5764,8 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 (6) A person who is on parental leave within the meaning of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103), or who has had an application for parental leave approved under that Act, is regarded as being still in employment for the purposes of subsection (2) and, for the purposes of subsection (3)(c), the person’s weekly earnings are to be calculated as if the period of incapacity was before the commencement of the person’s parental leave.
 
+(7) A person who is within a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824) (or who is within 1 month of that period ceasing and not otherwise in employment) is regarded as being still in employment for the purposes of subsection (2) and, for the purposes of subsection (3)(c), the person’s weekly earnings are to be calculated as if the period of incapacity was before the commencement of the payment period.
+
 1998 No 114 s 286
 
 <details><summary>Amendment history</summary>
@@ -5759,6 +5776,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 - Section 223(3)(c)(ii): substituted, on 1 August 2008, by [section 24(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 223(3)(c)(iia): inserted, on 1 August 2008, by [section 24(3)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 223(6): substituted, on 1 August 2008, by [section 24(4)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107525) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 223(7): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 
 </details>
 
@@ -10565,11 +10583,12 @@ where—
 
 - (a) any period during which the claimant was entitled to weekly compensation:
 - (b) any continuous period of unpaid sick leave, during a period of employment, of more than 1 week:
+- (ba) any period during which the claimant was within a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824):
 - (c) any period during which—
   - (i) the claimant did not receive earnings as an employee; and
   - (ii) the claimant did receive earnings as a self-employed person or as a shareholder-employee; and
   - (iii) those earnings ceased before the commencement of the claimant's incapacity:
-- (d) any earnings in respect of any period under paragraph (a), (b), or (c).
+- (d) any earnings in respect of any period under paragraph (a), (b), (ba), or (c).
 
 (4) In item b of the formula set out in subclause (2), the expression 52 is adjusted by deducting from it any number of weekly periods that subclause (3)(a), (b), or (c) applies to.
 
@@ -10578,6 +10597,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 36: substituted, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 1 clause 36(3)(ba): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+- Schedule 1 clause 36(3)(d): amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 
 </details>
 
@@ -10647,10 +10668,12 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
   - (a) is the claimant's total earnings as an employee in the 52 weeks immediately before his or her incapacity commenced
   - (b) is the claimant's earnings as a self-employed person in the relevant year
-  - (c) is 52
-  - (d) is the number of weeks in the relevant year.
+  - (c) is 52 or such smaller number, if an adjustment is required under subclause (3A)
+  - (d) is the number of weeks in the relevant year or such smaller number, if an adjustment is required under subclause (3A).
 
 (3) The amount that applies under this subclause is the amount of minimum weekly earnings as determined under [clause 42(3)](#DLM104874), if the claimant is an earner who is liable to pay the minimum levy set out in regulations made for the purposes of [section 168B](#DLM101883).
+
+(3A) The numbers referred to in items c and d of the formula in subclause (2)(c) must be adjusted by deducting any period during which the claimant was within a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824).
 
 (4) A claimant is eligible for the greater of—
 
@@ -10669,7 +10692,10 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 38: substituted, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 38(2)(c) formula item c: amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+- Schedule 1 clause 38(2)(c) formula item d: amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Schedule 1 clause 38(3): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Schedule 1 clause 38(3A): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Schedule 1 clause 38(5): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 38(7): added, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 
@@ -10735,8 +10761,10 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
   - (a) is the claimant's total earnings as an employee in the 52 weeks immediately before his or her incapacity commenced
   - (b) is the claimant's earnings as a shareholder-employee in the relevant year
-  - (c) is 52
-  - (d) is the number of weeks in the relevant year.
+  - (c) is 52 or such smaller number, if an adjustment is required under subclause (2A)
+  - (d) is the number of weeks in the relevant year or such smaller number, if an adjustment is required under subclause (2A).
+
+(2A) The numbers referred to in items c and d of the formula in subclause (2)(c) must be adjusted by deducting any period during which the claimant was within a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824).
 
 (3) A claimant is eligible for the greater of—
 
@@ -10758,6 +10786,9 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - Schedule 1 clause 39: substituted, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 39(1)(a): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 1 clause 39(2)(c) formula item c: amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+- Schedule 1 clause 39(2)(c) formula item d: amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+- Schedule 1 clause 39(2A): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Schedule 1 clause 39(4): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 39(5): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 39(7): added, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
@@ -10950,6 +10981,68 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 </details>
 
+### Claimant who is recuperating organ donor
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+
+</details>
+
+<a id="DLM7509533"></a>
+
+#### 44A Weekly earnings if claimant receiving earnings compensation as organ donor immediately before his or her incapacity commenced
+
+(1) This clause applies to a claimant who is within a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824) immediately before his or her incapacity commenced.
+
+(2) The claimant’s incapacity is deemed to have commenced on the date on which the payment period started—
+
+- (a) for the purposes of calculating the claimant’s weekly compensation, if the claimant had earnings immediately before that date; or
+- (b) for the purposes of applying [clause 43](#DLM104879), if the claimant did not have earnings immediately before that date.
+
+(3) For the purposes of determining the commencement date of entitlement to compensation for loss of earnings under this Act, the date that falls immediately after the payment period ends is deemed to be the date his or her incapacity commenced.
+
+(4) Unless the personal injury is a motor vehicle injury, a work-related personal injury, or a treatment injury, payments under this clause come from the Earners’ Account.
+
+(5) If this clause applies, the claimant is entitled to the greater of the following:
+
+- (a) weekly compensation for loss of earnings arising from the application of this clause:
+- (b) weekly compensation for loss of earnings arising from an entitlement under any other provision of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 44A: inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+
+</details>
+
+### Employee who has consecutive periods of unpaid parental leave and recuperation from organ donation
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+
+</details>
+
+<a id="DLM7509565"></a>
+
+#### 44B Weekly earnings if employee has consecutive periods of unpaid parental leave and earnings compensation as organ donor
+
+(1) This clause applies if a claimant is an employee and either—
+
+- (a) [clause 44](#DLM104883) applies to the claimant and the claimant’s unpaid parental leave is immediately before or after a payment period under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); or
+- (b) [clause 44A](#DLM7509533) applies to the claimant and the claimant’s payment period is immediately before or after a period of unpaid parental leave.
+
+(2) The claimant’s incapacity is deemed to have commenced—
+
+- (a) on the earlier of the dates described in [clauses 44(2)](#DLM104883) and [44A(2)](#DLM7509533), for the purposes of calculating the claimant’s weekly compensation; and
+- (b) on the later of the dates described in [clauses 44(3)](#DLM104883) and [44A(3)](#DLM7509533), for the purposes of determining the commencement date of entitlement to compensation for loss of earnings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 44B: inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
+
+</details>
+
 ### Estimated earnings
 
 <a id="DLM104887"></a>
@@ -11081,6 +11174,8 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (5) Payments made in an overseas currency must be treated as having been converted into New Zealand currency at the average rate of foreign exchange offered, at the date of payment, by registered banks in New Zealand.
 
+(6) In [clause 51(2)](#DLM105402), **earnings** includes payments of earnings compensation under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824).
+
 1998 No 114 Schedule 1 cl 23
 
 <details><summary>Amendment history</summary>
@@ -11089,6 +11184,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - Schedule 1 clause 49(2): repealed, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Schedule 1 clause 49(3): substituted, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 49(4): amended, on 1 August 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Schedule 1 clause 49(6): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 
 </details>
 
@@ -13332,6 +13428,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 1](../2016/104-statutes-amendment-act-2016.md#DLM6623736)
+
+Compensation for Live Organ Donors Act 2016 (2016 No 96): [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
