@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2017-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 14 December 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -1742,7 +1742,7 @@ SR 1991/295 r 52
 | **Item** | **Circumstances** |  |  | **Value ($)** |
 | 1 | The student is childless and— |  |  |  |
 |  | (a) | is living in the same home as his or her spouse or partner |  | 85.77 |
-|  | (b) | is not living in the same home as his or her spouse or partner |  | 126.69 |
+|  | (b) | is not living in the same home as his or her spouse or partner |  | 127.74 |
 | 2 | The student has 1 or more supported children and is living in the same home as his or her spouse or partner, and— |  |  |  |
 |  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 114.00 |
 |  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and |  |  |
@@ -1766,6 +1766,7 @@ SR 1991/295 r 52
 - Schedule 2 clause 2 heading: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 2(1): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 2(1) table: replaced, on 28 March 2016, by [regulation 4](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749508) of the Student Allowances Amendment Regulations 2016 (LI 2016/48).
+- Schedule 2 clause 2(1) table: amended (with effect on 1 April 2017), on 14 December 2017, by [regulation 5(1)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496042) of the Student Allowances (Increase for 2018) Amendment Regulations 2017 (LI 2017/294).
 - Schedule 2 clause 2(1) table: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 2(2): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 2(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
@@ -2082,6 +2083,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Student Allowances (Increase for 2018) Amendment Regulations 2017](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496042) (LI 2017/294)
 
 [Student Allowances Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) (LI 2017/34)
 
