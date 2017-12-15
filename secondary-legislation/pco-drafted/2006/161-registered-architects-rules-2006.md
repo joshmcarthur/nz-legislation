@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2017-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 15 December 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1117,6 +1117,7 @@ The Board must, as soon as practicable after receiving an investigating committe
 The Board may dismiss a complaint or an inquiry without referring it to a disciplinary hearing if—
 
 - (a) there is no applicable ground of discipline under [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act; or
+- (ab) there is no real prospect of the Board, at a disciplinary hearing, being satisfied that there are grounds under [section 25(1)(a) to (d)](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344022) of the Act for disciplining the person complained about; or
 - (b) the subject matter is trivial; or
 - (c) the matter is insufficiently grave to warrant further investigation; or
 - (d) the complaint is frivolous or vexatious or is not made in good faith; or
@@ -1127,6 +1128,7 @@ The Board may dismiss a complaint or an inquiry without referring it to a discip
 <details><summary>Amendment history</summary>
 
 - Rule 69: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+- Rule 69(ab): inserted, on 15 December 2017, by [rule 6](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511128) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
 
 </details>
 
@@ -1156,6 +1158,25 @@ The Board must make its decision under [rule 68](#DLM388963) as soon as practica
 <details><summary>Amendment history</summary>
 
 - Rule 71: replaced, on 29 May 2015, by [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the Registered Architects Amendment Rules 2015 (LI 2015/124).
+
+</details>
+
+<a id="DLM7516603"></a>
+
+#### 71A Board may reverse decision in certain circumstances
+
+(1) The Board may reverse its decision under [rule 68(a)](#DLM388963) to refer a matter to a disciplinary hearing at any time before the hearing starts.
+
+(2) The Board may reverse its decision only if the Board is satisfied that,—
+
+- (a) after the Board made its decision under [rule 68](#DLM388963),—
+  - (i) evidence became available to the Board that was not available to it when it made its decision; or
+  - (ii) circumstances relevant to the decision changed; and
+- (b) had that evidence been available, or had the new circumstances existed, at the time the Board made its decision, the Board would have been justified in dismissing the matter on a ground in [rule 69](#DLM388964) (as in force at the time of the Board’s decision).
+
+<details><summary>Amendment history</summary>
+
+- Rule 71A: inserted, on 15 December 2017, by [rule 7](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511129) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
 
 </details>
 
@@ -1698,6 +1719,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Registered Architects Amendment Rules 2017](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511100) (LI 2017/297)
 
 [Registered Architects Amendment Rules 2015](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481957) (LI 2015/124)
 
