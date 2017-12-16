@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2017-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 13 September 2013
 
@@ -3458,7 +3458,7 @@ The Commissioner may make changes to the patents register in accordance with thi
 - (a) give notice of the opposition to the applicant (if any); and
 - (b) give the applicant (if any) and opponent a reasonable opportunity to be heard.
 
-(5) This section does not apply to an error or omission by persons referred to in [section 201(1)](#DLM1419558) or to an error or omission in a complete specification (*see* [section 40](#DLM1419051) and [subpart 8](#DLM1419324) of Part 3 for amendments to complete specifications).
+(5) This section does not apply to an error or omission by persons referred to in [section 201(1)](#DLM1419558) or to an error or omission in a complete specification (*see* [section 40](#DLM2843011) and [subpart 8](#DLM1419324) of Part 3 for amendments to complete specifications).
 
 1953 No 64 [s 88(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
@@ -3932,7 +3932,7 @@ The Māori advisory committee may regulate its own procedure, subject to any dir
 - (b) sent by fax or electronic communication to the person’s last known fax number or electronic address; or
 - (c) made available to the person in accordance with a prescribed electronic delivery method (if permitted under the regulations).
 
-(2) A notice or document that is sent to a person at a fax number or an electronic address must be treated as received by that person not later than 2 days after the date on which it is sent.
+(2) A notice or document that is sent to a person at a fax number or an electronic address must be treated as received by that person on the second working day after the date on which it is sent.
 
 (3) A notice or document that is posted to a person must be treated as received by that person not later than 7 days after the date on which it is posted.
 
@@ -3944,6 +3944,12 @@ The Māori advisory committee may regulate its own procedure, subject to any dir
 
 - (a) apply to any requirement to which [section 229](#DLM5516609) applies:
 - (b) apply to notices or other documents served, given, or filed in any proceeding in a court or to the extent that a different or particular delivery method is specified by this Act or the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 233(2): amended, on 16 December 2017, by [section 75](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962236) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 ### Requirements for summons
 
@@ -5581,6 +5587,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 10](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962233)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
