@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2017-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 4 December 2002
 
@@ -43,7 +43,7 @@ This Act is the Trade Marks Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (except sections 177–180, 199, and 200) brought into force, on 20 August 2003, by the [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+- Section 2(1): this Act (except sections 177–180, 199, and 200) brought into force, on 20 August 2003, by the Trade Marks Act 2002 Commencement Order 2003 (SR 2003/188).
 
 </details>
 
@@ -3103,11 +3103,17 @@ The chief executive must, in relation to any notice given under [section 137](#D
 (3) The written advice under subsection (2) may be given—
 
 - (a) by delivering it to that person; or
-- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive; or
+- (c) by emailing it to the person at an email address that is used by the person.
+
+(4) In the absence of proof to the contrary, written advice that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the advice was emailed, it is sufficient to prove that the advice was properly addressed and sent to the email address.
 
 <details><summary>Amendment history</summary>
 
 - Section 139A: inserted, on 16 September 2011, by [section 21](../2011/71-trade-marks-amendment-act-2011.md#DLM2290104) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 139A(3)(b): amended, on 16 December 2017, by [section 77(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962240) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139A(3)(c): inserted, on 16 December 2017, by [section 77(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962240) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139A(4): inserted, on 16 December 2017, by [section 77(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962240) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3120,11 +3126,17 @@ The chief executive must, in relation to any notice given under [section 137](#D
 (2) The notice of suspension may be given—
 
 - (a) by delivering it to that person; or
-- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive; or
+- (c) by emailing it to the person at an email address that is used by the person.
+
+(3) In the absence of proof to the contrary, a notice of suspension that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 <details><summary>Amendment history</summary>
 
 - Section 139B: inserted, on 16 September 2011, by [section 21](../2011/71-trade-marks-amendment-act-2011.md#DLM2290104) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 139B(2)(b): amended, on 16 December 2017, by [section 78(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962241) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139B(2)(c): inserted, on 16 December 2017, by [section 78(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962241) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139B(3): inserted, on 16 December 2017, by [section 78(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962241) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3397,7 +3409,10 @@ The court may, on an application by any person, make an order that—
   - (i) by delivering it to him or her in person; or
   - (ii) by posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) by sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (v) by emailing it to the person at an email address that is used by the person.
+
+(2A) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 (3) A Customs officer to whom a document is produced for inspection may do 1 or more of the following:
 
@@ -3408,8 +3423,11 @@ The court may, on an application by any person, make an order that—
 <details><summary>Amendment history</summary>
 
 - Section 155B: inserted, on 7 October 2011, by [section 23](../2011/71-trade-marks-amendment-act-2011.md#DLM2290110) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 155B(2)(d)(iv): amended, on 16 December 2017, by [section 79(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962242) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 155B(2)(d)(iv): amended, on 24 June 2014, by [section 38(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 155B(2)(d)(iv): amended, on 24 June 2014, by [section 38(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 155B(2)(d)(v): inserted, on 16 December 2017, by [section 79(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962242) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 155B(2A): inserted, on 16 December 2017, by [section 79(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962242) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3428,13 +3446,19 @@ The court may, on an application by any person, make an order that—
   - (i) by delivering it to him or her in person; or
   - (ii) by posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) by sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (v) by emailing it to the person at an email address that is used by the person.
+
+(3) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 <details><summary>Amendment history</summary>
 
 - Section 155C: inserted, on 7 October 2011, by [section 23](../2011/71-trade-marks-amendment-act-2011.md#DLM2290110) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 155C(2)(d)(iv): amended, on 16 December 2017, by [section 80(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962243) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 155C(2)(d)(iv): amended, on 24 June 2014, by [section 38(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 155C(2)(d)(iv): amended, on 24 June 2014, by [section 38(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 155C(2)(d)(v): inserted, on 16 December 2017, by [section 80(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962243) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 155C(3): inserted, on 16 December 2017, by [section 80(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962243) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -4287,11 +4311,23 @@ The Commissioner may, at the written request of the person who has made an appli
 
 - (a) delivering it to the person or the person's agent; or
 - (b) leaving it at the person's or the person's agent's usual or last known residence or business; or
-- (c) posting it in a letter addressed to the person or the person's agent by name at that residence or business address.
+- (c) posting it in a letter addressed to the person or the person's agent by name at that residence or business address; or
+- (d) emailing it to the person or the person’s agent at an email address that is used by the person or the person’s agent.
 
 (2) If the person is deceased, a notice or other document may be served on or given to the person's personal representative.
 
-(3) If a notice or other document is sent to any person by post, it is deemed to have been delivered to that person at the time when the letter would in the ordinary course of post be delivered and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
+(3) A notice or any other document that is sent to a person by post must be treated as received by the person when it would have been delivered in the ordinary course of post, and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
+
+(4) In the absence of proof to the contrary, a notice or any other document that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the document was emailed, it is sufficient to prove that the document was properly addressed and sent to the email address.
+
+<details><summary>Amendment history</summary>
+
+- Section 197(1)(c): amended, on 16 December 2017, by [section 81(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962244) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 197(1)(d): inserted, on 16 December 2017, by [section 81(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962244) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 197(3): amended, on 16 December 2017, by [section 81(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962244) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 197(4): inserted, on 16 December 2017, by [section 81(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962244) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 ### Annual report
 
@@ -4663,6 +4699,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 11](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962237)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
