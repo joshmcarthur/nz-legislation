@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 31 March 1987
 
@@ -3601,7 +3601,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Heading: repealed, on 16 December 2017, by [section 83](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962249) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3609,45 +3609,25 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 #### 26N Transitional Councils
 
-(1) The Minister shall, by notice in the *Gazette*, establish—
-
-- (a) a Transitional New Zealand Fish and Game Council; and
-- (b) a Transitional Fish and Game Council for each region defined under [section 26A(1)(c)](#DLM104967).
-
-(2) Each Transitional Fish and Game Council shall consist of not more than 12 members appointed by the Minister.
-
-(3) The Transitional New Zealand Fish and Game Council and each Transitional Fish and Game Council shall be established for the period specified in the notice by which it is established.
-
 <details><summary>Amendment history</summary>
 
-- Section 26N: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26N: repealed, on 16 December 2017, by [section 83](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962249) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM105720"></a>
 
 #### 26O Functions and powers of Transitional Councils
 
-(1) The Transitional New Zealand Fish and Game Council shall have all the functions and powers of the New Zealand Fish and Game Council under this Act.
-
-(2) Each Transitional Fish and Game Council shall have all the functions and powers of a Fish and Game Council under this Act.
-
-(3) Without limiting the generality of subsection (2), each Transitional Fish and Game Council shall—
-
-- (a) conduct a postal ballot for the first election of members of the Fish and Game Council for its region; and
-- (b) develop an annual operational work plan for its region and submit for the approval of the Minister those provisions of it that relate to the management of those species of sports fish and game for which there is no management plan; and
-- (c) provide a report of its operations, and financial statements audited by the Audit Office and complying with [section 26H(b)](#DLM105700).
-
-(4) The Transitional Fish and Game Councils concerned shall engage the Department for a period of not less than 6 months, on terms and conditions to be mutually agreed, to manage—
-
-- (a) the area formerly known as the Rotorua Acclimatisation District (except those parts that constitute the Taupo Fishery in that District); and
-- (b) the area formerly known as the Southern Lakes Acclimatisation District.
-
 <details><summary>Amendment history</summary>
 
-- Section 26O: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26O: repealed, on 16 December 2017, by [section 83](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962249) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 ### Fish and Game Councils
 
@@ -3926,9 +3906,14 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 #### 26Z Conduct of elections
 
-(1) Voting at the election of members of Fish and Game Councils shall be by postal ballot and in accordance with regulations made under [section 48](#DLM106689).
+(1) The election of members of Fish and Game Councils must be conducted—
 
-(2) Each Transitional Fish and Game Council shall, as soon as practicable after it is established, conduct an election to elect not more than 12 persons to be members of the Fish and Game Council for the area for which that Transitional Council is established.
+- (a) using either of the following methods of voting:
+  - (i) postal voting:
+  - (ii) a combination of electronic voting and postal voting; and
+- (b) in accordance with regulations made under [section 48](#DLM106689).
+
+(2) *\[Repealed\]*
 
 (3) The second election of members of each Fish and Game Council shall be held by that Council 3 years after the date of the first election of members of that Council, and subsequent elections shall be held every third year thereafter.
 
@@ -3937,6 +3922,8 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 <details><summary>Amendment history</summary>
 
 - Section 26Z: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26Z(1): replaced, on 16 December 2017, by [section 84(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962250) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 26Z(2): repealed, on 16 December 2017, by [section 84(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962250) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -7297,6 +7284,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 4 [subpart 1](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962246)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [sections 200–205](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132724)
 
