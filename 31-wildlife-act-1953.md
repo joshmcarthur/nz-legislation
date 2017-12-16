@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2017-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 31 October 1953
 
@@ -45,7 +45,7 @@ An Act to consolidate and amend the law relating to the protection and control o
 
 **aquatic life** means any species of plant or animal life which, at any time in the life history of the species, must inhabit water; and includes seabirds (whether or not in an aquatic environment)
 
-**associated products** means products made in association with game bird habitat stamps as part of the game bird habitat stamp programme
+**associated products** means goods or services produced or supplied in association with game bird habitat stamps as part of the game bird habitat stamp programme
 
 **bird** means any bird, whether native, introduced, or imported, or that has migrated to New Zealand or has arrived in New Zealand and become established there; but does not include any domestic bird
 
@@ -117,9 +117,11 @@ under [section 14AA](#DLM277265)
 
 **game** means all animals and game birds for the time being specified in [Schedule 1](#DLM278547)
 
-**game bird habitat stamp** means a stamp in a form approved by the Minister under [section 19A](#DLM277347)
+**game bird habitat stamp** means a stamp or mark in a form approved by the Minister under [section 19A](#DLM277347)
 
 **game hunting guide** means a person whose services are actively promoted or advertised for hire or reward with the express purpose of organising and assisting persons to undertake game hunting
+
+**game licence** means a licence to hunt or kill game issued by the Department or a Fish and Game Council under regulations made under this Act
 
 **human-induced mortality** means the death of any marine wildlife that can be attributed directly or indirectly to any human activity
 
@@ -148,8 +150,6 @@ and **lessee** has a corresponding meaning
   - (iii) any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under this Act before the commencement of the said [section 2](../1996/2-wildlife-amendment-act-1996.md#DLM373345);—
 
 and **licensee** has a corresponding meaning
-
-**licence** means any licence to hunt or kill game issued by a Fish and Game Council under regulations made under this Act
 
 **marine species** means any species inhabiting or found in or on the sea or foreshore
 
@@ -212,6 +212,7 @@ and **permit holder** has a corresponding meaning
 - Section 2(1) **animal**: amended, on 19 September 1980, by section 2(1) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) **aquatic life**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **associated products**: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) **associated products**: amended, on 16 December 2017, by [section 86(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962254) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) **concession** or **concession document**: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **concessionaire**: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **conservation management plan**: inserted, on 10 April 1990, by [section 65](../1990/31-conservation-law-reform-act-1990.md#DLM209100) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -227,11 +228,13 @@ and **permit holder** has a corresponding meaning
 - Section 2(1) **fishing-related mortality**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **game**: amended, on 17 May 1993, by section 2(1) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) **game bird habitat stamp**: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) **game bird habitat stamp**: amended, on 16 December 2017, by [section 86(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962254) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) **game hunting guide**: inserted, on 13 March 1996, by [section 2(3)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 2(1) **game licence**: inserted, on 16 December 2017, by [section 86(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962254) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) **human-induced mortality**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **lease**: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **licence** first definition: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) **licence** second definition: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) **licence** second definition: repealed, on 16 December 2017, by [section 86(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962254) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) **marine species**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **marine wildlife**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **Minister**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -452,12 +455,13 @@ provided that, where the Minister considers that hunting by other persons is lik
 
 (2) Any Order in Council made under the authority of subsection (1) may be expressed to operate throughout New Zealand or in such part or parts of New Zealand and for such period or periods as may be specified in the Order in Council.
 
-(3) Every Order in Council made under the authority of subsection (1) shall have effect according to its tenor, and in particular may provide in the case of any wildlife declared to be game under that subsection for vesting in the Department the control of that game in any area that does not form part of an area under the jurisdiction of a Fish and Game Council, for the issue of licences to hunt or kill any such wildlife, and for payment to a Crown Bank Account of any fees in respect of those licences.
+(3) Every Order in Council made under the authority of subsection (1) shall have effect according to its tenor, and in particular may provide in the case of any wildlife declared to be game under that subsection for vesting in the Department the control of that game in any area that does not form part of an area under the jurisdiction of a Fish and Game Council, for the issue of game licences to hunt or kill any such wildlife, and for payment to a Crown Bank Account of any fees in respect of those game licences.
 
 1921–22 No 57 ss 3(2), (5), 5, 8(3)–(6)
 
 <details><summary>Amendment history</summary>
 
+- Section 8(3): amended, on 16 December 2017, by [section 87](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962260) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 8(3): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 8(3): amended, on 10 April 1990, by [section 66](../1990/31-conservation-law-reform-act-1990.md#DLM209107) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -974,8 +978,8 @@ In determining the maximum allowable level of fishing-related mortality for thre
 (3) In any prosecution for an offence that the defendant has in his or her possession a number of game in excess of the number specified in a notification, it is a defence if the defendant proves that the excess game were taken by some other person or persons and all the game in the possession of the defendant have affixed or tied to the game a label on which the following particulars are legibly written:
 
 - (a) the names and addresses of the persons by whom the game were taken; and
-- (b) the numbers of the licences to hunt or kill game held by those persons; and
-- (c) the name of the Fish and Game Council by which those licences were issued; and
+- (b) the numbers of the game licences held by those persons; and
+- (c) the name of the Fish and Game Council by which those game licences were issued; and
 - (d) the date or dates on which the game were taken.
 
 1921–22 No 57 s 10
@@ -988,6 +992,8 @@ In determining the maximum allowable level of fishing-related mortality for thre
 - Section 16(1)(cc): amended, on 13 March 1996, by [section 5(1)(b)](../1996/2-wildlife-amendment-act-1996.md#DLM373365) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 16(2): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 16(3): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 16(3)(b): amended, on 16 December 2017, by [section 88(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962261) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 16(3)(c): amended, on 16 December 2017, by [section 88(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962261) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -1108,11 +1114,11 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 #### 19 Licence to hunt or kill game
 
-(1) Except as provided in subsection (3), every person who hunts or kills game of any species during an open season in any area, unless that person is the holder of a licence under this Act to hunt or kill game of that species available in that area during that season, commits an offence against this Act and is liable on conviction to the penalty set out in [section 67E(3)](#DLM278187).
+(1) Except as provided in subsection (3), every person who hunts or kills game of any species during an open season in any area, unless that person is the holder of a game licence under this Act to hunt or kill game of that species available in that area during that season, commits an offence against this Act and is liable on conviction to the penalty set out in [section 67E(3)](#DLM278187).
 
 (2) *\[Repealed\]*
 
-(3) Notwithstanding anything in the foregoing provisions of this section, the occupier of any land, and the wife, husband, civil union partner, or de facto partner and any one son or daughter of the occupier, may, during an open season, hunt or kill on that land without a licence (but subject to all other restrictions imposed by or under this Act) any game that may lawfully be hunted or killed under a licence in the district within the boundaries of which that land is situated.
+(3) Notwithstanding anything in the foregoing provisions of this section, the occupier of any land, and the wife, husband, civil union partner, or de facto partner and any one son or daughter of the occupier, may, during an open season, hunt or kill on that land without a game licence (but subject to all other restrictions imposed by or under this Act) any game that may lawfully be hunted or killed under a game licence in the district within the boundaries of which that land is situated.
 
 (4) In subsection (3) the term **occupier**, in relation to any land, means—
 
@@ -1125,7 +1131,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 (4A) In subsection (3) the term **occupier**, in relation to any land, does not include a person appointed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) to be the manager of a marginal strip.
 
-(5) On production to the Fish and Game Council of the appointment referred to in paragraph (b) of subsection (4), the Fish and Game Council shall endorse on the appointment a certificate that it has been so produced and shall return it to the person appointed, who shall, in any circumstances where a licence under this Act to hunt or kill game is required, produce that appointment so endorsed to any authorised person (as defined in subsection (3) of [section 61](#DLM278131)) demanding its production, and if he fails to do so he commits an offence against this Act and is liable on conviction to the penalty set out in [section 67E(1)](#DLM278187).
+(5) On production to the Fish and Game Council of the appointment referred to in subsection (4)(b), the Fish and Game Council shall endorse on the appointment a certificate that it has been so produced and shall return it to the person appointed, who shall, in any circumstances where a game licence is required, produce that appointment so endorsed to any authorised person (as defined in [section 61(3)](#DLM278131)) demanding its production, and if he fails to do so he commits an offence against this Act and is liable on conviction to the penalty set out in [section 67E(1)](#DLM278187).
 
 (6) Where a person resides on land that is farmed in conjunction with any other land, he shall be deemed for the purposes of subsection (4) to reside on that other land also.
 
@@ -1134,10 +1140,15 @@ In determining the maximum allowable level of fishing-related mortality for thre
 <details><summary>Amendment history</summary>
 
 - Section 19(1): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 19(1): amended, on 16 December 2017, by [section 89(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962262) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 19(2): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 19(3): amended, on 16 December 2017, by [section 89(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962262) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 19(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 19(4)(b): amended, on 10 April 1990, by [section 71(1)(c)](../1990/31-conservation-law-reform-act-1990.md#DLM209117) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 19(4A): inserted, on 10 April 1990, by [section 71(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209117) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 19(5): amended, on 16 December 2017, by [section 89(2)(a)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962262) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 19(5): amended, on 16 December 2017, by [section 89(2)(b)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962262) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 19(5): amended, on 16 December 2017, by [section 89(2)(c)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962262) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 19(5): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 19(5): amended, on 10 April 1990, by [section 71(1)(d)](../1990/31-conservation-law-reform-act-1990.md#DLM209117) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -1147,20 +1158,25 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 #### 19A Game bird habitat stamp
 
-(1) In any notification of an open season given under [section 15](#DLM277289), the Minister may require that a game bird habitat stamp be affixed to every licence to hunt or kill game.
+(1) In any notification of an open season given under [section 15](#DLM277289), the Minister may require that a game bird habitat stamp be displayed on every game licence.
 
 (2) A game bird habitat stamp shall—
 
 - (a) be in a form—
   - (i) approved by the Minister on the recommendation of the New Zealand Fish and Game Council made after having regard to the views expressed by Fish and Game Councils and the New Zealand Game Bird Habitat Trust Board; and
   - (ii) published in the *Gazette*; and
-- (b) if the stamp is being obtained for the purpose of affixing it to a licence to hunt or kill game, be obtained at the same time as the licence is obtained.
+- (b) if the stamp is being obtained for the purpose of displaying it on a game licence, be obtained at the same time as the licence is obtained.
 
-(3) The prescribed fee shall be payable in respect of every game bird habitat stamp supplied in respect of a licence to hunt or kill game.
+(3) The prescribed fee shall be payable in respect of every game bird habitat stamp supplied in respect of a game licence.
 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 17 May 1993, by section 3 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 19A(1): amended, on 16 December 2017, by [section 90(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962263) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 19A(1): amended, on 16 December 2017, by [section 90(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962263) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 19A(2)(b): amended, on 16 December 2017, by [section 90(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962263) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 19A(2)(b): amended, on 16 December 2017, by [section 90(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962263) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 19A(3): amended, on 16 December 2017, by [section 90(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962263) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -1178,9 +1194,9 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 <a id="DLM277351"></a>
 
-#### 21 Holder of licence not to enter on land without consent
+#### 21 Holder of game licence not to enter on land without consent
 
-(1) Except as otherwise expressly provided in this Act, or in any Proclamation or Order in Council or notice pursuant thereto, nothing in any licence or other authority under this Act shall authorise the holder to enter upon or to hunt or kill game on any land without the consent of the occupier of the land.
+(1) Except as otherwise expressly provided in this Act, or in any Proclamation or Order in Council or notice pursuant thereto, nothing in any game licence or other authority under this Act shall authorise the holder to enter upon or to hunt or kill game on any land without the consent of the occupier of the land.
 
 (2) In subsection (1), the term **occupier** includes:
 
@@ -1192,6 +1208,8 @@ In determining the maximum allowable level of fishing-related mortality for thre
 <details><summary>Amendment history</summary>
 
 - Section 21: replaced, on 6 December 1983, by section 6 of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 21 heading: amended, on 16 December 2017, by [section 91(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962264) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 21(1): amended, on 16 December 2017, by [section 91(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962264) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 21(2)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 21(2)(b): amended, on 10 April 1990, by [section 72(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209119) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 21(2)(c): amended, on 10 April 1990, by [section 72(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209119) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -1872,13 +1890,17 @@ The Board shall have the following functions:
 - (l) annually—
   - (i) to recommend to the New Zealand Fish and Game Council the game bird or other wildlife species to be depicted on the following year's game bird habitat stamp:
   - (ii) to appoint, or select by competition, an artist to produce the stamp artwork of the species approved by the New Zealand Fish and Game Council:
-- (m) to liaise with the New Zealand Fish and Game Council, or individual Fish and Game Councils, as the case may be, to have provision on licences for the affixing of a game bird habitat stamp:
-- (n) to co-ordinate with the New Zealand Fish and Game Council the production of game bird habitat stamps and their affixing to licences:
+- (m) to liaise with the New Zealand Fish and Game Council, or individual Fish and Game Councils, as the case may be, to have provision on game licences for the display of a game bird habitat stamp:
+- (n) to co-ordinate with the New Zealand Fish and Game Council the production of game bird habitat stamps and their display on game licences:
 - (o) to provide regular reports to the New Zealand Fish and Game Council, Fish and Game Councils, the Department of Conservation, Ducks Unlimited New Zealand Incorporated, and other similar interested persons or organisations.
 
 <details><summary>Amendment history</summary>
 
 - Section 44D: inserted, on 17 May 1993, by section 4 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 44D(m): amended, on 16 December 2017, by [section 92(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962265) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44D(m): amended, on 16 December 2017, by [section 92(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962265) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44D(n): amended, on 16 December 2017, by [section 92(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962265) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44D(n): amended, on 16 December 2017, by [section 92(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962265) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -2390,7 +2412,7 @@ A person who does any act in pursuance or intended pursuance of any of the funct
 
 (1) In any prosecution for an offence against this Act or against any regulations under this Act, proof that any person found in any area where any species of wildlife is usually prevalent had with him or under his control any firearm, net, trap, decoy, or other instrument or device capable of being used for the purpose of hunting or killing any such species shall be evidence from which the court may infer that that person was in pursuit of that species.
 
-(2) Every such person shall, in any circumstances where a licence under this Act to hunt or kill that species is required, produce his licence to any authorised person demanding its production, and if he fails to do so he commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189).
+(2) Every such person shall, in any circumstances where a game licence or other licence or authority under this Act to hunt or kill that species is required, produce his game licence or other licence or authority to any authorised person demanding its production, and if he fails to do so he commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189).
 
 (3) For the purposes of subsection (2) the term **authorised person** means—
 
@@ -2399,7 +2421,7 @@ A person who does any act in pursuance or intended pursuance of any of the funct
 - (c) *\[Repealed\]*
 - (d) the occupier of the land on which the person is found in pursuit of or in possession of wildlife:
 - (e) any person duly authorised in writing by the Permanent Head of the Department of State or by the local authority controlling the land on which the person is found in pursuit of or in possession of wildlife:
-- (f) any holder of a licence to hunt or kill wildlife issued under this Act:
+- (f) any holder of a game licence or other licence or authority to hunt or kill wildlife issued under this Act:
 - (g) any other person duly authorised in writing by the Director-General.
 
 (4) In addition to the powers contained in subsection (2) or in [section 66](#DLM278161), every authorised person as defined in paragraph (b), paragraph (d), or paragraph (e) of subsection (3) may demand production of all or any wildlife (whether alive or dead) and all or any skins, feathers, or eggs of any wildlife in possession of any person referred to in subsection (1), and of all or any nets, traps, firearms, ammunition, boats, vehicles, engines, instruments, appliances, and devices that are being used or are intended to be used or have been used for the purpose of hunting or killing any wildlife or that he reasonably believes to be so being used or to be intended to be so used or to have been so used, and of any bag, container, or other article (including any coat or other similar article of clothing) that is being used for the purpose of carrying any wildlife (whether alive or dead) or that he reasonably believes to have been so used or to be intended to be so used.
@@ -2412,8 +2434,10 @@ A person who does any act in pursuance or intended pursuance of any of the funct
 
 <details><summary>Amendment history</summary>
 
+- Section 61(2): amended, on 16 December 2017, by [section 93](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962266) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 61(2): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 61(3)(c): repealed, on 10 April 1990, by [section 83](../1990/31-conservation-law-reform-act-1990.md#DLM209132) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 61(3)(f): amended, on 16 December 2017, by [section 93](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962266) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 61(3)(g): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 61(6): amended, on 25 October 2013, by [section 24](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469522) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 61(6): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
@@ -2490,7 +2514,7 @@ Every person commits an offence against this Act and is liable on conviction to 
 - (a) if fishing from a vessel, record the event in the vessel's log and report the event in writing to a ranger, or to such other person as the Director-General may from time to time specify by notice in the *Gazette*, and in such manner as may be so specified, not later than 48 hours after the arrival of the vessel in port; and
 - (b) in any other case, report the event in writing to a ranger, or to such other person as the Director-General may from time to time specify by notice in the *Gazette*, and in such manner as may be so specified, as soon as practicable.
 
-(2) Any person (other than a person to whom subsection (1) applies) who, by any means whatever, accidentally or incidentally kills or injures any marine wildlife, shall, as soon as practicable, report the event to a ranger or a fishery officer (as defined in section 2(1) of the Fisheries Act 1996).
+(2) Any person (other than a person to whom subsection (1) applies) who, by any means whatever, accidentally or incidentally kills or injures any marine wildlife, shall, as soon as practicable, report the event to a ranger or a fishery officer (as defined in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996).
 
 (3) Every report under subsection (1) or subsection (2) shall include—
 
@@ -2784,7 +2808,7 @@ A person convicted of an offence under [section 40(1)](#DLM277814) (which relate
 - (d) [section 17(3)](#DLM277301) (which relates to hunting or killing game in a designated area where there are artificially formed waters):
 - (e) [section 17(6)](#DLM277301) (which relates to hunting or killing game where a person knows that food has been placed or there are artificially formed waters):
 - (f) [section 18(1A)](#DLM277319) (which relates to breaching restrictions on the taking of game):
-- (g) [section 19(1)](#DLM277336) (which relates to hunting or killing game without a licence):
+- (g) [section 19(1)](#DLM277336) (which relates to hunting or killing game without a game licence):
 - (h) [section 22(1)](#DLM277355) (which relates to shooting at or attempting to shoot at a game bird not in flight):
 - (i) [section 63(1A)(c)](#DLM278140) (which relates to hunting, killing, buying, or selling game, or robbing or disturbing the nest of game):
 - (j) [section 65(2)(c)](#DLM278152) (which relates to receiving game taken without authority):
@@ -2793,6 +2817,7 @@ A person convicted of an offence under [section 40(1)](#DLM277814) (which relate
 <details><summary>Amendment history</summary>
 
 - Section 67E: inserted, on 15 October 2000, by [section 6](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73193) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67E(4)(g): amended, on 16 December 2017, by [section 94](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962267) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3124,9 +3149,9 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 (2) Without limiting the general power to make regulations conferred by subsection (1), it is hereby declared that regulations may be made under that subsection for all or any of the following purposes:
 
-- (a) prescribing the forms and classes of licences to hunt or kill game, and licences to operate as game hunting guides, to be issued under this Act and the fees to be paid therefor, and providing for the issue of those licences and for the disposal of fees for those licences and of fines recovered under this Act:
-- (b) prescribing the scope and effect of licences to hunt or kill game, and licences to operate as game hunting guides, issued under this Act or of any specified class of licences, and providing for licences issued in respect of any district to be available in any other district or districts or in all districts:
-- (c) providing for the revocation of licences to hunt or kill game, and licences to operate as game hunting guides, and for the refusal of the issue of licences in certain cases:
+- (a) prescribing the forms and classes of game licences, and licences to operate as game hunting guides, to be issued under this Act and the fees to be paid therefor, and providing for the issue of those licences and for the disposal of fees for those licences and of fines recovered under this Act:
+- (b) prescribing the scope and effect of game licences, and licences to operate as game hunting guides, issued under this Act or of any specified class of licences, and providing for licences issued in respect of any district to be available in any other district or districts or in all districts:
+- (c) providing for the revocation of game licences, and licences to operate as game hunting guides, and for the refusal of the issue of licences in certain cases:
 - (d) providing for the control of wildlife refuges and closed game areas under this Act, for the protection and wellbeing of any wildlife in wildlife refuges and closed game areas, and, in particular, for the control of access to wildlife refuges and closed game areas and for the prohibition or restriction of the use in wildlife refuges and closed game areas of vehicles or vessels or boats of any description, whether propelled by mechanical power or not, or of aircraft:
 - (e) providing for the issue and regulating the use of marks of identification to be affixed to any preserved specimens of wildlife or any part thereof taken pursuant to a licence or other authority under this Act and retained for any purpose:
 - (f) regulating, restricting, or imposing conditions on the freezing or canning or otherwise preserving of any game and the keeping in any freezing chamber or cool store or the possession thereof when frozen, canned, or otherwise preserved; and providing for the inspection of any freezing chamber, refrigerating works, canneries, or public or privately owned canning plants, and any premises (not being a dwellinghouse) where any game is frozen, canned or otherwise preserved, treated, dressed, or stored:
@@ -3167,10 +3192,10 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 (3A) Notwithstanding anything in [section 72(1) or (2)](#DLM278527), the Minister may by notice in the *Gazette*,—
 
-- (a) fix the forms and classes of licences to hunt or kill game:
-- (b) fix the scope and effect of licences or of any specified class of licences to hunt or kill game:
-- (c) provide for the licences issued in respect of any district for hunting or killing game to be available in any other district or districts or in all districts:
-- (d) fix the fees payable for any licence to hunt or kill game:
+- (a) fix the forms (including electronic forms) and classes of game licences:
+- (b) fix the scope and effect of game licences or of any specified class of game licences:
+- (c) provide for the game licences issued in respect of any district to be available in any other district or districts or in all districts:
+- (d) fix the fees payable for any game licence:
 - (e) fix the fees payable in respect of game bird habitat stamps, the basis on which such fees are payable, and the persons or bodies to whom such fees are payable.
 
 (3B) A notice in the *Gazette* made under subsection (3A) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
@@ -3183,8 +3208,11 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 <details><summary>Amendment history</summary>
 
+- Section 72(2)(a): amended, on 16 December 2017, by [section 95(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(2)(a): amended, on 13 March 1996, by [section 9](../1996/2-wildlife-amendment-act-1996.md#DLM373370) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(b): amended, on 16 December 2017, by [section 95(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(2)(b): amended, on 13 March 1996, by [section 9](../1996/2-wildlife-amendment-act-1996.md#DLM373370) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)(c): amended, on 16 December 2017, by [section 95(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(2)(c): amended, on 13 March 1996, by [section 9](../1996/2-wildlife-amendment-act-1996.md#DLM373370) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 72(2)(h): amended, on 6 December 1983, by section 14(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(2)(m): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
@@ -3207,6 +3235,13 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - Section 72(2A)(b)(ii): amended, on 25 October 2013, by [section 34(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469531) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(3A): inserted, on 2 September 1996, by [section 2](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407228) of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
+- Section 72(3A)(a): amended, on 16 December 2017, by [section 95(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)(a): amended, on 16 December 2017, by [section 95(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)(b): amended, on 16 December 2017, by [section 95(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)(b): amended, on 16 December 2017, by [section 95(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)(c): amended, on 16 December 2017, by [section 95(4)(a)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)(c): amended, on 16 December 2017, by [section 95(4)(b)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)(d): amended, on 16 December 2017, by [section 95(5)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3B): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 72(4): repealed, on 10 April 1990, by [section 86(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209135) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(5): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
@@ -3219,7 +3254,7 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 (1) The enactments specified in [Schedule 10](#DLM278718) are hereby repealed.
 
-(2) Without limiting the provisions of the Interpretation Act 1999, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done:
+(2) Without limiting the provisions of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done:
 
 provided that all warrants under section 3 or section 4 of the Animals Protection and Game Act 1921–22 shall be deemed to be revoked as from the commencement of this Act.
 
@@ -3770,7 +3805,7 @@ Weasel (family Mustelidae)
 
 <a id="DLM3963529"></a>
 
-#### Reserves and oher Lands Disposal and Public Bodies Empowering Act 1923 (1923 No 35)
+#### Reserves and other Lands Disposal and Public Bodies Empowering Act 1923 (1923 No 35)
 
 *Amendment(s) incorporated in the [Act(s)](../1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md#DLM197562)*.
 
@@ -3798,9 +3833,13 @@ Weasel (family Mustelidae)
 
 6 December 1983
 
+<a id="LMS2409"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the Wildlife Amendment Act 1983, and shall be read together with and deemed part of the Wildlife Act 1953 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS2410"></a>
 
 #### 13 Increase in penalties for offences
 
@@ -3815,6 +3854,8 @@ This Act may be cited as the Wildlife Amendment Act 1983, and shall be read toge
 1990-04-10
 
 see section 1
+
+<a id="LMS2411"></a>
 
 #### 1 Short Title and commencement
 
@@ -3832,11 +3873,17 @@ see section 1
 
 </details>
 
+<a id="LMS2414"></a>
+
 ## Part 3 Amendments to Wildlife Act 1953
+
+<a id="LMS2412"></a>
 
 #### 64 Part to be read with Wildlife Act 1953
 
 This Part shall be read together with and deemed part of the Wildlife Act 1953 (in this Part referred to as “the principal Act”).
+
+<a id="LMS2413"></a>
 
 #### 89 Assets and liabilities of acclimatisation societies
 
@@ -3886,6 +3933,8 @@ and, upon such transfer, the following provisions apply:
 
 see section 1
 
+<a id="LMS2415"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Wildlife Amendment Act 1996](../1996/2-wildlife-amendment-act-1996.md#DLM373339), and shall be read together with and deemed part of the Wildlife Act 1953 (hereinafter referred to as “the principal Act”).
@@ -3895,6 +3944,8 @@ see section 1
 (3) Section 6 shall come into force on a date to be fixed by the Governor-General by Order in Council.
 
 (4) Except as provided in subsections (2) and (3), this Act shall come into force on the day on which it receives the Royal assent.
+
+<a id="LMS2416"></a>
 
 #### 3 Granting of concessions in wildlife sanctuaries, wildlife refuges, and wildlife management reserves
 
@@ -3912,9 +3963,13 @@ see section 1
 
 see section 2
 
+<a id="LMS2417"></a>
+
 #### 1 Title
 
 This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388102).
+
+<a id="LMS2418"></a>
 
 #### 2 Commencement
 
@@ -3922,13 +3977,25 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): section 19 and Part 2 brought into force, on 8 September 2017, by the [Biosecurity Law Reform Act 2012 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md#DLM7359609) (LI 2017/173).
+
+</details>
+
+<a id="LMS2422"></a>
+
 ## Part 3 Related amendments to other enactments
+
+<a id="LMS2419"></a>
 
 #### 91 Amendments to Wildlife Act 1953
 
 (1) This section amends the Wildlife Act 1953.
 
 (2)–(5) *Amendment(s) incorporated in the Act(s)*.
+
+<a id="LMS2421"></a>
 
 #### 92 Transitional provision on wallabies and possums
 
@@ -3968,6 +4035,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 4 [subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962251)
 
 [Wildlife (Powers) Amendment Act 2017](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667603) (2017 No 2)
 
@@ -4071,7 +4140,7 @@ Protected Objects Act 1975 (1975 No 41): [section 24(a)](../1975/41-antiquities-
 
 Wildlife Amendment Act 1973 (1973 No 99)
 
-[Wildlife (Cape Barren Goose) Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/7-wildlife-order-1986.md) (SR 1973/210)
+[Wildlife (Cape Barren Goose) Order 1973](../../../secondary-legislation/pco-drafted/1973/210-wildlife-cape-barren-goose-order-1973.md#DLM39874) (SR 1973/210)
 
 Wildlife (Canada Goose) Order 1973 (SR 1973/2): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md)
 
