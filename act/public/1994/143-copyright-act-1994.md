@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 15 December 1994
 
@@ -5662,11 +5662,17 @@ and shall within a reasonable period of receiving the notice advise the claimant
 (3) The written advice under subsection (2) may be given—
 
 - (a) by delivering it to that person; or
-- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive; or
+- (c) by emailing it to the person at an email address that is used by the person.
+
+(4) In the absence of proof to the contrary, written advice that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the advice was emailed, it is sufficient to prove that the advice was properly addressed and sent to the email address.
 
 <details><summary>Amendment history</summary>
 
 - Section 136A: inserted, on 16 September 2011, by [section 9](../2011/72-copyright-amendment-act-2011.md#DLM3987476) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 136A(3)(b): amended, on 16 December 2017, by [section 52(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962195) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 136A(3)(c): inserted, on 16 December 2017, by [section 52(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962195) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 136A(4): inserted, on 16 December 2017, by [section 52(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962195) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -5679,11 +5685,17 @@ and shall within a reasonable period of receiving the notice advise the claimant
 (2) The notice of suspension may be given—
 
 - (a) by delivering it to that person; or
-- (b) by posting it to the most recent address for that person that has been notified to the chief executive.
+- (b) by posting it to the most recent address for that person that has been notified to the chief executive; or
+- (c) by emailing it to the person at an email address that is used by the person.
+
+(3) In the absence of proof to the contrary, a notice of suspension that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 <details><summary>Amendment history</summary>
 
 - Section 136B: inserted, on 16 September 2011, by [section 9](../2011/72-copyright-amendment-act-2011.md#DLM3987476) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 136B(2)(b): amended, on 16 December 2017, by [section 53(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962196) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 136B(2)(c): inserted, on 16 December 2017, by [section 53(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962196) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 136B(3): inserted, on 16 December 2017, by [section 53(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962196) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -5774,16 +5786,30 @@ within such period as may reasonably be necessary to effect service.
 (2) Every notice required to be served on the claimant or other person under subsection (1) may be given to the claimant or other person—
 
 - (a) by personal delivery to the claimant or other person; or
-- (b) by posting it to the last known address of the claimant or other person, in which case it shall be deemed to have been served on the claimant or other person at the time at which it would have been delivered in the ordinary course of post; and in proving posting—
-  - (i) it shall be sufficient to prove that the notice was properly addressed; and
-  - (ii) it shall be presumed, in the absence of proof to the contrary, that the notice was posted on the day on which it was dated; or
-- (c) by sending it by facsimile to the last known facsimile number of the claimant or other person, in which case it shall, in the absence of proof to the contrary, be deemed to have been served on the claimant or other person on the day after the day on which it was sent; and, in proving sending, it shall be sufficient to prove that a facsimile machine generated a record of the transmission of the notice to such facsimile number.
+- (b) by posting it to the last known address of the claimant or other person; or
+- (c) by faxing it to the last known fax number of the claimant or other person; or
+- (d) by emailing it to the claimant or other person at an email address that is used by the claimant or other person.
+
+(2A) A notice that is posted to a claimant or any other person must be treated as served on the claimant or other person at the time when it would have been delivered in the ordinary course of post, and, in proving the delivery,—
+
+- (a) it is sufficient to prove that the letter was properly addressed and posted; and
+- (b) in the absence of proof to the contrary, the notice must be treated as having been posted on the day on which it was dated.
+
+(2B) A notice that is faxed to a claimant or any other person must, in the absence of proof to the contrary, be treated as served on the claimant or other person on the day after the date on which it is faxed, and, in proving that it was faxed, it is sufficient to prove that a fax machine generated a record of the transmission of the notice to the fax number.
+
+(2C) In the absence of proof to the contrary, a notice that is emailed to a claimant or any other person must be treated as served on the claimant or other person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 (3) The detention of any item under [section 140](#DLM346652) is not rendered illegal by a failure to serve notice under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 139(1): substituted, on 28 July 1997, by [section 3](../1997/38-copyright-amendment-act-1997.md#DLM409982) of the Copyright Amendment Act 1997 (1997 No 38).
+- Section 139(2)(b): replaced, on 16 December 2017, by [section 54(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962197) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139(2)(c): replaced, on 16 December 2017, by [section 54(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962197) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139(2)(d): inserted, on 16 December 2017, by [section 54(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962197) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139(2A): inserted, on 16 December 2017, by [section 54(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962197) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139(2B): inserted, on 16 December 2017, by [section 54(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962197) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 139(2C): inserted, on 16 December 2017, by [section 54(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962197) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -5940,7 +5966,10 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (v) emailing it to the person at an email address that is used by the person.
+
+(2A) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 (3) A Customs officer to whom a document is produced for inspection may do 1 or more of the following:
 
@@ -5951,8 +5980,11 @@ to inspect that item.
 <details><summary>Amendment history</summary>
 
 - Section 144A: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 144A(2)(d)(iv): amended, on 16 December 2017, by [section 55(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962198) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 144A(2)(d)(iv): amended, on 24 June 2014, by [section 38(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 144A(2)(d)(iv): amended, on 24 June 2014, by [section 38(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 144A(2)(d)(v): inserted, on 16 December 2017, by [section 55(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962198) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 144A(2A): inserted, on 16 December 2017, by [section 55(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962198) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -5971,13 +6003,19 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (v) emailing it to the person at an email address that is used by the person.
+
+(3) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 <details><summary>Amendment history</summary>
 
 - Section 144B: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 144B(2)(d)(iv): amended, on 16 December 2017, by [section 56(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962199) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 144B(2)(d)(iv): amended, on 24 June 2014, by [section 38(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 144B(2)(d)(iv): amended, on 24 June 2014, by [section 38(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 144B(2)(d)(v): inserted, on 16 December 2017, by [section 56(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962199) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 144B(3): inserted, on 16 December 2017, by [section 56(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962199) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -7680,16 +7718,29 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 (1) A witness summons may be served—
 
 - (a) by delivering it personally to the person summoned; or
-- (b) by posting it by registered letter addressed to the person summoned at that person's usual place of residence.
+- (b) by sending it to the person summoned, at that person’s usual place of residence, by a service that records delivery; or
+- (c) by emailing it to the person summoned at an email address that is used by that person.
 
 (2) The summons shall,—
 
 - (a) where it is served under subsection (1)(a), be served at least 24 hours before the attendance of the witness is required; or
-- (b) where it is served under subsection (1)(b), be served at least 10 days before the date on which the attendance of the witness is required.
+- (b) where it is served under subsection (1)(b) or (c), be served at least 10 days before the date on which the attendance of the witness is required.
 
-(3) If the summons is posted by registered letter, it shall be deemed for the purposes of subsection (2)(b) to have been served at the time when the letter would be delivered in the ordinary course of post.
+(3) A summons sent to a person in accordance with subsection (1)(b) must be treated as served on the person at the time when it would have been delivered in the ordinary course of business for the service it was sent by.
+
+(4) In the absence of proof to the contrary, a summons emailed to a person in accordance with subsection (1)(c) must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the summons was emailed, it is sufficient to prove that the summons was properly addressed and sent to the email address.
 
 1993 No 82 [s 110](../1993/82-human-rights-act-1993.md#DLM305422)
+
+<details><summary>Amendment history</summary>
+
+- Section 217(1)(b): replaced, on 16 December 2017, by [section 57(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 217(1)(c): inserted, on 16 December 2017, by [section 57(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 217(2)(b): amended, on 16 December 2017, by [section 57(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 217(3): replaced, on 16 December 2017, by [section 57(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 217(4): inserted, on 16 December 2017, by [section 57(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM346889"></a>
 
@@ -9265,6 +9316,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 3](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962192)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
