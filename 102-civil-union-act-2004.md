@@ -9,9 +9,9 @@ assent: "2004-12-13"
 
 # Civil Union Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 13 December 2004
 
@@ -161,24 +161,40 @@ Two people who are within the prohibited degrees of civil union, as set out in [
 
 <a id="DLM323421"></a>
 
-#### 11 Notice of civil union, and statutory declaration
+#### 11 Notice of civil union
 
-(1) If 2 people intend to enter into a civil union, one of them must appear personally before the Registrar and give notice in the prescribed form of the intended civil union.
+(1) If 2 people intend to enter into a civil union, one of them must give notice to the Registrar of the intended civil union in a manner specified by the Registrar-General.
 
-(2) The person giving notice must also make a statutory declaration in the prescribed form before the Registrar declaring that—
+(2) The person giving notice must verify that—
 
-- (a) the person believes that the parties are not within the prohibited degrees of civil union or, if they are, an order has been made under [section 10](#DLM323419) dispensing with the prohibition; and
-- (b) there is no other lawful impediment to the intended civil union; and
-- (c) the particulars in the notice are true.
+- (a) the particulars in the notice are true; and
+- (b) the person believes that the parties are not within the prohibited degrees of civil union or, if they are, an order has been made under [section 10](#DLM323419) dispensing with the prohibition; and
+- (c) there is no other lawful impediment to the intended civil union.
 
-(3) However, if the 2 parties to an intended civil union are ordinarily resident outside New Zealand, the requirements of this section are satisfied if—
+(2A) The information in subsection (2) may be verified—
 
-- (a) one of the parties posts the notice in the prescribed form to the Registrar; and
+- (a) electronically in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
+- (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
+
+(3) However, if the 2 parties to an intended civil union are ordinarily resident outside New Zealand, the requirements of subsections (1) and (2A)(b) are satisfied if—
+
+- (a) one of the parties gives notice to the Registrar of the intended civil union in a manner specified by the Registrar-General; and
 - (b) one of the parties, at any time before the licence is issued or (if the Registrar is to solemnise the civil union) the civil union is solemnised, makes a statutory declaration as to the matters in subsection (2)(a) to (c).
 
 (4) A person giving notice under this section must pay the prescribed notice fee.
 
 1955 No 92 [s 23(1), (2)](../1955/92-marriage-act-1955.md#DLM292308)
+
+<details><summary>Amendment history</summary>
+
+- Section 11 heading: amended, on 16 December 2017, by [section 14(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 11(1): amended, on 16 December 2017, by [section 14(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 11(2): replaced, on 16 December 2017, by [section 14(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 11(2A): inserted, on 16 December 2017, by [section 14(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 11(3): amended, on 16 December 2017, by [section 14(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 11(3)(a): amended, on 16 December 2017, by [section 14(5)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962134) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM323422"></a>
 
@@ -527,7 +543,7 @@ Every person commits an offence, and is liable on conviction to imprisonment for
 
 Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $5,000, or to both, who knowingly and wilfully—
 
-- (a) makes or causes to be made any false declaration for the purposes of this Act; or
+- (a) makes or causes to be made any false declaration or verification for the purposes of this Act; or
 - (b) makes or causes to be made, for the purpose of being inserted in any register, a false statement of any particular required to be known and registered; or
 - (c) gives a Registrar a document that purports to be a copy of a notice of objection when it is not in fact a copy of a notice of objection.
 
@@ -536,6 +552,7 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 <details><summary>Amendment history</summary>
 
 - Section 32: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(a): amended, on 16 December 2017, by [section 15](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962135) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -553,9 +570,29 @@ A prosecution under this Act may not be commenced more than 3 years from the dat
 
 #### 34 Registrar-General
 
-The Registrar-General is charged with the general administration of this Act.
+(1) The Registrar-General is charged with the general administration of this Act.
+
+(2) The Registrar-General may specify—
+
+- (a) the manner in which a notice may be given for the purposes of [section 11](#DLM323421) or an application may be made for the purposes of [Schedule 1](#DLM323484), including specifying—
+  - (i) when and how a notice may be given or an application may be made; and
+  - (ii) forms (including electronic forms) requiring information or setting out information that must be provided in the notice or application; and
+  - (iii) requirements in connection with the use of specified forms; and
+- (b) the manner in which information may be verified electronically for the purposes of [section 11](#DLM323421) and [Schedule 1](#DLM323484), including specifying—
+  - (i) when and how information may be verified; and
+  - (ii) what evidence must be provided to verify the information; and
+  - (iii) requirements with which evidence must comply.
+
+(3) Information required by a form specified under subsection (2)(a)(ii) must be required by this Act or prescribed by regulations.
 
 1955 No 92 [s 4](../1955/92-marriage-act-1955.md#DLM292058)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2): inserted, on 16 December 2017, by [section 16](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962136) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 34(3): inserted, on 16 December 2017, by [section 16](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962136) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM323454"></a>
 
@@ -690,7 +727,7 @@ The enactments listed in [Schedule 5](#DLM323765) are consequentially amended in
 
 #### 1 Application to become exempt body
 
-(1) A body that wishes to become an exempt body must apply to the Registrar-General for exemption in the prescribed form.
+(1) A body that wishes to become an exempt body must apply to the Registrar-General for exemption in a manner specified by the Registrar-General.
 
 (2) The application must set out—
 
@@ -698,9 +735,25 @@ The enactments listed in [Schedule 5](#DLM323765) are consequentially amended in
 - (b) the objects and beliefs of the body; and
 - (c) the approximate number of its members who are of or over the age of 16; and
 - (d) an explanation of why the objects and beliefs of the body are inconsistent with the requirements of this Act for the solemnisation of a civil union; and
-- (e) the rules and procedures that the body proposes to apply when solemnising a civil union.
+- (e) the rules and procedures that the body proposes to apply when solemnising a civil union; and
+- (f) any prescribed information.
 
-(3) The application must be signed by at least 10 members of the body who are of or over the age of 16, each of whom must give their age and address, and the signatures must be accompanied by a statutory declaration, signed by a person who is not a member, to the effect that the signatories are who they claim to be and are members of the body.
+(3) The application must be—
+
+- (a) signed by at least 10 members of the body who are of or over the age of 16, each of whom must state his or her age and address; or
+- (b) approved electronically by, or on behalf of, at least 10 members of the body who are of or over the age of 16 in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+
+(3A) A person who is not a member of the organisation must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to an application signed under subsection (3)(a) are who they claim to be and are members of the body (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(1): amended, on 16 December 2017, by [section 17(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Schedule 1 clause 1(2)(e): amended, on 16 December 2017, by [section 17(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Schedule 1 clause 1(2)(f): inserted, on 16 December 2017, by [section 17(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Schedule 1 clause 1(3): replaced, on 16 December 2017, by [section 17(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Schedule 1 clause 1(3A): inserted, on 16 December 2017, by [section 17(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962137) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM323486"></a>
 
@@ -875,6 +928,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 1 [subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962131)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
