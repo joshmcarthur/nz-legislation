@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 16 December 2017
 
 **Assent:** 22 March 1989
 
@@ -666,7 +666,12 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 
 #### 37 Miscellaneous provisions relating to notices
 
-(1) A notice given under [section 30](#DLM144933) to a corporation, or a notice given under [section 31(2)](#DLM144934) to an associated person, shall be deemed to have been given upon delivery to the head office, registered office, or principal place of business in New Zealand of the corporation or associated person, as the case may be.
+(1) A notice may be given to a corporation (under [section 30](#DLM144933)) or an associated person (under [section 31(2)](#DLM144934)) by—
+
+- (a) delivering it to the head office, registered office, or principal place of business in New Zealand of the corporation or associated person (as the case may be); or
+- (b) emailing it to the corporation or associated person at an email address that is used by the corporation or associated person.
+
+(1A) In the absence of proof to the contrary, a notice that is emailed to a corporation or an associated person must be treated as received by the corporation or associated person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that it was properly addressed and sent to the email address.
 
 (2) A notice given under [section 30](#DLM144933) or [section 31(2)](#DLM144934) may at any time be revoked by the Registrar or the FMA (as the case may be).
 
@@ -674,6 +679,8 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 
 <details><summary>Amendment history</summary>
 
+- Section 37(1): replaced, on 16 December 2017, by [section 59](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962204) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 37(1A): inserted, on 16 December 2017, by [section 59](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962204) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 37(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -1583,6 +1590,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 4](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962201)
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 90](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919123)
 
