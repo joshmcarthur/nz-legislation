@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 28 September 1993
 
@@ -14725,7 +14725,7 @@ Insolvency Rules 1986 rule 4.230 (UK)
 - (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 387](#DLM323270); or
 - (b) by posting it to the company's registered office or address for service or delivering it to a box at a document exchange which the company is using at the time; or
 - (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the company's registered office or address for service or its head office or principal place of business; or
-- (d) by sending it by email to an electronic address used by the company.
+- (d) by emailing it to the company at an email address that is used by the company.
 
 (2) Subsection (1) is subject to [section 391(3A) to (3C)](#DLM323276).
 
@@ -14733,6 +14733,7 @@ Insolvency Rules 1986 rule 4.230 (UK)
 
 - Section 388(1)(c): amended, on 1 May 2015, by [section 20](../2014/46-companies-amendment-act-2014.md#DLM4094980) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 388(1)(d): inserted, on 1 May 2015, by [section 20](../2014/46-companies-amendment-act-2014.md#DLM4094980) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 388(1)(d): amended, on 16 December 2017, by [section 48](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962189) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 388(2): inserted, on 31 August 2012, by [section 8](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443912) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 
 </details>
@@ -14748,12 +14749,14 @@ A document, other than a document in any legal proceedings, may be served on a d
 - (c) by posting it to the company's registered office or address for service or delivering it to a box at a document exchange that the company is using at the time; or
 - (d) by sending it by fax machine to a telephone number used for the transmission of documents by fax at the director's residential address (as that address is shown in the register); or
 - (e) by sending it by fax machine to a telephone number used for the transmission of documents by fax at the company's registered office or address for service or its head office or principal place of business; or
-- (f) by sending it by email to an electronic address used by the director; or
-- (g) by sending it by email to an electronic address used by the company.
+- (f) by emailing it to the director at an email address that is used by the director; or
+- (g) by emailing it to the company at an email address that is used by the company.
 
 <details><summary>Amendment history</summary>
 
 - Section 388A: inserted, on 1 May 2015, by [section 21](../2014/46-companies-amendment-act-2014.md#DLM4094981) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 388A(f): amended, on 16 December 2017, by [section 49(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962190) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 388A(g): amended, on 16 December 2017, by [section 49(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962190) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -14779,12 +14782,15 @@ A document, other than a document in any legal proceedings, may be served on a d
 
 - (a) by any of the methods set out in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (e) of subsection (1) of [section 389](#DLM323274); or
 - (b) by posting it to the address of the overseas company's principal place of business in New Zealand or delivering it to a box at a document exchange which the overseas company is then using at the time; or
-- (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal place of business in New Zealand of the overseas company.
+- (c) by sending it by facsimile machine to a telephone number used for the transmission of documents by facsimile at the principal place of business in New Zealand of the overseas company; or
+- (d) by emailing it to the overseas company at an email address that is used by the overseas company.
 
 (2) Subsection (1) is subject to [section 391(3A) to (3C)](#DLM323276).
 
 <details><summary>Amendment history</summary>
 
+- Section 390(1)(c): amended, on 16 December 2017, by [section 50(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962191) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 390(1)(d): inserted, on 16 December 2017, by [section 50(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962191) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 390(2): inserted, on 31 August 2012, by [section 9](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443913) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 
 </details>
@@ -16129,9 +16135,13 @@ The liquidator may enforce a liability of a person to pay or contribute to—
 
 see section 2
 
+<a id="LMS137"></a>
+
 #### 1 Title
 
 This Act is the [Companies Amendment Act 2006](../2006/56-companies-amendment-act-2006.md#DLM387946).
+
+<a id="LMS138"></a>
 
 #### 2 Commencement
 
@@ -16143,11 +16153,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 </details>
 
+<a id="LMS139"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Companies Act 1993.
 
 ### Qualifications and supervision of liquidators
+
+<a id="LMS141"></a>
 
 #### 24 Qualifications of liquidators
 
@@ -16157,6 +16171,8 @@ This Act amends the Companies Act 1993.
 
 ### Voidable transactions
 
+<a id="LMS143"></a>
+
 #### 27 Transactions having preferential effect
 
 (1)–(4) *Amendment(s) incorporated in the Act(s).*
@@ -16164,6 +16180,8 @@ This Act amends the Companies Act 1993.
 (5) Nothing in this section makes voidable a transaction that was completed before this section came into force, if that transaction would not have been voidable if this section had not come into force.
 
 ### Schedule 7
+
+<a id="LMS145"></a>
 
 #### 40 Schedule 7 substituted
 
@@ -16176,6 +16194,8 @@ This Act amends the Companies Act 1993.
 2006-11-21
 
 see section 2
+
+<a id="LMS146"></a>
 
 #### 1 Title
 
@@ -16197,9 +16217,13 @@ This Act is the [Companies Amendment Act (No 2) 2006](../2006/62-companies-amend
 
 </details>
 
+<a id="LMS147"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Companies Act 1993.
+
+<a id="LMS148"></a>
 
 #### 5 Qualifications of directors
 
@@ -16213,9 +16237,13 @@ This Act amends the Companies Act 1993.
 
 see section 2
 
+<a id="LMS149"></a>
+
 #### 1 Title
 
 This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
+
+<a id="LMS151"></a>
 
 #### 2 Commencement
 
@@ -16233,9 +16261,13 @@ This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](
 
 ### Amendments to Companies Act 1993
 
+<a id="LMS154"></a>
+
 #### 23 Principal Act
 
 Sections 24 to 43 amend the Companies Act 1993 (the **principal Act**).
+
+<a id="LMS155"></a>
 
 #### 44 Transitional provision
 
@@ -16253,9 +16285,13 @@ Sections 24 to 43 amend the Companies Act 1993 (the **principal Act**).
 
 see section 2
 
+<a id="LMS156"></a>
+
 #### 1 Title
 
 This Act is the [Companies Amendment Act 2014](../2014/46-companies-amendment-act-2014.md#DLM4094903).
+
+<a id="LMS158"></a>
 
 #### 2 Commencement
 
@@ -16279,13 +16315,19 @@ This Act is the [Companies Amendment Act 2014](../2014/46-companies-amendment-ac
 
 </details>
 
+<a id="LMS159"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Companies Act 1993.
 
+<a id="LMS164"></a>
+
 ## Part 2 One or more directors to live in New Zealand and other measures
 
 ### Transitional provision relating to requirement for 1 or more directors to live in New Zealand, etc
+
+<a id="LMS161"></a>
 
 #### 25 Transitional provision relating to requirement for 1 or more directors to live in New Zealand, etc
 
@@ -16302,6 +16344,8 @@ This Act amends the Companies Act 1993.
 
 ### Transitional provision relating to directors' date and place of birth information and company's ultimate holding company information
 
+<a id="LMS163"></a>
+
 #### 26 Transitional provision relating to directors' date and place of birth information and company's ultimate holding company information
 
 (1) A company incorporated before the commencement of this section must provide the Registrar with the following information (at the time and in the manner required by the Registrar):
@@ -16316,9 +16360,13 @@ This Act amends the Companies Act 1993.
 
 (3) Sections 373(2), 374(2), and 375 to 380 of the principal Act apply as if this section were a section of the principal Act.
 
+<a id="LMS170"></a>
+
 ## Part 3 Arrangements and amalgamations of code companies
 
 ### Transitional provision relating to amendments to Part 13 of principal Act
+
+<a id="LMS167"></a>
 
 #### 29 Transitional provision relating to amendments to Part 13 of principal Act
 
@@ -16332,6 +16380,8 @@ This Act amends the Companies Act 1993.
 (3) In this section, **takes effect**, in respect of an amalgamation, means the date when the amalgamation takes effect in accordance with sections 224 and 225 of the principal Act.
 
 ### Transitional provision relating to amendments to Part 15 of principal Act
+
+<a id="LMS169"></a>
 
 #### 34 Transitional provision relating to amendments to Part 15 of principal Act
 
@@ -16354,6 +16404,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962186)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
 
