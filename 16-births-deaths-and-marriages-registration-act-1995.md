@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 16 December 2017
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -755,12 +755,14 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 
 - (a) complete the standard form and provide it to the Registrar-General; and
 - (b) pay the prescribed fee (if any); and
-- (c) deposit 1 of the following with the Registrar-General:
-  - (i) a statutory declaration made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian); or
+- (c) provide one of the following to the Registrar-General:
+  - (i) a statement made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian) and verified—
+    - (A) electronically in a prescribed manner (*see also* [section 82A](#DLM7522609)); or
+    - (B) by statutory declaration; or
   - (ii) a deed poll executed before 1 September 1995, evidencing any change in the eligible person’s names; or
   - (iii) a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the court in which it was filed.
 
-(3) The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)(c)(i),—
+(3) The eligible person or the guardian of the eligible person must declare, in the verified statement provided under subsection (2)(c)(i),—
 
 - (a) an intention to abandon (and to adopt some other names instead of) the names most recently included in—
   - (i) the eligible person’s birth information or name change information; or
@@ -771,7 +773,7 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
   - (ii) the registration of the eligible person’s birth in another State; or
   - (iii) a record of a name change deposited with a foreign registration authority.
 
-(3A) The Registrar-General may require a person before whom the statutory declaration referred to in subsection (2)(c)(i) is made—
+(3A) The Registrar-General may require a person before whom a statutory declaration referred to in subsection (2)(c)(i)(B) or [section 82A(2)](#DLM7522609) is made—
 
 - (a) to verify the identity of the eligible person or the guardian of the eligible person, or both, in a manner specified by the Registrar-General; and
 - (b) to state whether he or she is satisfied of the identity of the eligible person or the guardian of the eligible person, or both.
@@ -786,8 +788,12 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 
 - Section 21A: inserted, on 24 January 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 21A(2): replaced, on 26 March 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(2)(c): amended, on 16 December 2017, by [section 4(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962121) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 21A(2)(c)(i): replaced, on 16 December 2017, by [section 4(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962121) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 21A(3): amended, on 16 December 2017, by [section 4(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962121) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 21A(3): amended, on 26 March 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
 - Section 21A(3A): inserted, on 26 March 2015, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(3A): amended, on 16 December 2017, by [section 4(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962121) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 21A(4): amended, on 26 March 2015, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
 - Section 21A(4A): inserted, on 26 March 2015, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
 - Section 21A(5): amended, on 26 March 2015, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
@@ -798,7 +804,7 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 
 #### 21B Registration of name change
 
-(1) The Registrar-General must, subject to [section 18](#DLM364129), register a name change as soon as practicable if the documents and fee (if any) required by [section 21A](#DLM1805768) are deposited with the Registrar-General.
+(1) The Registrar-General must, subject to [section 18](#DLM364129), register a name change as soon as practicable if the documents and fee (if any) required by [section 21A](#DLM1805768) are provided to the Registrar-General.
 
 (2) The Registrar-General must register a name change as follows:
 
@@ -810,6 +816,7 @@ In [sections 21A](#DLM1805768) and [21B](#DLM1805769),—
 <details><summary>Amendment history</summary>
 
 - Section 21B: inserted, on 24 January 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 21B(1): amended, on 16 December 2017, by [section 5](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962122) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -1643,13 +1650,14 @@ Upon the conviction of any person for bigamy, the Registrar of the court concern
 
 (2) The person who has changed his or her name (or if the person has died, the other party to the marriage) may request the Registrar-General to include the new name or change of name in his or her marriage information.
 
-(3) A request under subsection (2) may be made when the statutory declaration, deed poll, or copy of the deed poll concerned is deposited under [section 21A](#DLM1805768).
+(3) A request under subsection (2) may be made when the verified statement, deed poll, or copy of the deed poll concerned is provided under [section 21A](#DLM1805768).
 
 (4) The Registrar-General must include the new name or change of name as requested, if the request is accompanied by the prescribed fee (if any).
 
 <details><summary>Amendment history</summary>
 
 - Section 62: substituted, on 24 January 2009, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 62(3): amended, on 16 December 2017, by [section 6](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962123) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -1780,13 +1788,14 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 (2) The person who has changed his or her name (or if the person has died, the other party to the civil union) may request the Registrar-General to include the new name or change of name in his or her civil union information.
 
-(3) A request under subsection (2) may be made when the statutory declaration is deposited under [section 21A](#DLM1805768).
+(3) A request under subsection (2) may be made when the verified statement is provided under [section 21A](#DLM1805768).
 
 (4) The Registrar-General must include the new name or change of name as requested, if the request is accompanied by the prescribed fee (if any).
 
 <details><summary>Amendment history</summary>
 
 - Section 62G: substituted, on 24 January 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 62G(3): amended, on 16 December 2017, by [section 7](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962124) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -2874,7 +2883,7 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 <a id="DLM364762"></a>
 
-#### 82 Registrar-General's powers of inquiry
+#### 82 Registrar-General's powers of inquiry in relation to registrable events
 
 (1) The Registrar-General may, if he or she considers it reasonably necessary for the purposes of this Act, make inquiries—
 
@@ -2891,6 +2900,30 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 <details><summary>Amendment history</summary>
 
 - Section 82: substituted, on 24 January 2009, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 82 heading: amended, on 16 December 2017, by [section 8](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962125) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
+
+<a id="DLM7522609"></a>
+
+#### 82A Registrar-General’s powers of inquiry in relation to information provided or verified electronically
+
+(1) The Registrar-General may, if he or she considers it reasonably necessary for the purposes of this Act, the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), or the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384), make inquiries to satisfy himself or herself that—
+
+- (a) any information verified electronically under [section 21A](#DLM1805768) of this Act, [section 11](../2004/102-civil-union-act-2004.md#DLM323421) or [Schedule 1](../2004/102-civil-union-act-2004.md#DLM323484) of the Civil Union Act 2004, or [section 9](../1955/92-marriage-act-1955.md#DLM292066), [10](../1955/92-marriage-act-1955.md#DLM292079), [23](../1955/92-marriage-act-1955.md#DLM292308), [32B](../1955/92-marriage-act-1955.md#DLM292340), or [42](../1955/92-marriage-act-1955.md#DLM292373) of the Marriage Act 1955 is true; or
+- (b) an application, statement, or certificate approved electronically under [clause 1](../2004/102-civil-union-act-2004.md#DLM323485) of Schedule 1 of the Civil Union Act 2004 or [section 9](../1955/92-marriage-act-1955.md#DLM292066), [10](../1955/92-marriage-act-1955.md#DLM292079), or [32B](../1955/92-marriage-act-1955.md#DLM292340) of the Marriage Act 1955 is approved by the required persons.
+
+(2) The Registrar-General may also require a person who verifies a statement electronically under [section 21A(2)(c)(i)](#DLM1805768) to make a statutory declaration in support of the statement.
+
+(3) The Registrar-General may also require a person who verifies information electronically under [clause 1](../2004/102-civil-union-act-2004.md#DLM323485) of Schedule 1 of the Civil Union Act 2004 or [section 9](../1955/92-marriage-act-1955.md#DLM292066), [10](../1955/92-marriage-act-1955.md#DLM292079), or [32B](../1955/92-marriage-act-1955.md#DLM292340) of the Marriage Act 1955 to make a statutory declaration in support of the information.
+
+(4) The Registrar-General may also require a person who verifies information electronically under [section 11](../2004/102-civil-union-act-2004.md#DLM323421) of the Civil Union Act 2004 or [section 23](../1955/92-marriage-act-1955.md#DLM292308) or [42](../1955/92-marriage-act-1955.md#DLM292373) of the Marriage Act 1955 to appear personally before a Registrar to make a statutory declaration in support of the information.
+
+(5) The Registrar-General may delegate his or her powers under this section to 1 or more Registrars.
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 16 December 2017, by [section 9](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962126) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3070,13 +3103,14 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 #### 87B Registrar-General may issue standard forms
 
-(1) The Registrar-General may issue forms requiring information or setting out information that may be provided for the purposes of this Act.
+(1) The Registrar-General may issue forms (including electronic forms) requiring information or setting out information that may be provided for the purposes of this Act.
 
 (2) Information required by the forms must be prescribed by regulations and may include information prescribed to be contained in certificates under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 87B: inserted, on 24 January 2009, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 87B(1): amended, on 16 December 2017, by [section 10](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962128) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3090,6 +3124,10 @@ Nothing in this Act limits access to information that is recorded under this Act
 - (ab) specifying the grounds on which a request for a non-disclosure direction may be made to the Registrar-General under [section 75A(2)(b)](#DLM1806039):
 - (ac) specifying the grounds on which a request for the reinstatement of a non-disclosure direction may be made to the Registrar-General under [section 75B(4)(b)](#DLM1806040):
 - (ad) prescribing the period referred to in [section 75B(3)(a)](#DLM1806040) for which a non-disclosure direction under [section 75A(2)(b)](#DLM1806039) remains in force, including the conditions subject to which any such direction ceases to be in force:
+- (ae) prescribing, for the purposes of [section 21A(2)(c)(i)](#DLM1805768), the manner in which information may be verified electronically, including prescribing—
+  - (i) when and how the information must be verified:
+  - (ii) what evidence must be provided to verify the information:
+  - (iii) requirements with which evidence must comply:
 - (b) providing for any other matters contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (2) Regulations made under subsection (1) may require the giving and collection of information for the purpose of statistics, including matters to be notified, matters to be registered, or both.
@@ -3101,6 +3139,7 @@ Nothing in this Act limits access to information that is recorded under this Act
 - Section 88(1)(ab): inserted, on 24 January 2009, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 88(1)(ac): inserted, on 24 January 2009, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 88(1)(ad): inserted, on 24 January 2009, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 88(1)(ae): inserted, on 16 December 2017, by [section 11](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962129) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3134,11 +3173,14 @@ Nothing in this Act limits access to information that is recorded under this Act
   - (ii) negligently allows it to be damaged; or
   - (iii) negligently does any act referred to in paragraph (c):
 - (g) makes a written or oral statement, knowing that it is false or being reckless as to whether it is false, for the purpose of obtaining a source document, or a copy of a source document, or information recorded under this Act:
-- (h) for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
+- (h) for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified:
+- (i) for the purpose of applying for registration of a name change under [section 21A](#DLM1805768), verifies a statement that the person knows to be false and that the person intends to be misleading.
 
 (2) Every person who commits an offence against subsection (1)(a) or subsection (1)(b) or subsection (1)(c) shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
 (2A) A person who commits an offence against subsection (1)(g) or (h) is liable, on conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
+
+(2B) A person who commits an offence against subsection (1)(i) is liable, on conviction, to a term of imprisonment not exceeding 3 years.
 
 (3) A person who commits any other offence against this Act is liable, on conviction, to a fine not exceeding—
 
@@ -3154,10 +3196,12 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 - Section 89(1)(g): added, on 24 January 2009, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(1)(h): added, on 24 January 2009, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(1)(i): inserted, on 16 December 2017, by [section 12(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962130) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 89(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 89(2): amended, on 24 January 2009, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(2A): inserted, on 24 January 2009, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(2A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89(2B): inserted, on 16 December 2017, by [section 12(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962130) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 89(3): substituted, on 24 January 2009, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -3500,6 +3544,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 1 [subpart 1](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962118)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887858)
 
