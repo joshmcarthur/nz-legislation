@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 27 September 2008
 
@@ -3975,16 +3975,28 @@ The functions of the disciplinary committee are to—
 (1) A summons may be served—
 
 - (a) by delivering it personally to the person summoned; or
-- (b) by posting it to the person summoned at that person's usual place of residence.
+- (b) by posting it to the person summoned at that person's usual place of residence; or
+- (c) by emailing it to the person summoned at an email address that is used by the person summoned.
 
 (2) A summons must,—
 
 - (a) if it is to be served under subsection (1)(a), be served at least 48 hours before the attendance of the witness is required:
-- (b) if it is to be served under subsection (1)(b), be served at least 10 days before the attendance of the witness is required.
+- (b) if it is to be served under subsection (1)(b) or (c), be served at least 10 days before the attendance of the witness is required.
 
 (3) A summons that is posted is treated as having been served when it would have been delivered in the ordinary course of post.
 
+(4) In the absence of proof to the contrary, a summons that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the summons was emailed, it is sufficient to prove that the summons was properly addressed and sent to the email address.
+
 2005 No 38 [s 33](../2005/38-registered-architects-act-2005.md#DLM344032)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1)(b): amended, on 16 December 2017, by [section 66(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962217) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 110(1)(c): inserted, on 16 December 2017, by [section 66(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962217) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 110(2)(b): amended, on 16 December 2017, by [section 66(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962217) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 110(4): inserted, on 16 December 2017, by [section 66(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962217) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM1584766"></a>
 
@@ -5889,6 +5901,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 7](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962214)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 43](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971699)
 
