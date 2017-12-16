@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 17 November 1994
 
@@ -1373,7 +1373,14 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 - (i) specify requirements for the carriage and use of personal flotation devices and buoyancy aids on pleasure craft:
 - (j) require the marking and identification of personal water craft.
 
-(2) Navigation bylaws made under subsection (1) may not—
+(1A) In relation to the launch of a vehicle or an object that a person has a licence or permit under New Zealand law to launch into outer space, a regional council may, in consultation with the Director, make bylaws—
+
+- (a) to prohibit or regulate the use of ships:
+- (b) to regulate, or authorise a person to regulate, the admission of persons to specified areas.
+
+(1B) The agreement dated 16 September 2016 between Her Majesty the Queen in right of New Zealand acting by and through the Minister for Economic Development, Rocket Lab Limited (a company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) under company number 1835428), and Rocket Lab USA (a corporation incorporated in the United States of America) is to be treated as a licence or permit under New Zealand law for the purposes of subsection (1A).
+
+(2) Navigation bylaws made under subsection (1) or (1A) may not—
 
 - (a) limit or affect the ability of a port company or an operator of a commercial port to manage its operations within areas owned or controlled by it, except to the extent the regional council considers necessary in the interests of maritime safety:
 - (b) impose any charge in respect of the regional council’s responsibilities in relation to oil pollution:
@@ -1391,6 +1398,9 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 <details><summary>Amendment history</summary>
 
 - Section 33M: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33M(1A): inserted, on 16 December 2017, by [section 30(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253203) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33M(1B): inserted, on 16 December 2017, by [section 30(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253203) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33M(2): amended, on 16 December 2017, by [section 30(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253203) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -1478,13 +1488,16 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 
 #### 33Q Entitlement to infringement fees
 
-A regional council is entitled to retain all infringement fees received by it in respect of infringement offences under [section 33O](#DLM5689838) if the infringement notice was issued by a harbourmaster or an enforcement officer of that council.
+A regional council is entitled to retain any infringement fee it receives in respect of an infringement offence—
 
-1974 No 66 [s 699D](../1974/66-local-government-act-1974.md#DLM424285)
+- (a) under [section 33O](#DLM5689838) if the infringement notice was issued by a harbourmaster or an enforcement officer of the council:
+- (b) under [section 422](#DLM338383) if—
+  - (i) the infringement offence is a breach of a maritime rule or a navigation bylaw prescribed as an infringement offence by regulations made under [section 201(1)(b)](#DLM336915); and
+  - (ii) the infringement notice was issued under [section 423](#DLM338386) by a harbourmaster or an enforcement officer of the council.
 
 <details><summary>Amendment history</summary>
 
-- Section 33Q: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33Q: replaced, on 16 December 2017, by [section 31](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028315) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -1692,7 +1705,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 #### 33X Delegation or transfer of council's responsibilities
 
-(1) A regional council may transfer to a council-controlled organisation or a port operator any of its responsibilities under this Part except—
+(1) A regional council or territorial authority may transfer to a council-controlled organisation or a port operator any of its responsibilities under this Part except—
 
 - (a) the power to transfer responsibilities under this section; and
 - (b) the power to appoint harbourmasters; and
@@ -1700,9 +1713,25 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 (2) A regional council may transfer any of its responsibilities under this Part to another public authority except the power to transfer responsibilities under this section.
 
-(3) A public authority may delegate any of the responsibilities transferred to it under subsection (2) to a port operator except any power to make bylaws.
+(2A) A territorial authority may transfer its responsibilities under [section 33I](#DLM5691061) to another public authority.
 
-(4) [Section 17(3) to (6)](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002 apply to transfers of responsibilities under this section to another regional council or territorial authority.
+(3) A public authority may delegate any of the responsibilities transferred to it under subsection (2) or (2A) to a port operator or a council-controlled organisation except any power to make bylaws.
+
+(3A) The transfer of a responsibility described in [section 33I](#DLM5691061) does not have the effect of transferring ownership of any works constructed under that section.
+
+(4) A transfer of a responsibility under this section may only be made if—
+
+- (a) the parties to the proposed transfer have agreed on the terms of the proposed transfer; and
+- (b) the parties to the proposed transfer have notified the Minister of the proposed transfer.
+
+(4A) A local authority that is party to a proposed transfer must not agree to the transfer unless satisfied, after consultation in accordance with [section 82](../2002/84-local-government-act-2002.md#DLM172327) of the Local Government Act 2002, that the benefits of the proposed transfer to the authority’s district or region will outweigh any negative impacts of the proposal.
+
+(4B) From the time a transfer takes effect, the responsibilities and powers of the party receiving the transfer are extended as necessary to enable that party to undertake, exercise, and perform the transferred responsibilities.
+
+(4C) A party to a transfer may, in accordance with this section, initiate—
+
+- (a) a variation of the terms of the transfer; or
+- (b) the reversal of the transfer.
 
 (5) In this section, **council-controlled organisation** has the meaning given to it in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002.
 
@@ -1711,6 +1740,14 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 <details><summary>Amendment history</summary>
 
 - Section 33X: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33X(1): amended, on 16 December 2017, by [section 32(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33X(2A): inserted, on 16 December 2017, by [section 32(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33X(3): amended, on 16 December 2017, by [section 32(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33X(3A): inserted, on 16 December 2017, by [section 32(4)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33X(4): replaced, on 16 December 2017, by [section 32(5)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33X(4A): inserted, on 16 December 2017, by [section 32(5)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33X(4B): inserted, on 16 December 2017, by [section 32(5)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33X(4C): inserted, on 16 December 2017, by [section 32(5)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028317) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -1777,33 +1814,42 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 #### 36 Maritime rules relating to other matters
 
-(1) The Minister may from time to time make maritime rules for all or any of the following purposes:
+(1) The Minister may from time to time make maritime rules that provide for all or any of the following:
 
 - (a) classifying ships as to type, nature of service, operating limits, or otherwise:
 - (b) the implementation of technical standards, codes of practice, performance standards, and other requirements of the conventions:
-- (c) prescribing standards and requirements for the design and construction of, or major alteration to, any ship:
-- (d) prescribing standards and requirements for the accommodation of seafarers or passengers on any commercial ship:
-- (e) prescribing the provision of medical supplies and facilities on any ship, their stowage, maintenance, and periodic inspection, and requiring medical officers on ships:
-- (f) prescribing the requirements for the maintenance and periodic inspection or testing of the hull, machinery, and systems of any ship, safety equipment, or any maritime products of any ship:
-- (g) prescribing safe navigational and maritime operational and emergency procedures, including such procedures for any seaplane, and any training requirements in respect of such procedures:
-- (h) prescribing operational and emergency procedures for the assistance of persons in distress at sea and in respect of collisions:
-- (i) defining operating limits and pilotage limits; and specifying requirements concerning pilotage (including when and where pilotage is required or is not required, and the classes of ships that must carry a pilot in circumstances described in the rules):
-- (j) prescribing standards and requirements for the safe management of commercial shipping operations:
-- (k) requiring the recording and retention of operational information and prescribing the details of any reporting that is required by this Act:
-- (l) prescribing criteria for determining the maximum number of passengers or persons that may be carried on any ship and for assigning and marking load lines on any ship:
-- (m) prescribing standards and requirements for the carriage on a ship of any cargo, container, or personal property (including any item brought on to the ship by a passenger or other person, or carried in or on a vehicle on the ship); and prescribing standards and requirements concerning containers carried on a ship:
-- (n) prescribing the minimum number of seafarers to be employed on any commercial ship, their qualifications, and experience:
-- (o) prescribing standards, specifications, qualifications, restrictions, and licensing requirements for persons engaged in maritime activities, including any medical requirements and requirements relating to the keeping of records of qualifications, restrictions, and licences:
-- (p) prescribing technical standards or requirements relating to the health and safety of seafarers:
-- (q) prescribing the format of maritime documents, forms, and applications:
-- (r) prescribing the requirements and criteria for determining the tonnage measurement, length, and size of any ship:
-- (s) prescribing the criteria and conditions under which foreign licences, permits, certificates, or other documents will be recognised by the Director under [section 41](#DLM335706):
-- (t) prescribing standards and requirements for maritime products (including safety equipment), and prescribing the maritime products to be carried on any ship:
-- (ta) prescribing standards and requirements for navigational aids:
+- (c) standards and requirements for the design and construction of, or major alteration to, any ship:
+- (d) standards and requirements for the accommodation of seafarers or passengers on any commercial ship:
+- (e) the provision of medical supplies and facilities on any ship, their stowage, maintenance, and periodic inspection, and requiring medical officers on ships:
+- (ea) any matter that is contemplated by or necessary for giving full effect to [Part 4B](#DLM7525601), including, without limitation—
+  - (i) the prescribing of safety-sensitive activities; and
+  - (ii) a scheme for carrying out drug and alcohol testing of safety-sensitive workers, including the prescribing of—
+    - (A) testable drugs; and
+    - (B) permissible levels of alcohol or testable drugs for testing purposes; and
+    - (C) testing processes and procedures; and
+  - (iii) the prescribing of matters to be stated in a document under [section 40Z(5)(a)(iii)](#DLM7525622); and
+  - (iv) record keeping by operators and the Director:
+- (f) the requirements for the maintenance and periodic inspection or testing of the hull, machinery, and systems of any ship, safety equipment, or any maritime products of any ship:
+- (g) safe navigational and maritime operational and emergency procedures, including such procedures for any seaplane, and any training requirements in respect of such procedures:
+- (h) operational and emergency procedures for the assistance of persons in distress at sea and in respect of collisions:
+- (i) defining operating limits and pilotage limits:
+- (ia) requirements concerning pilotage, including when and where, and the classes of ships for which, pilotage is required or not required:
+- (j) standards and requirements for the safe management of commercial shipping operations:
+- (k) the recording and retention of operational information and the details of any reporting that is required by this Act:
+- (l) criteria for determining the maximum number of passengers or persons that may be carried on any ship and for assigning and marking load lines on any ship:
+- (m) standards and requirements for the carriage on a ship of any cargo, container, or personal property (including any item brought on to the ship by a passenger or other person, or carried in or on a vehicle on the ship); and standards and requirements concerning containers carried on a ship:
+- (n) the minimum number of seafarers to be employed on any commercial ship, their qualifications, and experience:
+- (o) standards, specifications, qualifications, restrictions, and licensing requirements for persons engaged in maritime activities, including any medical requirements and requirements relating to the keeping of records of qualifications, restrictions, and licences:
+- (p) technical standards or requirements relating to the health and safety of seafarers:
+- (q) the format of maritime documents, forms, and applications:
+- (r) the requirements and criteria for determining the tonnage measurement, length, and size of any ship:
+- (s) the criteria and conditions under which foreign licences, permits, certificates, or other documents will be recognised by the Director under [section 41](#DLM335706):
+- (t) standards and requirements for maritime products (including safety equipment), and the maritime products to be carried on any ship:
+- (ta) standards and requirements for navigational aids:
 - (tb) regulating the conduct of ships in New Zealand waters or the conduct of ships in any defined part of New Zealand waters, for the purpose of securing safe navigation in those waters:
-- (tc) prescribing standards and requirements for port and harbour safety:
-- (td) prescribing ship traffic separation and management schemes:
-- (u) prescribing or providing for such matters as may be necessary—
+- (tc) standards and requirements for port and harbour safety:
+- (td) ship traffic separation and management schemes:
+- (u) such matters as may be necessary—
   - (i) to enable New Zealand to become a party to any international convention, protocol, or agreement relating to maritime transport:
   - (ii) to implement such international practices or standards relating to maritime transport as may, from time to time, be recommended by the International Maritime Organisation:
 - (v) assisting maritime safety and security, including (but not limited to) personal security:
@@ -1830,13 +1876,38 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 <details><summary>Amendment history</summary>
 
-- Section 36(1)(i): substituted, on 9 June 1999, by [section 4(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1): amended, on 16 December 2017, by [section 33(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(c): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(d): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(e): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(ea): inserted, on 16 December 2017, by [section 4](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028229) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(f): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(g): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(h): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(i): replaced, on 16 December 2017, by [section 33(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(ia): inserted, on 16 December 2017, by [section 33(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(j): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(k): amended, on 16 December 2017, by [section 33(4)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(k): amended, on 16 December 2017, by [section 33(4)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(l): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(m): substituted, on 9 June 1999, by [section 4(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)(m): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(n): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(o): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(p): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(q): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(r): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(s): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(t): substituted, on 9 June 1999, by [section 4(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)(t): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(ta): inserted, on 9 June 1999, by [section 4(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)(ta): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(tb): inserted, on 9 June 1999, by [section 4(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 36(1)(tc): inserted, on 23 October 2013, by [section 9(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698722) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)(tc): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(td): inserted, on 23 October 2013, by [section 9(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698722) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)(td): amended, on 16 December 2017, by [section 33(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)(u): amended, on 16 December 2017, by [section 33(5)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028318) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)(v): substituted, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(w): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(x): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -2632,6 +2703,191 @@ An enforcement officer may arrest a seafarer without warrant if the officer has 
 
 </details>
 
+<a id="DLM7525601"></a>
+
+## Part 4B Drug and alcohol testing by Director
+
+<details><summary>Amendment history</summary>
+
+- Part 4B: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="DLM7525602"></a>
+
+#### 40X Health and Safety at Work Act 2015 not limited by this Part
+
+This Part does not limit the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+
+<details><summary>Amendment history</summary>
+
+- Section 40X: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="DLM7525603"></a>
+
+#### 40Y Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**bodily sample** means any of the following:
+
+- (a) biological fluid:
+- (b) biological tissue (whether living or not):
+- (c) breath
+
+**Director testing** means drug or alcohol testing carried out by the Director under [section 40Z](#DLM7525622)
+
+**drug or alcohol test** means—
+
+- (a) a test of a person’s bodily sample to determine the presence, but not the level, of alcohol or a testable drug (or both) in the sample; or
+- (b) a test of a person’s bodily sample to determine the presence and the level of alcohol or a testable drug (or both) in the sample
+
+**negative result**, in relation to a drug or alcohol test, means that the test reveals—
+
+- (a) that alcohol or a testable drug (or both) is not present in the bodily sample; or
+- (b) if the Director, in carrying out Director testing, applies the permissible level of alcohol or a testable drug prescribed by the maritime rules, that alcohol or a testable drug is not present in the body at that specified level; or
+- (c) if the Director, in carrying out Director testing, applies the permissible level of alcohol or a testable drug specified in the operator’s safety system, that alcohol or a testable drug is not present in the body at that specified level
+
+**operator** means an operator who—
+
+- (a) operates a ship other than a pleasure craft; and
+- (b) holds a maritime document for operating that ship; and
+- (c) is required by maritime rules to establish and follow a management system for the purposes of [section 17(4)(a)](#DLM335656)
+
+**safety-sensitive activity**—
+
+- (a) means an activity that could significantly affect the health or safety of any person on board a ship, including the person performing the activity; and
+- (b) includes an activity prescribed by the maritime rules
+
+**safety-sensitive worker**—
+
+- (a) means an individual who carries out work in any capacity for an operator in a role that involves the worker performing a safety-sensitive activity; and
+- (b) includes the operator, if the operator is an individual
+
+**safety system** means the management system referred to in paragraph (c) of the definition of operator in this section
+
+**testable drug**—
+
+- (a) means a drug that could impair a safety-sensitive worker’s performance of a safety-sensitive activity; and
+- (b) includes a drug prescribed by the maritime rules; and
+- (c) may include, for the purposes of [section 40Z(4)(a)](#DLM7525622), a drug specified in the operator’s safety system as a drug for which testing may be carried out.
+
+<details><summary>Amendment history</summary>
+
+- Section 40Y: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="DLM7525622"></a>
+
+#### 40Z Director testing
+
+(1) The Director may carry out drug or alcohol testing of 1 or more safety-sensitive workers of an operator.
+
+(2) Director testing—
+
+- (a) must be carried out in relation to alcohol and testable drugs; and
+- (b) may be carried out without giving advance notification to the operator or to the workers selected for testing; and
+- (c) may be carried out at any reasonable time and in any reasonable circumstances the Director considers appropriate; and
+- (d) may be carried out only if the worker consents to be tested; and
+- (e) must be carried out by a person who is competent to carry out the testing, including by having any necessary experience or qualifications.
+
+(3) Subject to this section, Director testing must be carried out in accordance with the maritime rules.
+
+(4) If the operator’s safety system includes a scheme for carrying out drug and alcohol testing of safety-sensitive workers, Director testing may, at the Director’s discretion, be carried out in relation to the testable drugs and the permissible levels of alcohol and testable drugs—
+
+- (a) specified in the safety system; or
+- (b) prescribed by the maritime rules.
+
+(5) When carrying out Director testing, the Director must—
+
+- (a) carry a document that states—
+  - (i) the name and contact details of the person carrying out the test; and
+  - (ii) an explanation of the statutory power to carry out the test; and
+  - (iii) any other matter prescribed by the maritime rules; and
+- (b) show the document to the worker on first approaching the worker and at any later time on request; and
+- (c) take reasonable steps to establish the identity of a worker who is to be tested; and
+- (d) ask for the worker’s consent before testing the worker; and
+- (e) give the worker a written statement that contains the information and other matters set out in subsection (6).
+
+(6) The statement required under subsection (5)(e) must contain the following:
+
+- (a) the matters set out in the document referred to in subsection (5)(b):
+- (b) the purpose of the test:
+- (c) a general description of how the test will be carried out, including how the bodily sample will be taken and how it will be analysed:
+- (d) an explanation of the consequences of refusing to consent or of the worker’s test returning a result other than a negative result:
+- (e) advice that the worker will be informed of the result of the test (and approximately when this will happen):
+- (f) advice about the worker’s right to appeal to the District Court under [section 424](#DLM338389) against the decision to test the worker:
+- (g) advice about the worker’s right to request a second test under [section 40ZA](#DLM7525623) and any charge for carrying out a second test.
+
+(7) As soon as practicable after the Director becomes aware of the result of a test, the Director must give the test result to the worker tested and the operator.
+
+(8) A safety-sensitive worker who has been tested or selected for testing under this section may appeal against the decision to test that worker to the District Court under [section 424](#DLM338389).
+
+<details><summary>Amendment history</summary>
+
+- Section 40Z: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="DLM7525623"></a>
+
+#### 40ZA Worker may request second Director test
+
+(1) A worker who has undergone Director testing may, immediately after the test is carried out, ask the Director to carry out a second test for the same substance by the same method.
+
+(2) The Director must carry out a second test requested under this section.
+
+(3) If a second test is carried out under subsection (2),—
+
+- (a) that second test and its results replace the first test and its results for the purposes of this Part; but
+- (b) subsections (1) and (2) do not apply so as to require a further test.
+
+<details><summary>Amendment history</summary>
+
+- Section 40ZA: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="DLM7525624"></a>
+
+#### 40ZB What happens if worker refuses consent or test result is not negative
+
+(1) A safety-sensitive worker who has been selected for Director testing may refuse to consent to the testing.
+
+(2) If a worker refuses to consent to Director testing or is tested and returns a result other than a negative result, the Director must notify the operator for whom the worker carries out work of that fact as soon as practicable.
+
+(3) If the Director notifies the operator under subsection (2), the operator must prohibit the worker from performing safety-sensitive activities until the operator reasonably believes that the worker is able to safely perform those activities.
+
+(4) Subsection (3)—
+
+- (a) applies regardless of any scheme for carrying out drug and alcohol testing of safety-sensitive workers in the operator’s safety system; but
+- (b) does not in any other way limit the operation of that scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 40ZB: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="DLM7525625"></a>
+
+#### 40ZC Use of test results in criminal proceedings
+
+Test results obtained from Director testing are not admissible in any criminal proceedings other than the prosecution of an offence against any of the following:
+
+- (a) this Act:
+- (b) the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
+- (c) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+
+<details><summary>Amendment history</summary>
+
+- Section 40ZC: inserted, on 16 December 2017, by [section 5](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028230) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
 <a id="DLM335703"></a>
 
 ## Part 5 Powers and duties of Director of Maritime New Zealand in relation to maritime activity
@@ -3351,11 +3607,15 @@ Without limiting the powers conferred by [section 58](#DLM335738), for the purpo
 
 (2) The owner or master of a ship navigating under circumstances in which pilotage is required is answerable for any loss or damage caused by the ship or by any fault of the navigation of the ship in the same manner and to the same extent as that person would be if pilotage were not required.
 
-(3) A pilot is not liable for neglect or want of skill while on board a ship and acting as a pilot.
+(3) A pilot is not liable for neglect or want of skill when acting as a pilot,—
+
+- (a) on board a ship being provided with pilotage; or
+- (b) in accordance with the maritime rules, on land or on board another ship.
 
 <details><summary>Amendment history</summary>
 
 - Section 60B: inserted, on 9 June 1999, by [section 8](../1999/68-maritime-transport-amendment-act-1999.md#DLM30555) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 60B(3): replaced, on 16 December 2017, by [section 34](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253204) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -3953,7 +4213,7 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 
 (4) This Part and Articles 2, 3, and 9 of the LLMC Convention do not limit or affect—
 
-- (a) section [33J](#DLM5689813), [33K](#DLM5689818), or [110](#DLM336291) of this Act; or
+- (a) [section 33J](#DLM5689813), [33K](#DLM5689818), or [110](#DLM336291) of this Act; or
 - (b) anything in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), [Parts 18 to 26A](#DLM336953) of this Act, or [subpart 1](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844494) of Part 5 of the Contract and Commercial Law Act 2017.
 
 1952 No 49 s 461; 1987 No 184 s 22(1)
@@ -6108,8 +6368,8 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
   - (i) in the case of an individual, shall be a fine not exceeding $5,000:
   - (ii) in the case of a body corporate, shall be a fine not exceeding $30,000:
 - (d) prescribing the infringement fee for each offence prescribed under paragraph (b) and for infringement offences against [section 200B](#DLM336908), which,—
-  - (i) in the case of an individual, shall be a fine not exceeding $2,000:
-  - (ii) in the case of a body corporate, shall be a fine not exceeding $12,000:
+  - (i) in the case of an individual, must not exceed $2,000:
+  - (ii) in the case of a body corporate, must not exceed $12,000:
 - (e) such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act (other than those referred to in [section 394(1)(i)](#DLM338346)) and for their due administration.
 
 (2) Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, or maritime products, or with respect to the same class of person, ship, or maritime product in different circumstances.
@@ -6121,6 +6381,8 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 - Section 201(1)(a): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 201(1)(b): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 201(1)(d): amended, on 19 December 1998, by [section 3](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18078) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 201(1)(d)(i): amended, on 16 December 2017, by [section 35(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 201(1)(d)(ii): amended, on 16 December 2017, by [section 35(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028327) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -6628,12 +6890,11 @@ and **to discharge** and **discharged** have corresponding meanings
 
 **marine protection product** means—
 
+- (aa) anything or any substance specified as a marine protection product for the purposes of this definition by the marine protection rules; and
 - (a) anything that comprises, or is intended to comprise, any part of a ship, offshore installation, or pipeline, or that is or is intended to be installed on or fitted or supplied to a ship, offshore installation, or pipeline for the purpose of preventing, limiting, or controlling a discharge or the escape of a harmful substance or ballast water, including (but not limited to)—
   - (i) any plant or equipment that treats or is intended to treat a harmful substance or ballast water; and
   - (ii) any plant or equipment that monitors or is intended to monitor the discharge or escape of a harmful substance or ballast water; and
-- (b) any substance used or intended to be used for the dispersal or emulsification of a harmful substance or ballast water in the sea;—
-
-and includes anything that is specified as a marine protection product for the purposes of this definition by the marine protection rules
+- (b) any substance used or intended to be used for the dispersal or emulsification of a harmful substance or ballast water in the sea
 
 **MARPOL** means the International Convention for the Prevention of Pollution from Ships, 1973, as modified by the Protocol of 1978 relating thereto; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
@@ -6657,9 +6918,12 @@ and includes anything that is specified as a marine protection product for the p
 
 <details><summary>Amendment history</summary>
 
+- Section 225 **marine protection product**: amended, on 16 December 2017, by [section 36(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028328) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 225 **marine protection product** paragraph (aa): inserted, on 16 December 2017, by [section 36(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028328) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 225 **marine protection product**  paragraph (a): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 225 **marine protection product**  paragraph (a)(i): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 225 **marine protection product**  paragraph (a)(ii): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 225 **marine protection product** paragraph (b): amended, on 16 December 2017, by [section 36(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028328) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 225 **marine protection product**  paragraph (b): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 225 **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -7728,7 +7992,7 @@ In this Part, unless the context otherwise requires,—
 (5) No person may take waste or other matter on board a ship or an aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter within any of those waters unless the dumping is authorised by—
 
 - (a) a resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-- (b) a marine consent granted under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+- (b) a marine consent granted under the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
 - (c) a permit granted under [section 262](#DLM337385).
 
 (6) This section does not—
@@ -10395,36 +10659,49 @@ The owner and person in charge of a regulated offshore installation each commits
 
 The Minister may from time to time make marine protection rules for all or any of the following purposes:
 
-- (a) specifying the substances that are harmful substances for the purposes of [section 225](#DLM337265):
-- (b) specifying the substances that are noxious liquid substances for the purposes of [section 225](#DLM337265):
-- (c) specifying the substances that are not to be noxious liquid substances for the purposes of [section 225](#DLM337265):
-- (ca) specifying the substances that are hazardous substances other than oil for the purposes of [section 247](#DLM337316):
-- (d) specifying things and substances that are to be included as marine protection products for the purposes of [section 225](#DLM337265):
-- (e) prescribing requirements for the design and construction of ships and other real or personal property for which a marine protection document is required:
-- (f) prescribing areas of ships where harmful substances, or any specified harmful substance, or ballast water, may not be held:
-- (g) prescribing the maximum quantities of harmful substances, or any specified harmful substance, that may be held on ships or any class of ship:
-- (h) prescribing standards and requirements in respect of marine protection products and reception facilities:
+- (a) the substances that are harmful substances for the purposes of [section 225](#DLM337265):
+- (b) the substances that are noxious liquid substances for the purposes of [section 225](#DLM337265):
+- (c) the substances that are not to be noxious liquid substances for the purposes of [section 225](#DLM337265):
+- (ca) the substances that are hazardous substances other than oil for the purposes of [section 247](#DLM337316):
+- (d) things and substances that are to be included as marine protection products for the purposes of [section 225](#DLM337265):
+- (e) requirements for the design and construction of ships and other real or personal property for which a marine protection document is required:
+- (f) areas of ships where harmful substances, or any specified harmful substance, or ballast water, may not be held:
+- (g) the maximum quantities of harmful substances, or any specified harmful substance, that may be held on ships or any class of ship:
+- (h) standards and requirements in respect of marine protection products and reception facilities:
 - (i) regulating or prohibiting, in relation to ships, all or any of the following:
   - (i) the discharge of harmful substances or any specified harmful substance, whether generally or in any specified area:
   - (ii) the removal or retention on board of harmful substances:
   - (iii) the stowage, packaging, containment, marking, labelling, documentation, and notification of harmful substances carried in packaged form:
   - (iv) plans for emergencies involving harmful substances or any specified harmful substance:
-- (j) prescribing the requirements (and, in particular, in the case of any notice, the time periods to be complied with and the form and manner in which the notice is to be given) in respect of ships, offshore installations, pipelines, transfer facilities, reception facilities, and marine operations for the following:
+- (j) the requirements (and, in particular, in the case of any notice, the time periods to be complied with and the form and manner in which the notice is to be given) in respect of ships, offshore installations, pipelines, transfer facilities, reception facilities, and marine operations for the following:
   - (i) giving notice under [section 227](#DLM337286) of the discharge or escape of any harmful substance:
   - (ii) giving notice under [section 228](#DLM337287) of any pollution incident:
   - (iii) giving notice under [section 229](#DLM337288) or [section 230](#DLM337289) of the prospective arrival of any ship carrying oil or a noxious liquid substance or the transfer of oil or any such substance to or from a ship:
   - (iv) surveys and inspections:
   - (v) records to be kept in respect of activities involving harmful substances or any specified harmful substance:
-- (k) prescribing shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
-- (l) prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
-- (m) prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
+- (k) shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
+- (l) the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
+- (m) the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
 - (n) prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines.
 
 <details><summary>Amendment history</summary>
 
+- Section 388(a): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(b): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(c): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(ca): inserted, on 23 October 2013, by [section 64](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698940) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 388(ca): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(d): amended, on 16 December 2017, by [section 37(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(e): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(f): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(g): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(h): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(i): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(j): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(k): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(l): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(l): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(m): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(n): inserted, on 8 September 2017, by [section 86(10)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -11841,7 +12118,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (2) If any rule made under [section 37](#DLM335696) or [section 391](#DLM338339) by the Director is inconsistent with or repugnant to any rule made by the Minister under this Act, the rule made by the Director shall prevail.
 
-1990 No 98 [s 35(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+1990 No 98 [s 35(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <a id="DLM338870"></a>
 
@@ -11916,7 +12193,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (4) Any material incorporated in a rule by reference under subsection (1) is to be treated for all purposes as forming part of the rule; and, unless otherwise provided in the rules, every amendment to any material incorporated by reference under subsection (1) that is made by the person or organisation originating the material is, subject to subsections (5) and (6), to be treated as being a part of the rule.
 
-(5) All material incorporated by reference under subsection (1) or (2) must be made available at the offices of the Authority for inspection by the public free of charge.
+(5) All material incorporated by reference under subsection (1) or (2) must be made available at the head office of the Authority for inspection by the public free of charge.
 
 (6) The Authority must give notice in the *Gazette* and on the Authority's Internet site stating—
 
@@ -11939,6 +12216,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 - Section 452: replaced, on 23 October 2013, by [section 82](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698962) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 452(1)(c)(iii): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 452(5): amended, on 16 December 2017, by [section 38](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028330) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 452(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
@@ -14836,6 +15114,8 @@ IN WITNESS WHEREOF the undersigned, being duly authorized by their respective Go
 
 see section 1(2)
 
+<a id="LMS201"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Maritime Transport Amendment Act 1998](../1998/53-maritime-transport-amendment-act-1998.md#DLM426674), and is part of the Maritime Transport Act 1994 (“the principal Act”).
@@ -14847,6 +15127,8 @@ see section 1(2)
 - Section 1(2): this Act brought into force, on 25 June 1999, by the [Maritime Transport Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/137-maritime-transport-amendment-act-1998-commencement-order-1999.md#DLM284972) (SR 1999/137).
 
 </details>
+
+<a id="LMS202"></a>
 
 #### 2 Transitional provision relating to application of this Act
 
@@ -14863,17 +15145,23 @@ the provisions of Parts 25 and 26 of the principal Act apply to that event as if
 
 see section 2
 
+<a id="LMS203"></a>
+
 #### 1 Title
 
 (1) This Act is the [Maritime Transport Amendment Act 2004](../2004/98-maritime-transport-amendment-act-2004.md#DLM322177).
 
 (2) In this Act, the Maritime Transport Act 1994 is called “the principal Act”.
 
+<a id="LMS204"></a>
+
 #### 2 Commencement
 
 (1) Section 11 comes into force on 1 July 2005.
 
 (2) The rest of this Act comes into force on 1 December 2004.
+
+<a id="LMS205"></a>
 
 #### 11 Transitional provisions relating to references to Maritime Safety Authority and Director of Maritime Safety
 
@@ -14887,6 +15175,8 @@ see section 2
 (3) The Acts specified in Part 2 of the Schedule are amended in the manner indicated in that Part.
 
 (4) The regulations specified in Part 3 of the Schedule are amended in the manner indicated in that Part.
+
+<a id="LMS206"></a>
 
 #### 12 Transitional provisions relating to rules
 
@@ -14906,9 +15196,13 @@ see section 2
 
 see section 2
 
+<a id="LMS207"></a>
+
 #### 1 Title
 
 This Act is the [Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442).
+
+<a id="LMS208"></a>
 
 #### 2 Commencement
 
@@ -14916,11 +15210,21 @@ This Act is the [Maritime Transport Amendment Act 2013](../2013/84-maritime-tran
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 91 to 100 brought into force, on 1 October 2014, by the [Maritime Transport Amendment Act 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/276-maritime-transport-amendment-act-2013-commencement-order-2014.md#DLM6167300) (LI 2014/276).
+
+</details>
+
+<a id="LMS209"></a>
+
 #### 3 Principal Act
 
 This Act amends the Maritime Transport Act 1994 (the **principal Act**).
 
 ### Transitional and savings provisions
+
+<a id="LMS211"></a>
 
 #### 87 Savings provisions relating to Local Government Act 1974
 
@@ -14949,9 +15253,13 @@ This Act amends the Maritime Transport Act 1994 (the **principal Act**).
 - (q) Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006:
 - (r) Local Government (Infringement Fees for Offences: Wellington Regional Navigation and Safety Bylaws) Regulations 2006.
 
+<a id="LMS212"></a>
+
 #### 88 Conflicts between existing navigation bylaws and existing maritime rules
 
 Any provision in a navigation bylaw that was made under Part 43 of the Local Government Act 1974 and that was in force at the time of the repeal of that Part by section 85 ceases to have effect to the extent that it is inconsistent with the Maritime Transport Act 1994, or regulations or rules made under that Act.
+
+<a id="LMS213"></a>
 
 #### 89 Marine Safety Charges Regulations 2000
 
@@ -14972,6 +15280,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Maritime Transport Amendment Act 2017](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028200) (2017 No 48)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 286](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132791)
 
