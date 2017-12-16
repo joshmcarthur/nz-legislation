@@ -9,9 +9,9 @@ assent: "1953-11-25"
 
 # Designs Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2016
+**Version as at:** 16 December 2017
 
 **Assent:** 26 November 1953
 
@@ -1291,13 +1291,22 @@ Registered Designs Act 1949 s 33 (UK)
 
 <a id="DLM281797"></a>
 
-#### 48 Service of notices, etc, by post
+#### 48 Service of notices
 
-(1) Any notice required or authorized to be given by or under this Act, and any application or other document so authorized or required to be made or filed, may be given, made, or filed by sending it by post in a letter addressed to the person concerned at his usual or last known address.
+(1) A notice, an application, or any other document may be given to, made to, or filed with a person by—
 
-(2) Where any notice is sent by the Commissioner to any person by post as aforesaid, the notice shall be deemed to have been given at the time when the letter containing it would have been delivered in the ordinary course of post.
+- (a) sending it by post addressed to the person at the person’s usual or last known address; or
+- (b) emailing it to the person at an email address that is used by the person.
 
-1921–22 No 18 s 132; Registered Designs Act 1949 s 41 (UK)
+(2) A notice posted to a person by the Commissioner must be treated as received by the person when it would have been delivered in the ordinary course of post.
+
+(3) In the absence of proof to the contrary, a notice emailed to a person by the Commissioner must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that it was properly addressed and sent to the email address.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: replaced, on 16 December 2017, by [section 61](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962208) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM281798"></a>
 
@@ -1399,6 +1408,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 5](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962205)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
