@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 18 December 2012
 
@@ -82,7 +82,7 @@ Sections 67 to 72 come into force 12 months after date of assent or earlier by O
   - (ii) to authorise the agency to act on a particular matter or transaction:
 - (d) an individual's consent to the supply of his or her personal information to a participating agency must be obtained before the Service can supply the information to the agency and, even if the consent is obtained, the Service may supply only the minimum amount of personal information that is necessary for the agency to act as part of a given transaction or a series of transactions:
 - (e) an individual may check whether information held about him or her by the Service is correct and up to date:
-- (f) an individual may view the record of usage history for his or her electronic identity credential:
+- (f) an individual may view the record of usage history for his or her electronic identity credential or electronic identity photograph:
 - (g) the Service may disclose core identity information contained in electronic identity credentials, photographs, or records of usage history only in accordance with this Act.
 
 (2) The chief executive, the Service, every employee or contractor of the department, and every participating agency must, in making decisions, performing functions or duties, or exercising powers under this Act, take into account the principles specified in subsection (1) that are applicable, so far as is practicable in the circumstances.
@@ -91,6 +91,12 @@ Sections 67 to 72 come into force 12 months after date of assent or earlier by O
 
 - (a) override any other provision in this Act or any other enactment; or
 - (b) confer on any person any legal right that is enforceable, for example, in a court of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(f): amended, on 16 December 2017, by [section 27](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962152) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM1777810"></a>
 
@@ -160,6 +166,11 @@ In this Act, unless the context otherwise requires,—
 
 **electronic identity credential** has the meaning given to it by [section 8](#DLM1777862)
 
+**electronic identity photograph** means a photograph of an individual that is either or both of the following:
+
+- (a) stored or recorded in or on the Service database:
+- (b) supplied to a participating agency under [section 20A](#DLM7522947)
+
 **electronic signature**, in relation to information in electronic form, means a method used to identify an individual and to indicate that individual's approval of that information
 
 **identity-related information**—
@@ -202,7 +213,7 @@ In this Act, unless the context otherwise requires,—
 
 **Privacy Commissioner** means the Privacy Commissioner appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
-**record of usage history** means the record that the chief executive is required to keep under [section 44](#DLM1777896) about the usage history of each electronic identity credential
+**record of usage history** means the record that the chief executive is required to keep under [section 44](#DLM1777896) about the usage history of each electronic identity credential and each electronic identity photograph
 
 **Registrar-General** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
@@ -232,8 +243,8 @@ In this Act, unless the context otherwise requires,—
 
 **usage history** means information about each occasion that—
 
-- (a) an individual uses the individual's electronic identity credential:
-- (b) a participating agency uses an individual's electronic identity credential:
+- (a) an individual uses the individual's electronic identity credential or electronic identity photograph:
+- (b) a participating agency uses an individual's electronic identity credential or electronic identity photograph:
 - (c) any of the persons referred to in [section 23(1)](#DLM1798202) accesses the information referred to in paragraph (a) or (b)
 
 **use**,—
@@ -244,6 +255,10 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 7 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7 **electronic identity photograph**: inserted, on 16 December 2017, by [section 28(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 **record of usage history**: amended, on 16 December 2017, by [section 28(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 **usage history** paragraph (a): amended, on 16 December 2017, by [section 28(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 **usage history** paragraph (b): amended, on 16 December 2017, by [section 28(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -376,7 +391,13 @@ An electronic identity credential is personal to the individual to whom it has b
 
 An individual does not have any legal or beneficial interest in an electronic identity credential that has been issued to him or her.
 
-### Use
+### Use of electronic identity credential
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 16 December 2017, by [section 29](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962159) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM1777871"></a>
 
@@ -478,6 +499,49 @@ An individual may use an electronic identity credential only if—
 
 (3) Subsection (1) is subject to any direction that a court may give under [section 64(1)(c)](#DLM1777910).
 
+### Use of electronic identity photograph
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 December 2017, by [section 30](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962160) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
+
+<a id="DLM7522947"></a>
+
+#### 20A Use of electronic identity photograph by participating agency
+
+(1) A person who has access to an individual’s electronic identity photograph under [section 22(1)(b)](#DLM4529009) may supply the photograph to a participating agency only if—
+
+- (a) the individual who is the subject of the photograph—
+  - (i) has a current electronic identity credential; and
+  - (ii) consents to the supply of the photograph; and
+- (b) the photograph is the photograph most recently provided by, or on behalf of, the individual to the Service in accordance with requirements specified by the chief executive under [section 46](#DLM1777891); and
+- (c) the participating agency requests the photograph for 1 or more of the following purposes:
+  - (i) to issue an identification document to the individual with the photograph on it:
+  - (ii) to issue an electronic licence or a means of identification to the individual that displays the photograph electronically (for example, in a mobile application):
+  - (iii) to display the photograph in a public register on which the individual is registered:
+  - (iv) to compare the photograph with a photograph held by the participating agency (the **participating agency’s photograph**) in order to verify the participating agency’s photograph for 1 or more of the purposes in paragraphs (i) to (iii):
+  - (v) any other purpose permitted by Order in Council made under this Act; and
+- (d) the participating agency has paid or has made arrangements to pay any fees or charges prescribed by regulations made under this Act or set by an agreement referred to in [section 71(4)(a)(ii) or (b)(ii)](#DLM1777918).
+
+(2) A photograph supplied under subsection (1) must be accompanied by the technical code for the individual’s electronic identity.
+
+(3) A participating agency that is supplied with a photograph under subsection (1) may use the photograph only for a purpose described in subsection (1)(c) to which the individual consents.
+
+(4) For the purposes of this section, an **identification document** means any of the following:
+
+- (a) a passport:
+- (b) an identification card:
+- (c) a licence:
+- (d) a document that evidences the individual’s identity.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 16 December 2017, by [section 30](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962160) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
+
 ### Access
 
 <a id="DLM1777872"></a>
@@ -491,15 +555,23 @@ An individual may access—
 
 <a id="DLM4529009"></a>
 
-#### 22 Access to photograph
+#### 22 Access to electronic identity photograph
 
-(1) Only the following persons may access a photograph of any individual stored in the Service database:
+(1) Only the following persons may access an electronic identity photograph of an individual:
 
 - (a) the individual who is the subject of the photograph:
 - (b) the chief executive or an employee of the Service or department who is authorised by the chief executive for the purpose:
 - (c) an officer of a law enforcement agency for the purpose of any proceedings relating to a specified offence.
 
-(2) A person who has access to a photograph under subsection (1)(b) or (c) may use the photograph only in the course, and for the purposes, of the person's official duties.
+(2) A person who has access to an electronic identity photograph under subsection (1)(b) or (c) may use the photograph only in the course, and for the purposes, of the person's official duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 16 December 2017, by [section 31(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962164) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 22(1): amended, on 16 December 2017, by [section 31(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962164) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 22(2): amended, on 16 December 2017, by [section 31(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962164) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM1798202"></a>
 
@@ -874,18 +946,28 @@ The functions of the chief executive under this Act are the following:
 
 #### 44 Chief executive must keep record of usage history for prescribed period
 
-(1) The chief executive must keep a record of usage history for each electronic identity credential (whether the credential is current or otherwise).
+(1) The chief executive must keep a record of usage history for each electronic identity credential (whether the credential is current or otherwise) and each electronic identity photograph (whether or not the subject of the photograph has a current electronic identity credential).
 
 (2) The record of usage history—
 
-- (a) must include, subject to subsection (3), information about which participating agency has used an individual's electronic identity credential to verify the identity of the individual; and
+- (a) must include, subject to subsection (3), information about which participating agencies have done either or both of the following:
+  - (i) used an individual’s electronic identity credential to verify the identity of the individual:
+  - (ii) used an electronic identity photograph for a purpose described in [section 20A(1)(c)](#DLM7522947); and
 - (b) must include information about each occasion that any of the persons referred to in [section 23(1)](#DLM1798202) accesses the record; and
-- (c) must be available for access at all times by the individual whose electronic identity credential it is (subject to [section 23(2)](#DLM1798202)); and
+- (c) must be available for access at all times by the individual whose electronic identity credential or electronic identity photograph it is (subject to [section 23(2)](#DLM1798202)); and
 - (d) may be kept in electronic form so long as it is readily retrievable.
 
 (3) The record of usage history must not include details about any transaction between an individual and a participating agency.
 
 (4) The chief executive must delete the record of usage history at the end of the period for which the Service may retain the record of usage history, if a period has been prescribed in regulations made under [section 70(3)](#DLM4529016).
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 16 December 2017, by [section 32(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962165) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44(2)(a): replaced, on 16 December 2017, by [section 32(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962165) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44(2)(c): amended, on 16 December 2017, by [section 32(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962165) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 ### Powers of chief executive
 
@@ -917,7 +999,10 @@ The functions of the chief executive under this Act are the following:
 - (a) generally or in respect of a specified class or classes of applicants:
 - (b) differently to different applicants in different circumstances.
 
-(4) Those evidence of identity requirements may also include a requirement that every applicant must submit, or allow the Service to take, a photograph of the applicant.
+(4) The evidence of identity requirements may include—
+
+- (a) a requirement that every applicant submit, or allow the Service to take, a photograph of the applicant:
+- (b) requirements in connection with photographs.
 
 (5) The chief executive may compare the photograph with information held in the Service database or with information disclosed under an agreement entered into under [section 39(1)](#DLM1798206) to ensure that the applicant is not—
 
@@ -927,11 +1012,17 @@ The functions of the chief executive under this Act are the following:
 
 (6) A comparison under subsection (5) may be carried out manually or electronically (for example, using facial recognition software).
 
+<details><summary>Amendment history</summary>
+
+- Section 46(4): replaced, on 16 December 2017, by [section 33](../2017/50-electronic-interactions-reform-act-2017.md#DLM7509100) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
+
 <a id="DLM1798208"></a>
 
-#### 47 Chief executive may set standards or specifications for use of electronic identity credentials by participating agencies
+#### 47 Chief executive may set standards or specifications for use of electronic identity credentials and electronic identity photographs by participating agencies
 
-(1) The chief executive may set standards or specifications that participating agencies must comply with in respect of the use of electronic identity credentials by those agencies.
+(1) The chief executive may set standards or specifications that participating agencies must comply with in respect of the use of electronic identity credentials or electronic identity photographs by those agencies.
 
 (2) Without limiting subsection (1), the standards and specifications may relate to 1 or more of the following:
 
@@ -939,32 +1030,48 @@ The functions of the chief executive under this Act are the following:
 - (b) measures to protect and enhance the security of information supplied to participating agencies:
 - (c) minimum requirements for the storage of information supplied by the Service.
 
+<details><summary>Amendment history</summary>
+
+- Section 47 heading: amended, on 16 December 2017, by [section 34(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962166) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 47(1): amended, on 16 December 2017, by [section 34(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962166) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
+
 <a id="DLM1798209"></a>
 
-#### 48 Chief executive may require participating agencies to report on use of electronic identity credentials
+#### 48 Chief executive may require participating agencies to report on use of electronic identity credentials or electronic identity photographs
 
-(1) The chief executive may require a participating agency to provide to the chief executive, by a given date and time or at specified intervals, a written or an electronic report on the use of electronic identity credentials by the agency.
+(1) The chief executive may require a participating agency to provide to the chief executive, by a given date and time or at specified intervals, a written or an electronic report on the use of electronic identity credentials or electronic identity photographs by the agency.
 
 (2) Without limiting subsection (1), the chief executive may require the report to include information about 1 or more of the following:
 
 - (a) the numbers and types of applicable transactions or services offered by the participating agency:
 - (b) the types of core identity information that the participating agency is accepting or requiring for the purpose of verifying an individual's identity:
+- (ba) the numbers and types of applicable transactions or services for which electronic identity photographs are used:
 - (c) how the participating agency proposes to comply, or is complying, with the standards or specifications set by the chief executive under [section 47](#DLM1798208).
 
 (3) The chief executive may also require a participating agency to include an auditor's report on the information contained in the written report.
 
 (4) A participating agency must comply with a requirement made under this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 48 heading: amended, on 16 December 2017, by [section 35(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962167) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 48(1): amended, on 16 December 2017, by [section 35(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962167) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 48(2)(ba): inserted, on 16 December 2017, by [section 35(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962167) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
+
 <a id="DLM1798210"></a>
 
-#### 49 Chief executive may suspend use of electronic identity credentials by participating agencies
+#### 49 Chief executive may suspend use of electronic identity credentials or electronic identity photographs by participating agencies
 
-(1) The chief executive may suspend the use of electronic identity credentials by a participating agency if satisfied that—
+(1) The chief executive may suspend the use of electronic identity credentials or electronic identity photographs (or both) by a participating agency if satisfied that—
 
 - (a) the participating agency has failed to comply with—
   - (i) the standards and specifications set by the chief executive under [section 47](#DLM1798208):
   - (ii) a reporting requirement under [section 48](#DLM1798209); or
-- (b) the suspension is necessary to protect the security or integrity of the Service in respect of an investigation that it is undertaking into the possible misuse of electronic identity credentials by that participating agency or any other participating agency.
+- (b) the suspension is necessary to protect the security or integrity of the Service in respect of an investigation that it is undertaking into the possible misuse of electronic identity credentials or electronic identity photographs (or both) by that participating agency or any other participating agency.
 
 (2) Before exercising the power of suspension conferred by subsection (1), the chief executive must give the participating agency—
 
@@ -982,6 +1089,14 @@ The functions of the chief executive under this Act are the following:
 - (c) the date on which and the time at which the suspension commences.
 
 (6) Despite the suspension, the participating agency continues to be subject to the provisions of this Act and, among other things, remains liable to pay any outstanding fees or charges prescribed by regulations made under this Act or set by an agreement referred to in [section 71(4)(a)(ii) or (b)(ii)](#DLM1777918).
+
+<details><summary>Amendment history</summary>
+
+- Section 49 heading: amended, on 16 December 2017, by [section 36(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962168) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 49(1): amended, on 16 December 2017, by [section 36(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962168) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 49(1)(b): amended, on 16 December 2017, by [section 36(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962168) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM1777892"></a>
 
@@ -1053,7 +1168,13 @@ The functions of the chief executive under this Act are the following:
 - (g) a decision to suspend the processing of an application under [section 34(2)(a)](#DLM1777886); or
 - (h) a decision to suspend an electronic identity credential under [section 34(2)(b)](#DLM1777886); or
 - (i) a decision to revoke an electronic identity credential under [section 35](#DLM1777887); or
-- (j) a decision to suspend the use of electronic identity credentials by a participating agency under [section 49](#DLM1798210).
+- (j) a decision to suspend the use of electronic identity credentials or electronic identity photographs (or both) by a participating agency under [section 49](#DLM1798210).
+
+<details><summary>Amendment history</summary>
+
+- Section 53(j): amended, on 16 December 2017, by [section 37](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962169) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM3967943"></a>
 
@@ -1116,12 +1237,18 @@ The Electronic Identity Verification Service is the same service as the Identity
 
 - (a) the number of participating agencies:
 - (b) the number of electronic identity credentials that have been issued or cancelled:
-- (c) the types of transactions or services for which electronic identity credentials are used:
+- (c) the types of transactions or services for which electronic identity credentials or electronic identity photographs are used:
 - (d) the number of times electronic identity credentials have been used by all or any classes of individuals:
 - (e) the number of times that persons have accessed individuals' records of usage history under [section 23(1)(b) to (d)](#DLM1798202):
 - (f) any issues that have arisen, or that are likely to arise, in the use of the Service.
 
 (3) A single report may address the matters in subsection (1)(a) and (b) if reports on both of those matters are required by the Privacy Commissioner to be the subject of a report.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(2)(c): amended, on 16 December 2017, by [section 38](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962170) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM1777900"></a>
 
@@ -1222,11 +1349,22 @@ The following provisions apply to the relationship between this Act and the [Off
   - (i) core identity information contained in an individual's electronic identity credential; or
   - (ii) information about the status of the individual's electronic identity credential; or
   - (iii) the technical code for the individual's electronic identity credential; or
+  - (iv) a photograph of the individual; or
 - (b) supplies to any other person or otherwise uses or discloses the information.
 
 (2) A person other than a participating agency commits an offence who knowingly asks another person to use an electronic identity credential to verify that other person's identity in relation to any transaction or service (whether the transaction or service is offered online or not).
 
 (3) A person commits an offence who knowingly uses an electronic identity credential that has not been issued to him or her.
+
+(3A) A person commits an offence if the person knowingly uses an individual’s electronic identity photograph—
+
+- (a) for a purpose described in [section 20A(1)(c)](#DLM7522947) without the individual’s consent; or
+- (b) for a purpose other than a purpose described in [section 20A(1)(c)](#DLM7522947) (with or without the individual’s consent).
+
+(3B) A person other than a participating agency commits an offence if the person—
+
+- (a) knowingly uses an electronic identity photograph in relation to any transaction or service (whether the transaction or service is offered online or not); and
+- (b) is not the subject of the photograph.
 
 (4) A person who commits an offence against this section is liable on conviction to,—
 
@@ -1238,6 +1376,9 @@ The following provisions apply to the relationship between this Act and the [Off
 
 <details><summary>Amendment history</summary>
 
+- Section 62(1)(a)(iv): inserted, on 16 December 2017, by [section 39(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962171) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 62(3A): inserted, on 16 December 2017, by [section 39(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962171) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 62(3B): inserted, on 16 December 2017, by [section 39(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962171) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 62(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1296,7 +1437,10 @@ The following provisions apply to the relationship between this Act and the [Off
 - (a) have no other civil liability for the act or omission; and
 - (b) have no criminal liability for the act or omission.
 
-(3) There is no cause of action against the Crown or a Minister of the Crown, or against any other person, to recover damages for any loss or damage that is due directly or indirectly to the use of an electronic identity credential to verify an individual's identity.
+(3) There is no cause of action against the Crown or a Minister of the Crown, or against any other person, to recover damages for any loss or damage that is due directly or indirectly to—
+
+- (a) the use of an electronic identity credential to verify an individual's identity; or
+- (b) the use of an electronic identity photograph for a purpose described in [section 20A(1)(c)](#DLM7522947).
 
 (4) Subsection (3) applies whether the loss or damage is caused by any person’s act or omission, so long as the act or omission occurred in the course of—
 
@@ -1304,6 +1448,12 @@ The following provisions apply to the relationship between this Act and the [Off
 - (b) purporting to perform functions or duties or exercise powers under this Act.
 
 (5) A person is not exempted from liability under this section for any act or omission that constitutes bad faith or gross negligence on the part of that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3): replaced, on 16 December 2017, by [section 40](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962172) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 ### Notices
 
@@ -1366,7 +1516,13 @@ The Minister may recommend the making of regulations under [section 67(2)(d)](#D
 - (a) the agency has persistently failed to comply with—
   - (i) the standards and specifications set by the chief executive under [section 47](#DLM1798208):
   - (ii) a reporting requirement under [section 48](#DLM1798209); or
-- (b) the agency's use of electronic identity credentials has been suspended by the chief executive for an indefinite period under [section 49](#DLM1798210).
+- (b) the agency's use of electronic identity credentials or electronic identity photographs has been suspended by the chief executive for an indefinite period under [section 49](#DLM1798210).
+
+<details><summary>Amendment history</summary>
+
+- Section 68(b): amended, on 16 December 2017, by [section 41](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962173) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM3967946"></a>
 
@@ -1444,13 +1600,19 @@ The Minister may recommend the making of regulations under [section 67(2)(d)](#D
 (4) Without limiting subsection (3)(a), regulations made under subsection (1)—
 
 - (a) may provide that they do not apply to any fees or charges that—
-  - (i) are payable to the chief executive by a participating agency or a class of participating agencies for the use of electronic identity credentials under [section 18](#DLM1777873); and
+  - (i) are payable to the chief executive by a participating agency or a class of participating agencies for the use of electronic identity credentials under [section 18](#DLM1777873) or electronic identity photographs under [section 20A](#DLM7522947); and
   - (ii) the chief executive may set in accordance with an agreement between the chief executive and the participating agency or participating agencies:
 - (b) do not apply to any fees or charges that—
   - (i) are payable to a third party by any person other than the chief executive for the performance of any of the chief executive's functions or duties, or the exercise of any of the chief executive's powers, under this Act in accordance with an agreement entered into under [section 51(1)(b)](#DLM3967939); and
   - (ii) may be set by the third party in accordance with a separate agreement between the third party and the other person.
 
 (5) Nothing in subsection (4) prevents regulations being made under subsection (1) prescribing the fees or charges that are payable for applications to which any of [sections 28(1)(d)](#DLM1777881), [30(2)(e)](#DLM1777883), and [31(1)(b)](#DLM1777884) apply even though the agreement referred to in subsection (4)(b)(i) provides for a third party to perform functions or duties, or exercise powers, in relation to those applications.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(4)(a)(i): amended, on 16 December 2017, by [section 42](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962174) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM1777919"></a>
 
@@ -1460,7 +1622,14 @@ The Governor-General may, by Order in Council, make regulations—
 
 - (a) declaring any government department to be a law enforcement agency for the purposes of this Act:
 - (b) prescribing any other information or documentation that must be included in an application:
+- (ba) specifying any other purposes for which the Service may supply electronic identity photographs to a participating agency under [section 20A](#DLM7522947):
 - (c) providing for any other matters contemplated by this Act that are necessary for its administration or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(ba): inserted, on 16 December 2017, by [section 43](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962175) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 ### Transitional provisions
 
@@ -1787,6 +1956,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): [Part 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962149)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 262](../2017/10-intelligence-and-security-act-2017.md#DLM6921324)
 
