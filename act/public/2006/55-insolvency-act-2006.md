@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 7 November 2006
 
@@ -56,6 +56,10 @@ OIC 2007/332 2007-12-03
 In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requires,—
 
 **Assignee** or **Official Assignee** means the Official Assignee for New Zealand, the Deputy Official Assignee for New Zealand, and any other Official Assignee or Deputy Assignee appointed under this Act
+
+**audio link** means facilities (for example, telephone facilities) that enable audio communication between people in different places
+
+**audiovisual link** means facilities that enable both audio and visual communication between people in different places
 
 **bankrupt** means a person who has been adjudicated bankrupt (*see* [section 10](#DLM385872))
 
@@ -125,6 +129,8 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 
 <details><summary>Amendment history</summary>
 
+- Section 3 **audio link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 3 **audiovisual link**: inserted, on 16 December 2017, by [section 70](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962225) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 3 **student loan balance**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -2011,14 +2017,22 @@ The bankrupt must as soon as practicable after acquisition notify the Assignee o
 
 #### 143 Bankrupt must give Assignee information relating to property
 
-The bankrupt must,—
+(1) The bankrupt must,—
 
 - (a) as soon as practicable after adjudication, give the Assignee a complete and accurate list of the bankrupt's property and of the bankrupt's creditors and debtors, and update the lists as necessary; and
 - (b) give the Assignee any other information relating to the bankrupt's property that the Assignee requires; and
 - (c) attend before the Assignee when required by the Assignee; and
 - (d) verify any statement by statutory declaration when required by the Assignee.
 
+(2) The bankrupt may attend before the Assignee for the purposes of subsection (1)(c) by audio link or audiovisual link if the Assignee and the bankrupt agree.
+
 1967 No 54 [s 60(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 143(2): inserted, on 16 December 2017, by [section 71](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962230) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM386473"></a>
 
@@ -2356,6 +2370,8 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 - (a) summon any of the persons listed in subsection (2) to appear before the Assignee, another Assignee, or a District Court Judge to be examined on oath in relation to the bankrupt's property, conduct, or dealings; and
 - (b) require that person to produce and surrender to the Assignee or District Court Judge before whom that person appears any document in that person's possession or control that relates to the bankrupt's property, conduct, or dealings.
 
+(1A) A person who is summoned by the Assignee for examination may appear before the Assignee by audio link or audiovisual link if the Assignee and the person agree.
+
 (2) The persons referred to in subsection (1) are—
 
 - (a) the bankrupt:
@@ -2368,6 +2384,12 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 - (f) a trustee of a trust of which the bankrupt is a settlor or of which the bankrupt is or has been a trustee.
 
 1967 No 54 [s 68(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(1A): inserted, on 16 December 2017, by [section 72](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962231) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM386907"></a>
 
@@ -3177,15 +3199,26 @@ The title of a purchaser of the bankrupt's property from the Assignee under a do
 
 #### 223 Means of giving notice to creditors
 
-Any requirement under this Act that the Assignee give notice to a creditor is satisfied,—
+(1) Any requirement under this Act that the Assignee give notice to a creditor is satisfied,—
 
 - (a) in the case of a natural person, if the notice is—
   - (i) delivered to that person; or
   - (ii) posted to that person's address or delivered to a box at a document exchange that that person is using at the time; or
-  - (iii) sent by facsimile machine to a telephone number used by that person for the transmission of documents by facsimile:
+  - (iii) sent by facsimile machine to a telephone number used by that person for the transmission of documents by facsimile; or
+  - (iv) emailed to the person at an email address that is used by that person:
 - (b) in the case of a company, if the notice is sent in accordance with [section 388](../1993/105-companies-act-1993.md#DLM323273) of the Companies Act 1993:
 - (c) in the case of an overseas company, if the notice is sent in accordance with [section 390](../1993/105-companies-act-1993.md#DLM323275) of the Companies Act 1993:
 - (d) in the case of a body corporate that is not a company or an overseas company, if the notice is sent in accordance with [section 391(3)](../1993/105-companies-act-1993.md#DLM323276) of the Companies Act 1993.
+
+(2) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
+
+<details><summary>Amendment history</summary>
+
+- Section 223(1)(a)(iii): amended, on 16 December 2017, by [section 73(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962232) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 223(1)(a)(iv): inserted, on 16 December 2017, by [section 73(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962232) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 223(2): inserted, on 16 December 2017, by [section 73(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962232) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 ### Assignee's decisions
 
@@ -7670,9 +7703,13 @@ Part 2 of Schedule 1: omit the item relating to the [Insolvency Act 1967](https:
 
 see section 2
 
+<a id="LMS1782"></a>
+
 #### 1 Title
 
 This Act is the [Insolvency Amendment Act 2009](../2009/52-insolvency-amendment-act-2009.md#DLM1832117).
+
+<a id="LMS1783"></a>
 
 #### 2 Commencement
 
@@ -7680,15 +7717,21 @@ This Act is the [Insolvency Amendment Act 2009](../2009/52-insolvency-amendment-
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS1791"></a>
+
 ## Part 2 Transitional provisions and amendment to Privacy Act 1993
 
 ### Insolvent gifts
+
+<a id="LMS1785"></a>
 
 #### 17 Amendments relating to insolvent gifts apply only to bankruptcies commenced after Act comes into force
 
 The principal Act applies to any bankruptcy that is commenced before the day after the date on which this Act receives the Royal assent as if sections 4 to 6 of this Act had not been enacted.
 
 ### Which debts are cancelled on discharge from no asset procedure
+
+<a id="LMS1787"></a>
 
 #### 18 Amendments relating to cancellation of fraudulent debts under no asset procedure
 
@@ -7702,9 +7745,13 @@ The principal Act applies to any bankruptcy that is commenced before the day aft
 
 ### Public registers
 
+<a id="LMS1789"></a>
+
 #### 19 Amendments relating to 4-year period for public registers apply to all debtors admitted to no asset procedure after Act comes into force
 
 The principal Act applies to any debtor who is admitted to the no asset procedure before the day after the date on which this Act receives the Royal assent as if sections 12, 13, 15, and 16 of this Act had not been enacted.
+
+<a id="LMS1790"></a>
 
 #### 20 Amendments relating to retention of records if multiple insolvency events
 
@@ -7729,6 +7776,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 9](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962222)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 10](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971815)
 
