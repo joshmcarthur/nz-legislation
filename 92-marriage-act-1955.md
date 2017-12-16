@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 27 October 1955
 
@@ -171,14 +171,22 @@ An Act to consolidate and amend the law relating to marriage
 
 (1) Any organisation may apply to the Registrar-General in the manner hereinafter provided for approval as an organisation which may, pursuant to [section 10](#DLM292079), nominate persons to solemnise marriages, (therein and in this section referred to as an approved organisation).
 
-(2) Every such application shall be accompanied by a statement signed by the chief office bearer and 10 members of the organisation, all being of or over the age of 18 years, each of whom shall append his or her age and address, setting out:
+(2) The application must be accompanied by a statement setting out—
 
 - (a) the objects and beliefs of the organisation; and
-- (b) the number or, if this cannot accurately be ascertained, the approximate number of members of the organisation of or over the age of 18 years:
+- (b) the number or, if that cannot be accurately ascertained, the approximate number of members of the organisation who are of or over the age of 18 years.
 
-provided that in the case of any organisation the constitution or tenets of which do not recognise any chief office bearer an application signed as aforesaid by 10 members only shall be sufficient.
+(2A) The statement must be—
 
-(3) The signatures of the signatories to every application shall be attested by some other person who shall, by statutory declaration attached to the statement, verify the signatures as the genuine signatures of the persons whose signatures they purport to be.
+- (a) signed by the persons specified in subsection (2B), each of whom must state his or her age and address; or
+- (b) approved electronically by, or on behalf of, the persons specified in subsection (2B) in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+
+(2B) The persons are—
+
+- (a) the chief office bearer and at least 10 members of the organisation who are of or over the age of 18; or
+- (b) in the case of an organisation whose constitution or tenets do not recognise a chief office bearer, at least 10 members of the organisation who are of or over the age of 18.
+
+(3) Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to a statement signed under subsection (2A)(a) are who they claim to be and are members of the organisation (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
 
 (4) If the Registrar-General is satisfied that the principal object or one of the principal objects of the organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions, he or she may by notice in the *Gazette* declare the organisation to be an approved organisation.
 
@@ -222,6 +230,10 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 1 January 1977, by [section 3(1)](../1976/8-marriage-amendment-act-1976.md#DLM437927) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 9(2): replaced, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 9(2A): inserted, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 9(2B): inserted, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 9(3): replaced, on 16 December 2017, by [section 19](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962141) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 9(4): replaced, on 6 November 1986, by section 2(1) of the Marriage Amendment Act 1986 (1986 No 97).
 - Section 9(4A): inserted, on 6 November 1986, by section 2(1) of the Marriage Amendment Act 1986 (1986 No 97).
 - Section 9(4A): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -249,7 +261,7 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 
 (1) The name of every adult member of an approved organisation nominated to be a marriage celebrant shall be sent to the Registrar-General together with a certificate from the organisation declaring that it wishes the member to be a marriage celebrant.
 
-(2) The certificate shall be signed and attested in the manner specified in [section 9](#DLM292066) for applications for approval.
+(2) The certificate must be made or signed in the same manner as a statement under [section 9(2A) to (3)](#DLM292066).
 
 (3) If the Registrar-General is satisfied that any person so nominated is of good character and otherwise qualified to act as a marriage celebrant, and that the provisions of this Act in respect of the submission of his or her name have been complied with, he or she shall enter the name of the person on the list.
 
@@ -258,6 +270,7 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 <details><summary>Amendment history</summary>
 
 - Section 10: replaced, on 1 January 1977, by [section 3(1)](../1976/8-marriage-amendment-act-1976.md#DLM437927) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 10(2): replaced, on 16 December 2017, by [section 20](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962142) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 10(4): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -516,17 +529,32 @@ If any persons knowingly and wilfully marry without a marriage licence where a m
 
 #### 23 Notice of marriage
 
-(1) Where 2 persons intend to marry in New Zealand, one of them shall give notice in the prescribed form to a Registrar.
+(1) Where 2 persons intend to marry in New Zealand, one of them shall give notice to a Registrar in a manner specified by the Registrar-General.
 
-(2) The person giving notice shall appear personally before the Registrar and shall make a statutory declaration in the prescribed form that the several particulars set forth in the notice are true, that he or she believes that the marriage is not prohibited by [section 15](#DLM292093), and that there is no other lawful impediment to the intended marriage.
+(2) The person giving notice must verify that—
 
-(3) Notwithstanding subsection (2), where the 2 persons concerned are ordinarily resident outside New Zealand, the person giving notice may do so by posting the prescribed form to the Registrar; but in that case the Registrar shall not issue the licence until satisfied that one of those persons has made the appropriate statutory declaration.
+- (a) the particulars in the notice are true; and
+- (b) he or she believes that the intended marriage is not prohibited by [section 15](#DLM292093); and
+- (c) there is no other lawful impediment to the intended marriage.
+
+(2A) The information in subsection (2) may be verified—
+
+- (a) electronically in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
+- (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
+
+(3) However, if the 2 parties to an intended marriage are ordinarily resident outside New Zealand, the requirements of subsection (1) and (2A)(b) are satisfied if—
+
+- (a) one of the parties gives notice to the Registrar in a manner specified by the Registrar-General; and
+- (b) the Registrar is satisfied that one of the parties has made a statutory declaration as to the matters in subsection (2)(a) to (c).
 
 1908 No 113 s 17
 
 <details><summary>Amendment history</summary>
 
-- Section 23(3): inserted, on 6 November 1986, by section 3 of the Marriage Amendment Act 1986 (1986 No 97).
+- Section 23(1): amended, on 16 December 2017, by [section 21(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 23(2): replaced, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 23(2A): inserted, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 23(3): replaced, on 16 December 2017, by [section 21(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962143) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -757,22 +785,31 @@ provided also that every such marriage shall be solemnised at a place stated in 
 
 (2) An application made under subsection (1) must be accompanied by—
 
-- (a) a statement signed by the chief office bearer and 10 members of the religious body setting out—
+- (a) a statement setting out—
   - (i) the beliefs and objects of the organisation; and
   - (ii) the number or, if this cannot be accurately ascertained, the approximate number of members of the organisation of or over 18 years; and
 - (b) a statement explaining why the objects and beliefs of the religious body are inconsistent with those provisions of this Part relating to the solemnisation of marriages in the presence of a marriage celebrant; and
 - (c) a statement containing a description of the rules and procedures by which the body proposes to solemnise marriages.
 
-(3) In the case of a religious body whose rules and procedures or tenets do not recognise any chief office bearer, the statement referred to in subsection (2)(a) need only be signed by 10 members of the body.
+(3) The statement referred to in subsection (2)(a) must be—
 
-(4) The statement referred to in subsection (2)(a) (whether signed by the persons referred to in that subsection or the persons referred to in subsection (3)) is invalid unless—
+- (a) signed by the persons specified in subsection (4), each of whom must state his or her age and address; or
+- (b) approved electronically by, or on behalf of, the persons specified in subsection (4) in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
 
-- (a) each signatory is of or over 18 years and includes in the statement his or her age and address; and
-- (b) the signatures of the signatories are attested by another person who must, by statutory declaration attached to the statement, verify the signatures as the genuine signatures of the persons whose signatures they purport to be.
+(4) The persons are—
+
+- (a) the chief office bearer and at least 10 members of the religious body who are of or over the age of 18; or
+- (b) in the case of a religious body whose rules and procedures or tenets do not recognise a chief office bearer, at least 10 members of the organisation who are of or over the age of 18.
+
+(5) Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to an application signed under subsection (3)(a) are who they claim to be and are members of the body (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
 
 <details><summary>Amendment history</summary>
 
 - Section 32B: inserted, on 1 January 2002, by [section 61](../2001/96-human-rights-amendment-act-2001.md#DLM122554) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 32B(2)(a): amended, on 16 December 2017, by [section 22(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(3): replaced, on 16 December 2017, by [section 22(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(4): replaced, on 16 December 2017, by [section 22(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(5): inserted, on 16 December 2017, by [section 22(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962144) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -1037,9 +1074,18 @@ provided also that this section shall not affect any estate, right, or interest 
 
 #### 42 Notice of intended marriage outside New Zealand
 
-(1) Where any citizen of a Commonwealth country or of the Republic of Ireland resident in New Zealand for at least 7 days desires to marry outside New Zealand under the Foreign Marriage Acts 1892 to 1947 of the Parliament of the United Kingdom or to marry any such citizen in the United Kingdom, he or she may give notice to a Registrar in the prescribed form.
+(1) Where any citizen of a Commonwealth country or of the Republic of Ireland resident in New Zealand for at least 7 days desires to marry outside New Zealand under the Foreign Marriage Acts 1892 to 1947 of the Parliament of the United Kingdom or to marry any such citizen in the United Kingdom, he or she may give notice to a Registrar in a manner specified by the Registrar-General.
 
-(2) The person giving notice shall appear personally before the Registrar and shall make a statutory declaration that the several particulars set forth in the notice are true and that he or she believes the marriage is not prohibited by [Schedule 2](#DLM292639) and that there is no other lawful impediment to the marriage.
+(2) The person giving notice must verify that—
+
+- (a) the particulars in the notice are true; and
+- (b) he or she believes the intended marriage is not prohibited by [Schedule 2](#DLM292639); and
+- (c) there is no other lawful impediment to the intended marriage.
+
+(2A) The information in subsection (2) may be verified—
+
+- (a) electronically in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
+- (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
 
 (3) If the person giving notice is under the age of 20 years, the same consents shall be required as in the case of a marriage to be solemnised in New Zealand.
 
@@ -1051,6 +1097,9 @@ provided also that this section shall not affect any estate, right, or interest 
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 16 December 2017, by [section 23(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 42(2): replaced, on 16 December 2017, by [section 23(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 42(2A): inserted, on 16 December 2017, by [section 23(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(3): amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 
 </details>
@@ -1350,7 +1399,7 @@ Every person who falsely pretends to be a marriage celebrant and solemnises any 
 
 Every person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $400, or to both, who knowingly and wilfully—
 
-- (a) makes or causes to be made any false declaration for the purposes of this Act; or
+- (a) makes or causes to be made any false declaration or verification for the purposes of this Act; or
 - (b) makes or causes to be made, for the purpose of being inserted in any register book, a false statement of any of the particulars required to be known and registered under the provisions of this Act; or
 - (c) notifies any Registrar of the lodgement of a caveat under [section 25](#DLM292314) if in fact no such caveat has been lodged.
 
@@ -1359,6 +1408,7 @@ Every person commits an offence and shall be liable on conviction to imprisonmen
 <details><summary>Amendment history</summary>
 
 - Section 60: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 60(a): amended, on 16 December 2017, by [section 24](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962146) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -1411,6 +1461,29 @@ No prosecution under this Act shall be commenced after the expiration of 3 years
 <details><summary>Amendment history</summary>
 
 - Section 64: replaced, on 1 January 1977, by [section 10](../1976/8-marriage-amendment-act-1976.md#DLM437934) of the Marriage Amendment Act 1976 (1976 No 8).
+
+</details>
+
+<a id="DLM7526127"></a>
+
+#### 64AA Registrar-General may specify manner of application and verification of information
+
+(1) The Registrar-General may specify—
+
+- (a) the manner in which a notice may be given for the purposes of [sections 23](#DLM292308) and [42](#DLM292373), including specifying—
+  - (i) when, where, and how the notice may be given; and
+  - (ii) forms (including electronic forms) requiring information or setting out information that must be provided in the notice; and
+  - (iii) requirements in connection with the use of specified forms; and
+- (b) the manner in which information may be verified electronically for the purposes of [sections 9](#DLM292066), [10](#DLM292079), [23](#DLM292308), [32B](#DLM292340), and [42](#DLM292373), including specifying—
+  - (i) when and how information must be verified; and
+  - (ii) what evidence must be provided to verify the information; and
+  - (iii) requirements with which evidence must comply.
+
+(2) Information required by a form specified under subsection (1)(a)(ii) must be prescribed by regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 64AA: inserted, on 16 December 2017, by [section 25](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962147) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -1691,6 +1764,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 1 [subpart 3](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962138)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
