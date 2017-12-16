@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 28 April 1986
 
@@ -7034,10 +7034,20 @@ In determining an appeal under [section 91(1)](#DLM89498), the court may do any 
 
 (2) For the purposes of subsection (1), the Commission’s powers under this Act include the power to investigate whether an exception or exemption from this Act (whether under this Act or any other enactment) applies to a person or to a person’s conduct.
 
+(3) A person may appear before the Commission under subsection (1)(c) by audio link or audiovisual link if the Commission and the person agree.
+
+(4) In this section,—
+
+**audio link** means facilities (for example, telephone facilities) that enable audio communication between the Commission and a person when either or both of them are not physically present at the place specified in the notice
+
+**audiovisual link** means facilities that enable audio and visual communication between the Commission and a person when either or both of them are not physically present at the place specified in the notice.
+
 <details><summary>Amendment history</summary>
 
 - Section 98(1): substituted, on 1 July 1990, by [section 34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 98(2): inserted, on 15 August 2017, by [section 29](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335539) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 98(3): inserted, on 16 December 2017, by [section 45](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962180) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 98(4): inserted, on 16 December 2017, by [section 45](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962180) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -7563,13 +7573,28 @@ The Commission must not provide information to an overseas regulator that the Co
 
 #### 102 Service of notices
 
-(1) Any notice or other document required or authorised to be served on or given to any person for the purposes of this Act may be served or given by delivering it to that person, or by leaving it at his usual or last known place of residence or business or at the address specified by him in any notice, application, or other document made or given or tendered to the Commission under this Act, or by posting it by letter addressed to him at that place of residence or business or at that address.
+(1) A notice or any other document required or authorised to be served on or given to a person for the purposes of this Act may be served or given by—
 
-(2) If any such notice or other document is sent to any person by registered letter, then, unless the contrary is shown, it shall be deemed to have been delivered to him when it would have been delivered in the ordinary course of post; and in proving the delivery it shall be sufficient to prove that the letter was properly addressed and posted.
+- (a) delivering it to the person; or
+- (b) leaving it at the person’s usual or last known place of residence or business or at the address specified by the person in any notice, application, or other document given to the Commission under this Act; or
+- (c) sending it by post to the person’s usual or last known place of residence or business or to the address specified by the person in any notice, application, or other document given to the Commission under this Act; or
+- (d) emailing it to the person at an email address that is used by the person.
+
+(2) A notice or any other document that is sent to a person by a service that records delivery must, in the absence of proof to the contrary, be treated as received by the person when it would have been delivered in the ordinary course of business for that service, and, in proving the delivery, it is sufficient to prove that the document was properly addressed and provided to the service.
+
+(2A) In the absence of proof to the contrary, a notice or any other document that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the document was emailed, it is sufficient to prove that the document was properly addressed and sent to the email address.
 
 (3) Where for any purpose under this Act a notice or document is required to be served on an association or body of persons the notice or document may be served on the secretary, executive officer, manager, or other officer holding a similar position in the association or body; and for the purposes of this Act, service on the association or body shall, unless otherwise directed by the Commission, be deemed to be service on all persons who are members of the association or body or who are represented on the association or body by those members.
 
 1975 No 113 s 121(1)–(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): replaced, on 16 December 2017, by [section 46](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962185) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 102(2): replaced, on 16 December 2017, by [section 46](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962185) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 102(2A): inserted, on 16 December 2017, by [section 46](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962185) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM89951"></a>
 
@@ -8382,6 +8407,8 @@ Material incorporated by reference in a [Part 4](#DLM88433) determination that e
 
 see section 1
 
+<a id="LMS100"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Commerce Amendment Act 1990 and shall be read together with and deemed part of the Commerce Act 1986 (hereinafter referred to as “the principal Act”).
@@ -8389,6 +8416,8 @@ see section 1
 (2) Except as provided in subsection (3), this Act shall come into force on 1 July 1990.
 
 (3) Sections 2(1), (3), (4), (5), and (6), 17, 18, 23, 25, 26 (except subsection (1)(b)), 27, 29, 30, 31, 32, 33, 44, 46, 47, and 48 shall come into force on 1 January 1991.
+
+<a id="LMS101"></a>
 
 #### 48 Transitional provisions in relation to mergers and takeovers
 
@@ -8414,15 +8443,21 @@ see section 1
 
 see section 2
 
+<a id="LMS102"></a>
+
 #### 1 Title
 
 (1) This Act is the [Commerce (Clearance Validation) Amendment Act 2001](../2001/89-commerce-clearance-validation-amendment-act-2001.md#DLM119292).
 
 (2) In this Act, the Commerce Act 1986 is called “the principal Act”.
 
+<a id="LMS103"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS104"></a>
 
 #### 3 Consideration of notices applying for clearance made before 26 May 2001
 
@@ -8443,15 +8478,21 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 see section 2
 
+<a id="LMS105"></a>
+
 #### 1 Title
 
 (1) This Act is the [Commerce Amendment Act 2004](../2004/23-commerce-amendment-act-2004.md#DLM244109).
 
 (2) In this Act, the Commerce Act 1986 is called “the principal Act”.
 
+<a id="LMS106"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS107"></a>
 
 #### 3 Associate members
 
@@ -8474,6 +8515,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 1](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962177)
 
 [Commerce (Cartels and Other Matters) Amendment Act 2017](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090002) (2017 No 40)
 
