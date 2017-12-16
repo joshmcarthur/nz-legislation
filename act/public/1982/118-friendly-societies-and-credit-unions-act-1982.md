@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 1 December 1982
 
@@ -572,13 +572,29 @@ On being satisfied that any amendment of the rules of a registered society or br
 
 #### 26 Amendment of rules by Registrar
 
-(1) Without limiting the responsibilities of any registered society or branch to comply with the provisions of this Act, the Registrar may, if he thinks the rules of a registered society or branch should be amended to comply with any provision of this Act, by notice in writing served personally or by post upon the society or branch, require it within the period specified in the notice to amend the rules in the manner so specified or otherwise in a manner approved by the Registrar.
+(1) Without limiting the responsibilities of any registered society or branch to comply with the provisions of this Act, the Registrar may, if he thinks the rules of a registered society or branch should be amended to comply with any provision of this Act, by notice in writing, require the society or branch within the period specified in the notice to amend the rules in the manner so specified or otherwise in a manner approved by the Registrar.
+
+(1A) A notice under this section may be served on a society or branch by—
+
+- (a) delivering it personally to the society or branch; or
+- (b) sending it by post to the usual or last known address of the society or branch; or
+- (c) emailing it to the society or branch at an email address that is used by the society or branch.
+
+(1B) In the absence of proof to the contrary, a notice that is emailed to a society or branch must be treated as served on the society or branch on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 (2) Subject to this Act, if within the period specified in the notice the society or branch fails to amend the rules as required, the Registrar may himself, by notation upon the registered copy of the rules, amend the rules of the society or branch.
 
 (3) The Registrar shall give a society or branch notice in writing of any amendment effected by him under this section and of the date on which the amendment comes into effect.
 
 Credit Unions Act 1976 s 20 (SA)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 16 December 2017, by [section 68(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962221) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 26(1A): inserted, on 16 December 2017, by [section 68(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962221) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 26(1B): inserted, on 16 December 2017, by [section 68(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962221) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+</details>
 
 <a id="DLM59846"></a>
 
@@ -3855,6 +3871,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 8](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962218)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 9](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971805)
 
