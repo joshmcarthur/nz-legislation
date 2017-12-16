@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 16 December 2017
 
 **Assent:** 17 December 1986
 
@@ -3404,6 +3404,8 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 - (b) to supply to the Commission, or to a person specified in the notice acting on its behalf in accordance with the notice, any document or class of documents specified in the notice; or
 - (c) to appear before the Commission at a time and place specified in the notice to give evidence, either orally or in writing, and supply any document or class of documents specified in the notice.
 
+(1A) A person may appear before the Commission under subsection (1)(c) by audio link or audiovisual link if the Commission and the person agree.
+
 (2) Every person who is required to supply information or documents to the Commission has the same privileges in relation to the supply of the information or documents as witnesses have in any court.
 
 (3) No person is excused from complying with a requirement to supply information or documents, or to appear before the Commission, on the ground that to do so might tend to incriminate the person.
@@ -3411,6 +3413,12 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 (4) A statement made by a person in answer to a question put by or before the Commission is not admissible against the person in criminal proceedings other than proceedings for a charge of perjury against the maker of the statement or in proceedings on a charge of an offence against [section 47J](#DLM97343).
 
 (5) Subsections (3) and (4) prevail over subsection (2).
+
+(6) In this section,—
+
+**audio link** means facilities (for example, telephone facilities) that enable audio communication between the Commission and a person when either or both of them are not physically present at the place specified in the notice
+
+**audiovisual link** means facilities that enable audio and visual communication between the Commission and a person when either or both of them are not physically present at the place specified in the notice.
 
 1986 No 5 [s 98](5-commerce-act-1986.md#DLM89917); 1994 No 143 [s 138(2)](../1994/143-copyright-act-1994.md#DLM346648)
 
@@ -3420,9 +3428,11 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 - Section 47G heading: amended, on 18 December 2013, by [section 38(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM4777852) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 47G(1)(b): amended, on 18 December 2013, by [section 38(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM4777852) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 47G(1)(c): inserted, on 18 December 2013, by [section 38(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM4777852) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 47G(1A): inserted, on 16 December 2017, by [section 63(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM7212802) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 47G(3): inserted, on 18 December 2013, by [section 38(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM4777852) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 47G(4): inserted, on 18 December 2013, by [section 38(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM4777852) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 47G(5): inserted, on 18 December 2013, by [section 38(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM4777852) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 47G(6): inserted, on 16 December 2017, by [section 63(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM7212802) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -3460,12 +3470,15 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 - (b) leaving it at—
   - (i) his or her usual or last known place of residence or business; or
   - (ii) at the address specified by him or her in any notice, application, or other document made, given, or tendered to the Commission under this Act; or
-- (c) posting it by letter addressed to him or her at that place of residence or business or at that address.
+- (c) posting it by letter addressed to him or her at that place of residence or business or at that address; or
+- (d) emailing it to the person at an email address that is used by the person.
 
-(2) If any notice is sent to any person by registered letter, then,—
+(2) If any notice is sent to any person by a service that records delivery, then,—
 
-- (a) unless the contrary is proved, the notice must be treated as having been delivered to him or her when it would have been delivered in the ordinary course of post; and
-- (b) in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
+- (a) unless the contrary is proved, the notice must be treated as having been delivered to him or her when it would have been delivered in the ordinary course of business for that service; and
+- (b) in proving the delivery, it is sufficient to prove that the notice was properly addressed and provided to the service.
+
+(2A) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as received by the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
 
 (3) If the notice is required to be served on an association or body of persons,—
 
@@ -3477,6 +3490,12 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 <details><summary>Amendment history</summary>
 
 - Section 47I: inserted, on 8 July 2003, by [section 15](../2003/31-fair-trading-amendment-act-2003.md#DLM198390) of the Fair Trading Amendment Act 2003 (2003 No 31).
+- Section 47I(1)(c): amended, on 16 December 2017, by [section 64(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962213) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 47I(1)(d): inserted, on 16 December 2017, by [section 64(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962213) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 47I(2): amended, on 16 December 2017, by [section 64(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962213) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 47I(2)(a): amended, on 16 December 2017, by [section 64(4)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962213) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 47I(2)(b): amended, on 16 December 2017, by [section 64(5)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962213) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 47I(2A): inserted, on 16 December 2017, by [section 64(6)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962213) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
 
@@ -4202,6 +4221,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 6](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962210)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971686)
 
