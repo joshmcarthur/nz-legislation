@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 21 December 2017
 
 **Assent:** 17 May 1993
 
@@ -3159,7 +3159,7 @@ the agency cannot reasonably be required to meet the time limit.
 
 #### 103 Notice of adverse action proposed
 
-(1) Subject to subsections (1A) to (2A) and to [section 180C(1)](../2004/50-corrections-act-2004.md#DLM296572) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
+(1) Subject to subsections (1A) to (2A) and to [section 180C(1)](../2004/50-corrections-act-2004.md#DLM1275304) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
 
 - (a) unless that agency has given that individual written notice—
   - (i) specifying particulars of the discrepancy and of the adverse action that it proposes to take; and
@@ -3313,9 +3313,9 @@ and the adverse action shall not be taken until the expiration of those 5 workin
 
 (1) For the purposes of this Part, the Governor-General may from time to time, by Order in Council, make such amendments to [Schedule 4](#DLM298789) as the Governor-General thinks fit.
 
-(2) The power conferred by subsection (1) includes the power to repeal [Schedule 4](#DLM297986) and substitute a new schedule.
+(2) The power conferred by subsection (1) includes the power to repeal [Schedule 4](#DLM298789) and substitute a new schedule.
 
-(3) No order that amends [Schedule 4](#DLM297986) shall be made otherwise than in accordance with the recommendations of the Commissioner.
+(3) No order that amends [Schedule 4](#DLM298789) shall be made otherwise than in accordance with the recommendations of the Commissioner.
 
 ### Avoidance of controls on information matching
 
@@ -4172,7 +4172,7 @@ The person who, immediately before the commencement of this section, was holding
 
 (1) For the purpose of providing superannuation or retiring allowances for the Commissioner or Deputy Commissioner, the Commissioner may, out of the funds of the Commissioner, make payments to or subsidise any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
-(2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Commissioner or the Deputy Commissioner or, as the case may be, becoming an employee of the Commissioner, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Commissioner or the Deputy Commissioner or, as the case may be, to be an employee of the Commissioner; and that Act shall apply to that person in all respects as if that person's service as the Commissioner or the Deputy Commissioner or, as the case may be, as such an employee were Government service.
+(2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Commissioner or the Deputy Commissioner or, as the case may be, becoming an employee of the Commissioner, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to hold office as the Commissioner or the Deputy Commissioner or, as the case may be, to be an employee of the Commissioner; and that Act shall apply to that person in all respects as if that person's service as the Commissioner or the Deputy Commissioner or, as the case may be, as such an employee were Government service.
 
 (3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
@@ -4679,15 +4679,15 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 | *Police records*<br>**Subject** | **Description** | **Access available to** |
 | --- | --- | --- |
-| Details of overseas hearings | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Ministry of Justice<br>Department of Corrections<br>Serious Fraud Office |
+| Details of overseas hearings | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Ministry of Justice<br>Department of Corrections<br>Serious Fraud Office<br>Ministry of Business, Innovation, and Employment (access is limited to obtaining information for the purposes of [section 52](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966496) of the Outer Space and High-altitude Activities Act 2017) |
 | Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to—<br>- (a) obtaining information about parties to offences for the purpose of processing cases before a court:<br>- (b) updating Police records) |
-| Offender identity | Particulars of the identity of persons who have been charged with an offence | Department of Corrections (access is limited to identity details for the purposes of—<br>- (a) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (b) research conducted by the department, and with the limitation that information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned)<br>Ministry of Justice (access is limited to—<br>- (a) identity details for the purposes of—<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned) |
+| Offender identity | Particulars of the identity of persons who have been charged with an offence | Department of Corrections (access is limited to identity details for the purposes of—<br>- (a) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (b) research conducted by the department, and with the limitation that information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned)<br>Ministry of Justice (access is limited to—<br>- (a) identity details for the purposes of—<br>- (i) entering information relating to prosecutions initiated otherwise than by the Police; or<br>- (ii) providing assistance to victims in accordance with the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820); or<br>- (iii) updating an existing database of court proceedings; or<br>- (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned)<br>Ministry of Business, Innovation, and Employment (access is limited to obtaining information for the purposes of [section 52](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966496) of the Outer Space and High-altitude Activities Act 2017) |
 | Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal Justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)) |
 | Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients (within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) [subpart 2](../1998/110-land-transport-act-1998.md#DLM434591) of Part 4A of the Land Transport Act 1998; or<br>- (b) [section 19](../1998/110-land-transport-act-1998.md#DLM434536) of the Land Transport Act 1998<br>Department of Corrections<br>Ministry of Justice |
 | Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | New Zealand Transport Agency<br>Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 | Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
 | Vehicles impounded under [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle | Ministry of Justice (access is limited to giving effect to action taken, under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |
-| Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) [subpart 2](../1998/110-land-transport-act-1998.md#DLM434591) of Part 4A of the Land Transport Act 1998:<br>- (b) carrying out the functions conferred on the Agency by [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (c) carrying out the functions conferred on the Agency by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)<br>Ministry of Justice (access is limited to persons wanted in connection with fines enforcement) |
+| Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—<br>- (a) [subpart 2](../1998/110-land-transport-act-1998.md#DLM434591) of Part 4A of the Land Transport Act 1998:<br>- (b) carrying out the functions conferred on the Agency by [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (c) carrying out the functions conferred on the Agency by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)<br>Ministry of Justice (access is limited to persons wanted in connection with fines enforcement)<br>Ministry of Business, Innovation, and Employment (access is limited to obtaining information for the purposes of [section 52](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966496) of the Outer Space and High-altitude Activities Act 2017) |
 | Missing persons | Particulars concerning persons missing or required to be located | New Zealand Transport Agency (access is limited so as to exclude such particulars as the Police may determine in any case)<br>Ministry of Justice (access is limited to persons required to be located in connection with fines enforcement) |
 | Firearms licences | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) |
 | Protection orders | Details of protection orders made under the Domestic Violence Act 1995 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a protection order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions); or<br>- (e) a public protection order, a prison detention order, or a protective supervision order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001); or<br>- (f) an extended supervision order.<br>Access is for the purpose of managing the offender's sentence, any post-sentence conditions, or any order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) in a manner consistent with any protection order.) |
@@ -4721,6 +4721,9 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 21 December 2017, by [section 93(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966572) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
+- Schedule 5: amended, on 21 December 2017, by [section 93(3)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966572) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
+- Schedule 5: amended, on 21 December 2017, by [section 93(4)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966572) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 - Schedule 5: amended, on 30 December 2014, by [section 30(2)](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5956629) of the Victims' Orders Against Violent Offenders Act 2014 (2014 No 45).
 - Schedule 5: amended, on 12 December 2014, by [section 30(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010251) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Schedule 5: amended, on 12 December 2014, by [section 30(3)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010251) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
@@ -4955,7 +4958,7 @@ A data controller should be accountable for complying with measures which give e
 
 #### Serious Fraud Office Act 1990 (1990 No 51)
 
-*Amendment(s) incorporated in the [Act (s)](../1990/51-serious-fraud-office-act-1990.md#DLM210989).*
+*Amendment(s) incorporated in the [Act(s)](../1990/51-serious-fraud-office-act-1990.md#DLM210989).*
 
 <a id="DLM2536316"></a>
 
@@ -5046,6 +5049,8 @@ Privacy (Information Sharing Agreement between Ministry of Justice and Crown Law
 Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017 (LI 2017/176): [clause 15](../../../secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#DLM7358735)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Outer Space and High-altitude Activities Act 2017 (2017 No 29): [section 93](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966572)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 396](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668), [397](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669)
 
@@ -5201,11 +5206,11 @@ Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2
 
 Education Amendment Act 2006 (2006 No 19): [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
-Privacy Amendment Act 2006 (2006 No 11)
+[Privacy Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) (2006 No 11)
 
 Veterinarians Act 2005 (2005 No 126): [section 102](../2005/126-veterinarians-act-2005.md#DLM364670)
 
-Privacy Amendment Act 2005 (2005 No 80)
+[Privacy Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/80-privacy-amendment-act-2005.md) (2005 No 80)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
@@ -5235,7 +5240,7 @@ Corrections Act 2004 (2004 No 50): [sections 205(2)(a), (3)](../2004/50-correcti
 
 Wine Act 2003 (2003 No 114): [section 126](../2003/114-wine-act-2003.md#DLM223295)
 
-Privacy Amendment Act 2003 (2003 No 94)
+[Privacy Amendment Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/94-privacy-amendment-act-2003.md) (2003 No 94)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
@@ -5253,7 +5258,7 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 
 Land Transfer Regulations 2002 (SR 2002/213): [regulation 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md)
 
-Privacy Amendment Act 2002 (2002 No 73)
+[Privacy Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/73-privacy-amendment-act-2002.md) (2002 No 73)
 
 Citizenship Amendment Act 2002 (2002 No 62): [section 4](../2002/62-citizenship-amendment-act-2002.md#DLM167886)
 
@@ -5283,7 +5288,7 @@ Public Audit Act 2001 (2001 No 10): [section 52](../2001/10-public-audit-act-200
 
 Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md)
 
-Privacy Amendment Act 2000 (2000 No 76)
+[Privacy Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/76-privacy-amendment-act-2000.md) (2000 No 76)
 
 Legal Services Act 2000 (2000 No 42): [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
@@ -5305,9 +5310,9 @@ Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): [section 30](../1998
 
 Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
 
-Privacy Amendment Act 1998 (1998 No 57)
+[Privacy Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/57-privacy-amendment-act-1998.md) (1998 No 57)
 
-Privacy Amendment Act 1997 (1997 No 71)
+[Privacy Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/71-privacy-amendment-act-1997.md) (1997 No 71)
 
 [Privacy (Fifth Schedule) Order 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) (SR 1997/86)
 
