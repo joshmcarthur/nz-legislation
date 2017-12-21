@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 21 December 2017
 
 **Assent:** 4 September 2015
 
@@ -516,6 +516,7 @@ In this Act, unless the context otherwise requires,—
   - (i) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857):
   - (ii) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411):
   - (iii) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+  - (iiia) [Outer Space and High-altitude Activities Act 2017](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966258):
   - (iv) [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001)
 
 **representative**, in relation to a worker, means—
@@ -574,6 +575,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 16 **New Zealand Fire Service**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 16 **regulatory agency** paragraph (h): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 16 **relevant health and safety legislation** paragraph (b)(iiia): inserted, on 21 December 2017, by [section 92(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966569) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 
 </details>
 
@@ -4923,7 +4925,7 @@ A worker participation system developed, agreed, and implemented under [section 
 
 #### 22 Continuation of New Zealand Mining Board of Examiners
 
-(1) The New Zealand Mining Board of Examiners (the **Board**) established under [section 20D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 is continued.
+(1) The New Zealand Mining Board of Examiners (the **Board**) established under [section 20D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992is continued.
 
 (2) A person who, immediately before the commencement of this clause, held office as a member of the Board continues in office on and after that commencement and must be treated as if the person were appointed under [clause 29](#DLM5977480) of Schedule 3 of this Act.
 
@@ -6092,7 +6094,7 @@ In this schedule,—
 
 (1) To the extent that a special advocate is acting in accordance with the requirements of this Act, he or she is not guilty of—
 
-- (a) misconduct within the meaning of [section 7](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366154) or [9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006; or
+- (a) misconduct within the meaning of [section 7](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365705) or [9](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365708) of the Lawyers and Conveyancers Act 2006; or
 - (b) unsatisfactory conduct within the meaning of [section 12](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365712) of that Act.
 
 (2) This schedule applies despite the requirements of any practice rules made and approved under the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
@@ -6450,7 +6452,7 @@ Replace [section 56B(5)](../1992/124-gas-act-1992.md#DLM2942848) with:
 
 #### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
 
-Replace section [CX 24(b)](../2007/97-income-tax-act-2007.md#DLM1513382) with:
+Replace [section CX 24(b)](../2007/97-income-tax-act-2007.md#DLM1513382) with:
 
 > - (b) is aimed at managing risks to health and safety in the workplace as provided under the Health and Safety at Work Act 2015; and
 
@@ -6862,7 +6864,7 @@ In [regulation 16(2)](../../../secondary-legislation/pco-drafted/1999/350-health
 
 In [regulation 17(1)](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299615), replace “place of work must take all practicable steps to develop” with “workplace must, so far as is reasonably practicable, develop”.
 
-Revoke the cross-heading above regulation 19.
+Revoke the cross-heading above [regulation 19](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299620).
 
 Revoke [regulation 19](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299620).
 
@@ -7033,6 +7035,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Outer Space and High-altitude Activities Act 2017 (2017 No 29): [section 92](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966569)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
