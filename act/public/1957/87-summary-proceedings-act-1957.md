@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 21 December 2017
 
 **Assent:** 24 October 1957
 
@@ -77,7 +77,7 @@ Title
 
 **court** means the District Court constituted under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200)
 
-**Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
+**Crown organisation** has the same meaning as in [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
 
 **defendant** means any person charged with an offence; and includes—
 
@@ -111,6 +111,7 @@ Title
 - (ja) [section 235A](../2000/24-employment-relations-act-2000.md#DLM6803822) of the Employment Relations Act 2000; or
 - (ja) [section 74](../2013/53-psychoactive-substances-act-2013.md#DLM5043105) of the Psychoactive Substances Act 2013; or
 - (jb) [section 138](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977110) of the Health and Safety at Work Act 2015; or
+- (jba) [section 82](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966549) of the Outer Space and High-altitude Activities Act 2017; or
 - (jc) [section 153](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888415) of the Fire and Emergency New Zealand Act 2017; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
 
@@ -155,6 +156,7 @@ Title
 - Section 2(1) **infringement notice** first paragraph (ja): inserted, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 2(1) **infringement notice** second paragraph (ja): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **infringement notice** paragraph (jb): inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 2(1) **infringement notice** paragraph (jba): inserted, on 21 December 2017, by [section 91(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966566) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 - Section 2(1) **infringement notice** paragraph (jc): inserted, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement offence**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
@@ -901,7 +903,7 @@ Every summons calling on any person to appear as a witness, and every other docu
 
 #### 30 Translation of documents into Maori language
 
-Where a document is served on any person who is a Maori within the meaning of Te Ture Whenua Maori Act 1993, the provisions of any rules for the time being in force under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) relating to translations of documents served on Maoris shall apply.
+Where a document is served on any person who is a Maori within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), the provisions of any rules for the time being in force under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) relating to translations of documents served on Maoris shall apply.
 
 1927 No 37 s 265; 1952 No 44 s 23
 
@@ -1965,7 +1967,7 @@ Where a document is served on any person who is a Maori within the meaning of Te
 
 **security interest** has the same meaning as in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999, but does not include a lease
 
-**substituted sentence** means a warrant of commitment issued under [section 83(2)(a)](#DLM311891) or [88AE(1)(b)](#DLM4290130) or any sentence imposed under section [88AE(1)(c) to (e)](#DLM4290130)
+**substituted sentence** means a warrant of commitment issued under [section 83(2)(a)](#DLM311891) or [88AE(1)(b)](#DLM4290130) or any sentence imposed under [section 88AE(1)(c) to (e)](#DLM4290130)
 
 **traffic fine** means a fine payable in respect of a traffic offence
 
@@ -7432,23 +7434,33 @@ No summons, sentence, order, bond, warrant, or other document under this Act, an
 
 see section 2
 
+<a id="LMS3762"></a>
+
 #### 1 Title
 
 This Act is the [Summary Proceedings Amendment Act (No 2) 2010](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327100).
+
+<a id="LMS3763"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS3764"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Summary Proceedings Act 1957.
+
+<a id="LMS3765"></a>
 
 #### 5 Criminal process not to be held null or invalid
 
 (1) Nothing done in any court at any time on or after 26 June 2008 and before the date on which this Act comes into force in respect of an offence against section 223(d), 241(c), or 247(c) of the Crimes Act 1961 is a nullity or otherwise invalid only because, at the time it was done, section 223(d), 241(c), or 247(c) (as the case may be) was not referred to in Part 1 of Schedule 1 of the Summary Proceedings Act 1957.
 
 (2) Nothing done in any court at any time on or after 26 June 2008 and before the date on which this Act comes into force in respect of an offence against section 223(d), 241(c), or 247(c) of the Crimes Act 1961 is a nullity or otherwise invalid only because of the operation of section 4 of this Act.
+
+<a id="LMS3766"></a>
 
 #### 6 Section 5 not to apply to certain legal proceedings
 
@@ -7457,122 +7469,41 @@ Section 5 does not apply to the following legal proceedings:
 - (a) any appeal from the decision in *NZ Police v Selwen* (District Court, Hamilton, CRI 2010-019-003388, 21 June 2010, Marshall DCJ); or
 - (b) any other legal proceedings that expressly challenge the validity of a conviction for an offence against section 223(d), 241(c), or 247(c) of the Crimes Act 1961 on the ground that that provision was not referred to in Part 1 of Schedule 1 of the Summary Proceedings Act 1957 at the date of that conviction, if those proceedings were commenced, and contained that ground, before the date on which this Act receives the Royal assent.
 
-**Summary Proceedings Amendment Act 2011**
-
-2011-07-22
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Summary Proceedings Amendment Act 2011](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941).
-
-#### 2 Commencement
-
-(1) The following provisions come into force on the day after the date on which this Act receives the Royal assent:
-
-- (a) section 3:
-- (b) section 17:
-- (c) section 27 (but only to the extent that it relates to section 88B of the Summary Proceedings Act 1957):
-- (d) section 31 (but only to the extent that it relates to section 92I of the Summary Proceedings Act 1957):
-- (e) section 45.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
-
-(3) Any provisions of this Act that are not in force on the expiry of the period of 15 months that starts on the date on which this Act receives the Royal assent come into force (despite subsection (2)) on that expiry.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): sections 4, 6, 10–16, 18–26, 27 (but only to the extent that it relates to section 88A of the Summary Proceedings Act 1957), 28–30, 31 (except as it relates to section 92I of the Summary Proceedings Act 1957), 32–40, 41(2), 42–44, 46, 47, and Schedules 1, 2, and 3 brought into force, on 13 February 2012, by the [Summary Proceedings Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/394-summary-proceedings-amendment-act-2011-commencement-order-2011.md#DLM4118923) (SR 2011/394).
-
-</details>
-
-#### 47 Transitional provisions relating to pre-commencement fines and warrants
-
-(1) The principal Act as amended by this Act applies to the enforcement of any fine whether adjudged, ordered, or deemed to be ordered to be paid before or after the commencement of this Act.
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
 **Crimes Amendment Act (No 3) 2011**
 
 2011-09-19
 
 see section 2
 
+<a id="LMS3770"></a>
+
 #### 1 Title
 
 This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+<a id="LMS3771"></a>
 
 #### 2 Commencement
 
 This Act comes into force 6 months after the date on which it receives the Royal assent.
 
+<a id="LMS3772"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Crimes Act 1961.
 
+<a id="LMS3774"></a>
+
 ## Part 2 Amendments to other enactments and transitional provision
+
+<a id="LMS3773"></a>
 
 #### 12 Transitional provision
 
 (1) The amendments and repeals made by this Act do not apply to any offence committed or alleged to have been committed (in whole or in part) before the commencement of this Act and the principal Act as in force before the commencement of this Act continues to apply to any such offence.
 
 (2) Section 414 of the principal Act has effect (with any necessary modifications) if the date on which the offence was committed cannot be established with sufficient certainty.
-
-**Search and Surveillance Act 2012**
-
-2012-04-05
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500).
-
-#### 2 Commencement
-
-(1) Part 1 and subpart 1 of Part 3 (other than section 49(3) and (4)), and sections 136, 140, 141, 148, 162, 165, 166, 167, 168, 169, 170, 171, 172, 175, 179, 180, 181, 247, 248, 251(3), 325 (other than section 325(4) and (6)), 334(1) and (7), 337(4), 342, 343, 346, 347, 349, 350, 352, 353, 354, 355, and 356 come into force on 18 April 2012.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(3) To the extent that it is not previously brought into force under subsection (2), the rest of this Act comes into force on 1 April 2014.
-
-(4) In this section, **provision** includes any item, or any part of an item, in the Schedule.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
-
-</details>
-
-## Part 1 General provisions
-
-#### 5 Purpose
-
-The purpose of this Act is to facilitate the monitoring of compliance with the law and the investigation and prosecution of offences in a manner that is consistent with human rights values by—
-
-- (a) modernising the law of search, seizure, and surveillance to take into account advances in technologies and to regulate the use of those technologies; and
-- (b) providing rules that recognise the importance of the rights and entitlements affirmed in other enactments, including the New Zealand Bill of Rights Act 1990, the Privacy Act 1993, and the Evidence Act 2006; and
-- (c) ensuring investigative tools are effective and adequate for law enforcement needs.
-
-## Part 5 Amendments, repeals, and miscellaneous provisions
-
-### Subpart 4 Regulation-making powers, transitional provisions, and review provision
-
-### Transitional provisions
-
-#### 349 Transitional provision relating to sections 200A to 200P of Summary Proceedings Act 1957
-
-(1) Despite the repeal of sections 200A to 200P of the Summary Proceedings Act 1957 by this Act,—
-
-- (a) where an application has been made under any of those sections before 18 April 2012, and the application is not finally determined before that date, those sections continue to apply to the application and to any matter or obligation relating to the application in all respects as if this Act (other than this section) had not been enacted; and
-- (b) those sections (except for section 200F) continue to apply to a continuing warrant and to any matter relating to the continuing warrant in all respects as if this Act (other than this section) had not been enacted; and
-- (c) those sections continue to apply to anything done, before 18 April 2012, under section 200G of that Act.
-
-(2) In this section, **continuing warrant** means a tracking device warrant or a warrant for removal of a tracking device issued under sections 200A to 200P of the Summary Proceedings Act 1957—
-
-- (a) before 18 April 2012; or
-- (b) on or after that date on an application made before that date.
 
 **Reprints notes**
 
@@ -7591,6 +7522,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Outer Space and High-altitude Activities Act 2017 (2017 No 29): [section 91](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966566)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
