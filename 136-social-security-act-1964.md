@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 21 December 2017
 
 **Assent:** 4 December 1964
 
@@ -193,7 +193,7 @@ Every person exercising or performing a function, duty or power under this Act m
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
   - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person:
-- (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM5494605), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM367410), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
+- (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM360735), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM367410), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
 - (e) does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
 
 **disability services** has the same meaning as disability support services in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
@@ -942,6 +942,7 @@ and used for paying or reimbursing those costs
 | Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 | [Part 3](#DLM6204898) |
 | Social Security Amendment Act (No 2) 2015 | [Part 4](#DLM6807005) |
 | Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 | [Part 5](#DLM4686044) |
+| Families Package (Income Tax and Benefits) Act 2017, Part 2, subpart 3 | [Part 6](#LMS2976) |
 
 <details><summary>Amendment history</summary>
 
@@ -4763,7 +4764,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 - (a) to take all reasonable steps to ensure that every dependent child aged 3 years or more but less than 5 years and who is not enrolled at and regularly attending a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) is—
   - (i) enrolled in a recognised early childhood education programme (as defined in [section 60RAB(1)](#DLM5470843)); and
-  - (ii) attending that programme to the minimum extent prescribed, or otherwise in the manner prescribed, for the purposes of this subparagraph by regulations made under [section 132](#DLM361628); and
+  - (ii) attending that programme to the minimum extent prescribed, or otherwise in the manner prescribed, for the purposes of this subparagraph by regulations made under [section 132](#DLM365893); and
 - (b) to take all reasonable steps to ensure that every dependent child aged 5 years or more but less than 6 years, and who is not a dependent child in respect of whom the person would qualify for an exemption from some or all of the person's work test obligations on the active teaching out of school grounds in [section 60RAB(2)](#DLM5470843), is—
   - (i) enrolled in a recognised early childhood education programme (as defined in [section 60RAB(1)](#DLM5470843)) and attending that programme to the minimum extent prescribed, or otherwise in the manner prescribed, for the purposes of this subparagraph by regulations made under [section 132](#DLM365893); or
   - (ii) enrolled at a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) and regularly attending that registered school; and
@@ -5131,7 +5132,7 @@ In respect of any period in which a benefit is payable, any officer of the depar
 
 **beneficiary** means a person who was granted the benefit in respect of which a maintenance debt was incurred
 
-**maintenance** has the same meaning as in [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728) of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722)
+**maintenance** has the same meaning as in [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728) of the Family Proceedings Act 1980
 
 **maintenance debt** means any money payable under a maintenance order that was payable to the Consolidated Revenue Account or Crown Bank Account under [section 27F](#DLM361302) (as it existed immediately before its repeal by section 6(1) of the Social Security Amendment Act (No 5) 1991), and unpaid as at the close of 30 June 1992, declared to continue to be payable to the Crown Bank Account as a debt due to the Crown by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993
 
@@ -5911,7 +5912,7 @@ shall be deemed to be $1 a week of income.
 - (b) amend the definitions, in [section 3(1)](#DLM359124), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
 - (c) *\[Repealed\]*
 - (ca) amend [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; and
-- (d) amend [Schedules 3](#DLM366364), [3A](#DLM5494605),[16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM366918), [19](#DLM367136), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM3313169), and [28](#DLM367486)—
+- (d) amend [Schedules 3](#DLM366364), [3A](#DLM360735), [16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM366918), [19](#DLM367136), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM3313169), and [28](#DLM367486)—
 
 by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
@@ -5964,7 +5965,7 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (1) In this section, **CPI** means the consumers price index-all groups published by Statistics New Zealand.
 
-(2) The rates of benefits set out in [Schedules 3](#DLM366364), [3A](#DLM5494605), [4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), and [26](#DLM367410) (other than any rate of incentive payment), and in clause 1 of [Schedule 22](#DLM367163) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+(2) The rates of benefits set out in [Schedules 3](#DLM366364), [3A](#DLM360735), [4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), and [26](#DLM367410) (other than any rate of incentive payment), and in clause 1 of [Schedule 22](#DLM367163) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
 (2A) *\[Repealed\]*
 
@@ -6007,10 +6008,10 @@ Sections 61HA(2A) and (7) repealed; see subs (7)
 
 (1) The Governor-General may by Order in Council, amend the definitions of the terms Area 1, Area 2, and Area 3—
 
-- (a) by adding to any one of those definitions any urban area, urban zone, or area unit of New Zealand (as those terms are from time to time defined by the Government Statistician) that is in Area 4; or
+- (a) by adding to any one of those definitions any urban area, urban zone, or area unit of New Zealand (as those terms were on 26 June 2017 defined by the Government Statistician) that is in Area 4; or
 - (b) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 2 or Area 3 and adding it to the definition of Area 1; or
-- (c) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 3 and adding it to the definition of Area 2; or
-- (d) by making any adjustments that are required to maintain a part of New Zealand within the same accommodation supplement area as a result of any new or altered definition of any urban area, urban zone, or area unit of New Zealand adopted by the Government Statistician.
+- (c) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 3 and adding it to the definition of Area 2.
+- (d) *\[Repealed\]*
 
 (2) [Section 61H(2) and (5)](#DLM362960) applies, with any necessary modifications, to any Order in Council made under subsection (1) as if that order had been made under section 61H(1).
 
@@ -6020,6 +6021,9 @@ Sections 61HA(2A) and (7) repealed; see subs (7)
 
 - Section 61I: inserted, on 1 October 1996, by section 2 of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Section 61I(1): replaced, on 1 April 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61I(1)(a): amended, on 21 December 2017, by [section 72(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512456) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 61I(1)(c): amended, on 21 December 2017, by [section 72(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512456) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 61I(1)(d): repealed, on 21 December 2017, by [section 72(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512456) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 61I(2): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 61I(3): inserted, on 1 April 2005, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -6588,7 +6592,7 @@ and that the person would otherwise have been entitled to receive a disability a
 
 **home-based disability support services** means disability services supplied to a person, being services in relation to the person's domestic affairs (other than medical services, personal care services, attendant care services, and relief care services) that support and allow the person to remain in his or her home and are of a kind that are funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
-**income** has the same meaning as in section 3(1); but includes—
+**income** has the same meaning as in [section 3(1)](#DLM359124); but includes—
 
 - (a) any benefit or allowance received under or pursuant to—
   - (i) this Act or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
@@ -7609,7 +7613,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 (9) Nothing in subsections (2) to (8) applies to the following:
 
 - (a) New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
-- (b) veterans' pensions payable under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014:
+- (b) veterans' pensions payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014:
 - (c) entitlements pursuant to an agreement or convention that is given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 <details><summary>Amendment history</summary>
@@ -8228,7 +8232,7 @@ but does not include—
 
 #### 80C Effect of work test on entitlement to supplementary benefits and on spouses or partners
 
-(1) A person is not entitled to receive an emergency benefit under [section 61](#DLM362536), or an accommodation supplement under [section 61EA](#DLM362856), or temporary additional support under [section 61G](#DLM362924) or a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the [Social Security (Working for Families) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md), while—
+(1) A person is not entitled to receive an emergency benefit under [section 61](#DLM362536), or an accommodation supplement under [section 61EA](#DLM362856), or temporary additional support under [section 61G](#DLM362924) or a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004, while—
 
 - (a) the person is subject to a non-entitlement period; or
 - (b) the person is subject to a stand down under [section 80BA](#DLM364384); or
@@ -8247,7 +8251,7 @@ but does not include—
 - Section 80C(1): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 80C(1)(c): replaced, on 1 July 2001, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80C(1)(c): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80C(1A): inserted, on 1 July 1993, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 80C(1A): inserted, on 1 July 1993, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 80C(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80C(2): amended, on 1 April 1997, by section 36(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80C(2): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
@@ -8696,7 +8700,7 @@ The following payments or other sums are debts due to the Crown:
 (2) Debts referred to in [section 85A(b)](#DLM364804) (conditional or provisional benefit that person is liable to repay) include the following:
 
 - (a) an amount directed to be repayable under [section 60H(6)(b)](#DLM362182) (voluntary unemployment or loss of employment through misconduct, etc):
-- (b) an amount the person granted a benefit is liable to repay under [section 61CC(2)(a)](#DLM362580) (granting of emergency benefits during epidemic in New Zealand), and to which [section 85A(b)](#DLM364857) applies in accordance with section 61CC(2)(b):
+- (b) an amount the person granted a benefit is liable to repay under [section 61CC(2)(a)](#DLM362580) (granting of emergency benefits during epidemic in New Zealand), and to which [section 85A(b)](#DLM364804) applies in accordance with section 61CC(2)(b):
 - (c) an amount recoverable under [section 80BB(5)](#DLM364394) (delayed redundancy and retirement payments):
 - (d) an amount recoverable under [section 80BC(3)](#DLM364398) (seasonal workers made redundant after benefit commences):
 - (e) an amount the person participating in approved activities is liable to repay under [section 123B](#DLM365457) (effect of participation in certain activities on non-entitlement period).
@@ -8706,7 +8710,7 @@ The following payments or other sums are debts due to the Crown:
 - (a) an amount recoverable under [section 68A(5)](#DLM363168) (special provisions applying to insurance payments):
 - (b) an amount recoverable under [section 71(1)(b)](#DLM363707) (special provisions where compensation or damages recoverable by applicant).
 
-(4) Debts referred to in [section 85A(e)](#DLM364496) (debt due to the Crown) include the following:
+(4) Debts referred to in [section 85A(e)](#DLM364804) (debt due to the Crown) include the following:
 
 - (a) an excess amount recoverable under [section 86(3)](#DLM364809) (recovery from spouse or partner who makes false statement to or otherwise misleads department of excess amount beneficiary obtained):
 - (b) an excess amount recoverable under [section 86(4)](#DLM364809) (recovery from estate of deceased beneficiary of excess amount beneficiary obtained):
@@ -9116,7 +9120,7 @@ Every person commits an offence and shall be liable on conviction to a fine not 
 <details><summary>Amendment history</summary>
 
 - Section 86G: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 86G(1): amended, on 1 April 2004, by section [91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 86G(1): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 86G(2): replaced, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 86G(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -9197,7 +9201,7 @@ that person shall be liable to pay to the department a penalty calculated as fol
 
 #### 86K Validation of benefit payments and other payments in respect of certain children in care
 
-(1) This section applies to any payment before the commencement of this section of a benefit or other assistance under this Act to a person in respect of a child who is a dependent child within the meaning of paragraph (c) of the definition of that term in [section 3(1)](#DLM365475) (as that definition was substituted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010).
+(1) This section applies to any payment before the commencement of this section of a benefit or other assistance under this Act to a person in respect of a child who is a dependent child within the meaning of paragraph (c) of the definition of that term in [section 3(1)](#DLM359124) (as that definition was substituted by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010).
 
 (2) The payment must be taken to be, and to always have been, as valid and authorised as if that definition were in force, and applied in respect of the payment, when it was made.
 
@@ -10842,7 +10846,7 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 
 - (a) in the case of a first failure of that kind in a 12-month period, the person undertakes in a manner that is satisfactory to the chief executive that the person will not use controlled drugs (except any use of a particular controlled drug that is lawfully prescribed, and only the dosage of that particular controlled drug that is lawfully prescribed, for the person by a health practitioner):
 - (b) in the case of a second failure of that kind in a 12-month period, the person undertakes in a manner that is satisfactory to the chief executive to do both of the following:
-  - (i) to pass a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM365432), and to do so within 25 working days after the date of the person's undertaking; and
+  - (i) to pass a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM5523114), and to do so within 25 working days after the date of the person's undertaking; and
   - (ii) to provide evidence that satisfies the chief executive that the person has passed a drug test of that kind, and to do so within 30 working days after the date of the person's undertaking.
 
 (4) The calculation of the number of failures for the purposes of subsection (3) is independent and separate from, and therefore does not affect, the calculation (in accordance with [section 119](#DLM365408)) of the number of failures for the purposes of [section 117](#DLM365398).
@@ -10850,8 +10854,8 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 (5) The department must take reasonable and appropriate steps to make a person who has given an undertaking in accordance with subsection (3)(b) aware of the following matters:
 
 - (a) the consequences of failing to comply with the undertaking; and
-- (b) the location of a drug testing provider that the person can use to undertake a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM365432); and
-- (c) that the actual and reasonable costs charged by the provider for performing, on 1 occasion only within the period, a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM365432) are paid by the department, but are also recoverable from the person as a debt due to the Crown for the purposes of [section 85A(e)](#DLM364804).
+- (b) the location of a drug testing provider that the person can use to undertake a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM5523114); and
+- (c) that the actual and reasonable costs charged by the provider for performing, on 1 occasion only within the period, a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM5523114) are paid by the department, but are also recoverable from the person as a debt due to the Crown for the purposes of [section 85A(e)](#DLM364804).
 
 <details><summary>Amendment history</summary>
 
@@ -11204,7 +11208,7 @@ Without limiting the general power to make regulations conferred by [section 132
 
 (2A) [Sections 81](#DLM364431), [86](#DLM364809), and [86AA](#DLM6203400), as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
 
-- (a) as if it were made by way of benefit under [Parts 1A to 1P](#DLM1001030); and
+- (a) as if it were made by way of benefit under [Parts 1A to 1P](#DLM5468363); and
 - (b) as if the person to whom it was made were a beneficiary entitled to a benefit of the amount (if any) that, in the chief executive's opinion, would have been payable if (as the case may be)—
   - (i) the fraud had not occurred; or
   - (ii) the false statement had not been made; or
@@ -11275,7 +11279,7 @@ Without limiting the general power to make regulations conferred by [section 132
 - (a) by the preferred supplier; and
 - (b) for purchase by beneficiaries, other persons identified by the department, or both.
 
-(4) **Goods or services**, in this section and in [sections 69C(7B)](#DLM363181), [82(6AB) and (6G)](#DLM364441), and [124(1BB)](#DLM365476), includes goods and services.
+(4) **Goods or services**, in this section and in [sections 69C(7B)](#DLM363196), [82(6AB) and (6G)](#DLM364441), and [124(1BB)](#DLM365476), includes goods and services.
 
 (5) The Minister may, from time to time, give to the chief executive under [section 5](#DLM360741) general or special directions setting out transitional or savings provisions that apply—
 
@@ -11498,7 +11502,7 @@ The chief executive must ensure that there are published, no later than 1 Octobe
 
 #### 125H Operation of certain provisions to be reviewed after 3 years
 
-(1) Promptly after the expiration of 3 years after the commencement of [section22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012, the chief executive must conduct a review of the operation of [sections 123F](#DLM4649331), [125C](#DLM4686004), and [125D](#DLM4686009) for consistency with the general legislation then in force relating to the privacy of personal information.
+(1) Promptly after the expiration of 3 years after the commencement of [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012, the chief executive must conduct a review of the operation of [sections 123F](#DLM4649331), [125C](#DLM4686004), and [125D](#DLM4686009) for consistency with the general legislation then in force relating to the privacy of personal information.
 
 (2) In conducting the review, the chief executive must consult—
 
@@ -12388,7 +12392,7 @@ Without limiting the general power to make regulations conferred by [section 132
 - (b) provisions prescribing for the purposes of [section 75B(2)(a)(iii)](#DLM5475102) or, as the case requires, section 75B(2)(b)(ii), classes, descriptions, or kinds of beneficiary excluded from the operation of all of the provisions of section 75B, and who are therefore **excluded beneficiaries** for the purposes of section 75B(3) to (6) or, as the case requires, section 75B(7) and (8):
 - (c) provisions for any other matters contemplated by [section 75B](#DLM5475102), necessary for its administration, or necessary for giving it full effect.
 
-(2) Nothing in this section limits [section 132](#DLM366001).
+(2) Nothing in this section limits [section 132](#DLM365893).
 
 <details><summary>Amendment history</summary>
 
@@ -14551,14 +14555,14 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 For the purposes of this schedule,—
 
-**Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
+**Area 1** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician):
 
 |  |
 | --- |
 | Central Auckland urban zone |
 | Northern Auckland urban zone |
 
-**Area 2** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
+**Area 2** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician):
 
 |  |
 | --- |
@@ -14610,7 +14614,7 @@ For the purposes of this schedule,—
 | Wellsford urban area |
 | Western Auckland urban zone |
 
-**Area 3** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
+**Area 3** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician):
 
 |  |
 | --- |
@@ -14692,8 +14696,11 @@ For the purposes of this schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 18 Part 1 clause 1 **Area 1**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 1**: amended, on 21 December 2017, by [section 73](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512457) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Schedule 18 Part 1 clause 1 **Area 2**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 2**: amended, on 21 December 2017, by [section 73](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512457) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Schedule 18 Part 1 clause 1 **Area 3**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 3**: amended, on 21 December 2017, by [section 73](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512457) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Schedule 18 Part 1 clause 1 **Area 4**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 1 **Auckland**: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 1 **base rate**: amended, on 20 May 2010, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
@@ -14939,7 +14946,7 @@ In determining the base rate in relation to a person in respect of any period th
 
 ## Schedule 22 Rates of benefits payable to long-term hospital patients
 
-[s 75(3)](#DLM363920), [(4)](#DLM363920)
+[s 75(3), (4)](#DLM363920)
 
 <details><summary>Amendment history</summary>
 
@@ -15603,7 +15610,7 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 (7) Subclause (6) applies to a person even if the benefit in subclause (6)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under [section 117](#DLM365398) or another provision of this Act, but in that case no sole parent support to which the person is transferred by subclause (8) commences until the suspension or reduction would have ended, or the benefit in subclause (6)(a) or (b) would otherwise have become payable again.
 
-(8) A person to whom subclause (6) applies is, subject to subclauses (7) and (13) to (18) and to a review under [section 81](#DLM364431), entitled to sole parent support at the appropriate rate in [Schedule 3A](#DLM5514430) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+(8) A person to whom subclause (6) applies is, subject to subclauses (7) and (13) to (18) and to a review under [section 81](#DLM364431), entitled to sole parent support at the appropriate rate in [Schedule 3A](#DLM5494605) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
 - (a) on 15 July 2013, if subclause (6)(a) applies to the person; or
 - (b) at the end of the stand down period referred to in subclause (6)(b).
@@ -15718,7 +15725,7 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 (9) Subclause (8) applies to a person even if the benefit in subclause (8)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (10) commences until the suspension or reduction would have ended, or the benefit in subclause (8)(a) or (b) would otherwise have become payable again.
 
-(10) A person to whom subclause (8) applies is, subject to subclauses (9) and (11) to (14) and to a review under section 81, entitled to a supported living payment under [section 40B](#DLM361695) at the appropriate rate in [Schedule 6](#DLM5502387) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+(10) A person to whom subclause (8) applies is, subject to subclauses (9) and (11) to (14) and to a review under section 81, entitled to a supported living payment under [section 40B](#DLM361695) at the appropriate rate in [Schedule 6](#DLM366525) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
 - (a) on 15 July 2013, if subclause (8)(a) applies to the person; or
 - (b) at the end of the stand down period referred to in subclause (8)(b).
@@ -15875,7 +15882,7 @@ The repeal of subsections (1B) to (1D) of [section 61](#DLM362536) (effected on 
 
 #### 9 Social Security (Jobseeker Support—Medical Examinations) Regulations 2010
 
-The Social Security (Jobseeker Support—Medical Examinations) Regulations 2010, as renamed and amended on 15 July 2013 by the [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), after 14 July 2013—
+The [Social Security (Jobseeker Support—Medical Examinations) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/259-social-security-sickness-benefitmedical-examinations-regulations-2010.md), as renamed and amended on 15 July 2013 by the [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), after 14 July 2013—
 
 - (a) must be treated as if they specify a kind of health practitioner for the purposes of [section 88E(2)(d)](#DLM5478532); and
 - (b) may be further amended, revoked, or revoked and replaced, accordingly.
@@ -16047,7 +16054,7 @@ Nothing in [section 74AA(1)(c)](#DLM363796) (as replaced on 15 July 2013) applie
 | **Column 1**<br>**Former benefit or amount** | **Column 2**<br>**New benefit or amount** |
 | --- | --- |
 | Widow's benefit under, or under section 21 of, this Act, and payable to a person with 1 or more dependent children | Sole parent support under [section 20D](#DLM5468358) (if the person has a dependent child aged under 14 years) |
-| Widow's benefit under, or under section 21 of, this Act, and payable to a person with no, or with 1 or more, dependent children | Jobseeker support under section 88B (if the person has no dependent child aged under 14 years) |
+| Widow's benefit under, or under section 21 of, this Act, and payable to a person with no, or with 1 or more, dependent children | Jobseeker support under [section 88B](#DLM5478527) (if the person has no dependent child aged under 14 years) |
 | Domestic purposes benefit under section 27B, or payable to a person with 1 or more dependent children | Sole parent support under [section 20D](#DLM5468358) (if the person has a dependent child aged under 14 years) |
 | Domestic purposes benefit under section 27B, or payable to a person with 1 or more dependent children | Jobseeker support under [section 88B](#DLM5478527) (if the person has no dependent child aged under 14 years) |
 | Domestic purposes benefit under section 27C, or payable to a person, or to a woman alone, with no dependent children | Jobseeker support under [section 88B](#DLM5478527) |
@@ -16299,17 +16306,58 @@ Nothing in [section 74AA(1)(c)](#DLM363796) (as replaced on 15 July 2013) applie
 
 </details>
 
+<a id="LMS2976"></a>
+
+## Part 6 Families Package (Income Tax and Benefits) Act 2017: accommodation supplement areas
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 Part 6: inserted, on 21 December 2017, by [section 74](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512461) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS2972"></a>
+
+#### 27 Parts of New Zealand taken to be as defined on 26 June 2017
+
+(1) This clause applies to—
+
+- (a) a part of New Zealand that is any urban area, urban zone, or area unit of New Zealand referred to in Part 1K or Schedule 18; and
+- (b) the period starting on 26 June 2017 and ending on the day after the date on which the [Families Package (Income Tax and Benefits) Act 2017](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512301) receives the Royal assent.
+
+(2) That part of New Zealand must for that period be—
+
+- (a) taken to be that part of New Zealand as on 26 June 2017 defined by the Government Statistician; and
+- (b) taken never to have been later redefined by the Government Statistician.
+
+<a id="LMS2975"></a>
+
+#### 28 Continuation of Budget 2017 order
+
+(1) This clause applies to—
+
+- (a) the amendments made by the [Families Package (Income Tax and Benefits) Act 2017](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512301), on the day after the date on which that Act receives the Royal assent, to [section 61I(1)](#DLM362991) (for example, the repeal of section 61I(1)(d)) (the **amendments**); and
+- (b) the [Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) (the **order**).
+
+(2) Despite the amendments, the area alterations made by the order continue, and continue to commence as provided in clause 2 of the order.
+
 **Social Security Amendment Act 1972**
 
 1972-10-20
 
 20 October 1972
 
+<a id="LMS2550"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Social Security Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
+<a id="LMS2552"></a>
+
 ## Part 1 Monetary benefits
+
+<a id="LMS2551"></a>
 
 #### 6 Repealing provisions relating to income exemption where application for age benefit deferred
 
@@ -16325,11 +16373,17 @@ This Act may be cited as the [Social Security Amendment Act 1972](https://github
 
 14 November 1973
 
+<a id="LMS2553"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Social Security Amendment Act 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
+<a id="LMS2555"></a>
+
 ## Part 1 Monetary benefits
+
+<a id="LMS2554"></a>
 
 #### 6 Domestic purposes benefits
 
@@ -16350,11 +16404,17 @@ This Act may be cited as the [Social Security Amendment Act 1973](https://github
 
 10 October 1975
 
+<a id="LMS2556"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Social Security Amendment Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/123-social-security-amendment-act-1975.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
+<a id="LMS2558"></a>
+
 ## Part 3 General provisions
+
+<a id="LMS2557"></a>
 
 #### 25 Payment of supplementary assistance may be deemed to be an advance
 
@@ -16376,9 +16436,13 @@ This Act may be cited as the [Social Security Amendment Act 1975](https://github
 
 11 October 1978
 
+<a id="LMS2559"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Social Security Amendment Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS2560"></a>
 
 #### 16 Additional benefit
 
@@ -16404,6 +16468,8 @@ This Act may be cited as the [Social Security Amendment Act 1978](https://github
 
 see section 1
 
+<a id="LMS2561"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150).
@@ -16420,7 +16486,11 @@ see section 1
 
 </details>
 
+<a id="LMS2565"></a>
+
 ## Part 16 Transitional and savings provisions
+
+<a id="LMS2562"></a>
 
 #### 253 No liability to pay financial support under this Act until 1 July 1992
 
@@ -16433,6 +16503,8 @@ Notwithstanding section 1(3)—
 in respect of any period before 1 July 1992, and every provision of this Act shall be read accordingly.
 
 ### Enforcement of liable parent contributions payable before 1 July 1992
+
+<a id="LMS2564"></a>
 
 #### 256 Savings in respect of outstanding liable parent contributions
 
@@ -16458,9 +16530,13 @@ in respect of any liable parent contributions assessed under that Act which are 
 
 30 June 1993
 
+<a id="LMS2566"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Social Security Amendment Act (No 3) 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS2567"></a>
 
 #### 5 Abolition of miners' benefits
 
@@ -16474,11 +16550,15 @@ This Act may be cited as the [Social Security Amendment Act (No 3) 1993](https:/
 
 </details>
 
+<a id="LMS2568"></a>
+
 #### 9 Maintenance payable to Crown
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Notwithstanding the repeal of section 27F of the principal Act by section 6(1) of the Social Security Amendment Act (No 5) 1991, it is hereby declared that any money payable under a maintenance order that was payable to the Consolidated Revenue Account or Crown Bank Account under that section (before its repeal), and unpaid as at the close of 30 June 1992, shall continue to be payable to the Crown Bank Account as a debt due to the Crown.
+
+<a id="LMS2569"></a>
 
 #### 15 Financial means assessment of people requiring residential care disability service
 
@@ -16497,6 +16577,8 @@ shall be deemed to remain in force and to be an agreement to repay any amount of
 - Section 15(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
+
+<a id="LMS2570"></a>
 
 #### 28 Welfare programmes
 
@@ -16518,11 +16600,15 @@ before the commencement of this section, is hereby validated and declared to hav
 
 see section 1(2)
 
+<a id="LMS2571"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Social Security Amendment Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on the day after the day on which it receives the Royal assent.
+
+<a id="LMS2579"></a>
 
 #### 8 Transitional provisions
 
@@ -16560,6 +16646,8 @@ shall have the total rate of payment that is made to him or her under that accom
 
 </details>
 
+<a id="LMS2580"></a>
+
 #### 9 Savings
 
 (1) Subject to subsection (2), every decision or determination of the chief executive made before 1 January 1994 in assessing or deciding not to assess any debt insurance payment or health or disability insurance payment or income-related insurance payment, as the case may be, as income for any purpose under the principal Act is hereby confirmed and declared to be and always to have been valid.
@@ -16584,11 +16672,15 @@ shall have the total rate of payment that is made to him or her under that accom
 
 see section 1(2)
 
+<a id="LMS2581"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Social Security Amendment Act 1996, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in sections 2(8), 25(2), 27(2), 29(2), 31(2), 32(5), 38(2), 39(2), 40(3), 41(2), 45(3), and 46(2), this Act shall come into force on 1 April 1997.
+
+<a id="LMS2583"></a>
 
 #### 21 Transitional provisions
 
@@ -16602,6 +16694,8 @@ see section 1(2)
 (3) The spouse of a person referred to in subsection (1) shall be entitled to have applied to him or her the provisions of section 60L of the principal Act as it was in force before its repeal and substitution by this Act.
 
 (4) In subsection (1), **benefit** means an unemployment benefit, a job search allowance, or an independent youth benefit.
+
+<a id="LMS2584"></a>
 
 #### 32 Abolition of transition to work allowance
 
@@ -16622,9 +16716,13 @@ see section 1(2)
 
 1 July 1996
 
+<a id="LMS2585"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the Social Security Amendment Act (No 3) 1996, and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS2586"></a>
 
 #### 2 Abolishing special married rate of training benefit
 
@@ -16636,6 +16734,8 @@ This Act may be cited as the Social Security Amendment Act (No 3) 1996, and shal
 - (b) until the earlier of—
   - (i) the date on which the person is no longer entitled to a training benefit or to that rate of benefit; or
   - (ii) the end of the period the benefit is payable for, as determined under section 60C(1) of the principal Act.
+
+<a id="LMS2587"></a>
 
 #### 3 Abolition of power to make advances to beneficiaries and war pensioners for repair or maintenance of home, etc
 
@@ -16659,6 +16759,8 @@ This Act may be cited as the Social Security Amendment Act (No 3) 1996, and shal
 
 </details>
 
+<a id="LMS2588"></a>
+
 #### 4 Transitional arrangements for advances
 
 Notwithstanding section 3, the chief executive may make an advance under section 125 of the principal Act, as if that section was still in force, if—
@@ -16678,11 +16780,15 @@ Notwithstanding section 3, the chief executive may make an advance under section
 
 see section 1(2)
 
+<a id="LMS2589"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Social Security Amendment Act (No 4) 1997, and is part of the Social Security Act 1964 (“the principal Act”).
 
 (2) This Act comes into force on the day after the date on which it receives the Royal assent, except for sections 9, 11, 13, 14, 15, 18, 20(1), 28, and 30.
+
+<a id="LMS2590"></a>
 
 #### 7 Procedure on appeal
 
@@ -16691,6 +16797,8 @@ see section 1(2)
 (3) The provisions of sections 12K, 12M, 12O, and 12P of the principal Act apply, without modification (except for the new subsection (1C) substituted by subsection (1)), to every appeal under section 12J of the principal Act that was lodged, and has not been dealt with, before this section comes into force.
 
 (4) *Amendment(s) incorporated in the Act(s).*
+
+<a id="LMS2591"></a>
 
 #### 11 New sections substituted
 
@@ -16707,6 +16815,8 @@ is determined by the law in force immediately before 1 January 1998.
 
 (5) This section comes into force on 1 January 1998.
 
+<a id="LMS2592"></a>
+
 #### 13 New sections substituted
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -16717,11 +16827,15 @@ is determined by the law in force immediately before 1 January 1998.
 
 (4) This section comes into force on 1 January 1998.
 
+<a id="LMS2593"></a>
+
 #### 23 Deduction notices for debts
 
 (1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Section 86A(1A) of the principal Act (as inserted by subsection (2)) applies to all debts to the Crown recoverable under the principal Act, whether or not the Limitation Act 1950 prevented recovery of the debt by civil action in a court of law before the coming into force of this section.
+
+<a id="LMS2594"></a>
 
 #### 24 Money payable out of Crown Bank Account
 
@@ -16735,19 +16849,27 @@ is determined by the law in force immediately before 1 January 1998.
 
 see section 2
 
+<a id="LMS2595"></a>
+
 #### 1 Short Title
 
 (1) This Act is the Social Security (Personal Development and Employment) Amendment Act 2002.
 
 (2) In this Act, the Social Security Act 1964 is called “the principal Act”.
 
+<a id="LMS2598"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS2596"></a>
 
 #### 2 Commencement
 
 (1) Sections 4(2) to (6), 6 to 8, 11, 14, 15(1), 25, 30, 32, and 37 and the Schedule come into force on 10 March 2003.
 
 (2) Except as provided in section 23(1), the rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<a id="LMS2597"></a>
 
 #### 3 Purpose
 
@@ -16758,13 +16880,19 @@ The purpose of this Act is—
 - (c) to amend the provisions of the principal Act relating to the establishment and recovery of debts; and
 - (d) to make miscellaneous amendments to the principal Act.
 
+<a id="LMS2605"></a>
+
 ## Part 3 Transitional provisions, amendments affecting principal Act, and consequential amendments to other enactments
 
 ### Transitional provisions
 
+<a id="LMS2600"></a>
+
 #### 31 Transitional provisions relating to review of decisions
 
 No application for a review made under section 10A of the principal Act before the commencement of section 5 of this Act is invalid by reason that the decision to which the application relates was made under a delegation pursuant to an enactment or authority (other than an enactment referred to in section 10A(1) of the principal Act as it read before the commencement of section 5 of this Act).
+
+<a id="LMS2601"></a>
 
 #### 32 Transitional provisions for cessation of work testing for certain benefits
 
@@ -16788,6 +16916,8 @@ No application for a review made under section 10A of the principal Act before t
 
 (5) Nothing in subsection (4) limits the application of section 80BA of the principal Act.
 
+<a id="LMS2602"></a>
+
 #### 33 Transitional provision relating to mode of ascertaining annual income for benefit purposes
 
 (1) For the purpose of determining the validity of any determination or purported determination made under section 64(2A) of the principal Act on or after 31 July 1996 but before the date on which section 13 of this Act comes into force, section 64 of the principal Act must be read as if it had incorporated the amendments made by section 13 of this Act on and after 1 July 1996.
@@ -16805,6 +16935,8 @@ No application for a review made under section 10A of the principal Act before t
 - (b) an appeal under section 12J, section 12Q, or section 12R of the principal Act:
 - (c) any other proceedings.
 
+<a id="LMS2603"></a>
+
 #### 34 Transitional provision relating to reviewing of payments made in excess of authorised rates
 
 (1) Subsection (2) applies to any sum that the chief executive has, before the commencement of this section, determined is recoverable under any of section 86(1) to (1D) of the principal Act.
@@ -16812,6 +16944,8 @@ No application for a review made under section 10A of the principal Act before t
 (2) Section 86(9A) of the principal Act, as it read before the commencement of section 22 of this Act, continues to apply to any sum to which this subsection applies as if section 22 of this Act had not been enacted.
 
 (3) This section overrides section 35.
+
+<a id="LMS2604"></a>
 
 #### 35 Transitional provision relating to recovery of debt
 
@@ -16826,11 +16960,15 @@ If, immediately before the commencement of this section, any amount is recoverab
 
 see section 2
 
+<a id="LMS2606"></a>
+
 #### 1 Title
 
 (1) This Act is the Social Security (Working for Families) Amendment Act 2004.
 
 (2) In this Act the Social Security Act 1964 is called “the principal Act”.
+
+<a id="LMS2607"></a>
 
 #### 2 Commencement
 
@@ -16846,6 +16984,8 @@ see section 2
 
 (6) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
+<a id="LMS2608"></a>
+
 #### 3 Purpose
 
 The purpose of this Act is to—
@@ -16855,11 +16995,15 @@ The purpose of this Act is to—
 - (c) take steps towards simplifying the benefit system and making it easier to understand (for example, by introducing a new benefit rate structure for families):
 - (d) make related amendments to the Social Security Act 1964.
 
+<a id="LMS2609"></a>
+
 #### 20 Amendments to various schedules
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) and Schedule 2 are subject to any Order in Council made under section 61H of the principal Act amending 1 or more of the schedules referred to in subsection (1) that comes into force on 1 April 2005.
+
+<a id="LMS2610"></a>
 
 #### 22 New Schedule 31 added to principal Act
 
@@ -16868,6 +17012,8 @@ The purpose of this Act is to—
 (2) Subsection (1) and Schedule 4 are subject to any Order in Council made under section 61H of the principal Act amending Schedule 31 that comes into force on 1 April 2005.
 
 ### Transitional provisions
+
+<a id="LMS2613"></a>
 
 #### 23 Savings in respect of existing special benefits
 
@@ -16889,9 +17035,13 @@ The purpose of this Act is to—
 
 (5) In this section, **former section 61G**, means section 61G of the principal Act as it read immediately before the commencement of this section.
 
+<a id="LMS2614"></a>
+
 #### 24 Savings in respect of income assessments
 
 For the purpose of determining the validity of any income assessment, the principal Act must be read as if the definition of income in section 3(1) of the principal Act at all material times contained paragraph (f)(xviii) (as inserted by section 4 of this Act).
+
+<a id="LMS2615"></a>
 
 #### 25 Transitional arrangements for financially disadvantaged persons
 
@@ -16914,17 +17064,25 @@ For the purpose of determining the validity of any income assessment, the princi
 
 see section 2
 
+<a id="LMS2616"></a>
+
 #### 1 Title
 
 (1) This Act is the Social Security (Long-term Residential Care) Amendment Act 2004.
 
 (2) In this Act, the Social Security Act 1964 is called “the principal Act”.
 
+<a id="LMS2619"></a>
+
 ## Part 1 Preliminary
+
+<a id="LMS2617"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 July 2005.
+
+<a id="LMS2618"></a>
 
 #### 3 Purpose
 
@@ -16944,9 +17102,13 @@ The purpose of this Act is to amend, consolidate, and clarify provisions relatin
 
 </details>
 
+<a id="LMS2632"></a>
+
 ## Part 2 Amendments to principal Act
 
 ### Transitional provisions
+
+<a id="LMS2627"></a>
 
 #### 7 Definitions used for purpose of transitional provisions
 
@@ -16958,11 +17120,15 @@ In this section and sections 8 to 11,—
 
 **section 69F** means section 69F of the principal Act as it read immediately before its repeal by this Act.
 
+<a id="LMS2628"></a>
+
 #### 8 Assessment as needing residential care disability services indefinitely to be treated as needs assessment under section 137
 
 (1) Every person who, immediately before the commencement date, had been notified as being, or had been treated as having been, assessed as requiring residential care disability services indefinitely (as referred to in section 69F(1)) must, on and after the commencement date, be treated as a person who has been needs assessed under section 137 of the principal Act as requiring long-term residential care in a hospital or rest home indefinitely.
 
 (2) If an assessment has been conducted for the purposes of section 69F before the commencement date, but the result has not been determined, or has been determined but not notified by that date, that needs assessment must be determined, and its outcome notified to the person, as if it were a needs assessment conducted under section 137 of the principal Act.
+
+<a id="LMS2629"></a>
 
 #### 9 Financial means assessment under section 69F to be treated as means assessment under Part 4 of principal Act
 
@@ -16972,6 +17138,8 @@ In this section and sections 8 to 11,—
 
 (3) A financial means assessment conducted under section 69F may be reviewed under section 150 of the principal Act as if it were a means assessment conducted under Part 4 of that Act, in which case any new means assessment must be conducted in accordance with sections 146 and 147 of the principal Act, and Part 4 and Schedule 27 of that Act apply.
 
+<a id="LMS2630"></a>
+
 #### 10 Exempt persons and elderly victims of crime
 
 (1) Until regulations are made under section 155 of the principal Act that define the classes of exempt person, and that identify how a person is to be assessed as being an elderly victim of crime, every person who, immediately before the commencement date, was treated as an exempt person or an elderly victim of crime must continue to be so treated.
@@ -16979,6 +17147,8 @@ In this section and sections 8 to 11,—
 (2) If, as a result of regulations referred to in subsection (1), a person who was previously treated as an exempt person or an elderly victim of crime is found not to be an exempt person or elderly victim of crime (as the case may be), no refund may be sought from that person of any payment made by a funder in respect of the person before the regulations came into force, unless the refund relates to something other than the person's status as an exempt person or elderly victim of crime.
 
 (3) If, as a result of regulations referred to in subsection (1), a person who was previously not treated as an exempt person or an elderly victim of crime is found to be an exempt person or elderly victim of crime (as the case may be), no refund may be sought by the person of any payment made to a provider by the person in respect of any period before the regulations came into force, unless the refund relates to something other than the person's status as an exempt person or elderly victim of crime.
+
+<a id="LMS2631"></a>
 
 #### 11 No refunds in respect of periods before commencement date
 
@@ -16994,11 +17164,15 @@ In this section and sections 8 to 11,—
 
 see section 2
 
+<a id="LMS2633"></a>
+
 #### 1 Title
 
 (1) This Act is the [Social Security Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md).
 
 (2) In this Act, the Social Security Act 1964 is called “the principal Act”.
+
+<a id="LMS2634"></a>
 
 #### 2 Commencement
 
@@ -17007,6 +17181,8 @@ see section 2
 (2) Sections 5 and 6 come into force on 1 April 2007.
 
 (3) Section 7 comes into force on 1 July 2005.
+
+<a id="LMS2635"></a>
 
 #### 6 Transitional provision regarding relationships in the nature of marriage
 
@@ -17023,11 +17199,15 @@ see section 2
 
 see section 2
 
+<a id="LMS2636"></a>
+
 #### 1 Title
 
 (1) This Act is the [Social Security (Social Assistance) Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md).
 
 (2) In this Act, the Social Security Act 1964 is called “the principal Act”.
+
+<a id="LMS2637"></a>
 
 #### 2 Commencement
 
@@ -17037,7 +17217,11 @@ see section 2
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS2639"></a>
+
 ## Part 1 Amendments to Social Security Act 1964
+
+<a id="LMS2638"></a>
 
 #### 7 Rates of benefits for sole parents may be reduced
 
@@ -17045,7 +17229,11 @@ see section 2
 
 (5) Despite anything in section 70A(5) (as inserted by subsection (4) of this section), no further reduction under section 70A(5) may be made with effect earlier than 1 July 2005.
 
+<a id="LMS2642"></a>
+
 ## Part 2 Consequential amendments and savings provision
+
+<a id="LMS2641"></a>
 
 #### 18 Savings in respect of tax on benefits
 
@@ -17059,17 +17247,27 @@ see section 2
 
 see section 2
 
+<a id="LMS2643"></a>
+
 #### 1 Title
 
 This Act is the [Social Security (Long-term Residential Care) Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md).
+
+<a id="LMS2644"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS2647"></a>
+
 ## Part 1 Amendments to principal Act
 
+<a id="LMS2646"></a>
+
 ### Subpart 1 Amendments to Part 1
+
+<a id="LMS2645"></a>
 
 #### 4 Disability allowance
 
@@ -17091,9 +17289,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 see section 2
 
+<a id="LMS2648"></a>
+
 #### 1 Title
 
 This Act is the [Social Security Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md).
+
+<a id="LMS2649"></a>
 
 #### 2 Commencement
 
@@ -17105,19 +17307,27 @@ This Act is the [Social Security Amendment Act 2007](https://github.com/joshmcar
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS2657"></a>
+
 ## Part 1 Provisions coming into force on 28 May or 2 July 2007
 
 ### Transitional
 
+<a id="LMS2651"></a>
+
 #### 17 Widows' benefits
 
 If, immediately before the commencement of section 5, a person was receiving a widow's benefit on the ground of having the care of a dependent child, the person's entitlement to continue to receive the benefit must, until the child ceases to be a dependent child of the person, be determined as if that section had not been enacted.
+
+<a id="LMS2652"></a>
 
 #### 18 Domestic purposes benefits
 
 (1) If, immediately before the commencement of section 6, a person was receiving a domestic purposes benefit on the ground of having the care of a dependent child, the person's entitlement to continue to receive the benefit must, until the child ceases to be a dependent child of the person, be determined as if that section had not been enacted.
 
 (2) If, immediately before the commencement of section 7, a person aged 16 or 17 years was receiving a domestic purposes benefit on the ground of having the care of a sick or infirm person, the person's entitlement to continue to receive the benefit must, until he or she ceases to have the care of the sick or infirm person, be determined as if that section had not been enacted.
+
+<a id="LMS2653"></a>
 
 #### 19 Stand down periods
 
@@ -17130,6 +17340,8 @@ If, immediately before the commencement of section 5, a person was receiving a w
 
 - (a) 28 May 2007:
 - (b) the day on which it would have commenced if sections 11(3) and 16 of this Act had come into force immediately before it was granted.
+
+<a id="LMS2654"></a>
 
 #### 20 Transitional arrangements for financially disadvantaged people
 
@@ -17148,6 +17360,8 @@ If, immediately before the commencement of section 5, a person was receiving a w
 
 ### Validation
 
+<a id="LMS2656"></a>
+
 #### 21 Commencement of benefits
 
 The validity of the making of a payment of an independent youth benefit before the commencement of section 11 must be determined as if subsection (1) of that section had come into force immediately before the payment was made.
@@ -17158,9 +17372,13 @@ The validity of the making of a payment of an independent youth benefit before t
 
 see section 2
 
+<a id="LMS2658"></a>
+
 #### 1 Title
 
 This Act is the [Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md).
+
+<a id="LMS2659"></a>
 
 #### 2 Commencement
 
@@ -17172,15 +17390,21 @@ This Act is the [Social Security (New Work Tests, Incentives, and Obligations) A
 
 ### Transitional provisions
 
+<a id="LMS2661"></a>
+
 #### 36 Transitional provision relating to personal development and employment plans
 
 Any personal development and employment plan made and in force immediately before the commencement of this Act is to be treated as an employment plan made under section 60Q of the principal Act (as amended by this Act).
+
+<a id="LMS2662"></a>
 
 #### 37 Transitional provisions relating to job seeker agreements and job seeker development activities
 
 (1) Despite the commencement of this Act, any job seeker agreement in force before the commencement of this Act continues in force for the purpose of section 102A(1)(h) of the principal Act until the chief executive directs otherwise under that paragraph.
 
 (2) Despite the commencement of this Act, any job seeker development activity defined, and any conditions of any job seeker development activity specified, under section 110 (before its repeal by this Act) continue in force for the purpose of section 102A(1)(h) of the principal Act.
+
+<a id="LMS2664"></a>
 
 #### 38 Transitional provisions relating to sanctions under former section 117(1)(a)
 
@@ -17193,6 +17417,8 @@ Any personal development and employment plan made and in force immediately befor
 
 (3) For the purposes of completing or imposing the sanction referred to in subsection (2), the former section 117(1)(a) continues to apply to a beneficiary to whom this section applies as if this Act had not been enacted.
 
+<a id="LMS2665"></a>
+
 #### 39 Transitional provision relating to exemptions from the work test
 
 Every exemption from the work test granted under section 105(1) of the principal Act before the commencement of this Act and in force on that commencement must, until the exemption is varied or revoked under subsection (6) of that section, be treated as an exemption from all work test obligations.
@@ -17203,9 +17429,13 @@ Every exemption from the work test granted under section 105(1) of the principal
 
 see section 2
 
+<a id="LMS2666"></a>
+
 #### 1 Title
 
 This Act is the [Social Security (Youth Support and Work Focus) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md).
+
+<a id="LMS2667"></a>
 
 #### 2 Commencement
 
@@ -17215,13 +17445,19 @@ This Act is the [Social Security (Youth Support and Work Focus) Amendment Act 20
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS2669"></a>
+
 #### 3 Principal Act
 
 This Act amends the Social Security Act 1964 (the **principal Act**).
 
+<a id="LMS2674"></a>
+
 ## Part 2 Consequential amendments, and transitional and savings provisions, taking effect on 20 August 2012
 
 ### Other consequential amendments
+
+<a id="LMS2671"></a>
 
 #### 29 Transitional provision: entitlement to youth payment or young parent payment
 
@@ -17260,6 +17496,8 @@ This Act amends the Social Security Act 1964 (the **principal Act**).
 - (a) the sanction ceases to apply; and
 - (b) for the purposes of subsections (2) and (4), the rate of the benefit that would have been payable if the sanction had not been imposed must be treated as the rate of the benefit that the person was receiving immediately before that commencement.
 
+<a id="LMS2672"></a>
+
 #### 30 Savings provision: domestic purposes benefit under section 27G
 
 (1) This section applies to a person who—
@@ -17271,6 +17509,8 @@ This Act amends the Social Security Act 1964 (the **principal Act**).
 - (c) is aged 18 years and has a dependent child or children.
 
 (2) A person to whom this section applies is entitled to continue to receive that benefit for so long as he or she otherwise qualifies for it as if section 10 of this Act had not been enacted.
+
+<a id="LMS2673"></a>
 
 #### 31 Transitional arrangements for financially disadvantaged people
 
@@ -17287,7 +17527,11 @@ This Act amends the Social Security Act 1964 (the **principal Act**).
 
 (5) A decision or determination made by the chief executive under the regulations is a decision or determination for the purposes of section 12J(1) of the principal Act.
 
+<a id="LMS2676"></a>
+
 ## Part 4 Consequential provisions taking effect on 15 October 2012
+
+<a id="LMS2675"></a>
 
 #### 49 Employment plans and certain sanctions cease to have effect
 
@@ -17389,6 +17633,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): Part 2 [subpart 3](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512454)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
