@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 31 December 2017
 
 Jerry Mateparae, Governor-General
 
@@ -259,6 +259,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **new product**, in relation to a convertible, means the financial product into which the convertible is or may be converted
 
+**New Zealand Business Number** means the number allocated to an entity under [section 14](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431564) of the New Zealand Business Number Act 2016
+
 **NZ IAS 34** means the financial reporting standard known as the New Zealand Equivalent to International Accounting Standard 34 (Interim Financial Reporting) that is in effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
 
 **offer register** means the register of offers of financial products kept under [Schedule 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Act
@@ -428,6 +430,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **life cycle stage**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **multi-fund investment option**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **New Zealand Business Number**: inserted, on 31 December 2017, by [regulation 4](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490351) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
 - Regulation 5(1) **open status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **quarter** paragraph (b): amended, on 28 October 2016, by [regulation 4](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984953) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
@@ -2509,7 +2512,7 @@ The confirmation information must, not later than 10 working days after the expi
 
 (2) The following provisions in [Schedule 8](#DLM6294561) of these regulations are prescribed to be Part 3 offer provisions and to give rise to civil liability under [section 101(4)(ga)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091072) of the Act:
 
-- (a) [clause 4](#DLM6294596) (offeror must provide warning statement):
+- (a) [clause 4](#DLM6294584) (offeror must provide warning statement):
 - (b) [clause 5](#DLM6294585) (offeror must obtain acknowledgement):
 - (c) [clause 10](#DLM6294601) (offeror must provide description of scheme, warning, and access to annual report and financial statements):
 - (d) [clause 14](#DLM6294608) (offeror must provide description of plan and access to annual report and financial statements):
@@ -2775,7 +2778,7 @@ The identification of the type of scheme may be selected from a drop-down list o
 
 (1) [Clauses 1 to 3](#DLM6294817) of Schedule 13 are implied into a governing document for a registered scheme (other than a restricted scheme).
 
-(2) [Clause 4](#DLM6294815) of Schedule 13 is implied into a governing document for a restricted scheme.
+(2) [Clause 4](#DLM6294822) of Schedule 13 is implied into a governing document for a restricted scheme.
 
 ### Custodianship of scheme property
 
@@ -4371,7 +4374,7 @@ SR 2012/331 [r 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (d) in each case, the terms of payment of the consideration that the offeror is offering under the offer, including—
   - (i) how and when payments will be made; and
   - (ii) the date by which the consideration will be paid in full; and
-  - (iii) if payment of the consideration is to be made by way of a single payment more than 90 days after the date of the offer, a statement in the form set out in [Part 1](#DLM6294622) of Schedule 20; and
+  - (iii) if payment of the consideration is to be made by way of a single payment more than 90 days after the date of the offer, a statement in the form set out in [Part 1](#DLM6294840) of Schedule 20; and
   - (iv) if payment of the consideration is to be made in instalments, the information and statement referred to in subclause (3).
 
 (2) Subclause (1)(c) does not apply if subclause (1)(a) or (b) applies.
@@ -4382,7 +4385,7 @@ SR 2012/331 [r 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) when each instalment will be paid:
 - (c) how many instalments will be paid:
 - (d) how each instalment will be paid:
-- (e) a statement in the form set out in [Part 1](#DLM6294622) of Schedule 20 if the last instalment is to be made more than 90 days after the date of the offer.
+- (e) a statement in the form set out in [Part 1](#DLM6294840) of Schedule 20 if the last instalment is to be made more than 90 days after the date of the offer.
 
 (4) Consideration, prices, values, or other monetary amounts that must be disclosed in a disclosure document must be expressed in New Zealand currency.
 
@@ -6514,6 +6517,57 @@ The prescribed rate of interest under [sections 36(1)(b) and (2)(c)](../../../ac
 
 </details>
 
+<a id="LMS642"></a>
+
+#### 280C Contents of registers (New Zealand Business Numbers)
+
+(1) For the purpose of [clause 3(1)(i)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092501) of Schedule 2 of the Act, the offer register must contain,—
+
+- (a) for each regulated offer of debt securities, a New Zealand Business Number for each of the following persons if a New Zealand Business Number for that person has been provided to the Registrar:
+  - (i) the issuer:
+  - (ii) the supervisor:
+  - (iii) each offeror:
+  - (iv) each guarantor; and
+- (b) for each regulated offer of equity securities, a New Zealand Business Number for each of the following persons if a New Zealand Business Number for that person has been provided to the Registrar:
+  - (i) the issuer:
+  - (ii) each offeror; and
+- (c) for each regulated offer of managed investment products, a New Zealand Business Number for each of the following persons if a New Zealand Business Number for that person has been provided to the Registrar:
+  - (i) the manager:
+  - (ii) each offeror; and
+- (d) for each regulated offer of derivatives, a New Zealand Business Number for each of the following persons if a New Zealand Business Number for that person has been provided to the Registrar:
+  - (i) the issuer:
+  - (ii) each guarantor of the issuer’s obligations under the derivatives.
+
+(2) For the purpose of [clause 6(1)(e)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092506) of Schedule 2 of the Act, the scheme register must contain a New Zealand Business Number for each of the following persons if a New Zealand Business Number for that person has been provided to the Registrar:
+
+- (a) the manager:
+- (b) the supervisor:
+- (c) the independent trustee (in the case of a restricted scheme):
+- (d) each custodian that is not the supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 280C: inserted, on 31 December 2017, by [regulation 5](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490354) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
+
+</details>
+
+<a id="LMS646"></a>
+
+#### 280D Criteria for searching registers (New Zealand Business Numbers)
+
+(1) For the purpose of [clause 12](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092514) of Schedule 2 of the Act,—
+
+- (a) the offer register may be searched by reference to an issuer’s New Zealand Business Number (if any); and
+- (b) the scheme register may be searched by reference to a licensed manager’s New Zealand Business Number (if any).
+
+(2) *See* [clause 12(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092514) of Schedule 2 of the Act, which also allows a register to be searched by reference to the contents of the register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 280D: inserted, on 31 December 2017, by [regulation 5](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490354) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
+
+</details>
+
 <a id="DLM6293760"></a>
 
 #### 281 Revocation of Financial Markets Conduct (Phase 1) Regulations 2014
@@ -7394,6 +7448,22 @@ In this Part, **regulations 64A, 70, and 70A** means [regulations 64A](#DLM72428
 #### 35 Transitional arrangement for e-reporting until 2018
 
 An FMC reporting entity that is an e-reporting entity under [regulation 61C(1)](#DLM7399342) may elect not to comply with [regulations 61D to 61F](#DLM7399345) in relation to the annual report for an accounting period that ends on or before 31 December 2017.
+
+<a id="LMS1687"></a>
+
+## Part 5 Provision relating to Financial Markets Conduct Amendment Regulations (No 2) 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 31 December 2017, by [regulation 6](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490340) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
+
+</details>
+
+<a id="LMS1688"></a>
+
+#### 36 Transitional provision relating to register entry information supplied under section 48(1)(c) of Act
+
+The amendments made by [clauses 7 to 11](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490357) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 do not apply to a register entry for which information was supplied under [section 48(1)(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) of the Act before the commencement of the [Financial Markets Conduct Amendment Regulations (No 2) 2017](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490343).
 
 <a id="DLM6293903"></a>
 
@@ -8714,6 +8784,11 @@ The PDS—
   - (i) to the issuer:
   - (ii) to the supervisor:
   - (iii) to each offeror:
+- (ba) a New Zealand Business Number (if any) for—
+  - (i) the issuer; and
+  - (ii) the supervisor; and
+  - (iii) each offeror; and
+  - (iv) each guarantor:
 - (c) an identification of the main industry in which the issuer operates:
 - (d) a brief description of the debt securities:
 - (e) a description of the term of the debt securities:
@@ -8746,6 +8821,7 @@ The PDS—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 63(1)(ba): inserted, on 31 December 2017, by [regulation 7](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490357) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
 - Schedule 2 clause 63(1)(ka): inserted, on 1 December 2015, by [regulation 39(13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 2 clause 63(1)(p): amended, on 1 December 2015, by [regulation 39(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
@@ -10039,6 +10115,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 - (a) the name of the issuer and of each offeror (as selected from another register kept by the Registrar) or, if the issuer or offeror does not have an entry on such a register, the unique identifying information of the issuer or offeror:
 - (b) the address for communications from the Registrar to the issuer and to each offeror:
+- (ba) a New Zealand Business Number (if any) for the issuer and each offeror:
 - (c) an identification of the main industry in which the issuer operates:
 - (d) a brief description of the equity securities:
 - (da) the fixed price of, or other fixed consideration for, the equity securities (if any), the (fixed or indicative) range within which that price or consideration may be fixed (if any), or a brief description of how the price of, or other consideration for, the equity securities will be fixed:
@@ -10066,6 +10143,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 52(1)(ba): inserted, on 31 December 2017, by [regulation 8](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490358) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
 - Schedule 3 clause 52(1)(da): inserted, on 1 June 2016, by [regulation 40(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 3 clause 52(1)(ha): inserted, on 1 December 2015, by [regulation 40(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 3 clause 52(1)(m): amended, on 1 December 2015, by [regulation 40(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -11367,6 +11445,9 @@ The PDS—
 - (b) the address for communications from the Registrar—
   - (i) to the manager:
   - (ii) to each offeror:
+- (ba) a New Zealand Business Number (if any) for—
+  - (i) the manager; and
+  - (ii) each offeror:
 - (c) a brief description of the managed investment products:
 - (d) if the managed investment products are quoted or the manager intends for the managed investment products to be quoted,—
   - (i) confirmation of that fact; and
@@ -11401,6 +11482,7 @@ The PDS—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 51(1)(ba): inserted, on 31 December 2017, by [regulation 9](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490359) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
 - Schedule 4 clause 51(1)(ea): inserted, on 1 June 2016, by [regulation 41(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 51(1)(ga): inserted, on 1 June 2016, by [regulation 41(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 51(1)(ga)(iii): amended, on 9 August 2017, by [regulation 10(1)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383649) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
@@ -13238,6 +13320,9 @@ The PDS—
 - (b) the address for communications from the Registrar—
   - (i) to the manager:
   - (ii) to each offeror:
+- (ba) a New Zealand Business Number (if any) for—
+  - (i) the manager; and
+  - (ii) each offeror:
 - (c) a brief description of the managed investment products:
 - (d) if a holder of the managed investment products will or may be liable to make further payments or to pay fees or charges relating to those products, confirmation of that fact:
 - (e) if the managed investment products are quoted or the manager intends for the managed investment products to be quoted,—
@@ -13260,6 +13345,7 @@ The PDS—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 47(1)(ba): inserted, on 31 December 2017, by [regulation 10](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490360) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
 - Schedule 5 clause 47(1)(j): amended, on 1 December 2015, by [regulation 42(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650126) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -13956,6 +14042,9 @@ The register entry must contain the following:
   - (i) the issuer:
   - (ii) each guarantor of the issuer’s obligations under the derivatives:
 - (b) the address for communications from the Registrar to the issuer:
+- (ba) a New Zealand Business Number (if any) for—
+  - (i) the issuer; and
+  - (ii) each guarantor of the issuer’s obligations under the derivatives:
 - (c) a brief description of the derivatives or types of derivatives:
 - (d) if a holder of the derivatives will or may be liable to make further payments or to pay fees or charges relating to those products, confirmation of that fact:
 - (e) the dates on which the offer opens and, if applicable, closes:
@@ -13963,6 +14052,12 @@ The register entry must contain the following:
 - (g) if the offer is made in reliance on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act, confirmation of that fact and the name of the exemption notice:
 - (h) if a declaration under [subpart 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091826) of Part 9 of the Act applies to the derivatives, confirmation of that fact:
 - (i) if the derivatives are offered for the purposes of a registered scheme, the name of the scheme (as selected from another register kept by the Registrar).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 28(ba): inserted, on 31 December 2017, by [regulation 11](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490361) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
+
+</details>
 
 <a id="DLM6294525"></a>
 
@@ -19248,6 +19343,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct Amendment Regulations (No 2) 2017](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490343) (LI 2017/287)
 
 [Financial Markets Conduct Amendment Regulations 2017](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383600) (LI 2017/181)
 
