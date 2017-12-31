@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers (Registration) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/235/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/235/en/2017-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 31 December 2017
 
 Anand Satyanand, Governor-General
 
@@ -52,13 +52,19 @@ In these regulations,—
 
 **Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
+**corporate or public entity** has the meaning given in [section 9(1)(a)](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431556) of the New Zealand Business Number Act 2016
+
 **FMA levies table** means the levies table in the [Schedule](../2012/121-financial-markets-authority-levies-regulations-2012.md#DLM4491364) of the Financial Markets Authority (Levies) Regulations 2012
+
+**New Zealand Business Number** means the number allocated to an entity under [section 14](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431564) of the New Zealand Business Number Act 2016
 
 **total managed assets** has the meaning given in [regulation 7](../2012/121-financial-markets-authority-levies-regulations-2012.md#DLM4491353) of the Financial Markets Authority (Levies) Regulations 2012.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 1 August 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) of the Financial Service Providers (Registration) Amendment Regulations 2012 (SR 2012/123).
+- Regulation 3 **corporate or public entity**: inserted, on 31 December 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) of the Financial Service Providers (Registration) Amendment Regulations 2017 (LI 2017/288).
+- Regulation 3 **New Zealand Business Number**: inserted, on 31 December 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) of the Financial Service Providers (Registration) Amendment Regulations 2017 (LI 2017/288).
 
 </details>
 
@@ -200,6 +206,18 @@ A physical address in New Zealand at which the Registrar may contact the applica
 
 An email address at which the Registrar may contact the applicant.
 
+<a id="LMS454"></a>
+
+#### 10
+
+The applicant’s New Zealand Business Number (if any) if the applicant is a corporate or public entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 31 December 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) of the Financial Service Providers (Registration) Amendment Regulations 2017 (LI 2017/288).
+
+</details>
+
 <a id="DLM3135316"></a>
 
 ## Schedule 2 Registration of financial service provider and contents of register: Prescribed information
@@ -220,6 +238,21 @@ If the registered financial service provider is an individual or a corporation s
 
 - (a) any former names of the registered financial service provider:
 - (b) any aliases used by the registered financial service provider.
+
+<a id="LMS456"></a>
+
+#### 2A
+
+The registered financial service provider’s New Zealand Business Number if—
+
+- (a) the provider is a corporate or public entity; and
+- (b) a New Zealand Business Number for the provider has been provided to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2A: inserted, on 31 December 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) of the Financial Service Providers (Registration) Amendment Regulations 2017 (LI 2017/288).
+
+</details>
 
 <a id="DLM2731655"></a>
 
@@ -261,6 +294,18 @@ The registered financial service provider's name.
 #### 2
 
 The registered financial service provider's business address.
+
+<a id="LMS458"></a>
+
+#### 2A
+
+The registered financial service provider’s New Zealand Business Number (if any) if the financial service provider is a corporate or public entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2A: inserted, on 31 December 2017, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) of the Financial Service Providers (Registration) Amendment Regulations 2017 (LI 2017/288).
+
+</details>
 
 <a id="DLM2733100"></a>
 
@@ -416,6 +461,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Registration) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) (LI 2017/288)
 
 [Financial Service Providers (Registration) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/337-financial-service-providers-registration-amendment-regulations-2014.md) (LI 2014/337)
 
