@@ -9,17 +9,21 @@ assent: "1998-06-30"
 
 # District Courts Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/76/en/2010-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/76/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2010
+**Version as at:** 1 January 2018
 
 **Assent:** 30 June 1998
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Justice and Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Act 1998: repealed, on 1 January 2018, pursuant to [section 240](../2016/49-district-court-act-2016.md#DLM6942646) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 An Act to amend the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) for the purpose of providing for the appointment of judicial officers, to be known as Community Magistrates, and of specifying their jurisdiction, functions, and powers
 
@@ -117,7 +121,7 @@ Section [7](#DLM427920)
 | 1987, No 178—The [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) | By inserting in the definition of the term **judicial officer** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md), after the word “justice,”, the words “Community Magistrate,”. |
 | 1988, No 97—The Rating Powers Act 1988 |  |
 | 1989, No 18—The [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965) | By inserting in section [38(2)](../1989/18-trade-in-endangered-species-act-1989.md#DLM146592), after the words “Justice of the Peace”, the words “or Community Magistrate”. |
-| 1989, No 24—The [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) | By inserting in section [39(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002), and also in section [40(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005), after the word “Justice”, the words “or any Community Magistrate”.<br>By inserting in section [278(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153425), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [321(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154029) (as added by section [40](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005) of the [Children, Young Persons, and Their Families Amendment Act 1994](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [355(2)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154097), after the word “Justices”, the words “or Community Magistrate or Community Magistrates”.<br>By inserting in section [386(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154515), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in subsections [(2) to (4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155066) of section 445B (as inserted by section [2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Children, Young Persons, and Their Families Amendment Act 1996](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)), after the word “Justice,” wherever it appears, the words “Community Magistrate,”.<br>By omitting from clause [2(d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155343) of Schedule 1 the words “A Justice shall not”, and substituting the words “Neither a Justice nor a Community Magistrate may”. |
+| 1989, No 24—The [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) | By inserting in section [39(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002), and also in section [40(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005), after the word “Justice”, the words “or any Community Magistrate”.<br>By inserting in section [278(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153425), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [321(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154029) (as added by section [40](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005) of the [Children, Young Persons, and Their Families Amendment Act 1994](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [355(2)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154097), after the word “Justices”, the words “or Community Magistrate or Community Magistrates”.<br>By inserting in section [386(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154515), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in subsections [(2) to (4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155066) of section 445B (as inserted by section [2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Children, Young Persons, and Their Families Amendment Act 1996](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)), after the word “Justice,” wherever it appears, the words “Community Magistrate,”.<br>By omitting from clause [2(d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM5331477) of Schedule 1 the words “A Justice shall not”, and substituting the words “Neither a Justice nor a Community Magistrate may”. |
 | 1989, No 63—The [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) | By inserting in section [173(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justices”, the words “or any one or more Community Magistrates”.<br>By inserting in section [174(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justices”, the words “or any one or more Community Magistrates”.<br>By repealing subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of section 174, and substituting the following subsection:<br>(4) The Judge or the Justices or the Community Magistrate or Community Magistrates—<br>- (a) May revoke the order either unconditionally or subject to such conditions as the Judge or the Justices or the Community Magistrate or Community Magistrates may think fit to impose; or<br>- (b) May refuse to revoke the order.<br>By omitting from section [177(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By inserting in section [177(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justice,” in the second place where it appears, the words “Community Magistrate,”.<br>By inserting in section [177(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justice,”, the words “Community Magistrate,”. |
 | 1989, No 80—The [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (RS Vol 34, p 17) | By inserting in section [318(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
 | 1989, No 148—The [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) | By omitting from section [120(3)](../1989/148-radiocommunications-act-1989.md#DLM197358) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By inserting in section [120(3)](../1989/148-radiocommunications-act-1989.md#DLM197358), after the word “Justice,” in the second place where it appears, the words “Community Magistrate,”. |
@@ -153,18 +157,18 @@ Section [7](#DLM427920)
 
 </details>
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the District Courts Amendment Act 1998. The eprint incorporates all the amendments to the Act as at 1 October 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the District Courts Amendment Act 1998 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 240](../2016/49-district-court-act-2016.md#DLM6942646)
 
 Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2): [section 16(2)(a)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1805201)
