@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 3 October 1981
 
@@ -1512,7 +1512,7 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 
 **notified**, in relation to any land, means—
 
-- (a) made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991, or by a heritage protection authority under [section 189](../1991/69-resource-management-act-1991.md#DLM236720) of that Act, or by any such body or person under [clause 4](../1991/69-resource-management-act-1991.md#DLM240691) of Part 1 of Schedule 1 of that Act or under the corresponding provisions of any former enactment; or
+- (a) made the subject of a requirement by a Minister of the Crown, a local authority, or a network utility operator under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991, or by a heritage protection authority under [section 189](../1991/69-resource-management-act-1991.md#DLM236720) of that Act, or by any such body or person under [clause 4](../1991/69-resource-management-act-1991.md#DLM241208) of Part 1 of Schedule 1 of that Act or under the corresponding provisions of any former enactment; or
 - (b) designated for a public work or a project or work, or made the subject of a heritage order, included in an operative or proposed district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) made subject to a notice of intention to take, or to the powers conferred by a middle line notice, issued under this Act; or
 - (d) *\[Repealed\]*
@@ -2465,7 +2465,13 @@ When any claim for compensation is at any time after its making withdrawn or aba
 
 #### 94 Interest on compensation money
 
-The Land Valuation Tribunal may, if it thinks fit, order that there be included in the sum of any award interest at such rate as it thinks fit on the whole or any part of the award for the whole or any part of the period between the specified date or, where appropriate, the date on which the claimant gives vacant possession of the land (whichever is later) and the date of making of the award.
+The Land Valuation Tribunal may, if it thinks fit, order that there be included in the sum of any award interest, calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, on the whole or any part of the award for the whole or any part of the period between the specified date or, where appropriate, the date on which the claimant gives vacant possession of the land (whichever is later) and the date of making of the award.
+
+<details><summary>Amendment history</summary>
+
+- Section 94: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM46943"></a>
 
@@ -6389,6 +6395,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Repeal Act 2017 (2017 No 23): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [Part 3](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669503)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
