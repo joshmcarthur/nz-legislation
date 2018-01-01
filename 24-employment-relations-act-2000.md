@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 19 August 2000
 
@@ -11817,15 +11817,17 @@ Any party to a matter before the Authority is competent to give evidence in the 
 
 #### 11 Power to award interest
 
-(1) In any matter involving the recovery of any money, the Authority may, if it thinks fit, order the inclusion, in the sum for which judgment is given, of interest, at the rate prescribed under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the determination of the Authority.
+(1) In any matter involving the recovery of any money, the Authority may, if it thinks fit, order the inclusion, in the sum for which judgment is given, of interest, calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the determination of the Authority.
 
 (2) Without limiting the Authority's discretion under subclause (1), in deciding whether to order the inclusion of interest, the Authority must consider whether there has been long-standing and repeated non-compliance with a demand notice.
 
-(3) Subclause (1) does not authorise the giving of interest upon interest.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 11: substituted, on 1 April 2011, by [section 39(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Schedule 2 clause 11(1): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Schedule 2 clause 11(3): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -12119,13 +12121,11 @@ In any proceedings the court may, if it thinks fit, dispense with any evidence o
 
 #### 14 Power to award interest
 
-(1) Subject to subclause (2), in any proceedings for the recovery of any money, the court may, if it thinks fit, order the inclusion, in the sum for which judgment is given, of interest, at the rate prescribed under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the judgment.
-
-(2) Subclause (1) does not authorise the giving of interest upon interest.
+In any proceedings for the recovery of any money, the court may, if it thinks fit, order that the amount awarded include interest, calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the judgment.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 14(1): amended, on 1 April 2011, by [section 39(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Schedule 3 clause 14: replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -12669,17 +12669,25 @@ Where any party to any proceedings applies to the court to accord urgency to the
 
 see section 2
 
+<a id="LMS2917"></a>
+
 #### 1 Title
 
 (1) This Act is the [Employment Relations (Validation of Union Registration and Other Matters) Amendment Act 2001](../2001/91-employment-relations-validation-of-union-registration-and-other-matters.md#DLM119926).
 
 (2) In this Act, the Employment Relations Act 2000 is called “the principal Act”.
 
+<a id="LMS2920"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS2918"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS2919"></a>
 
 #### 3 Purpose
 
@@ -12688,15 +12696,21 @@ The purpose of this Act is—
 - (a) to validate the registration of certain societies as unions under the principal Act, and to provide for matters relating to the validation; and
 - (b) to amend the principal Act to provide that the Employment Relations Authority, in complying with the rules of natural justice, is not required to allow cross-examination of parties or persons, but may, in its absolute discretion, permit such cross-examination.
 
+<a id="LMS2928"></a>
+
 ## Part 2 Validation of union registration, and amendments relating to cross-examination
 
 ### Validation of union registration and related matters
+
+<a id="LMS2922"></a>
 
 #### 4 Registration of unions validated
 
 (1) A society that the Registrar of Unions purported to register as a union before the commencement of the principal Act is deemed to be, and to have always been, registered as a union by the Registrar of Unions on 2 October 2000.
 
 (2) The registration of a society as a union on or after the commencement of the principal Act is not to be treated as unlawful or of no effect because the society's application for registration as a union was made, or made and processed, before the commencement of the principal Act.
+
+<a id="LMS2923"></a>
 
 #### 5 Certificates of registration
 
@@ -12715,12 +12729,16 @@ The purpose of this Act is—
 - (b) issue a certificate of registration to replace a cancelled certificate of registration referred to in subsection (2) that has been destroyed:
 - (c) cancel a second certificate of registration referred to in subsection (3).
 
+<a id="LMS2924"></a>
+
 #### 6 Acts not invalid because of pre-commencement application, processing, or registration
 
 Nothing done by any person (including the Crown, the Registrar of Unions, a society, or an employer) is to be treated as unlawful or of no effect because the Registrar of Unions purported, before the commencement of the principal Act,—
 
 - (a) to receive, or receive and process, an application by a society to be registered as a union; or
 - (b) to register a society as a union.
+
+<a id="LMS2925"></a>
 
 #### 7 No liability
 
@@ -12729,9 +12747,13 @@ No person (including the Crown, the Registrar of Unions, a society, or an employ
 - (a) to receive, or receive and process, an application by a society to be registered as a union; or
 - (b) to register a society as a union.
 
+<a id="LMS2926"></a>
+
 #### 8 Penalties
 
 Nothing in this Act makes anything done or omitted to be done by a person before the commencement of this Act a breach of an employment agreement or the principal Act.
+
+<a id="LMS2927"></a>
 
 #### 9 Costs
 
@@ -12743,15 +12765,21 @@ Nothing in this Act affects the power of the Court of Appeal to make an order fo
 
 see section 2
 
+<a id="LMS2929"></a>
+
 #### 1 Title
 
 (1) This Act is the [Employment Relations Amendment Act (No 2) 2004](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315908).
 
 (2) In this Act, the Employment Relations Act 2000 is called “the principal Act”.
 
+<a id="LMS2930"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 1 December 2004.
+
+<a id="LMS2931"></a>
 
 #### 3 Purpose
 
@@ -12764,6 +12792,8 @@ This Act comes into force on 1 December 2004.
 - (b) provides, in the principal Act, protection to employees in situations where business undertakings are sold, transferred, or contracted out.
 
 (2) The purpose of the amendments referred to in subsection (1) is to promote and encourage behaviour that meets the object of the principal Act of building productive employment relationships.
+
+<a id="LMS2932"></a>
 
 #### 73 Transitional provisions
 
@@ -12819,9 +12849,13 @@ This Act comes into force on 1 December 2004.
 
 see section 2
 
+<a id="LMS2933"></a>
+
 #### 1 Title
 
 This Act is the [Employment Relations Amendment Act 2006](../2006/41-employment-relations-amendment-act-2006.md#DLM379772).
+
+<a id="LMS2934"></a>
 
 #### 2 Commencement
 
@@ -12832,9 +12866,13 @@ This Act is the [Employment Relations Amendment Act 2006](../2006/41-employment-
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS2935"></a>
+
 #### 4 Purpose
 
 The purpose of this Act is to substitute a new Part 6A of the principal Act to extend and clarify its application, especially to specified categories of employees in relation to subsequent contracting (sometimes referred to as succession contracts) and subcontracting.
+
+<a id="LMS2936"></a>
 
 #### 11 Transitional provision
 
@@ -12855,9 +12893,13 @@ The purpose of this Act is to substitute a new Part 6A of the principal Act to e
 
 see section 2
 
+<a id="LMS2937"></a>
+
 #### 1 Title
 
 This Act is the [Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229700).
+
+<a id="LMS2938"></a>
 
 #### 2 Commencement
 
@@ -12865,7 +12907,11 @@ This Act is the [Employment Relations (Breaks, Infant Feeding, and Other Matters
 
 (2) However, sections 6 and 9 come into force on 1 April 2009.
 
+<a id="LMS2941"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS2939"></a>
 
 #### 4 Purpose
 
@@ -12875,6 +12921,8 @@ The purpose of this Act is—
   - (i) require facilities and breaks to be provided, so far as is reasonable and practicable in the circumstances, for employees who wish to breastfeed in the workplace or during work periods; and
   - (ii) require employees to be provided with rest breaks and meal breaks; and
 - (b) to make it a ground for a personal grievance for an employee's employment to be adversely affected because he or she is a member of a KiwiSaver scheme or a complying superannuation fund.
+
+<a id="LMS2940"></a>
 
 #### 5 Application
 
@@ -12895,9 +12943,13 @@ The purpose of this Act is—
 
 see section 2
 
+<a id="LMS2942"></a>
+
 #### 1 Title
 
 This Act is the [Employment Relations Amendment Act 2008](../2008/106-employment-relations-amendment-act-2008.md#DLM1765600).
+
+<a id="LMS2943"></a>
 
 #### 2 Commencement
 
@@ -12905,12 +12957,16 @@ This Act is the [Employment Relations Amendment Act 2008](../2008/106-employment
 
 (2) Sections 6 and 7 come into force on 1 March 2009.
 
+<a id="LMS2944"></a>
+
 #### 4 Purpose
 
 The purpose of this Act is—
 
 - (a) to provide when an employment agreement may specify a trial period of 90 days or less, during which an employee can be dismissed and cannot bring a personal grievance or other legal proceedings in respect of the dismissal, subject to certain exceptions; and
 - (b) to repeal the amendments made by the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 relating to employees' membership of a KiwiSaver scheme or complying superannuation fund.
+
+<a id="LMS2945"></a>
 
 #### 5 Application
 
@@ -12922,13 +12978,19 @@ The amendments made by sections 6 and 7 apply to employment agreements entered i
 
 see section 2
 
+<a id="LMS2946"></a>
+
 #### 1 Title
 
 This Act is the [Employment Relations (Film Production Work) Amendment Act 2010](../2010/120-employment-relations-film-production-work-amendment-act-2010.md#DLM3329600).
 
+<a id="LMS2947"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS2948"></a>
 
 #### 4 Meaning of employee
 
@@ -12942,9 +13004,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 see section 2
 
+<a id="LMS2949"></a>
+
 #### 1 Title
 
 This Act is the [Employment Relations (Secret Ballot for Strikes) Amendment Act 2012](../2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md#DLM2768300).
+
+<a id="LMS2950"></a>
 
 #### 2 Commencement
 
@@ -12952,13 +13018,19 @@ This Act is the [Employment Relations (Secret Ballot for Strikes) Amendment Act 
 
 (2) The rest of this Act comes into force 1 year after the date on which it receives the Royal assent.
 
+<a id="LMS2951"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Employment Relations Act 2000.
 
+<a id="LMS2952"></a>
+
 #### 4 Purpose
 
 The purpose of this Act is to require unions to hold a secret ballot vote of their members to approve a strike before undertaking any strike action.
+
+<a id="LMS2953"></a>
 
 #### 9 Transitional provision
 
@@ -13000,6 +13072,8 @@ Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contra
 Statutes Amendment Act 2016 (2016 No 104): [Part 11](../2016/104-statutes-amendment-act-2016.md#DLM6875701)
 
 [Employment Relations Amendment Act (No 2) 2016](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944123) (2016 No 62)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
