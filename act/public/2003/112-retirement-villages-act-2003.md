@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 30 October 2003
 
@@ -1470,7 +1470,7 @@ The matters that a disputes panel must take into account in deciding a dispute r
 
 - (a) an order that the operator must market the residential unit concerned in a particular way, or at a particular price:
 - (b) an order that the operator must pay the resident a sum in compensation:
-- (c) an order that the operator must pay the resident interest not exceeding the rate of interest prescribed under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (c) an order that the operator must pay the resident interest calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016:
 - (d) an order that the operator,—
   - (i) if the resident has a legal or equitable estate or interest in the residential unit, must buy the resident's estate or interest at a price and within the time fixed by the panel; or
   - (ii) in any other case, must pay the resident a sum fixed by the panel within a time fixed by the panel as if the operator had disposed of the residential unit.
@@ -1483,6 +1483,12 @@ The matters that a disputes panel must take into account in deciding a dispute r
 
 - (a) suspend the operation of the order until a specified date:
 - (b) adjourn the hearing to a specified date to review an order or orders that it has made.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1)(c): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM220931"></a>
 
@@ -2800,6 +2806,8 @@ The matters that must be addressed in the code of practice are requirements in r
 
 see section 2
 
+<a id="LMS3425"></a>
+
 #### 1 Title
 
 This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
@@ -2860,6 +2868,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
