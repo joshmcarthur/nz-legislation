@@ -9,9 +9,9 @@ assent: "1947-10-23"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 24 October 1947
 
@@ -25,7 +25,7 @@ This Act is administered by the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
-- District Courts Act 1947: repealed (except for sections 62B and 65A), on 1 March 2017, by [section 240(1)](../2016/49-district-court-act-2016.md#DLM6942646) of the District Court Act 2016 (2016 No 49).
+- District Courts Act 1947: repealed, on 1 January 2018, by [section 240](../2016/49-district-court-act-2016.md#DLM6942646) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1233,25 +1233,13 @@ This Act is administered by the Ministry of Justice.
 
 #### 62B Power of court to award interest on debts and damages
 
-(1) Subject to subsection (2), in a proceeding for the recovery of any debt or damages, the court may, if it thinks fit, order that there shall be included in the sum for which judgment is given interest at such rate, not exceeding the prescribed rate, as it thinks fit on the whole or any part of the debt or damages for the whole or any part of the period between the date when the cause of action arose and the date of the judgment.
-
-(2) Subsection (1) shall not—
-
-- (a) authorise the giving of interest upon interest; or
-- (b) apply in relation to any debt upon which interest is payable as of right, whether by virtue of any agreement, enactment, or rule of law, or otherwise; or
-- (c) affect the damages recoverable for the dishonour of a bill of exchange.
-
-(3) In any proceedings for the recovery of any debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law, or otherwise, there shall be included in the sum for which judgment is given interest at such rate, not exceeding the prescribed rate, as the court thinks fit for the period between the date as from which the interest became payable and the date of the judgment.
-
-(4) In this section the term **the prescribed rate** means the rate of 11% per annum, or such other rate as may from time to time be prescribed for the purposes of this section by the Governor-General by Order in Council.
-
 <details><summary>Amendment history</summary>
 
-- Section 62B: inserted, on 13 January 1983, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
-- Section 62B(1): amended, on 1 July 1992, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 62B(4): 5.0% per year prescribed as the rate for the purposes of section 62B, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md) of the District Courts (Prescribed Rate of Interest) Order 2011 (SR 2011/176).
+- Section 62B: repealed, on 1 January 2018, by [section 240(2)](../2016/49-district-court-act-2016.md#DLM6942646) of the District Court Act 2016 (2016 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM243752"></a>
 
@@ -1293,25 +1281,13 @@ This Act is administered by the Ministry of Justice.
 
 #### 65A Interest on judgment debts
 
-(1) In this section—
-
-**enforcement process**, in relation to a judgment debt, means any summons, warrant, or order issued or made in any proceedings of a kind referred to in [section 79(1)](#DLM243933) for the enforcement of that debt
-
-**judgment debt** means the amount for which judgment is entered or for which an order of a court is made in any civil proceedings.
-
-(2) Every judgment debt of an amount exceeding $3,000, or such other amount as may be fixed from time to time for the purposes of this section by the Governor-General by Order in Council, shall carry interest from the date of the judgment or order on the amount for the time being remaining unpaid.
-
-(3) Such interest shall be at the rate for the time being prescribed by or under [section 62B](#DLM243748), and shall accrue from month to month.
-
-(4) No interest shall be payable on costs incurred after the date of the judgment or order.
-
-(5) Notwithstanding subsection (2) or subsection (3), where any enforcement process is issued in respect of the judgment debt, no interest shall be payable in excess of the amount specified in the process unless a further such process is issued.
-
 <details><summary>Amendment history</summary>
 
-- Section 65A: inserted, on 13 January 1983, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
+- Section 65A: repealed, on 1 January 2018, by [section 240(2)](../2016/49-district-court-act-2016.md#DLM6942646) of the District Court Act 2016 (2016 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 ### Removal of judgments
 
@@ -2701,13 +2677,19 @@ ss 28A(1), 28F(3)
 
 see section 2
 
+<a id="LMS4690"></a>
+
 #### 1 Title
 
 This Act is the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md).
 
+<a id="LMS4691"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS4692"></a>
 
 #### 9 Transitional provision
 
@@ -2734,13 +2716,19 @@ Pursuant to section 123 of the District Courts Act 1947, His Excellency the Gove
 
 **Regulations**
 
+<a id="LMS4693"></a>
+
 #### 1 Title
 
 These regulations are the [District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md).
 
+<a id="LMS4694"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 18 July 2008.
+
+<a id="LMS4695"></a>
 
 #### 4 Transitional provision
 
@@ -2758,9 +2746,13 @@ Date of notification in *Gazette*: 17 July 2008.
 
 see section 2
 
+<a id="LMS4696"></a>
+
 #### 1 Title
 
 This Act is the [District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md).
+
+<a id="LMS4697"></a>
 
 #### 2 Commencement
 
@@ -2775,9 +2767,13 @@ This Act is the [District Courts Amendment Act 2011](https://github.com/joshmcar
 
 </details>
 
+<a id="LMS4698"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the District Courts Act 1947.
+
+<a id="LMS4699"></a>
 
 #### 44 Transitional provisions
 
@@ -2811,16 +2807,10 @@ District Court Act 2016 (2016 No 49): [section 240](../2016/49-district-court-ac
 
 [District Courts Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) (2011 No 30)
 
-District Courts (Prescribed Rate of Interest) Order 2011 (SR 2011/176): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md)
-
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [District Courts Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) (2002 No 63)
 
 Legal Services Act 2000 (2000 No 46): [section 127(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
-
-[District Courts Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) (1991 No 61)
-
-District Courts Amendment Act (No 2) 1982 (1982 No 130)
 
 Summary Proceedings Act 1957 (1957 No 87): [section 214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306)
