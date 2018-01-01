@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 January 2018
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -73,7 +73,7 @@ These regulations come into force on 1 January 2010.
 **default emissions factor** means an emissions factor that is specified in—
 
 - (a) the [Schedule](../2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635640) of the Climate Change (Liquid Fossil Fuels) Regulations 2008; or
-- (b) Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
+- (b) [Schedule 2](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390302) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
 **estimated uncertainty**, in relation to a unique emissions factor, means the uncertainty associated with the sampling and testing used to establish the unique emissions factor, estimated at a 90% confidence level
 
@@ -255,7 +255,7 @@ These regulations come into force on 1 January 2010.
 
 #### 6A Criteria for class of waste disposed of at disposal facility for which unique emissions factor may be used
 
-A class of waste disposed of at a disposal facility for which the chief executive may approve the use of a unique emissions factor—
+A class of waste disposed of at a disposal facility for which the EPA may approve the use of a unique emissions factor—
 
 - (a) may relate to all waste disposed of at the facility; or
 - (b) if it is calculated in accordance with [regulation 23B](#DLM3515123) or [23D](#DLM3515130), may relate to—
@@ -659,7 +659,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 (3) The following rules apply to measurement of steam for the purposes of this regulation:
 
-- (a) measurement of the steam quantity produced must be undertaken with a venturi flow meter (or other equipment with at least the same accuracy):
+- (a) measurement of the steam quantity produced must be undertaken with a venturi flow meter, vortex flow meter, or orifice plate (or other equipment with at least the same accuracy as one of those pieces of equipment):
 - (b) the sample port where the samples are collected for the purposes of subclauses (1)(a) and (2)(a) must be located—
   - (i) immediately after the separation points; or
   - (ii) if the system has multiple steam transmission lines, at a point where a good mixed sample of the steam can be obtained:
@@ -669,6 +669,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 - Regulation 16(1)(d) formula: amended, on 1 January 2014, by [regulation 6(1)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575311) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
 - Regulation 16(2)(c) formula: amended, on 1 January 2014, by [regulation 6(2)](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575311) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 16(3)(a): amended, on 1 January 2018, by [regulation 4](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400518) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 
 </details>
 
@@ -960,7 +961,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
 #### 23A Waste participant may apply for approval to use unique emissions factor
 
-(1) A waste participant may apply to the chief executive for approval to use a unique emissions factor when calculating emissions in relation to a class of waste disposed of at a disposal facility in accordance with the [Climate Change (Waste) Regulations 2010](../2010/338-climate-change-waste-regulations-2010.md#DLM3249507).
+(1) A waste participant may apply to the EPA for approval to use a unique emissions factor when calculating emissions in relation to a class of waste disposed of at a disposal facility in accordance with the [Climate Change (Waste) Regulations 2010](../2010/338-climate-change-waste-regulations-2010.md#DLM3249507).
 
 (2) A waste participant may calculate a unique emissions factor for a class of waste disposed of at a disposal facility—
 
@@ -969,7 +970,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
   - (i) [regulation 23C](#DLM3515125) (which relates to the use of an LFG collection and destruction system); or
   - (ii) [regulation 23D](#DLM3515130) (which relates to waste composition and the use of an LFG collection and destruction system).
 
-(3) However, the chief executive may not approve the use of a unique emissions factor calculated in accordance with [regulation 23B](#DLM3515123) or [23D](#DLM3515130) in relation to a class of waste unless—
+(3) However, the EPA may not approve the use of a unique emissions factor calculated in accordance with [regulation 23B](#DLM3515123) or [23D](#DLM3515130) in relation to a class of waste unless—
 
 - (a) all waste disposed of at the facility is waste of that class; or
 - (b) the participant either—
@@ -1051,7 +1052,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 - (b) obtain representative samples of the LFG collected and conveyed to the destruction equipment over the period of 1 year; and
 - (c) have tests carried out to measure the CH<sub>4</sub> concentration by volume in each of the samples taken under paragraph (b); and
 - (d) using the data collected under paragraphs (a) and (b) and the results of the tests done under paragraph (c), calculate the tonnes of CH<sub>4</sub> conveyed to the destruction equipment in the year; and
-- (e) estimate the gross amount of CH<sub>4</sub> in tonnes that the disposal facility is expected to generate in the year in accordance with subclause (2); and
+- (e) estimate the gross amount of CH<sub>4</sub> in tonnes that the disposal facility (and any other area from which LFG is conveyed to the destruction equipment) is expected to generate in the year in accordance with subclause (2); and
 - (f) calculate the estimated efficiency of the LFG collection and destruction system over the year in accordance with the following formula:
 
   C = D × Q ÷ G
@@ -1083,17 +1084,19 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 
 (2) The estimated gross methane generation for the disposal facility for a year must be calculated in accordance with either the IPCC waste model or another equivalent first-order decay model and in accordance with the following rules:
 
-- (a) modelling must start from the date the facility started accepting waste for disposal; and
+- (a) modelling must—
+  - (i) start from the date the facility started accepting waste for disposal; and
+  - (ii) include, in addition to the facility, any other area that generates LFG that is conveyed to the destruction equipment; and
 - (b) if actual data in relation to waste composition and tonnage is not available in relation to any year and the participant—
   - (i) has historical data available for waste composition and tonnage, the participant must interpolate data for the year from the historical data if—
-    - (A) the historical data covers all waste disposed of at the facility during the year in which the data was collected; and
+    - (A) the historical data covers all waste disposed of at the facility or other area during the year in which the data was collected; and
     - (B) there has been no material change in the composition of the waste since the year the data was collected; and
     - (C) the data was collected in accordance with, or substantially in accordance with, the same method as data is collected for the year in respect of which the estimated gross methane generation is being calculated:
   - (ii) does not have historical data available that meets the criteria in subparagraph (i), the participant must—
     - (A) use the default figures for waste composition from the second column in [Schedule 3](#DLM3515161) for the year; and
-    - (B) base tonnage for the year either on the average filling rate over the life of the disposal facility up to the first year in which the weighbridge data is available or on other data for the year that the EPA is satisfied enables a reasonably reliable estimate of tonnage; and
+    - (B) base tonnage for the year either on the average filling rate over the life of the disposal facility or other area up to the first year in which the weighbridge data is available or on other data for the year that the EPA is satisfied enables a reasonably reliable estimate of tonnage; and
 - (c) a split of 50:50 by weight between garden and other putrescible waste must be assumed when inputting historical or interpolated data; and
-- (d) the estimated time for anaerobic generation to commence at the disposal facility is 6 months; and
+- (d) the estimated time for anaerobic generation to commence at the disposal facility or other area is 6 months; and
 - (e) the following inputs must be used to the extent relevant when applying the model:
 
   | **Parameter** | **Input** |
@@ -1111,8 +1114,13 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 <details><summary>Amendment history</summary>
 
 - Regulation 23C: inserted, on 1 January 2011, by [regulation 8](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252822) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
+- Regulation 23C(1)(e): amended, on 1 January 2018, by [regulation 5(1)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 - Regulation 23C(1)(g) formula: replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(1)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
+- Regulation 23C(2)(a): replaced, on 1 January 2018, by [regulation 5(2)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 23C(2)(b)(i)(A): amended, on 1 January 2018, by [regulation 5(3)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 - Regulation 23C(2)(b)(ii)(B): replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(2)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
+- Regulation 23C(2)(b)(ii)(B): amended, on 1 January 2018, by [regulation 5(3)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
+- Regulation 23C(2)(d): amended, on 1 January 2018, by [regulation 5(3)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 
 </details>
 
@@ -1556,6 +1564,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Unique Emissions Factors) Amendment Regulations 2017](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400510) (LI 2017/249)
 
 [Climate Change (Unique Emissions Factors) Amendment Regulations 2015](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586119) (LI 2015/219)
 
