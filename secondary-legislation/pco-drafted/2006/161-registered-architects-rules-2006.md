@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2017-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2017
+**Version as at:** 1 January 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -481,13 +481,13 @@ Before undertaking an assessment of a person's continued registration, the Board
 
 #### 24A Charges for assessment for continued registration
 
-The applicable charge or charges for assessment for continued registration set out in [Schedule 2](#DLM388999) are payable by the candidate.
-
 <details><summary>Amendment history</summary>
 
-- Rule 24A: inserted, on 12 March 2010, by [rule 11](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783516) of the Registered Architects Amendment Rules 2010 (SR 2010/52).
+- Rule 24A: revoked, on 1 January 2018, by [rule 4](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511108) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
 
 </details>
+
+*\[Revoked\]*
 
 ### Way in which continued registration must be evaluated and decisions made and implemented
 
@@ -795,106 +795,280 @@ The Board must amend the register to—
 
 ## Part 3 Code of minimum standards of ethical conduct for registered architects
 
+<details><summary>Amendment history</summary>
+
+- Part 3: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
 ### Standards related to the public
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388934"></a>
 
-#### 46 Not misrepresent himself or herself
+#### 46 Uphold the law
 
-A registered architect must not represent or promote himself or herself, his or her business, or his or her professional services in a false, fraudulent, misleading, or deceptive manner.
+A registered architect must abide by the laws and professional codes of ethics and conduct in force in the countries and jurisdictions in which the architect performs professional activities.
+
+<details><summary>Amendment history</summary>
+
+- Rule 46: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388935"></a>
 
-#### 47 Uphold the law
+#### 47 Honesty and fairness
 
-A registered architect must abide by the professional codes of ethics and conduct and laws in force in the countries and jurisdictions in which he or she provides professional services.
+A registered architect must perform the architect’s professional activities with both—
+
+- (a) honesty; and
+- (b) fairness.
+
+<details><summary>Amendment history</summary>
+
+- Rule 47: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 ### Standards related to client
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
 <a id="DLM388937"></a>
 
-#### 48 Exercise unprejudiced and unbiased judgement
+#### 48 Professional judgement
 
-A registered architect must exercise unprejudiced and unbiased judgement.
+A registered architect must exercise unprejudiced and unbiased professional judgement.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388938"></a>
 
-#### 49 Care and diligence
+#### 49 Skill, care, and diligence
 
-A registered architect must perform his or her professional work with due care and diligence.
+(1) A registered architect must perform the architect’s professional activities with reasonable skill, care, and diligence.
+
+(2) A registered architect who becomes aware that the architect’s professional advice has not been followed, and considers that a failure to follow that advice may lead to significant harm, damage, or financial loss, must advise the recipient of the advice of the potential consequences.
+
+<details><summary>Amendment history</summary>
+
+- Rule 49: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388939"></a>
 
-#### 50 Terms of appointment
+#### 50 Obligations to report on risk
 
-A registered architect must not undertake professional work unless the registered architect and the client have agreed the terms of the appointment, which may include but need not be limited to,—
+If a registered architect has reasonable grounds to believe that an architectural matter with which the architect is professionally involved could put the safety of any person at risk, the architect must bring the matter to the attention of the appropriate person or authority.
 
-- (a) scope of work:
-- (b) allocation of responsibilities:
-- (c) any limitation of responsibilities:
-- (d) fee, or method of calculating it, and terms of trade:
-- (e) any provision for termination:
-- (f) provision for professional indemnity insurance.
+<details><summary>Amendment history</summary>
+
+- Rule 50: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388940"></a>
 
-#### 51 Remuneration and inducements
+#### 51 Misrepresentation
 
-A registered architect must—
+A registered architect must not represent or promote the architect’s capability, business, or professional services and activities in a false, fraudulent, misleading, or deceptive manner.
 
-- (a) be remunerated solely by the fees and benefits specified in the appointment or employment agreement; and
-- (b) not offer any inducements to procure an appointment.
+<details><summary>Amendment history</summary>
+
+- Rule 51: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388941"></a>
 
-#### 52 Confidentiality of client's affairs
-
-(1) A registered architect must observe the confidentiality of the client's affairs and must not disclose confidential information without the prior consent of the client.
-
-(2) Subclause (1) does not apply if the registered architect is required by law to disclose that information.
-
-<a id="DLM388942"></a>
-
-#### 53 Conflict of interest
-
-A registered architect must disclose to clients, owners, or contractors significant circumstances known to the registered architect that could be construed as creating a conflict of interest. The registered architect must ensure that the conflict does not interfere with the registered architect's duty to render unprejudiced and unbiased judgement.
-
-### Standards related to profession
-
-<a id="DLM388944"></a>
-
-#### 54 Act with honesty and fairness
-
-A registered architect must pursue his or her professional activities with honesty and fairness.
-
-### Standards related to other registered architects
-
-<a id="DLM388946"></a>
-
-#### 55 Acknowledge colleagues' contributions
+#### 52 Conflicts of interest
 
 A registered architect must—
 
-- (a) build his or her professional reputation on the merits of his or her own performance; and
-- (b) not claim as his or her own the intellectual property and ideas of other registered architects.
+- (a) avoid any significant conflict of interest; or
+- (b) manage any significant actual or potential conflict of interest and disclose it to all relevant parties.
+
+<details><summary>Amendment history</summary>
+
+- Rule 52: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+<a id="DLM388942"></a>
+
+#### 53 Abuse of authority
+
+A registered architect must not abuse the architect’s professional authority.
+
+<details><summary>Amendment history</summary>
+
+- Rule 53: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+### Standards related to profession
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+<a id="DLM388944"></a>
+
+#### 54 Malicious criticism
+
+A registered architect must not maliciously or in bad faith criticise or attempt to discredit another registered architect or another registered architect’s practice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 54: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+### Standards related to other registered architects
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+<a id="DLM388946"></a>
+
+#### 55 Conflicts of professional appointment
+
+If a registered architect, acting in the architect’s own capacity or representing a practice, is approached to provide professional services in relation to a project, and the architect knows that another registered architect has a current agreement for services for that project, the architect must notify the other registered architect.
+
+<details><summary>Amendment history</summary>
+
+- Rule 55: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388947"></a>
 
-#### 56 Not maliciously or unfairly criticise
+#### 56 Remuneration and inducements
 
-A registered architect must not maliciously or unfairly criticise or attempt to discredit another registered architect's work.
+A registered architect, in respect of the architect’s professional activities,—
+
+- (a) must be remunerated solely by the fees and benefits specified in the architect’s written terms of appointment or employment agreement; and
+- (b) must not offer or accept any significant inducement that creates, or may create, a conflict of interest; and
+- (c) must not offer any significant inducement to procure an agreement for services or gain an unfair advantage.
+
+<details><summary>Amendment history</summary>
+
+- Rule 56: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388948"></a>
 
-#### 57 Conflicts of professional appointment
+#### 57 Professional reputation
 
-A registered architect must, on being approached to undertake professional work for which he or she knows, or by reasonable inquiry ascertains, that another registered architect has a current appointment with the same client, notify the other registered architect.
+A registered architect must—
+
+- (a) build the architect’s professional reputation on the merits of the architect’s own performance; and
+- (b) acknowledge the contributions of others to projects where those contributions are significant.
+
+<details><summary>Amendment history</summary>
+
+- Rule 57: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388949"></a>
 
-#### 58 Giving an opinion on the work of another registered architect
+#### 58 Competence
 
-A registered architect must, when appointed to give an opinion on the work of another registered architect, notify the other registered architect unless the appointed registered architect is aware of any current or pending litigation concerning the work that is the subject of the opinion.
+A registered architect must—
+
+- (a) actively maintain the currency of the architectural knowledge and skills that are relevant to the architect’s work; and
+- (b) perform only architectural work for which the architect is competent, or obtain appropriate support to ensure that the work is completed to a competent standard; and
+- (c) if the architect tasks others to do architectural work, ensure that their work is appropriately supervised so that the work is completed to a competent standard.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58: replaced, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+<a id="LMS346"></a>
+
+#### 58A Terms of appointment
+
+(1) A registered architect must provide professional services only if—
+
+- (a) written terms of appointment appropriate to the commission or services to be undertaken have been provided; and
+- (b) the client, having agreed to the written terms of appointment, has provided an instruction to proceed.
+
+(2) The written terms of appointment must cover—
+
+- (a) the scope of the work; and
+- (b) the allocation of responsibilities; and
+- (c) any limitation of responsibilities; and
+- (d) fees, or any methods for calculating fees; and
+- (e) how billing will occur.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58A: inserted, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+<a id="LMS354"></a>
+
+#### 58B Client communication
+
+A registered architect must—
+
+- (a) ensure that, where applicable, effective systems are in place during a commission to establish and monitor its quality, budget, cost estimates, and time line; and
+- (b) advise the client in a timely manner of any significant issues that arise, or are identified, at any time during the commission.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58B: inserted, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+<a id="LMS355"></a>
+
+#### 58C Confidentiality
+
+A registered architect must observe the confidentiality of their clients’ affairs and must not disclose confidential information without the prior consent of the client unless required by law to do so.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58C: inserted, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
+<a id="LMS356"></a>
+
+#### 58D Registration status of others
+
+A registered architect who owns, manages, or controls a practice must ensure that nothing is done by the practice that creates, or may create, the impression that an unregistered person working for the practice is a registered architect.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58D: inserted, on 1 January 2018, by [rule 5](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511109) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
 
 <a id="DLM388950"></a>
 
@@ -1629,6 +1803,51 @@ SR 2013/150 [r 7](../2013/150-registered-architects-amendment-rules-2013.md#DLM5
 
 (5) These rules, as amended by the 2015 amendment rules, apply to every complaint received and inquiry commenced on or after the commencement of [rule 9](../2015/124-registered-architects-amendment-rules-2015.md#DLM6481948) of the 2015 amendment rules, regardless of whether the matter that is the subject of the complaint or inquiry occurred before, on, or after that commencement.
 
+<a id="LMS352"></a>
+
+#### 3 Provisions relating to Registered Architects Amendment Rules 2017
+
+(1) In this clause, **2017 amendment rules** means the [Registered Architects Amendment Rules 2017](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511100).
+
+**Charges for certificates of registration**
+
+(2) [Schedule 2](#DLM388999), as inserted by the 2017 amendment rules, applies to all certificates of registration for which an application is made on or after 1 January 2018.
+
+**Charges for assessment for continued registration**
+
+(3) [Rule 24A](#DLM2808818) and [Schedule 2](#DLM388999), as in force immediately before 1 January 2018, continue to apply in relation to an assessment of a person’s continued registration if the person received notice of the assessment under [rule 23](#DLM388499) before 1 January 2018.
+
+**Code of minimum standards of ethical conduct for registered architects**
+
+(4) [Part 3](#DLM388932), as in force immediately before 1 January 2018, continues to apply, and Part 3, as inserted by the 2017 amendment rules, does not apply, to conduct occurring before 1 January 2018.
+
+(5) [Rule 49(2)](#DLM388938) applies if the architect became aware, before 1 January 2018, that the architect’s advice was not being followed (as long as, on or after 1 January 2018, the architect remains professionally involved in the relevant project).
+
+(6) [Rule 50](#DLM388939) applies if the architect had reasonable grounds, before 1 January 2018, to believe that an architectural matter with which the architect was professionally involved could put the safety of any person at risk (as long as, on or after 1 January 2018, the architect still holds that belief and remains professionally involved in the relevant project).
+
+(7) [Rule 53](#DLM388942), as in force immediately before 1 January 2018, continues to apply, and [rule 52](#DLM388941), as inserted by the 2017 amendment rules, does not apply, to circumstances known to the architect before 1 January 2018 that could be construed as creating a conflict of interest.
+
+(8) [Rule 58(c)](#DLM388949) applies to work done on or after 1 January 2018, even if, before 1 January 2018, the architect tasked others to do that work.
+
+(9) [Rule 50](#DLM388939), as in force immediately before 1 January 2018, continues to apply, and [rule 58A](#LMS346) does not apply, to professional work—
+
+- (a) undertaken in accordance with terms of appointment agreed before 1 January 2018; or
+- (b) otherwise started before 1 January 2018.
+
+(10) [Rule 58B](#LMS354) applies on and from 1 January 2018 to a commission entered into before 1 January 2018.
+
+**Complaints and inquiries**
+
+(11) [Rule 69(ab)](#DLM388964) applies to a complaint or an inquiry in respect of which the investigating committee provides a report to the Board under [rule 66(1)(b)](#DLM388961) on or after 1 January 2018.
+
+(12) [Rule 71A](#DLM7516603) applies in relation to a complaint or an inquiry in respect of which the Board made its decision under [rule 68](#DLM388963) before, on, or after 1 January 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 January 2018, by [rule 8](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511131) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
+
+</details>
+
 <a id="DLM388998"></a>
 
 ## Schedule 1 Information that must be contained in form for assessments
@@ -1649,19 +1868,19 @@ An assessment form for an applicant for registration or candidate for continued 
 
 ## Schedule 2 Charges for services
 
-[rr 8](#DLM388478), [15](#DLM388486), [17](#DLM388489), [24A](#DLM2808818), [35](#DLM388916)
+[rr 8](#DLM388478), [15](#DLM388486), [17](#DLM388489), [35](#DLM388916)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 22 May 2013, by [rule 8](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201511) of the Registered Architects Amendment Rules 2013 (SR 2013/150).
+- Schedule 2: replaced, on 1 January 2018, by [rule 9](../2017/297-registered-architects-amendment-rules-2017.md#DLM7511132) of the Registered Architects Amendment Rules 2017 (LI 2017/297).
 
 </details>
 
-<a id="DLM5219035"></a>
+<a id="LMS391"></a>
 
 ##### Initial registration
 
-| **Charge** | **Amount (incl GST)**<br>**($)** |
+| **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
 | Application for initial registration, if it is the applicant's first application and there is an interactive assessment | 1,200.60 |
 | Application for initial registration, if it is not the applicant's first application and there is an interactive assessment | 600.30 |
@@ -1669,30 +1888,22 @@ An assessment form for an applicant for registration or candidate for continued 
 | Application for initial registration, if the applicant was previously registered as a registered architect or as an architect under the Act or the Architects Act 1963 | 632.50 |
 | Equivalency assessment | 517.50 |
 
-<a id="DLM5219037"></a>
+<a id="LMS393"></a>
 
 ##### Certificates of registration
 
-| **Charge** | **Amount (incl GST)**<br>**($)** |
+| **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
-| Certificate of registration issued for a period of 1 year, or a period less than 1 year but greater than 6 months | 644.00 |
-| Certificate of registration issued for a period of 6 months or less | 322.00 |
+| Certificate of registration issued for a period of 11 months or less on initial registration or after period of suspension | 53.70 (per month or part of a month) |
+| Certificate of registration (all other cases) | 644.00 |
 
-<a id="DLM5219039"></a>
-
-##### Continued registration
-
-| **Charge** | **Amount (incl GST)**<br>**($)** |
-| --- | --- |
-| Assessment for continued registration if there is an interactive assessment under [rule 26](#DLM388904) | 632.50 |
-
-<a id="DLM5219041"></a>
+<a id="LMS395"></a>
 
 ##### Review of registration assessment procedures
 
-| **Charge** | **Amount (incl GST)**<br>**($)** |
+| **Service** | **Amount (incl GST) ($)** |
 | --- | --- |
-| Review of registration assessment procedures | 862.50 |
+| Review of registration assessment procedures | 500.20 |
 
 Dated at Wellington this 23rd day of June 2006.
 
@@ -1729,5 +1940,3 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 [Registered Architects Amendment Rules 2013](../2013/150-registered-architects-amendment-rules-2013.md#DLM5201525) (SR 2013/150)
 
 [Registered Architects Amendment Rules 2010](../2010/52-registered-architects-amendment-rules-2010.md#DLM2783500) (SR 2010/52)
-
-Registered Architects Amendment Rules 2007 (SR 2007/144)
