@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 3 June 2005
 
@@ -54,7 +54,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 - (a) the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), which facilitates the granting of legal aid in respect of victims’ claims proceedings under [subpart 2](#DLM351434) of Part 2 of this Act; and
 - (b) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), which enables the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
-- (c) the [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), which requires the Secretary for Justice to request, for the purposes of a notice under section 20 of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act.
+- (c) the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), which requires the Secretary for Justice to request, for the purposes of a notice under section 20 of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act.
 
 (3) The purpose of [subpart 3](#DLM351701) of Part 2 is to suspend the running of limitation periods for certain claims by victims.
 
@@ -639,7 +639,7 @@ In [sections 22](#DLM351449) and [28](#DLM351457), **sending date**, in relation
 
 (1) The Secretary must, for the purposes of [section 21](#DLM351448), take reasonable steps to identify, and ascertain the contact details of, people who may be or are victims of the accused or the offender.
 
-(2) Those steps include requesting under [section 33A](../2002/39-victims-rights-act-2002.md#DLM158509) of the Victims’ Rights Act 2002 the current address (including the full name) of a person—
+(2) Those steps include requesting under [section 33A](../2002/39-victims-rights-act-2002.md#DLM158509) of the Victims' Rights Act 2002 the current address (including the full name) of a person—
 
 - (a) who may be or is a victim of the accused or the offender; and
 - (b) who asked for notice of certain matters under that Act and gave his or her current address for that purpose.
@@ -1089,13 +1089,21 @@ Subject to [sections 28 to 44](#DLM351457), [46](#DLM351477), [59](#DLM351497), 
 
 (2) In determining whether to order under [section 46(3) or (4)](#DLM351477) that an amount be paid to a victim by way of damages or exemplary damages, and in quantifying that amount, the Tribunal must apply the general law relating to the awarding of damages.
 
-(3) The Tribunal may, if it thinks fit, include in the amount ordered to be paid to a victim under [section 46(3) or (4)](#DLM351477) interest at a rate, not exceeding the prescribed rate, it thinks fit on some or all of the damages for all or a part of the period between the date when the cause of action arose and the date of the order.
+(3) The Tribunal may, if it thinks fit, include in the amount ordered to be paid to a victim under [section 46(3) or (4)](#DLM351477) interest calculated in accordance with, or on a basis that ensures it does not exceed interest calculated in accordance with, [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, on some or all of the damages for all or a part of the period between the date on which the cause of action arose and the date of the order.
 
-(4) However, the Tribunal cannot give interest upon interest.
+(4) *\[Repealed\]*
 
-(5) In this section and in [section 50](#DLM351486), **the prescribed rate** means the prescribed rate as defined in [section 62B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(5) *\[Repealed\]*
 
 (6) Without limiting the Tribunal’s powers, the Tribunal may dismiss a victim’s claim if satisfied that it is frivolous, vexatious, or made solely for the purpose of delay.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(3): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 47(4): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 47(5): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM351481"></a>
 
@@ -1648,7 +1656,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the [Prisoners’ and Victims’ Claims Amendment Act 2007](../2007/29-prisoners-and-victims-claims-amendment-act-2007.md#DLM411462).
+This Act is the [Prisoners' and Victims' Claims Amendment Act 2007](../2007/29-prisoners-and-victims-claims-amendment-act-2007.md#DLM411462).
 
 <a id="DLM1905201"></a>
 
@@ -1680,6 +1688,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
@@ -1702,6 +1712,6 @@ Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act
 
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
 
-[Prisoners’ and Victims’ Claims Amendment Act 2007](../2007/29-prisoners-and-victims-claims-amendment-act-2007.md#DLM411462) (2007 No 29)
+[Prisoners' and Victims' Claims Amendment Act 2007](../2007/29-prisoners-and-victims-claims-amendment-act-2007.md#DLM411462) (2007 No 29)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
