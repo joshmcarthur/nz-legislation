@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 January 2018
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -730,27 +730,30 @@ the Tribunal shall proceed to determine the dispute.
 
 #### 20 Power of Tribunal to award interest
 
-(1) Subject to subsection (2), where the Tribunal makes an order under [section 19(1)(a)](#DLM133657) or [section 47(3)(b)](#DLM133698) that a party to the proceedings pay money to another party to the proceedings, the Tribunal may, if it thinks fit, order that there shall be included in the amount so ordered to be paid interest at such rate, not exceeding the prescribed rate, as it thinks fit on the whole or any part of that amount for the whole or any part of the period between the date when the cause of action arose and the date of the making of the order.
+(1) Subject to subsection (2), where the Tribunal makes an order under [section 19(1)(a)](#DLM133657) or [section 47(3)(b)](#DLM133698) that a party to the proceedings pay money to another party to the proceedings, the Tribunal may, if it thinks fit, order that there shall be included in the amount so ordered to be paid interest, calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, on the whole or any part of that amount for the whole or any part of the period between the date when the cause of action arose and the date of the making of the order.
 
 (2) Subsection (1) does not—
 
-- (a) authorise the giving of interest upon interest; or
+- (a) *\[Repealed\]*
 - (b) apply in relation to any debt upon which interest is payable as of right, whether by virtue of any agreement, enactment, or rule of law, or otherwise.
 
-(3) Where the Tribunal makes an order under [section 19(1)(a)](#DLM133657) in respect of a debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law, or otherwise, there shall be included in the amount ordered to be paid interest at such rate, not exceeding the prescribed rate, as the Tribunal thinks fit for the period between the date as from which interest became payable and the date of the making of the order.
+(3) Where the Tribunal makes an order under [section 19(1)(a)](#DLM133657) in respect of a debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law, or otherwise, there shall be included in the amount ordered to be paid interest, calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, for the period between the date as from which interest became payable and the date of the making of the order.
 
 (4) The monetary restrictions provided for by [section 10(1A) and (3)](#DLM133638), [section 13(2)](#DLM133648), and subsections (4) to (7) of [section 19](#DLM133657) do not apply in respect of any interest claimed, payable, or ordered to be paid under this section.
 
-(5) In this section the term **the prescribed rate** means the rate of 11% per annum, or such other rate as may from time to time be prescribed for the purposes of this section by the Governor-General by Order in Council.
+(5) *\[Repealed\]*
 
 1947 No 16 [s 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); 1982 No 130 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 20(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 20(2)(a): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 20(3): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 20(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 20(4): amended, on 19 December 2002, by [section 6](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169830) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
-- Section 20(5): 5.0% per year prescribed as the rate for the purposes of section 20(5), on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md) of the Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175).
+- Section 20(5): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -2153,6 +2156,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
+
 District Court Act 2016 (2016 No 49): [sections 257–261](../2016/49-district-court-act-2016.md#DLM6942674)
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
@@ -2164,8 +2169,6 @@ Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Disputes Tribunals Amendment Act 2011](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556309) (2011 No 37)
-
-Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
