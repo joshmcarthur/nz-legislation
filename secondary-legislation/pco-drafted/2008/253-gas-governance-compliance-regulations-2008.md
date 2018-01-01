@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2015-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2015
+**Version as at:** 1 January 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986), and [43T](../../../act/public/1992/124-gas-act-1992.md#DLM285989) of the Gas Act 1992, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J](../../../act/public/1992/124-gas-act-1992.md#DLM285966) to [43O](../../../act/public/1992/124-gas-act-1992.md#DLM285976) of that Act, makes the following regulations.
+Pursuant to [sections 43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986), and [43T](../../../act/public/1992/124-gas-act-1992.md#DLM285989) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J](../../../act/public/1992/124-gas-act-1992.md#DLM285966) to [43O](../../../act/public/1992/124-gas-act-1992.md#DLM285976) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -80,7 +80,7 @@ These regulations provide for the monitoring and enforcement of the following ga
 - (b) any day that Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, New Year's Day, the day after New Year's Day, and Waitangi Day are observed for statutory holiday purposes; and
 - (c) any other day which the industry body has determined not to be a business day as published by the industry body
 
-**Commission** means the Energy Commission to be established under [section 43ZZH](../../../act/public/1992/124-gas-act-1992.md#DLM3601804) of the Act
+**Commission** means the Energy Commission to be established under [section 43ZZH](../../../act/public/2004/83-gas-amendment-act-2004.md#DLM315529) of the Act
 
 **critical contingency operator** means the service provider appointed by the industry body under [regulation 6](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1681824) of the Gas Governance (Critical Contingency Management) Regulations 2008
 
@@ -1136,7 +1136,13 @@ Every participant commits an offence, and is liable on conviction to a fine not 
 
 (2) A failure by a participant to pay a sum due to be paid under these regulations is a breach of these regulations.
 
-(3) A sum that is not paid when due bears interest at the prescribed rate (within the meaning of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908).
+(3) A sum that is not paid when due bears interest, which must be calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56(3): amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM1453005"></a>
 
@@ -1588,6 +1594,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 [Gas Governance (Compliance) Amendment Regulations 2015](../2015/72-gas-governance-compliance-amendment-regulations-2015.md#DLM6410718) (LI 2015/72)
 
