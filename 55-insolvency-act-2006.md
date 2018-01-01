@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 7 November 2006
 
@@ -3677,9 +3677,15 @@ The court must determine the amount of an uncertain creditor's claim on the appl
 
 (1) A creditor's claim that would, but for the bankruptcy, be payable 6 months or more after the date of adjudication is treated as a claim for the present value of the debt.
 
-(2) The present value of the debt is calculated by deducting interest at the rate prescribed under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 for the period from the date of adjudication to the date when the debt would be payable.
+(2) The present value of the debt is calculated by deducting interest at the interest rate as defined in [section 12(3)](../2016/51-interest-on-money-claims-act-2016.md#DLM6943345) of the Interest on Money Claims Act 2016 (as at the date of adjudication) for the period from the date of adjudication to the date when the debt would be payable.
 
 1967 No 54 [s 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); 1993 No 105 [s 309](../1993/105-companies-act-1993.md#DLM322335)
+
+<details><summary>Amendment history</summary>
+
+- Section 253(2): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 ### Set-off
 
@@ -3891,9 +3897,15 @@ A and B are the only creditors of the bankrupt, C. A's contract with C provided 
 
 #### 267 Meaning of prescribed rate
 
-In [sections 265](#DLM387272) and [266](#DLM387274), **prescribed rate** means the rate of interest prescribed from time to time under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+In [sections 265](#DLM387272) and [266](#DLM387274), **prescribed rate** means the interest rate as defined in [section 12(3)](../2016/51-interest-on-money-claims-act-2016.md#DLM6943345) of the Interest on Money Claims Act 2016 (as at the date when the claim is paid).
 
 1993 No 105 [s 311(4)](../1993/105-companies-act-1993.md#DLM322802)
+
+<details><summary>Amendment history</summary>
+
+- Section 267: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 ### Miscellaneous provisions relating to creditors' claims
 
@@ -6901,7 +6913,7 @@ This subpart applies to a public register maintained under [section 62](#DLM3859
 
 (2) Subject to [sections 447(2)](#DLM387860) and [451(1)](#DLM387866), the information listed in subsection (1) must be available to any member of the public.
 
-(3) A public register must not contain any information in relation to a person whose bankruptcy was annulled under [section 309(1)(a)](#DLM387542) or [310(2)(a)](#DLM387543), and the bankruptcy that was so annulled does not count for the purposes of [section 449A](#DLM387862).
+(3) A public register must not contain any information in relation to a person whose bankruptcy was annulled under [section 309(1)(a)](#DLM387542) or [310(2)(a)](#DLM387543), and the bankruptcy that was so annulled does not count for the purposes of [section 449A](#DLM2551950).
 
 (4) All information relating to a person who has been adjudicated bankrupt and discharged from bankruptcy must be removed from the public register maintained under [section 62](#DLM385948)—
 
@@ -7782,6 +7794,8 @@ Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 9](../2017
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 10](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971815)
 
 [Insolvency Amendment Act 2016](../2016/64-insolvency-amendment-act-2016.md#DLM6944602) (2016 No 64)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
