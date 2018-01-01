@@ -9,9 +9,21 @@ assent: "2004-05-19"
 
 # Judicature Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/45-judicature-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/45-judicature-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/45/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/45-judicature-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/45-judicature-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/45/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2018
 
 **Assent:** 19 May 2004
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Judicature Amendment Act 2004: repealed, on 1 January 2018, pursuant to [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,7 +45,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 The Judges of the High Court
 
-(1) Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and substituting the following subsections:
+(1) [Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by repealing subsection (1), and substituting the following subsections:
 
 > (1) The High Court consists of—
 >
@@ -52,7 +64,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 >
 > (1D) Every appointment made under subsection (1C) must be a permanent appointment from the time when it is made, and must fill the vacancy next occurring in the office of Judge, not being a vacancy filled by an earlier appointment under subsection (1C).
 
-(2) Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by inserting, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the following subsection:
+(2) [Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) A Judge must not undertake any other paid employment or hold any other office (whether paid or not) unless the Chief High Court Judge is satisfied that the employment or other office is compatible with judicial office.
 
@@ -60,7 +72,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM294328"></a>
 
-#### 4 New section [4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) inserted
+#### 4 New section 4C inserted
 
 The principal Act is amended by inserting, after section [4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the following section:
 
@@ -89,7 +101,7 @@ The principal Act is amended by inserting, after section [4B](https://github.com
 
 #### 5 Salaries and allowances of Judges
 
-Section [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by adding the following subsections:
+[Section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by adding the following subsections:
 
 > (4) The salary and allowances payable for a period during which a Judge acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances for a full-time equivalent position.
 >
@@ -107,7 +119,7 @@ Section [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 <a id="DLM294332"></a>
 
-#### 7 New sections [26C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [26D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) substituted
+#### 7 New sections 26C and 26D substituted
 
 The principal Act is amended by repealing sections [26C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [26D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and substituting the following sections:
 
@@ -157,13 +169,13 @@ The principal Act is amended by repealing sections [26C](https://github.com/josh
 
 #### 8 Vacation of office
 
-Section [26E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by omitting the words “Minister of Justice”, and substituting the words “Attorney-General”.
+[Section 26E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by omitting the words “Minister of Justice”, and substituting the words “Attorney-General”.
 
 <a id="DLM294336"></a>
 
 #### 9 Salaries and allowances of Associate Judges
 
-Section [26F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by repealing subsection [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and substituting the following subsections:
+[Section 26F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by repealing subsection (5), and substituting the following subsections:
 
 > (5) The salary and allowances payable for a period during which an Associate Judge acts on a part-time basis must be calculated and paid as a pro-rata proportion of the salary and allowances for a full-time equivalent position.
 >
@@ -173,11 +185,11 @@ Section [26F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 10 Temporary Associate Judges
 
-Section [26H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by omitting the expression “3”, and substituting the expression “12”.
+[Section 26H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by omitting the expression “3”, and substituting the expression “12”.
 
 <a id="DLM294338"></a>
 
-#### 11 New section [26Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) substituted
+#### 11 New section 26Q substituted
 
 The principal Act is amended by repealing section [26Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and substituting the following section:
 
@@ -187,7 +199,7 @@ The principal Act is amended by repealing section [26Q](https://github.com/joshm
 
 <a id="DLM294340"></a>
 
-#### 12 New section [57A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) inserted
+#### 12 New section 57A inserted
 
 The principal Act is amended by inserting, after section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the following section:
 
@@ -222,7 +234,7 @@ s [6(2)](#DLM294331)
 
 ###### [Courts Security Act 1999](../1999/115-courts-security-act-1999.md#DLM43063) (1999 No 115)
 
-Omit from the paragraph (n) of the definition of **Judge** in section [2](../1999/115-courts-security-act-1999.md#DLM43069) the word “Master” and substitute the words “Associate Judge”.
+Omit from the paragraph (n) of the definition of **Judge** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the word “Master” and substitute the words “Associate Judge”.
 
 <a id="DLM294344"></a>
 
@@ -316,7 +328,7 @@ Omit from section [26I](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 Omit from section [26I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the words “a Master” wherever they appear and substitute in each case the words “an Associate Judge”.
 
-Omit from section [26I(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the word “Masters” and substitute in each case the words “Associate Judges”.
+Omit from section [26I(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and (b) the word “Masters” and substitute in each case the words “Associate Judges”.
 
 Omit from the heading to section [26IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the word “Master” and substitute the words “Associate Judge”.
 
@@ -350,7 +362,7 @@ Omit from section [26N](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 Omit from section [26N(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the words “the Master's” and substitute the words “the Associate Judge's”.
 
-Omit from section [26N(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the words “the Master” and substitute in each case the words “the Associate Judge”.
+Omit from section [26N(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and (3)(b) the words “the Master” and substitute in each case the words “the Associate Judge”.
 
 Omit from the heading to section [26O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the word “Master” and substitute the words “Associate Judge”.
 
@@ -360,12 +372,20 @@ Omit from section [26O](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 Omit from the heading to section [26P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the word “Masters” and substitute the words “Associate Judges”.
 
-Omit from section [26P(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the words “a Master” and substitute in each case the words “an Associate Judge”.
+Omit from section [26P(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and (2) the words “a Master” and substitute in each case the words “an Associate Judge”.
 
 Omit from section [26R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) the words “a Master” and substitute the words “an Associate Judge”.
 
-**Legislative history**
+**Eprint notes**
 
-12 May 2004 Divided from Judicial Matters Bill (Bill 71-2) as Bill 71-3H
+### 1 General
 
-13 May 2004 Third reading
+This is an eprint of the Judicature Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Senior Courts Act 2016 (2016 No 48): [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563)
