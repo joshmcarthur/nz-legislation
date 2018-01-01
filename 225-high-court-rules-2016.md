@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 January 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -22,7 +22,7 @@ These rules are administered by the Ministry of Justice.
 These rules—
 
 - (a) are deemed to form part of the Senior Courts Act 2016 under [section 147](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6925906) of that Act; but
-- (b) are published as the High Court Rules 2016, as if they were a legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), under [section 154](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6925907) of the Senior Courts Act 2016.
+- (b) are published as the High Court Rules 2016, as if they were a legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), under [section 154](../../../act/public/2016/48-senior-courts-act-2016.md#DLM6925907) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202).
 
 **Rules**
 
@@ -73,7 +73,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 - (c) an appearance reserving rights under [rule 5.51](#DLM6951472); or
 - (d) an appearance authorised by any other rule
 
-**application without notice** has the same meaning as in [rule 7.23](#DLM6951589)
+**application without notice** has the same meaning as in [rule 7.23](#DLM6951632)
 
 **case management conference** means a conference conducted under [subpart 1](#DLM6951567) of Part 7
 
@@ -2616,7 +2616,7 @@ The Registrar must, after a Judge has considered a proceeding under [rule 5.35B]
 - (d) an application for leave under [section 38](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of that Act; or
 - (e) a document related to a document, application, or request in any of paragraphs (a) to (d).
 
-(4) A solicitor who files a document under subclause (3) may, even if not the holder of a current practising certificate as a barrister or as a barrister and solicitor issued under [section 39(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006, be the solicitor on the record under [rule 5.38](#DLM6951403) until—
+(4) A solicitor who files a document under subclause (3) may, even if not the holder of a current practising certificate as a barrister or as a barrister and solicitor issued under [section 39(1)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006, be the solicitor on the record under [rule 5.38](#DLM6951447) until—
 
 - (a) the court declines an application by the solicitor for leave under [section 38](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of that Act; or
 - (b) a document to which subclause (3) does not apply is filed in the proceeding by or on behalf of the defendant and, when that document is filed, the court has not given the solicitor leave under [section 38](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of that Act.
@@ -5284,13 +5284,19 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 - (b) the appointment of another receiver; and
 - (c) the payment of costs.
 
-(3) If a receiver does not comply with a requirement under these rules or an order or direction of a Judge to pay into court a sum shown by the accounts as due from the receiver, a Judge may order the receiver to pay interest at the rate prescribed under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+(3) If a receiver does not comply with a requirement under these rules or an order or direction of a Judge to pay into court a sum shown by the accounts as due from the receiver, a Judge may order the receiver to pay interest calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 (4) This rule does not limit the powers of the court to enforce orders or to punish contempt.
 
 (5) Subclause (3) does not limit subclause (1) or (2).
 
 1908 No 89 Schedule 2 r 343
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.65(3): amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6951686"></a>
 
@@ -8479,7 +8485,7 @@ A judgment may—
 
 (1) A judgment is given orally when the Judge pronounces it, with or without reasons.
 
-(2) A written judgment is given at the delivery time directed or nominated under [rule 11.5](#DLM6952053).
+(2) A written judgment is given at the delivery time directed or nominated under [rule 11.5](#DLM6952037).
 
 1908 No 89 Schedule 2 r 540(3), (4)
 
@@ -8822,15 +8828,15 @@ The defendant is entitled to judgment for the excess if a counterclaim is proved
 
 <a id="DLM6952066"></a>
 
-#### 11.27 Interest on judgment debt
+#### 11.27 Interest as part of judgment debt
 
-(1) A judgment debt carries interest from the time judgment is given until it is satisfied.
+Interest must be awarded in a money judgment in accordance with the [Interest on Money Claims Act 2016](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943300).
 
-(2) The interest is at the rate prescribed by or under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act or at a lower rate fixed by the court.
+<details><summary>Amendment history</summary>
 
-(3) The interest may be levied on the judgment under an enforcement process (as defined in [rule 17.3](#DLM6952248)).
+- Rule 11.27: replaced, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
-1908 No 89 Schedule 2 r 538
+</details>
 
 <a id="DLM6952067"></a>
 
@@ -10182,9 +10188,15 @@ A court ordering an account of the debts of a deceased person may order—
 - (b) the date from which the debts carry interest (for example, from the date of the order); and
 - (c) the rate of interest for each debt, which may be—
   - (i) the rate prescribed by the instrument or instruments creating the debt or debts; or
-  - (ii) if no rate is so prescribed, the rate prescribed for the purposes of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act or any lower rate.
+  - (ii) if no rate is prescribed by the instrument or instruments creating the debt or debts, interest calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 1908 No 89 Schedule 2 r 402
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.20(c)(ii): replaced, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6952216"></a>
 
@@ -12122,7 +12134,7 @@ Applications to the court under the following enactments must be made by origina
 - (w) [section 47E](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153309) of the Terrorism Suppression Act 2002:
 - (x) [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
 - (xa) [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543) of the Wills Act 2007:
-- (y) [rule 7.81](#DLM6951710), [9.60](#DLM6951924), [24.11](#DLM6952650), [24.35](#DLM6952680), [24.44](#DLM6952695), [24.56](#DLM6952712), [28.4](#DLM6952927), or [32.2](#DLM6953042) of these rules:
+- (y) [rule 7.81](#DLM6951710), [9.60](#DLM6951924), [24.11](#DLM6952650), [24.35](#DLM6952680), [24.44](#DLM6952695),  [24.56](#DLM6952712), [28.4](#DLM6952927), or [32.2](#DLM6953042) of these rules:
 - (z) any repealed enactment if—
   - (i) the application under that enactment could have been made by originating application immediately before the commencement of these rules; and
   - (ii) the enactment continues to apply to the applicant:
@@ -12627,10 +12639,7 @@ Despite [rule 20.6(1)(c)](#DLM6952451), the court may dispense with service on a
 
 (3) The amount of security must be fixed in accordance with the following formula, unless the Judge otherwise directs:
 
-|  |  |
-| --- | --- |
-| a | × b |
-| 2 |  |
+(a ÷ 2) × b
 
 where—
 
@@ -12786,9 +12795,15 @@ Appeals are by way of rehearing.
 (2) When this subclause applies, the court—
 
 - (a) may order party B to repay to party A some or all of the amount paid by party A; and
-- (b) may also order party B to pay to party A interest at a rate no greater than the prescribed rate (within the meaning of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908) on the sum ordered to be repaid.
+- (b) may also order party B to pay to party A interest, calculated in accordance with (or on a basis that ensures it does not exceed interest, calculated in accordance with) [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, on the sum ordered to be repaid.
 
 1908 No 89 Schedule 2 r 718B
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.20(2)(b): amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6952475"></a>
 
@@ -14315,7 +14330,7 @@ If it is proved to the court’s satisfaction that the debtor has absconded or t
 
 A debtor who intends to oppose the making of an order of adjudication must, by 1 pm on the last working day before the hearing of the creditor’s application,—
 
-- (a) file a notice of opposition in [form B 6](#DLM6953303), together with an affidavit in support of the opposition; and
+- (a) file a notice of opposition in [form B 6](#DLM6953302), together with an affidavit in support of the opposition; and
 - (b) serve a copy of those documents on the applicant creditor.
 
 1908 No 89 Schedule 2 r 836
@@ -16142,7 +16157,7 @@ An application to the court under [clause 5(5)](../../../act/public/1996/99-arbi
 
 (2) A party electing the method set out in subclause (1)(a) must commence a proceeding under [Part 5](#DLM6951392).
 
-(3) A party electing the method set out in subclause (1)(b) must follow the procedure set out in rules [26.22 to 26.27](#DLM6952832).
+(3) A party electing the method set out in subclause (1)(b) must follow the procedure set out in [rules 26.22 to 26.27](#DLM6952832).
 
 1908 No 89 Schedule 2 r 896
 
@@ -18738,9 +18753,16 @@ The court may make a search order under [rule 33.2](#DLM6953068) only if the cou
 
 - (a) the High Court Rules under which those proceedings are to be continued, completed, and enforced:
 - (b) the application of Part 2 of the former High Court Rules (which relates to the Commercial List):
+- (ba) the application of provisions of the former High Court Rules relating to interest on money claims:
 - (c) the continued effect of certain transitional provisions in the former High Court Rules.
 
 (2) In this clause, **former High Court Rules** means the High Court Rules as in force immediately before the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2(1)(ba): inserted, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6953078"></a>
 
@@ -18855,24 +18877,24 @@ And \[*full name, place of residence, occupation*\]
 | **Name of registry in English** | **Name of registry in te reo Māori** |
 | --- | --- |
 | Auckland | Tāmaki Makaurau |
-| Blenheim | Waiharakeke |
+| Blenheim | Te Waiharakeke |
 | Christchurch | Ōtautahi |
 | Dunedin | Ōtepoti |
 | Gisborne | Tūranganui-a-Kiwa |
 | Greymouth | Māwhera |
 | Hamilton | Kirikiriroa |
 | Invercargill | Waihōpai |
-| Masterton | Te Whakaoriori |
+| Masterton | Whakaoriori |
 | Napier | Ahuriri |
 | Nelson | Whakatū |
 | New Plymouth | Ngāmotu |
-| Palmerston North | Te Papaiōea |
-| Rotorua | Te Rotorua-nui-ā-Kahu |
+| Palmerston North | Te Papaioea |
+| Rotorua | Te Rotorua-nui-a-Kahumatamomoe |
 | Tauranga | Tauranga Moana |
-| Timaru | Te Tihi-ō-Maru |
-| Wellington | Te Whanganui-ā-Tara |
+| Timaru | Te Tihi-o-Maru |
+| Wellington | Te Whanganui-a-Tara |
 | Whanganui | Whanganui |
-| Whangarei | Whāngarei Terenga Parāoa |
+| Whangarei | Whangārei-terenga-parāoa |
 
 <details><summary>Amendment history</summary>
 
@@ -18915,7 +18937,7 @@ Signature:
 | --- |
 | \*Select one. |
 
-If you file a statement of defence in the court, you must also provide the plaintiff with initial disclosure of documents in accordance with [rule 8.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+If you file a statement of defence in the court, you must also provide the plaintiff with initial disclosure of documents in accordance with [rule 8.4](#DLM6951729).
 
 If you file a statement of defence in the court, you will be notified of the date and time of the first case management conference.
 
@@ -19465,7 +19487,7 @@ Signature:
 
 ###### Notes
 
-- (1) [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) entitles the following persons to speak Māori in legal proceedings: the parties to the proceedings, witnesses, counsel, and, with the leave of the court, other persons.
+- (1) “Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016” entitles the following persons to speak Māori in legal proceedings: the parties to the proceedings, witnesses, counsel, and, with the leave of the court, other persons.
 - (2) If a person intends to speak Māori at all case management conferences and hearings relating to a proceeding or application, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (3) If a person intends to speak Māori at all case management conferences and hearings after a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing at which the person intends to speak Māori, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (4) If a person intends to speak Māori at a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
@@ -19876,7 +19898,7 @@ Signature:
 
 (examiner)
 
-###### If the evidence of any witness is not taken for any of the reasons set out in [rule 9.20(7)](#DLM6951873), complete and insert the following certificate either:
+###### If the evidence of any witness is not taken for any of the reasons set out in rule 9.20(7), complete and insert the following certificate either:
 
 - *in place of paragraphs 2 to 7; or*
 - *after paragraph 7.*
@@ -21347,22 +21369,35 @@ Signature:
 
 ###### Note
 
-The money seized will not be enough if it—
+- (1) The money seized will not be enough if it—
+  - (a) cannot discharge any claims that by law are entitled to be paid in priority to the entitled party’s claim; and
+  - (b) cannot pay the costs and expenses of executing this order; and
+  - (c) does not comprise—
+    - (i) the whole/a portion\* of the judgment debt sought by this order of $\[*amount*\] (inclusive of interest calculated using the Internet site calculator in accordance with the Interest on Money Claims Act 2016 and the entries set out in paragraph 2 of this note); and
+    - (ii) subsequent costs/disbursements† of $\[*amount*\].
 
-- (a) cannot discharge any claims that by law are entitled to be paid in priority to the entitled party's claim; and
-- (b) cannot pay the costs and expenses of executing this order; and
-- (c) is not—
-  - (i) the whole/portion\* of the judgment debt sought by this order of $\[*amount*\]; and
-  - (ii) interest at the rate for the time being prescribed by or under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 or at a different rate fixed by the court; and
-  - (iii) subsequent costs/disbursements† of $\[*amount*\].
+      |  |
+      | --- |
+      | \*Select one depending on whether enforcement is sought for less than the full amount for which judgment was sealed. If enforcement is sought for less than the full amount, add the following words: “(, which is less than the full amount of the judgment debt)”. |
+      | †Select one. |
 
-  |  |
-  | --- |
-  | \*Select depending on whether enforcement is sought for less than the full amount for which judgment was sealed. If less than the full amount, add the following words: “(, which is less than the full amount of the judgment debt)”. |
+- (2) *For this paragraph select the statement that applies*.
+- *Statement A (if the liable party pays or were to pay the judgment debt in full in 1 payment)*
+- The entries made in the Internet site calculator for the purposes of calculating interest are—
+  - (a) initial amount: $\[*amount*\]
+  - (b) start date: \[*date*\]
+  - (c) last day: \[*date*\].
+- *Statement B (if the liable party has paid an instalment or instalments of the judgment debt)*
+- The entries made in the Internet site calculator for the purposes of calculating interest are—
+  - (a) initial amount: $\[*amount*\]
+  - (b) start date: \[*date*\]
+  - (c) last day: \[*date*\]
+  - (††(d) instalment amount: $\[*specify the amount of each instalment*\]
+  - (††(e) date of payment: \[*specify the date of each instalment*\].
 
-  |  |
-  | --- |
-  | †Select one. |
+    |  |
+    | --- |
+    | ††Repeat for each instalment if more than 1 has been paid. |
 
 Date:
 
@@ -21371,6 +21406,7 @@ Deputy Registrar
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form E 7: replaced, on 1 January 2011, by [rule 22](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 1 form E 7 note: replaced, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -23146,7 +23182,7 @@ No: \[*number of proceeding*\]
 
 In the estate of \[*name, place of residence, occupation*\] (deceased)
 
-###### **To** \[*full name, place of residence, occupation*\] the \[*state basis for entitlement to grant as specified in [rule 27.26](#DLM6952889) that allowed grant of administration*\]
+###### **To** \[*full name, place of residence, occupation*\] the \[*state basis for entitlement to grant as specified in rule 27.26 that allowed grant of administration*\]
 
 - (1) *For this paragraph select the statement that applies*.
 
@@ -24347,7 +24383,7 @@ If you do not file and serve such an application, the Registrar will proceed to 
 
 [r 31.3(1)](#DLM6952977)
 
-###### Complete and attach the memorandum as set out in [form G 10](#DLM6953105).
+###### Complete and attach the memorandum as set out in form G 10.
 
 The plaintiff says—
 
@@ -24840,7 +24876,7 @@ In the High Court of New Zealand
 
 No: \[*number of proceeding*\]
 
-###### Under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)
+###### Under the Companies Act 1993
 
 In the matter of the liquidation of \[*full name of company in liquidation*\]
 
@@ -25221,7 +25257,7 @@ This summons is issued by \[*full name and address for service of applicant*\] i
 
 ###### Note
 
-The amount claimed for costs in paragraph 5 must be determined as if the proceeding were a category 2 proceeding specified in [Schedule 2](#DLM6953317) of the High Court Rules, and the time allocation were the time allocation for item 19 and band B specified in [Schedule 3](#DLM6953320) of the High Court Rules.
+The amount claimed for costs in paragraph 5 must be determined as if the proceeding were a category 2 proceeding specified in [Schedule 2](#DLM6953317) of the High Court Rules, and the time allocation were the time allocation for item 45 and band B specified in [Schedule 3](#DLM6953320) of the High Court Rules.
 
 <a id="DLM6953302"></a>
 
@@ -25592,7 +25628,7 @@ and
 - (7) The Assignee relies on the following evidence: \[*list any affidavits filed or to be filed*\].
 - (8) A person who, having been served with this application, wants to oppose the making of an order referred to in paragraph 1—
   - (a) is advised to consult a solicitor for that purpose without delay:
-  - (b) must comply with the procedural rules set out in [Part 19](#DLM6952397) of the High Court Rules:
+  - (b) must comply with the procedural rules set out in Part 19 of the High Court Rules:
   - (c) must file and serve a notice of opposition (in [form G 33](#DLM6953158) of the High Court Rules) to the application within the earlier of—
     - (i) 10 working days after being served with this application:
     - (ii) 3 working days before the hearing date for this application.
@@ -26399,7 +26435,9 @@ Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193): [rule 19](..
 
 [High Court Rules 2016 Amendment Rules 2017](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125500) (LI 2017/27)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)[section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(a), (c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
