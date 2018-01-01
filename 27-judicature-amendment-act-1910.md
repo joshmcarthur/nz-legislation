@@ -9,11 +9,21 @@ assent: "1910-11-21"
 
 # Judicature Amendment Act 1910
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/27-judicature-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/27-judicature-amendment-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/27-judicature-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/27/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/27-judicature-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/27-judicature-amendment-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/27-judicature-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/27/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2018
 
 **Assent:** 21 November 1910
 
-This Act is administered in the Department of Justice.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Judicature Amendment Act 1910: repealed, on 1 January 2018, pursuant to [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 An Act to amend the Judicature Act 1908
 
@@ -29,7 +39,7 @@ This Act may be cited as the Judicature Amendment Act 1910, and shall form part 
 
 <details><summary>Amendment history</summary>
 
-- Repealed, as from 1 April 1973, by section [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130).
+- Repealed, as from 1 April 1973, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
 
@@ -45,7 +55,7 @@ This Act may be cited as the Judicature Amendment Act 1910, and shall form part 
 
 <details><summary>Amendment history</summary>
 
-- The words “the High Court” were substituted for the words “the Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “the High Court” were substituted for the words “the Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -53,4 +63,18 @@ This Act may be cited as the Judicature Amendment Act 1910, and shall form part 
 
 #### 4 Court or Judge to have discretion in certain cases
 
-In any case coming within the exceptions specified in paragraphs [(c)](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143567) and [(d)](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143567) of section 3 of the [Imprisonment for Debt Limitation Act 1908](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143557), or within either of those exceptions, any Court or Judge making the order for payment, or having jurisdiction in the action or proceeding in which the order for payment is made, may inquire into the case, and (subject to the provisos contained in the said section [3](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143567)) may grant or refuse, either absolutely or upon terms, any application for a writ of attachment, or other process or order of arrest or imprisonment, and any application to stay the operation of any such writ, process, or order, or for discharge from arrest or imprisonment thereunder.
+In any case coming within the exceptions specified in paragraphs (c) and (d) of [section 3](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143567) of the Imprisonment for Debt Limitation Act 1908, or within either of those exceptions, any Court or Judge making the order for payment, or having jurisdiction in the action or proceeding in which the order for payment is made, may inquire into the case, and (subject to the provisos contained in the said section 3) may grant or refuse, either absolutely or upon terms, any application for a writ of attachment, or other process or order of arrest or imprisonment, and any application to stay the operation of any such writ, process, or order, or for discharge from arrest or imprisonment thereunder.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Judicature Amendment Act 1910 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Senior Courts Act 2016 (2016 No 48): [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563)
