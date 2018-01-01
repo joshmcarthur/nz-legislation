@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 15 December 1994
 
@@ -3895,7 +3895,7 @@ An IPAP receives infringement information on Monday, 1 March. The IPAP must issu
 - (a) the alleged infringement occurred more than 21 days before the IPAP received the relevant information from the rights owner; or
 - (b) the alleged infringement occurred after an infringement that triggered a detection notice but before the date of that detection notice; or
 - (c) the alleged infringement occurred during a quarantine period applying to the account holder with respect to the rights owner; or
-- (d) the rights owner has not complied with regulations made under [section 234](#DLM346895) that impose requirements on the information, or form of information, to be provided for the purposes of subsection (1); or
+- (d) the rights owner has not complied with regulations made under [section 234](#DLM347113) that impose requirements on the information, or form of information, to be provided for the purposes of subsection (1); or
 - (e) the rights owner has not paid, or has not agreed to pay, a fee required by the IPAP, as permitted by [section 122U](#DLM3976103).
 
 (4) An IPAP need not comply with the obligation in subsection (1)(b) to issue notices if—
@@ -7841,6 +7841,22 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 </details>
 
+<a id="LMS4826"></a>
+
+#### 222A Power to award interest
+
+(1) This section applies where the Tribunal makes an order under [Part 8](#DLM346670) for the payment of an amount of money (including money required to be repaid, or further money required to be paid, in respect of charges already paid).
+
+(2) The Tribunal's order may include an award of interest on the whole or part of the money, payable for the period, ending not later than the date that the money is paid, that the Tribunal thinks appropriate, as compensation for delay in payment of the money.
+
+(3) Interest awarded under this section must be calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 222A: inserted, on 1 January 2018, by [section 4](../2016/59-copyright-amendment-act-2016.md#DLM6944117) of the Copyright Amendment Act 2016 (2016 No 59).
+
+</details>
+
 <a id="DLM346894"></a>
 
 #### 223 Stating case for High Court
@@ -9319,6 +9335,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 3](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962192)
 
+[Copyright Amendment Act 2016](../2016/59-copyright-amendment-act-2016.md#DLM6944111) (2016 No 59)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 44](../2015/91-standards-and-accreditation-act-2015.md#DLM6203033)
@@ -9361,7 +9379,7 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 
 [Copyright (New Technologies) Amendment Act 2008](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122500) (2008 No 27)
 
-Evidence Act 2006 (2006 No 69): section 216
+Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
