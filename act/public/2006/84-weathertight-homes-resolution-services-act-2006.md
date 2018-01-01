@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 18 December 2006
 
@@ -3643,9 +3643,13 @@ In any adjudication the tribunal may, if it thinks fit, dispense with any eviden
 
 #### 16 Power to award interest
 
-(1) In any adjudication for the recovery of any money, the tribunal may, if it thinks fit and subject to subclause (2), order the inclusion, in the sum for which a determination is given, of interest, at such rate, not exceeding the 90-day bill rate plus 2%, as the tribunal thinks fit, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the judgment.
+In any adjudication for the recovery of any money, the tribunal may, if it thinks fit, order the inclusion, in the sum for which a determination is given, of interest, calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, on the whole or part of the money for the whole or part of the period between the date when the cause of action arose and the date of payment in accordance with the judgment.
 
-(2) Subclause (1) does not authorise the giving of interest upon interest.
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 16: replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM404451"></a>
 
@@ -3754,15 +3758,23 @@ Insert after [section 42(1)](#DLM403975):
 
 see section 2
 
+<a id="LMS3746"></a>
+
 #### 1 Title
 
 This Act is the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007.
+
+<a id="LMS3747"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS3749"></a>
+
 ## Part 1 Purpose and application of Part 2
+
+<a id="LMS3748"></a>
 
 #### 5 Claims affected by amendments made by Part 2
 
@@ -3770,7 +3782,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 - (a) claims brought under the principal Act after the commencement of this Act; and
 - (b) claims brought under the principal Act, but not withdrawn, terminated, or otherwise disposed of (for example, through resolution by a settlement agreement, or by a determination by the tribunal), before the commencement of this Act; and
-- (c) claims adjudication of which was initiated under the Weathertight Homes Resolution Services Act 2002 (in this Act called the **former Act**) before the transition date and that,—
+- (c) claims adjudication of which was initiated under the [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) (in this Act called the **former Act**) before the transition date and that,—
   - (i) under [section 149](#DLM404412) of the principal Act must, if they are not withdrawn before they are disposed of under the former Act, be dealt with in accordance with [section 148](#DLM404411) of the principal Act by a person specified in section 149(1) of the principal Act; and
   - (ii) are not withdrawn, terminated, or otherwise disposed of before the commencement of this Act.
 
@@ -3810,6 +3822,8 @@ This Act is the [Weathertight Homes Resolution Services (Financial Assistance Pa
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS3750"></a>
+
 ## Part 2 Consequential amendment to, and relationship with, Public Finance Act 1989
 
 <a id="DLM3914227"></a>
@@ -3834,6 +3848,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -3846,7 +3862,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 [Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389700) (2011 No 50)
 
-Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033100)
+Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
