@@ -9,11 +9,21 @@ assent: "2001-10-08"
 
 # Judicature Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/83-judicature-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/83-judicature-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/83/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/83-judicature-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/83-judicature-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/83/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2018
 
 **Assent:** 8 October 2001
 
-This Act is administered in the Department for Courts.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Judicature Amendment Act 2001: repealed, on 1 January 2018, pursuant to [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,7 +43,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM113916"></a>
 
-#### 3 New section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) substituted
+#### 3 New section 53 substituted
 
 The principal Act is amended by repealing section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and substituting the following section:
 
@@ -45,7 +55,7 @@ The principal Act is amended by repealing section [53](https://github.com/joshmc
 
 #### 4 Regulations
 
-Section [100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by repealing paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and substituting the following paragraphs:
+[Section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by repealing paragraph (d), and substituting the following paragraphs:
 
 > - (d) in order to promote access to justice, empowering Registrars or Deputy Registrars of the High Court and the Court of Appeal to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding, or to refund, in whole or in part, such a fee that has already been paid, if satisfied on the basis of criteria specified under paragraph (da) that—
 >   - (i) the person otherwise responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
@@ -63,13 +73,13 @@ Section [100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 .
 
-(2) Section [100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by adding, as subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the following subsection:
+(2) [Section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is amended by adding, as subsection (2), the following subsection:
 
 > (2) No fee is payable for an application for the exercise of a power specified in subsection (1)(d) or (db).
 
 <a id="DLM113919"></a>
 
-#### 5 New section [100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) added
+#### 5 New section 100B added
 
 The principal Act is amended by adding the following section:
 
@@ -97,10 +107,16 @@ The principal Act is amended by adding the following section:
 
 .
 
-**Legislative history**
+**Eprint notes**
 
-2 October 2001 Divided from Court Fees (Waiver) Bill (Bill 146-2) as Bill 146-3B
+### 1 General
 
-4 October 2001 Third reading
+This is an eprint of the Judicature Amendment Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-8 October 2001 Royal assent
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Senior Courts Act 2016 (2016 No 48): [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563)
