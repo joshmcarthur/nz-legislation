@@ -9,9 +9,9 @@ assent: "1997-12-10"
 
 # Maori Reserved Land Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 10 December 1997
 
@@ -56,7 +56,7 @@ This Act binds the Crown.
 - (e) To provide for compensation to be paid to lessees for the change to more frequent rent reviews and to fair annual rents based on the unimproved value of the land and for the conditions imposed by this Act on the assignment of the lessees' interests in the leases; and
 - (f) To provide that the amount of the compensation payable to each lessee is to be, in accordance with an election made by the lessee, either—
   - (i) The amount payable to the lessee under section [16](#DLM418683); or
-  - (ii) The amount determined by the Land Valuation Tribunal in accordance with section [4](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423247) of the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) as payable to the lessee; and
+  - (ii) The amount determined by the Land Valuation Tribunal in accordance with [section 4](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423247) of the Maori Reserved Land Amendment Act 1998 as payable to the lessee; and
 - (g) To provide for a solatium payment to be made to those lessees who accept the amount payable by way of compensation under section [16](#DLM418683), which payment is to be on the basis of one payment per lease, irrespective of the number of lessees, and is to recognise the justifiable but unquantifiable transaction costs that will be incurred by lessees as a result of the changes made to leases by this Act; and
 - (h) To provide a right of first refusal for lessors on assignment by lessees to third parties of leases to which this Act applies; and
 - (i) To provide the lessors of leases to which this Act applies with additional money with which they may purchase the interests of lessees under those leases (as those interests become available for purchase) by authorising the payment to those lessors, on the basis of one payment per lease, irrespective of the number of lessors, of money that those lessors may use for the purchase of such interests; and
@@ -68,7 +68,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(f)(ii) was amended, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the expression “section 4 of the Maori Reserved Land Amendment Act 1988” for the expression “section 18”.
+- Subsection (1)(f)(ii) was amended, as from 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the expression “section 4 of the Maori Reserved Land Amendment Act 1988” for the expression “section 18”.
 
 </details>
 
@@ -281,7 +281,7 @@ The District Land Registrar must not register a transfer of any land that is sub
 (4) The lessor may, within 3 months after being given a notice under subsection [(1)](#DLM418673), elect either—
 
 - (a) To inform the chief executive of Te Puni Kokiri, by notice in writing signed by the lessor, that the lessor will accept both of the amounts specified in the notice given to the lessor under subsection [(1)](#DLM418673); or
-- (b) To file in the appropriate office of the District Court, in accordance with section [21](../1948/50-land-valuation-court-act-1948.md#DLM249290) of the [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212), an application to have the lessor's compensation determined by the Land Valuation Tribunal in accordance with section [15](#DLM418678).
+- (b) To file in the appropriate office of the District Court, in accordance with section [21](../1948/50-land-valuation-court-act-1948.md#DLM249290) of the Land Valuation Proceedings Act 1948, an application to have the lessor's compensation determined by the Land Valuation Tribunal in accordance with section [15](#DLM418678).
 
 (5) Where the lessor files an application under subsection [(4)(b)](#DLM418673), the lessor must, within 3 working days after the day on which that notice is filed, give a copy of that application to the chief executive of Te Puni Kokiri, who is to be a party to the proceedings before the Land Valuation Tribunal.
 
@@ -314,7 +314,7 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 (4) In this section,—
 
-**Land Valuation Tribunal** has the meaning given to it by section [2](../1948/50-land-valuation-court-act-1948.md#DLM249219) of the [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212)
+**Land Valuation Tribunal** has the meaning given to it by section [2](../1948/50-land-valuation-court-act-1948.md#DLM249219) of the Land Valuation Proceedings Act 1948
 
 **Lessor** means, in relation to land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the registered proprietor of the land.
 
@@ -369,7 +369,7 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 #### 19 Compensation not otherwise payable
 
-(1) Except as provided in sections [13 to 16](#DLM418671) and in sections [3](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423242) and [4](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423247) of the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235), no compensation is payable to a lessor or lessee of a lease to which this Act applies by reason of the enactment of this Act.
+(1) Except as provided in sections [13 to 16](#DLM418671) and in sections [3](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423242) and [4](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423247) of the Maori Reserved Land Amendment Act 1998, no compensation is payable to a lessor or lessee of a lease to which this Act applies by reason of the enactment of this Act.
 
 (2) Nothing in subsection [(1)](#DLM418689) limits any of the provisions of sections [23](#DLM418699), [24](#DLM419001), [25](#DLM419004), [26](#DLM419006), and [28](#DLM419012).
 
@@ -385,7 +385,7 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 (1) No compensation is payable under this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) to the lessee of a lease to which this Act applies if that lessee is the Crown or a Crown entity.
 
-(2) In this section, the terms **the Crown** and **Crown entity** have the same meanings as in section [2](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+(2) In this section, the terms **the Crown** and **Crown entity** have the same meanings as in section [2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
@@ -405,7 +405,7 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 
 (1) Compensation payable to a lessor or lessee under this Act must be paid by the Crown as soon as the amount of the compensation is determined in accordance with this Act.
 
-(2) Payments of compensation made under the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) are deemed, for the purposes of this section and section [30](#DLM419016) of this Act and section CW 34(1)(g) of the Income Tax Act 2007, to be payments of compensation made under this Act.
+(2) Payments of compensation made under the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) are deemed, for the purposes of this section and section [30](#DLM419016) of this Act and [section CW 34(1)(g)](../2007/97-income-tax-act-2007.md#DLM1513243) of the Income Tax Act 2007, to be payments of compensation made under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -419,15 +419,16 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 
 #### 23 Interest payable on compensation
 
-(1) Where the compensation to which a person is entitled under section [13](#DLM418671) or section [15](#DLM418678) or section [16](#DLM418683) or section [4](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423247) of the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) is not paid to that person, within the period of 3 months after the date on which that person becomes entitled to be paid that compensation, and the delay, after the expiration of that period, in making payment is attributable to the Crown, the Crown must, on paying that compensation, pay it together with interest in respect of the period beginning with the expiration of that period of 3 months and ending with the date of payment.
+(1) Where the compensation to which a person is entitled under section [13](#DLM418671) or section [15](#DLM418678) or section [16](#DLM418683) or section [4](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423247) of the Maori Reserved Land Amendment Act 1998 is not paid to that person, within the period of 3 months after the date on which that person becomes entitled to be paid that compensation, and the delay, after the expiration of that period, in making payment is attributable to the Crown, the Crown must, on paying that compensation, pay it together with interest in respect of the period beginning with the expiration of that period of 3 months and ending with the date of payment.
 
-(2) The interest paid under subsection [(1)](#DLM418699) is to be paid at the rate prescribed by or under section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(2) The interest paid under subsection (1) must be calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 (3) Notwithstanding any other Act, agreement, or rules of court, the Crown, except as provided in subsections [(1)](#DLM418699) and [(2)](#DLM418699), is not liable to pay interest on compensation payable under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the words “section 4 of the Maori Reserved Land Amendment Act 1998” for the expression “section 18”.
+- Section 23(2): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -435,7 +436,7 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 
 #### 24 Claims under Treaty of Waitangi Act 1975 not precluded
 
-Nothing in this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) affects the right of any Maori to bring a claim under section [6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
+Nothing in this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235) affects the right of any Maori to bring a claim under section [6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the Treaty of Waitangi Act 1975.
 
 <details><summary>Amendment history</summary>
 
@@ -495,7 +496,7 @@ Nothing in this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-ma
 
 (8) In this section, the term **lessee** has the meaning given to it by section [16(4)](#DLM418683).
 
-(9) This section is subject to section [3](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423242) of the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235).
+(9) This section is subject to section [3](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423242) of the Maori Reserved Land Amendment Act 1998.
 
 <details><summary>Amendment history</summary>
 
@@ -509,7 +510,7 @@ Nothing in this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-ma
 
 (1) No solatium is payable under section [26](#DLM419006) to the lessee of a lease to which this Act applies if that lessee is the Crown or a Crown entity.
 
-(2) In this section and in section [26](#DLM419006), the terms **the Crown** and **Crown entity** have the same meanings as in section [2](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+(2) In this section and in section [26](#DLM419006), the terms **the Crown** and **Crown entity** have the same meanings as in section [2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
 <a id="DLM419012"></a>
 
@@ -715,7 +716,7 @@ Sections [3(2)](#DLM418650), [5 to 10](#DLM418654), [12](#DLM418669)
 
 (1) Not earlier than 6 months before a rent review date and not later than 12 months after a rent review date, either party to this lease may give to the other party notice in writing stating what the party giving the notice considers to be the fair annual rent of the land for the next ensuing period of the term of the lease so that the rent is uniform throughout the whole of that ensuing period.
 
-(2) For the purposes of this clause, **land** means land in the state it was in for calculating the unimproved value under Part [3](../1955/38-maori-reserved-land-act-1955.md#DLM290218) of the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716).
+(2) For the purposes of this clause, **land** means land in the state it was in for calculating the unimproved value under Part [3](../1955/38-maori-reserved-land-act-1955.md#DLM290218) of the Maori Reserved Land Act 1955.
 
 (3) For the purposes of this clause, time is of the essence.
 
@@ -743,7 +744,13 @@ Upon determination of the annual rent payable in accordance with clauses [32 to 
 
 #### 8
 
-The interest payable under clause [7](#DLM419049) is to be paid at the rate prescribed by or under section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+The interest payable under clause [7](#DLM419049) must be calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM419051"></a>
 
@@ -885,7 +892,13 @@ Upon determining the market value of the lessee's interest in this lease, the pu
 
 (2) If the market value is not paid by the lessor in accordance with subclause [(1)](#DLM419069) (otherwise than because of any default by the lessee), the lessor must pay to the lessee interest calculated from the date due for payment of the market value to the date of payment of the market value.
 
-(3) The interest payable under subclause [(2)](#DLM419069) is to be paid at the rate prescribed by or under section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(3) The interest payable under subclause (2) must be calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25(3): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM419070"></a>
 
@@ -3557,6 +3570,8 @@ This is an eprint of the Maori Reserved Land Amendment Act 1997 that incorporate
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
