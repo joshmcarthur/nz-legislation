@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 17 December 2003
 
@@ -2060,9 +2060,16 @@ Before making a determination under this Act, a Labour Inspector must—
 
 (2) The Authority may include, in the sum for which judgment is given or the determination is made, interest for the whole or any part of the period between the date when the cause of action arose and the date of payment in accordance with the judgment or determination.
 
-(3) Interest included in a judgment or determination must not exceed interest at the rate calculated under [clause 11](../2000/24-employment-relations-act-2000.md#DLM61786) of Schedule 2 of the Employment Relations Act 2000.
+(3) Interest included in a judgment or determination must not exceed interest calculated under [clause 11](../2000/24-employment-relations-act-2000.md#DLM61786) of Schedule 2 of the Employment Relations Act 2000.
 
-(4) This section does not authorise the giving of interest upon interest.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 84(3): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 84(4): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM237195"></a>
 
@@ -2409,6 +2416,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 [Holidays Amendment Act 2016](../2016/10-holidays-amendment-act-2016.md#DLM6773804) (2016 No 10)
 
