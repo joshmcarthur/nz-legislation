@@ -10,9 +10,9 @@ gazetted: "2006-09-28"
 
 # Retirement Villages (General) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 January 2018
 
 Anand Satyanand, Governor-General
 
@@ -744,7 +744,13 @@ An advertisement must not contain a statement to the effect that entering into a
 
 #### 44 Rate of interest payable if occupation right agreement avoided
 
-For the purposes of [section 31(2)(b)](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220868) of the Act, the rate of interest is the same as the prescribed rate as defined in [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+For the purposes of [section 31(2)(b)](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220868) of the Act, the rate of interest is the same as applies to the calculation of interest under [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44: amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 9](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943384)) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM410563"></a>
 
@@ -813,7 +819,7 @@ A deed of supervision relating to the statutory supervisor of a retirement villa
 - (l) [section 92](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220959) (status of code of practice):
 - (m) [section 97](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220968) (registrar’s powers of inspection):
 - (n) [section 98](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220969) (disclosure of information and reports):
-- (o) Schedule 4, [clause 4](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM221417) (resident’s right to complain to the operator and to receive a response within a reasonable time).
+- (o) Schedule 4, [clause 4](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM1963355) (resident’s right to complain to the operator and to receive a response within a reasonable time).
 
 (2) A deed of supervision relating to the statutory supervisor of a retirement village must include provisions setting out the operator's financial reporting obligations under the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364).
 
@@ -1507,5 +1513,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 [Retirement Villages (General) Amendment Regulations 2014](../2014/61-retirement-villages-general-amendment-regulations-2014.md#DLM5940519) (LI 2014/61)
