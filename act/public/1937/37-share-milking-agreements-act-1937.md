@@ -9,9 +9,9 @@ assent: "1938-03-15"
 
 # Sharemilking Agreements Act 1937
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/37-share-milking-agreements-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/37/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/37-share-milking-agreements-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/37/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 January 2018
 
 **Assent:** 15 March 1938
 
@@ -1402,7 +1402,7 @@ Unless otherwise agreed, the cost including cartage of the grazing off of any st
 | Harvesting ([clauses 98](#DLM5080802) and [99](#DLM5080803)) |  |  |
 | Forage crops and maize silage ([clauses 100 to 102](#DLM5080805)) |  |  |
 | Nitrogen ([clause 103](#DLM5080809)) |  |  |
-| Purchased feed [(clause 104](#DLM5080811)) |  |  |
+| Purchased feed ([clause 104](#DLM5080811)) |  |  |
 | Grazing off ([clause 105](#DLM5080813)) |  |  |
 
 <a id="DLM5080816"></a>
@@ -1841,7 +1841,13 @@ The arbitrator may require the parties to lodge with the arbitrator a sum of mon
 
 #### 157
 
-In assessing a claim for interest, the arbitrator may set interest rates in excess of the rate prescribed under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 if the arbitrator considers it appropriate to do so.
+In assessing a claim for interest, the arbitrator may set interest rates in excess of the rate that would apply on an award of interest on a money judgment under [Part 1](../2016/51-interest-on-money-claims-act-2016.md#DLM6943339) of the Interest on Money Claims Act 2016 if the arbitrator considers it appropriate to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 157: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM5080887"></a>
 
@@ -2156,6 +2162,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
