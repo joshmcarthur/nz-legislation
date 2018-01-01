@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 2 October 1969
 
@@ -694,7 +694,7 @@ unless that intention is further signified by words expressly or by necessary im
 
 (3) Nothing in this section shall affect the right of a person entitled to the payment with which the interest in property is charged to obtain payment or satisfaction thereof out of the other assets of the estate or otherwise.
 
-[1952 No 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) [s 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); Administration of Estates Act 1925 s 35 (UK)
+1952 No 51 [s 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); Administration of Estates Act 1925 s 35 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -772,26 +772,22 @@ Administration of Estates Act 1925 s 8 (UK)
 
 (1) In any case where a legacy is charged upon both land and chattels, unless the will otherwise provides, interest shall be payable on the legacy and be a charge on the land and chattels in accordance with the rules of law that would apply if the legacy were charged upon the land only.
 
-(2) While interest is payable on a legacy or on arrears of an annuity, in accordance with the will or instrument pursuant to which the legacy or annuity is payable or any enactment or rule of law, unless the will or instrument otherwise provides or the court otherwise orders, the interest on the legacy or arrears of the annuity is payable—
-
-- (a) at the rate of 7.5% per annum; or
-- (b) at any other rate that may from time to time be fixed for the purposes of this section by the Governor-General by Order in Council.
+(2) If interest is payable on a legacy or on arrears of an annuity for a period under the will or instrument pursuant to which the legacy or annuity is payable or any enactment or rule of law, unless the will or instrument otherwise provides or the court otherwise orders, the interest on the legacy or arrears of the annuity for that period must be calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 (2A) However, if an administrator (in accordance with any power conferred on the administrator in that behalf) appropriates property in or towards satisfaction of a legacy (other than an annuity),—
 
 - (a) the legatee is entitled to the income from the property so appropriated; and
 - (b) interest is not payable out of any other part of the estate on so much of the legacy as has been satisfied by the appropriation.
 
-(2B) The Ministry of Justice must, at least once every 2 years after the date on which this subsection comes into force, review and report to the Minister of Justice on the rate of interest payable under subsection (2).
+(2B) *\[Repealed\]*
 
 (3) Subsection (1) shall not apply in any case where the will or instrument pursuant to which a legacy is payable was made before the commencement of this Act, whether or not the testator (in the case of a will) dies after the commencement of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 39(2): replaced, on 22 October 2003, by [section 3](../2003/58-administration-amendment-act-2003.md#DLM215893) of the Administration Amendment Act 2003 (2003 No 58).
-- Section 39(2)(b): 5.0% per year is the rate for the purposes of section 39(2)(b), on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/174-administration-prescribed-rate-of-interest-order-2011.md) of the Administration (Prescribed Rate of Interest) Order 2011 (SR 2011/174).
+- Section 39(2): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 5](../2016/51-interest-on-money-claims-act-2016.md#DLM6943380)) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 39(2A): inserted, on 22 October 2003, by [section 3](../2003/58-administration-amendment-act-2003.md#DLM215893) of the Administration Amendment Act 2003 (2003 No 58).
-- Section 39(2B): inserted, on 22 October 2003, by [section 3](../2003/58-administration-amendment-act-2003.md#DLM215893) of the Administration Amendment Act 2003 (2003 No 58).
+- Section 39(2B): repealed, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 5](../2016/51-interest-on-money-claims-act-2016.md#DLM6943380)) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -1190,7 +1186,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 - (b) by a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
 - (c) before the commencement of [section 2](../2002/84-local-government-act-2002.md#DLM170877) of the Local Government Act 2002, by a local authority within the meaning of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
 
-1952 No 56 s 43A; [1964 No 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
+1952 No 56 s 43A; 1964 No 24 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1260,7 +1256,7 @@ provided that no payment shall be made to any person unless he or she applies fo
 
 (7) Every person to whom money is paid pursuant to this section shall be liable to apply the money in due course of administration, and the maker of the payment may, if he or she thinks fit, without being liable to see to the application of the money, require any such person to give sufficient undertakings, by bond or otherwise, that the money so paid will be so applied.
 
-1952 No 56 s 43B; [1964 No 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
+1952 No 56 s 43B; 1964 No 24 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2037,6 +2033,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
