@@ -10,9 +10,9 @@ gazetted: "2010-10-14"
 
 # Electricity Industry (Enforcement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2015
+**Version as at:** 1 January 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -715,9 +715,15 @@ SR 2003/374 [r 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) A failure by an industry participant to pay a sum due to be paid under these regulations is a breach of the Code.
 
-(3) A sum that is not paid when due bears interest at the prescribed rate (within the meaning of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908).
+(3) A sum that is not paid when due bears interest, which must be calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 SR 2003/374 [r 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(3): amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 ### Termination and suspension orders
 
@@ -1303,9 +1309,15 @@ SR 2003/374 [r 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) A failure by an industry participant to pay the amount is a breach of the Code.
 
-(4) A sum that is not paid when due bears interest at the prescribed rate (within the meaning of [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908).
+(4) A sum that is not paid when due bears interest, which must be calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 SR 2003/374 [r 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89(4): amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM3285449"></a>
 
@@ -1750,6 +1762,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 [Electricity Industry (Enforcement) Amendment Regulations 2015](../2015/158-electricity-industry-enforcement-amendment-regulations-2015.md#DLM6507919) (LI 2015/158)
 
