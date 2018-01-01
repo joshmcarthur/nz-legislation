@@ -10,9 +10,9 @@ gazetted: "2002-07-25"
 
 # Land Transfer Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 January 2018
 
 Silvia Cartwright, Governor-General
 
@@ -276,7 +276,7 @@ If the instrument is of a class described in the first column of the following t
 
 | **Electronic instrument** |  | **Case** |  | **Specified party** |
 | --- | --- | --- | --- | --- |
-| Transfer instrument [(section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) |  | A conveyancer acting for the transferor |  | The transferor |
+| Transfer instrument ([section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) |  | A conveyancer acting for the transferor |  | The transferor |
 |  | A conveyancer acting for the transferee |  | The transferee |  |
 | Easement instrument ([sections 90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) |  | A conveyancer acting for the grantor |  | The grantor |
 |  | A conveyancer acting for the grantee |  | The grantee |  |
@@ -810,7 +810,7 @@ SR 1966/25 r 30
 
 (3) A party to a credit arrangement who fails to pay a fee in accordance with the arrangement is liable to pay interest on that fee—
 
-- (a) at the rate prescribed for the time being under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and
+- (a) calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016; and
 - (b) from the date on which the fee should have been paid to the date on which it is paid.
 
 (4) If there is no credit arrangement, any fee in respect of a requested matter is payable before the request is met.
@@ -818,6 +818,12 @@ SR 1966/25 r 30
 (5) If 2 or more proprietors holding separate parcels of land under separate certificates of title or having different interests or shares in separate parcels of land combine in 1 instrument to deal with their respective parcels or shares, the same registration fees are payable in respect of the instrument as if each proprietor had executed a separate instrument.
 
 (6) If 2 or more operations are included in the same instrument, the same fees are payable as if each operation were effected by a separate instrument.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(3)(a): replaced, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM138097"></a>
 
@@ -4764,6 +4770,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
