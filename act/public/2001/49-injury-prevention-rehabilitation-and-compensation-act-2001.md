@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2017
+**Version as at:** 1 January 2018
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -2788,7 +2788,7 @@ First week compensation is salary or wages payable to the employee for the purpo
 
 - (a) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 103(2)](#DLM101458) and the claimant is eligible under [clause 32](#DLM104829), [44](#DLM104883), or [44A](#DLM7509533) of Schedule 1 for weekly compensation:
 - (b) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 103(2)](#DLM101458) and the claimant is eligible under [section 210](#DLM102812) for weekly compensation:
-- (c) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462) and if the claimant is eligible under [section 224](#DLM102846) or [clause 43](#DLM104883) of Schedule 1 for weekly compensation:
+- (c) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462) and if the claimant is eligible under [section 224](#DLM102846) or [clause 43](#DLM104879) of Schedule 1 for weekly compensation:
 - (d) is entitled to receive it if the Corporation determines that the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462) and if the claimant is eligible under [clause 47](#DLM104891) of Schedule 1 for weekly compensation.
 
 (1A) If a claimant is eligible for weekly compensation under [clause 44A](#DLM7509533) of Schedule 1 because of the operation of [clause 43](#DLM104879) of that schedule, the Corporation must determine whether the claimant is incapacitated within the meaning of [section 105(2)](#DLM101462).
@@ -3058,10 +3058,113 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 
 (2) The Corporation is liable to pay the interest—
 
-- (a) at the rate for the time being prescribed by, or for the purposes of, [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and
-- (b) from the date on which payment should have been made to the date on which it is made.
+- (a) for the period from the date on which payment should have been made to the date on which it is made (the **liability period**); and
+- (b) at the interest rate or rates for the liability period.
+
+(3) The period described in subsection (2)(a)—
+
+- (a) does not include the day on which the payment should have been made; and
+- (b) includes the day on which the payment is made.
+
+(4) In this section, **interest rate** means the base rate plus the premium where—
+
+- (a) the **base rate** is—
+  - (i) for any day on or after 1 July in a year to the close of 30 June in the year that follows, the average of the 6 observations for the retail 6-month term deposit rate most recently published by the Reserve Bank of New Zealand before 30 April in that year; or
+  - (ii) if another base rate has been prescribed for the purposes of this section, that base rate:
+- (b) the **premium** is—
+  - (i) 0.95%; or
+  - (ii) if another premium has been prescribed for the purposes of this section, that premium.
+
+(5) The interest rate (as defined in subsection (4)) is a per annum simple interest rate.
+
+**Example**
+
+**Example 1**
+
+**Calculation where same interest rate applies for whole liability period**
+
+The Corporation is liable to make a payment of $100 on 15 November 2018 but does not do so until 15 March 2019. The liability period, for which the Corporation is liable to pay interest on this amount, is therefore 120 days.
+
+For the liability period, the 6 most recent observations for the retail 6-month term deposit rate published by the Reserve Bank of New Zealand\* before 30 April 2018 are, for the purposes of this example, assumed to be 3.25%, 3.35%, 3.35%, 3.38%, 3.31%, and 3.31%, being the published rates for the months from October 2017 to March 2018. The average of these 6 observations is 3.325%. This is the base rate.
+
+The base rate and the premium, namely 0.95% in this case, is 4.275%. This is the interest rate that must be used to calculate how much interest the Corporation must pay, in addition to the overdue amount, on 15 March 2019. The total interest payable may be calculated using the equation—
+
+I = P (*r*t)
+
+where—
+
+*I* is the total amount payable
+
+*P* is the amount of the payment that should have been made
+
+*r* is the interest rate
+
+*t* is the liability period expressed in years<br>I = 100 (0.04275 x 120/365) = 1.4055<br>I = $1.41
+
+\**See* “B3 Retail interest rates on lending and deposits” at http://www.rbnz.govt.nz
+
+**Example**
+
+**Example 2**
+
+**Calculation where interest rate changes during liability period**
+
+The Corporation is liable to make a payment of $100 on 15 May 2018 but does not do so until 15 November 2018. The liability period, for which the Corporation is liable to pay interest on this amount, is therefore 184 days.
+
+The base rate for the 46 days from 15 May 2018 to 30 June 2018 is the average of the 6 most recent observations for the retail 6-month term deposit rate published by the Reserve Bank of New Zealand before 30 April 2017. For the purposes of this example, these are assumed to be 3.15%, 3.21%, 3.21%, 3.28%, 3.25%, and 3.25%, being the published rates for the months from October 2016 to March 2017. The average of these 6 observations is 3.225%.
+
+The base rate plus the premium, namely 0.95% in this case, is 4.175%. This is the interest rate that must be used for the first 46 days of the liability period.
+
+The base rate for the remaining 138 days of the liability period, starting on 1 July 2018 and ending on 15 November 2018, is the average of the 6 most recent observations for the retail 6-month term deposit rate published by the Reserve Bank of New Zealand before 30 April 2018. For the purposes of this example, these are assumed to be 3.25%, 3.35%, 3.35%, 3.38%, 3.31%, and 3.31%, being the published rates for the months from October 2017 to March 2018. The average of these 6 observations is 3.325%.
+
+The base rate plus the premium, namely 0.95% in this case, is 4.275%. This is the interest rate that must be used for the remaining 138 days of the liability period.
+
+The total interest payable may be calculated using the equation—
+
+I = P(*r*<sub>1</sub>t<sub>1</sub> + *r*<sub>2</sub>t<sub>2</sub>)
+
+where—
+
+*I* is the total interest payable
+
+*P* is the amount of the interest that should have been paid
+
+*r<sub>1</sub>* is the interest rate for the 46 days of the liability period up to 30 June 2018
+
+*t<sub>1</sub>* is the portion of the liability period up to 30 June 2018 expressed in years
+
+*r<sub>2</sub>* is the interest rate for the 138 days of the liability period starting on 1 July 2018
+
+*t<sub>2</sub>* is the portion of the liability period starting on 1 July 2018 expressed in years
+
+I = 100(0.04175 x 46/365 + 0.04275 x 138/365) = 2.1425
+
+I = $2.14
 
 1998 No 114 s 101
+
+<details><summary>Amendment history</summary>
+
+- Section 114(2): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 114(3): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 114(4): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 114(5): inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 4](../2016/51-interest-on-money-claims-act-2016.md#DLM6943379)) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
+
+<a id="LMS606"></a>
+
+#### 114A Corporation must publish applicable interest rate and premium
+
+(1) The Corporation must, before 1 July in each year, publish the interest rate to apply under [section 114(4)](#DLM101476) on and from 1 July in that year, on an Internet site maintained by or on behalf of the Corporation.
+
+(2) Neither a failure to comply with subsection (1) nor an error in a 6-month term deposit rate published by the Reserve Bank of New Zealand affects the Corporation’s liability to pay interest in accordance with [section 114](#DLM101476).
+
+<details><summary>Amendment history</summary>
+
+- Section 114A: inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 ### Indexation of weekly compensation and related amounts
 
@@ -6152,7 +6255,7 @@ SR 1999/196 r 27
 
 <details><summary>Amendment history</summary>
 
-- Section 242(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360415) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 242(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -8152,6 +8255,27 @@ A person who commits an offence against this Act or any regulations made under i
 (4) Any material referred to or incorporated by reference in regulations under this section forms part of the regulations for all purposes. However, any amendment made to the material after the commencement of the regulations does not have effect until regulations have been made incorporating the amendment into the regulations.
 
 (5) The Corporation must allow a claimant to inspect any material referred to or incorporated by reference in regulations under this section. The inspection must be free of charge and take place at one of the Corporation's offices.
+
+<a id="LMS609"></a>
+
+#### 326A Regulations relating to interest on late payments of weekly compensation
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+- (a) prescribing an indicator interest rate (or a formula or other methodology for setting another interest rate) as the base rate for the purposes of [section 114(4)(a)](#DLM101476) on and from a specified date:
+- (b) prescribing a percentage as the premium for the purposes of [section 114(4)(b)](#DLM101476) on and from a specified date.
+
+(2) The Minister may recommend the making of regulations under this section only if the Minister is satisfied that the interest rate would be consistent with, or promote, the following objectives:
+
+- (a) simple, accessible, and predictable law:
+- (b) realistic and fair compensation for claimants:
+- (c) encouraging the Corporation to calculate and pay claims for weekly compensation as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 326A: inserted, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM103492"></a>
 
@@ -13068,13 +13192,19 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 see section 2
 
+<a id="LMS473"></a>
+
 #### 1 Title
 
 (1) This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198324).
 
 (2) In this Act, the Injury Prevention, Rehabilitation, and Compensation Act 2001 is called “the principal Act”.
 
+<a id="LMS476"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS474"></a>
 
 #### 2 Commencement
 
@@ -13084,6 +13214,8 @@ see section 2
 
 (3) The rest of this Act comes into force on 1 July 2003.
 
+<a id="LMS475"></a>
+
 #### 3 Purpose
 
 The purpose of this Act is to—
@@ -13092,7 +13224,11 @@ The purpose of this Act is to—
 - (b) avoid the need for an amending Act to consequentially adjust the rates of excise duty and excise-equivalent duty on the relevant fuel (as set out in Schedule 3 of the Customs and Excise Act 1996) whenever the levy changes; and
 - (c) preserve the requirement to obtain leave to appeal under section 162 of the principal Act against a decision of a District Court.
 
+<a id="LMS478"></a>
+
 ## Part 2 Amendments to Injury Prevention, Rehabilitation, and Compensation Act 2001
+
+<a id="LMS477"></a>
 
 #### 4 New section 162 substituted
 
@@ -13108,11 +13244,15 @@ The purpose of this Act is to—
 
 see section 2
 
+<a id="LMS479"></a>
+
 #### 1 Title
 
-(1) This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](#DLM99493).
+(1) This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347049).
 
 (2) In this Act, the Injury Prevention, Rehabilitation, and Compensation Act 2001 is called “the principal Act”.
+
+<a id="LMS480"></a>
 
 #### 2 Commencement
 
@@ -13124,13 +13264,19 @@ see section 2
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS485"></a>
+
 ## Part 1 Substantive amendments to principal Act
+
+<a id="LMS481"></a>
 
 #### 20 New section 68 substituted
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) To avoid doubt, the discretion under section 68(3) (as substituted by subsection (1)) applies only to the provision of entitlements for periods starting on or after the date on which this section comes into force.
+
+<a id="LMS482"></a>
 
 #### 36 Effect of agreement
 
@@ -13142,6 +13288,8 @@ see section 2
 - (b) immediately before the commencement of this section, were receiving weekly compensation for that incapacity or subsequent incapacity.
 
 (3) Persons to whom this section applies are entitled to continue receiving weekly compensation as if subsection (1) had not been enacted.
+
+<a id="LMS483"></a>
 
 #### 52 Regulations relating to definitions
 
@@ -13165,6 +13313,8 @@ see section 2
 
 (6) On the commencement of subsection (1), any regulations then in force under subsection (3) continue to have effect as if they were made under section 322(1) of the principal Act.
 
+<a id="LMS484"></a>
+
 #### 60 Further amendments to principal Act
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -13179,27 +13329,41 @@ see section 2
 
 see section 2
 
+<a id="LMS486"></a>
+
 #### 1 Title
 
 This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405280).
+
+<a id="LMS487"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 April 2007.
 
+<a id="LMS488"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
+<a id="LMS492"></a>
+
 ## Part 2 Transitional provisions
+
+<a id="LMS489"></a>
 
 #### 14 Transfer of assets and liabilities to Work Account
 
 All assets and liabilities of the Employers' Account and the Self-Employed Work Account (as they were immediately before the commencement of this Act) are, on the commencement of this Act, transferred to the Work Account.
 
+<a id="LMS490"></a>
+
 #### 15 Sections 330 and 331 do not apply to making of regulations for Work Account for 2007–08 tax year
 
 Sections 330 and 331 do not apply to the making of regulations in relation to the Work Account for the 2007–08 tax year.
+
+<a id="LMS491"></a>
 
 #### 16 Payment of levies payable before 1 April 2007
 
@@ -13214,9 +13378,13 @@ Amounts of levy that were, or become, payable to the Employers' Account and the 
 
 see section 2
 
+<a id="LMS493"></a>
+
 #### 1 Title
 
 This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106382).
+
+<a id="LMS494"></a>
 
 #### 2 Commencement
 
@@ -13231,11 +13399,17 @@ This Act is the [Injury Prevention, Rehabilitation, and Compensation Amendment A
 
 (4) The rest of this Act comes into force on 1 August 2008.
 
+<a id="LMS495"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
+<a id="LMS498"></a>
+
 ## Part 1 Amendments to principal Act
+
+<a id="LMS496"></a>
 
 #### 10 Personal injury caused by work-related gradual process, disease, or infection
 
@@ -13248,13 +13422,19 @@ This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
 (8) Claims referred to in subsection (7) must be determined in accordance with section 30 as it was immediately before the commencement of this section.
 
+<a id="LMS497"></a>
+
 #### 20 Disentitlement for wilfully self-inflicted personal injuries and suicide
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) To avoid doubt, any claimant who was, at any time before this section came into force, disentitled under section 119(1) remains disentitled.
 
+<a id="LMS501"></a>
+
 ## Part 2 Further amendment to principal Act and regulations, and additional transitional provision
+
+<a id="LMS499"></a>
 
 #### 33 Schedule 1 amended
 
@@ -13267,6 +13447,8 @@ This Act amends the Injury Prevention, Rehabilitation, and Compensation Act 2001
 - (a) claimants who are entitled to the relevant weekly compensation on or after the commencement of this section; and
 - (b) weekly compensation payable for a period beginning on or after the commencement of this section.
 
+<a id="LMS500"></a>
+
 #### 35 Transitional provision for payment of levies and payment of penalties and interest due for unpaid levies
 
 The amendments in sections 21 to 23, 25, and 34 of this Act apply only in respect of an invoice or other appropriate document that is given to a person by the Corporation or an agent of the Corporation on or after 1 August 2008 in respect of any levy payable under the principal Act.
@@ -13277,9 +13459,13 @@ The amendments in sections 21 to 23, 25, and 34 of this Act apply only in respec
 
 see section 2
 
+<a id="LMS502"></a>
+
 #### 1 Title
 
 This Act is the [Accident Compensation Amendment Act 2010](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417500).
+
+<a id="LMS503"></a>
 
 #### 2 Commencement
 
@@ -13296,13 +13482,19 @@ This Act is the [Accident Compensation Amendment Act 2010](../2010/1-accident-co
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
+<a id="LMS504"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Act that was previously called the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
+<a id="LMS524"></a>
+
 ## Part 2 Miscellaneous provisions
 
 ### Validation
+
+<a id="LMS507"></a>
 
 #### 48 Validation of disclosure of information for assessment of levies
 
@@ -13319,9 +13511,13 @@ This Act amends the Act that was previously called the Injury Prevention, Rehabi
 
 ### Transitional provisions for levies
 
+<a id="LMS509"></a>
+
 #### 50 Transfer of assets and liabilities to Work Account
 
 All assets and liabilities of the Residual Claims Account as it was immediately before the commencement of this section are, on that commencement, transferred to the Work Account.
+
+<a id="LMS510"></a>
 
 #### 51 Sections 330 and 331 of principal Act do not apply to making of regulations for Earners' Account, Motor Vehicle Account, or Work Account
 
@@ -13329,6 +13525,8 @@ Sections 330 and 331 of the principal Act do not apply to the making of regulati
 
 - (a) the Earners' Account or the Work Account for the 2010–11 tax year:
 - (b) the Motor Vehicle Account (including the Motorcycle Safety levy) for the period that starts on 1 July 2010 and ends on 30 June 2011.
+
+<a id="LMS511"></a>
 
 #### 52 Levies continue to be payable
 
@@ -13344,15 +13542,21 @@ Sections 330 and 331 of the principal Act do not apply to the making of regulati
 
 ### Transitional provisions for other matters
 
+<a id="LMS513"></a>
+
 #### 53 Transitional provision for disentitlement for wilfully self-inflicted personal injuries and suicide
 
 To avoid doubt, this Act applies to disentitle a claimant for a wilfully self-inflicted personal injury, death, or suicide described in section 119 of the principal Act (as inserted by this Act) only if the personal injury was suffered or, as the case may be, the death or suicide occurred on or after the commencement of this section.
+
+<a id="LMS514"></a>
 
 #### 54 Transitional provision for disentitlement for certain imprisoned offenders
 
 (1) To avoid doubt, this Act applies to disentitle a claimant who suffers a personal injury in the circumstances described in section 122 of the principal Act (as substituted by this Act) only if the personal injury was suffered on or after the commencement of this section.
 
 (2) To avoid doubt, despite the amendment of section 122 of the principal Act by section 13 of this Act, section 122 of the principal Act (as it read immediately before the commencement of this section) continues to apply to a claimant who, before the commencement of this section, suffered a personal injury in the circumstances described in section 122 (as it so read).
+
+<a id="LMS515"></a>
 
 #### 55 Claims for personal injury including hearing loss that have been lodged but not decided
 
@@ -13364,6 +13568,8 @@ To avoid doubt, this Act applies to disentitle a claimant for a wilfully self-in
 
 (2) On or after the commencement of this section, the Corporation must make a decision on the claim in all respects as if section 8 of this Act had not been enacted.
 
+<a id="LMS516"></a>
+
 #### 56 Claims for work-related gradual process, disease, or infection that have been lodged but not decided
 
 (1) This section applies if, before the commencement of this section,—
@@ -13374,13 +13580,19 @@ To avoid doubt, this Act applies to disentitle a claimant for a wilfully self-in
 
 (2) On or after the commencement of this section, the Corporation must make a decision on the claim in all respects as if section 9 of this Act had not been enacted.
 
+<a id="LMS517"></a>
+
 #### 57 Assessment of vocational independence
 
 An assessment of a claimant's vocational independence that has been commenced, but not determined, before the commencement of this section must, on or after that commencement, be considered and determined in all respects as if sections 6(2), 11, and 47 (to the extent that it relates to clause 25 of Schedule 1 of the principal Act) of this Act had not been enacted.
 
+<a id="LMS518"></a>
+
 #### 58 Calculations of weekly earnings for weekly compensation
 
 To avoid doubt, sections 223(3)(c)(i) and clauses 33, 34, 35, 36, 38, 39, 41, and 42 of Schedule 1 of the principal Act (as amended by this Act) apply to the calculation of weekly earnings for the purposes of weekly compensation that is payable in respect of a period of incapacity that commences only on or after the commencement of this section.
+
+<a id="LMS519"></a>
 
 #### 59 Calculations of weekly compensation for loss of potential earning capacity
 
@@ -13391,6 +13603,8 @@ To avoid doubt, sections 223(3)(c)(i) and clauses 33, 34, 35, 36, 38, 39, 41, an
 
 (2) To avoid doubt, clause 47 of Schedule 1 of the principal Act (as amended by this Act) applies to the calculation of weekly compensation for loss of potential earning capacity in respect of a claimant to whom this section applies.
 
+<a id="LMS520"></a>
+
 #### 60 Special provision for claimant already entitled to receive weekly compensation for loss of potential earning capacity
 
 (1) This section applies to a claimant who is incapacitated before the commencement of this section and who is entitled to weekly compensation for loss of potential earning capacity immediately before that commencement.
@@ -13399,9 +13613,13 @@ To avoid doubt, sections 223(3)(c)(i) and clauses 33, 34, 35, 36, 38, 39, 41, an
 
 (3) However, if the calculation of weekly compensation for loss of potential earning capacity in respect of the claimant is, but for subsection (2) and section 59, more favourable to the claimant under clause 47(4) of Schedule 1 of the principal Act (as amended by this Act), then clause 47(4) applies despite subsection (2) and section 59.
 
+<a id="LMS521"></a>
+
 #### 61 Abatement of weekly compensation
 
 To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this Act) applies to the abatement of a claimant's weekly compensation in accordance with that clause and clause 51 of Schedule 1 of the principal Act in respect of a period of incapacity that commences only on or after the commencement of this section.
+
+<a id="LMS523"></a>
 
 #### 62 Members of ministerial advisory panels not entitled to compensation
 
@@ -13430,6 +13648,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 Statutes Amendment Act 2016 (2016 No 104): [Part 1](../2016/104-statutes-amendment-act-2016.md#DLM6623736)
 
 Compensation for Live Organ Donors Act 2016 (2016 No 96): [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
