@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 4 August 1908
 
@@ -25,7 +25,7 @@ This Act is administered by the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
-- Judicature Act 1908: repealed (except for section 87), on 1 March 2017, by [section 182(2)](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
+- Judicature Act 1908: repealed, on 1 January 2018, pursuant to [section 182(4)](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -2402,34 +2402,13 @@ An Act to consolidate certain enactments of the Parliament of New Zealand relati
 
 #### 87 Interest on debts and damages
 
-(1) In any proceedings in the High Court, the Court of Appeal, or the Supreme Court for the recovery of any debt or damages, the court may, if it thinks fit, order that there shall be included in the sum for which judgment is given interest at such rate, not exceeding the prescribed rate, as it thinks fit on the whole or any part of the debt or damages for the whole or any part of the period between the date when the cause of action arose and the date of the judgment:
-
-provided that nothing in this subsection shall—
-
-- (a) authorise the giving of interest upon interest; or
-- (b) apply in relation to any debt upon which interest is payable as of right, whether by virtue of any agreement, enactment, or rule of law, or otherwise; or
-- (c) affect the damages recoverable for the dishonour of a bill of exchange.
-
-(2) In any proceedings in the High Court, the Court of Appeal, or the Supreme Court for the recovery of any debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law or otherwise, there shall be included in the sum for which judgment is given interest at such rate, not exceeding the prescribed rate, as the court thinks fit for the period between the date as from which the interest became payable and the date of the judgment.
-
-(3) In this section the term **the prescribed rate** means the rate of 7.5% per annum, or such other rate as may from time to time be prescribed for the purposes of this section by the Governor-General by Order in Council.
-
-Law Reform (Miscellaneous Provisions) Act 1934 (24 & 25 Geo V ch 41) s 3 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 87: replaced, on 16 October 1952, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) of the Judicature Amendment Act 1952 (1952 No 24).
-- Section 87 heading: amended, on 21 October 1974, by section 7 of the Judicature Amendment Act 1974 (1974 No 57).
-- Section 87(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 87(1): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
-- Section 87(1): amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
-- Section 87(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 87(2): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
-- Section 87(2): amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
-- Section 87(3): inserted, on 21 October 1974, by section 7(2) of the Judicature Amendment Act 1974 (1974 No 57).
-- Section 87(3): 5.0% per year prescribed as the rate for the purposes of section 87, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/177-judicature-prescribed-rate-of-interest-order-2011.md) of the Judicature (Prescribed Rate of Interest) Order 2011 (SR 2011/177).
+- Section 87: repealed, on 1 January 2018, by [section 182(4)](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
+
+*\[Repealed\]*
 
 ### Lost instruments
 
@@ -2797,9 +2776,13 @@ Law Reform (Miscellaneous Provisions) Act 1934 (24 & 25 Geo V ch 41) s 3 (UK)
 
 21 November 1910
 
+<a id="LMS4537"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Judicature Amendment Act 1910](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/27-judicature-amendment-act-1910.md), and shall form part of and be read together with the Judicature Act 1908.
+
+<a id="LMS4538"></a>
 
 #### 3 Execution of instruments by order of the High Court
 
@@ -2814,6 +2797,8 @@ This Act may be cited as the [Judicature Amendment Act 1910](https://github.com/
 
 </details>
 
+<a id="LMS4539"></a>
+
 #### 4 Court or Judge to have discretion in cases coming within paragraphs (c) and (d) of section 3 of the Imprisonment for Debt Limitation Act 1908
 
 In any case coming within the exceptions specified in paragraphs (c) and (d) of section 3 of the Imprisonment for Debt Limitation Act 1908, or within either of those exceptions, any court or Judge making the order for payment, or having jurisdiction in the action or proceeding in which the order for payment is made, may inquire into the case, and (subject to the provisoes contained in the said section 3) may grant or refuse, either absolutely or upon terms, any application for a writ of attachment, or other process or order of arrest or imprisonment, and any application to stay the operation of any such writ, process, or order, or for discharge from arrest or imprisonment thereunder.
@@ -2824,9 +2809,13 @@ In any case coming within the exceptions specified in paragraphs (c) and (d) of 
 
 16 October 1952
 
+<a id="LMS4540"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Judicature Amendment Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS4541"></a>
 
 #### 2 Offices of the High Court
 
@@ -2846,17 +2835,25 @@ This Act may be cited as the [Judicature Amendment Act 1952](https://github.com/
 
 20 October 1972
 
+<a id="LMS4542"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), and shall be read together with and deemed part of the Judicature Act 1908 (hereinafter referred to as “the principal Act”).
 
+<a id="LMS4559"></a>
+
 ## Part 1 Single procedure for the judicial review of the exercise of or failure to exercise a statutory power
+
+<a id="LMS4543"></a>
 
 #### 2 Relation to Part 1 of principal Act and commencement of this Part
 
 (1) This Part shall be deemed part of Part 1 of the principal Act.
 
 (2) This Part shall come into force on 1 January 1973.
+
+<a id="LMS4556"></a>
 
 #### 3 Interpretation
 
@@ -2894,6 +2891,8 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS4557"></a>
+
 #### 3A Jurisdiction of Employment Court
 
 This Part is subject to the provisions of the Employment Relations Act 2000 relating to the jurisdiction of the Employment Court and High Court in respect of applications for review or proceedings for a writ or order of, or in the nature of, mandamus, prohibition, certiorari, or for a declaration or injunction against any body constituted by, or any person acting pursuant to, the Employment Relations Act 2000.
@@ -2904,6 +2903,8 @@ This Part is subject to the provisions of the Employment Relations Act 2000 rela
 - Section 3A: amended, on 1 December 2004, by [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
+
+<a id="LMS4558"></a>
 
 #### 4 Application for review
 
@@ -3072,7 +3073,11 @@ Subject to section 14, this Part shall bind the Crown.
 
 Subject to sections 14 and 15, every reference to any enactment (other than this Act), or in any regulation, to any of the proceedings referred to in subsection (1) of section 4 shall hereafter, unless the context otherwise requires, be read as including a reference to an application for review.
 
+<a id="LMS4561"></a>
+
 ## Part 2 Miscellaneous amendments
+
+<a id="LMS4560"></a>
 
 #### 20 Sheriffs and Deputy Sheriffs
 
@@ -3094,11 +3099,15 @@ Subject to sections 14 and 15, every reference to any enactment (other than this
 
 see section 1(2)
 
+<a id="LMS4562"></a>
+
 #### 1 Short Title
 
 (1) This Act may be cited as the [Judicature Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md), and is part of the Judicature Act 1908 (“the principal Act”).
 
 (2) This Act comes into force on the date on which it receives the Royal assent.
+
+<a id="LMS4563"></a>
 
 #### 4 Validations
 
@@ -3122,13 +3131,19 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
+<a id="LMS4564"></a>
+
 #### 1 Title
 
 These rules are the [High Court Amendment (Wills Act 2007) Rules 2007](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058).
 
+<a id="LMS4565"></a>
+
 #### 2 Commencement
 
 These rules come into force on 1 November 2007.
+
+<a id="LMS4566"></a>
 
 #### 4 Wills to which these rules apply
 
@@ -3148,9 +3163,13 @@ Date of notification in *Gazette*: 18 October 2007.
 
 see section 2
 
+<a id="LMS4567"></a>
+
 #### 1 Title
 
 This Act is the [Judicature (High Court Rules) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md).
+
+<a id="LMS4568"></a>
 
 #### 2 Commencement
 
@@ -3158,9 +3177,13 @@ This Act is the [Judicature (High Court Rules) Amendment Act 2008](https://githu
 
 (2) Despite subsection (1), subparts 15 and 16 of Part 5 of the High Court Rules (as substituted by section 8) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
+<a id="LMS4569"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Judicature Act 1908.
+
+<a id="LMS4570"></a>
 
 #### 4 Purpose
 
@@ -3171,7 +3194,11 @@ The purpose of this Act is to—
 - (c) provide for the electronic filing of court documents:
 - (d) enable judgment creditors to attach salaries, wages, and benefits of judgment debtors.
 
+<a id="LMS4572"></a>
+
 ## Part 1 Amendments to principal Act
+
+<a id="LMS4571"></a>
 
 #### 8 New Schedule 2 substituted
 
@@ -3179,7 +3206,11 @@ The purpose of this Act is to—
 
 (2) Despite subsection (1), Part 15 and forms 83 to 88 of the High Court Rules (which relate to constituency election petitions) as in force immediately before the commencement of this section continue in force until they are revoked by rules made under section 51C.
 
+<a id="LMS4581"></a>
+
 ## Part 2 Transitional provisions and consequential amendments
+
+<a id="LMS4580"></a>
 
 #### 9 Transitional provisions
 
@@ -3222,13 +3253,19 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
+<a id="LMS4582"></a>
+
 #### 1 Title
 
 These rules are the [High Court Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933000).
 
+<a id="LMS4583"></a>
+
 #### 2 Commencement
 
 These rules come into force on 15 May 2009.
+
+<a id="LMS4584"></a>
 
 #### 9 Transitional provision
 
@@ -3252,13 +3289,19 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
+<a id="LMS4585"></a>
+
 #### 1 Title
 
 These rules are the [High Court (Access to Court Documents) Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034220).
 
+<a id="LMS4586"></a>
+
 #### 2 Commencement
 
 These rules come into force on 12 June 2009.
+
+<a id="LMS4587"></a>
 
 #### 7 Transitional provision
 
@@ -3274,15 +3317,21 @@ Date of notification in *Gazette*: 14 May 2009.
 
 see section 2
 
+<a id="LMS4588"></a>
+
 #### 1 Title
 
 This Act is the [Judicature (Judicial Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md).
+
+<a id="LMS4589"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
 ### Higher duties allowance for High Court Judges serving on Court of Appeal
+
+<a id="LMS4591"></a>
 
 #### 5 Allowances paid previously
 
@@ -3307,13 +3356,19 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
+<a id="LMS4592"></a>
+
 #### 1 Title
 
 These rules are the [High Court Amendment Rules 2010](../../../secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md#DLM2907100).
 
+<a id="LMS4593"></a>
+
 #### 2 Commencement
 
 These rules come into force on 24 May 2010.
+
+<a id="LMS4594"></a>
 
 #### 5 Transitional provision
 
@@ -3325,6 +3380,8 @@ These rules come into force on 24 May 2010.
 - (b) in the case of a step in the proceeding taken after the coming into force of these rules, in accordance with the High Court Rules as amended by these rules.
 
 (3) For the purposes of subclause (2), a step in a proceeding described in the first column of Schedule 2 of these rules is taken on the date appearing opposite that step in the second column of that schedule.
+
+<a id="LMS4596"></a>
 
 ## Schedule 2 Dates on which steps taken for purposes of rule 5(3)
 
@@ -3356,9 +3413,13 @@ Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-
 
 **Rules**
 
+<a id="LMS4597"></a>
+
 #### 1 Title
 
 These rules are the [High Court Amendment Rules (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329016).
+
+<a id="LMS4598"></a>
 
 #### 2 Commencement
 
@@ -3368,11 +3429,17 @@ These rules are the [High Court Amendment Rules (No 2) 2010](../../../secondary-
 
 (3) Part 6 comes into force on 2 December 2010.
 
+<a id="LMS4599"></a>
+
 #### 3 Principal rules amended
 
 These rules amend the High Court Rules set out in Schedule 2 of the Judicature Act 1908.
 
+<a id="LMS4601"></a>
+
 ## Part 2 Constituency election petitions
+
+<a id="LMS4600"></a>
 
 #### 14 Revocation of constituency election petition rules
 
@@ -3398,17 +3465,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [sections 147](../2016/48-senior-courts-act-2016.md#DLM6925906), [154](../2016/48-senior-courts-act-2016.md#DLM6925907) and [182(1), (2)](../2016/48-senior-courts-act-2016.md#DLM5759563)
-
-Judicature (Prescribed Rate of Interest) Order 2011 (SR 2011/177): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/177-judicature-prescribed-rate-of-interest-order-2011.md)
+Senior Courts Act 2016 (2016 No 48): [sections 147](../2016/48-senior-courts-act-2016.md#DLM6925906), [154](../2016/48-senior-courts-act-2016.md#DLM6925907) and [182(1), (2), (4)](../2016/48-senior-courts-act-2016.md#DLM5759563)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
-Juries Amendment Act 2008 (2008 No 40): [sections 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238), [19(3)](../2008/40-juries-amendment-act-2008.md#DLM1379248)
+Juries Amendment Act 2008 (2008 No 40): [section 19(3)](../2008/40-juries-amendment-act-2008.md#DLM1379248)
 
 [Judicature Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) (2006 No 16)
 
-Supreme Court Act 2003 (2003 No 53) [sections 43–45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), [48(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+Supreme Court Act 2003 (2003 No 53) [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 Habeas Corpus Act 2001 (2001 No 31): [section 22(1)](../2001/31-habeas-corpus-act-2001.md#DLM92209)
 
@@ -3416,11 +3481,7 @@ Habeas Corpus Act 2001 (2001 No 31): [section 22(1)](../2001/31-habeas-corpus-ac
 
 [Judicature Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) (1991 No 60)
 
-Constitution Act 1986 (1986 No 114): [sections 5(2)](../1986/114-constitution-act-1986.md#DLM94217), [27](../1986/114-constitution-act-1986.md#DLM94261), [29(2)](../1986/114-constitution-act-1986.md#DLM94263)
-
-[Judicature Amendment Act (No 2) 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) (1985 No 112)
-
-District Courts Amendment Act (No 2) 1982 (1982 No 130): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md)
+Constitution Act 1986 (1986 No 114): [sections 27](../1986/114-constitution-act-1986.md#DLM94261), [29(2)](../1986/114-constitution-act-1986.md#DLM94263)
 
 [Judicature Amendment Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) (1981 No 40)
 
@@ -3432,7 +3493,7 @@ Judicature Amendment Act 1974 (1974 No 57)
 
 [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) (1972 No 130)
 
-Guardianship Act 1968 (1968 No 63): sections 35(1), 36(1)
+Guardianship Act 1968 (1968 No 63): section 35(1)
 
 Judicature Amendment Act (No 2) 1968 (1968 No 59)
 
