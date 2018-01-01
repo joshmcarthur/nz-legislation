@@ -9,11 +9,21 @@ assent: "2006-04-09"
 
 # Judicature Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/16-judicature-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/16-judicature-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/16/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/16-judicature-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/16-judicature-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/16/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2018
 
 **Assent:** 9 April 2006
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Judicature Amendment Act 2006: repealed, on 1 January 2018, pursuant to [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -53,7 +63,7 @@ Section [57(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 (1) Section [58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is amended by omitting “in subsection (2) and”.
 
-(2) Section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(2) Section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is amended by repealing subsection (2).
 
 <a id="DLM372733"></a>
 
@@ -123,16 +133,16 @@ Section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 Section [68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is repealed.
 
-**Legislative history**
+**Eprint notes**
 
-10 May 2005 Introduction (Bill 262-1)
+### 1 General
 
-21 June 2005 First reading and referral to Government Administration Committee
+This is an eprint of the Judicature Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-24 February 2006 Reported from Government Administration Committee (Bill 262-2)
+### 2 About this eprint
 
-14 March 2006 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-28 March, 4 April 2006 Committee of the whole House
+### 3 Amendments incorporated in this eprint
 
-5 April 2006 Third reading
+Senior Courts Act 2016 (2016 No 48): [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563)
