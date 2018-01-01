@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 14 October 1999
 
@@ -288,7 +288,7 @@ requires the declaration to be made.
 
 #### 3 Definition of manipulation
 
-(1) In this Act, unless the context otherwise requires, the term **manipulation**, in relation to an animal, means, subject to subsections (2) and (3), interfering with the normal physiological, behavioural, or anatomical integrity of the animal by deliberately—
+(1) In this Act, unless the context otherwise requires, the term **manipulation**, in relation to an animal, means, subject to subsections (1A) to (3), interfering with the normal physiological, behavioural, or anatomical integrity of the animal by deliberately—
 
 - (a) subjecting it to a procedure which is unusual or abnormal when compared with that to which animals of that type would be subjected under normal management or practice and which involves—
   - (i) exposing the animal to any parasite, micro-organism, drug, chemical, biological product, radiation, electrical stimulation, or environmental condition; or
@@ -297,13 +297,35 @@ requires the declaration to be made.
 
 and **manipulating** has a corresponding meaning.
 
+(1A) The term defined by subsection (1) includes the killing of an animal (other than an animal in a wild state) for the purpose of interfering with the animal's body or its tissues in a manner specified in that subsection.
+
+(1B) The term defined by subsection (1) also includes the breeding or production of an animal using any breeding technique (including genetic modification) that may result in the birth or production of an animal that is more susceptible to, or at greater risk of, pain or distress during its life as a result of the breeding or production.
+
 (2) The term defined by subsection (1) does not include—
 
 - (a) any therapy or prophylaxis necessary or desirable for the welfare of an animal; or
 - (b) the killing of an animal by the owner or person in charge as the end point of research, testing, or teaching if the animal is killed in such a manner that the animal does not suffer unreasonable or unnecessary pain or distress; or
-- (c) the killing of an animal in order to undertake research, testing, or teaching on the dead animal or on prenatal or developmental tissue of the animal if the animal is killed in such a manner that the animal does not suffer unreasonable or unnecessary pain or distress; or
+- (c) *\[Repealed\]*
 - (d) the hunting or killing of any animal in a wild state by a method that is not an experimental method; or
 - (e) any procedure that the Minister declares, under subsection (3), not to be a manipulation for the purposes of this Act.
+
+(2A) Subsection (1A) does not apply to any killing of an animal that is carried out by any person—
+
+- (a) while exercising powers under the Biosecurity Act 1993 for the purposes specified in [section 121(1A)](../1993/95-biosecurity-act-1993.md#DLM316321) of that Act; or
+- (b) while exercising powers or performing functions for the purposes of a response activity carried out under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), being an activity undertaken after any event described in subsection (2B) and for any purpose described in subsection (2C).
+
+(2B) The events concerned are—
+
+- (a) the detection of an unwanted organism not previously known to be present in New Zealand:
+- (b) the appearance of different effects of an unwanted organism known to be present in New Zealand and capable of being eradicated.
+
+(2C) The purposes concerned are—
+
+- (a) to investigate the unwanted organism:
+- (b) to minimise the impact of the unwanted organism on natural and physical resources, human health, and overseas market access for New Zealand products:
+- (c) to control the spread of the unwanted organism:
+- (d) to reduce the geographical distribution of the unwanted organism:
+- (e) to eradicate the unwanted organism.
 
 (3) The Minister may from time to time, after consultation with the National Animal Welfare Advisory Committee and the National Animal Ethics Advisory Committee, declare any procedure, by notice in the *Gazette*, not to be a manipulation for the purposes of this Act.
 
@@ -318,6 +340,18 @@ and **manipulating** has a corresponding meaning.
 - (g) any other matter considered relevant by the Minister.
 
 1960 No 30 s 2; 1983 No 141 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 1 January 2018, by [section 6(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(1A): inserted, on 1 January 2018, by [section 6(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(1B): inserted, on 1 January 2018, by [section 6(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(2)(c): repealed, on 1 January 2018, by [section 6(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(2A): inserted, on 1 January 2018, by [section 6(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(2B): inserted, on 1 January 2018, by [section 6(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 3(2C): inserted, on 1 January 2018, by [section 6(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174826) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50286"></a>
 
@@ -347,13 +381,20 @@ being a need which, in each case, is appropriate to the species, environment, an
 
 #### 5 Definition of research, testing, and teaching
 
-(1) In this Act, unless the context otherwise requires, the term **research, testing, and teaching** means, subject to subsections (2) to (4),—
+(1) In this Act, unless the context otherwise requires, the term **research, testing, and teaching** means, subject to subsections (1A) to (4),—
 
 - (a) any work (being investigative work or experimental work or diagnostic work or toxicity testing work or potency testing work) that involves the manipulation of any animal; or
 - (b) any work that—
   - (i) is carried out for the purpose of producing antisera or other biological products; and
   - (ii) involves the manipulation of any animal; or
-- (c) any teaching that involves the manipulation of any animal.
+- (c) any teaching that involves the manipulation of any animal; or
+- (d) any routine breeding of animals that may result in the birth or production of an animal that is more susceptible to, or at greater risk of, pain or distress during its life, being breeding for the purpose of carrying out any work or teaching of a type specified in paragraphs (a) to (c) on any offspring.
+
+(1A) The term defined by subsection (1) includes any work of a kind described in subsection (1)(a) or (b) carried out on the body or tissues of an animal after the animal was killed for the purpose, if the killing of the animal was a manipulation under [section 3(1A)](#DLM50284).
+
+(1B) A reference in subsection (1) to a manipulation of an animal includes a reference to the act of breeding or producing the animal in a way described in [section 3(1B)](#DLM50284).
+
+(1C) In applying subsection (1) in relation to a manipulation described in [section 3(1B)](#DLM50284), the reference in subsection (1) to work must be read as a reference to scientific work but does not include normal animal management or practice.
 
 (2) The term defined by subsection (1) does not include any manipulation that is carried out on any animal that is in the immediate care of a veterinarian, if—
 
@@ -362,6 +403,8 @@ being a need which, in each case, is appropriate to the species, environment, an
   - (i) for clinical purposes in order to diagnose any disease in the animal or any associated animal; or
   - (ii) for clinical purposes in order to assess the effectiveness of a proposed treatment regime for the animal or any associated animal; or
   - (iii) for the purposes of assessing the characteristics of the animal with a view to maximising the productivity of the animal or any associated animal.
+
+(2A) Subsection (2)(a) does not apply in relation to a manipulation described in [section 3(1A)](#DLM50284).
 
 (3) The term defined by subsection (1) does not include any manipulation of an animal—
 
@@ -388,6 +431,18 @@ being a need which, in each case, is appropriate to the species, environment, an
 - (a) the term **research** means any research work that comes within the term defined by subsection (1); and
 - (b) the term **testing** means any testing work that comes within the term defined by subsection (1); and
 - (c) the term **teaching** means any teaching that comes within the term defined by subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 1 January 2018, by [section 8(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174828) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1)(c): amended, on 1 January 2018, by [section 8(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174828) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1)(d): inserted, on 1 January 2018, by [section 8(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174828) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1A): inserted, on 1 January 2018, by [section 8(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174828) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1B): inserted, on 1 January 2018, by [section 8(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174828) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1C): inserted, on 1 January 2018, by [section 8(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174828) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(2A): inserted, on 1 January 2018, by [section 8(5)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174828) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50292"></a>
 
@@ -2371,12 +2426,12 @@ Every code holder must establish and maintain an animal ethics committee.
 
 #### 100 Criteria
 
-In considering any application for the approval of a project and in setting, varying, or revoking conditions of the approval of a project, every animal ethics committee must have regard to such of the following matters as are relevant:
+(1) In considering any application for the approval of a project and in setting, varying, or revoking conditions of the approval of a project, every animal ethics committee must have regard to such of the following matters as are relevant:
 
-- (a) the purposes of this Part; and
+- (a) the purposes of this Part, but the committee need not have regard to the purpose stated in section 80(1)(b) for any part of the project that involves manipulation to which [section 3(1A)](#DLM50284) applies; and
 - (b) any matters that the committee is required to consider by regulations made under this Act; and
 - (c) the scientific or educational objectives of the project; and
-- (d) the harm to, or the distress felt by, the animals as a result of the manipulation, and the extent to which that harm or distress can be alleviated by any means (including, where the pain or distress cannot be held within reasonable levels, the abandonment of the manipulation or the humane destruction of animals); and
+- (d) the harm to, or the distress felt by, the animals as a result of the manipulation, and the extent to which that harm or distress can be alleviated by any means (including, where the pain or distress cannot be held within reasonable levels, the abandonment of the manipulation or the humane destruction of animals), but this paragraph does not apply to the killing of animals for the purpose of any project where research, testing, and teaching are to be performed on their bodies or tissues; and
 - (e) whether the design of the experiment or demonstration is such that it is reasonable to expect that the objectives of the experiment or demonstration will be met; and
 - (f) the factors that have been taken into account in the choice of animal species; and
 - (fa) the extent to which there has been—
@@ -2392,9 +2447,14 @@ In considering any application for the approval of a project and in setting, var
 - (l) whether there is a commitment to ensuring that findings of any experiment will be adequately used, promoted, or published; and
 - (m) any other matters that the committee considers relevant.
 
+(2) When an animal ethics committee considers approving a research, testing, and teaching project that involves manipulation to which [section 3(1A)](#DLM50284) applies, the committee must be satisfied that every animal that will be subject to that manipulation will be killed in such a manner that the animal does not suffer unreasonable or unnecessary pain or distress.
+
 <details><summary>Amendment history</summary>
 
-- Section 100(fa): inserted, on 9 November 2015, by [section 41(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174866) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 100(1)(a): amended, on 1 January 2018, by [section 41(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174866) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 100(1)(d): amended, on 1 January 2018, by [section 41(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174866) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 100(1)(fa): inserted, on 9 November 2015, by [section 41(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174866) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 100(2): inserted, on 1 January 2018, by [section 41(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174866) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
 
@@ -3121,7 +3181,7 @@ the inspector may take any steps that the inspector considers are necessary or d
 - Section 133(1): repealed, on 1 October 2012, by [section 195(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 133(3): repealed, on 1 October 2012, by [section 195(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 133(4): amended, on 1 October 2012, by [section 195(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 133(4A): inserted, on 10 May 2015, by [section 50](#DLM51291) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 133(4A): inserted, on 10 May 2015, by [section 50](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174877) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 133(5): repealed, on 1 October 2012, by [section 195(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2136917) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -3803,7 +3863,7 @@ The person to whom a compliance notice is issued must—
 
 (1) A party to an appeal under [section 156F](#DLM6476160) may appeal to the High Court on a question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 apply to an appeal under subsection (1)—
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 apply to an appeal under subsection (1)—
 
 - (a) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of the District Court Act 2016; and
 - (b) with all necessary modifications.
