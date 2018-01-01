@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 January 2018
 
 **Other title:** Maori Land Act 1993
 
@@ -31,9 +31,9 @@ An Act to reform the laws relating to Maori land in accordance with the principl
 
 ## Preamble
 
-Nā te mea i riro nā [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) i motuhake ai te noho a te iwi me te Karauna: ā, nā te mea e tika ana kia whakaūtia anō te wairua o te wā i riro atu ai te kāwanatanga kia riro mai ai te mau tonu o te rangatiratanga e takoto nei i roto i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834): ā, nā te mea e tika ana kia mārama ko te whenua he taonga tuku iho e tino whakaaro nuitia ana e te iwi Māori, ā, nā tērā he whakahau kia mau tonu taua whenua ki te iwi nōna, ki ō rātou whānau, hapū hoki, a, a ki te whakangungu i ngā wāhi tapu hei whakamāmā i te nohotanga, i te whakahaeretanga, i te whakamahitanga o taua whenua hei painga mō te hunga nōna, mō ō rātou whānau, hapū hoki: ā, nā te mea e tika ana kia tū tonu he Te Kooti, ā, kia whakatakototia he tikanga hei āwhina i te iwi Māori kia taea ai ēnei kaupapa te whakatinana.
+Nā te mea i riro nā [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) i motuhake ai te noho a te iwi me te Karauna: ā, nā te mea e tika ana kia whakaūtia anō te wairua o te wā i riro atu ai te kāwanatanga kia riro mai ai te mau tonu o te rangatiratanga e takoto nei i roto i te Tiriti o Waitangi: ā, nā te mea e tika ana kia mārama ko te whenua he taonga tuku iho e tino whakaaro nuitia ana e te iwi Māori, ā, nā tērā he whakahau kia mau tonu taua whenua ki te iwi nōna, ki ō rātou whānau, hapū hoki, a, a ki te whakangungu i ngā wāhi tapu hei whakamāmā i te nohotanga, i te whakahaeretanga, i te whakamahitanga o taua whenua hei painga mō te hunga nōna, mō ō rātou whānau, hapū hoki: ā, nā te mea e tika ana kia tū tonu he Te Kooti, ā, kia whakatakototia he tikanga hei āwhina i te iwi Māori kia taea ai ēnei kaupapa te whakatinana.
 
-Whereas the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) established the special relationship between the Maori people and the Crown: And whereas it is desirable that the spirit of the exchange of kawanatanga for the protection of rangatiratanga embodied in the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) be reaffirmed: And whereas it is desirable to recognise that land is a taonga tuku iho of special significance to Maori people and, for that reason, to promote the retention of that land in the hands of its owners, their whanau, and their hapu, and to protect wahi tapu: and to facilitate the occupation, development, and utilisation of that land for the benefit of its owners, their whanau, and their hapu: And whereas it is desirable to maintain a court and to establish mechanisms to assist the Maori people to achieve the implementation of these principles.
+Whereas the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) established the special relationship between the Maori people and the Crown: And whereas it is desirable that the spirit of the exchange of kawanatanga for the protection of rangatiratanga embodied in the Treaty of Waitangi be reaffirmed: And whereas it is desirable to recognise that land is a taonga tuku iho of special significance to Maori people and, for that reason, to promote the retention of that land in the hands of its owners, their whanau, and their hapu, and to protect wahi tapu: and to facilitate the occupation, development, and utilisation of that land for the benefit of its owners, their whanau, and their hapu: And whereas it is desirable to maintain a court and to establish mechanisms to assist the Maori people to achieve the implementation of these principles.
 
 <details><summary>Amendment history</summary>
 
@@ -139,7 +139,7 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to a large Maori incorporation, has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013; and
 - (b) in the case of any other Maori incorporation, means financial statements that at least comply with the minimum requirements prescribed for companies under [section 21C](../1994/166-tax-administration-act-1994.md#DLM5966515) of the Tax Administration Act 1994 (regardless of whether the incorporation is exempt from those requirements)
 
-**forestry right** has the same meaning as in section 2 of the Forestry Rights Registration Act 1983
+**forestry right** has the same meaning as in [section 2](../1983/42-forestry-rights-registration-act-1983.md#DLM72454) of the Forestry Rights Registration Act 1983
 
 **General land** means land that, in terms of [Part 6](#DLM291286), has the status of General land
 
@@ -229,7 +229,7 @@ In this Act, unless the context otherwise requires,—
 - (b) Housing New Zealand Corporation:
 - (c) the Māori Trustee
 
-**subdivision consent** has the same meaning as in section 2(1) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
+**subdivision consent** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
 
 **Surveyor-General** has the meaning given to that term by section 2 of the Survey Act 1986
 
@@ -812,11 +812,12 @@ The court may exercise with respect to Māori freehold land all of the powers co
 
 #### 24B Power to award interest on debt or damages
 
-The court, in its proceedings, has the same powers to award interest on any debt or damages as the District Court has under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 in its own proceedings.
+The court, in its proceedings, has the same powers to award interest on any debt or damages as the District Court has under [Part 1](../2016/51-interest-on-money-claims-act-2016.md#DLM6943339) of the Interest on Money Claims Act 2016 in its own proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 16 September 2011, by [section 4](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009807) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 24B: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -9256,6 +9257,8 @@ Except as provided in subsection (4) of [section 10](../1955/38-maori-reserved-l
 
 see section 2
 
+<a id="LMS3471"></a>
+
 #### 1 Title
 
 This Act is—
@@ -9263,9 +9266,13 @@ This Act is—
 - (a) [Te Ture Whenua Maori Amendment Act 2006](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398274); or
 - (b) the [Maori Land Amendment Act 2006](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398274).
 
+<a id="LMS3472"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS3473"></a>
 
 #### 13 Validations
 
@@ -9290,17 +9297,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 see section 2
 
+<a id="LMS3474"></a>
+
 #### 1 Title
 
 This Act is the [Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404000).
+
+<a id="LMS3475"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS3478"></a>
+
 ## Part 1 Amendments to Statutes
 
 ### Amendments to Te Ture Whenua Maori Act 1993
+
+<a id="LMS3477"></a>
 
 #### 21 Amendments to Te Ture Whenua Maori Act 1993
 
@@ -9331,6 +9346,8 @@ Māori Purposes Act 2017 (2017 No 18): [Part 5](../2017/18-maori-purposes-act-20
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 [Te Ture Whenua Maori Amendment Act 2016](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944802) (2016 No 69)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
