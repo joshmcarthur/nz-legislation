@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 29 September 1989
 
@@ -1374,7 +1374,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 - (ca) in the case of an enrolling community of online learning operated by a State school, the application of the sections must not result in inconsistency with conditions set by the Minister under section 35X; and
 - (d) in the case of a Kura Kaupapa Maori, the application of the sections must not result in inconsistency with [section 156](#DLM182464); and
 - (e) in the case of a designated character school, the application of the sections must not result in inconsistency with the school's charter or [section 156](#DLM182464); and
-- (f) in the case of a State integrated school, the application of the sections must not result in inconsistency with the school's integration agreement or [Part 33](#DLM178262).
+- (f) in the case of a State integrated school, the application of the sections must not result in inconsistency with the school's integration agreement or [Part 33](#DLM7270018).
 
 (2) [Sections 11A to 11PA](#DLM177484) do not apply to any State school of a type specified by the Secretary by notice in the *Gazette*.
 
@@ -5596,7 +5596,7 @@ No board shall pay all or any part of the salary of a regular teacher in respect
 
 - Section 91H: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
 - Section 91H(1): amended, on 8 July 2000, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 91H(2): replaced, on 8 July 2000, by section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 91H(2): replaced, on 8 July 2000, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -5671,7 +5671,7 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 
 #### 91M Application period may be extended
 
-(1) Subject to subsection (2), the Governor-General may from time to time, by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/232-education-extension-of-application-period-order-2009.md), extend the application period to a day specified in the order.
+(1) Subject to subsection (2), the Governor-General may from time to time, by Order in Council, extend the application period to a day specified in the order.
 
 (2) No order shall be made under subsection (1) after the application period (as from time to time extended) has expired.
 
@@ -5747,9 +5747,9 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 
 **commissioner** means a person for the time being appointed under this Act or the School Trustees Act 1989 to act in place of a board; and, in relation to a board, means a commissioner appointed to act in its place
 
-**composite school** has the same meaning as in section 145(1)
+**composite school** has the same meaning as in [section 145(1)](#DLM182064)
 
-**correspondence school** has the same meaning as in section 145(1)
+**correspondence school** has the same meaning as in [section 145(1)](#DLM182064)
 
 **election year** means a year divisible by 3
 
@@ -5770,7 +5770,7 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 
 **integrated** has the same meaning as in [section 2(1)](#DLM175965)
 
-**intermediate school** has the same meaning as in section 145(1)
+**intermediate school** has the same meaning as in [section 145(1)](#DLM182064)
 
 **lone board** means a board that administers only 1 school or institution
 
@@ -5782,13 +5782,13 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means civil union partner or de facto partner
 
-**primary school** has the same meaning as in section 145(1)
+**primary school** has the same meaning as in [section 145(1)](#DLM182064)
 
 **principal**, in relation to a school or institution, means the principal or other chief executive of the school or institution; and except in [section 94(1)(c)](#DLM180521) includes an acting principal
 
 **Review Office** means the Education Review Office
 
-**secondary school** has the same meaning as in section 145(1)
+**secondary school** has the same meaning as in [section 145(1)](#DLM182064)
 
 **Secretary** means the chief executive of the Ministry
 
@@ -8133,7 +8133,7 @@ to the school committee, committee of management, or board of governors of a pri
 
 (1) No person who—
 
-- (a) is employed by a board (within the meaning of section 2(1)) at or in respect of a school or institution administered by the board; or
+- (a) is employed by a board (within the meaning of [section 2(1)](#DLM175965)) at or in respect of a school or institution administered by the board; or
 - (b) is employed by the managers of a school registered under [section 35A](#DLM178265) at or in respect of the school; or
 - (ba) is employed by the sponsor of a partnership school kura hourua at or in respect of the school; or
 - (c) is employed at an early childhood service (as defined in [section 309](#DLM187091)); or
@@ -8429,7 +8429,7 @@ shall use force, by way of correction or punishment, towards the student or chil
 
 (2) However, a contractor may bring a dog that is trained for the purpose of searching to a school and use the dog for the purpose of searching school property (including lockers, desks, or other receptacles provided to students for storage purposes).
 
-(3) In this section, **contractor** has the meaning given by [section 78CA(2)](#DLM179580).
+(3) In this section, **contractor** has the meaning given by [section 78CA(2)](#DLM179582).
 
 <details><summary>Amendment history</summary>
 
@@ -8870,11 +8870,11 @@ The purpose of this Part is to—
 
   shall be deemed to have been established as a girls' school (or a boys' school) under [section 146](#DLM182402):
 
-- (a) every school other than a composite school that was, on 31 December 1989, a primary school within the meaning of section 2(1) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as a primary school:
-- (b) every school other than a composite school that was, on 31 December 1989, a secondary school within the meaning of section 2(1) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as a secondary school:
-- (c) every department that was, on 31 December 1989, an intermediate department within the meaning of section 2(1) of the Education Act 1964 shall be deemed to have been established under [section 149](#DLM182417) as an intermediate department:
-- (d) every school other than a composite school that was, on 31 December 1989, an intermediate school within the meaning of section 2(1) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as an intermediate school:
-- (e) every school that was, on 31 December 1989, a composite school within the meaning of section 2(1) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as a composite school.
+- (a) every school other than a composite school that was, on 31 December 1989, a primary school within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as a primary school:
+- (b) every school other than a composite school that was, on 31 December 1989, a secondary school within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as a secondary school:
+- (c) every department that was, on 31 December 1989, an intermediate department within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 shall be deemed to have been established under [section 149](#DLM182417) as an intermediate department:
+- (d) every school other than a composite school that was, on 31 December 1989, an intermediate school within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as an intermediate school:
+- (e) every school that was, on 31 December 1989, a composite school within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 shall be deemed to have been established under [section 146](#DLM182402) as a composite school.
 
 <details><summary>Amendment history</summary>
 
@@ -10316,7 +10316,7 @@ The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) This section applies to an institution that is a sponsor if the institution is performing its functions as a sponsor under this Act or a partnership school contract.
 
-(2) For the purposes of the [Ombudsmen Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the institution—
+(2) For the purposes of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), the institution—
 
 - (a) is a sponsor; and
 - (b) is not an institution (*see* Ombudsmen Act 1975, Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296)).
@@ -10853,13 +10853,14 @@ The purpose of this Part is to establish—
 
 #### 159E Charging
 
-(1) The Commission may charge a commercial rate for any goods and services that it provides under [section 159F(1)(bc) to (bg)](#DLM183179).
+(1) The Commission may charge a commercial rate for any goods and services that it provides under [section 159F(1)(bc) and (bd)](#DLM183179).
 
 (2) However, the Commission may not charge a commercial rate for any other goods and services that it provides unless the Minister approves.
 
 <details><summary>Amendment history</summary>
 
 - Section 159E: replaced, on 1 July 2017, by [section 128(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159E(1): replaced, on 1 January 2018, by [section 128(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -10889,15 +10890,11 @@ The purpose of this Part is to establish—
 - (b) to provide advice to the Minister on the activities and performance of tertiary education organisations and the tertiary education sector generally; and
 - (ba) to develop details of how to implement funding mechanisms; and
 - (bb) to implement funding mechanisms; and
-- (bc) to establish and maintain a database of information about occupations and about post-compulsory education and training:
-- (bd) to make that information available to the public and to institutions, private training establishments, students, and other interested bodies and persons:
-- (be) to provide—
-  - (i) training and assistance to persons who advise about occupations; and
-  - (ii) career advice and associated counselling relating to post-compulsory education and training:
-- (bf) to liaise with, and monitor the needs of, institutions, private training establishments, students and other bodies and persons with respect to—
-  - (i) information, training, and advice relating to occupations; and
-  - (ii) career advice and associated counselling relating to post-compulsory education and training:
-- (bg) to provide support services for the purpose of promoting transition education that prepares students for employment, or further education and training, or both:
+- (bc) to provide a publicly available careers information service that includes a database of information about occupations and tertiary education and training:
+- (bd) to facilitate and strengthen the connections between schools, employers, and tertiary education organisations to ensure students are better prepared for employment and further education and training, or both:
+- (be) *\[Repealed\]*
+- (bf) *\[Repealed\]*
+- (bg) *\[Repealed\]*
 - (c) to provide advice to the Minister on the implementation of policy and on the operational implications of new policy initiatives; and
 - (d) to monitor the performance of organisations that receive funding from the Commission including by measuring performance against specified outcomes; and
 - (da) to undertake any functions that the Minister directs the Commission to undertake under [section 159J](#DLM183190); and
@@ -10914,11 +10911,11 @@ The purpose of this Part is to establish—
 - Section 159F(1)(b): replaced, on 21 December 2010, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)(ba): inserted, on 1 January 2008, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(bb): inserted, on 1 January 2008, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159F(1)(bc): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 159F(1)(bd): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 159F(1)(be): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 159F(1)(bf): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 159F(1)(bg): inserted, on 1 July 2017, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(bc): replaced, on 1 January 2018, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(bd): replaced, on 1 January 2018, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(be): repealed, on 1 January 2018, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(bf): repealed, on 1 January 2018, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)(bg): repealed, on 1 January 2018, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 159F(1)(c): replaced, on 21 December 2010, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)(d): replaced, on 1 January 2008, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(da): inserted, on 1 January 2008, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -10931,19 +10928,6 @@ The purpose of this Part is to establish—
 
 #### 159FA Offers of employment in equivalent positions for Careers New Zealand employees
 
-(1) During the period beginning on 1 June 2017 and ending with the close of 30 June 2017, the Commission must offer employment in an equivalent position to every person who is an employee of Careers New Zealand (other than the chief executive) immediately before the commencement of this section.
-
-(2) The terms and conditions of an offer must be equivalent to those applying to the relevant employee immediately before the offer.
-
-(3) In this section, **employment in an equivalent position** means employment that is—
-
-- (a) in substantially the same position; and
-- (b) in the same general locality; and
-- (c) on terms and conditions that are no less favourable than those applying to the employee immediately before the date the offer of employment is made to that employee; and
-- (d) on terms that treat the period of service with Careers New Zealand (and every other period of service recognised by Careers New Zealand as continuous service) as if it were continuous service with the Commission.
-
-1988 No 20 [s 61D(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); 1989 No 80 [ss 274A](#DLM3984117), [274B](#DLM3984118)
-
 2018-01-01
 
 [Education Act 1989](#DLM175958)
@@ -10952,50 +10936,35 @@ see section 159FD(1) Repeals sections 159FA to 159AC—PJ 29/5/17
 
 <details><summary>Amendment history</summary>
 
-- Section 159FA: inserted, on 19 May 2017, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159FA: repealed, on 1 January 2018, by [section 159FD(1)](#DLM7269740).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7269738"></a>
 
 #### 159FB Effect of offers on certain agreements and entitlements
 
-(1) If a person accepts an offer,—
-
-- (a) nothing in this Act or any other enactment—
-  - (i) binds the person to a collective agreement; or
-  - (ii) entitles the person to be bound by or enforce a collective agreement:
-- (b) the change of employer does not constitute new employment for the purposes of—
-  - (i) enrolling in a KiwiSaver scheme under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
-  - (ii) determining any entitlements under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386).
-
-(2) Subsection (1)(a) does not apply to a collective agreement to the extent that the parties agree otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 159FB: inserted, on 19 May 2017, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159FB: repealed, on 1 January 2018, by [section 159FD(1)](#DLM7269740).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7269739"></a>
 
 #### 159FC No compensation for technical redundancy of employees of Careers New Zealand
 
-(1) An employee of Careers New Zealand is not entitled to receive any payment or other benefit on the ground that—
-
-- (a) the employee’s position in Careers New Zealand has ceased to exist; or
-- (b) the employee declines to accept an offer of employment in an equivalent position.
-
-(2) This section overrides—
-
-- (a) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000; and
-- (b) any employee protection provision in any relevant employment agreement.
-
 <details><summary>Amendment history</summary>
 
-- Section 159FC: inserted, on 19 May 2017, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159FC: repealed, on 1 January 2018, by [section 159FD(1)](#DLM7269740).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7269740"></a>
 
@@ -11848,7 +11817,7 @@ The effect of the expiry of funding approval is that—
 
 #### 159YK Organisation may seek approval for significant amendment, or replacement, of plan
 
-(1) In this section and [sections 159YL to 159YN](#DLM183614), **significant amendment** means an amendment to a plan that relates to—
+(1) In this section and [sections 159YL to 159YN](#DLM1150103), **significant amendment** means an amendment to a plan that relates to—
 
 - (a) a tertiary education programme or an activity in relation to which funding has been given under [section 159YA](#DLM1149687); or
 - (b) any of the performance indicators that an organisation uses to measure whether proposed outcomes for tertiary education programmes or activities in relation to which funding has been given under [section 159YA](#DLM1149687) are being or have been achieved.
@@ -12575,7 +12544,7 @@ In this Part, unless the context otherwise requires,—
 
 (5) In the case of an appointment pursuant to a statute providing for any of the matters stated in subsection (2)(b), it is a sufficient compliance with [section 171B(2)(b)](#DLM6385015) if, when making the statute concerned, the council—
 
-- (a) had regard to [section 171B(1)](#DLM184101); and
+- (a) had regard to [section 171B(1)](#DLM6385015); and
 - (b) was satisfied that compliance with the statute would be likely to result in the appointment of a person who—
   - (i) has relevant knowledge, skills, or experience; and
   - (ii) is likely to be able to fulfil his or her individual duties to the council; and
@@ -18426,7 +18395,7 @@ A member may be paid any allowances in respect of child care that the Authority 
 
 (1) An organisation called Education New Zealand is established.
 
-(2) Education New Zealand is a Crown entity for the purposes of [section 7](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) of the Crown Entities Act 2004.
+(2) Education New Zealand is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to Education New Zealand except to the extent that this Act expressly provides otherwise.
 
@@ -19265,16 +19234,16 @@ The chief executive is responsible for—
 
 #### 292B Liability of body corporate and directors in respect of false representations
 
-(1) If, in proceedings in respect of conduct engaged in by a body corporate, being conduct in relation to which [section 292](#DLM186686), [292A](#DLM3988800), [292C](#DLM3988803), [292D](#DLM3988804), [292E](#DLM3988805), [292F](#DLM3988812), or [292G](#DLM3988812) applies, it is necessary to establish the state of mind of the body corporate, it is sufficient to show that a director, an employee, or an agent of the body corporate, acting within the scope of that person's actual or apparent authority, had that state of mind.
+(1) If, in proceedings in respect of conduct engaged in by a body corporate, being conduct in relation to which [section 292](#DLM186686), [292A](#DLM3988800), [292C](#DLM3988803), [292D](#DLM3988804), [292E](#DLM3988805), [292F](#DLM3988812), or [292G](#DLM3988813) applies, it is necessary to establish the state of mind of the body corporate, it is sufficient to show that a director, an employee, or an agent of the body corporate, acting within the scope of that person's actual or apparent authority, had that state of mind.
 
-(2) For the purpose of [section 292](#DLM186686), [292A](#DLM3988800), [292C](#DLM3988803), [292D](#DLM3988804), [292E](#DLM3988805), [292F](#DLM3988812), or [292G](#DLM3988812), any conduct engaged in on behalf of a body corporate—
+(2) For the purpose of [section 292](#DLM186686), [292A](#DLM3988800), [292C](#DLM3988803), [292D](#DLM3988804), [292E](#DLM3988805), [292F](#DLM3988812), or [292G](#DLM3988813), any conduct engaged in on behalf of a body corporate—
 
 - (a) by a director, an employee, or an agent of the body corporate, acting within the scope of that person's actual or apparent authority; or
 - (b) by any other person at the direction or with the consent or agreement (whether express or implied) of a director, an employee, or an agent of the body corporate, given within the scope of the actual or apparent authority of the director, employee or agent,—
 
 is deemed to have been engaged in also by the body corporate.
 
-(3) If a body corporate is convicted of an offence under [section 292](#DLM186686), [292A](#DLM3988800), [292C](#DLM3988803), [292D](#DLM3988804), [292E](#DLM3988805), [292F](#DLM3988812), or [292G](#DLM3988812), any director of the body corporate, and, if the body corporate is a private training establishment, any governing member of the establishment, is to be treated as having committed the same offence, if—
+(3) If a body corporate is convicted of an offence under [section 292](#DLM186686), [292A](#DLM3988800), [292C](#DLM3988803), [292D](#DLM3988804), [292E](#DLM3988805), [292F](#DLM3988812), or [292G](#DLM3988813), any director of the body corporate, and, if the body corporate is a private training establishment, any governing member of the establishment, is to be treated as having committed the same offence, if—
 
 - (a) the director or governing member approved of the act that constituted the offence; or
 - (b) the director or governing member knew the offence was to be or was being committed and failed to take all reasonable steps to prevent it.
@@ -20177,7 +20146,7 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 
 **beneficiary information** means information held by the department about a beneficiary
 
-**benefit** has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—
+**benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and includes—
 
 - (a) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)of that Act
@@ -20401,9 +20370,9 @@ In this Part, unless the context otherwise requires,—
 
 - (a) registered schools (within the meaning of [section 2(1)](#DLM175965)):
 - (b) hostels (within the meaning of [section 2(1)](#DLM175965)):
-- (c) residences (within the meaning of [section 2(1)](24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
+- (c) residences (within the meaning of [section 2(1)](24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989):
 - (d) institutions under the control of the Ministry of Health or a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000:
-- (e) hospital care institutions (within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120598) of the Health and Disability Services (Safety) Act 2001):
+- (e) hospital care institutions (within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001):
 - (f) children's health camps operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development:
 - (g) premises where all the children present are members of the same family in the care of a member of the family or members of the same family in the care of a caregiver who is not acting for gain or reward:
 - (h) any premises, during any period of use for the education or care of children for any period not exceeding 4 hours a week in circumstances where the children's parents or caregivers are—
@@ -21417,7 +21386,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 324 Educational services to which this Part applies
 
-(1) This Part applies to every educational service (other than a service provided only to or for people over 16 who are not enrolled at a State school within the meaning of section 2(1))—
+(1) This Part applies to every educational service (other than a service provided only to or for people over 16 who are not enrolled at a State school within the meaning of [section 2(1)](#DLM175965))—
 
 - (a) that is provided by an organisation—
   - (i) owned or operated by the Crown; or
@@ -23117,7 +23086,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 - (c) the notice must give the date on which the rules come into force, which must be a date on or after the date of the *Gazette* notice; and
 - (d) the Education Council must take all reasonable steps to ensure that those affected by the rules are aware of their existence and are able to obtain copies of them.
 
-(5) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the[Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 1989 No 80 [s 139AJ](#DLM181751)
 
@@ -24232,7 +24201,7 @@ The Minister and the proprietor may cancel an integration agreement under [secti
 - (a) during the period between a date specified in the notice and the date on which new trustees take office, the board of the continuing school is to be—
   - (i) the board of the continuing school plus at least 1 co-opted trustee representing each of the merging schools; or
   - (ii) a board appointed by the Minister; or
-- (b) the board of the continuing school is to have an alternative constitution approved under [section 98A](#DLM180548).
+- (b) the board of the continuing school is to have an alternative constitution approved under [section 98A](#DLM7268549).
 
 (8) The board of the continuing school must have no more than 4 members appointed by the proprietor.
 
@@ -25149,7 +25118,7 @@ or earlier by replacement rules (see clause 2(4)(b))
 
 (1) The integration agreement between Her Majesty the Queen and Te Aute Trust Board Incorporated and any integration agreement that was made under the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) and that is in force immediately before the commencement of this clause is to be treated as having been made under [Part 33](#DLM7270018) of this Act.
 
-(2) However, all proceedings or any other matters that involve an integration agreement made under the[Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) and that are yet to be determined or completed on the commencement of this clause are to be determined or completed in accordance with the provisions of the Private Schools Conditional Integration Act 1975 that are in force immediately before the commencement of this clause.
+(2) However, all proceedings or any other matters that involve an integration agreement made under the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) and that are yet to be determined or completed on the commencement of this clause are to be determined or completed in accordance with the provisions of the Private Schools Conditional Integration Act 1975 that are in force immediately before the commencement of this clause.
 
 <details><summary>Amendment history</summary>
 
@@ -25191,45 +25160,49 @@ Careers New Zealand is dissolved.
 
 #### 6 Assets and liabilities
 
-(1) The assets and liabilities of Careers New Zealand vest in the Commission.
+<details><summary>Amendment history</summary>
 
-(2) All money payable to or by Careers New Zealand becomes payable to or by the Commission.
+- Schedule 1 clause 6: repealed, on 1 January 2018, by [Schedule 1 clause 10](#DLM7340064).
 
-(3) Anything done, omitted to be done, or to be done by, or in relation to, Careers New Zealand is to be treated as having been done, having been omitted to be done, or having to be done by, or in relation to, the Commission.
+</details>
 
-(4) However, any individual or collective employment agreement with Careers New Zealand ceases to apply.
+*\[Repealed\]*
 
 <a id="DLM7340061"></a>
 
 #### 7 Transfer of information
 
-(1) All information held by Careers New Zealand is transferred to the Commission.
+<details><summary>Amendment history</summary>
 
-(2) The transfer does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- Schedule 1 clause 7: repealed, on 1 January 2018, by [Schedule 1 clause 10](#DLM7340064).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7340062"></a>
 
 #### 8 Proceedings
 
-(1) All proceedings or any other matters involving Careers New Zealand that are yet to be determined or completed on the commencement of this clause are to be determined or completed by the Commission in accordance with the provisions of this Act as in force immediately before the commencement of this clause as if the Commission were Careers New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) No action may be taken in relation to any breach of contract, lease, or licence arrangement arising from—
+- Schedule 1 clause 8: repealed, on 1 January 2018, by [Schedule 1 clause 10](#DLM7340064).
 
-- (a) the vesting of assets or liabilities in the Commission:
-- (b) the cessation of any individual or collective employment agreement.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7340063"></a>
 
 #### 9 References to Careers New Zealand
 
-(1) This clause applies to—
+<details><summary>Amendment history</summary>
 
-- (a) things that are in force or existing immediately before the commencement of this clause; and
-- (b) references in any thing, including (without limitation) enactments, rules, bylaws, deeds, agreements, proceedings, instruments, documents, and notices.
+- Schedule 1 clause 9: repealed, on 1 January 2018, by [Schedule 1 clause 10](#DLM7340064).
 
-(2) If this clause applies, every reference in any thing specified in subclause (1) to Careers New Zealand is, on or after the commencement of this clause, to be treated as a reference to the Commission unless the context otherwise requires.
+</details>
 
-(3) This clause does not apply to any collective employment agreement with Careers New Zealand.
+*\[Repealed\]*
 
 <a id="DLM7340064"></a>
 
@@ -25833,7 +25806,7 @@ A board must perform its functions and exercise its powers in a way that is fina
 
 #### 26 Application of Crown Entities Act 2004
 
-(1) Every board is a Crown entity for the purposes of [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Crown Entities Act 2004.
+(1) Every board is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (2) However, that Act applies to boards only to the extent that subclause (3) provides.
 
@@ -27142,11 +27115,15 @@ No member of the Education Council is personally liable for any act done or omit
 
 see section 1(2)
 
+<a id="LMS4978"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Education Amendment Act (No 4) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md), and shall be read together with and deemed part of the Education Act 1989 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in sections 5(5), 16(2), 17(2), 18(2), and 34, this Act shall come into force on 1 January 1992.
+
+<a id="LMS4979"></a>
 
 #### 9 National education guidelines
 
@@ -27162,6 +27139,8 @@ see section 1(2)
 
 see section 1(2), (3)
 
+<a id="LMS4980"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Education Amendment Act (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md), and is part of the Education Act 1989 (“the principal Act”).
@@ -27172,11 +27151,15 @@ see section 1(2), (3)
 
 ### Repeals, amendments, and transitional and savings provisions
 
+<a id="LMS4982"></a>
+
 #### 62 Transitional provisions relating to enrolment schemes
 
 (1) Despite anything in the principal Act or in the enrolment schemes concerned, every enrolment scheme in place under the principal Act when this section comes into force (**an old scheme**) continues in force and ceases to have effect on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made under this subsection appointing different dates for different classes of schools or different locations.
 
 (2) A new enrolment scheme (whether or not it is to have effect in place of an old scheme) may be prepared in accordance with Part 2 of the principal Act (as amended by this Act) at any time after this section comes into force.
+
+<a id="LMS4983"></a>
 
 #### 63 Saving of syllabuses in force under Education Act 1964
 
@@ -27188,11 +27171,15 @@ Every statement (such as a syllabus) corresponding to a national curriculum stat
 
 see section 2
 
+<a id="LMS4984"></a>
+
 #### 1 Title
 
 (1) This Act is the [Education Standards Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md).
 
 (2) In this Act, the Education Act 1989 is called “the principal Act”.
+
+<a id="LMS4985"></a>
 
 #### 2 Commencement
 
@@ -27213,9 +27200,13 @@ see section 2
 
 </details>
 
+<a id="LMS5009"></a>
+
 ## Part 2 Transitional and miscellaneous provisions, and consequential amendments
 
 ### Transitional provisions relating to school planning and reporting
+
+<a id="LMS4991"></a>
 
 #### 65 Transition to new planning regime
 
@@ -27243,6 +27234,8 @@ see section 2
 
 ### Transitional provision relating to intervention in poorly performing schools
 
+<a id="LMS4993"></a>
+
 #### 67 Transitional arrangements for financial managers
 
 (1) This section applies to every person who, at the close of the day before the commencement of this section, is a financial manager appointed under section 81B of the principal Act (before its repeal by this Act).
@@ -27254,6 +27247,8 @@ see section 2
 
 (3) The conditions in a notice under subsection (2) may be amended under section 78M(6) of the principal Act as if they were contained in a notice issued under section 78M(1).
 
+<a id="LMS4994"></a>
+
 #### 68 Transitional arrangements for commissioners
 
 (1) On the date of commencement of this section, a commissioner appointed under section 106 of the principal Act (before its repeal by this Act) is deemed to be a commissioner appointed under section 78N(3) of the principal Act (as inserted by this Act).
@@ -27261,6 +27256,8 @@ see section 2
 (2) On the date of commencement of this section, a commissioner appointed under section 107 of the principal Act (before its repeal by this Act) is deemed to be a commissioner appointed under section 78N(2) of the principal Act (as inserted by this Act).
 
 ### Transitional provisions relating to teacher registration
+
+<a id="LMS4996"></a>
 
 #### 69 Delayed application of teacher registration provisions
 
@@ -27289,6 +27286,8 @@ see section 2
 
 ### Transitional provisions relating to New Zealand Teachers Council
 
+<a id="LMS5002"></a>
+
 #### 70 Interpretation
 
 In this section and sections 71 to 76,—
@@ -27296,6 +27295,8 @@ In this section and sections 71 to 76,—
 **Teacher Registration Board** means the Teacher Registration Board established under section 131 of the principal Act (as repealed by this Act)
 
 **Teachers Council** means the New Zealand Teachers Council established under Part 10A of the principal Act (as inserted by this Act).
+
+<a id="LMS5003"></a>
 
 #### 71 Teacher Registration Board to be absorbed into Teachers Council
 
@@ -27325,6 +27326,8 @@ In this section and sections 71 to 76,—
 
 (4) As soon as practicable after the commencement of this section, the Teachers Council must prepare and forward to the Auditor-General financial statements of the Teacher Registration Board to the end of the month preceeding the commencement of this section.
 
+<a id="LMS5004"></a>
+
 #### 73 Transfer of employees
 
 (1) Every person who is employed by the Teacher Registration Board immediately before the date of commencement of this Act transfers to the Teachers Council on that date of commencement.
@@ -27332,6 +27335,8 @@ In this section and sections 71 to 76,—
 (2) The transfer of an employee by this section is subject to any relevant transfer provisions in the employment agreement or contract applying to that employee.
 
 (3) For the purpose of any provisions of a transferred employee's employment agreement or contract relating to continuity of service, the employee's transfer to the Teachers Council is insufficient by itself to break his or her employment.
+
+<a id="LMS5005"></a>
 
 #### 74 Protection of terms and conditions for transferred employee
 
@@ -27342,9 +27347,13 @@ In this section and sections 71 to 76,—
 - (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and the Teachers Council; but
 - (b) does not apply to a transferred employee who, after the transfer, receives any subsequent appointment within the Teachers Council.
 
+<a id="LMS5006"></a>
+
 #### 75 No compensation for technical redundancy
 
 A transferred employee is not entitled to receive any compensation for redundancy or any severance payment solely on the ground that the person has ceased to be an employee of the Teacher Registration Board as a result of his or her transfer to the Teachers Council.
+
+<a id="LMS5007"></a>
 
 #### 76 Delayed application of certain provisions relating to Teachers Council
 
@@ -27368,6 +27377,8 @@ A transferred employee is not entitled to receive any compensation for redundanc
 - (d) section 139AZC of the principal Act (as inserted by section 37) (which relates to complaints about competence).
 
 (6) On and from the date on which the provisions listed in subsection (5) come into force, the Teachers Council may exercise its functions under section 139AE(h) of the principal Act.
+
+<a id="LMS5008"></a>
 
 #### 77 Transitional provision relating to inquiries
 
@@ -27598,11 +27609,15 @@ On the effective date,—
 
 see section 2
 
+<a id="LMS5010"></a>
+
 #### 1 Title
 
 (1) This Act is the [Education (Tertiary Reform) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md).
 
 (2) In this Act, the Education Act 1989 is called “the principal Act”.
+
+<a id="LMS5011"></a>
 
 #### 2 Commencement
 
@@ -27616,6 +27631,8 @@ see section 2
 
 ### Amendments to Part 15 (Administration of tertiary institution) of principal Act
 
+<a id="LMS5013"></a>
+
 #### 19 Application of Public Finance Act 1989
 
 (1) *Amendment(s) incorporated in the Act(s)*.
@@ -27624,11 +27641,15 @@ see section 2
 
 ### Amendments to Part 18A (Code of practice for providers who enrol international students) of principal Act
 
+<a id="LMS5015"></a>
+
 #### 31 Money for annual fee to transfer into export education levy account
 
 The money held for the purpose of the annual fee for the administration of the code in the trust account established under section 238H of the principal Act (as it was immediately before the commencement of section 30 of this Act) must be transferred to the export education account referred to in section 238I(2) of the principal Act as soon as practicable after the establishment of that account.
 
 ### Transitional provisions
+
+<a id="LMS5029"></a>
 
 #### 48 Interpretation
 
@@ -27648,6 +27669,8 @@ In sections 49 to 57, unless the context otherwise requires,—
 
 ### Absorption of Skill New Zealand into Commission
 
+<a id="LMS5031"></a>
+
 #### 49 Skill New Zealand absorbed into Commission
 
 (1) On the date of commencement of this section, Skill New Zealand ceases to exist and—
@@ -27658,6 +27681,8 @@ In sections 49 to 57, unless the context otherwise requires,—
 (2) No member of the Board of Skill New Zealand is entitled to compensation as a result of the expiry under this section of his or her term of office.
 
 (3) On and from the date of commencement of this section, every reference to Skill New Zealand in any enactment (other than this Act), or in any instrument, register, agreement, deed, lease, application, notice, or other document in force at the effective date, must, unless the context otherwise requires, be read as a reference to the Commission.
+
+<a id="LMS5032"></a>
 
 #### 50 Final report and accounts
 
@@ -27672,11 +27697,15 @@ In sections 49 to 57, unless the context otherwise requires,—
 
 (3) The Minister must present a copy of the report to the House of Representatives under section 44A of the Public Finance Act 1989.
 
+<a id="LMS5033"></a>
+
 #### 51 Transfers of contracts and leases do not give rise to claims
 
 (1) No person has any claim against the Crown for breach of any contract merely because the administration of the contract or the benefit of the contract is vested in the Commission by section 49.
 
 (2) Subsection (1) applies whether or not the vesting involves the Commission and its employees gaining access to any information, data, programme, intellectual property right, know-how, chattel, equipment, transmission device, or facility of the claimant or any other person.
+
+<a id="LMS5034"></a>
 
 #### 52 Effect of absorption of Skill New Zealand into Commission
 
@@ -27693,6 +27722,8 @@ In sections 49 to 57, unless the context otherwise requires,—
 
 ### Transfer of employees to Commission
 
+<a id="LMS5036"></a>
+
 #### 53 Transfer of employees of Skill New Zealand
 
 (1) Every person who is employed by Skill New Zealand immediately before the commencement of this Act transfers to the Commission on that date of commencement.
@@ -27701,13 +27732,19 @@ In sections 49 to 57, unless the context otherwise requires,—
 
 (3) Subsection (2) is subject to section 57.
 
+<a id="LMS5037"></a>
+
 #### 54 Transfer of employees of Ministry
 
 Employees of the Ministry may be transferred to the Commission under section 61A of the State Sector Act 1988 as if their duties were no longer to be carried out by the Ministry and the Commission were a department.
 
+<a id="LMS5038"></a>
+
 #### 55 Transfer does not break continuity of employment
 
 For the purpose of any provisions of a transferred employee's employment agreement or contract relating to continuity of service, the employee's transfer to the Commission from Skill New Zealand or the Ministry is insufficient, by itself, to break his or her employment.
+
+<a id="LMS5039"></a>
 
 #### 56 Protection of terms and conditions for transferred employees
 
@@ -27717,6 +27754,8 @@ For the purpose of any provisions of a transferred employee's employment agreeme
 
 - (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and the Commission; but
 - (b) does not apply to a transferred employee who, after the transfer, receives any subsequent appointment within the Commission.
+
+<a id="LMS5040"></a>
 
 #### 57 No compensation for technical redundancy
 
@@ -27732,6 +27771,8 @@ For the purpose of any provisions of a transferred employee's employment agreeme
 (3) This section overrides an employee's employment agreement to the extent that it is inconsistent with that agreement.
 
 ### Miscellaneous
+
+<a id="LMS5042"></a>
 
 #### 58 Chief executive may be called general manager
 
@@ -27874,15 +27915,23 @@ Section 8—
 
 see section 2
 
+<a id="LMS5043"></a>
+
 #### 1 Title
 
 This Act is the [Education (Tertiary Reforms) Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md).
+
+<a id="LMS5044"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 January 2008.
 
+<a id="LMS5059"></a>
+
 ## Part 1 Amendments to Education Act 1989
+
+<a id="LMS5045"></a>
 
 #### 40 Transitional provision: institutions and organisations with approved charters and approved profiles
 
@@ -27893,6 +27942,8 @@ This Act comes into force on 1 January 2008.
 
 (2) On the coming into force of this Act, an institution or organisation to which this subsection applies is to be treated as an institution or organisation that has a plan that has been given funding approval under the Education Act 1989 (as amended by this Act) that takes effect from the date on which this Act comes into force.
 
+<a id="LMS5046"></a>
+
 #### 41 Transitional provision: organisations with approved charters that are exempt from need to have profile
 
 (1) Subsection (2) applies to an organisation that, immediately before this Act comes into force,—
@@ -27901,6 +27952,8 @@ This Act comes into force on 1 January 2008.
 - (b) is exempt from the need to have a profile under the Education Act 1989.
 
 (2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by section 20 of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
+
+<a id="LMS5047"></a>
 
 #### 42 Transitional provision: organisations with approved profile and exempt from need to have charter
 
@@ -27911,6 +27964,8 @@ This Act comes into force on 1 January 2008.
 
 (2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by section 20 of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
 
+<a id="LMS5048"></a>
+
 #### 43 Transitional provision: organisations exempt from need to have profile and charter
 
 (1) Subsection (2) applies to an organisation that, immediately before this Act comes into force,—
@@ -27920,17 +27975,23 @@ This Act comes into force on 1 January 2008.
 
 (2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has exempted, under section 159U (as substituted by section 20 of this Act), from being required to submit a proposed plan in order to receive funding under a funding mechanism that provides for funding via plans, until the Commission decides that the organisation is no longer exempt under section 159U.
 
+<a id="LMS5049"></a>
+
 #### 44 Transitional provision: organisations funded under section 159ZC(3)
 
 (1) Subsection (2) applies to an organisation that immediately before this Act comes into force is funded under section 159ZC(3) of the Education Act 1989.
 
 (2) On the coming into force of this Act, an organisation to which this subsection applies is to be treated as an organisation that the Commission has decided to fund under section 159ZC(1) of the Education Act 1989 (as amended by this Act) for the remainder of the funding period to which the section 159ZC(3) funding relates.
 
+<a id="LMS5050"></a>
+
 #### 45 Transitional provision: tertiary education strategy and statement of tertiary education priorities
 
 (1) Subsection (2) applies to the tertiary education strategy and the statement of tertiary education priorities in existence immediately before this Act comes into force.
 
 (2) On the coming into force of this Act, the documents to which this subsection applies must, when read together, be treated as if they are a tertiary education strategy made under section 159AA of the Education Act 1989 (as substituted by section 7 of this Act).
+
+<a id="LMS5051"></a>
 
 #### 46 Transitional provision: funding mechanisms
 
@@ -27941,6 +28002,8 @@ This Act comes into force on 1 January 2008.
 (3) Subsection (4) applies to funding mechanisms that, immediately before this Act comes into force, fund organisations that do not have profiles.
 
 (4) On the coming into force of this Act, a funding mechanism to which this subsection applies must be treated as if it is a funding mechanism to fund organisations other than via plans determined and implemented under the Education Act 1989 (as amended by this Act).
+
+<a id="LMS5058"></a>
 
 #### 47 Validation of determination of design of funding mechanism for student component fund
 
@@ -27967,9 +28030,13 @@ This Act comes into force on 1 January 2008.
 
 see section 2
 
+<a id="LMS5060"></a>
+
 #### 1 Title
 
 This Act is the [Education (Polytechnics) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md).
+
+<a id="LMS5061"></a>
 
 #### 2 Commencement
 
@@ -27977,7 +28044,11 @@ This Act is the [Education (Polytechnics) Amendment Act 2009](https://github.com
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS5069"></a>
+
 ## Part 2 Transitional matters
+
+<a id="LMS5064"></a>
 
 #### 18 Interpretation
 
@@ -27986,6 +28057,8 @@ In this Part,—
 - (a) **principal Act** means Education Act 1989; and
 - (b) **reconstituted polytechnic council** means a polytechnic council as constituted for a polytechnic on its reconstitution day; and
 - (c) terms defined in section 159 of the principal Act have the meanings given by that section.
+
+<a id="LMS5065"></a>
 
 #### 19 Initial membership of reconstituted councils
 
@@ -28017,6 +28090,8 @@ In this Part,—
 
 (10) A council may, before its reconstitution day, make the statutes required by section 222AB of the principal Act.
 
+<a id="LMS5066"></a>
+
 #### 20 Members of existing polytechnic councils to go out of office
 
 (1) On its reconstitution day,—
@@ -28031,6 +28106,8 @@ In this Part,—
 
 (3) Neither the Crown nor a polytechnic council is liable to make a payment to, or otherwise compensate, a person in respect of the person's going out of office as a member of the council under subsection (1)(a).
 
+<a id="LMS5067"></a>
+
 #### 21 Council continues to be same body
 
 (1) On and after its reconstitution day, a polytechnic council—
@@ -28039,6 +28116,8 @@ In this Part,—
 - (b) continues to have the obligations and rights it then had.
 
 (2) Subsection (1) is subject to section 22.
+
+<a id="LMS5068"></a>
 
 #### 22 Temporary power of direction
 
@@ -28053,17 +28132,25 @@ Before its reconstitution day, the Minister may, by written notice to the chief 
 
 see section 2
 
+<a id="LMS5070"></a>
+
 #### 1 Title
 
 This Act is the [Education Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md).
+
+<a id="LMS5071"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS5083"></a>
+
 ## Part 2 Transitional provision, validations, and consequential amendments
 
 ### Transitional provision in relation to Police vetting
+
+<a id="LMS5073"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -28076,6 +28163,8 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
+<a id="LMS5079"></a>
+
 #### 76 Validation in respect of Part 20
 
 The validity of any action of the Authority must be determined as if at all material times—
@@ -28085,21 +28174,19 @@ The validity of any action of the Authority must be determined as if at all mate
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
 
-#### 77 Validation in respect of change of proprietor of integrated school
-
-(1) For the purposes of the Education Act 1989, actions done under that Act or under the Private Schools Conditional Integration Act 1975 before the commencement of this Act are not invalid solely because of a defect or error in the processes relating to a change of proprietor of an integrated school.
-
-(2) In this section, **integrated school** and **proprietor** have the same meanings as in section 2(1) of the Private Schools Conditional Integration Act 1975.
-
 **Education Amendment Act (No 3) 2010**
 
 2010-12-20
 
 see section 2
 
+<a id="LMS5084"></a>
+
 #### 1 Title
 
 This Act is the [Education Amendment Act (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md).
+
+<a id="LMS5085"></a>
 
 #### 2 Commencement
 
@@ -28108,6 +28195,8 @@ This Act is the [Education Amendment Act (No 3) 2010](https://github.com/joshmca
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
 ### Transitional provision
+
+<a id="LMS5089"></a>
 
 #### 37 Continuation of registration if school registered under repealed section 35A
 
@@ -28133,17 +28222,25 @@ This Act is the [Education Amendment Act (No 3) 2010](https://github.com/joshmca
 
 see section 2
 
+<a id="LMS5090"></a>
+
 #### 1 Title
 
 This Act is the [Education Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md).
+
+<a id="LMS5091"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS5100"></a>
+
 ## Part 2 Transitional arrangements and amendments to other enactments
 
 ### Transitional provisions
+
+<a id="LMS5093"></a>
 
 #### 43 Qualifications and standards existing before commencement of this Act
 
@@ -28151,6 +28248,8 @@ On the commencement of this Act,—
 
 - (a) all qualifications listed on the Qualifications Framework immediately before the commencement of this Act are deemed to be qualifications listed on the Qualifications Framework under section 248 of the principal Act; and
 - (b) all standards listed on the Directory of Assessment Standards immediately before the commencement of this Act are deemed to be standards listed under section 248A of the principal Act.
+
+<a id="LMS5094"></a>
 
 #### 44 Policies and criteria under former section 253 and rules under former section 265
 
@@ -28160,6 +28259,8 @@ On the commencement of this Act,—
 - (b) all rules made under former section 265 of the principal Act and in force immediately before the commencement of this Act are deemed to be rules made under section 253 of the principal Act.
 
 (2) All policies and criteria that exist by the operation of subsection (1)(a) and all rules that exist by the operation of subsection (1)(b) expire on the close of 31 December 2012.
+
+<a id="LMS5096"></a>
 
 #### 45 Course approvals, accreditations, consents, etc
 
@@ -28183,6 +28284,8 @@ On the commencement of this Act,—
 
 ### Transitional provisions relating to private training establishments
 
+<a id="LMS5099"></a>
+
 #### 46 Transitional arrangements for private training establishments
 
 (1) A registered private training establishment that existed immediately before the commencement of this Act must, in order to maintain its registration,—
@@ -28203,13 +28306,19 @@ On the commencement of this Act,—
 
 see section 2
 
+<a id="LMS5101"></a>
+
 #### 1 Title
 
 This Act is the [Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md).
 
+<a id="LMS5102"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 1 January 2012.
+
+<a id="LMS5103"></a>
 
 #### 9 Transitional provision
 
@@ -28407,6 +28516,6 @@ Building Act 1991 (1991 No 150): section 92(1)
 
 [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) (1989 No 156)
 
-Education Act 1989 (1989 No 80): [sections 9(8)](#DLM177471), [303(6)](#DLM186860)
+Education Act 1989 (1989 No 80): [sections 9(8)](#DLM177471), [159FD(1)](#DLM7269740), [303(6)](#DLM186860), Schedule 1 [clause 10](#DLM7340064)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
