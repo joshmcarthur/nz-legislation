@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2017
+**Version as at:** 1 January 2018
 
 Jerry Mateparae, Governor-General
 
@@ -18141,7 +18141,7 @@ Money loses value over time. In this case, the value of the payment/payments\* b
 | --- |
 | \*Select one. |
 
-New Zealand financial markets legislation sets out a method for calculating the present-day value of the offer using the rate of interest of \[*interest rate that is prescribed for the purposes of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908*\].
+New Zealand financial markets legislation sets out a method for calculating the present-day value of the offer using the rate of interest of \[*annual rate that is equivalent to the 6-month term deposit rate most recently published by the Reserve Bank of New Zealand before the date of the offer*\].
 
 You can assess this offer by comparing the present-day value of the payment/payments\* referred to above with the total current value of your financial products/the power to dispose of your financial products/the interests in or rights attaching to your financial products\* ($\[*amount specified in [clause 2](#DLM6294850) of Part 2*\]).
 
@@ -18154,6 +18154,12 @@ In general, if the present-day value of the payment/payments\* being offered is 
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 20 Part 1: amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 8](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943383)) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6294846"></a>
 
@@ -18173,7 +18179,7 @@ where—
 
 *R<sub>p</sub>* is the amount of payment number p, where each payment is assigned a number from l to n
 
-*i* is the rate prescribed, on the date of the offer, for the purposes of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (expressed as a decimal) divided by 12
+*i* is the annual rate that is equivalent to the 6-month term deposit rate most recently published by the Reserve Bank of New Zealand before the date of the offer (expressed as a decimal) divided by 12
 
 *tp* is the number of whole months between the date of offer and the date on which the payment is due.
 
@@ -18185,7 +18191,7 @@ A makes an offer to B on 1 January.
 
 A's offer involves a payment of $1,000 on 1 November. This is 10 whole months after the date of the offer, therefore variable tp is 10.
 
-On the date of the offer, the Judicature (Prescribed Rate of Interest) Order 2011 prescribes 5% per year for the purposes of section 87(3) of the Judicature Act 1908. Accordingly, the variable i in the formula is 0.0041667 (0.05 divided by 12).
+On the date of the offer, the annual rate that is equivalent to the 6-month term deposit rate most recently published by the Reserve Bank of New Zealand is 5%. Accordingly, the variable i in the formula is 0.0041667 (0.05 divided by 12).
 
 The present-day value of this payment is $959.27.
 
@@ -18206,6 +18212,12 @@ In the case of the 1 June payment, the number of whole months between the date o
 In the case of the 1 November payment, the number of whole months between the date of the offer and the date that the payment is due is 10 (which is variable tp for this payment). The present-day value of this payment is $383.71.
 
 The total present-day value of the payments is $975.06 ($297.52 + $293.83 + $383.71).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 20 Part 2 clause 1: amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 8](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943383)) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6294850"></a>
 
@@ -19353,6 +19365,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Financial Markets Conduct Amendment Regulations (No 2) 2016](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984945) (LI 2016/249)
 
 [Financial Markets Conduct Amendment Regulations 2016](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848085) (LI 2016/118)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 [Financial Markets Conduct Amendment Regulations 2015](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649715) (LI 2015/276)
 
