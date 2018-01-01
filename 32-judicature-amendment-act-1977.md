@@ -2,22 +2,30 @@
 title: "Judicature Amendment Act 1977"
 work: "act/public/1977/32"
 number: "1977 No 32"
-assent: "1977-10-07"
+assent: "1977-10-06"
 ---
 
 <a id="DLM442799"></a>
 
 # Judicature Amendment Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/32-judicature-amendment-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/32-judicature-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/32/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/32-judicature-amendment-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/32-judicature-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/32/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2018
 
 **Assent:** 7 October 1977
 
-This Act is administered in the Department of Justice.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Judicature Amendment Act 1977: repealed, on 1 January 2018, pursuant to [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 An Act to amend the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM442904"></a>
 
@@ -31,7 +39,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 <details><summary>Amendment history</summary>
 
-- Section 2 was repealed, as from 11 October 1978, by section 2(2) Judicature Amendment Act 1978 (1978 No 55).
+- Section 2: repealed, on 11 October 1978, by section 2(2) of the Judicature Amendment Act 1978 (1978 No 55).
 
 </details>
 
@@ -65,7 +73,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 <details><summary>Amendment history</summary>
 
-- Subsection 3 was repealed, as from 14 October 1981, by section [5(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
+- Subsection 3 was repealed, as from 14 October 1981, by [section 5(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981 (1981 No 40).
 
 </details>
 
@@ -75,7 +83,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 13 December 1979, by section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 5 was repealed, as from 13 December 1979, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -87,7 +95,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was repealed, as from 13 December 1979, by section [8(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 6 was repealed, as from 13 December 1979, by [section 8(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -99,7 +107,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was repealed, as from 1 August 1998, by section [6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
+- Section 7 was repealed, as from 1 August 1998, by [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause 2 [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
 
 </details>
 
@@ -139,7 +147,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 <a id="DLM442920"></a>
 
-## Part Amendments of [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
+## Part Amendments of Judicature Amendment Act 1972
 
 <a id="DLM442921"></a>
 
@@ -147,7 +155,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 (1) This subsection amended the definition of the term **statutory power** in section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
 
-(2) This subsection amended para [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) and added para [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) to the definition of the term **statutory power** in section 3 of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
+(2) This subsection amended para (d) and added para (e) to the definition of the term **statutory power** in section 3 of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
 
 (3) This subsection amended the definition of the term **statutory power of decision** in section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
 
@@ -159,7 +167,7 @@ This Act may be cited as the Judicature Amendment Act 1977, and shall be read to
 
 (2) This subsection amended section [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
 
-(3) This subsection inserted subsections [(5A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), [(5B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), and [(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) in section 4 of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
+(3) This subsection inserted subsections (5A), (5B), and (5C) in section 4 of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
 
 <a id="DLM442923"></a>
 
@@ -191,3 +199,17 @@ This section substituted section [10](https://github.com/joshmcarthur/nz-legisla
 (1) This subsection amended section [3(c)](../1961/43-crimes-act-1961.md#DLM328016) [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (reprinted 1979, RS Vol 1, p 645.
 
 (2) This section shall be deemed to have come into force on the 1st day of May 1977 (being the date of the commencement of section [153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)).
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Judicature Amendment Act 1977 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Senior Courts Act 2016 (2016 No 48): [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563)
