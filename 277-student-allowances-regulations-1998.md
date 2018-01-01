@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2017-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2017
+**Version as at:** 1 January 2018
 
 Michael Hardie Boys, Governor-General
 
@@ -1662,6 +1662,27 @@ SR 1991/295 r 52
 
 (3) Subclause (2) applies even if the enrolment concerned was applied for, or permitted, or both, before 1 January 2017.
 
+<a id="LMS4970"></a>
+
+## Part 2 Provision relating to Student Allowances (Increase for 2018) Amendment Regulations 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 January 2018, by [regulation 4](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496013) of the Student Allowances (Increase for 2018) Amendment Regulations 2017 (LI 2017/294).
+
+</details>
+
+<a id="LMS4971"></a>
+
+#### 2 Amendments apply to courses of study commencing before, on, or after 1 January 2018
+
+(1) This clause applies to the rates in [Schedule 2](#DLM260819) as amended by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017.
+
+(2) Those rates must be used for any payment on or after 1 January 2018 of an allowance—
+
+- (a) continued by [regulation 3(a)](#DLM259987) (basic grant) or regulation 3(b) (independent circumstances grant); and
+- (b) granted in respect of a course of study commencing before, on, or after 1 January 2018.
+
 <a id="DLM260819"></a>
 
 ## Schedule 2 Amounts of certain grants
@@ -1704,17 +1725,17 @@ SR 1991/295 r 52
 | --- | --- | --- | --- |
 | **Item** | **Circumstances** |  | **Value ($)** |
 | 1 | The student’s spouse or partner is not enrolled in more than half of a full-time course, and— |  |  |
-|  | (a) | the student is childless | 406.32 |
-|  | (b) | the student has 1 or more supported children | 436.96 |
+|  | (a) | the student is childless | 527.53 |
+|  | (b) | the student has 1 or more supported children | 558.17 |
 | 2 | The student’s spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant, and— |  |  |
-|  | (a) | the student is childless | 237.37 |
-|  | (b) | the student has 1 or more supported children | 376.64 |
+|  | (a) | the student is childless | 295.28 |
+|  | (b) | the student has 1 or more supported children | 437.24 |
 | 3 | The student’s spouse or partner is enrolled in more than half of a full-time course but does not receive, although is eligible for, a grant and— |  |  |
-|  | (a) | the student is childless | 197.80 |
-|  | (b) | the student has 1 or more supported children | 226.04 |
+|  | (a) | the student is childless | 253.66 |
+|  | (b) | the student has 1 or more supported children | 282.99 |
 | 4 | The student’s spouse or partner is enrolled in more than half of a full-time course and receives a grant, and— |  |  |
-|  | (a) | the student is childless | 197.80 |
-|  | (b) | the student has 1 or more supported children | 211.92 |
+|  | (a) | the student is childless | 253.66 |
+|  | (b) | the student has 1 or more supported children | 267.79 |
 
 (2) However, if the student's personal income exceeds $214.30 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1725,7 +1746,7 @@ SR 1991/295 r 52
 - Schedule 2 clause 1 heading: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 1(1): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 1(1) table: replaced, on 28 March 2016, by [regulation 4](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749508) of the Student Allowances Amendment Regulations 2016 (LI 2016/48).
-- Schedule 2 clause 1(1) table: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
+- Schedule 2 clause 1(1) table: amended, on 1 January 2018, by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017 (LI 2017/294).
 - Schedule 2 clause 1(2): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 1(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 
@@ -1741,18 +1762,18 @@ SR 1991/295 r 52
 | --- | --- | --- | --- | --- |
 | **Item** | **Circumstances** |  |  | **Value ($)** |
 | 1 | The student is childless and— |  |  |  |
-|  | (a) | is living in the same home as his or her spouse or partner |  | 85.77 |
-|  | (b) | is not living in the same home as his or her spouse or partner |  | 127.74 |
+|  | (a) | is living in the same home as his or her spouse or partner |  | 141.63 |
+|  | (b) | is not living in the same home as his or her spouse or partner |  | 183.61 |
 | 2 | The student has 1 or more supported children and is living in the same home as his or her spouse or partner, and— |  |  |  |
-|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 114.00 |
+|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 169.87 |
 |  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and |  |  |
-|  |  | (i) | receives a grant | 99.88 |
-|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 114.00 |
+|  |  | (i) | receives a grant | 155.74 |
+|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 169.87 |
 | 3 | The student has 1 or more supported children and is not living in the same home as his or her spouse or partner, and— |  |  |  |
-|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 155.98 |
+|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 211.84 |
 |  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and |  |  |
-|  |  | (i) | receives a grant | 141.85 |
-|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 155.98 |
+|  |  | (i) | receives a grant | 197.72 |
+|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 211.84 |
 
 (2) However, if the student's personal income exceeds $214.30 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1766,8 +1787,7 @@ SR 1991/295 r 52
 - Schedule 2 clause 2 heading: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 2(1): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 2(1) table: replaced, on 28 March 2016, by [regulation 4](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749508) of the Student Allowances Amendment Regulations 2016 (LI 2016/48).
-- Schedule 2 clause 2(1) table: amended (with effect on 1 April 2017), on 14 December 2017, by [regulation 5(1)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496042) of the Student Allowances (Increase for 2018) Amendment Regulations 2017 (LI 2017/294).
-- Schedule 2 clause 2(1) table: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
+- Schedule 2 clause 2(1) table: amended, on 1 January 2018, by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017 (LI 2017/294).
 - Schedule 2 clause 2(2): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 2(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 - Schedule 2 clause 2(3): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
@@ -1792,11 +1812,11 @@ SR 1991/295 r 52
 
 | **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student has 1 or more supported children | 376.64 |
-| 2 | The student is 24 or older, childless, and not living in a parental home | 237.37 |
-| 3 | The student is 24 or older, childless, and living in a parental home | 189.88 |
-| 4 | The student is under 24, childless, and not living in a parental home | 197.80 |
-| 5 | The student is under 24, childless, and living in a parental home | 158.23 |
+| 1 | The student has 1 or more supported children | 437.24 |
+| 2 | The student is 24 or older, childless, and not living in a parental home | 295.28 |
+| 3 | The student is 24 or older, childless, and living in a parental home | 245.74 |
+| 4 | The student is under 24, childless, and not living in a parental home | 253.66 |
+| 5 | The student is under 24, childless, and living in a parental home | 214.10 |
 
 (2) However, if the student's personal income exceeds $214.30 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
@@ -1813,7 +1833,7 @@ SR 1991/295 r 52
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 3(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 3(1) table: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
+- Schedule 2 clause 3(1) table: amended, on 1 January 2018, by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017 (LI 2017/294).
 - Schedule 2 clause 3(2): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 3(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 - Schedule 2 clause 3(3): amended, on 1 April 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/18-student-allowances-amendment-regulations-2011.md) of the Student Allowances Amendment Regulations 2011 (SR 2011/18).
@@ -1839,7 +1859,7 @@ SR 1991/295 r 52
 
 #### 4 Independent circumstances grant for week
 
-(1) The value of an independent circumstances grant payable for a week to a student is $197.80.
+(1) The value of an independent circumstances grant payable for a week to a student is $253.66.
 
 (2) However, if the student's personal income exceeds $214.30 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
 
@@ -1848,7 +1868,7 @@ SR 1991/295 r 52
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 4(1): substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 4(1): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
+- Schedule 2 clause 4(1): amended, on 1 January 2018, by [regulation 5(2)](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496002) of the Student Allowances (Increase for 2018) Amendment Regulations 2017 (LI 2017/294).
 - Schedule 2 clause 4(2): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/34-student-allowances-amendment-regulations-2017.md) of the Student Allowances Amendment Regulations 2017 (LI 2017/34).
 - Schedule 2 clause 4(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
 
@@ -1995,9 +2015,13 @@ Pursuant to [section 303](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 **Regulations**
 
+<a id="LMS5326"></a>
+
 #### 1 Title
 
 These regulations are the [Student Allowances Amendment Regulations (No 2) 2008](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486400).
+
+<a id="LMS5327"></a>
 
 #### 2 Commencement
 
@@ -2008,6 +2032,8 @@ These regulations are the [Student Allowances Amendment Regulations (No 2) 2008]
 (3) [Regulations 4](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407), [5](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486413), [6(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492902), [7](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486414), [10](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486446), and [11](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486417) and [Schedule 3](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492912) come into force on 1 January 2009.
 
 (4) The rest of these regulations come into force on the day after the date of their notification in the *Gazette*.
+
+<a id="LMS5328"></a>
 
 #### 11 Transitional provision
 
@@ -2044,15 +2070,21 @@ Pursuant to section 303 of the Education Act 1989, His Excellency the Governor-G
 
 **Regulations**
 
+<a id="LMS5329"></a>
+
 #### 1 Title
 
 These regulations are the [Student Allowances Amendment Regulations (No 2) 2012](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633900).
+
+<a id="LMS5330"></a>
 
 #### 2 Commencement
 
 (1) These regulations, except as provided in subclause (2), come into force on 6 September 2012.
 
 (2) Regulations 8, 10, and 13 come into force on 1 January 2013.
+
+<a id="LMS5331"></a>
 
 #### 13 Amendments consequential on revocation of regulations 21 and 22 and saving for approvals given under those regulations
 
@@ -2090,7 +2122,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Student Allowances Amendment Regulations (No 2) 2016](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966221) (LI 2016/217)
 
-[Student Allowances Amendment Regulations 2016](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749508) (LI 2016/48)
+[Student Allowances Amendment Regulations 2016](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749500) (LI 2016/48)
 
 [Student Allowances Amendment Regulations (No 2) 2015](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486026) (LI 2015/135)
 
