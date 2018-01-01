@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 25 October 1956
 
@@ -1151,12 +1151,12 @@ satisfies all liabilities under the lease or grant which may have accrued and be
 
 #### 34A Trustee to have lien on policy money for premiums
 
-Where a trustee pays any premiums in respect of any policy of insurance he shall have a lien on the policy money for the amount of the premiums so paid, together with interest thereon at the rate of 6% or such other rate as the Governor-General may for the time being by Order in Council prescribe.
+Where a trustee pays any premiums in respect of any policy of insurance he shall have a lien on the policy money for the amount of the premiums so paid, together with interest thereon of an amount calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 15 November 1968, by section 12(1) of the Trustee Amendment Act 1968 (1968 No 24).
-- Section 34A: 5.0% prescribed as the rate for the purposes of section 34A, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/178-trustee-prescribed-rate-of-interest-order-2011.md) of the Trustee (Prescribed Rate of Interest) Order 2011 (SR 2011/178).
+- Section 34A: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -1483,7 +1483,7 @@ Where any property settled by way of succession is employed in a business that t
 
 #### 42E Power to adjust interests in trust property of portfolio investment entity
 
-Where any property is employed in an activity that the trustee is empowered or authorised to carry on as a portfolio investment entity, the trustee may adjust the interests of the beneficiaries in the property in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2007 despite any other provision in this Act, in the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or in any instrument creating the trust under which the property is held.
+Where any property is employed in an activity that the trustee is empowered or authorised to carry on as a portfolio investment entity, the trustee may adjust the interests of the beneficiaries in the property in the way required by [section HL 7](../2007/97-income-tax-act-2007.md#DLM1517516) of the Income Tax Act 2007 despite any other provision in this Act, in the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or in any instrument creating the trust under which the property is held.
 
 <details><summary>Amendment history</summary>
 
@@ -2978,11 +2978,15 @@ Signed at: \[*place, date*\]
 
 see section 1(1)
 
+<a id="LMS3538"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Trustee Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md), and shall be read together with and deemed part of the Trustee Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 October 1988.
+
+<a id="LMS3539"></a>
 
 #### 15 Certain provisions deemed to empower investment in accordance with Trustee Act 1956 as amended
 
@@ -3006,15 +3010,21 @@ shall be read and construed as if the power or requirement referred to paragraph
 
 see section 2
 
+<a id="LMS3540"></a>
+
 #### 1 Title
 
 (1) This Act is the [Trustee Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/23-trustee-amendment-act-2005.md).
 
 (2) In this Act, the Trustee Act 1956 is called “the principal Act”.
 
+<a id="LMS3541"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 26 April 2005.
+
+<a id="LMS3542"></a>
 
 #### 3 Application
 
@@ -3038,6 +3048,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
+
 District Court Act 2016 (2016 No 49): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
@@ -3048,13 +3060,11 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Trustee (Prescribed Rate of Interest) Order 2011 (SR 2011/178): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/178-trustee-prescribed-rate-of-interest-order-2011.md)
-
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
-Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888), [(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1), (2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 22(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404072)
 
