@@ -9,9 +9,9 @@ assent: "1952-10-22"
 
 # Land Transfer Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 23 October 1952
 
@@ -5247,7 +5247,7 @@ unless the fee has been paid or the Registrar has approved a credit arrangement 
 
 (3) Regulations made under this Act may prescribe—
 
-- (a) that interest is payable on any unpaid fee at the rate prescribed for the time being under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and
+- (a) that interest, calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016, is payable on any unpaid fee for the period specified in the regulations; and
 - (b) the circumstances and manner in which that interest is to be paid.
 
 (4) Notwithstanding subsection (2), a Registrar may—
@@ -5271,6 +5271,7 @@ unless the fee has been paid or the Registrar has approved a credit arrangement 
 - Section 235(1): replaced, on 17 May 2002, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 235(2): amended, on 1 February 1999, by section 39(1) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 - Section 235(3): replaced, on 1 February 1999, by section 39(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+- Section 235(3)(a): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 235(4): amended, on 1 February 1999, by section 43(1) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 - Section 235(5): replaced, on 17 May 2002, by [section 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 235(6): repealed, on 17 May 2002, by [section 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
@@ -6139,6 +6140,8 @@ see section 1(2)
 
 An Act to authorise the making of a new land transfer register for the Land Registration District of Hawke's Bay (in replacement of the land transfer register destroyed by fire following the Hawke's Bay earthquake of 3 February 1931) and for matters incidental thereto
 
+<a id="LMS3077"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Land Transfer (Hawke's Bay) Act 1931](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209575), and is part of the Land Transfer Act 1952 (“the principal Act”).
@@ -6150,6 +6153,8 @@ An Act to authorise the making of a new land transfer register for the Land Regi
 - Section 1(1): amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
+
+<a id="LMS3100"></a>
 
 #### 2 Interpretation
 
@@ -6189,6 +6194,8 @@ The expressions **transfer**, **mortgage**, and **lease** mean respectively memo
 
 </details>
 
+<a id="LMS3102"></a>
+
 #### 3 Registrar directed to make new register
 
 <details><summary>Amendment history</summary>
@@ -6200,6 +6207,8 @@ The expressions **transfer**, **mortgage**, and **lease** mean respectively memo
 *\[Repealed\]*
 
 ### Provisions applicable where outstanding duplicates of instruments extant
+
+<a id="LMS3104"></a>
 
 #### 4 Provisions applicable in cases where outstanding duplicates have not been destroyed
 
@@ -6220,6 +6229,8 @@ The expressions **transfer**, **mortgage**, and **lease** mean respectively memo
 - Section 4(5): amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
+
+<a id="LMS3105"></a>
 
 #### 5 Evidential value of certificates and other instruments issued or authenticated under last preceding section
 
@@ -6245,11 +6256,15 @@ The expressions **transfer**, **mortgage**, and **lease** mean respectively memo
 
 ### Provisions applicable where registered instruments and outstanding duplicates destroyed
 
+<a id="LMS3107"></a>
+
 #### 6 Where outstanding copy of certificate of title destroyed new certificate may be issued on application of registered proprietor or mortgagee
 
 (1) Any person claiming to have been on the said date the registered proprietor, or a mortgagee under a registered mortgage, of an estate of freehold, evidenced by any certificate of title, in any land, if he knows or believes that such certificate of title was destroyed, may make application to the Registrar, in the form in the Schedule or in such other form as may be prescribed, for the issue of a new certificate of title for such land. Such application shall have endorsed thereon or shall be accompanied by a plan of the land of which the applicant claims to have been the registered proprietor or mortgagee, and shall include a statement of the registered encumbrances, liens, and interests, statutory and other charges, restrictions, and caveats to which, within the knowledge or belief of the applicant, the land was subject; and the statements contained in such application shall be verified by the statutory declaration of the applicant. The plan shall be as full and accurate as the circumstances of each case will permit without the making of a new survey of the land.
 
 (2) The Registrar, if he is satisfied, after the making of such inquiries and the sending of such notices, if any, as he may deem necessary or advisable, that the certificate of title was destroyed, and that the applicant was the registered proprietor or a mortgagee as aforesaid, may issue a new certificate of title for the land the subject of the application.
+
+<a id="LMS3108"></a>
 
 #### 7 Memorandum of interests admitted by proprietor or mortgagee
 
@@ -6261,15 +6276,21 @@ provided that in any case where by any such addition or amendment it is shown th
 
 (3) Every such memorandum shall be prima facie proof of the existence of the estates or interests or of the matters referred to in it.
 
+<a id="LMS3109"></a>
+
 #### 8 Where outstanding copy of certificate of title destroyed Registrar may issue new one
 
 The Registrar, in any case where he knows or believes that the certificate of title for any land was destroyed, may, if it seems to him proper so to do, of his own motion or at the instance of any person claiming an estate or interest in the land, issue a new certificate of title for such land. The provisions of the last preceding section shall, with the necessary modifications, apply to every such certificate of title.
 
 ### Interim certificates of title
 
+<a id="LMS3111"></a>
+
 #### 9 Interim certificate of title
 
 Every certificate of title issued pursuant to section 6 or section 8 shall have endorsed thereon a memorandum to the effect that it is an interim certificate of title.
+
+<a id="LMS3112"></a>
 
 #### 10 Effect of interim certificate of title
 
@@ -6278,6 +6299,8 @@ Every certificate of title issued pursuant to section 6 or section 8 shall have 
 (2) The Registrar may at any time, on such evidence as seems to him to be sufficient, endorse upon an interim certificate of title a memorandum to the effect that it is conclusive as to all estates and interests evidenced thereby, or that it is conclusive as to any 1 or more of such estates and interests, or that it is conclusive as to the description and delineation of the land comprised therein, and the said certificate of title shall thereupon be conclusive according to the tenor of such memorandum.
 
 (3) Any certificate of title issued in substitution for an interim certificate of title or issued for any part of the land comprised in an interim certificate shall be an interim certificate, with respect to which the provisions of the last preceding subsection shall apply.
+
+<a id="LMS3113"></a>
 
 #### 11 Application to make interim certificate conclusive
 
@@ -6300,11 +6323,15 @@ Every certificate of title issued pursuant to section 6 or section 8 shall have 
 
 </details>
 
+<a id="LMS3114"></a>
+
 #### 12 Interim certificates of title to become conclusive after 6 years
 
 Every interim certificate shall, after the expiration of 6 years from the date of its issue, be conclusive as to all matters except the description and delineation of the land comprised therein, whether or not the Registrar has endorsed thereon a memorandum to that effect. For the purposes of this section, in cases when an interim certificate has been issued in substitution for an interim certificate or in respect of part of the land comprised in a former interim certificate, the period of 6 years aforesaid shall begin to run on the date of the issue of the original interim certificate.
 
 ### Leasehold interests in Crown lands or other lands administered by the Hawke's Bay Land Board
+
+<a id="LMS3116"></a>
 
 #### 13 Where outstanding copy of lease or licence lost or destroyed
 
@@ -6319,6 +6346,8 @@ Every interim certificate shall, after the expiration of 6 years from the date o
 </details>
 
 ### Other interests
+
+<a id="LMS3118"></a>
 
 #### 14 Establishing interests other than freeholds and certain leaseholds
 
@@ -6340,6 +6369,8 @@ provided also that in the case of the land comprised in any certificate of title
 
 </details>
 
+<a id="LMS3119"></a>
+
 #### 15 Registered proprietor bound to execute new instruments where originals destroyed
 
 (1) Every proprietor whose estate or interest is subject to an encumbrance, lien, or interest acquired under or by virtue of an instrument that was destroyed, upon being requested so to do by the person who was on the said date the proprietor of such encumbrance, lien, or interest, or by the successor in title of such person, shall be bound, in the same manner as if he had contracted so to do, but without cost to himself, to execute an appropriate instrument having as nearly as possible the same effect, after registration, as the destroyed instrument had.
@@ -6355,6 +6386,8 @@ provided also that in the case of the land comprised in any certificate of title
 - Heading: amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
 
 </details>
+
+<a id="LMS3122"></a>
 
 #### 16 Partition orders of Maori freehold land
 
@@ -6374,6 +6407,8 @@ provided also that in the case of the land comprised in any certificate of title
 </details>
 
 ### Miscellaneous
+
+<a id="LMS3124"></a>
 
 #### 17 Power to compel production of instruments, etc
 
@@ -6402,6 +6437,8 @@ provided also that in the case of the land comprised in any certificate of title
 
 </details>
 
+<a id="LMS3125"></a>
+
 #### 18 Penalty for not producing documents or attending to give information
 
 If upon a requisition in writing made by the Registrar for any purpose mentioned in the last preceding section any person without reasonable cause refuses or neglects to comply with such requisition, he shall be liable to the penalties provided for by section 212 of the principal Act.
@@ -6412,9 +6449,13 @@ If upon a requisition in writing made by the Registrar for any purpose mentioned
 
 </details>
 
+<a id="LMS3126"></a>
+
 #### 19 Instruments may be lodged although relative folium of register not reconstructed
 
 Until a folium of the new register is made in respect of any parcel of land the Registrar shall accept for registration or lodgement every instrument or document relating to such parcel of land that appears to be in order and that could have been registered or lodged if the old register had not been destroyed. He shall file and index every such instrument or document, and upon the making of a folium of the new register for such parcel of land he shall deal in the usual manner with all such instruments or documents that are then found to be in order affecting such parcel of land, in such a manner as to preserve their relative priorities in accordance with the provisions of the principal Act and of this Act.
+
+<a id="LMS3127"></a>
 
 #### 20 Providing for copies of plans to be filed, without fees
 
@@ -6424,6 +6465,8 @@ Until a folium of the new register is made in respect of any parcel of land the 
 
 (3) Except in the case of plans referred to in subsection (2), the Registrar shall endorse on every plan or copy of plan filed as aforesaid a memorandum showing from whom the plan or copy was acquired, and, if possible and necessary, by whom and under whose authority it was made.
 
+<a id="LMS3128"></a>
+
 #### 21 Conditions as to compensation for mistake of Registrar
 
 (1) No person having or claiming any estate or interest in or any charge or lien upon any land who had notice by personal service or otherwise, or was aware of any proposed act of the Registrar, shall be entitled to commence any action for the recovery of damages under the provisions of the principal Act in respect of any loss he may have sustained by reason of such act of the Registrar unless, within a reasonable time after receiving such notice or becoming aware of such proposed act, he has taken the appropriate steps in accordance with the provisions of this Act or the principal Act to protect his estate or interest, charge, or lien.
@@ -6431,6 +6474,8 @@ Until a folium of the new register is made in respect of any parcel of land the 
 (2) No person shall be entitled to commence any action for the recovery of damages under the provisions of the principal Act in respect of any loss he may have sustained by reason of an interim certificate of title or interim lease or licence becoming or being made conclusive as against any estate or interest, charge, or lien he may have had in or over the land comprised in such certificate of title, lease, or licence unless action to recover the same is commenced within 6 years from the date when such certificate of title or such lease or licence has become or been made conclusive:
 
 provided that any person being under the disability of infancy, unsoundness of mind, or absence from New Zealand may bring any action as aforesaid after the expiration of the aforesaid period of 6 years but within 3 years from the date on which such disability ceases.
+
+<a id="LMS3129"></a>
 
 #### 22 No fee for certificate of title or for provisional lease or mortgage issued in lieu of destroyed one
 
@@ -6443,6 +6488,8 @@ provided that nothing in this section shall affect the liability of any person t
 - Section 22: amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
+
+<a id="LMS3130"></a>
 
 #### 23 Exemption from stamp duty and fees
 
@@ -6459,6 +6506,8 @@ The following instruments shall be exempt from stamp duty or registration fees, 
 - Section 23(c): repealed, on 1 December 1953, by section 7(2) of the Stamp Duties Amendment Act 1953 (1953 No 54).
 
 </details>
+
+<a id="LMS3131"></a>
 
 #### 24 Registrations may be effected in City of Wellington
 
@@ -6478,6 +6527,8 @@ The following instruments shall be exempt from stamp duty or registration fees, 
 
 An Act to amend the Land Transfer (Hawke's Bay) Act 1931
 
+<a id="LMS3133"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Land Transfer (Hawke's Bay) Amendment Act 1933](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214755), and is part of the Land Transfer Act 1952 (“the principal Act”).
@@ -6487,6 +6538,8 @@ This Act may be cited as the [Land Transfer (Hawke's Bay) Amendment Act 1933](..
 - Section 1: amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
+
+<a id="LMS3139"></a>
 
 #### 2 Interpretation
 
@@ -6502,11 +6555,15 @@ In this Act—
 
 </details>
 
+<a id="LMS3140"></a>
+
 #### 3 Registrar to make a new register for district
 
 (1) The Registrar is hereby directed to make a new register for the district, and for that purpose is hereby given all such necessary authority as is not expressly conferred by the special Act or this Act.
 
 (2) This section is in substitution for section 3 of the special Act, and that section is hereby repealed accordingly.
+
+<a id="LMS3141"></a>
 
 #### 4 Registrar may apply to Hawke's Bay Adjustment Court for declaratory order in respect of matters concerning the new register
 
@@ -6515,6 +6572,8 @@ In this Act—
 (2) Notice of every such application shall be given by the Registrar by registered letter to every person known or believed by him to be entitled to any right or to be subject to any liability in respect of any land the subject matter of the application.
 
 (3) Every such application, until disposed of by the court, shall be effective as a caveat by the Registrar, and he shall make an entry in the register that such application has been made.
+
+<a id="LMS3142"></a>
 
 #### 5 Modification of section 44 of principal Act for purposes of special Act
 
@@ -6527,6 +6586,8 @@ The Registrar shall have power, and from the passing of the special Act shall be
 
 </details>
 
+<a id="LMS3143"></a>
+
 #### 6 Registrar may decline to issue certificates or to register certain instruments until prescribed conditions satisfied
 
 (1) Notwithstanding any enactment or rule of law to the contrary, the Registrar shall not be bound to issue any certificate of title upon a warrant, or to embody in the provisional register as a folium thereof any certificate under the hand of the Commissioner of Crown Lands to the effect that any purchase money has been paid, or to register any lease or licence issued under the Land Act 1924, or the Land for Settlements Act 1925 or any other Act, or to register any vesting of any estate or interest in any person whomsoever under a statute which does not expressly direct that the estate or interest shall vest free from all encumbrances, restrictions, liens, and interests, unless and until he is informed under the hand of the Commissioner of Crown Lands, or until he is reasonably satisfied, either—
@@ -6535,6 +6596,8 @@ The Registrar shall have power, and from the passing of the special Act shall be
 - (b) if a caveat had been noted or an instrument had existed on the said date, then that such interest or caveat has been re-registered or disclosed in writing to the Registrar in such a manner as to enable him to bring forward a memorial of it, or that it has been otherwise protected in accordance with the provisions of this Act or the special Act.
 
 (2) The Registrar on being satisfied of the existence of such a caveat or interest on the said date shall bring forward a memorial thereof on any certificate of title, provisional register, lease, or licence, which he shall issue or register.
+
+<a id="LMS3144"></a>
 
 #### 7 New instruments executed under section 15 not dependent on any confirmation or approval that may have been required in respect of destroyed instruments
 
@@ -6548,11 +6611,17 @@ Where pursuant to section 15 of the special Act any person is required to execut
 
 An Act to amend the Land Transfer Act 1952
 
+<a id="LMS3146"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md), and shall be read together with and deemed part of the Land Transfer Act 1952 (hereinafter referred to as “the principal Act”).
 
+<a id="LMS3168"></a>
+
 ## Part 1 Prescriptive title to land
+
+<a id="LMS3147"></a>
 
 #### 3 Application for certificate of title based on possession
 
@@ -6577,6 +6646,8 @@ he may, in accordance with the provisions of this Part, apply to the Registrar i
 
 </details>
 
+<a id="LMS3148"></a>
+
 #### 4 Person with registered interest under disability
 
 (1) Where the registered proprietor of, or any person shown by the register to be entitled to the benefit of, any estate or interest in any land is under any disability at the expiration of the period of 20 years after the date on which the possession of the land by any other person commenced, the last-mentioned person, or any person claiming through or under him, shall not be entitled to make an application in respect of that land or any part thereof until that registered proprietor or person shown by the register to be entitled as aforesaid has ceased to be under a disability or has died, whichever event first occurs:
@@ -6594,6 +6665,8 @@ provided that nothing in this subsection shall apply in any case where at the da
 
 </details>
 
+<a id="LMS3149"></a>
+
 #### 5 Examination of application by Registrar and Examiner of Titles
 
 (1) *\[Repealed\]*
@@ -6609,6 +6682,8 @@ provided that nothing in this subsection shall apply in any case where at the da
 
 </details>
 
+<a id="LMS3150"></a>
+
 #### 6 Registrar to refuse application if evidence insufficient
 
 Where—
@@ -6623,6 +6698,8 @@ the Registrar shall refuse the application, either wholly or, as the case may be
 - Section 6(a): amended, on 1 February 1999, by section 43(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
+
+<a id="LMS3151"></a>
 
 #### 7 Notice of application
 
@@ -6647,6 +6724,8 @@ the Registrar shall refuse the application, either wholly or, as the case may be
 
 </details>
 
+<a id="LMS3152"></a>
+
 #### 8 Person claiming interest in land may lodge caveat
 
 (1) Any person claiming any estate or interest, whether legal or equitable or beneficial, in the land or any part of the land to which any application relates may, before the expiration of the time fixed or extended pursuant to section 7, lodge a caveat in the prescribed form suitably altered to refer to and forbid the granting of the application in respect of that land or part thereof, as the case may be.
@@ -6662,6 +6741,8 @@ the Registrar shall refuse the application, either wholly or, as the case may be
 
 </details>
 
+<a id="LMS3153"></a>
+
 #### 9 Caveat by registered proprietor of fee simple or estate for life, etc
 
 (1) Where the Registrar is satisfied that the person executing a caveat lodged pursuant to section 8 is the registered proprietor of an estate in fee simple or an estate for life or in remainder, contingent or otherwise, or an estate by way of executory limitation that has not lapsed in the land to which the application relates or in any part of that land, the Registrar shall refuse the application in respect of the land to which the caveat relates.
@@ -6671,6 +6752,8 @@ the Registrar shall refuse the application, either wholly or, as the case may be
 (3) If the Registrar is not so satisfied within the time fixed in the notice given under subsection (2), or within such extended time as the Registrar, in his discretion, may allow, the caveat shall be deemed to have lapsed at the expiration of that time or extended time, and the Registrar shall mark it as having lapsed under this subsection.
 
 (4) Where the Registrar is satisfied that the person executing any caveat to which subsection (2) applies has been duly authorised to do so, he shall refuse the application in respect of the land to which the caveat relates.
+
+<a id="LMS3154"></a>
 
 #### 10 Caveat by person claiming as beneficial or equitable owner of fee simple or estate for life, etc
 
@@ -6699,6 +6782,8 @@ the Registrar shall refuse the application in respect of the land or of that par
 
 </details>
 
+<a id="LMS3155"></a>
+
 #### 11 Caveat by person entitled to other estate or interest
 
 (1) Where the Registrar is satisfied that the caveator under a caveat lodged pursuant to section 8 is the registered proprietor of, or a person shown by the register to be entitled to the benefit of, any estate or interest in the land to which the application relates or in any part thereof (not being an estate in fee simple nor an estate for life or in remainder, contingent or otherwise, nor an estate by way of executory limitation), and the application has not been refused as to the whole of the land or as to that part pursuant to any other provision of this Part,—
@@ -6717,6 +6802,8 @@ the Registrar shall refuse the application in respect of the land or of that par
 - Section 11(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
+
+<a id="LMS3156"></a>
 
 #### 12 Caveat by person claiming beneficial or equitable estate less than fee simple
 
@@ -6747,9 +6834,13 @@ the provisions of section 11, as far as they are applicable and with any necessa
 
 </details>
 
+<a id="LMS3157"></a>
+
 #### 13 Notice of refusal of application to be given to applicant
 
 Where pursuant to any provision of this Part the Registrar refuses any application as to the whole or any part of the land to which it relates, the Registrar shall give notice of the refusal to the applicant, unless notice has previously been given to the applicant of the refusal of the application as to the land or as to that part, as the case may be, under any other provision of this Part.
+
+<a id="LMS3158"></a>
 
 #### 14 Definition of land for which certificate of title may be issued
 
@@ -6787,6 +6878,8 @@ the Registrar shall give notice to the applicant requiring him to either—
 
 </details>
 
+<a id="LMS3159"></a>
+
 #### 15 Issue of certificate of title to applicant
 
 (1) Where—
@@ -6804,6 +6897,8 @@ then, notwithstanding anything in any other Act, the Registrar shall issue to th
 - Section 15(1)(b): amended, on 1 February 1999, by section 43(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
+
+<a id="LMS3162"></a>
 
 #### 16 Title to intervening land where fence, etc, not on boundary
 
@@ -6832,6 +6927,8 @@ the Registrar may notify the registered proprietor of that other land that he ma
 
 </details>
 
+<a id="LMS3163"></a>
+
 #### 17 Application in respect of land of dissolved company or other corporate body
 
 Where any application relates to land the registered proprietor of the fee simple of which is a company or other corporate body that has been dissolved and the property of which has vested in the Crown as *bona vacantia*,—
@@ -6843,11 +6940,15 @@ Where any application relates to land the registered proprietor of the fee simpl
 - (c) where any such proceedings have been commenced, the Registrar shall not proceed further with the application unless and until the proceedings have failed or been discontinued; and
 - (d) if such proceedings have not been commenced within the time fixed in the notice given under paragraph (b), or within such further time as the Registrar, in his discretion, may allow, and duly proceeded with, the Registrar shall proceed with the application.
 
+<a id="LMS3164"></a>
+
 #### 18 Cancellation of certificate of title
 
 (1) Where the Registrar issues a certificate of title to any applicant under the provisions of section 15, he shall cancel any other certificate of title for that land or, as the case may be, shall partially cancel any other certificate of title so far as it relates to that land. The memorial of cancellation shall state that the cancellation was made under the authority of this section.
 
 (2) Upon the cancellation of any certificate of title as aforesaid, the estate or interest evidenced thereby and the estate or interest evidenced by any instrument, entry, or memorial shown thereon which has not been required to be brought forward on to the new certificate of title pursuant to subsection (1) of section 11 shall cease and determine in respect of the land as to which the certificate has been so cancelled.
+
+<a id="LMS3165"></a>
 
 #### 19 No action against the Crown or Registrar-General of Land except in certain cases
 
@@ -6855,6 +6956,8 @@ Notwithstanding anything in section 172 of the principal Act, no action shall li
 
 - (a) is deprived of that land, estate, or interest or any part thereof by fraud on the part of any applicant or by the error, omission, or misfeasance of the Registrar or of any of his officers or clerks in dealing with any application; and
 - (b) is by the principal Act barred from bringing an action for possession or other action for recovery of the land, estate, or interest.
+
+<a id="LMS3166"></a>
 
 #### 20 Notices
 
@@ -6865,6 +6968,8 @@ The provisions of sections 239 to 240D of the principal Act apply in relation to
 - Section 20: replaced, on 17 May 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) of the Land Transfer Amendment Act 2005 (2005 No 58).
 
 </details>
+
+<a id="LMS3167"></a>
 
 #### 21 This Part not to apply in certain cases
 
@@ -6883,7 +6988,11 @@ No application shall be made under section 3—
 
 </details>
 
+<a id="LMS3170"></a>
+
 ## Part 2 Miscellaneous amendments of principal Act
+
+<a id="LMS3169"></a>
 
 #### 24 Contents of memorial
 
@@ -6899,11 +7008,17 @@ No application shall be made under section 3—
 
 An Act to amend the Land Transfer Act 1952
 
+<a id="LMS3172"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Land Transfer Amendment Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/37-land-transfer-amendment-act-1966.md), and shall be read together with and deemed part of the Land Transfer Act 1952 (hereinafter referred to as “the principal Act”).
 
+<a id="LMS3174"></a>
+
 ## Part 2 Miscellaneous amendments to principal Act
+
+<a id="LMS3173"></a>
 
 #### 14 Records becoming obliterated, etc
 
@@ -6919,6 +7034,8 @@ see section 1
 
 An Act to amend the Land Transfer Act 1952 to provide compensation for persons suffering loss from reliance on official search copies, and to authorise the preparation of fresh duplicate grants or certificates of title where the originals have been lost
 
+<a id="LMS3176"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Land Transfer Amendment Act (No 2) 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/115-land-transfer-amendment-act-no-2-1982.md), and shall be read together with and deemed part of the Land Transfer Act 1952 (hereinafter referred to as “the principal Act”).
@@ -6933,6 +7050,8 @@ An Act to amend the Land Transfer Act 1952 to provide compensation for persons s
 
 </details>
 
+<a id="LMS3177"></a>
+
 #### 6 Register folium lost, etc
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -6945,11 +7064,15 @@ An Act to amend the Land Transfer Act 1952 to provide compensation for persons s
 
 see section 1(2)
 
+<a id="LMS3178"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Land Transfer Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/118-land-transfer-amendment-act-1991.md), and shall be read together with and deemed part of the Land Transfer Act 1952 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on the day after the day on which it receives the Royal assent.
+
+<a id="LMS3179"></a>
 
 #### 2 Fees
 
@@ -6963,13 +7086,19 @@ see section 1(2)
 
 see section 2
 
+<a id="LMS3180"></a>
+
 #### 1 Title
 
 (1) This Act is the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md).
 
 (2) In this Act, the Land Transfer Act 1952 is called “the principal Act”.
 
+<a id="LMS3183"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS3181"></a>
 
 #### 2 Commencement
 
@@ -6987,6 +7116,8 @@ see section 2
 
 </details>
 
+<a id="LMS3182"></a>
+
 #### 3 Purposes of this Act
 
 The purposes of this Act are—
@@ -7000,11 +7131,17 @@ The purposes of this Act are—
   - (ii) does not affect the right to claim compensation under Part 11 of the principal Act; and
 - (c) otherwise to provide for the more efficient operation of the principal Act.
 
+<a id="LMS3228"></a>
+
 ## Part 2 Computer registers and electronic instruments
+
+<a id="LMS3184"></a>
 
 #### 5 Registrar may authorise registration in any medium
 
 The Registrar may authorise the registration or deposit of instruments, and the recording of information, in any medium.
+
+<a id="LMS3185"></a>
 
 #### 6 Recording and registration of certain matters to be effected under this Act
 
@@ -7016,6 +7153,8 @@ If land is subject to this Act,—
 - (d) the principal Act and every other enactment has effect accordingly.
 
 ### Creation of computer registers
+
+<a id="LMS3187"></a>
 
 #### 7 Creation of computer freehold registers for freehold land
 
@@ -7031,6 +7170,8 @@ If land is subject to this Act,—
 
 (4) The Registrar need not create a computer freehold register for any land in any particular case if, in his or her opinion, it is not expedient to do so.
 
+<a id="LMS3188"></a>
+
 #### 8 Content of computer freehold registers
 
 Each computer freehold register must comprise—
@@ -7044,6 +7185,8 @@ Each computer freehold register must comprise—
   - (i) that is required to be included by any Act or regulations; or
   - (ii) that is set out in any form prescribed by the principal Act for certificates of title and that the Registrar considers appropriate to include; or
   - (iii) that the Registrar considers appropriate to give effect to the requirements of any Act or regulations.
+
+<a id="LMS3190"></a>
 
 #### 9 Creation of computer interest registers
 
@@ -7065,6 +7208,8 @@ Each computer freehold register must comprise—
 
 (6) A requirement in any enactment to certify, endorse, note, notify, or record any matter, information, or thing against, in, or on any instrument for which the Registrar has created a computer interest register is satisfied if the Registrar records the matter, information, or thing in the computer interest register.
 
+<a id="LMS3191"></a>
+
 #### 10 Content of computer interest registers
 
 (1) Each computer interest register must comprise—
@@ -7083,6 +7228,8 @@ Each computer freehold register must comprise—
 (2) If the interest to which the computer interest register relates is a lease registered or to be registered under the principal Act, the register may also include any provisions set out in any form prescribed by the principal Act for certificates of title that the Registrar considers appropriate to include.
 
 (3) A reference in the computer interest register to the instrument creating the interest to which the register relates takes effect as if the instrument were fully set out in the register.
+
+<a id="LMS3192"></a>
 
 #### 11 Creation of computer unit title registers
 
@@ -7115,6 +7262,8 @@ Each computer freehold register must comprise—
 
 </details>
 
+<a id="LMS3193"></a>
+
 #### 12 Content of computer unit title register
 
 Each computer unit title register must comprise—
@@ -7133,17 +7282,23 @@ Each computer unit title register must comprise—
 
 </details>
 
+<a id="LMS3194"></a>
+
 #### 13 Composite computer registers
 
 (1) If the Registrar considers it appropriate, he or she may create a composite computer register comprising all or any of a computer freehold register, computer interest register, and computer unit title register.
 
 (2) Composite certificates of title for land that is not electronic transactions land may be issued accordingly.
 
+<a id="LMS3195"></a>
+
 #### 14 Format of computer registers
 
 A computer register may be held or stored in any medium or combination of media that will enable it to be maintained or accessed for the purposes of this Act and the principal Act, or for any other lawful purpose.
 
 ### Certificates of title for land that is not electronic transactions land
+
+<a id="LMS3197"></a>
 
 #### 15 Issue of certificates of title for land that is not electronic transactions land
 
@@ -7160,6 +7315,8 @@ A computer register may be held or stored in any medium or combination of media 
 (4) The format of the certificate of title issued under this section must be determined by the Registrar and must include a representation of the New Zealand Coat of Arms and the seal of the Registrar.
 
 (5) When creating a computer interest register for a lease registered under this Act, the Registrar must issue a leasehold certificate of title, and the provisions of subsection (2) apply with any necessary modifications.
+
+<a id="LMS3198"></a>
 
 #### 16 Directions and authorisations for land that is not electronic transactions land
 
@@ -7186,6 +7343,8 @@ A computer register may be held or stored in any medium or combination of media 
 
 (7) If the Registrar takes action under subsection (4) or subsection (6) in relation to an authorisation or direction, a requirement under any enactment that the Registrar take action in relation to a duplicate or triplicate of a document affected by that authorisation or direction does not apply.
 
+<a id="LMS3199"></a>
+
 #### 17 References to certificates of title for land that is not electronic transactions land
 
 (1) This section applies to references to certificates of title in relation to land subject to this Act that is not electronic transactions land.
@@ -7208,11 +7367,15 @@ A computer register may be held or stored in any medium or combination of media 
 
 ### No certificates of title for electronic transactions land
 
+<a id="LMS3201"></a>
+
 #### 18 No certificates of title for electronic transactions land
 
 (1) The Registrar must not issue a certificate of title for electronic transactions land.
 
 (2) If land is declared under section 25 to be electronic transactions land, all certificates of title (whether referred to as certificates of title or outstanding duplicate certificates of title) for the land are cancelled as from the date on which the declaration takes effect.
+
+<a id="LMS3202"></a>
 
 #### 19 Directions and requirements for electronic transactions land
 
@@ -7243,6 +7406,8 @@ A computer register may be held or stored in any medium or combination of media 
 
 (9) If the Registrar takes action under subsection (6) or subsection (8) in relation to an authorisation or direction, any requirement under any enactment that the Registrar take action in relation to a duplicate or triplicate of a document affected by that authorisation or direction does not apply.
 
+<a id="LMS3203"></a>
+
 #### 20 References to certificates of title for electronic transactions land
 
 (1) This section applies to references in any enactment to certificates of title in relation to land subject to this Act that is electronic transactions land.
@@ -7261,6 +7426,8 @@ A computer register may be held or stored in any medium or combination of media 
 
 ### Easements
 
+<a id="LMS3205"></a>
+
 #### 21 How easement recorded
 
 (1) Whenever any easement or incorporeal right (other than an annuity or rentcharge) in or over any land under this Act or the principal Act is created for the purpose of being annexed to, or used and enjoyed together with, other land under this Act or the principal Act, the Registrar must enter a unique identifier or a memorial of the instrument creating that easement or incorporeal right on the computer register and any certificate of title for the other land.
@@ -7268,6 +7435,8 @@ A computer register may be held or stored in any medium or combination of media 
 (2) That memorial or unique identifier has, as from the date of its entry, the effect of including the easement or incorporeal right in the computer register and certificate of title (if any).
 
 ### Electronic instruments
+
+<a id="LMS3207"></a>
 
 #### 22 Electronic workspace facilities
 
@@ -7289,6 +7458,8 @@ A computer register may be held or stored in any medium or combination of media 
 - (a) set conditions for its use, including his or her right to carry out audits to ensure a person's compliance with the conditions, and prevent its use by persons who do not comply with the conditions; and
 - (b) monitor activities in it for the purpose of maintaining its effectiveness and efficiency.
 
+<a id="LMS3208"></a>
+
 #### 23 When electronic instruments are in order for registration
 
 (1) An electronic instrument is in order for registration if—
@@ -7309,6 +7480,8 @@ A computer register may be held or stored in any medium or combination of media 
 - Section 23(1)(ba): inserted, on 1 October 2015, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
 
 </details>
+
+<a id="LMS3209"></a>
 
 #### 24 Electronic lodgement may be made compulsory for practitioners
 
@@ -7336,6 +7509,8 @@ A computer register may be held or stored in any medium or combination of media 
 
 </details>
 
+<a id="LMS3210"></a>
+
 #### 25 Electronic transactions land
 
 (1) Land is electronic transactions land if it is subject to this Act and—
@@ -7350,6 +7525,8 @@ A computer register may be held or stored in any medium or combination of media 
 - (b) the Registrar has, by notice in the *Gazette*, declared that the land is no longer to be regarded as electronic transactions land; or
 - (c) the land forms part of an area of land that the Registrar has, by notice in the *Gazette*, declared no longer to be electronic transactions land.
 
+<a id="LMS3211"></a>
+
 #### 26 Acceptable forms for electronic instruments
 
 (1) An electronic instrument is in an acceptable form only if it is in a form specified by the Registrar.
@@ -7363,6 +7540,8 @@ A computer register may be held or stored in any medium or combination of media 
 (3) Despite any rule of law to the contrary, an electronic instrument need not contain an operative provision that gives effect to the object of the instrument.
 
 ### Registration and access to register
+
+<a id="LMS3213"></a>
 
 #### 27 Registrar's copy of instrument to be definitive
 
@@ -7384,6 +7563,8 @@ A computer register may be held or stored in any medium or combination of media 
 
 (6) If the Registrar acts under subsection (1), section 38(1) of the principal Act does not apply.
 
+<a id="LMS3214"></a>
+
 #### 28 Instrument presented but copying, imaging, or data capture defective
 
 (1) In addition to the powers under section 43 of the principal Act, the Registrar may refuse to complete or to proceed with the registration of an instrument, to do any act, or to make any entry if, after the instrument has been presented, for any reason it is impracticable,—
@@ -7399,6 +7580,8 @@ A computer register may be held or stored in any medium or combination of media 
 - (b) the Registrar must contribute, to the extent prescribed, to the costs or expenses incurred in resubmitting the instrument; and
 - (c) if any instrument is not resubmitted in accordance with this section within the period applicable under paragraph (a), it must be treated as not having been presented for registration.
 
+<a id="LMS3215"></a>
+
 #### 29 Unique identifiers
 
 The Registrar may assign a unique identifier—
@@ -7406,11 +7589,15 @@ The Registrar may assign a unique identifier—
 - (a) for every instrument or other document presented to, deposited with, or registered by the Registrar; and
 - (b) for every computer register created by the Registrar.
 
+<a id="LMS3216"></a>
+
 #### 30 How registration effected
 
 (1) The registration of an instrument or other matter under this Act is effected when a unique identifier for the instrument or matter is entered in the relevant computer register.
 
 (2) Section 34 of the principal Act does not apply if registration is effected under this Act.
+
+<a id="LMS3217"></a>
 
 #### 31 Information to become part of register
 
@@ -7420,6 +7607,8 @@ The Registrar may assign a unique identifier—
 
 (3) This section does not apply to any information if any other enactment expressly provides that the information does not form part of the register.
 
+<a id="LMS3218"></a>
+
 #### 32 Information to be retained
 
 All information at any time recorded in a computer register must be retained by the Registrar either in the computer system or elsewhere, even if—
@@ -7428,6 +7617,8 @@ All information at any time recorded in a computer register must be retained by 
 - (b) the information is an old description that has been superseded; or
 - (c) the information was, but is no longer, current information; or
 - (d) the computer system is no longer being maintained.
+
+<a id="LMS3219"></a>
 
 #### 33 Rights to search and copy information
 
@@ -7452,6 +7643,8 @@ All information at any time recorded in a computer register must be retained by 
 
 ### Evidentiary provisions
 
+<a id="LMS3221"></a>
+
 #### 34 Evidentiary effect of certificates of title and computer registers
 
 (1) This section applies to a document or instrument that—
@@ -7475,6 +7668,8 @@ All information at any time recorded in a computer register must be retained by 
 
 (4) In the absence of proof to the contrary, the fact that a statement relating to any matter referred to in subsection (3) purports to be certified by or on behalf of the Registrar is conclusive evidence that it is certified by or on behalf of the Registrar.
 
+<a id="LMS3222"></a>
+
 #### 35 Computer printout, etc, admissible in evidence
 
 If an instrument is recorded or registered in any medium other than paper, a document that records the contents of the instrument is admissible in evidence if the document—
@@ -7485,17 +7680,23 @@ If an instrument is recorded or registered in any medium other than paper, a doc
 
 ### Sections 65 to 69 of principal Act excluded
 
+<a id="LMS3224"></a>
+
 #### 36 Certain provisions of principal Act not to apply to certificates of title issued under this Act
 
 Sections 65 to 69 of the principal Act do not apply in relation to any land or interest if a computer register has been created under this Act for the land or interest.
 
 ### Administration
 
+<a id="LMS3226"></a>
+
 #### 37 Abolition of offices of Registrar of Deeds and Deputy Registrar of Deeds
 
 (1) The offices of Registrar of Deeds and Deputy Registrar of Deeds under the Deeds Registration Act 1908 are abolished.
 
 (2) No compensation is payable to any holder of the office of Registrar of Deeds or Deputy Registrar of Deeds by reason of the abolition of the offices in subsection (1).
+
+<a id="LMS3227"></a>
 
 #### 38 Statutory references to District Land Registrars
 
@@ -7509,7 +7710,11 @@ Sections 65 to 69 of the principal Act do not apply in relation to any land or i
 
 (3) The references to a Registrar in sections 225 and 226 of the principal Act include District Land Registrars.
 
+<a id="LMS3231"></a>
+
 ## Part 3 Amendments to Land Transfer Act 1952
+
+<a id="LMS3229"></a>
 
 #### 66 Transitional provisions relating to easements
 
@@ -7522,6 +7727,8 @@ Sections 65 to 69 of the principal Act do not apply in relation to any land or i
 (4) The provisions of section 90E of the principal Act (as substituted by section 43), so far as they are applicable, apply to any easement created under this section.
 
 (5) Despite section 21 of this Act and section 69 of the principal Act, the recording of an easement certificate specifying any easement to be created under this section must be regarded as complying with those sections (so far as they are applicable).
+
+<a id="LMS3230"></a>
 
 #### 67 Transitional provisions relating to landbrokers
 
@@ -7548,6 +7755,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
