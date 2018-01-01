@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 1 January 2018
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -76,7 +76,7 @@ These regulations come into force on 1 January 2010.
 - (a) if there is no unique emissions factor for fugitive coal seam gas in force in relation to the coal, a category specified in Part A of [table 3](#DLM2394473) of Schedule 2; or
 - (b) if a unique emissions factor for fugitive coal seam gas is in force in relation to the coal, the category of coal to which the unique emissions factor relates
 
-**class** has the meaning set out in [regulation 4](#DLM2390306)
+**class** has the meaning set out in [regulation 4](#DLM2391635)
 
 **coal miner** means—
 
@@ -252,10 +252,10 @@ In these regulations, unless the context otherwise requires, **class**,—
 - (e) in relation to purchasing natural gas, means,—
   - (i) if there is no unique emissions factor in force in relation to the natural gas,—
     - (A) a class of natural gas listed in paragraph (d); or
-    - (B) a class of natural gas defined by reference to the field at which it is mined as specified in [table 10](#DLM2390353) of Schedule 2:
+    - (B) a class of natural gas defined by reference to the field at which it is mined as specified in [table 10](#LMS4241) of Schedule 2:
   - (ii) if a unique emissions factor is in force in relation to the natural gas, the class of natural gas to which the unique emissions factor relates:
 - (f) in relation to geothermal fluid, means,—
-  - (i) if there is no unique emissions factor in force in relation to the geothermal fluid, a class of geothermal fluid described in the first column of [Part A](#DLM2390355) or [Part B](#DLM2390357) of table 6 of Schedule 2:
+  - (i) if there is no unique emissions factor in force in relation to the geothermal fluid, a class of geothermal fluid described in the first column of Part A or Part B of [table 6](#DLM2394478) of Schedule 2:
   - (ii) if a unique emissions factor is in force in relation to the geothermal fluid, the class of geothermal fluid to which the unique emissions factor relates:
 - (g) in relation to used oil, waste oil, used tyres, or waste, means,—
   - (i) if there is no unique emissions factor in force in relation to the used oil, waste oil, used tyres, or waste,—
@@ -443,7 +443,7 @@ where—
 
 *E<sub>CSG</sub>* is the emissions for fugitive coal seam gas from coal mined from the category of coal in tonnes
 
-*EF<sub>2</sub>* is,—<br>- (a) in relation to a category of coal for which no unique emissions factor is in force, the emissions factor for fugitive coal seam gas for the category, as specified in [Part A](#DLM2390304) of table 3 of Schedule 2:<br>- (b) in relation to a category of coal for which a unique emissions factor is in force, the unique emissions factor
+*EF<sub>2</sub>* is,—<br>- (a) in relation to a category of coal for which no unique emissions factor is in force, the emissions factor for fugitive coal seam gas for the category, as specified in Part A of [table 3](#DLM2394473) of Schedule 2:<br>- (b) in relation to a category of coal for which a unique emissions factor is in force, the unique emissions factor
 
 *F* is the total number of tonnes of coal from the category mined by the person in the year, as recorded under [regulation 10(2)(a)](#DLM2390309).
 
@@ -457,7 +457,7 @@ where—
 
 *E<sub>CSG</sub>* is the emissions from fugitive coal seam gas for each category of coal for the year, as calculated under subclause (2)
 
-*EF<sub>FLA</sub>* is the emissions factor for flaring, combusting for energy, or otherwise oxidising specified in [Part B](#DLM2390390) of table 3 of Schedule 2
+*EF<sub>FLA</sub>* is the emissions factor for flaring, combusting for energy, or otherwise oxidising specified in Part B of [table 3](#DLM2394473) of Schedule 2
 
 *G* is the total number of tonnes of methane flared, combusted for energy, or otherwise oxidised by the person in the year, as recorded under [regulation 10(2)(b)](#DLM2390309)
 
@@ -479,7 +479,7 @@ where—
 
 #### 11A Application of regulations 11B and 11C
 
-(1) Despite [regulation 9](#DLM2394278), a person must comply with [regulations 11B](#DLM4267518) and [11C](#DLM4267519) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of mining coal where—
+(1) Despite [regulation 9](#DLM2394278), a person must comply with [regulations 11B](#DLM4267518) and [11C](#DLM4267519) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846)of Schedule 3 of the Act of mining coal where—
 
 - (a) the volume of coal mined exceeds 2 000 tonnes in a year; and
 - (b) the coal is converted to gas via a UCG operation.
@@ -655,7 +655,7 @@ where—
 
 #### 16 Collection and recording of information for purpose of calculating emissions from natural gas mined other than for export
 
-(1) The following information must be collected and recorded in relation to mined natural gas for the year from each field, including (but not limited to) a field listed in [table 10](#DLM2390353) in Schedule 2:
+(1) The following information must be collected and recorded in relation to mined natural gas for the year from each field, including (but not limited to) a field listed in [table 10](#LMS4241) in Schedule 2:
 
 - (a) the total number of tonnes of mined natural gas of each class sold by the person in the year (including for export), as measured at the point of sale; and
 - (b) the total number of tonnes of mined natural gas of each class exported by the person or a third party in the year, as recorded at the customs point; and
@@ -666,7 +666,7 @@ where—
   - (i) the mass fraction of carbon in the gas, as determined by reference to the results of the tests in subclause (3), or the accounting system referred to in subclause (4), as relevant; and
   - (ii) the total terajoules of the gas, as determined by reference to the results of the tests in subclause (3) or the accounting system referred to in subclause (4), as relevant.
 
-(2) The following information must be collected and recorded in relation to natural gas that is vented by the person in the year from each field, including (but not limited to) a field listed listed in [table 10](#DLM2390353) in Schedule 2:
+(2) The following information must be collected and recorded in relation to natural gas that is vented by the person in the year from each field, including (but not limited to) a field listed listed in [table 10](#LMS4241) in Schedule 2:
 
 - (a) the total number of tonnes of natural gas vented by the person before the point of sale in the year; and
 - (b) in respect of the natural gas referred to in paragraph (a),—
@@ -717,7 +717,7 @@ where—
 
 #### 17 Method of calculating emissions from natural gas mined other than for export
 
-(1) Emissions for the year in relation to each field, including (but not limited to) a field listed in [table 10](#DLM2390353) of Schedule 2, must be calculated by calculating the emissions from each of the following quantities of mined natural gas in accordance with the formula in subclause (2) and adding them together under subclause (4):
+(1) Emissions for the year in relation to each field, including (but not limited to) a field listed in [table 10](#LMS4241) of Schedule 2, must be calculated by calculating the emissions from each of the following quantities of mined natural gas in accordance with the formula in subclause (2) and adding them together under subclause (4):
 
 - (a) each class of mined natural gas from the field sold by the person in the year (including for export), as recorded under [regulation 16(1)(a)](#DLM2390315); and
 - (b) each class of mined natural gas from the field exported by the person or a third party in the year, as recorded under [regulation 16(1)(b)](#DLM2390315); and
@@ -745,7 +745,7 @@ where—
 
 *OF<sub>GAS</sub>* is an oxidation factor—<br>- (a) of 1.0 for any class of natural gas that is injected into a high-pressure transmission pipeline:<br>- (b) from [table 5](#DLM2391207) of Schedule 2 for any other class or quantity of gas.
 
-(3) Emissions in relation to venting from each field, including (but not limited to) a field listed in [table 10](#DLM2390353) of Schedule 2, by the person in the year must be calculated in accordance with the following formula:
+(3) Emissions in relation to venting from each field, including (but not limited to) a field listed in [table 10](#LMS4241) of Schedule 2, by the person in the year must be calculated in accordance with the following formula:
 
 V = (m<sub>CO2</sub> + (25× m<sub>CH4</sub>)) × C
 
@@ -811,8 +811,8 @@ A person must comply with [regulations 19](#DLM2391609) and [20](#DLM2391611) if
 
 (1) The following information must be collected and recorded in relation to each class of geothermal fluid used in the year for the purpose of generating electricity or industrial heat:
 
-- (a) for a class referred to in [Part A](#DLM2390355) of table 6 of Schedule 2, or a class defined in a unique emissions factor approval that relates to a plant that uses, or makes a particular use of, geothermal steam, the total number of tonnes of geothermal production steam used by the person in the year; and
-- (b) for a class referred to in [Part B](#DLM2390357) of table 6 of Schedule 2, or a class defined in a unique emissions factor approval by reference to a plant that uses, or makes a particular use of, geothermal fluid that does not relate to steam production, the total number of tonnes of 2-phase geothermal fluid used by the person in the year.
+- (a) for a class referred to in Part A of [table 6](#DLM2394478) of Schedule 2, or a class defined in a unique emissions factor approval that relates to a plant that uses, or makes a particular use of, geothermal steam, the total number of tonnes of geothermal production steam used by the person in the year; and
+- (b) for a class referred to in Part B of [table 6](#DLM2394478) of Schedule 2, or a class defined in a unique emissions factor approval by reference to a plant that uses, or makes a particular use of, geothermal fluid that does not relate to steam production, the total number of tonnes of 2-phase geothermal fluid used by the person in the year.
 
 (2) For the purposes of subclause (1)(a), geothermal production steam used—
 
@@ -836,7 +836,7 @@ where—
 
 *E* is the emissions for the class of geothermal fluid used in tonnes
 
-*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in [Part A](#DLM2390355) of table 6 in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
+*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in Part A of [table 6](#DLM2394478) in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
 
 (2) Emissions in relation to each class of geothermal fluid referred to in [regulation 19(1)(b)](#DLM2391609) used for the purpose of generating electricity or industrial heat by the person in the year must be calculated in accordance with the following formula:
 
@@ -848,7 +848,7 @@ where—
 
 *E* is the emissions for the class of geothermal fluid used in tonnes
 
-*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in [Part B](#DLM2390357) of table 6 in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
+*EF* is,—<br>- (a) in relation to a class of geothermal fluid listed in Part B of [table 6](#DLM2394478) in Schedule 2 for which no unique emissions factor is in force, the emissions factor for the class of geothermal fluid from that table; and<br>- (b) in relation to a class of geothermal fluid defined in an approval to use a unique emissions factor, the unique emissions factor for that class.
 
 (3) An emissions return submitted by a person who is required to comply with this regulation must record the person’s total emissions from the activity of using geothermal fluid for the purpose of generating electricity or industrial heat in the relevant year, calculated by adding together the emissions for each class of geothermal fluid used, as calculated under subclauses (1) and (2).
 
@@ -1609,14 +1609,33 @@ where—
 
 <a id="DLM3513344"></a>
 
-#### 44G Application of regulations 44H to 44N
+#### 44G Application of regulations 44H to 44J
 
-A person must comply with [regulations 44H to 44N](#DLM3513345) if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydrofluorocarbons or perfluorocarbons.
+A person must comply with [regulations 44H to 44J](#DLM3513345) if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydrofluorocarbons or perfluorocarbons.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 44G: inserted, on 1 January 2011, by [regulation 11](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256605) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 44G heading: amended, on 1 January 2018, by [regulation 4(1)](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7403998) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
+- Regulation 44G: amended, on 1 January 2018, by [regulation 4(2)](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7403998) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
 - Regulation 44G: amended, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+
+</details>
+
+<a id="LMS4238"></a>
+
+#### 44GA Meaning of bulk in regulations 44H to 44J
+
+In [regulations 44H to 44J](#DLM3513345), **bulk**, in relation to a hydrofluorocarbon or perfluorocarbon,—
+
+- (a) means a hydrofluorocarbon or perfluorocarbon that is acquired in a non-processed form, whether—
+  - (i) alone or in a mixture; or
+  - (ii) recovered, cleaned, or reclaimed; but
+- (b) excludes a hydrofluorocarbon or perfluorocarbon that is in a manufactured product other than a container used for the transportation or storage of the gas.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44GA: inserted, on 1 January 2018, by [regulation 5](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404402) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
 
 </details>
 
@@ -1965,7 +1984,7 @@ where—
 
 *m<sub>C</sub>* is the mass fraction of carbon in the quantity of gas as recorded under [regulation 49(1)(c)(ii)](#DLM2390337).
 
-(4) A person may calculate emissions for a class of opt-in natural gas under the following field specific formula, if the field is listed in [table 10](#DLM2390353) in Schedule 2:
+(4) A person may calculate emissions for a class of opt-in natural gas under the following field specific formula, if the field is listed in [table 10](#LMS4241) in Schedule 2:
 
 E = EF<sub>fieldn</sub> × D
 
@@ -1975,7 +1994,7 @@ where—
 
 *E* is the emissions from the quantity of natural gas
 
-*EF<sub>fieldn</sub>* is the emissions factor for the relevant natural gas field from [table 10](#DLM2390353) in Schedule 2.
+*EF<sub>fieldn</sub>* is the emissions factor for the relevant natural gas field from [table 10](#LMS4241) in Schedule 2.
 
 (4A) A person may calculate emissions for a class of opt-in natural gas under the following unique emissions factor formula, if the EPA has approved the use by that person of a unique emissions factor for calculating emissions in relation to that class of opt-in natural gas:
 
@@ -2023,7 +2042,7 @@ where—
 
 *EE* is the emissions from each class of opt-in natural gas exported by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
-*EF<sub>avge</sub>* is the national average emissions factor for natural gas from [table 10](#DLM2390353) of Schedule 2
+*EF<sub>avge</sub>* is the national average emissions factor for natural gas from [table 10](#LMS4241) of Schedule 2
 
 *EP* is the emissions from each class of opt-in natural gas purchased by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
@@ -2600,24 +2619,25 @@ In this schedule—
 | EF<sub>LST</sub> | Uncalcined limestone (CaCO<sub>3</sub>) | 0.4397 | tCO<sub>2</sub>e/t |
 | EF<sub>DOL</sub> | Uncalcined dolomite (CaMg(CO<sub>3</sub>)<sub>2</sub>) | 0.4773 | tCO<sub>2</sub>e/t |
 
-<a id="DLM2390353"></a>
+<a id="LMS4241"></a>
 
 ### Table 10 Mining or purchasing natural gas
 
-|  |  |  |
-| --- | --- | --- |
 | **Class** | **Emissions factor** | **Unit** |
+| --- | --- | --- |
+| Cheal | 57.06 | tCO<sub>2</sub>e/TJ |
 | Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 85.89 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 85.58 | tCO<sub>2</sub>e/TJ |
 | Kowhai | 53.55 | tCO<sub>2</sub>e/TJ |
-| Kupe | 53.27 | tCO<sub>2</sub>e/TJ |
-| McKee | 53.05 | tCO<sub>2</sub>e/TJ |
+| Kupe | 54.73 | tCO<sub>2</sub>e/TJ |
 | Maari | 53.48 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 53.82 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.55 | tCO<sub>2</sub>e/TJ |
+| McKee | 54.51 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 54.50 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.36 | tCO<sub>2</sub>e/TJ |
 | Ngatoro–Kaimiro | 54.59 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 54.69 | tCO<sub>2</sub>e/TJ |
-| Rimū/Kauri | 52.00 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 54.71 | tCO<sub>2</sub>e/TJ |
+| Rimū/Kauri | 52.03 | tCO<sub>2</sub>e/TJ |
+| Sidewinder | 53.41 | tCO<sub>2</sub>e/TJ |
 | Turangi | 55.02 | tCO<sub>2</sub>e/TJ |
 | National average | 53.87 | tCO<sub>2</sub>e/TJ |
 
@@ -2639,7 +2659,7 @@ In this schedule—
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 7: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 10: replaced, on 1 January 2017, by [regulation 4](../2016/215-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6965717) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2016 (LI 2016/215).
+- Schedule 2 table 10: replaced, on 1 January 2018, by [regulation 6](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404404) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
 
 </details>
 
@@ -2647,11 +2667,12 @@ In this schedule—
 
 ## Schedule 2A Figures for synthetic greenhouse gases
 
-[rr 4](#DLM2391635), [44D](#DLM3513336), [44F](#DLM3513340), [44J](#DLM3513347), [44L](#DLM3513351), [44N](#DLM3513355), [44Q](#DLM3513363),[44R](#DLM3513369)
+[rr 4](#DLM2391635), [44D](#DLM3513336), [44F](#DLM3513340), [44J](#DLM3513347), [44Q](#DLM3513365), [44R](#DLM3513369)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2A: inserted, on 1 January 2011, by [regulation 18](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256607) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 2A heading: amended, on 1 January 2018, by [regulation 7(1)](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404400) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
 
 </details>
 
@@ -2715,11 +2736,14 @@ In this schedule—
 | R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 840 |
 | R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 350 |
 | R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 3 140 |
+| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1273 |
+| R449A |  | 24% | 25% | 26% |  |  |  | 25% | 1397 |
 | R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 980 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2A table 2: replaced, on 1 April 2013, by [regulation 5](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922613) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
+- Schedule 2A table 2: amended, on 1 January 2018, by [regulation 7(2)](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404400) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
 
 </details>
 
@@ -2820,7 +2844,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2016](../2016/215-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6965709) (LI 2016/215)
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404410) (LI 2017/248)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586418) (LI 2015/218)
 
