@@ -9,9 +9,9 @@ assent: "1996-09-02"
 
 # Arbitration Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 2 September 1996
 
@@ -219,10 +219,16 @@ the arbitration agreement is enforceable against the consumer only if—
 
 - (a) may award any remedy or relief that could have been ordered by the High Court if the dispute had been the subject of civil proceedings in that court:
 - (b) may award interest on the whole or any part of any sum which—
-  - (i) is awarded to any party, for the whole or any part of the period up to the date of the award; or
+  - (i) is awarded to any party, for the whole or any part of the period up to the day on which the sum awarded (including all interest) is paid in full; or
   - (ii) is in issue in the arbitral proceedings but is paid before the date of the award, for the whole or any part of the period up to the date of payment.
 
 (2) Nothing in this section affects the application of [section 10](#DLM405700) or [article 34(2)(b)](#DLM405758) or [article 36(1)(b)](#DLM405761) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(b)(i): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM405703"></a>
 
@@ -1990,6 +1996,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Arbitration Amendment Act 2016](../2016/53-arbitration-amendment-act-2016.md#DLM6943702) (2016 No 53)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
