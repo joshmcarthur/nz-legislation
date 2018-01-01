@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 17 October 2016
 
@@ -129,8 +129,6 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by regulations made under [section 230](#DLM6942631)
 
-**prescribed rate** has the meaning given to it by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
-
 **principal Judge** means a Judge who is appointed the principal Judge of a division of the court
 
 **proceeding** means any application to the court for the exercise of the civil jurisdiction of the court other than an interlocutory application
@@ -149,6 +147,12 @@ In this Act, unless the context otherwise requires,—
 - (d) a day in the period commencing on 25 December in a year and ending on 15 January in the following year.
 
 1947 No 16 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **prescribed rate**: repealed, on 1 January 2018, by [section 29](51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6942272"></a>
 
@@ -1148,13 +1152,19 @@ The court has the jurisdiction in relation to criminal proceedings conferred by�
 (1) The court has jurisdiction to hear and determine a proceeding—
 
 - (a) for the recovery of any penalty, expenses, costs, contribution, or similar monetary liability that is recoverable under any enactment; and
-- (b) in which the amount claimed does not exceed $350,000 excluding interest that may be payable under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+- (b) in which the amount claimed does not exceed $350,000 excluding interest that may be payable under the [Interest on Money Claims Act 2016](51-interest-on-money-claims-act-2016.md#DLM6943300).
 
 (2) Subsection (1) does not apply if an enactment expressly provides that the proceeding may only be brought in another court.
 
 (3) In subsection (1)(a), **penalty** does not include a fine to which a person is liable on conviction of an offence.
 
 1947 No 16 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1)(b): amended, on 1 January 2018, by [section 29](51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6942373"></a>
 
@@ -1998,9 +2008,15 @@ Appeals must be by way of rehearing.
 (2) The High Court—
 
 - (a) may order B to repay to A some or all of the amount paid by A; and
-- (b) may also order B to pay to A interest at a rate not greater than the prescribed rate (within the meaning of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908) on the amount ordered to be repaid.
+- (b) may also order B to pay interest calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 1947 No 16 [s 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 129(2)(b): replaced, on 1 January 2018, by [section 29](51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM6942455"></a>
 
@@ -3938,8 +3954,8 @@ In [rule 1.1](../../../secondary-legislation/pco-drafted/2014/179-district-court
 
 As from the commencement of this section,—
 
-- (a) the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253) is called the Family Court Act 1980; and
-- (b) every reference in any enactment and in any document to “the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253)” must, unless the context otherwise requires, be read as a reference to “the Family Court Act 1980”.
+- (a) the Family Courts Act 1980 is called the [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253); and
+- (b) every reference in any enactment and in any document to “the Family Courts Act 1980” must, unless the context otherwise requires, be read as a reference to “the [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253)”.
 
 <a id="DLM6942662"></a>
 
@@ -4013,8 +4029,8 @@ In [rule 1](../../../secondary-legislation/pco-drafted/2002/261-family-courts-ru
 
 As from the commencement of this section,—
 
-- (a) the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) is called the Disputes Tribunal Act 1988; and
-- (b) any reference in any enactment and in any document to “the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)” must, unless the context otherwise requires, be read as a reference to “the Disputes Tribunal Act 1988”.
+- (a) the Disputes Tribunals Act 1988 is called the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281); and
+- (b) any reference in any enactment and in any document to “the Disputes Tribunals Act 1988” must, unless the context otherwise requires, be read as a reference to “the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)”.
 
 <a id="DLM6942675"></a>
 
@@ -4329,7 +4345,7 @@ Replace [section 153(2)](../1999/142-animal-welfare-act-1999.md#DLM51294) with:
 
 In [section 156](../1999/142-animal-welfare-act-1999.md#DLM51901), replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
-In [section 156(a)](../1999/142-animal-welfare-act-1999.md#DLM6476155), replace “District Courts” with “the District Court”.
+In [section 156(a)](../1999/142-animal-welfare-act-1999.md#DLM51901), replace “District Courts” with “the District Court”.
 
 In [section 156F(1)](../1999/142-animal-welfare-act-1999.md#DLM6476160), replace “a District Court” with “the District Court”.
 
@@ -6639,9 +6655,9 @@ In Schedule 3, [clause 13(2)](../2000/24-employment-relations-act-2000.md#DLM622
 
 In new [section 135A](9-employment-relations-amendment-act-2016.md#DLM6774146), replace “a District Court” with “the District Court”.
 
-In new [section 142H](9-employment-relations-amendment-act-2016.md#DLM6774163), replace “a District Court” with “the District Court”.
+In new [section 142H](9-employment-relations-amendment-act-2016.md#DLM6774152), replace “a District Court” with “the District Court”.
 
-In new [section 142R](9-employment-relations-amendment-act-2016.md#DLM6774178), replace “a District Court” with “the District Court”.
+In new [section 142R](9-employment-relations-amendment-act-2016.md#DLM6774152), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942827"></a>
 
@@ -7711,7 +7727,7 @@ In [section 137(5)](../2000/26-international-crimes-and-international-criminal-c
 
 In [section 10(3)(b)](../1964/45-joint-family-homes-act-1964.md#DLM353044), replace “a District Court” with “the District Court”.
 
-In s[ection 10(3)(c)](../1964/45-joint-family-homes-act-1964.md#DLM353044), replace “a District Court” with “the District Court”.
+In [section 10(3)(c)](../1964/45-joint-family-homes-act-1964.md#DLM353044), replace “a District Court” with “the District Court”.
 
 In [section 10(5)](../1964/45-joint-family-homes-act-1964.md#DLM353044), replace “a District Court” with “the District Court”.
 
@@ -9466,3 +9482,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](51-interest-on-money-claims-act-2016.md#DLM6943370)
