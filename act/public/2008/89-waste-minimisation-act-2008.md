@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 25 September 2008
 
@@ -666,9 +666,15 @@ amount of increase = unpaid amount × prescribed rate
 | --- | --- |
 | where— |  |
 | unpaid amount | is any part of the original amount that remains unpaid on the day of calculation |
-| prescribed rate | has the same meaning as in [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908. |
+| prescribed rate | is the business lending rate published by the Reserve Bank of New Zealand on the most recent 1 July before the day of calculation. |
 
 (2) Any amount of increase calculated under subsection (1) is not itself subject to an increase under that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1) formula: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM1154611"></a>
 
@@ -1124,7 +1130,7 @@ The Governor-General may, by Order in Council, make regulations for the followin
 
 #### 62 Sanitary services
 
-(1) The definition of **sanitary services** in [section 124](../2002/84-local-government-act-2002.md#DLM173426) of the Local Government Act 2002 is amended by omitting “(c),”.
+(1) The definition of **sanitary services** in [section 124](../2002/84-local-government-act-2002.md#DLM172912) of the Local Government Act 2002 is amended by omitting “(c),”.
 
 (2) [Section 128(3)(b)](../2002/84-local-government-act-2002.md#DLM172929) of the Local Government Act 2002 is repealed.
 
@@ -1307,7 +1313,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 72 Injunctions restraining commission of offence under section 65(2)
 
-(1) The District Court may, on the application of the Medical Officer of Health, grant an injunction restraining a territorial authority from committing an offence against [section 65(2)](#DLM1235839).
+(1) The District Court may, on the application of the Medical Officer of Health, grant an injunction restraining a territorial authority from committing an offence against [section 65(2)](#DLM1154645).
 
 (2) An injunction may be granted under subsection (1)—
 
@@ -1862,6 +1868,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
