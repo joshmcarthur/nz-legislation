@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 1 January 2018
 
 **Assent:** 28 September 1993
 
@@ -806,9 +806,9 @@ in accordance with its terms.
 
 #### 33 New form of constitution
 
-(1) A company may, from time to time, deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) or paragraph (e) of [section 29](#DLM320139), together with all amendments to it.
+(1) A company may, from time to time, deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) or paragraph (e) of [section 29](#DLM320134), together with all amendments to it.
 
-(2) The Registrar may, if the Registrar considers that by reason of the number of amendments to a company's constitution it would be desirable for the constitution to be contained in a single document, by notice in writing, require a company to deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of [section 29](#DLM320139), together with all amendments to it.
+(2) The Registrar may, if the Registrar considers that by reason of the number of amendments to a company's constitution it would be desirable for the constitution to be contained in a single document, by notice in writing, require a company to deliver to the Registrar a single document that incorporates the provisions of a document referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d) of [section 29](#DLM320134), together with all amendments to it.
 
 (3) Within 20 working days of receipt by a company of a notice under subsection (2), the board must ensure that the document required by that subsection is received by the Registrar for registration.
 
@@ -2728,17 +2728,17 @@ give a written notice to the company requiring the company to purchase those sha
 
 #### 112B Interest payable on outstanding payments
 
-(1) Interest on any sum that must be paid under [section 112](#DLM320498) or [112A](#DLM1624955) that is outstanding after the date on which it falls due is payable,—
+(1) If a sum that must be paid under [section 112](#DLM320498) or [112A](#DLM1624955) (the **initial amount**) is outstanding after it falls due under that section,—
 
-- (a) in the case of a share price determined under [section 112](#DLM320498), at the same rate of interest as the prescribed rate under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and
-- (b) in the case of a share price determined under [section 112A](#DLM1624955), on the basis and at the rate that the arbitral tribunal thinks fit having regard to all of the circumstances.
+- (a) in the case of a share price determined under [section 112](#DLM320498), interest is payable from the date on which the initial amount falls due until the date of payment of the initial amount (and for this purpose the interest must be calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016):
+- (b) in the case of a share price determined under [section 112A](#DLM1624955), interest is payable on the basis and at the rate that the arbitral tribunal thinks fit having regard to all of the circumstances.
 
 (2) The sum on which interest is payable under subsection (1)(b) includes any interest or damages for loss awarded under [section 112A](#DLM1624955).
 
 <details><summary>Amendment history</summary>
 
 - Section 112B: inserted, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
-- Section 112B(1): replaced, on 31 August 2012, by [section 5(1)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443909) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Section 112B(1): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 - Section 112B(2): amended, on 31 August 2012, by [section 5(2)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443909) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 
 </details>
@@ -3051,12 +3051,12 @@ are,—
 (1) In this Act, **director**, in relation to a company, includes—
 
 - (a) a person occupying the position of director of the company by whatever name called; and
-- (b) for the purposes of [sections 131 to 141](#DLM320657), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7,—
+- (b) for the purposes of [sections 131 to 141](#DLM320657), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323545) of Schedule 7,—
   - (i) a person in accordance with whose directions or instructions a person referred to in paragraph (a) may be required or is accustomed to act; and
   - (ii) a person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act; and
   - (iii) a person who exercises or who is entitled to exercise or who controls or who is entitled to control the exercise of powers which, apart from the constitution of the company, would fall to be exercised by the board; and
-- (c) for the purposes of [sections 131 to 149](#DLM320657), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
-- (d) for the purposes of [sections 145 to 149](#DLM320680), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (c) may be required or is accustomed to act in respect of his or her duties and powers as a director.
+- (c) for the purposes of [sections 131 to 149](#DLM320657), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323545) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
+- (d) for the purposes of [sections 145 to 149](#DLM320680), and [clause 3(4)(b)](#DLM323545) of Schedule 7, a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (c) may be required or is accustomed to act in respect of his or her duties and powers as a director.
 
 (1A) In this Act, **director**, in relation to a company, does not include a receiver.
 
@@ -11152,12 +11152,12 @@ then—
 - Section 293(6)(b): amended, on 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 293(6)(c): inserted, on 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 293(6)(c): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 293(6)(c): amended, on 26 April 1999, by [section 9(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 293(7)(a): replaced, on 26 April 1999, by [section 9(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 293(7)(b): amended, on 26 April 1999, by [section 9(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(6)(c): amended, on 26 April 1999, by [section 9(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(7)(a): replaced, on 26 April 1999, by [section 9(3)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(7)(b): amended, on 26 April 1999, by [section 9(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 293(7)(b): amended, on 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 293(7)(c): inserted, on 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 293(7)(c): amended, on 26 April 1999, by [section 9(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(7)(c): amended, on 26 April 1999, by [section 9(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -11600,11 +11600,12 @@ Nothing in this Part limits or affects the recovery of—
 
 (1) A claim in respect of a debt that, but for the liquidation, would not be payable until a date that is 6 months, or later than 6 months, after the date of commencement of the liquidation is to be treated, for the purposes of this Part, as a claim for the present value of the debt.
 
-(2) For the purposes of subsection (1), the present value of a debt is to be determined by deducting from the amount of the debt interest at the prescribed rate (within the meaning of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908) for the period from the date on which the company is put into liquidation to the date when the debt is due.
+(2) For the purposes of subsection (1), the present value of a debt is to be determined by deducting from the amount of the debt interest at the interest rate as defined in [section 12(3)](../2016/51-interest-on-money-claims-act-2016.md#DLM6943345) of the Interest on Money Claims Act 2016 (as at the date of commencement of the liquidation) for the period from the date on which the company is put into liquidation to the date when the debt is due.
 
 <details><summary>Amendment history</summary>
 
 - Section 309(1): amended, on 26 April 1999, by [section 13](../1999/19-companies-amendment-act-1999.md#DLM22780) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 309(2): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -11963,19 +11964,21 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 (1) The amount of a claim may include interest up to the date of commencement of the liquidation—
 
 - (a) at such rate as may be specified or contained in any contract that makes provision for the payment of interest on that amount; or
-- (b) in the case of a judgment debt, at such rate as is payable on the judgment debt.
+- (b) in the case of a judgment debt, of the amount that is payable on the judgment debt.
 
-(2) If any surplus assets remain after the payment of all admitted claims, interest shall be paid at the prescribed rate on those claims from the date of commencement of the liquidation to the date on which each claim is paid, and if the amount of the surplus assets is insufficient to pay interest in full on all claims, payment shall abate rateably among all claims.
+(2) If any surplus assets remain after the payment of all admitted claims, the specified interest must be paid on those claims from the date of commencement of the liquidation to the date on which each claim is paid, and if the amount of the surplus assets is insufficient to pay interest in full on all claims, payment shall abate rateably among all claims.
 
-(3) If any surplus assets remain after the payment of interest in accordance with subsection (2), interest shall be paid on all admitted claims referred to in subsection (1) from the date of commencement of the liquidation to the date on which the claim is paid at a rate equal to the excess between the prescribed rate and the rate referred to in paragraph (a) or paragraph (b) of that subsection, as the case may be, and, if the amount of the surplus assets is insufficient to pay interest in full on all claims, payment shall abate rateably among all claims.
+(3) If any surplus assets remain after the payment of specified interest in accordance with subsection (2), interest must be paid, on all admitted claims referred to in subsection (1)(a), of an amount equal to the difference between the specified interest paid under subclause (2) and the interest that would have been payable under the contract for that period and, if the amount of the surplus assets is insufficient to pay interest in full on all those claims, payment must abate rateably among them.
 
-(4) For the purposes of this section, **prescribed rate** means the prescribed rate within the meaning of [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+(4) For the purpose of subsection (2), **specified interest** means interest calculated in accordance with [Schedule 2](../2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
 <details><summary>Amendment history</summary>
 
 - Section 311(1): amended, on 26 April 1999, by [section 16](../1999/19-companies-amendment-act-1999.md#DLM22783) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 311(3): amended, on 26 April 1999, by [section 16](../1999/19-companies-amendment-act-1999.md#DLM22783) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 311(3): amended, on 1 July 1994, by section 36 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 311(1)(b): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 311(2): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 311(3): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 311(4): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -12204,7 +12207,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 - (a) the Registrar has complied with [section 319](#DLM322833); and
 - (b) the Registrar—
-  - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322848); or
+  - (i) is satisfied that no person has objected to the removal under [section 321](#DLM322846); or
   - (ii) if an objection to the removal has been received, has complied with [section 322](#DLM322848).
 
 (5) The Registrar must remove a company from the New Zealand register under paragraphs (c), (d), or (e) of subsection (1) only if—
@@ -13857,7 +13860,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 #### 371 Exercise of powers under section 365, 365F, 365G, or 365H not affected by appeal
 
-(1) Subject to subsection (2), but notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the court in relation to an act or decision of the Registrar or a person authorised by the Registrar under [section 365](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462564), until a decision on the appeal or application is given,—
+(1) Subject to subsection (2), but notwithstanding any other provision of any Act or any rule of law, where a person appeals or applies to the court in relation to an act or decision of the Registrar or a person authorised by the Registrar under [section 365](#DLM323213), [365F](#DLM6462562), [365G](#DLM6462564), or [365H](#DLM6462569), until a decision on the appeal or application is given,—
 
 - (a) the Registrar, or that person, may continue to exercise the powers under that section as if no such appeal or application had been made; and
 - (b) no person is excused from fulfilling an obligation under that section by reason of that appeal or application.
@@ -13967,7 +13970,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (25) [section 218(2)(a)](#DLM321141) (which relates to the obligation to provide copies of documents):
 - (26) [section 221(6)](#DLM321145) (which relates to approval of an amalgamation proposal):
 - (27) [section 222(6)](#DLM321146) (which relates to short form amalgamations):
-- (27A) [section 239AEB(3)](#DLM321640) (which relates to the failure by a company in administration to disclose the fact of administration):
+- (27A) [section 239AEB(3)](#DLM321641) (which relates to the failure by a company in administration to disclose the fact of administration):
 - (27B) [section 239AW(4)](#DLM321548) (which relates to attendance by a director at a watershed meeting):
 - (28) [section 243(10)](#DLM321684) (which relates to the failure of a director to sign a certificate as to solvency).
 
@@ -16416,6 +16419,8 @@ Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contra
 Statutes Amendment Act 2016 (2016 No 104): [Part 7](../2016/104-statutes-amendment-act-2016.md#DLM7017911)
 
 [Companies Amendment Act 2016](../2016/57-companies-amendment-act-2016.md#DLM6944202) (2016 No 57)
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
