@@ -10,7 +10,9 @@ gazetted: "2011-08-25"
 
 # Sharemilking Agreements Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/295/en/2011-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/295/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2018
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 22nd day of August 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 4](../../../act/public/1937/37-share-milking-agreements-act-1937.md#DLM222517) of the Sharemilking Agreements Act 1937, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and being satisfied of the matters described in that section, makes the following order.
 
@@ -46,7 +54,7 @@ This order applies only to sharemilking agreements to which [section 3(1)](../..
 
 #### 4 Terms and conditions of sharemilking agreements
 
-The terms and conditions specified in the [Schedule](#DLM3947702) replace the terms and conditions specified in the [order](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/128-sharemilking-agreements-order-2001.md) revoked by [clause 5](#DLM3947705).
+The terms and conditions specified in the [Schedule](#DLM3947702) replace the terms and conditions specified in the order revoked by [clause 5](#DLM3947705).
 
 <a id="DLM3947705"></a>
 
@@ -1311,7 +1319,7 @@ Unless otherwise agreed, the cost including cartage of the grazing off of any st
 | Harvesting ([clauses 98](#DLM3947759) and [99](#DLM3950134)) |  |  |
 | Forage crops and maize silage ([clauses 100 to 102](#DLM3950136)) |  |  |
 | Nitrogen ([clause 103](#DLM3950138)) |  |  |
-| Purchased feed [(clause 104](#DLM3950140)) |  |  |
+| Purchased feed ([clause 104](#DLM3950140)) |  |  |
 | Grazing off ([clause 105](#DLM3950142)) |  |  |
 
 <a id="DLM3950893"></a>
@@ -1744,7 +1752,13 @@ The arbitrator may require the parties to lodge with the arbitrator a sum of mon
 
 #### 157
 
-In assessing a claim for interest, the arbitrator may set interest rates in excess of the rate prescribed under [section 87(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 if the arbitrator considers it appropriate to do so.
+In assessing a claim for interest, the arbitrator may award interest that exceeds interest calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016 if the arbitrator considers it appropriate to do so.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 157: amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
 
 <a id="DLM3950954"></a>
 
@@ -2046,16 +2060,24 @@ Stock numbers as at \[*date*\]
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3950987"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 June 2012, revokes and replaces the [Sharemilking Agreements Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/128-sharemilking-agreements-order-2001.md). The *[Schedule](#DLM3947702)* of this order substitutes new minimum terms and conditions of sharemilking agreements as provided for in [section 4](../../../act/public/1937/37-share-milking-agreements-act-1937.md#DLM222517) of the Sharemilking Agreements Act 1937 in the case of sharemilking agreements to which [section 3(1)](../../../act/public/1937/37-share-milking-agreements-act-1937.md#DLM222514) of that Act applies.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 25 August 2011.
 
-This order is administered by the Department of Labour.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Sharemilking Agreements Order 2011 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
