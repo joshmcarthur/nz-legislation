@@ -9,17 +9,21 @@ assent: "1980-12-24"
 
 # Judicature Amendment Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/88-judicature-amendment-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/88-judicature-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/88/en/2008-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/88-judicature-amendment-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/88-judicature-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/88/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 December 2008
+**Version as at:** 1 January 2018
 
 **Assent:** 24 December 1980
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+This Act is administered by the Ministry of Justice.
 
-This Act is administered in the Department of Justice.
+<details><summary>Amendment history</summary>
+
+- Judicature Amendment Act 1980: repealed, on 1 January 2018, pursuant to [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 An Act to amend the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
@@ -33,7 +37,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (2) Sections [2](#DLM39491) and [3](#DLM39494) of this Act shall come into force on the 1st day of January 1981.
 
-(3) Except as provided in subsection [(2)](#DLM39490) of this section, this Act shall come into force on the 1st day of May 1981.
+(3) Except as provided in subsection (2) of this section, this Act shall come into force on the 1st day of May 1981.
 
 <a id="DLM39491"></a>
 
@@ -41,14 +45,14 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) *\[Repealed\]*
 
-(2) *This subsection amended section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act.*
+(2) *This subsection amended [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act.*
 
-(3) Notwithstanding subsection [(2)](#DLM39491) of this section, any Judge who is in office at the commencement of this section may, at his option, continue in office until he attains the age of 72.
+(3) Notwithstanding subsection (2) of this section, any Judge who is in office at the commencement of this section may, at his option, continue in office until he attains the age of 72.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 14 October 1981, by section [3(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981.
-- In subsection (3) the words “subsection [(1)](#DLM39491) or” were omitted, as from 14 October 1981, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
+- Subsection (1) was repealed, as from 14 October 1981, by [section 3(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) Judicature Amendment Act 1981.
+- In subsection (3) the words “subsection (1) or” were omitted, as from 14 October 1981, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
 
 </details>
 
@@ -68,7 +72,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 4 Registrars' seals abolished
 
-Section [50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is hereby repealed.
+[Section 50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act is hereby repealed.
 
 <a id="DLM39497"></a>
 
@@ -110,16 +114,18 @@ This Act is the Juries Amendment Act 2008.
 
 (2) This section and [16](../2008/40-juries-amendment-act-2008.md#DLM1379238) (amendments and repeals consequential on new [sections 22 to 22C](../1981/23-juries-act-1981.md#DLM44822) substituted) apply only to any trial for which a jury is constituted on or after the date on which this section comes into force.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Judicature Amendment Act 1980. It incorporates all the amendments to the Act as at 25 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Amendment Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Senior Courts Act 2016 (2016 No 48): [section 182](../2016/48-senior-courts-act-2016.md#DLM5759563)
 
 Juries Amendment Act 2008 (2008 No 40): [section 16(3)(d)](../2008/40-juries-amendment-act-2008.md#DLM1379238)
