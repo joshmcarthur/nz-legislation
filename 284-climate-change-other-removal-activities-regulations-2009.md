@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2017-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2017
+**Version as at:** 1 January 2018
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -195,7 +195,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <a id="DLM2381212"></a>
 
-#### 4 Thresholds for embedding activities
+#### 4 Thresholds for certain embedding activities
 
 The threshold for the embedding activity of—
 
@@ -205,6 +205,7 @@ The threshold for the embedding activity of—
 <details><summary>Amendment history</summary>
 
 - Regulation 4: replaced (with effect on 1 January 2011), on 1 February 2012, by [regulation 6](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077121) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
+- Regulation 4 heading: amended, on 1 January 2018, by [regulation 7](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403935) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
@@ -305,6 +306,65 @@ where—
 
 - Regulation 7C: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 8](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077125) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
 - Regulation 7C heading: amended, on 21 September 2017, by [regulation 8](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403959) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+### Exporting natural gasoline
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2018, by [regulation 9](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403937) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+<a id="LMS4381"></a>
+
+#### 7D Application of regulations 7E and 7F
+
+A person must comply with [regulations 7E](#LMS4383) and [7F](#LMS4386) if—
+
+- (a) the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an embedding activity; and
+- (b) the embedding activity carried out by the person is exporting natural gasoline; and
+- (c) the natural gasoline is included in any information that a person is required to collect and record under [regulation 16](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390315) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7D: inserted, on 1 January 2018, by [regulation 9](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403937) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+<a id="LMS4383"></a>
+
+#### 7E Collection of information for purpose of calculating removals from exporting natural gasoline
+
+Information must be collected about—
+
+- (a) the total number of tonnes of natural gasoline exported by the person in the year; and
+- (b) if the person wishes to submit a return for a period other than a year under [section 66](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662496) of the Act, the total number of tonnes of natural gasoline exported by the person in the other period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7E: inserted, on 1 January 2018, by [regulation 9](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403937) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+<a id="LMS4386"></a>
+
+#### 7F Method of calculating removals by exporting natural gasoline
+
+Removals in relation to natural gasoline exported by the person in the year or other period covered by an emissions return must be calculated in accordance with the following formula:
+
+R = A × 3.075
+
+where—
+
+*A* is the total number of tonnes of natural gasoline exported by the person in the year or other period covered by the emissions return, as recorded under [regulation 7E](#LMS4383)
+
+*R* is the removals in tonnes from the exportation of natural gasoline for the year or other period covered by the emissions return.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7F: inserted, on 1 January 2018, by [regulation 9](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403937) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 
 </details>
 
