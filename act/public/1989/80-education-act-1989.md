@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-01-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 2 January 2018
 
 **Assent:** 29 September 1989
 
@@ -10970,10 +10970,6 @@ see section 159FD(1) Repeals sections 159FA to 159AC—PJ 29/5/17
 
 #### 159FD Repeal of sections 159FA to 159FD
 
-(1) [Sections 159FA to 159FC](#DLM7269736) are repealed on 1 January 2018.
-
-(2) This section is repealed on 2 January 2018.
-
 2018-01-02
 
 [Education Act 1989](#DLM175958)
@@ -10982,9 +10978,11 @@ see section 159FD(2) —PJ 29/5/17
 
 <details><summary>Amendment history</summary>
 
-- Section 159FD: inserted, on 19 May 2017, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159FD: repealed, on 2 January 2018, by [section 159FD(2)](#DLM7269740).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM183182"></a>
 
@@ -25208,10 +25206,6 @@ Careers New Zealand is dissolved.
 
 #### 10 Repeal of clauses 6 to 9 and this clause
 
-(1) [Clauses 6 to 9](#DLM7340060) are repealed on 1 January 2018.
-
-(2) This clause is repealed on 2 January 2018.
-
 2018-01-01
 
 [Education Act 1989](#DLM175958)
@@ -25219,6 +25213,14 @@ Careers New Zealand is dissolved.
 2018-01-02
 
 [Education Act 1989](#DLM175958)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: repealed, on 2 January 2018, by [Schedule 1 clause 10(2)](#DLM7340064).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7364314"></a>
 
@@ -28516,6 +28518,6 @@ Building Act 1991 (1991 No 150): section 92(1)
 
 [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) (1989 No 156)
 
-Education Act 1989 (1989 No 80): [sections 9(8)](#DLM177471), [159FD(1)](#DLM7269740), [303(6)](#DLM186860), Schedule 1 [clause 10](#DLM7340064)
+Education Act 1989 (1989 No 80): [sections 9(8)](#DLM177471), [159FD](#DLM7269740), [303(6)](#DLM186860), Schedule 1 [clause 10](#DLM7340064)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
