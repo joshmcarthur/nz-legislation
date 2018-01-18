@@ -10,9 +10,9 @@ gazetted: "2010-10-07"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2015-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2015
+**Version as at:** 18 January 2018
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -59,10 +59,6 @@ These regulations are the Anti-Money Laundering and Countering Financing of Terr
 
 #### 3 Expiry
 
-(1) [Regulation 5](#DLM3160909) (as replaced on 16 October 2015) expires, in accordance with [section 154(5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Act, on 16 October 2020.
-
-(2) The rest of these regulations (as in force on and after 16 October 2015) expire on 16 October 2020.
-
 2020-10-16
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](#DLM3160900)
@@ -71,9 +67,11 @@ Expires; in accordance with s 154 of the Anti-Money Laundering and Countering Fi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3: replaced, on 16 October 2015, by [regulation 5](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620408) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
+- Regulation 3: revoked, on 18 January 2018, by [regulation 4](../2017/304-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM7498723) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2017 (LI 2017/304).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3160907"></a>
 
@@ -85,13 +83,14 @@ In these regulations, unless the context otherwise requires, the **Act** means t
 
 #### 5 Threshold value and its application prescribed
 
-(1) The value $9,999.99 is prescribed by this subclause as the only threshold value for the purposes of [sections 68](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140933) and [69](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140934) of the Act.
+(1) The value $10,000 is prescribed by this subclause as the only threshold value for the purposes of [sections 68](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140933) and [69](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140934) of the Act.
 
 (2) The persons, transactions, and financial activities to which that sole prescribed threshold value applies are therefore prescribed by this subclause as all persons, all transactions, and all financial activities.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5: replaced, on 16 October 2015, by [regulation 6](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620410) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
+- Regulation 5(1): amended, on 18 January 2018, by [regulation 5](../2017/304-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM7498724) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2017 (LI 2017/304).
 
 </details>
 
@@ -102,11 +101,12 @@ In these regulations, unless the context otherwise requires, the **Act** means t
 The form set out in the [Schedule](#DLM3160918) is prescribed by this regulation for a report—
 
 - (a) under [subpart 6](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 of the Act; and
-- (b) that, in accordance with [section 70(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, must be in writing in the prescribed form.
+- (b) that, in accordance with [section 70(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, must be in writing in the appropriate prescribed form.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: replaced, on 16 October 2015, by [regulation 6](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620410) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
+- Regulation 6(b): amended, on 18 January 2018, by [regulation 6](../2017/304-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM7498725) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2017 (LI 2017/304).
 
 </details>
 
@@ -181,5 +181,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2017](../2017/304-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM7498715) (LI 2017/304)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620400) (LI 2015/236)
