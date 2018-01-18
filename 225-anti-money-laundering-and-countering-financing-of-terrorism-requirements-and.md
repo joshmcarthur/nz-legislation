@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2016-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2016
+**Version as at:** 18 January 2018
 
 Anand Satyanand, Governor-General
 
@@ -50,65 +50,69 @@ These regulations come into force on 30 June 2013.
 
 In these regulations, unless the context otherwise requires, **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700).
 
+<a id="LMS6365"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS6375) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 18 January 2018, by [regulation 4](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502154) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
+
+</details>
+
 ### Standard customer due diligence
 
 <a id="DLM3832224"></a>
 
 #### 4 Existing anonymous accounts: other circumstances
 
-For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act, as soon as practicable after a reporting entity becomes aware that an existing account is anonymous, a circumstance occurs in which the reporting entity must conduct standard customer due diligence in respect of that account.
+The only circumstances specified for the purposes of [section 14(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act are those specified in section 14(2) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: replaced, on 18 January 2018, by [regulation 5](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502156) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
+
+</details>
 
 ### Simplified customer due diligence
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 January 2018, by [regulation 5](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502156) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
+
+</details>
 
 <a id="DLM3832227"></a>
 
 #### 5 Entities that are customers for purposes of section 18(1) of Act
 
-(1) For the purposes of [section 18(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act, each of the following persons is a customer:
-
-- (a) a person licensed to be a supervisor or statutory supervisor under the [Financial Markets Supervisors Act 2011](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100), when the person acts for itself:
-- (b) a trustee corporation, within the meaning of [section 2(1)](../../../act/public/1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969, when it acts for itself:
-- (c) a Crown entity:
-- (d) an organisation named in [Schedule 4](../../../act/public/1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989:
-- (da) a company named in [Schedule 4A](../../../act/public/1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989:
-- (e) a government body that—
-  - (i) corresponds to a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
-  - (ii) is located in an overseas jurisdiction with sufficient anti-money laundering and countering financing of terrorism systems and measures in place:
-- (f) a registered bank within the meaning of [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989:
-- (g) a licensed insurer within the meaning of [section 6(1)](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010:
-- (h) a company whose equity securities are listed on an overseas stock exchange that has sufficient disclosure requirements and is located in a country with sufficient anti-money laundering and countering financing of terrorism systems and measures in place.
-
-(2) In this regulation, **Crown entity** has the same meaning as in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+The only entities that are customers for the purposes of [section 18(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act are those specified in section 18(2) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1)(a): replaced, on 1 December 2014, by [regulation 4](../2014/324-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6287420) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2014 (LI 2014/324).
-- Regulation 5(1)(da): inserted, on 18 July 2013, by [section 57](../../../act/public/2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Regulation 5(1)(f): inserted, on 30 June 2013, by [regulation 4(2)](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211025) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
-- Regulation 5(1)(g): inserted, on 30 June 2013, by [regulation 4(2)](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211025) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
-- Regulation 5(1)(h): inserted, on 30 June 2013, by [regulation 4(2)](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211025) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
+- Regulation 5: replaced, on 18 January 2018, by [regulation 5](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502156) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
 
 </details>
 
 ### Enhanced customer due diligence
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 January 2018, by [regulation 5](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502156) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
+
+</details>
+
 <a id="DLM5314911"></a>
 
-#### 5A Enhanced customer due diligence required for certain transactions requiring suspicious transaction report
+#### 5A Enhanced customer due diligence required for certain transactions requiring suspicious activity report
 
-(1) This regulation applies to a transaction—
-
-- (a) that the reporting entity concerned is required to report to the Commissioner under [section 40](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140892) of the Act; and
-- (b) that is not otherwise exempt from the customer due diligence requirements or from all the requirements of the Act; and
-- (c) that is conducted, or sought to be conducted,—
-  - (i) by an existing customer; or
-  - (ii) by a customer with whom the reporting entity has not established a business relationship, in any case where the transaction is below the applicable threshold value for an occasional transaction.
-
-(2) For the purposes of [section 22(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, as soon as practicable after a reporting entity becomes aware that the reporting entity must report the occasional transaction under [section 40](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140892) of the Act, a circumstance occurs in which the reporting entity must conduct enhanced customer due diligence in respect of that transaction.
+The only circumstances specified for the purposes of [section 22(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act (which relates to prescribed circumstances where enhanced due diligence is required) are those set out in [section 22A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5A: inserted, on 30 June 2013, by [regulation 5](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211027) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
+- Regulation 5A: replaced, on 18 January 2018, by [regulation 5](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502156) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
 
 </details>
 
@@ -116,24 +120,23 @@ For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laund
 
 #### 6 Identity requirements: additional information about beneficiaries of trusts
 
-(1) In the case of a customer that is a trust other than a trust to which subclause (2) applies, a reporting entity must obtain, under [section 23(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act, the name and the date of birth of each beneficiary of the trust.
-
-(2) If the customer is a trust that is a discretionary trust or a charitable trust or that has more than 10 beneficiaries, the reporting entity must obtain a description of—
-
-- (a) each class or type of beneficiary:
-- (b) if the trust is a charitable trust, the objects of the trust.
-
-<a id="DLM3832247"></a>
-
-#### 7 Other identifying information prescribed in relation to wire transfers
-
-(1) Information that gives the name of the beneficiary of a wire transfer and the account number of that beneficiary or any unique transaction reference that allows the transaction to be traced is prescribed for the purposes of [section 27(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) of the Act.
-
-(2) In the case of a domestic wire transfer, any information that enables the transaction itself to be identified and traced to the originator is prescribed to be other identifying information for the purposes of [section 27(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) of the Act.
+The only additional information required to be supplied by a reporting entity for the purposes of [section 23(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act is that specified in section 23(2) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7: replaced, on 30 June 2013, by [regulation 6](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211029) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
+- Regulation 6: replaced, on 18 January 2018, by [regulation 5](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502156) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
+
+</details>
+
+<a id="DLM3832247"></a>
+
+#### 7 Identifying information prescribed in relation to wire transfers
+
+The only additional information referred to in [section 27(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) of the Act is the information specified in [section 27A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407361) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 18 January 2018, by [regulation 5](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502156) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
 
 </details>
 
@@ -172,6 +175,27 @@ Every formal warning issued under [section 80](../../../act/public/2009/35-anti-
 - Regulation 10: inserted, on 30 June 2013, by [regulation 6](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211029) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
 
 </details>
+
+<a id="LMS6375"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS6365)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 18 January 2018, by [regulation 8](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502133) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017 (LI 2017/302).
+
+</details>
+
+<a id="LMS6374"></a>
+
+#### Form of annual report
+
+A reporting entity must—
+
+- (a) complete its annual report for any annual period ending on or before 30 June 2018 in the form set out in [Schedule 2](#DLM5314936)(as it was before the commencement of [regulation 10](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502111) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017); but
+- (b) in relation to any subsequent annual report, complete it in the form (as appropriate) set out in either [Schedule 2](#DLM5314936) or 2A(as inserted by [regulation 10](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502111) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017).
 
 <a id="DLM3832216"></a>
 
@@ -861,10 +885,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502146) (LI 2017/302)
+
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851400) (LI 2016/125)
-
-[Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2014](../2014/324-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6287412) (LI 2014/324)
-
-Public Finance Amendment Act 2013 (2013 No 50): [section 57](../../../act/public/2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211034) (SR 2013/232)
