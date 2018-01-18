@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 18 January 2018
 
 **Assent:** 26 June 1975
 
@@ -904,8 +904,6 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
-Ministry for Vulnerable Children, Oranga Tamariki
-
 Ministry for Women
 
 Ministry of Business, Innovation, and Employment
@@ -933,6 +931,8 @@ New Zealand Customs Service
 New Zealand Defence Force
 
 Office of the State Services Commission
+
+Oranga Tamariki—Ministry for Children
 
 Parliamentary Counsel Office
 
@@ -986,7 +986,7 @@ Treasury
 - Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
 - Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627335) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 - Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md#DLM4361558) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
-- Schedule 1 Part 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/178-ombudsmen-act-schedule-1ministry-for-vulnerable-children-oranga-tamariki-order.md) of the Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/178).
+- Schedule 1 Part 1 Ministry for Vulnerable Children, Oranga Tamariki: repealed, on 18 January 2018, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518316) of the Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301).
 - Schedule 1 Part 1 Ministry for Women: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md#DLM6627352) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 - Schedule 1 Part 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Part 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
@@ -1000,7 +1000,7 @@ Treasury
 - Schedule 1 Part 1 Ministry of Energy: repealed, on 31 December 1990, by [section 3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
 - Schedule 1 Part 1 Ministry of Energy Resources: repealed, on 1 April 1978, by section 26 of the Ministry of Energy Act 1977 (1977 No 33).
 - Schedule 1 Part 1 Ministry of External Relations and Trade: repealed, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
-- Schedule 1 Part 1 Ministry of Fisheries: repealed, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md#DLM3698300) of the Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011 (SR 2011/137).
+- Schedule 1 Part 1 Ministry of Fisheries: repealed, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md#DLM3698306) of the Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011 (SR 2011/137).
 - Schedule 1 Part 1 Ministry of Foreign Affairs: repealed, on 1 December 1988, by [section 14(1)](../1988/159-external-relations-act-1988.md#DLM138741) of the Foreign Affairs Act 1988 (1988 No 159).
 - Schedule 1 Part 1 Ministry of Foreign Affairs and Trade: inserted, on 1 July 1993, by [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Schedule 1 Part 1 Ministry of Forestry: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
@@ -1027,6 +1027,7 @@ Treasury
 - Schedule 1 Part 1 New Zealand Government Railways Department: repealed, on 1 April 1982, by section 120(3)(a) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Schedule 1 Part 1 New Zealand Tourism Department: repealed, on 8 August 1990, by section 3(2) of the New Zealand Tourism Department Amendment Act 1990 (1990 No 87).
 - Schedule 1 Part 1 Office of Youth Affairs: repealed, on 7 May 1999, by [section 2(b)](../1999/44-ombudsmen-amendment-act-1999.md#DLM24764) of the Ombudsmen Amendment Act 1999 (1999 No 44).
+- Schedule 1 Part 1 Oranga Tamariki—Ministry for Children: inserted, on 18 January 2018, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518316) of the Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301).
 - Schedule 1 Part 1 Police Department: repealed, on 19 December 1989, by section 18 of the Police Amendment Act 1989 (1989 No 138).
 - Schedule 1 Part 1 Post Office: repealed, on 21 December 1989, by [clause 2(7)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 - Schedule 1 Part 1 Prime Minister's Department: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -1646,7 +1647,7 @@ Airport authorities
 
 Aotea Centre Board of Management
 
-Area welfare executive committees established under [section 7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+Area welfare executive committees established under section 7K of the Social Security Act 1964
 
 Auckland Council
 
@@ -1676,7 +1677,7 @@ Council-controlled organisations within the meaning of the [Local Government Act
 
 District councils
 
-District executive committees established under [section 7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+District executive committees established under section 7K of the Social Security Act 1964
 
 Domain Boards
 
@@ -1694,7 +1695,7 @@ Hawke's Bay Crematorium Board
 
 Hutt Valley Drainage Board
 
-Institution management committees established under [section 7M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+Institution management committees established under section 7M of the Social Security Act 1964
 
 Irrigation boards
 
@@ -1940,13 +1941,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301): [clause 3](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518316)
+
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
-
-[Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/178-ombudsmen-act-schedule-1ministry-for-vulnerable-children-oranga-tamariki-order.md) (LI 2016/178)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
@@ -2190,7 +2191,7 @@ Children's Health Camps Board Dissolution Act 1999 (1999 No 141): [section 7](ht
 
 State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65): [section 4(7)](../1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM30524)
 
-Ombudsmen Amendment Act 1999 (1999 No 44)
+[Ombudsmen Amendment Act 1999](../1999/44-ombudsmen-amendment-act-1999.md#DLM24758) (1999 No 44)
 
 State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102): [clause 3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635)
 
