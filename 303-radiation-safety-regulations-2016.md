@@ -10,7 +10,9 @@ gazetted: "2016-12-15"
 
 # Radiation Safety Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/303/en/2016-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/303/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 January 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 12th day of December 2016
 
 Present:<br>The Right Hon Bill English presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Health.
 
 These regulations are made under [sections 91 to 93](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339749) of the Radiation Safety Act 2016—
 
@@ -398,7 +406,9 @@ There are no transitional, savings, or related provisions relating to these regu
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Medical Council of New Zealand in the scope of practice of diagnostic and interventional radiology; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for medical diagnostic purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Medical Council of New Zealand in the scope of practice of radiation oncology; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus or radioactive material for medical therapeutic purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of general dental practice; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for dental diagnostic purposes |
-| A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of dental therapy practice; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for taking periapical and bitewing radiographs for dental diagnostic purposes |
+| A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of dental therapy practice (with no exclusion in taking radiographs); and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for taking periapical and bitewing radiographs for dental diagnostic purposes |
+| A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of oral health therapy; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for dental diagnostic purposes |
+| A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of special needs dentistry specialist; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for dental diagnostic purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of dental hygiene practice (with no exclusion in taking extra-oral radiographs); and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for taking extra-oral radiographs for dental diagnostic purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of dental hygiene practice (with no exclusion in taking intra-oral radiographs); and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for taking periapical and bitewing radiographs for dental diagnostic purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Dental Council in the scope of practice of orthodontic auxiliary practice (with no exclusion in taking extra-oral radiographs); and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for taking extra-oral radiographs for dental diagnostic purposes |
@@ -419,6 +429,13 @@ There are no transitional, savings, or related provisions relating to these regu
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Medical Radiation Technologists Board in the scope of practice of radiation therapist; and<br>- (b) holds a current practising certificate | Use of radiation sources for the delivery of radiation treatment for medical therapeutic purposes |
 | A veterinarian within the meaning of the Veterinarians Act 2005 | Use of irradiating apparatus for veterinary purposes |
 | A health practitioner who—<br>- (a) is, or is deemed to be, registered with the Chiropractic Board in the scope of practice of chiropractor; and<br>- (b) holds a current practising certificate | Use of irradiating apparatus for chiropractic purposes |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 18 January 2018, by [regulation 4(1)](../2017/308-radiation-safety-amendment-regulations-2017.md#DLM7493729) of the Radiation Safety Amendment Regulations 2017 (LI 2017/308).
+- Schedule 3: amended, on 18 January 2018, by [regulation 4(2)](../2017/308-radiation-safety-amendment-regulations-2017.md#DLM7493729) of the Radiation Safety Amendment Regulations 2017 (LI 2017/308).
+
+</details>
 
 <a id="DLM7049001"></a>
 
@@ -503,35 +520,24 @@ Director for Radiation Safety
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7049387"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 7 March 2017, prescribe certain matters for the purposes of the [Radiation Safety Act 2016](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339500) (the **Act**).
-
-The matters include providing for—
-
-- the information that must be included in an application for an authorisation or a renewal of an authorisation under the Act (*see [regulations 6](#DLM7048704) and [7](#DLM7049012)*):
-- the fees that are payable when making an application (*see [regulations 15 to 20](#DLM7049006)*):
-- the maximum periods for which an authorisation may be granted (*see [regulation 8](#DLM7049015)*):
-- certain persons to perform specified activities without requiring a use licence (*see [regulation 9](#DLM7049323)*):
-- exemptions from [subparts 2](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339627) and [3](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339653) of Part 1 of the Act. Those subparts relate to the activities that require an authorisation and the register of controlled radiation sources and records (*see [regulations 10 to 14](#DLM7049337)*):
-- the service of compliance orders (*see [regulation 21](#DLM7049339)*):
-- the form of warrant of appointment of an enforcement officer (*see [regulation 22](#DLM7049326)*).
-
-**Regulatory impact statement**
-
-The Ministry of Health produced a regulatory impact statement on 1 August 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.health.govt.nz/about-ministry/legislation-and-regulation/regulatory-impact-statements/radiation-safety-regulations
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 December 2016.
 
-These regulations are administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Radiation Safety Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Radiation Safety Amendment Regulations 2017](../2017/308-radiation-safety-amendment-regulations-2017.md#DLM7493721) (LI 2017/308)
