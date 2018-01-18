@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2016-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2016
+**Version as at:** 18 January 2018
 
 Anand Satyanand, Governor-General
 
@@ -59,17 +59,18 @@ These regulations are the Anti-Money Laundering and Countering Financing of Terr
 
 #### 3 Expiry
 
-[Regulations 11 to 24](#DLM3845805) (as replaced by the [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) on 27 July 2016) expire, in accordance with [section 154(5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Act, on 27 July 2021.
+[Regulations 11 to 24](#DLM3845805) (as replaced by the [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) on 27 July 2016) expire on 27 July 2021.
 
 2021-07-27
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](#DLM3845895)
 
-Regulations 11 to 24 expire on 27 July 2021. If new regulations added, check application of section 154(5) for expiry with drafter. As at 28 July 2016 expiry only applied to regulations 11 to 24 (see PDF email in UI).
+Regulations 11 to 24 expire on 27 July 2021. If new regulations added, check application of section 154(5) for expiry with drafter. As at 28 July 2016 expiry only applied to regulations 11 to 24 (see PDF email in UI). Section 154(5) was repealed on 11 August 2017, and the reference to it in this regulation was removed on 18 January 2018.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 27 July 2016, by [regulation 5](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864824) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 3: amended, on 18 January 2018, by [regulation 4](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502001) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 
 </details>
 
@@ -81,12 +82,18 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
 
-**financial activity** means any financial activity referred to in paragraph (a)(i) to (xiii) of the definition of financial institution in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act
+**financial activity** means any financial activity referred to in paragraph (a)(i) to (xiii) of the definition of financial institution in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act
 
 **relevant service** means,—
 
 - (a) in relation to a financial institution, services provided by the financial institution in the course of carrying out a financial activity; and
 - (b) in relation to a reporting entity that is not a financial institution, services provided by the reporting entity in the course of carrying out an activity (including, to avoid doubt, a financial activity) that attracts any obligations under the Act or the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **financial activity**: amended, on 18 January 2018, by [regulation 5](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502002) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+
+</details>
 
 ### Definition of beneficial owner
 
@@ -94,10 +101,11 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Prescribed threshold
 
-For the purposes of paragraph (b) of the definition of beneficial owner in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the prescribed threshold is more than 25%.
+For the purposes of paragraph (b) of the definition of beneficial owner in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the prescribed threshold is more than 25%.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5: amended, on 18 January 2018, by [regulation 6](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502004) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 - Regulation 5: amended, on 30 June 2013, by [regulation 4](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211322) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
 
 </details>
@@ -128,7 +136,7 @@ For the purposes of [section 27(1)](../../../act/public/2009/35-anti-money-laund
 
 #### 6 Prescribed election process
 
-(1) For the purposes of paragraph (b) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, an election is made in accordance with these regulations if it is made in writing in the form issued by, and provided to, the AML/CFT supervisor, which must contain the following information:
+(1) For the purposes of paragraph (b) of the definition of designated business group in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, an election is made in accordance with these regulations if it is made in writing in the form issued by, and provided to, the AML/CFT supervisor, which must contain the following information:
 
 - (a) the name of each entity electing to join the designated business group:
 - (b) the name and contact details of a contact person for the designated business group:
@@ -148,34 +156,37 @@ For the purposes of [section 27(1)](../../../act/public/2009/35-anti-money-laund
 
 **second or subsequent 30-day period** means a period of 30 days that commences on the day after receipt of any further information requested by the AML/CFT supervisor.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 18 January 2018, by [regulation 7](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502005) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+
+</details>
+
 <a id="DLM3845850"></a>
 
 #### 7 Prescribed member: certain money transfer service agents and sub-agents
 
-(1) Reporting entities are entities, for the purposes of paragraph (d)(v) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, if—
+(1) Reporting entities are entities, for the purposes of paragraph (d)(xiii) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, if—
 
 - (a) the entities are each money transfer agents or sub-agents; and
 - (b) each entity is related to every other entity in the designated business group or proposed designated business group in either of the following ways:
   - (i) one of those entities is a money transfer agent and the other entities are the sub-agents of that agent:
   - (ii) those entities are each sub-agents of the same money transfer agent.
 
-(2) For the purposes of this regulation,—
+(2) *\[Revoked\]*
 
-**money transfer agent**, in relation to a money transfer provider, means a reporting entity that has a representation agreement with a money transfer provider
+<details><summary>Amendment history</summary>
 
-**money transfer provider** means a person who, under a representation agreement, authorises a money transfer agent to carry on money transfer services on behalf of the money transfer provider and to engage sub-agents for the purpose of carrying on those services in New Zealand
+- Regulation 7(1): amended, on 18 January 2018, by [regulation 8(1)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502006) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Regulation 7(2): revoked, on 18 January 2018, by [regulation 8(2)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502006) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 
-**money transfer services** means the provision of remittance services that are carried on, otherwise than by a bank, under a single brand, trade mark, or business name
-
-**representation agreement** means a written agreement between a money transfer provider and a money transfer agent, or between a money transfer agent and a sub-agent, that states the terms on which the money transfer agent, or the sub-agent, carries on money transfer services within New Zealand
-
-**sub-agent** means a reporting entity that has a representation agreement with a money transfer agent.
+</details>
 
 <a id="DLM3845852"></a>
 
 #### 8 Prescribed member: overseas companies, etc
 
-Bodies corporate are entities, for the purposes of paragraph (d)(v) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, if each body corporate—
+Bodies corporate are entities, for the purposes of paragraph (d)(xiii) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, if each body corporate—
 
 - (a) is either a company within the meaning of [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993 or an overseas company within the meaning of that section; and
 - (b) is related, within the meaning of [section 12(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013, to every body corporate in the designated business group or proposed designated business group; and
@@ -185,6 +196,7 @@ Bodies corporate are entities, for the purposes of paragraph (d)(v) of the defin
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8: amended, on 18 January 2018, by [regulation 9](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502007) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 - Regulation 8(b): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -193,11 +205,13 @@ Bodies corporate are entities, for the purposes of paragraph (d)(v) of the defin
 
 #### 9 Prescribed condition of membership of designated business group
 
-For the purposes of paragraph (e) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, a condition of membership is that the contact person of a designated business group must notify the relevant AML/CFT supervisor, in writing within 30 days, of any of the following:
+The only prescribed conditions of membership of a designated business group are those set out in [section 5(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act.
 
-- (a) a withdrawal of a member from the designated business group:
-- (b) the termination of the designated business group:
-- (c) any other change in the details previously notified to any AML/CFT supervisor in respect of the designated business group.
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 18 January 2018, by [regulation 10](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502008) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+
+</details>
 
 ### Definition of occasional transaction
 
@@ -205,9 +219,15 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 #### 10 Applicable threshold value
 
-(1) For the purposes of paragraph (a) of the definition of occasional transaction in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the applicable threshold value is $9,999.99.
+(1) For the purposes of paragraph (a) of the definition of occasional transaction in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the applicable threshold value is $10,000.
 
 (2) To avoid doubt, subclause (1) does not apply to a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): replaced, on 18 January 2018, by [regulation 11](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502010) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+
+</details>
 
 <a id="DLM3845805"></a>
 
@@ -538,6 +558,26 @@ The Reserve Bank of New Zealand is declared not to be a reporting entity for the
 
 </details>
 
+### Prescribed enactments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 January 2018, by [regulation 14](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502011) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+
+</details>
+
+<a id="LMS6539"></a>
+
+#### 25 Financial Service Providers (Registration and Dispute Resolution) Act 2008 prescribed for certain purposes
+
+The [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) is prescribed, in accordance with [section 140(2)(x)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, as a listed enactment within the meaning of section 140(1) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: inserted, on 18 January 2018, by [regulation 14](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502011) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -559,6 +599,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501894) (LI 2017/305)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) (LI 2016/132)
 
