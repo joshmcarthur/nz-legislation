@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2017-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2017
+**Version as at:** 18 January 2018
 
 Anand Satyanand, Governor-General
 
@@ -51,11 +51,17 @@ These regulations come into force on 30 June 2013.
 
 #### 3 Expiry
 
-These regulations expire on the close of 29 June 2018.
+These regulations expire at the close of 30 June 2020.
 
-2018-06-30
+2020-07-01
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](#DLM3844340)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 18 January 2018, by [regulation 4](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498609) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
 
 <a id="DLM3844347"></a>
 
@@ -119,11 +125,12 @@ An occasional transaction is exempt from [sections 16](../../../act/public/2009/
 
 #### 6A Certain entities exempt from reporting under section 48A of Act
 
-A reporting agency that is an intermediary institution is exempt from making a prescribed transaction report under [section 48A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023) of the Act in respect of any wire transfer.
+A reporting entity that is an intermediary institution is exempt from making a prescribed transaction report under [section 48A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7325023) of the Act in respect of any wire transfer.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 November 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/259-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2016 (LI 2016/259).
+- Regulation 6A: amended, on 18 January 2018, by [regulation 5](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498623) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
 
 </details>
 
@@ -400,7 +407,7 @@ A reporting agency that is an intermediary institution is exempt from making a p
 
 (2) A relevant service to which this subclause applies is exempt from [sections 16(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) and [24(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act.
 
-(3) For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act and in relation to low-value life insurance policies, the following circumstances are specified as circumstances in which standard customer due diligence must be conducted:
+(3) For the purposes of [section 14(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act and in relation to low-value life insurance policies, the following circumstances are specified as circumstances in which standard customer due diligence must be conducted:
 
 - (a) the first or only payment under a low-value life insurance policy has become payable to a customer; and
 - (b) by reason of the exemption granted by subclause (2), none of the actions described in [sections 16(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) and [24(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act has been taken in respect of the customer.
@@ -415,6 +422,12 @@ A reporting agency that is an intermediary institution is exempt from making a p
 - (b) a single premium policy where the premium is not more than $3,000:
 - (c) a contract of consumer credit insurance.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 19(3): amended, on 18 January 2018, by [regulation 8](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498624) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
+
 <a id="DLM3844330"></a>
 
 #### 20 Relevant services provided in respect of certain superannuation schemes
@@ -423,7 +436,7 @@ A reporting agency that is an intermediary institution is exempt from making a p
 
 (2) A relevant service to which this subclause applies is exempt from [sections 16(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) and [24(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act.
 
-(3) For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act and in relation to eligible superannuation schemes, KiwiSaver schemes, and workplace savings schemes, the following circumstances are specified as circumstances in which standard customer due diligence must be conducted:
+(3) For the purposes of [section 14(1)(d)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act and in relation to eligible superannuation schemes, KiwiSaver schemes, and workplace savings schemes, the following circumstances are specified as circumstances in which standard customer due diligence must be conducted:
 
 - (a) the first payment under an eligible superannuation scheme, KiwiSaver scheme, or workplace savings scheme has become payable to a customer; and
 - (b) by reason of the exemption granted by subclause (2), none of the actions described in [sections 16(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140854) and [24(2) and (3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act has been taken in respect of the customer.
@@ -433,6 +446,7 @@ A reporting agency that is an intermediary institution is exempt from making a p
 <details><summary>Amendment history</summary>
 
 - Regulation 20(1): amended, on 1 December 2014, by [regulation 5(1)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
+- Regulation 20(3): amended, on 18 January 2018, by [regulation 9](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498625) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
 - Regulation 20(3): amended, on 1 December 2014, by [regulation 5(2)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
 - Regulation 20(3)(a): amended, on 1 December 2014, by [regulation 5(3)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
 - Regulation 20(4): revoked, on 1 December 2014, by [regulation 5(4)](../2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287237) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014 (LI 2014/323).
@@ -541,6 +555,49 @@ A relevant service provided in respect of a special bank account within the mean
 
 </details>
 
+### Classes of activities not occasional activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 January 2018, by [regulation 12](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498612) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
+
+<a id="LMS6521"></a>
+
+#### 24A Certain activities not occasional activities
+
+(1) A financial activity described in subclause (2) that is carried out by a person in the ordinary course of business is not an occasional activity for the purposes of the Act.
+
+(2) The financial activities referred to in subclause (1) are—
+
+- (a) accepting deposits or other repayable funds from the public:
+- (b) lending to or for a customer, including consumer credit, mortgage credit, factoring (with or without recourse), and financing of commercial transactions (including forfeiting):
+- (c) financial leasing (excluding financial leasing arrangements in relation to consumer products):
+- (d) transferring money or value for, or on behalf of, a customer:
+- (e) issuing or managing the means of payment (for example, credit or debit cards, cheques, travellers cheques, money orders, bank drafts, or electronic money):
+- (f) undertaking financial guarantees and commitments:
+- (g) trading for, or on behalf of, a customer in any of the following by using the person’s account or the customer’s account:
+  - (i) money market instruments (for example, cheques, bills, certificates of deposit, or derivatives):
+  - (ii) foreign exchange:
+  - (iii) exchange, interest rate, or index instruments:
+  - (iv) transferable securities:
+  - (v) commodity futures trading:
+- (h) participating in securities issues and the provision of financial services related to those issues:
+- (i) managing individual or collective portfolios:
+- (j) safe keeping or administering of cash or liquid securities on behalf of other persons:
+- (k) investing, administering, or managing funds or money on behalf of other persons:
+- (l) issuing, or undertaking liability under, life insurance policies as an insurer:
+- (m) money or currency changing.
+
+(3) Anything done by a casino or the New Zealand Racing Board is not an occasional activity for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24A: inserted, on 18 January 2018, by [regulation 12](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498612) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
+
 ### Revocations
 
 <a id="DLM3844388"></a>
@@ -577,6 +634,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498614) (LI 2017/303)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/259-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) (LI 2016/259)
 
