@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 18 January 2018
 
 **Assent:** 30 March 1988
 
@@ -1881,7 +1881,7 @@ The Commissioner has the following functions in relation to this subpart:
 
 - (a) the Public Service:
 - (b) all or any Crown entities (except for tertiary education institutions and Crown Research Institutes and any of their subsidiaries):
-- (ba) companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5467798) of the Public Finance Act 1989:
+- (ba) companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989:
 - (c) the Parliamentary Counsel Office:
 - (d) the Parliamentary Service.
 
@@ -3630,8 +3630,6 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
-Ministry for Vulnerable Children, Oranga Tamariki
-
 Ministry for Women
 
 Ministry for the Environment
@@ -3657,6 +3655,8 @@ Ministry of Transport
 New Zealand Customs Service
 
 New Zealand Security Intelligence Service
+
+Oranga Tamariki—Ministry for Children
 
 Serious Fraud Office
 
@@ -3694,7 +3694,7 @@ The Treasury
 - Schedule 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Schedule 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
 - Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362115) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
-- Schedule 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md) of the State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/177).
+- Schedule 1 Ministry for Vulnerable Children, Oranga Tamariki: repealed, on 18 January 2018, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/300-state-sector-oranga-tamarikiministry-for-children-order-2017.md) of the State Sector (Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/300).
 - Schedule 1 Ministry for Women: inserted, on 1 December 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 - Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
@@ -3728,6 +3728,7 @@ The Treasury
 - Schedule 1 New Zealand Security Intelligence Service: inserted, on 28 September 2017, by [section 332](../2017/10-intelligence-and-security-act-2017.md#DLM6921470) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 1 New Zealand Tourism Department: repealed, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Schedule 1 Office of Youth Affairs: repealed, on 7 May 1999, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/47-state-sector-amendment-act-1999.md) of the State Sector Amendment Act 1999 (1999 No 47).
+- Schedule 1 Oranga Tamariki—Ministry for Children: inserted, on 18 January 2018, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/300-state-sector-oranga-tamarikiministry-for-children-order-2017.md) of the State Sector (Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/300).
 - Schedule 1 Public Trust Office: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 State Insurance Office: repealed, on 28 June 1990, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Statistics New Zealand: inserted, on 15 December 1994, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
@@ -4228,15 +4229,21 @@ The Treasury
 
 see section 2
 
+<a id="LMS6069"></a>
+
 #### 1 Title
 
 (1) This Act is the [State Sector Amendment Act (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md).
 
 (2) In this Act, the State Sector Act 1988 is called “the principal Act”.
 
+<a id="LMS6070"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 25 January 2005.
+
+<a id="LMS6071"></a>
 
 #### 16 New sections 84 to 84B substituted
 
@@ -4261,13 +4268,19 @@ Pursuant to sections 30A and 30K of the State Sector Act 1988, His Excellency th
 
 **Order**
 
+<a id="LMS6072"></a>
+
 #### 1 Title
 
 This order is the [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109).
 
+<a id="LMS6073"></a>
+
 #### 2 Commencement
 
 This order comes into force on 30 April 2012.
+
+<a id="LMS6074"></a>
 
 #### 4 Application of consequential changes to references provisions
 
@@ -4291,9 +4304,13 @@ Pursuant to sections 30A, 30C, and 30K of the State Sector Act 1988, His Excelle
 
 **Order**
 
+<a id="LMS6075"></a>
+
 #### 1 Title
 
 This order is the [State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md).
+
+<a id="LMS6076"></a>
 
 #### 2 Commencement
 
@@ -4301,13 +4318,19 @@ This order is the [State Sector (Ministry of Business, Innovation, and Employmen
 
 (2) The rest of this order comes into force on 1 July 2012.
 
+<a id="LMS6077"></a>
+
 #### 5 Application of employee provisions
 
 Sections 30E to 30G of the State Sector Act 1988 apply to the transfer of the functions of the former departments and ministries to the Ministry of Business, Innovation, and Employment.
 
+<a id="LMS6078"></a>
+
 #### 6 Application of consequential changes to references provisions
 
 Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period of 24 months, beginning on 1 July 2012 and ending on 30 June 2014, after the transfer of the functions of the former departments and ministries to the Ministry of Business, Innovation, and Employment.
+
+<a id="LMS6079"></a>
 
 #### 7 Transitional provision relating to 2012 Budget documents
 
@@ -4341,13 +4364,19 @@ Pursuant to sections 30A, 30C, 30K, and 61AB of the State Sector Act 1988, His E
 
 **Order**
 
+<a id="LMS6080"></a>
+
 #### 1 Title
 
 This order is the [State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md).
 
+<a id="LMS6081"></a>
+
 #### 2 Commencement
 
 This order comes into force on 1 February 2015.
+
+<a id="LMS6082"></a>
 
 #### 3 State Sector Act 1988 amended
 
@@ -4375,13 +4404,19 @@ Pursuant to sections 30A and 30K of the State Sector Act 1988, His Excellency th
 
 **Order**
 
+<a id="LMS6083"></a>
+
 #### 1 Title
 
 This order is the [State Sector (Ministry for Pacific Peoples) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md).
 
+<a id="LMS6084"></a>
+
 #### 2 Commencement
 
 This order comes into force on 1 December 2015.
+
+<a id="LMS6085"></a>
 
 #### 4 Application of consequential changes to reference provisions
 
@@ -4405,13 +4440,19 @@ Pursuant to sections 30A and 30K of the State Sector Act 1988, His Excellency th
 
 **Order**
 
+<a id="LMS6086"></a>
+
 #### 1 Title
 
 This order is the [State Sector (Ministry for Women) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md).
 
+<a id="LMS6087"></a>
+
 #### 2 Commencement
 
 This order comes into force on 1 December 2015.
+
+<a id="LMS6088"></a>
 
 #### 4 Application of consequential changes to reference provisions
 
@@ -4435,13 +4476,19 @@ This order is made under sections 30A and 30K of the State Sector Act 1988 on th
 
 **Order**
 
+<a id="LMS6089"></a>
+
 #### 1 Title
 
 This order is the [State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md).
 
+<a id="LMS6090"></a>
+
 #### 2 Commencement
 
 This order comes into force on 1 April 2017.
+
+<a id="LMS6091"></a>
 
 #### 4 Application of consequential changes to reference provisions
 
@@ -4469,6 +4516,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[State Sector (Oranga Tamariki—Ministry for Children) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/300-state-sector-oranga-tamarikiministry-for-children-order-2017.md) (LI 2017/300)
+
 Statutes Repeal Act 2017 (2017 No 23): [sections 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md), [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
@@ -4480,8 +4529,6 @@ Intelligence and Security Act 2017 (2017 No 10): [sections 331](../2017/10-intel
 Statutes Amendment Act 2016 (2016 No 104): [Part 27](../2016/104-statutes-amendment-act-2016.md#DLM6623899)
 
 Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
-
-[State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md) (LI 2016/177)
 
 [State Sector (Ministry for Women) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) (LI 2015/245)
 
