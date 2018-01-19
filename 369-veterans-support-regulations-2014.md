@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-01-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 19 January 2018
 
 Jerry Mateparae, Governor-General
 
@@ -53,7 +53,7 @@ These regulations come into force on 7 December 2014.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772)
+**Act** means the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772)
 
 **public transport** means scheduled public transport (for example, by ferry, bus, or train) but excludes air transport.
 
@@ -265,7 +265,7 @@ The following organs are paired organs for the purposes of [section 20](../../..
 
 #### 15A Formula for indexation under section 30 of Act
 
-(1) This regulation sets out the formula for the indexation of the amounts described in [section 30(1)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772) of the Act.
+(1) This regulation sets out the formula for the indexation of the amounts described in [section 30(1)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639033) of the Act.
 
 (2) The formula is as follows:
 
@@ -1534,7 +1534,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | **Condition** | **Number**<br>**Reasonable hypothesis** | **Balance of probabilities** |
 | --- | --- | --- |
 | accidental hypothermia | 17/2010 | 18/2010 |
-| accommodation disorder | 5/2009 | 6/2009 |
+| accommodation disorder | 38/2017 | 39/2017 |
 | Achilles tendinopathy and bursitis | 96/2015 | 97/2015 |
 | acoustic neuroma | 29/2011 | 30/2011 |
 | acquired cataract | 87/2016 | 88/2016 |
@@ -1551,7 +1551,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | adjustment disorder | 23/2016 | 24/2016 |
 | adrenal insufficiency | 74/2009 | 75/2009 |
 | albinism | 20/2015 | 21/2015 |
-| alcohol use disorder | 1/2009 | 2/2009 |
+| alcohol use disorder | 48/2017 | 49/2017 |
 | allergic contact dermatitis | 112/2011 | 113/2011 |
 | allergic rhinitis | 22/2014 | 23/2014 |
 | alpha-1 antitrypsin deficiency | 29/2015 | 30/2015 |
@@ -1576,13 +1576,14 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | autosomal dominant polycystic kidney disease | 39/2015 | 40/2015 |
 | Barrett’s oesophagus | 67/2016 | 68/2016 |
 | benign neoplasm of the eye and adnexa | 41/2016 | 42/2016 |
+| benign paroxysmal positional vertigo | 56/2017 | 57/2017 |
 | benign prostatic hyperplasia | 17/2016 | 18/2016 |
 | bipolar disorder | 27/2009 | 28/2009 |
 | blepharitis | 63/2010 | 64/2010 |
-| bronchiectasis | 17/2009 | 18/2009 |
+| bronchiectasis | 30/2017 | 31/2017 |
 | bronchiolitis obliterans organising pneumonia | 62/2009 | 63/2009 |
 | bruxism | 91/2016 | 92/2016 |
-| cardiac myxoma | 11/2009 | 12/2009 |
+| cardiac myxoma | 32/2017 | 33/2017 |
 | cardiomyopathy | 85/2015 | 86/2015 |
 | carotid arterial disease | 37/2012 | 38/2012 |
 | carpal tunnel syndrome | 7/2013 | 8/2013 |
@@ -1645,6 +1646,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | extrinsic allergic alveolitis | 87/2011 | 88/2011 |
 | familial adenomatous polyposis | 39/2013 | 40/2013 |
 | female sexual dysfunction | 95/2016 | 96/2016 |
+| femoroacetabular impingement syndrome | 42/2017 | 43/2017 |
 | fibromuscular dysplasia | 79/2016 | 80/2016 |
 | fibromyalgia | 13/2014 | 14/2014 |
 | fibrosing interstitial lung disease | 53/2013 | 54/2013 |
@@ -1688,10 +1690,11 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hypothyroidism | 29/2013 | 30/2013 |
 | iliotibial band syndrome | 34/2010 | 35/2010 |
 | immersion foot | 25/2009 | 26/2009 |
+| immersion pulmonary oedema | 34/2017 | 35/2017 |
 | immune thrombocytopaenic purpura | 72/2008 | 73/2008 |
 | incisional hernia | 73/2016 | 74/2016 |
 | inflammatory bowel disease | 19/2012 | 20/2012 |
-| influenza | 58/2009 | 59/2009 |
+| influenza | 44/2017 | 45/2017 |
 | ingrowing nail | 106/2015 | 107/2015 |
 | inguinal hernia | 5/2013 | 6/2013 |
 | internal derangement of the knee | 51/2010 | 52/2010 |
@@ -1701,7 +1704,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | ischaemic heart disease | 1/2016 | 2/2016 |
 | joint instability | 32/2010 | 33/2010 |
 | Kaposi's sarcoma | 9/2011 | 10/2011 |
-| labral tear | 94/2010 | 95/2010 |
+| labral tear | 36/2017 | 37/2017 |
 | leptospirosis | 94/2014 | 95/2014 |
 | lipoma | 100/2015 | 101/2015 |
 | localised sclerosis | 66/2009 | 67/2009 |
@@ -1709,7 +1712,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | lumbar spondylosis | 62/2014 | 63/2014 |
 | Lyme disease | 25/2016 | 26/2016 |
 | macular degeneration | 13/2009 | 14/2009 |
-| malaria | 60/2009 | 61/2009 |
+| malaria | 46/2017 | 47/2017 |
 | malignant melanoma of the skin | 102/2015 | 103/2015 |
 | malignant neoplasm of bone and articular cartilage | 106/2011 | 107/2011 |
 | malignant neoplasm of the anus and anal canal | 51/2013 | 52/2013 |
@@ -1797,6 +1800,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | polyarteritis nodosa | 11/2011 | 12/2011 |
 | polycythaemia vera | 11/2013 | 12/2013 |
 | polymyalgia rheumatica | 19/2016 | 20/2016 |
+| popliteal entrapment syndrome | 54/2017 | 55/2017 |
 | porphyria cutanea tarda | 43/2012 | 44/2012 |
 | posttraumatic stress disorder | 82/2014 | 83/2014 |
 | presbyopia | 22/2017 | 23/2017 |
@@ -1814,7 +1818,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | restless legs syndrome | 20/2014 | 21/2014 |
 | retinal vascular occlusive disease | 83/2011 | 84/2011 |
 | rheumatic heart disease | 19/2011 | 20/2011 |
-| rheumatoid arthritis | 68/2008 | 69/2008 |
+| rheumatoid arthritis | 50/2017 | 51/2017 |
 | Ross River virus infection | 90/2010 | 91/2010 |
 | rotator cuff syndrome | 100/2014 | 101/2014 |
 | sarcoidosis | 59/2016 | 60/2016 |
@@ -1827,7 +1831,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | sensorineural hearing loss | 5/2011 | 6/2011 |
 | shin splints | 9/2015 | 10/2015 |
 | sick sinus syndrome | 15/2014 | 16/2014 |
-| sickle-cell disorder | 43/2008 | 44/2008 |
+| sickle-cell disorder | 40/2017 | 41/2017 |
 | sinus barotrauma | 49/2010 | 50/2010 |
 | sinusitis | 09/2010 | 10/2010 |
 | sleep apnoea | 41/2013 | 42/2013 |
@@ -1850,9 +1854,10 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | systemic sclerosis | 64/2009 | 65/2009 |
 | tension-type headache | 1/2010 | 2/2010 |
 | thoracic spondylosis | 64/2014 | 65/2014 |
-| thromboangiitis obliterans | 7/2009 | 8/2009 |
+| thromboangiitis obliterans | 28/2017 | 29/2017 |
 | tinea | 11/2015 | 12/2015 |
 | tinnitus | 33/2012 | 34/2012 |
+| tooth wear | 52/2017 | 53/2017 |
 | toxic maculopathy | 39/2009 | 40/2009 |
 | trigeminal neuralgia | 77/2015 | 78/2015 |
 | trigeminal neuropathy | 79/2015 | 80/2015 |
@@ -1868,6 +1873,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 19 January 2018, by [regulation 4(1)](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510008) of the Veterans' Support Amendment Regulations (No 4) 2017 (LI 2017/310).
+- Schedule 1: amended, on 19 January 2018, by [regulation 4(2)](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510008) of the Veterans' Support Amendment Regulations (No 4) 2017 (LI 2017/310).
 - Schedule 1: amended, on 1 September 2017, by [regulation 4(1)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
 - Schedule 1: amended, on 1 September 2017, by [regulation 4(2)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
 - Schedule 1: amended, on 1 September 2017, by [regulation 4(3)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
@@ -2335,9 +2342,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Veterans’ Support Amendment Regulations (No 3) 2017](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359388) (LI 2017/179)
+[Veterans' Support Amendment Regulations (No 4) 2017](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510000) (LI 2017/310)
 
-[Veterans’ Support Amendment Regulations (No 2) 2017](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239611) (LI 2017/87)
+[Veterans' Support Amendment Regulations (No 3) 2017](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359388) (LI 2017/179)
+
+[Veterans' Support Amendment Regulations (No 2) 2017](../2017/87-veterans-support-amendment-regulations-no-2-2017.md#DLM7239611) (LI 2017/87)
 
 [Veterans' Support Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) (LI 2017/37)
 
