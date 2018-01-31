@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2017-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2017
+**Version as at:** 31 January 2018
 
 Denis Blundell, Governor-General
 
@@ -411,7 +411,7 @@ provided that the Director-General may, at his or her discretion, remit the whol
 
 #### 12A Authority for designated prescriber nurses, designated prescriber pharmacists, midwives, and nurse practitioners to prescribe certain controlled drugs
 
-(1) For the purposes of [section 8(2A)(a)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act,—
+(1) For the purposes of [section 8(1)(m)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Act,—
 
 - (a) a designated prescriber nurse is authorised by this regulation to prescribe a controlled drug specified in [Schedule 1A](#DLM56100):
 - (b) a designated prescriber pharmacist is authorised by this regulation to prescribe a controlled drug specified in [Schedule 1B](#DLM5461161):
@@ -429,6 +429,7 @@ provided that the Director-General may, at his or her discretion, remit the whol
 <details><summary>Amendment history</summary>
 
 - Regulation 12A: replaced, on 1 July 2014, by [regulation 6](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156050) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 12A(1): amended, on 31 January 2018, by [section 8(2)](../../../act/public/2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984433) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 
 </details>
 
@@ -972,7 +973,7 @@ provided that a room shall be deemed to be attended—
 
 (1A) However, subclause (1) does not apply in respect of a prescription for the supply of a CBD product.
 
-(2) Notwithstanding subclause (1), a prescription for the supply of methadone given by a medical practitioner working in a place for the time being specified by the Minister under [section 24(7)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act may also be in any paper form approved by the Director-General.
+(2) Notwithstanding subclause (1), a prescription for the supply of methadone given by a medical practitioner, nurse practitioner, or designated prescriber nurse working in a place for the time being specified by the Minister under [section 24(7)(b)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436475) of the Act may also be in any paper form approved by the Director-General.
 
 (3) Every prescription for the supply of a Class C controlled drug, not being a specified Class C controlled drug, must be on paper and in handwriting, in print, or both.
 
@@ -1015,6 +1016,7 @@ provided that a room shall be deemed to be attended—
 
 - Regulation 29: replaced, on 1 July 2014, by [regulation 9](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156056) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 29(1A): inserted, on 7 September 2017, by [regulation 8](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371415) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
+- Regulation 29(2): amended, on 31 January 2018, by [section 8(3)](../../../act/public/2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984433) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 
 </details>
 
@@ -1734,6 +1736,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Misuse of Drugs Amendment Regulations 2017](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371400) (LI 2017/198)
 
+Misuse of Drugs Amendment Act 2016 (2016 No 80): [section 8](../../../act/public/2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984433)
+
 [Misuse of Drugs Amendment Regulations (No 2) 2016](../2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md#DLM6918614) (LI 2016/185)
 
 [Misuse of Drugs Amendment Regulations 2016](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870415) (LI 2016/139)
@@ -1752,7 +1756,7 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72
 
 Veterinarians Act 2005 (2005 No 126): [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659)
 
-[Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287552) 2004 (SR 2004/315)
+[Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287552) (SR 2004/315)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
