@@ -9,9 +9,9 @@ assent: "1964-11-17"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2016
+**Version as at:** 31 January 2018
 
 **Assent:** 18 November 1964
 
@@ -45,6 +45,8 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 
 **cemetery** means any land held, taken, purchased, acquired, set apart, dedicated, or reserved, under the provisions of any Act or before the commencement of this Act, exclusively for the burial of the dead generally, and, where the context so permits, includes a closed cemetery
 
+**certificate of cause of death**, in relation to a death or a body, means a certificate referred to in [section 46B](#DLM1806631) or [46C](#DLM1806636) relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
+
 **closed cemetery** means a cemetery which has been closed by a closing order and **closed burial ground** has a corresponding meaning
 
 **closing order** means an order made under paragraph (a) of subsection (1) of [section 41](#DLM355804) before 1 January 1969, or a notice published under that paragraph after that date, or an Order in Council made under any corresponding former provision
@@ -63,25 +65,28 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 
 **disposal** includes burial and cremation
 
-**doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
-
-**doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in [section 46B](#DLM1806631) or [46C](#DLM1806636) relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
-
 **financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
 **funeral director** means a person whose business is or includes disposing of bodies
 
 **generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
-**give a doctor's certificate**, in relation to a person's death, means complete and sign a doctor's certificate and give it to the person having charge of the person's body
+**give a certificate of cause of death**, in relation to a person's death, means complete and sign a certificate of cause of death and give it to the person having charge of the person's body
 
 **guardian** means a person appointed to be a guardian under [section 14](#DLM355457)
+
+**health practitioner** has the same meaning as in [section 5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **manager** means the manager of a denominational burial ground
 
 **Maori burial ground** means any land set apart for the purposes of a burial ground under section 439 of the Maori Affairs Act 1953 or any corresponding former provision
+
+**medical practitioner** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
+- (b) holds a current practising certificate
 
 **midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
@@ -90,6 +95,11 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 **monument** includes any tombstone, headstone, memorial, kerbing, or other erection
 
 **non-GAAP standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**nurse practitioner** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
+- (b) holds a current practising certificate
 
 **private burial ground** means a parcel of land declared to be a private burial ground under the provisions of the Cemeteries Amendment Act 1912
 
@@ -111,20 +121,25 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **certificate of cause of death**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **closing order**: amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 2(1) **coroner's authorisation**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) **corporation**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **dead foetus**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) **disposal**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 2(1) **doctor**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **doctor's certificate**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) **doctor**: repealed, on 31 January 2018, by [section 4(1)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) **doctor's certificate**: repealed, on 31 January 2018, by [section 4(1)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **funeral director**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 2(1) **give a doctor's certificate**: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) **give a certificate of cause of death**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) **give a doctor's certificate**: repealed, on 31 January 2018, by [section 4(1)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) **health practitioner**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **medical practitioner**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **non-GAAP standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **nurse practitioner**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) **specified not-for-profit entity**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **stillborn child**: substituted, on 28 July 1997, by [section 2](../1997/36-burial-and-cremation-amendment-act-1997.md#DLM409971) of the Burial and Cremation Amendment Act 1997 (1997 No 36).
 - Section 2(1) **stillborn child**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -969,17 +984,20 @@ provided that nothing in this subsection shall compel the burial in a denominati
 
 <a id="DLM1806626"></a>
 
-#### 46AA Doctor's certificate or coroner's authorisation required before body disposed of
+#### 46AA Certificate of cause of death or coroner's authorisation required before body disposed of
 
-(1) A body must not be buried, cremated, or otherwise disposed of unless the person in charge of the disposal has obtained a doctor's certificate or a coroner's authorisation.
+(1) A body must not be buried, cremated, or otherwise disposed of unless the person in charge of the disposal has been given—
 
-(2) The person in charge of the disposal must send a copy of the doctor's certificate or coroner's authorisation to the department administering this Act.
+- (a) a certificate of cause of death; or
+- (b) a coroner's authorisation.
+
+(2) After receiving under subsection (1) a certificate of cause of death or coroner's authorisation, the person in charge of the disposal must send a copy of that certificate or authorisation to the department that administers this Act.
 
 (3) This section is subject to [section 46A](#DLM355846).
 
 <details><summary>Amendment history</summary>
 
-- Section 46AA: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 46AA: replaced, on 31 January 2018, by [section 5](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983822) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 
 </details>
 
@@ -990,11 +1008,11 @@ provided that nothing in this subsection shall compel the burial in a denominati
 (1) A stillborn child must not be buried, cremated, or otherwise disposed of unless the person in charge of the disposal has obtained—
 
 - (a) a written certificate relating to the cause of the stillbirth signed—
-  - (i) by a doctor who was present at the birth or examined the child after birth; or
-  - (ii) if no doctor was present at the birth or examined the child after birth, by a midwife; or
+  - (i) by a medical practitioner who was present at the birth or examined the child after birth; or
+  - (ii) if no medical practitioner was present at the birth or examined the child after birth, by a midwife; or
 - (b) a statutory declaration, made by the person or one of the persons required under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) to notify the birth, to the effect that the child was born dead, and that—
-  - (i) no doctor or midwife was present at the birth; or
-  - (ii) it is impossible to obtain a certificate under paragraph (a) from a doctor or midwife present at the birth; or
+  - (i) no medical practitioner or midwife was present at the birth; or
+  - (ii) it is impossible to obtain a certificate under paragraph (a) from a medical practitioner or midwife present at the birth; or
 - (c) a coroner's authorisation.
 
 (2) The person in charge of the disposal must send a copy of the certificate, statutory declaration, or coroner's authorisation to the department administering this Act.
@@ -1002,70 +1020,73 @@ provided that nothing in this subsection shall compel the burial in a denominati
 <details><summary>Amendment history</summary>
 
 - Section 46A: substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 46A(1)(a)(i): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46A(1)(a)(ii): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46A(1)(b)(i): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46A(1)(b)(ii): amended, on 31 January 2018, by [section 6](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983824) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 
 </details>
 
 <a id="DLM1806631"></a>
 
-#### 46B Doctor's certificate in relation to illness
+#### 46B Certificate of cause of death in relation to illness
 
-(1) Subsections (2) and (3) apply if a person dies after an illness.
+(1) This section applies if a person dies after an illness.
 
-(2) A doctor who attended the person during the illness must, if (and only if) satisfied that the person's death was a natural consequence of the illness, give a doctor's certificate for the death immediately after the doctor learns of the death.
+(2) A medical practitioner or a nurse practitioner who attended the person during the illness must, immediately after learning of the person’s death, give a certificate of cause of death for the person’s death if the practitioner—
 
-(3) However, a doctor other than a doctor who attended the person during the illness may give a doctor's certificate for the death if (and only if) satisfied that the person's death was a natural consequence of the illness and that—
+- (a) is satisfied that the person’s death was a natural consequence of the illness; and
+- (b) has taken reasonable steps to consult with any health practitioner known to have subsequently attended the person during the person’s illness.
 
-- (a) the doctor who last attended the person during the illness is unavailable; or
-- (b) less than 24 hours has passed since the death, and the doctor who last attended the person during the illness is unlikely to be able to give a doctor's certificate for the death within 24 hours after the death; or
-- (c) 24 hours or a longer period has passed since the death, and the doctor who last attended the person during the illness has not given a doctor's certificate for the death.
+(3) Any other medical practitioner or nurse practitioner may give a certificate of cause of death for the person's death if (and only if) the practitioner is satisfied that the person's death was a natural consequence of the illness and—
 
-(4) Subsection (3)(b) and (c) do not apply if the doctor who last attended the person during the illness has refused to give a doctor's certificate for the death because that doctor was not satisfied, or was not yet satisfied, that the death was a natural consequence of the illness.
+- (a) a medical practitioner or nurse practitioner who attended the person during the person’s illness is unavailable; or
+- (b) less than 24 hours has passed since the death, and a medical practitioner or nurse practitioner who attended the person during the person’s illness is unlikely to be able to give a certificate of cause of death for the person's death within 24 hours after the death; or
+- (c) at least 24 hours have passed since the person's death, and a medical practitioner or nurse practitioner who attended the person during the person’s illness has not given a certificate of cause of death for the person's death.
 
-(5) A doctor must not give a doctor's certificate under subsection (2) or (3) if the death—
+(4) Subsection (3)(b) and (c) does not apply if a medical practitioner or nurse practitioner who attended the person during the person’s illness has refused to give a certificate of cause of death for the person's death because the practitioner was not satisfied, or was not yet satisfied, that the death was a natural consequence of the illness.
 
-- (a) must be reported to the New Zealand Police because [section 14](../2006/38-coroners-act-2006.md#DLM377533) (except subsection (2)(f)) of the Coroners Act 2006 applies; or
-- (b) has been reported to a coroner under [section 15(2)](../2006/38-coroners-act-2006.md#DLM377534) of that Act.
+(5) A medical practitioner or nurse practitioner must not give a certificate of cause of death under subsection (3) unless the practitioner—
 
-(6) A doctor may give a doctor's certificate despite subsection (5) if a coroner has decided not to open an inquiry into the death.
+- (a) has regard to the medical records relating to the person concerned of the health practitioner who last attended the person during the illness; and
+- (b) has regard to the circumstances of the person's death; and
+- (c) has examined the person's body.
 
-(7) A doctor who must give a doctor's certificate under subsection (2), but knows that since he or she attended the person concerned some other doctor attended the person, must not give the certificate without taking all reasonable steps to consult the other doctor.
+(6) A certificate of cause of death must not be given under subsection (2) or (3) if—
 
-(8) A doctor must not give a doctor's certificate under subsection (3) unless the doctor has—
-
-- (a) had regard to the medical records relating to the person concerned of the doctor who last attended the person during the illness; and
-- (b) had regard to the circumstances of the person's death; and
-- (c) examined the person's body.
-
-1995 No 16 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+- (a) the death—
+  - (i) must be reported to the New Zealand Police because [section 13](../2006/38-coroners-act-2006.md#DLM377532) (except subsection (1)(b)) of the Coroners Act 2006 applies; or
+  - (ii) has been reported to a coroner under [section 15(2)](../2006/38-coroners-act-2006.md#DLM377534) of that Act; and
+- (b) the coroner has decided to open an inquiry into the death.
 
 <details><summary>Amendment history</summary>
 
-- Section 46B: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 46B(5)(a): amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 46B: replaced, on 31 January 2018, by [section 7](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983825) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 
 </details>
 
 <a id="DLM1806636"></a>
 
-#### 46C Doctor's certificate in relation to accidents to elderly persons
+#### 46C Certificate of cause of death in relation to accidents to persons aged 70 years or more
 
-(1) A doctor may give a doctor's certificate for the death of a person even though a death may have been reported to the New Zealand Police under [section 13](../2006/38-coroners-act-2006.md#DLM377532) of the Coroners Act 2006 if the person was 70 years of age or older and, in the opinion of the doctor,—
+(1) This section applies if a person of or over the age of 70 years dies (the **deceased**) and, in the opinion of a medical practitioner or nurse practitioner,—
 
 - (a) the death was caused by injuries, or injuries contributed substantially to it; and
 - (b) the injuries were caused by an accident; and
-- (c) the injuries, the accident, or both arose principally by virtue of infirmities that were attributes of the person's age; and
+- (c) the injuries, the accident, or both arose principally by virtue of infirmities that were attributes of the deceased’s age; and
 - (d) the accident was not suspicious or unusual; and
 - (e) the accident was not caused by an act or omission of any other person; and
 - (f) except to the extent that the death involved injury by accident, it was not violent, unnatural, or in some way a death in respect of which the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) requires an inquiry to be conducted.
 
-(2) If a doctor is aware that a death has been reported to a coroner under [section 15(2)](../2006/38-coroners-act-2006.md#DLM377534) of the Coroners Act 2006, the doctor must not give a doctor's certificate under subsection (1) without first obtaining the agreement of the designated coroner.
+(2) A medical practitioner or nurse practitioner may give a certificate of cause of death for the deceased.
 
-1995 No 16 [s 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+(3) Subsection (2) applies even though the death may have been reported to the New Zealand Police under [section 14](../2006/38-coroners-act-2006.md#DLM377533) of the Coroners Act 2006.
+
+(4) However, if the medical practitioner or nurse practitioner is aware that the death has been reported to a coroner under [section 15(2)](../2006/38-coroners-act-2006.md#DLM377534) of the Coroners Act 2006, the practitioner must not give a certificate of cause of death under subsection (2) without first obtaining the agreement of the designated coroner.
 
 <details><summary>Amendment history</summary>
 
-- Section 46C: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 46C(1): amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 46C: replaced, on 31 January 2018, by [section 8](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983827) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 
 </details>
 
@@ -1110,7 +1131,7 @@ To avoid doubt, the Crown is not liable for the costs incurred by a person in su
 
 (1) A person having charge of a body must not transfer charge of it to another person unless he or she first—
 
-- (a) gives the other person a doctor's certificate or coroner's authorisation; and
+- (a) gives the other person a certificate of cause of death or coroner's authorisation; and
 - (b) gets from the other person a notice, in the standard form, taking responsibility for notifying a Registrar under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935))—
   - (i) taking responsibility for disposing of the body; and
   - (ii) describing (with enough detail to enable it to be identified) the place where the other person intends to dispose of the body.
@@ -1123,9 +1144,9 @@ To avoid doubt, the Crown is not liable for the costs incurred by a person in su
   - (ii) a doctor who has been directed by a coroner to perform a post-mortem of the body; or
   - (iii) the occupier of a hospital.
 
-(3) Nevertheless, if a person has a doctor's certificate or coroner's authorisation at the time that he or she transfers charge of a body to another person, he or she must give the certificate or authorisation to the other person.
+(3) Nevertheless, if a person has a certificate of cause of death or coroner's authorisation at the time that he or she transfers charge of a body to another person, he or she must give the certificate or authorisation to the other person.
 
-(4) A person must not take charge of a body for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935), or removal from New Zealand for disposal outside New Zealand, without first obtaining a doctor's certificate or coroner's authorisation.
+(4) A person must not take charge of a body for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935), or removal from New Zealand for disposal outside New Zealand, without first obtaining a certificate of cause of death or coroner's authorisation.
 
 (5) In this section, **standard form** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
@@ -1134,7 +1155,10 @@ To avoid doubt, the Crown is not liable for the costs incurred by a person in su
 <details><summary>Amendment history</summary>
 
 - Section 46F: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 46F(1)(a): amended, on 31 January 2018, by [section 9](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983830) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 46F(2)(b)(i): amended, on 24 January 2009, by [section 130(2)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 46F(3): amended, on 31 January 2018, by [section 9](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983830) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 46F(4): amended, on 31 January 2018, by [section 9](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983830) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 
 </details>
 
@@ -1205,7 +1229,7 @@ provided that every Justice, before signing any such order, shall satisfy himsel
 
 (1) It shall not be lawful to remove from its burial place any body, or the remains of any body, buried in any cemetery, Maori burial ground, or other burial ground or place of burial, without licence under the hand of the Minister, and except in accordance with such conditions as he may prescribe.
 
-(2) There shall be payable in respect of every licence issued under subsection (1), such fee as may be prescribed in that behalf by the Governor-General by [Order in Council](../../../secondary-legislation/pco-drafted/1991/17-exhumation-licence-fee-order-1991.md#DLM145250):
+(2) There shall be payable in respect of every licence issued under subsection (1), such fee as may be prescribed in that behalf by the Governor-General by Order in Council:
 
 provided that the Minister may, if he thinks fit, in any case waive payment of the whole or part of the fee.
 
@@ -1264,13 +1288,14 @@ provided that the Minister may, if he thinks fit, in any case waive payment of t
 
 <a id="DLM1806660"></a>
 
-#### 54AA Offences concerning doctor's certificate or certificate relating to stillbirth
+#### 54AA Offences concerning certificate of cause of death or certificate relating to stillbirth
 
 A person who contravenes or fails to comply with [section 46AA](#DLM1806626) or [46A](#DLM355846) commits an offence and is liable, on conviction, to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 54AA: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 54AA heading: amended, on 31 January 2018, by [section 10](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983831) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 54AA: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1536,7 +1561,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Coroners Amendment Act 2016 (2016 No 29): [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542)
+[Burial and Cremation Amendment Act 2016](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983800) (2016 No 74)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
@@ -1544,7 +1569,7 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Policing Act 2008 (2008 No 72): [130(2)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [section 130(2)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
