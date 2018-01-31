@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 31 January 2018
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -25,7 +25,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry for Vulnerable Children, Oranga Tamariki.
+This Act is administered by the Oranga Tamariki—Ministry for Children.
 
 <details><summary>Amendment history</summary>
 
@@ -115,7 +115,7 @@ Title
 **enforcement officer** means—
 
 - (a) any constable:
-- (b) an enforcement officer (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the Land Transport Act 1998):
+- (b) an enforcement officer (as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998):
 - (c) any person acting in the course of their official duties (being duties that consist of or include the detection, investigation, or prosecution of offences) as an officer or employee of—
   - (i) the Public Service (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); or
   - (ii) a local authority
@@ -138,6 +138,10 @@ Title
 
 **guardianship** has the meaning given to it by [section 15](../2004/90-care-of-children-act-2004.md#DLM317411) of the Care of Children Act 2004; and **guardian** has a corresponding meaning, and includes, without limitation, a person who is a guardian by virtue of this Act
 
+**health practitioner** has the same meaning as in [section 5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
+**hospital** has the same meaning as in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+
 **iwi social service** means any incorporated body approved by the chief executive as an iwi social service pursuant to [section 396(1)](#DLM154552)
 
 **lay advocate** does not include any person who is a barrister or solicitor
@@ -157,8 +161,6 @@ Title
   - (i) appointed as a guardian of the child or young person under [section 27](../2004/90-care-of-children-act-2004.md#DLM317444) of the Care of Children Act 2004, where that appointment was made in substitution for an order under [section 78](#DLM150069), [101](#DLM150420), or [110](#DLM150441) of this Act, or for an agreement under [section 140](#DLM151026) of this Act; and
   - (ii) who has the day-to-day care of the child or young person pursuant to a parenting order made under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004 or because there is no other guardian who has the day-to-day care of the child or young person
 
-**psychiatric hospital** means a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
-
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
 **residence**—
@@ -167,7 +169,7 @@ Title
 - (b) includes any place of care or treatment, so approved, whether administered by the Crown or not; but
 - (c) does not include—
   - (i) a prison; or
-  - (ii) a psychiatric hospital or a facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577); or
+  - (ii) a hospital or a facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577); or
   - (iii) *\[Repealed\]*
   - (iv) a children's health camp operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development
 
@@ -254,6 +256,8 @@ but nothing in this subsection shall—
 - Section 2(1) **family group conference** paragraph (b): amended, on 8 January 1995, by [section 2(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **guardianship**: amended, on 1 July 2014, by [section 6(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 2(1) **guardianship**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 2(1) **health practitioner**: inserted, on 31 January 2018, by [section 4(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 2(1) **hospital**: inserted, on 31 January 2018, by [section 4(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 2(1) **indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **Iwi Authority**: repealed, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **iwi social service**: inserted, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -263,13 +267,14 @@ but nothing in this subsection shall—
 - Section 2(1) **near relative**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **parent**: replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **permanent caregiver**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 2(1) **psychiatric hospital**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **psychiatric hospital**: repealed, on 31 January 2018, by [section 4(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **purely indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 2010, by [section 5](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581865) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **residence** paragraph (c)(ii): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2(1) **residence** paragraph (c)(ii): amended, on 31 January 2018, by [section 4(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 2(1) **residence** paragraph (c)(iii): repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(iv): amended, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -736,9 +741,16 @@ it is the duty of that court or, as the case requires, that person to ensure tha
 
 <a id="DLM149451"></a>
 
-#### 12 Duty of medical practitioner to minimise distress to child or young person
+#### 12 Duty of health practitioner to minimise distress to child or young person
 
-Every medical practitioner who carries out a medical examination of any child or young person under any provision of this Act shall carry out that examination in a way that causes the least possible distress to the child or young person.
+Every health practitioner who carries out a medical examination of any child or young person under any provision of this Act shall carry out that examination in a way that causes the least possible distress to the child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 heading: amended, on 31 January 2018, by [section 5(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983915) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 12: amended, on 31 January 2018, by [section 5(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983915) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+
+</details>
 
 <a id="DLM149452"></a>
 
@@ -1739,7 +1751,7 @@ whichever first occurs.
 - (a) that there are reasonable grounds for suspecting that a child or young person is suffering ill-treatment, abuse, neglect, deprivation, or serious harm; and
 - (b) that it is expedient that a medical examination of that child or young person be carried out for the purpose of determining whether that suspicion is well-founded,—
 
-the court may order the child or young person to attend for a medical examination by a medical practitioner.
+the court may order the child or young person to attend for a medical examination by a health practitioner whom the court considers qualified for the purpose.
 
 (2) An application for an order under subsection (1) may be made by the chief executive or a constable.
 
@@ -1753,6 +1765,7 @@ the court may order the child or young person to attend for a medical examinatio
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1): amended, on 31 January 2018, by [section 6](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983916) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 49(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 49(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 49(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1780,14 +1793,21 @@ Any order under [section 49](#DLM150027) may be made on such terms and condition
 
 <a id="DLM150031"></a>
 
-#### 52 Medical practitioner to prepare report on examination
+#### 52 Health practitioner to prepare report on examination
 
-(1) Every medical practitioner who carries out a medical examination of a child or young person pursuant to an order under [section 49](#DLM150027) shall forthwith prepare a written report of the results of that examination and shall supply that report to the court.
+(1) Every health practitioner who carries out a medical examination of a child or young person pursuant to an order under [section 49](#DLM150027) shall forthwith prepare a written report of the results of that examination and shall supply that report to the court.
 
 (2) A copy of every report supplied to the court pursuant to subsection (1) shall be given by the Registrar to—
 
 - (a) every person entitled to appear and be heard on the application to which the report relates:
 - (b) any other person whom the court considers has a proper interest in receiving a copy of the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 52 heading: amended, on 31 January 2018, by [section 7(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983917) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 52(1): amended, on 31 January 2018, by [section 7(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983917) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+
+</details>
 
 <a id="DLM150032"></a>
 
@@ -1798,16 +1818,18 @@ Any order under [section 49](#DLM150027) may be made on such terms and condition
 - (a) in respect of whom a warrant has been issued under [section 39](#DLM150002); or
 - (b) who is placed in the custody of the chief executive under that section or under [section 40](#DLM150005) or [section 42](#DLM150010).
 
-(2) The chief executive may, with the consent of any parent or guardian of the child or young person, arrange for any child or young person to whom this section applies to be medically examined by a medical practitioner.
+(2) The chief executive may, with the consent of any parent or guardian of the child or young person, arrange for any child or young person to whom this section applies to be medically examined by a health practitioner qualified for the purpose.
 
-(3) Where, after making reasonable efforts to do so, the chief executive does not obtain the consent of a parent or guardian of a child or young person to a medical examination under subsection (2), the chief executive may require the child or young person to be medically examined by a medical practitioner.
+(3) Where, after making reasonable efforts to do so, the chief executive does not obtain the consent of a parent or guardian of a child or young person to a medical examination under subsection (2), the chief executive may require the child or young person to be medically examined by a health practitioner qualified for the purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 53 heading: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 53(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 53(2): amended, on 31 January 2018, by [section 8(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983918) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 53(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 53(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 53(3): amended, on 31 January 2018, by [section 8(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983918) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 52(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 53(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -1835,21 +1857,29 @@ Every child or young person who is medically examined under [section 53](#DLM150
 
 (1) No medical examination carried out under [section 53](#DLM150032) shall include any internal examination of the genitals or anus of any child or young person unless—
 
-- (a) the medical practitioner carrying out the examination believes that the child or young person may have been subject to recent physical or sexual abuse involving either or both of those parts of the body; and
+- (a) the health practitioner carrying out the examination believes that the child or young person may have been subject to recent physical or sexual abuse involving either or both of those parts of the body; and
 - (b) the child or young person consents to such an examination of that part of the body.
 
 (2) No medical examination carried out under [section 53](#DLM150032) shall include any medical procedure that involves the administration of a general anaesthetic to the child or young person.
 
 (3) Nothing in subsection (1)(b) requires the consent of any child or young person to any examination if the age or level of maturity of the child or young person makes it impracticable to obtain such consent.
 
+<details><summary>Amendment history</summary>
+
+- Section 55(1)(a): amended, on 31 January 2018, by [section 9](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983919) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+
+</details>
+
 <a id="DLM150037"></a>
 
-#### 56 Medical practitioner to prepare report on examination
+#### 56 Health practitioner to prepare report on examination
 
-Every medical practitioner who carries out a medical examination of a child or young person under [section 53](#DLM150032) shall forthwith prepare a written report of the results of that examination and shall supply that report to the person who arranged or required the examination.
+Every health practitioner who carries out a medical examination of a child or young person under [section 53](#DLM150032) shall forthwith prepare a written report of the results of that examination and shall supply that report to the person who arranged or required the examination.
 
 <details><summary>Amendment history</summary>
 
+- Section 56 heading: amended, on 31 January 2018, by [section 10(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983920) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 56: amended, on 31 January 2018, by [section 10(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983920) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 56: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
@@ -2629,7 +2659,7 @@ Where an order is made under [section 91](#DLM150402) or [section 92](#DLM150405
 
 (1) The court, in making an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing a person or organisation to provide support to a child or young person, may, in its discretion, impose any or all of the following conditions:
 
-- (a) in the case of a child or young person in respect of whom a declaration is made on the ground specified in [section 14(1)(d)](#DLM149457) or [(e)](#DLM149457),—
+- (a) in the case of a child or young person in respect of whom a declaration is made on the ground specified in [section 14(1)(d)](#DLM149457) or (e),—
   - (i) that the child or young person shall not associate with any specified person or with persons of any specified class:
   - (ii) that the child or young person attend and remain at, for such weekday, evening, and weekend hours each week and for such number of months as the court thinks fit, any specified centre that is approved by the department and that conducts educational, recreational, instructional, cultural, or work programmes, or sporting activity, and take part in such activity as may be required by the person in charge of the centre:
   - (iii) in the case of a child in respect of whom a declaration is made on the ground specified in [section 14(1)(e)](#DLM149457), such other conditions as the court thinks fit to reduce the likelihood of further offending by the child:
@@ -4576,13 +4606,13 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 
 #### 179 Further provisions relating to medical, psychiatric, and psychological examinations
 
-(1) Every medical examination carried out under subsection (1) or subsection (2) of [section 178](#DLM151614) shall be carried out by a registered medical practitioner.
+(1) Every medical examination carried out under subsection (1) or subsection (2) of [section 178](#DLM151614) shall be carried out by a health practitioner whom the court considers qualified for the purpose.
 
-(2) Every psychiatric examination carried out under subsection (1) or subsection (2) of [section 178](#DLM151614) shall be carried out by a registered medical practitioner holding a specialist psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry.
+(2) Every psychiatric examination carried out under subsection (1) or subsection (2) of [section 178](#DLM151614) shall be carried out by a health practitioner holding a specialist psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry.
 
 (3) Every psychological examination carried out under subsection (1) or subsection (2) of [section 178](#DLM151614) shall be carried out by—
 
-- (a) a registered medical practitioner holding a psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry; or
+- (a) a health practitioner holding a psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry; or
 - (b) a registered psychologist; or
 - (c) a person appointed by the court for the purpose, being a person whom the court is satisfied—
   - (i) is entitled to practise as a psychologist, or in the speciality of psychological medicine or psychiatry, in that person's country of permanent residence; and
@@ -4597,9 +4627,12 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 
 <details><summary>Amendment history</summary>
 
+- Section 179(1): amended, on 31 January 2018, by [section 11(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983921) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 179(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 179(2): amended, on 31 January 2018, by [section 11(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983921) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 179(3): replaced, on 8 January 1995, by [section 27](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344619) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 179(3)(a): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 179(3)(a): amended, on 31 January 2018, by [section 11(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983921) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 179(4)(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 179(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
@@ -4615,25 +4648,25 @@ Where any person prepares a report pursuant to [section 178](#DLM151614), the fe
 
 <a id="DLM151622"></a>
 
-#### 181 Court may order examination to be carried out in psychiatric hospital
+#### 181 Court may order examination to be carried out in hospital
 
 (1) If, at any stage of the hearing of any proceedings under [Part 2](#DLM149452),—
 
-- (a) 2 medical practitioners have certified or given evidence that a psychiatric assessment of any child of or over the age of 10 years, or of any young person to whom the proceedings relate, should be obtained, and it appears to the court that it would not be practicable for such assessment to be carried out outside a psychiatric hospital; or
-- (b) 2 psychiatric reports (whether obtained pursuant to [section 178(1)](#DLM151614) or otherwise) recommending detention of any such child or young person in a psychiatric hospital for further observation are available to the court,—
+- (a) 2 health practitioners have certified or given evidence that a psychiatric assessment of any child of or over the age of 10 years, or of any young person to whom the proceedings relate, should be obtained, and it appears to the court that it would not be practicable for such assessment to be carried out outside a hospital; or
+- (b) 2 psychiatric reports (whether obtained pursuant to [section 178(1)](#DLM151614) or otherwise) recommending detention of any such child or young person in a hospital for further observation are available to the court,—
 
-the court may, if it considers it expedient, make an order for the detention and examination of that child or young person in a psychiatric hospital for such period, not exceeding 5 days, as the court thinks fit.
+the court may, if it considers it expedient, make an order for the detention and examination of that child or young person in a hospital for such period, not exceeding 5 days, as the court thinks fit.
 
-(2) Where an order is made under subsection (1), a Family Court Judge may, on application made at any time before the expiry of the period specified in the order, if the Judge is satisfied that it is necessary to detain the child or young person to whom the order relates in a psychiatric hospital for longer than that period for the purpose of completing the assessment or observation of that child or young person pursuant to that order, extend the period for which that child or young person may be detained in that hospital for such period, not exceeding 14 days, as the Judge thinks fit.
+(2) Where an order is made under subsection (1), a Family Court Judge may, on application made at any time before the expiry of the period specified in the order, if the Judge is satisfied that it is necessary to detain the child or young person to whom the order relates in a hospital for longer than that period for the purpose of completing the assessment or observation of that child or young person pursuant to that order, extend the period for which that child or young person may be detained in that hospital for such period, not exceeding 14 days, as the Judge thinks fit.
 
-(3) The examination required by an order made under subsection (1) shall be carried out by a medical practitioner holding a specialist psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry.
+(3) The examination required by an order made under subsection (1) shall be carried out by a health practitioner holding a specialist psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry.
 
 (4) An order made under subsection (1) in respect of any child or young person is sufficient authority—
 
 - (a) for the detention of the child or young person by the chief executive or any constable for the purpose of ensuring compliance with the order:
-- (b) for the transfer of the child or young person from a residence to a psychiatric hospital:
-- (c) for the detention of the child or young person and examination in a psychiatric hospital:
-- (d) for the return to any residence in which the child or young person was detained at the time of transfer to a psychiatric hospital.
+- (b) for the transfer of the child or young person from a residence to a hospital:
+- (c) for the detention of the child or young person and examination in a hospital:
+- (d) for the return to any residence in which the child or young person was detained at the time of transfer to a hospital.
 
 (5) The power to detain a child or young person may be exercised by a social worker or any other person authorised under a delegation by the chief executive to exercise that power (*see* [section 7C](#DLM7220902)).
 
@@ -4641,21 +4674,38 @@ the court may, if it considers it expedient, make an order for the detention and
 
 <details><summary>Amendment history</summary>
 
+- Section 181 heading: amended, on 31 January 2018, by [section 12(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 181(1): amended, on 31 January 2018, by [section 12(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 181(1)(a): amended, on 31 January 2018, by [section 12(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 181(1)(a): amended, on 31 January 2018, by [section 12(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 181(1)(b): amended, on 31 January 2018, by [section 12(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 181(2): amended, on 31 January 2018, by [section 12(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 181(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 181(3): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 181(3): amended, on 31 January 2018, by [section 12(4)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 181(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 181(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 181(4)(b): amended, on 31 January 2018, by [section 12(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 181(4)(c): amended, on 31 January 2018, by [section 12(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 181(4)(d): amended, on 31 January 2018, by [section 12(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983922) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 181(5): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
 <a id="DLM151624"></a>
 
-#### 182 Release of child or young person from psychiatric hospital where detention no longer required
+#### 182 Release of child or young person from hospital where detention no longer required
 
-Any child or young person who is detained in a psychiatric hospital pursuant to an order made under [section 181(1)](#DLM151622) may be released, or may be returned to a residence, as the case may require, notwithstanding that the period for which the child or young person was ordered to be detained has not expired, if the superintendent of that psychiatric hospital certifies in writing that the assessment of the child or young person has been completed or that no further observation of the child or young person is required.
+Any child or young person who is detained in a hospital pursuant to an order made under [section 181(1)](#DLM151622) may be released, or may be returned to a residence, as the case may require, notwithstanding that the period for which the child or young person was ordered to be detained has not expired, if the superintendent of that hospital certifies in writing that the assessment of the child or young person has been completed or that no further observation of the child or young person is required.
 
 1974 No 72 s 42A(9); 1977 No 126 s 13
+
+<details><summary>Amendment history</summary>
+
+- Section 182 heading: amended, on 31 January 2018, by [section 13(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983923) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 182: amended, on 31 January 2018, by [section 13(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983923) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+
+</details>
 
 <a id="DLM151625"></a>
 
@@ -5201,7 +5251,7 @@ In this Part, unless the context otherwise requires,—
 
 **review proceedings** means proceedings—
 
-- (a) by way of an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104); or
+- (a) by way of an application for review under the Judicial Review Procedure Act 2016; or
 - (b) by way of an application for mandamus, injunction, prohibition, or certiorari; or
 - (c) by way of an application for a declaratory judgment
 
@@ -6341,7 +6391,7 @@ Nothing in [section 215](#DLM152905) or [section 215A](#DLM152908) or [section 2
 
 #### 222 Persons who may be nominated for the purposes of section 221(2)(b) or (c)
 
-(1) Subject to subsection (2), a child or young person may nominate one of the following persons for the purposes of [section 221(2)(b)](#DLM152919) or [(c)](#DLM152919):
+(1) Subject to subsection (2), a child or young person may nominate one of the following persons for the purposes of [section 221(2)(b)](#DLM152919) or (c):
 
 - (a) a parent or guardian of the child or young person:
 - (b) an adult member of the family, whanau, or family group of the child or young person:
@@ -8018,7 +8068,7 @@ The Youth Court before which a charge against a young person is proved may, subj
 - Section 283(j): replaced, on 1 August 2012, by [section 5](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555802) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 283(j): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 283(ja): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 283(o): replaced, on 1 July 2013, by [section 4](../2011/81-criminal-procedure-act-2011.md#DLM3360594) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 283(o): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 283(o)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 283(o)(i)(B): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -8137,7 +8187,7 @@ No order shall be made under paragraph (k) or paragraph (m) of [section 283](#DL
 
 Any sum ordered to be paid pursuant to [section 283(f)](#DLM153436) in respect of the loss of or damage to property shall be limited to the cost of replacement or (as the case may require) the cost of repair, and shall not include any loss or damage of a consequential nature.
 
-[1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) s [22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md); 1987 No 168 s 4
+1985 No 120 s [22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md); 1987 No 168 s 4
 
 <a id="DLM153449"></a>
 
@@ -8375,11 +8425,11 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 (2) The order expires (if it does not expire sooner) when the young person in respect of whom it is made attains the age of 18 years, if it is—
 
 - (a) an order specified in subsection (1)(a) to (i) and made on or after 1 October 2010; or
-- (b) an order specified in subsection (1)(j) or (k) and made after the date on which the [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989442) comes into force.
+- (b) an order specified in subsection (1)(j) or (k) and made after the date on which the [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989452) comes into force.
 
 (3) The order expires (if it does not expire sooner) 6 months after the young person in respect of whom it is made attains the age of 17 years if it is an order specified in subsection (1)(a) to (i) and made before 1 October 2010.
 
-(4) The order expires under [section 108](#DLM150437) if it is an order specified in subsection (1)(j) and (k) and made before the date on which the [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989442) comes into force.
+(4) The order expires under [section 108](#DLM150437) if it is an order specified in subsection (1)(j) and (k) and made before the date on which the [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989452) comes into force.
 
 <details><summary>Amendment history</summary>
 
@@ -11553,7 +11603,7 @@ Where a child or young person to whom this section applies dies, the following p
   - (ii) within 24 hours of learning of it, to the principal manager of the department for the area in which the child or young person was residing at the time of their death:
 - (c) where the child or young person was, at the time of their death, residing in a residence established under [section 364](#DLM154320), the person in charge of that residence shall, on learning of that death, forthwith notify a constable.
 
-1974 No 72 ss 69A, 82; [1988 No 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+1974 No 72 ss 69A, 82; 1988 No 111 s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
@@ -12653,7 +12703,7 @@ Any person executing any warrant issued under [section 122](#DLM150481) or [sect
 
 and shall sign that endorsement.
 
-(5) A facsimile copy of a warrant in respect of which an authorisation granted under this section is in force shall be treated, for all purposes, as if it were the warrant, and the provisions of this Act (including, without limitation, [sections 445A](#DLM155064) and [445C](#DLM155070) and [section 446(1)(a)](#DLM155073) and [(b)](#DLM155073)) shall apply accordingly with all necessary modifications.
+(5) A facsimile copy of a warrant in respect of which an authorisation granted under this section is in force shall be treated, for all purposes, as if it were the warrant, and the provisions of this Act (including, without limitation, [sections 445A](#DLM155064) and [445C](#DLM155070) and [section 446(1)(a)](#DLM155073) and (b)) shall apply accordingly with all necessary modifications.
 
 (6) Without limiting any other enactment or rule of law, it is hereby declared that [section 44](../2008/72-policing-act-2008.md#DLM1102245) of the Policing Act 2008 (which relates to protection of Police employees for acts pursuant to process) applies in relation to a facsimile copy of a warrant in respect of which an authorisation granted under this section is in force as if that facsimile copy were the warrant.
 
@@ -13763,9 +13813,13 @@ The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DL
 
 see section 2
 
+<a id="LMS9632"></a>
+
 #### 1 Title
 
 This Act is the [Children, Young Persons, and Their Families Amendment Act (No 2) 2011](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057503).
+
+<a id="LMS9633"></a>
 
 #### 2 Commencement
 
@@ -13777,9 +13831,13 @@ This Act comes into force on the day that is 2 years after the date on which thi
 
 </details>
 
+<a id="LMS9634"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Children, Young Persons, and Their Families Act 1989.
+
+<a id="LMS9635"></a>
 
 #### 5 Application of amendments made by section 4
 
@@ -13807,9 +13865,11 @@ Statutes Amendment Act 2016 (2016 No 104): [Part 4](../2016/104-statutes-amendme
 
 [Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856702) (2016 No 98)
 
+[Children, Young Persons, and Their Families Amendment Act (No 2) 2016](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983900) (2016 No 75)
+
 [Children, Young Persons, and Their Families Amendment Act 2016](../2016/56-children-young-persons-and-their-families-amendment-act-2016.md#DLM6944100) (2016 No 56)
 
-Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104)
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
