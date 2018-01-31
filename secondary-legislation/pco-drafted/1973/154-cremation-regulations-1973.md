@@ -10,9 +10,9 @@ gazetted: "1973-06-21"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2016
+**Version as at:** 31 January 2018
 
 Denis Blundell, Governor-General
 
@@ -104,7 +104,7 @@ In these regulations, unless the context otherwise requires—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(6): amended, on 26 July 1988, pursuant to [section 2(5)](../../../act/public/1988/99-health-amendment-act-1988.md#DLM132549) of the Health Amendment Act 1988 (1988 No 99).
+- Regulation 3(6): amended, on 26 July 1988, pursuant to [section 2(5)](../../../act/public/1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
 
@@ -189,7 +189,7 @@ provided that it shall not be necessary for any such approval to be obtained in 
 
 (1) A Medical Referee must not permit any cremation unless a certificate in [form AB](#DLM39822) of Schedule 1 has been given by a medical practitioner, and unless—
 
-- (a) the death has not been, and is not required to be, reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form B](#DLM39825) of Schedule 1 has been given by a medical practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a doctor’s certificate (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death; or
+- (a) the death has not been, and is not required to be, reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form B](#DLM39825) of Schedule 1 has been given by a medical practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a certificate of cause of death (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death; or
 - (b) the death has been reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form C](#DLM39826) of Schedule 1 has been given by a coroner.
 
 (2) The Medical Referee shall, in every case where he considers it necessary, require to be delivered to him a statutory declaration or other evidence as to the identity of the deceased.
@@ -221,6 +221,7 @@ the Medical Referee is not satisfied that the cause of death has been definitely
 <details><summary>Amendment history</summary>
 
 - Regulation 7(1): replaced, on 20 November 2008, by [regulation 6(1)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 7(1)(a): amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a): amended, on 25 January 2009, by [regulation 6(2)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Regulation 7(3): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
@@ -425,7 +426,7 @@ The Cremation Regulations 1973
 
 I am informed that application is about to be made for the cremation of the body of \[*full name of deceased*\], \[*address*\], \[*occupation*\].
 
-As a medical practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a doctor’s certificate (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death, and who has seen and identified the body after death, I give the following answers to the questions set out below:
+As a medical practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a certificate of cause of death (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death, and who has seen and identified the body after death, I give the following answers to the questions set out below:
 
 - (1) On what date and at what hour did he (*or* she) die? \[*specify*\]
 - (2) Where did the deceased die? \[*Give address and say whether own residence, lodgings, hotel, hospital, nursing-home, etc*\]
@@ -470,7 +471,7 @@ As a medical practitioner who is required or permitted by [section 46B](../../..
   - (c) privation or neglect:
   - (d) illegal operation:
 - (16) Have you any reason whatever to suppose a further examination of the body to be desirable? \[*specify*\]
-- (17) Have you given the doctor’s certificate (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964) for the death? \[*specify*\]
+- (17) Have you given the certificate of cause of death (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964) for the death? \[*specify*\]
 
 I hereby certify that the answers given above are true and accurate to the best of my knowledge and belief, and that there is no circumstance known to me which can give rise to any suspicion that the death was due wholly or in part to any other cause than disease (*or* accident) or which makes it desirable that the body should not be cremated.
 
@@ -488,6 +489,7 @@ This certificate must be handed or sent in a closed envelope by the medical prac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form B: amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Schedule 1 form B: amended, on 25 January 2009, by [regulation 8(2)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Schedule 1 form B: amended, on 25 January 2009, by [regulation 8(2)(b)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Schedule 1 form B: amended, on 20 November 2008, by [regulation 8(1)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
@@ -710,6 +712,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
 
 Coroners Amendment Act 2016 (2016 No 29): [section 75](../../../act/public/2016/29-coroners-amendment-act-2016.md#DLM6223542)
 
