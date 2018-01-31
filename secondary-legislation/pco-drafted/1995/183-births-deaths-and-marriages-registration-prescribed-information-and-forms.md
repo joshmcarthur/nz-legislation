@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2015
+**Version as at:** 31 January 2018
 
 **Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
@@ -247,12 +247,13 @@ The form required for the transfer of charge of a body under [section 46F](../..
   - (iii) whether he or she is—
     - (A) taking responsibility for disposal of the body and, if so, provide a full description of the place where he or she intends to dispose of the body; or
     - (B) removing the body for anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md); and
-  - (iv) confirmation that he or she has received the doctor's certificate or coroner's authorisation and will include it with the notification of death for registration form; and
+  - (iv) confirmation that he or she has received the certificate of cause of death or coroner's authorisation and will include it with the notification of death for registration form; and
   - (v) his or her signature and the date that the form was signed.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5B: inserted, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 5B(c)(iv): amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 
 </details>
 
@@ -326,7 +327,7 @@ A notification of death for registration under [section 47](https://github.com/j
   - (xiic) in respect of each time (if any) that the person entered a de facto relationship, the partner's full name, and the sex and age of the partner when the person died (if still living at that time):
   - (xiid) the sex and age of the person's children when the person died (if still living at that time):
   - (xiii) the cause or causes of the person's death, and (if more than 1, in respect of each) the interval between onset and death:
-  - (xiv) the name of the doctor who certified the death and the date on which the person was last attended by the doctor or, as the case requires, the name of the doctor who completed a doctor's certificate in respect of the death:
+  - (xiv) the name of the health practitioner who gave the certificate of cause of death and, if applicable, the date on which the person was last attended by that health practitioner:
   - (xv) the date on which and place where the person's body was buried, cremated, or otherwise disposed of; and
 - (b) in the case of death in respect of which the information was expressly recorded,—
   - (i) the person's kainga (residence), iwi (tribe) or subtribe, and ahuatanga (description):
@@ -351,7 +352,7 @@ A notification of death for registration under [section 47](https://github.com/j
 - Regulation 7(1)(a)(xiib): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 7(1)(a)(xiic): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 7(1)(a)(xiid): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
-- Regulation 7(1)(a)(xiv): substituted, on 26 April 2005, by [regulation 6(3)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xiv): replaced, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a)(xv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 7(1)(c)(iv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 7(2): added, on 26 April 2005, by [regulation 6(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
@@ -507,6 +508,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
 
 [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2015](../2015/167-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM6513636) (LI 2015/167)
 
