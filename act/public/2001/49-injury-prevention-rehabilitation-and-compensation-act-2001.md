@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 31 January 2018
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -9913,18 +9913,26 @@ Schedule 1AA clauses 1 and 2 are repealed on 30 June 2019.
 (3) The following persons must be given an opportunity to participate in the preparation and costing of the plan to the extent that they are willing and able to do so:
 
 - (a) the claimant:
-- (b) any medical practitioner providing treatment to the claimant:
-- (c) any employer or potential employer of the claimant.
+- (b) the lead health practitioner:
+- (c) any health practitioner providing treatment to the claimant:
+- (d) any employer or potential employer of the claimant.
 
 (4) The Corporation is liable to meet the costs of preparing the plan, including the costs of any assessment that it has approved as necessary to enable the preparation of a plan.
 
-(5) In this clause, **services** includes the key aspects of social rehabilitation, as defined in [section 81](#DLM101426).
+(5) In this clause,—
+
+**lead health practitioner** means the health practitioner who is leading the co-ordination of the provision of treatment or rehabilitation (or both) to the claimant
+
+**services** includes the key aspects of social rehabilitation, as defined in [section 81](#DLM101426).
 
 1998 No 114 Schedule 1 cl 31
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 7(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 1 clause 7(3)(b): replaced, on 31 January 2018, by [section 4(1)](../2016/73-accident-compensation-amendment-act-2016.md#DLM6514126) of the Accident Compensation Amendment Act 2016 (2016 No 73).
+- Schedule 1 clause 7(3)(c): replaced, on 31 January 2018, by [section 4(1)](../2016/73-accident-compensation-amendment-act-2016.md#DLM6514126) of the Accident Compensation Amendment Act 2016 (2016 No 73).
+- Schedule 1 clause 7(3)(d): inserted, on 31 January 2018, by [section 4(1)](../2016/73-accident-compensation-amendment-act-2016.md#DLM6514126) of the Accident Compensation Amendment Act 2016 (2016 No 73).
+- Schedule 1 clause 7(5): replaced, on 31 January 2018, by [section 4(2)](../2016/73-accident-compensation-amendment-act-2016.md#DLM6514126) of the Accident Compensation Amendment Act 2016 (2016 No 73).
 
 </details>
 
@@ -10086,7 +10094,7 @@ In [clauses 13 to 23](#DLM104594),—
 (1) In deciding whether to provide or contribute to the cost of an aid or appliance, the Corporation must have regard to—
 
 - (a) any rehabilitation outcome that would be achieved by providing it; and
-- (b) whether a claimant has a prescription for the aid or appliance from a medical practitioner who holds appropriate qualifications to the satisfaction of the Corporation.
+- (b) whether a claimant has a prescription for the aid or appliance from a health practitioner who holds appropriate qualifications to the satisfaction of the Corporation.
 
 (2) The Corporation is not required to provide an artificial aid in the nature of an implant, unless the implant is implanted in the course of a surgical procedure approved by the Corporation.
 
@@ -10117,6 +10125,7 @@ if the costs have been incurred because the claimant has neglected, abused, or m
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 13(1)(b): amended, on 31 January 2018, by [section 4(3)](../2016/73-accident-compensation-amendment-act-2016.md#DLM6514126) of the Accident Compensation Amendment Act 2016 (2016 No 73).
 - Schedule 1 clause 13(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Schedule 1 clause 13(2): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 13(3): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -13648,6 +13657,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 Statutes Amendment Act 2016 (2016 No 104): [Part 1](../2016/104-statutes-amendment-act-2016.md#DLM6623736)
 
 Compensation for Live Organ Donors Act 2016 (2016 No 96): [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074)
+
+[Accident Compensation Amendment Act 2016](../2016/73-accident-compensation-amendment-act-2016.md#DLM6514102) (2016 No 73)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
