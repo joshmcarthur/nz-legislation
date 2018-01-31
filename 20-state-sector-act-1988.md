@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2018
+**Version as at:** 31 January 2018
 
 **Assent:** 30 March 1988
 
@@ -3664,6 +3664,8 @@ State Services Commission
 
 Statistics New Zealand
 
+Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
+
 The Treasury
 
 <details><summary>Amendment history</summary>
@@ -3732,6 +3734,7 @@ The Treasury
 - Schedule 1 Public Trust Office: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 State Insurance Office: repealed, on 28 June 1990, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Statistics New Zealand: inserted, on 15 December 1994, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
+- Schedule 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/292-state-sector-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md) of the State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/292).
 - Schedule 1 Valuation Department: repealed, on 1 July 1998, by [section 14(2)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) of the Valuation Department (Restructuring) Act 1998 (1998 No 70).
 
 </details>
@@ -4517,6 +4520,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [State Sector (Oranga Tamariki—Ministry for Children) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/300-state-sector-oranga-tamarikiministry-for-children-order-2017.md) (LI 2017/300)
+
+[State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/292-state-sector-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md) (LI 2017/292)
 
 Statutes Repeal Act 2017 (2017 No 23): [sections 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md), [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
