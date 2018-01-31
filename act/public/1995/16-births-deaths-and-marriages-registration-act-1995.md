@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 31 January 2018
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -147,8 +147,6 @@ and, in relation to any person, means a death certificate containing registered 
 
 **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
-**doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in [sections 46B](../1964/75-burial-and-cremation-act-1964.md#DLM1806631) and [46C](../1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 relating to the cause of death or, as the case may be, the cause of death of the person whose body it is
-
 **document** means a document in any form; and includes any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced; and **documentary** has a corresponding meaning
 
 **Family Court** means the division of the District Court known, in accordance with [section 4](../1980/161-family-courts-act-1980.md#DLM42268) of the Family Court Act 1980, as the Family Court
@@ -250,7 +248,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 **Director-General of an intelligence and security agency**: inserted, on 28 September 2017, by [section 246(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921295) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 **Director of Security**: repealed, on 28 September 2017, by [section 246(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921295) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 **doctor's certificate**: substituted, on 24 January 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **doctor's certificate**: repealed, on 31 January 2018, by [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2 **Family Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **foreign registration authority**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **funeral director**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -2776,7 +2774,7 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 #### 78J Review of operation of sections 74 to 75G, 78F, and 78H
 
-(1) As soon as practicable after the expiry of the period of 5 years beginning on the commencement of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008, the Minister must—
+(1) As soon as practicable after the expiry of the period of 5 years beginning on the commencement of the [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md), the Minister must—
 
 - (a) review the operation of [sections 74 to 75G](#DLM364734), [78F](#DLM1806409), and [78H](#DLM1806413) since the date of that commencement; and
 - (b) prepare a report of the review that includes recommendations on whether any amendments to those sections are necessary or desirable; and
@@ -3031,9 +3029,9 @@ determine whether or not the Registrar-General should act under that section.
 
 (3) In this section,—
 
-**donor**, **donor offspring**, and **guardian** have the same meaning as in the [Human Assisted Reproductive Technology Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+**donor**, **donor offspring**, and **guardian** have the same meaning as in the [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240)
 
-**HART information** means information kept by the Registrar-General under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Human Assisted Reproductive Technology Act 2004
+**HART information** means information kept by the Registrar-General under [Part 3](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319359) of the Human Assisted Reproductive Technology Act 2004
 
 **registered information** means birth information, death information, or name change information.
 
@@ -3555,6 +3553,8 @@ Intelligence and Security Act 2017 (2017 No 10): [sections 246–249](../2017/10
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
+Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) (2015 No 9)
@@ -3579,9 +3579,9 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102349)
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48)
+[Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) (2008 No 48)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
