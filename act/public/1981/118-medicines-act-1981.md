@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 31 January 2018
 
 **Assent:** 23 October 1981
 
@@ -199,10 +199,10 @@ on or at any time after the importation of those goods and before they have ceas
 
 **new organism** has the same meaning as in [section 2A](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM382982) of the Hazardous Substances and New Organisms Act 1996
 
-**nurse practitioner** means a health practitioner—
+**nurse practitioner** means a health practitioner who—
 
-- (a) who is, or is deemed to be, registered with the Nursing Council as a practitioner of the profession of nursing; and
-- (b) for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
+- (b) holds a current practising certificate
 
 **Nursing Council** means the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003
 
@@ -287,7 +287,7 @@ and **sale** has a corresponding meaning
 - (a) a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
 - (b) a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
 
-1960 No 97 s 2(1); 1969 No 7 s 2(1); [1975 No 116](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) [s 31(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436508); 1979 No 27 s 2(1); SR 1964/64 r 2(1); SR 1969/193 r 2(1); SR 1973/79 r 2(1); Medicines Act 1968 ss 130(9), 132(1) (UK)
+1960 No 97 s 2(1); 1969 No 7 s 2(1); 1975 No 116 [s 31(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436508); 1979 No 27 s 2(1); SR 1964/64 r 2(1); SR 1969/193 r 2(1); SR 1973/79 r 2(1); Medicines Act 1968 ss 130(9), 132(1) (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -317,7 +317,7 @@ and **sale** has a corresponding meaning
 - Section 2(1) **Medical Officer of Health**: amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **medical practitioner**: substituted, on 18 September 2004, by [section 3(3)](../2003/50-medicines-amendment-act-2003.md#DLM207432) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) **new organism**: inserted, on 30 October 2003, by [section 3](../2003/56-medicines-amendment-act-no-2-2003.md#DLM215848) of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
-- Section 2(1) **nurse practitioner**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) **nurse practitioner**: replaced, on 31 January 2018, by [section 4](../2016/78-medicines-amendment-act-2016.md#DLM6984208) of the Medicines Amendment Act 2016 (2016 No 78).
 - Section 2(1) **Nursing Council**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **officer**: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **optician**: repealed, on 18 September 2004, by [section 3(3)](../2003/50-medicines-amendment-act-2003.md#DLM207432) of the Medicines Amendment Act 2003 (2003 No 50).
@@ -1222,7 +1222,7 @@ If the Director-General declines to grant an approval because the new organism i
 
 In [sections 24D to 24G](#DLM55408), unless the context otherwise requires,—
 
-**hazardous substance** has the same meaning as in section 2(1) of the Hazardous Substances and New Organisms Act 1996
+**hazardous substance** has the same meaning as in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996
 
 **responsible Minister** has the same meaning as in [section 49A](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384003) of the Hazardous Substances and New Organisms Act 1996
 
@@ -2448,8 +2448,8 @@ In this Part, unless the context otherwise requires,—
 
 (1) Subject to [section 60](#DLM56048), no person shall publish, or cause or permit to be published, any medical advertisement that—
 
-- (a) directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent, alleviate, or cure any disease, or prevent, reduce, or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in [Part 1](#DLM57001) of Schedule 1; or
-- (b) directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent or cure any disease, or prevent or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in [Part 2](#DLM57001) of Schedule 1; or
+- (a) directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent, alleviate, or cure any disease, or prevent, reduce, or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in [Part 1](#DLM57002) of Schedule 1; or
+- (b) directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent or cure any disease, or prevent or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in [Part 2](#DLM57003) of Schedule 1; or
 - (c) directly or by implication claims, indicates, or suggests that a medicine of the description, or a medical device of the kind, or the method of treatment, advertised—
   - (i) is a panacea or infallible; or
   - (ii) is or has been used or recommended by a practitioner, nurse, or pharmacist, or by any other person qualified to provide therapeutic treatment in the course of a profession or occupation and registered under any enactment as a person so qualified, or by a person who is engaged in study or research in relation to any of those professions or occupations or the work performed by persons employed therein; or
@@ -2797,7 +2797,7 @@ No prosecutor or witness in any prosecution under this Act shall be compelled to
 
 (1) In any prosecution for an offence against this Act or against any regulations made under this Act, it shall be presumed, until the contrary is proved, that the contents of a container conform with any purported description of the contents shown on any label attached to the container.
 
-(2) In any prosecution for an offence against this Act or against any regulations made under this Act involving any medicine that is a new medicine by virtue of section 3(3)(c), it shall be presumed that the medicine is a new medicine until the contrary is proved.
+(2) In any prosecution for an offence against this Act or against any regulations made under this Act involving any medicine that is a new medicine by virtue of [section 3(3)(c)](#DLM54687), it shall be presumed that the medicine is a new medicine until the contrary is proved.
 
 1960 No 97 s 50A; 1979 No 27 s 58
 
@@ -3563,7 +3563,7 @@ No person who does any act in pursuance or intended pursuance of any of the func
 
 #### 104 Amendment of Schedule 1
 
-The Governor-General may from time to time, by Order in Council, add to or omit from [Part 1](#DLM57001) or [Part 2](#DLM57001) of Schedule 1 any disease or physiological condition or class of disease or physiological condition, or otherwise amend that schedule, and every such Order in Council shall have effect according to its terms.
+The Governor-General may from time to time, by Order in Council, add to or omit from [Part 1](#DLM57002) or [Part 2](#DLM57003) of Schedule 1 any disease or physiological condition or class of disease or physiological condition, or otherwise amend that schedule, and every such Order in Council shall have effect according to its terms.
 
 1969 No 7 s 45
 
@@ -3704,7 +3704,9 @@ The Governor-General may from time to time, by Order in Council, add to or omit 
   - (iii) to demonstrate, to the satisfaction of the relevant professional organisation, that the person is sufficiently knowledgeable to safely prescribe prescription medicines or prescription medicines of a specified class or description:
 - (b) requiring any designated prescriber or any class of designated prescriber to undergo specified training or to undergo training specified from time to time by notice in the *Gazette* by the Minister, or by the relevant professional organisation (including training of an ongoing nature):
 - (c) requiring any designated prescriber or any class of designated prescriber to undergo an assessment of competence to prescribe prescription medicines of a specified class or description (including an assessment at regular intervals):
-- (d) requiring any designated prescriber or any class of designated prescriber who prescribes prescription medicines of any specified class or description to undertake those duties under the supervision of a practitioner, or a specified class of practitioner:
+- (d) requiring any designated prescriber or any class of designated prescriber who prescribes prescription medicines of any specified class or description to undertake those duties under the supervision of—
+  - (i) a practitioner, or any specified class of practitioner; or
+  - (ii) a nurse practitioner:
 - (e) prohibiting any person who fails to comply with any requirement imposed by or under regulations referred to in paragraphs (a) to (d) from prescribing prescription medicines or prescription medicines of any specified class or description.
 
 (2) In this section, **relevant professional organisation** means the authority under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) that has jurisdiction in respect of the class of registered health professional to which a designated prescriber, or a class of designated prescriber, belongs.
@@ -3713,6 +3715,7 @@ The Governor-General may from time to time, by Order in Council, add to or omit 
 
 - Section 105B: inserted, on 15 October 1999, by [section 15](../1999/117-medicines-amendment-act-1999.md#DLM43986) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105B(1)(c): amended, on 17 May 2005, by [section 4](../2005/60-medicines-amendment-act-2005.md#DLM348444) of the Medicines Amendment Act 2005 (2005 No 60).
+- Section 105B(1)(d): replaced, on 31 January 2018, by [section 5](../2016/78-medicines-amendment-act-2016.md#DLM6984212) of the Medicines Amendment Act 2016 (2016 No 78).
 - Section 105B(2): amended, on 18 September 2004, by [section 20](../2003/50-medicines-amendment-act-2003.md#DLM207488) of the Medicines Amendment Act 2003 (2003 No 50).
 
 </details>
@@ -4269,9 +4272,13 @@ Nothing in this schedule affects the application of [sections 29 to 32](../2015/
 
 see section 2
 
+<a id="LMS9033"></a>
+
 #### 1 Title
 
 This Act is the [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240).
+
+<a id="LMS9034"></a>
 
 #### 2 Commencement
 
@@ -4279,9 +4286,13 @@ This Act is the [Human Assisted Reproductive Technology Act 2004](../2004/92-hum
 
 (2) The rest of this Act comes into force on the expiry of 9 months after the date on which it receives the Royal assent.
 
+<a id="LMS9037"></a>
+
 ## Part 4 Enforcement and miscellaneous provisions
 
 ### Amendments to other enactments
+
+<a id="LMS9036"></a>
 
 #### 86 Amendment to Medicines Act 1981
 
@@ -4306,6 +4317,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464)
+
+[Medicines Amendment Act 2016](../2016/78-medicines-amendment-act-2016.md#DLM6984200) (2016 No 78)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
