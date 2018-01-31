@@ -10,9 +10,9 @@ gazetted: "1992-10-29"
 
 # Mental Health (Forms) Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/305/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/305/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 31 January 2018
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of October 1992
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Health.
 
@@ -177,7 +177,7 @@ If I am of the opinion that the patient is not fit to be released from compulsor
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment
+- (□) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment
 - (□) a district inspector
 - (□) an official visitor
 
@@ -188,7 +188,7 @@ I will enclose with each copy of this certificate a statement of—
   - (i) the patient:
   - (ii) any welfare guardian of the patient:
   - (iii) the patient's principal caregiver:
-  - (iv) the medical practitioner who attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+  - (iv) the primary health care provider who attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
 
 ###### Reasons and reports
 
@@ -219,7 +219,7 @@ Each of the following persons may apply to the Review Tribunal for a review of t
 - (a) the patient:
 - (b) any welfare guardian of the patient:
 - (c) the patient's principal caregiver:
-- (d) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+- (d) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
 
 If any such person wishes to apply to the Review Tribunal, that person may seek help from—
 
@@ -254,6 +254,7 @@ For further information about the Review Tribunal, see [sections 79](../../../ac
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 1: substituted, on 1 April 2000, by [regulation 4](../2000/17-mental-health-forms-amendment-regulations-2000.md#DLM3139) of the Mental Health (Forms) Amendment Regulations 2000 (SR 2000/17).
+- Schedule 1 form 1: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
 
 </details>
 
@@ -303,7 +304,7 @@ I will send a copy of this certificate to each of the following: \[*tick those a
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the making of the order of detention
+- (□) the primary health care provider who usually attended the patient immediately before the making of the order of detention
 - (□) a district inspector
 - (□) an official visitor
 
@@ -314,7 +315,7 @@ I will enclose with each copy of this certificate a statement of—
   - (i) the patient:
   - (ii) any welfare guardian of the patient:
   - (iii) the patient's principal caregiver:
-  - (iv) the medical practitioner who usually attended the patient immediately before the making of the order of detention.
+  - (iv) the primary health care provider who usually attended the patient immediately before the making of the order of detention.
 
 ###### Copy for Attorney-General
 
@@ -363,7 +364,7 @@ Each of the following persons may apply to the Review Tribunal for a review of t
 - (a) the patient:
 - (b) any welfare guardian of the patient:
 - (c) the patient's principal caregiver:
-- (d) the medical practitioner who usually attended the patient immediately before the making of the order of detention.
+- (d) the primary health care provider who usually attended the patient immediately before the making of the order of detention.
 
 If any such person wishes to apply to the Review Tribunal, that person may seek help from—
 
@@ -399,6 +400,7 @@ For further information about the Review Tribunal, see [sections 80](../../../ac
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 2: substituted, on 1 April 2000, by [regulation 4](../2000/17-mental-health-forms-amendment-regulations-2000.md#DLM3139) of the Mental Health (Forms) Amendment Regulations 2000 (SR 2000/17).
+- Schedule 1 form 2: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
 - Schedule 1 form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -447,7 +449,7 @@ I will send a copy of this certificate to each of the following: \[*tick those a
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the making of the order of detention
+- (□) the primary health care provider who usually attended the patient immediately before the making of the order of detention
 - (□) a district inspector
 - (□) an official visitor
 
@@ -458,7 +460,7 @@ I will enclose with each copy of this certificate a statement of—
   - (i) the patient:
   - (ii) any welfare guardian of the patient:
   - (iii) the patient's principal caregiver:
-  - (iv) the medical practitioner who attended the patient immediately before the making of the order of detention.
+  - (iv) the primary health care provider who attended the patient immediately before the making of the order of detention.
 
 ###### Copy for Minister of Health
 
@@ -501,7 +503,7 @@ Each of the following persons may apply to the Review Tribunal for a review of t
 - (a) the patient:
 - (b) any welfare guardian of the patient:
 - (c) the patient's principal caregiver:
-- (d) the medical practitioner who usually attended the patient immediately before the making of the order of detention.
+- (d) the primary health care provider who usually attended the patient immediately before the making of the order of detention.
 
 If any such person wishes to apply to the Review Tribunal, that person may seek help from—
 
@@ -536,6 +538,7 @@ For further information about the Review Tribunal, see [sections 80](../../../ac
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 3: substituted, on 1 April 2000, by [regulation 4](../2000/17-mental-health-forms-amendment-regulations-2000.md#DLM3139) of the Mental Health (Forms) Amendment Regulations 2000 (SR 2000/17).
+- Schedule 1 form 3: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
 - Schedule 1 form 3: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -586,7 +589,7 @@ I will send a copy of this certificate to each of the following: \[*tick those a
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+- (□) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 - (□) a district inspector
 - (□) an official visitor
 
@@ -597,7 +600,7 @@ I will enclose with each copy of this certificate a statement of—
   - (i) the patient:
   - (ii) any welfare guardian of the patient:
   - (iii) the patient's principal caregiver:
-  - (iv) the medical practitioner who attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+  - (iv) the primary health care provider who attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
 
 ###### Copy for Minister of Health
 
@@ -644,7 +647,7 @@ Each of the following persons may apply to the Review Tribunal for a review of t
 - (a) the patient:
 - (b) any welfare guardian of the patient:
 - (c) the patient's principal caregiver:
-- (d) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+- (d) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
 
 If any such person wishes to apply to the Review Tribunal, that person may seek help from—
 
@@ -680,6 +683,7 @@ For further information about the Review Tribunal, see [sections 80](../../../ac
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 4: substituted, on 1 April 2000, by [regulation 4](../2000/17-mental-health-forms-amendment-regulations-2000.md#DLM3139) of the Mental Health (Forms) Amendment Regulations 2000 (SR 2000/17).
+- Schedule 1 form 4: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
 
 </details>
 
@@ -740,7 +744,7 @@ Where the Review Tribunal is of the opinion that the patient is not fit to be re
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+- (□) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 - (□) a district inspector
 - (□) an official visitor
 
@@ -751,7 +755,7 @@ The convener of the Review Tribunal will enclose with each copy of that certific
   - (i) the patient; or
   - (ii) any welfare guardian of the patient; or
   - (iii) the patient's principal caregiver; or
-  - (iv) the medical practitioner who attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
+  - (iv) the primary health care provider who attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
 
 to appeal to a District Court against the decision.
 
@@ -776,7 +780,7 @@ Each of the following persons, namely,—
 - (a) the patient:
 - (b) any welfare guardian of the patient:
 - (c) the patient's principal caregiver:
-- (d) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
+- (d) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
 
 may, within 1 month after the date of the Review Tribunal's decision, appeal to a District Court against that decision.
 
@@ -803,6 +807,12 @@ On any such appeal, the District Court shall review the patient's condition to d
 ###### Further information
 
 For further information about the review of a patient's condition on an appeal, see [sections 16](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263026) and [83](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263808) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 5: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
+
+</details>
 
 <a id="DLM167677"></a>
 
@@ -867,7 +877,7 @@ The convener of the Review Tribunal will send a copy of this certificate to each
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the making of the order of detention
+- (□) the primary health care provider who usually attended the patient immediately before the making of the order of detention
 - (□) a district inspector
 - (□) an official visitor
 
@@ -887,6 +897,7 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 6 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 1 form 6: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
 - Schedule 1 form 6: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -952,7 +963,7 @@ The convener of the Review Tribunal will send a copy of this certificate to each
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the making of the order of detention
+- (□) the primary health care provider who usually attended the patient immediately before the making of the order of detention
 - (□) a district inspector
 - (□) an official visitor
 
@@ -967,6 +978,7 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 7 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 1 form 7: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
 - Schedule 1 form 7: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1038,7 +1050,7 @@ The convener of the Review Tribunal will send a copy of this certificate to each
 - (□) the patient
 - (□) any welfare guardian of the patient
 - (□) the patient's principal caregiver
-- (□) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+- (□) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262793) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 - (□) a district inspector
 - (□) an official visitor
 
@@ -1049,6 +1061,12 @@ Where the Review Tribunal is of the opinion that the patient is not fit to be re
 Signature of Convener of Review Tribunal:
 
 Date:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 8: amended, on 31 January 2018, by [regulation 4](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509908) of the Mental Health (Forms) Amendment Regulations 2017 (LI 2017/306).
+
+</details>
 
 <a id="DLM167687"></a>
 
@@ -1206,54 +1224,27 @@ Date:
 
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 October 1992.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Mental Health (Forms) Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mental Health (Forms) Regulations 1992 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Mental Health (Forms) Amendment Regulations 2017](../2017/306-mental-health-forms-amendment-regulations-2017.md#DLM7509900) (LI 2017/306)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
