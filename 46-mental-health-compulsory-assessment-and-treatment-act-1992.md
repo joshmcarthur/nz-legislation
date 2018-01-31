@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 31 January 2018
 
 **Assent:** 15 June 1992
 
@@ -65,6 +65,8 @@ An Act to redefine the circumstances in which and the conditions under which per
 
 **fit to be released from compulsory status**, in relation to a patient, means no longer mentally disordered and fit to be released from the requirement of assessment or treatment under this Act
 
+**health practitioner** has the same meaning as in [section 5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
 **hospital**—
 
 - (a) means premises that—
@@ -90,7 +92,12 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 **Minister** means the Minister of Health
 
-**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of nursing functions
+
+**nurse practitioner** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
+- (b) holds a current practising certificate
 
 **official visitor** means a person appointed pursuant to [section 94](#DLM263836) to be an official visitor
 
@@ -103,6 +110,8 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 **person in charge**, in relation to a hospital or service, means the chief executive of the hospital or service
 
 **principal caregiver**, in relation to any patient, means the friend of the patient or the member of the patient's family group or whanau who is most evidently and directly concerned with the oversight of the patient's care and welfare
+
+**primary health care provider** means a health practitioner who manages and provides primary and ongoing health care to a patient
 
 **prison** has the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004; and in [section 45](#DLM263090) of this Act includes a hospital or a Police station while it is deemed by [section 36](../2004/50-corrections-act-2004.md#DLM295442) of the Corrections Act 2004 to be a prison
 
@@ -161,13 +170,17 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 - Section 2(1) **Director of Area Mental Health Services**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **duly authorised officer**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **first period**: inserted, on 1 April 2000, by [section 2(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 2(1) **health practitioner**: inserted, on 31 January 2018, by [section 4(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984308) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) **hospital**: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **hospital mental health care**: inserted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **medical officer**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **nurse**: amended, on 31 January 2018, by [section 4(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984308) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 2(1) **nurse practitioner**: inserted, on 31 January 2018, by [section 4(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984308) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **person in charge**: inserted, on 1 April 2000, by [section 2(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 2(1) **primary health care provider**: inserted, on 31 January 2018, by [section 4(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984308) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **proposed patient**: inserted, on 1 April 2000, by [section 2(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) **psychiatrist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -191,13 +204,14 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 A person—
 
 - (a) starts being a proposed patient when an application is made under [section 8A](#DLM262796); and
-- (b) stops being a proposed patient when a medical practitioner records a finding—
+- (b) stops being a proposed patient when a health practitioner records a finding—
   - (i) under [section 10(1)(b)(i)](#DLM263006), in which case the person does not become a patient; or
   - (ii) under [section 10(1)(b)(ii)](#DLM263006), in which case the person becomes a patient.
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 1 April 2000, by [section 3](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48989) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 2A(b): amended, on 31 January 2018, by [section 5](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -283,11 +297,11 @@ For the purposes of this Act, the Director of Area Mental Health Services shall 
 
 <a id="DLM262790"></a>
 
-#### 7A Medical practitioner or responsible clinician to consult
+#### 7A Practitioner or responsible clinician to consult
 
 (1) In this section, **practitioner** means—
 
-- (a) a medical practitioner conducting an assessment examination of a proposed patient under [section 9](#DLM263000); and
+- (a) a health practitioner conducting an assessment examination of a proposed patient under [section 9](#DLM263000); and
 - (b) a responsible clinician providing an assessment of, or treatment to, a patient.
 
 (2) A practitioner must consult the family or whanau of the proposed patient or patient. This subsection is subject to subsection (3).
@@ -308,6 +322,8 @@ For the purposes of this Act, the Director of Area Mental Health Services shall 
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 1 April 2000, by [section 7](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48996) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 7A heading: amended, on 31 January 2018, by [section 6(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 7A(1)(a): amended, on 31 January 2018, by [section 6(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -354,33 +370,57 @@ An application is made under this section when the Director of Area Mental Healt
 
 <a id="DLM262798"></a>
 
-#### 8B Medical practitioner's certificate to accompany application for assessment
+#### 8B Certificate to accompany application for assessment
 
 (1) This section applies when—
 
-- (a) a medical practitioner is asked, by an applicant, to issue a certificate to accompany the application form; or
-- (b) a medical practitioner is the applicant and wishes to issue a certificate to accompany his or her application form.
+- (a) a health practitioner is asked, by an applicant, to issue a certificate to accompany the application form; or
+- (b) a health practitioner is the applicant and wishes to issue a certificate to accompany his or her application form.
 
-(2) A medical practitioner to whom subsection (1)(a) applies must not issue a certificate if he or she is related to the applicant or to the person.
+(2) A health practitioner to whom subsection (1)(a) applies must not issue a certificate if he or she is related to the applicant or to the person.
 
-(3) A medical practitioner to whom subsection (1)(b) applies must not issue a certificate if he or she is related to the person.
+(3) A health practitioner to whom subsection (1)(b) applies must not issue a certificate if he or she is related to the person.
 
-(4) The medical practitioner must—
+(4) The health practitioner must—
 
 - (a) examine the person; and
 - (b) if he or she considers that there are reasonable grounds for believing that the person may be suffering from a mental disorder, issue the certificate.
 
 (5) The certificate must—
 
-- (a) state that the medical practitioner has examined the person:
+- (a) state that the health practitioner has examined the person:
 - (b) state the date of the examination:
-- (c) state that the medical practitioner considers that there are reasonable grounds for believing that the person may be suffering from a mental disorder:
-- (d) set out full particulars of the reasons for that opinion, explaining in what way the medical practitioner believes that the person's condition may come within the statutory definition of mental disorder:
-- (e) state that the medical practitioner is not related to the person or to the applicant (except when the medical practitioner is the applicant).
+- (c) state that the health practitioner considers that there are reasonable grounds for believing that the person may be suffering from a mental disorder:
+- (d) set out full particulars of the reasons for that opinion, explaining in what way the health practitioner believes that the person's condition may come within the statutory definition of mental disorder:
+- (e) state that the health practitioner is not related to the person or to the applicant (except when the health practitioner is the applicant).
+
+(6) In this section,—
+
+**health practitioner** means—
+
+- (a) a medical practitioner; or
+- (b) a nurse practitioner; or
+- (c) a registered nurse practising in mental health
+
+**registered nurse practising in mental health** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice includes the assessment of a person’s mental capacity; and
+- (b) holds a current practising certificate.
 
 <details><summary>Amendment history</summary>
 
 - Section 8B: inserted, on 1 April 2000, by [section 8](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48999) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 8B heading: replaced, on 31 January 2018, by [section 7(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(1)(a): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(1)(b): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(2): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(3): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(4): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(5)(a): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(5)(c): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(5)(d): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(5)(e): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(6): inserted, on 31 January 2018, by [section 7(3)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -388,7 +428,9 @@ An application is made under this section when the Director of Area Mental Healt
 
 #### 9 Assessment examination to be arranged and conducted
 
-(1) Where an application is made under [section 8A](#DLM262796), the Director of Area Mental Health Services, or a duly authorised officer acting with the authority of that Director, shall make the necessary arrangements for the proposed patient to undergo an assessment examination forthwith.
+(1) When the Director of Area Mental Health Services or a duly authorised officer receives notice of an application made under [section 8A](#DLM262796) from the health practitioner who issued the certificate accompanying that application, the Director of Area Mental Health Services must make the necessary arrangements for the proposed patient to immediately undergo an assessment examination.
+
+(1A) Notice of an application made under [section 8A](#DLM262796) may be given by any means, including by telephone.
 
 (2) The arrangements required by subsection (1) shall include the following:
 
@@ -401,21 +443,20 @@ An application is made under this section when the Director of Area Mental Healt
 - (d) ensuring that the purpose of the assessment examination and the requirements of the notice given under paragraph (c) are explained to the proposed patient in the presence of a member of the proposed patient's family, or a caregiver in relation to the proposed patient or other person concerned with the welfare of the proposed patient:
 - (e) ensuring, where necessary, that appropriate arrangements are made to convey the proposed patient at the required time to the place where the assessment examination is to be conducted, and, where it is necessary or desirable that the proposed patient be accompanied on the journey, ensuring that an appropriate person is available to do so.
 
-(3) Every assessment examination shall be conducted by a medical practitioner (but not being the medical practitioner who issued the certificate under [section 8B(4)(b)](#DLM262798)), being—
+(3) An assessment examination must be conducted by a health practitioner who is—
 
-- (a) a psychiatrist approved by the Director of Area Mental Health Services for the purposes of the assessment examination or of assessment examinations generally; or
-- (b) if no such psychiatrist is reasonably available, some other medical practitioner who, in the opinion of the Director of Area Mental Health Services, is suitably qualified to conduct the assessment examination or assessment examinations generally.
+- (a) a psychiatrist approved by the Director of Area Mental Health Services for the purposes of the assessment examination, or of assessment examinations generally; or
+- (b) if no such psychiatrist is reasonably available, a medical practitioner or nurse practitioner (not being a medical practitioner or nurse practitioner who issued the certificate under [section 8B(4)(b)](#DLM262798)) who, in the opinion of the Director of Mental Health, is suitably qualified to conduct the assessment examination or assessment examinations generally.
 
-(4) For the purposes of subsection (1), an application under [section 8A](#DLM262796) is deemed to have been made if the Director of Area Mental Health Services or a duly authorised officer receives notice of it from the medical practitioner who issued the certificate relating to the person under [section 8B(4)(b)](#DLM262798). The medical practitioner may give notice by any means, including by telephone. The assessment examination must not take place until the Director of Area Mental Health Services, or a duly authorised officer, or the medical practitioner who is to conduct the examination receives an application relating to the person and complying with section 8A.
+(4) The Director of Mental Health may delegate his or her function under subsection (3)(b) to the Director of Area Mental Health Services.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 1 April 2000, by [section 76](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49612) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(1): replaced, on 31 January 2018, by [section 8(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 9(1A): inserted, on 31 January 2018, by [section 8(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 9(2)(e): amended, on 1 April 2000, by [section 9(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 April 2000, by [section 9(2)(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 April 2000, by [section 9(2)(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 9(4): replaced, on 1 April 2000, by [section 9(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(3): replaced, on 31 January 2018, by [section 8(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 9(4): replaced, on 31 January 2018, by [section 8(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -423,39 +464,46 @@ An application is made under this section when the Director of Area Mental Healt
 
 #### 10 Certificate of preliminary assessment
 
-(1) After completing the assessment examination, the medical practitioner shall record his or her findings in a certificate of preliminary assessment, stating—
+(1) After completing the assessment examination, the health practitioner must record his or her findings in a certificate of preliminary assessment, stating—
 
 - (a) that he or she has carefully considered the statutory definition of mental disorder and the proposed patient's condition in relation to that definition; and
 - (b) that, in his or her opinion,—
   - (i) the proposed patient is not mentally disordered; or
   - (ii) there are reasonable grounds for believing that the proposed patient is mentally disordered and that it is desirable that the proposed patient be required to undergo further assessment and treatment.
 
-(2) The medical practitioner shall send to the Director of Area Mental Health Services—
+(2) The health practitioner must send to the Director of Area Mental Health Services—
 
 - (a) the certificate of preliminary assessment; and
 - (b) full particulars of the reasons for his or her opinion of the proposed patient's condition, and any relevant reports from other health professionals involved in the case; and
 - (c) a copy of any notice given to the patient under [section 11(1)](#DLM263011); and
-- (d) the application for assessment made under [section 8A](#DLM262796), if it is in the possession of the medical practitioner.
+- (d) the application for assessment made under [section 8A](#DLM262796), if it is in the possession of the health practitioner.
 
-(3) If the medical practitioner is of the opinion that the proposed patient is not mentally disordered, that person is free from further assessment and treatment under this Part (without prejudice to the making of a further application under [section 8A](#DLM262796) in respect of the person at some time in the future).
+(3) If the health practitioner is of the opinion that the proposed patient is not mentally disordered, that person is free from further assessment and treatment under this Part (without prejudice to the making of a further application under [section 8A](#DLM262796) in respect of the person at some time in the future).
 
-(4) Where the medical practitioner considers that there are reasonable grounds for believing that the proposed patient is mentally disordered and that it is desirable that the proposed patient be required to undergo further assessment and treatment, the medical practitioner shall—
+(4) Where the health practitioner considers that there are reasonable grounds for believing that the proposed patient is mentally disordered and that it is desirable that the proposed patient be required to undergo further assessment and treatment, the health practitioner must—
 
 - (a) give or send a copy of the certificate of preliminary assessment to each of the following:
   - (i) the patient:
   - (ii) any welfare guardian of the patient:
   - (iii) the applicant for assessment:
   - (iv) the patient's principal caregiver:
-  - (v) the medical practitioner who usually attends the patient; and
+  - (v) the primary health care provider who usually attends the patient; and
 - (b) give or send, to each of the persons specified in paragraph (a), a statement of the legal consequences of the finding set out in the certificate of preliminary assessment, and of the recipient's right to apply to the court for a review of the patient's condition; and
 - (c) otherwise deal with the case in accordance with [section 11](#DLM263011).
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 31 January 2018, by [section 9(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 10(1)(b): replaced, on 1 April 2000, by [section 10(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(2): amended, on 31 January 2018, by [section 9(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 10(2)(c): amended, on 1 April 2000, by [section 10(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(2)(d): amended, on 31 January 2018, by [section 9(3)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 10(2)(d): amended, on 1 April 2000, by [section 10(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 10(3): replaced, on 1 April 2000, by [section 10(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(3): amended, on 31 January 2018, by [section 9(3)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 10(4): amended, on 31 January 2018, by [section 9(4)(a)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 10(4): amended, on 31 January 2018, by [section 9(4)(b)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 10(4)(a)(v): amended, on 31 January 2018, by [section 9(5)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -463,12 +511,12 @@ An application is made under this section when the Director of Area Mental Healt
 
 #### 11 Further assessment and treatment for 5 days
 
-(1) If the medical practitioner records a finding under [section 10(1)(b)(ii)](#DLM263006), the medical practitioner must require the patient to undergo further assessment and treatment throughout the first period. The medical practitioner must give the patient written notice of this requirement.
+(1) If the health practitioner records a finding under [section 10(1)(b)(ii)](#DLM263006), the health practitioner must require the patient to undergo further assessment and treatment throughout the first period. The health practitioner must give the patient written notice of this requirement.
 
-(2) In the notice, the medical practitioner must—
+(2) In the notice, the health practitioner must—
 
 - (a) require the patient to attend at the patient's place of residence, or at some other place nominated in the notice, for the purposes of assessment and treatment throughout the first period; or
-- (b) if the medical practitioner considers that the patient cannot be further assessed and treated adequately as an outpatient, direct that the patient be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period.
+- (b) if the health practitioner considers that the patient cannot be further assessed and treated adequately as an outpatient, direct that the patient be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period.
 
 (3) If, at any time during the first period, the responsible clinician considers that a patient who is an outpatient cannot continue to be assessed and treated adequately as an outpatient, the clinician may give a written notice—
 
@@ -494,6 +542,9 @@ An application is made under this section when the Director of Area Mental Healt
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 1 April 2000, by [section 11](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49307) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 11(1): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 11(2): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 11(2)(b): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -524,7 +575,7 @@ An application is made under this section when the Director of Area Mental Healt
 - (b) any welfare guardian of the patient:
 - (c) the applicant for assessment:
 - (d) the patient's principal caregiver:
-- (e) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
+- (e) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
 - (f) a district inspector:
 - (g) an official visitor.
 
@@ -545,6 +596,7 @@ An application is made under this section when the Director of Area Mental Healt
 <details><summary>Amendment history</summary>
 
 - Section 12(3): amended, on 1 April 2000, by [section 76](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49612) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 12(5)(e): amended, on 31 January 2018, by [section 11](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984326) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 12(12): amended, on 1 April 2000, by [section 12](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49309) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
@@ -635,7 +687,7 @@ An application is made under this section when the Director of Area Mental Healt
 - (a) any welfare guardian of the patient:
 - (b) the applicant for assessment:
 - (c) the patient's principal caregiver:
-- (d) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
+- (d) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
 - (e) the Director of Area Mental Health Services:
 - (f) a district inspector:
 - (g) an official visitor.
@@ -656,6 +708,7 @@ An application is made under this section when the Director of Area Mental Healt
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 1 April 2000, by [section 15(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49313) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 14A(2)(d): amended, on 31 January 2018, by [section 12](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984327) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -984,7 +1037,7 @@ and on making a compulsory treatment order the court shall specify the kind of o
 
 - (a) any welfare guardian of the patient:
 - (b) the patient's principal caregiver:
-- (c) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](#DLM262793):
+- (c) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](#DLM262793):
 - (d) a district inspector:
 - (e) an official visitor.
 
@@ -996,6 +1049,7 @@ and on making a compulsory treatment order the court shall specify the kind of o
 - Section 29(4): inserted, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 29(5): inserted, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 29(6): inserted, on 1 April 2000, by [section 22(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(6)(c): amended, on 31 January 2018, by [section 13](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984328) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -1987,7 +2041,7 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
   - (i) the patient:
   - (ii) any welfare guardian of the patient:
   - (iii) the patient's principal caregiver:
-  - (iv) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](#DLM262793):
+  - (iv) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](#DLM262793):
   - (v) a district inspector:
   - (vi) an official visitor.
 
@@ -2011,6 +2065,7 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 - Section 76(6): replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(6A): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(7)(a): repealed, on 1 April 2000, by [section 40(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49350) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 76(7)(b)(iv): amended, on 31 January 2018, by [section 14](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984329) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 76(9): replaced, on 1 April 2000, by [section 40(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49350) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
@@ -2150,7 +2205,7 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 - (d) the patient:
 - (e) any welfare guardian of the patient:
 - (f) the patient's principal caregiver:
-- (g) the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](#DLM262793):
+- (g) the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under [Part 1](#DLM262793):
 - (h) a district inspector:
 - (i) an official visitor.
 
@@ -2171,6 +2226,7 @@ Subject to [section 124](#DLM264227), every patient is entitled to the prompt di
 - Section 79(6): replaced, on 1 April 2000, by [section 43(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49353) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 79(9): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 79(9A): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 79(10)(g): amended, on 31 January 2018, by [section 15](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984330) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -2365,7 +2421,7 @@ Wherever practicable, for the purposes of a review by a Review Tribunal of the c
 
 (3) The fact that the Deputy Director exercises or performs any of the Director's powers, duties, and functions shall be conclusive evidence of the Deputy Director's authority to do so, and no person shall be concerned to inquire whether the occasion has arisen requiring or authorising the Deputy Director to do so.
 
-(4) The Director may from time to time delegate to any person employed in the Ministry of Health all or any of the powers, duties, and functions conferred or imposed on the Director by this Act, to be exercised by that person whenever, or on any specified occasion when, there is not present in Wellington a person holding or acting in the office of Director or of Deputy Director.
+(4) The Director may from time to time delegate to any person employed in the Ministry of Health all or any of the powers, duties, and functions conferred or imposed on the Director by this Act (other than the function in [section 9(3)(b)](#DLM263000)), to be exercised by that person whenever, or on any specified occasion when, there is not present in Wellington a person holding or acting in the office of Director or of Deputy Director.
 
 (5) Every delegation under subsection (4) shall have effect according to its tenor.
 
@@ -2378,6 +2434,7 @@ Wherever practicable, for the purposes of a review by a Review Tribunal of the c
 <details><summary>Amendment history</summary>
 
 - Section 91(1): amended, on 1 July 1993, pursuant to [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
+- Section 91(4): amended, on 31 January 2018, by [section 16](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984331) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 91(4): amended, on 1 July 1993, pursuant to [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
 
 </details>
@@ -2589,9 +2646,9 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 (3) All visits made under the authority of this section may be made on such days and at such hours of the day or night, and for such length of time, as the district inspector or the official visitor thinks fit.
 
-(4) On any such visit, the district inspector or the official visitor may, if the Director so permits or requires, be accompanied by a medical practitioner named by the Director.
+(4) On any such visit, the district inspector or the official visitor may, if the Director so permits or requires, be accompanied by a health practitioner named by the Director.
 
-(5) Any district inspector, and any official visitor, may, in respect of any specific matter, obtain advice from a medical practitioner appointed for the purpose by the Director, and that medical practitioner shall, for that purpose, have all the powers of visitation and inspection conferred on district inspectors and official visitors by this Act.
+(5) Any district inspector, and any official visitor, may, in respect of any specific matter, obtain advice from a health practitioner appointed for the purpose by the Director, and that health practitioner shall, for that purpose, have all the powers of visitation and inspection conferred on district inspectors and official visitors by this Act.
 
 1969 No 16 s 56
 
@@ -2599,6 +2656,8 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 - Section 96(1): replaced, on 1 April 2000, by [section 50(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49364) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 96(2): amended, on 1 April 2000, by [section 50(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49364) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 96(4): amended, on 31 January 2018, by [section 17(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984332) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 96(5): amended, on 31 January 2018, by [section 17(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984332) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
 </details>
 
@@ -4045,6 +4104,8 @@ Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
+[Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984300) (2016 No 79)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277)
@@ -4069,7 +4130,7 @@ Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004
 
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
 
-Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003 (2003 No 85)
+[Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003](../2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md#DLM217686) (2003 No 85)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
