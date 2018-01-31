@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2018
+**Version as at:** 31 January 2018
 
 **Assent:** 26 June 1975
 
@@ -940,6 +940,8 @@ Serious Fraud Office
 
 Statistics New Zealand
 
+Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
+
 Treasury
 
 <details><summary>Amendment history</summary>
@@ -1036,6 +1038,7 @@ Treasury
 - Schedule 1 Part 1 Serious Fraud Office: inserted, on 21 December 1989, by [clause 2(8)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 - Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by [section 21(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
+- Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2017/293-ombudsmen-act-schedule-1te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery.md#DLM7495512) of the Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/293).
 - Schedule 1 Part 1 Tourist and Publicity Department: repealed, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Schedule 1 Part 1 Valuation Department: repealed, on 1 July 1998, by [section 14(1)(a)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) of the Valuation Department (Restructuring) Act 1998 (1998 No 70).
 
@@ -1941,7 +1944,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301): [clause 3](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518316)
+[Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518310) (LI 2017/301)
+
+[Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017](../../../secondary-legislation/pco-drafted/2017/293-ombudsmen-act-schedule-1te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery.md#DLM7495506) (LI 2017/293)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
