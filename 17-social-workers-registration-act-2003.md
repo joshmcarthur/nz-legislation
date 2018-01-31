@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 31 January 2018
 
 **Assent:** 9 April 2003
 
@@ -2186,7 +2186,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 (2) If there is an entry in the Register relating to the person, the Registrar must, as soon as is practicable after receiving the notice, cancel it.
 
-(3) The Board may direct the Registrar to cancel the entry in the Register relating to a registered social worker if it believes on reasonable grounds (other than having received a doctor's certificate) that a registered social worker has died.
+(3) The Board may direct the Registrar to cancel the entry in the Register relating to a registered social worker if it believes on reasonable grounds (other than having received a certificate of cause of death (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964)) that a registered social worker has died.
 
 (4) The Registrar must make reasonable efforts to give a copy of the direction to the social worker's personal representative.
 
@@ -2195,6 +2195,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 <details><summary>Amendment history</summary>
 
 - Section 128(1): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 128(3): amended, on 31 January 2018, by [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 128(5): repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -3717,6 +3718,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
