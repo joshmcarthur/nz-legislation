@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2016
+**Version as at:** 31 January 2018
 
 **Assent:** 10 October 1975
 
@@ -79,10 +79,10 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **Minister** means the Minister of Health
 
-**nurse practitioner** means a health practitioner—
+**nurse practitioner** means a health practitioner who—
 
-- (a) who is, or is deemed to be, registered with the Nursing Council as a practitioner of the profession of nursing; and
-- (b) for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
+- (b) holds a current practising certificate
 
 **Nursing Council** means the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003
 
@@ -109,6 +109,11 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - (f) any other plant which is declared to be a prohibited plant by regulations made under this Act
 
 **registered health professional** means a health practitioner who is, or is deemed to be, registered with an authority established or continued by [section 114](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
+
+**registered nurse** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of registered nurse functions; and
+- (b) holds a current practising certificate
 
 **standing order** has the same meaning as it has in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
 
@@ -145,7 +150,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **designated prescriber**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **nurse practitioner**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) **nurse practitioner**: replaced, on 31 January 2018, by [section 4(2)](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984408) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) **Nursing Council**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **optometrist**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **Optometrists and Dispensing Opticians Board**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -155,6 +160,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **prohibited plant** paragraph (e): replaced, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) **registered health professional**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **registered nurse**: inserted, on 31 January 2018, by [section 4(1)](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984408) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) **standing order**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) **temporary class drug**: repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **temporary class drug notice**: repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -445,7 +451,7 @@ For the purposes of this Act, the functions of the Minister include the provisio
 
 (1) Except as provided in [section 8](#DLM436242), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
-- (a) import into or export from New Zealand any controlled drug, other than a controlled drug specified or described in [Part 6](#DLM436765) of Schedule 3; or
+- (a) import into or export from New Zealand any controlled drug; or
 - (b) produce or manufacture any controlled drug; or
 - (c) supply or administer, or offer to supply or administer, any Class A controlled drug or Class B controlled drug to any other person, or otherwise deal in any such controlled drug; or
 - (d) supply or administer, or offer to supply or administer, any Class C controlled drug to a person under 18 years of age; or
@@ -485,7 +491,7 @@ the Judge or court shall impose a sentence of imprisonment (within the meaning o
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1)(a): replaced, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
+- Section 6(1)(a): replaced, on 31 January 2018, by [section 5](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984414) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 6(2): replaced, on 16 October 1978, by [section 3(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23077) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(2A): inserted, on 16 October 1978, by [section 4(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23079) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
@@ -537,76 +543,63 @@ provided that, where any person is convicted of an offence against subsection (1
 
 #### 8 Exemptions from sections 6 and 7
 
-(1) In subsection (2), references to a medical practitioner, dentist, veterinarian, midwife, nurse practitioner, optometrist, designated prescriber, or pharmacist mean a medical practitioner, dentist, veterinarian, midwife, nurse practitioner, optometrist, designated prescriber, or pharmacist, acting as such in the course of his or her practice or employment, and references to the supply of controlled drugs include an offer to supply controlled drugs.
+(1) Despite [sections 6](#DLM436222) and [7](#DLM436239),—
 
-(2) Notwithstanding anything in [section 6](#DLM436222) or [section 7](#DLM436239), but subject to [sections 22 to 25](#DLM436453) and any prohibitions, limitations, restrictions, or conditions, imposed thereby or thereunder or by or pursuant to any regulations under this Act,—
-
-- (a) any medical practitioner, dentist or veterinarian may prescribe, produce, manufacture, supply, or administer controlled drugs:
-- (aa) *\[Repealed\]*
+- (a) any medical practitioner, dentist, or veterinarian may prescribe, produce, manufacture, supply, or administer controlled drugs:
 - (b) any pharmacist or any person with the authority and under the immediate supervision of a pharmacist may produce, manufacture, or supply controlled drugs—
   - (i) listed in the pharmaceutical schedule within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) for the purposes of a person eligible for a subsidy for the supply of controlled drugs; or
   - (ii) for the purposes of the hospital in which he or she is employed; or
   - (iii) pursuant to a prescription or order issued by a medical practitioner, dentist, nurse practitioner, optometrist, midwife, designated prescriber, or veterinarian:
-- (ba) *\[Repealed\]*
-- (c) any person for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to himself in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
+- (c) any person for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to himself or herself in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
 - (d) any person having the care of a patient for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to that patient in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
-- (da) *\[Repealed\]*
 - (e) any person having the care of an animal for which a controlled drug is supplied by a veterinarian, or prescribed by a veterinarian and lawfully supplied, may administer that drug to that animal in accordance with the advice of the veterinarian who supplied or prescribed it:
-- (f) any district health board established by or under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) or other corporate body, and any individual person being the manager or person licensed to carry on a hospital or any other institution, having the care of patients for whom controlled drugs are lawfully prescribed or supplied, may possess those drugs for the purposes of the treatment of those patients:
-- (g) any person in the service of the Crown or any Medical Officer of Health or any pharmacist approved by a Medical Officer of Health may procure and possess a controlled drug for the purposes of and in connection with his official duties:
-- (h) any carrier may possess a controlled drug in the course of carriage to such extent as is necessary or incidental to his business:
+- (f) any district health board established by or under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) or other corporate body, and any individual person who is the manager or person licensed to carry on a hospital or any other institution, that has the care of patients for whom controlled drugs are lawfully prescribed or supplied may possess those drugs for the purposes of the treatment of those patients:
+- (g) any person in the service of the Crown, or any Medical Officer of Health or any pharmacist approved by a Medical Officer of Health, may procure and possess a controlled drug for the purposes of and in connection with his or her official duties:
+- (h) any carrier may possess a controlled drug in the course of carriage to such extent as is necessary or incidental to the carrier’s business:
 - (i) any person who is permitted by or under this Act to import, export, supply, or administer a controlled drug may procure that drug from a person lawfully entitled to supply it and may possess that drug in the manner and for the purposes expressed or implied in that authority:
 - (j) any person who is licensed or otherwise permitted under this Act to cultivate a prohibited plant may possess any controlled drug derived from that plant in the manner and for the purposes expressed or implied in that authority:
 - (k) any person who is permitted by or under this Act to possess a controlled drug may procure that drug from a person lawfully entitled to supply it, and may supply or use that drug in the manner and for the purposes expressed or implied in that authority:
 - (l) a person may, while entering or leaving New Zealand, possess a controlled drug required for treating the medical condition of the person or any other person in his or her care or control, if the quantity of drug is no greater than that required for treating the medical condition for 1 month, and the drug was—
-  - (i) lawfully supplied to the person by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist in New Zealand; or
-  - (ii) prescribed by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist, and lawfully supplied to the person in New Zealand; or
-  - (iii) lawfully supplied to the person overseas and supplied for the purpose of treating a medical condition.
+  - (i) lawfully supplied to the person by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber, or dentist in New Zealand; or
+  - (ii) prescribed by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber, or dentist, and lawfully supplied to the person in New Zealand; or
+  - (iii) lawfully supplied to the person overseas and supplied for the purpose of treating a medical condition:
+- (m) a designated prescriber, nurse practitioner, optometrist, or midwife who is authorised by regulations made under this Act to prescribe controlled drugs of any specified class or description may prescribe, supply, or administer such drugs:
+- (n) a person who is authorised to issue a standing order may include in a standing order authority to supply and administer controlled drugs of any specified class or description, and a person who is authorised under a standing order to supply and administer any controlled drugs may supply and administer those drugs in accordance with that standing order.
 
-(2A) Despite [sections 6](#DLM436222) and [7](#DLM436239), but subject to [sections 22 to 25](#DLM436453) and any prohibitions, limitations, restrictions, or conditions imposed under those sections or any regulations made under this Act,—
+(2) However, subsection (1) is subject to any prohibitions, limitations, restrictions, or conditions imposed by any regulations made under this Act.
 
-- (a) a designated prescriber, nurse practitioner, optometrist, or midwife who is authorised by regulations made under this Act to prescribe controlled drugs of any specified class or description, may prescribe, supply, or administer such drugs:
-- (b) a person who is authorised to issue a standing order may include in a standing order authority to supply and administer controlled drugs of any specified class or description, and a person who is authorised under a standing order to supply and administer any controlled drugs may supply and administer those drugs in accordance with that standing order.
+(3) Nothing in subsection (1) or (2) overrides—
 
-(2B) In subsection (2A),—
+- (a) [sections 22 to 25](#DLM436453); or
+- (b) any prohibitions, limitations, restrictions, or conditions imposed under any of those sections.
 
-- (a) references to a **designated prescriber** or a **person authorised under a standing order to supply and administer any controlled drugs**, mean a designated prescriber or person acting in the course of his or her practice or employment; and
-- (b) references to the **supply of controlled drugs** include an offer to supply controlled drugs.
+(4) Despite [section 6(1)(a)](#DLM436222), any person may import, export, supply, administer, or possess any controlled drug specified or described in [Part 6](#DLM436765) of Schedule 3.
 
-(3) Subject to [section 22](#DLM436453) and to any regulations under this Act and to any other enactment or rule of law prohibiting, restricting, or regulating the import, export, supply, or administration of drugs, any person may—
+(5) However, subsection (4) is subject to any prohibitions, limitations, restrictions, or conditions imposed by any regulations made under this Act.
 
-- (a) import or export any controlled drug specified or described in [Part 6](#DLM436765) of Schedule 3:
-- (b) supply or administer any controlled drug specified or described in the said [Part 6](#DLM436765).
+(6) Nothing in subsection (4) or (5) overrides—
 
-1965 No 45 s 6(3); SR 1966/82 rr 2(2), 14, 15, 16(1), (a), (b), (e), 17(1), (2)
+- (a) [section 22](#DLM436453); or
+- (b) any prohibitions, limitations, restrictions, or conditions imposed under that section; or
+- (c) any other enactment.
+
+(7) In this section,—
+
+- (a) a reference to a person of any of the following descriptions is a reference to that person acting in the course of his or her practice or employment:
+  - (i) medical practitioner:
+  - (ii) dentist:
+  - (iii) veterinarian:
+  - (iv) pharmacist:
+  - (v) midwife:
+  - (vi) nurse practitioner:
+  - (vii) optometrist:
+  - (viii) designated prescriber:
+  - (ix) person authorised under a standing order authority; and
+- (b) a reference to the supply of controlled drugs includes an offer to supply a controlled drug.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 1 July 2014, by [section 42(1)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(1): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(1): amended, on 22 October 2003, by [section 3(1)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218101) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 8(1): amended, on 28 August 1990, by section 14(1)(a) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(1): amended, on 28 August 1990, by section 14(1)(b) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(2)(a): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)(aa): repealed, on 1 July 2014, by [section 42(2)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(b): replaced, on 22 October 2003, by [section 3(2)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218101) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 8(2)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2)(b)(iii): amended, on 1 July 2014, by [section 42(3)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(ba): repealed, on 1 July 2014, by [section 42(4)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(da): repealed, on 1 July 2014, by [section 42(5)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(e): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)(f): replaced, on 1 July 1983, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
-- Section 8(2)(f): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 8(2)(g): replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
-- Section 8(2)(l): inserted, on 15 November 2000, by [section 8](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73874) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Section 8(2)(l)(i): amended, on 1 July 2014, by [section 42(6)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(l)(ii): amended, on 1 July 2014, by [section 42(6)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2A): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 8(2A)(a): amended, on 1 July 2014, by [section 42(7)](../2013/141-medicines-amendment-act-2013.md#DLM4640415) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2A)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2B): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 8(3)(a): amended, on 2 September 1996, by section 4 of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 8: replaced, on 31 January 2018, by [section 6](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984415) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 
 </details>
 
@@ -1202,64 +1195,97 @@ SR 1966/82 rr 13(2), 21, 35
 
 <a id="DLM436475"></a>
 
-#### 24 Treatment of people dependent on controlled drugs
+#### 24 Offence to prescribe, administer, or supply controlled drug in certain cases
 
-(1) Every medical practitioner commits an offence who prescribes, administers, or supplies a controlled drug for or to a person who the practitioner has reason to believe is dependent on that or any other controlled drug,—
+(1) A health practitioner commits an offence if, in the course of, or for the purpose of, treating a person for drug dependency, the health practitioner—
 
-- (a) in the course or for the purpose of the treatment of the person for dependency; and
-- (b) otherwise than in accordance with subsection (2).
+- (a) prescribes, administers, or supplies a controlled drug for or to the person; and
+- (b) does so although having reason to believe that the person is dependent on that or any other controlled drug.
 
-(1A) Every midwife, nurse practitioner, optometrist, or designated prescriber commits an offence against this Act who prescribes, administers, or supplies a controlled drug for or to a person who the midwife or prescriber has reason to believe is dependent on that or any other controlled drug, in the course of, or for the purpose of, the treatment of the person for dependency.
-
-(2) In the course or for the purpose of the treatment for dependency of a person who the practitioner has reason to believe is dependent on that or any other controlled drug, a medical practitioner may prescribe, administer, or provide a controlled drug for or to the person if the medical practitioner—
-
-- (a) is for the time being specified under subsection (7)(a); or
-- (b) is—
-  - (i) working in an institution, clinic, or place for the time being specified under subsection (7)(b); and
-  - (ii) for the time being authorised in writing to prescribe controlled drugs by a medical practitioner working in that institution, clinic, or place who is for the time being specified under subsection (7)(a); and
-- (c) is—
-  - (i) acting in the medical practitioner’s capacity as a medical officer employed by a hospital care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 for the time being specified under subsection (7)(b); and
-  - (ii) for the time being authorised in writing by the person in charge of that institution, acting under the general or specific directions of a Medical Officer of Health, to prescribe controlled drugs; or
-- (d) is acting—
-  - (i) with the permission in writing, given in relation to that particular person, of a medical practitioner for the time being authorised by paragraph (a) or paragraph (b) or paragraph (c) to do so; and
-  - (ii) during the period, and in accordance with the terms and conditions (if any), specified or imposed in the permission, or in any written modification of the permission, given by that medical practitioner.
-
-(3) Except with the concurrence of the Medical Officer of Health, no permission under subsection (2)(d) may specify a period longer than 3 months.
-
-(4) A permission under subsection (2)(d) may from time to time be renewed by the person who gave it, or any other medical practitioner authorised by that paragraph to give such a permission.
-
-(5) Except with the concurrence of the Medical Officer of Health, no renewal under subsection (4) of a permission under subsection (2)(d) may be for a period longer than 3 months.
-
-(6) An authority or permission given or renewed under subsection (2) or subsection (4)—
-
-- (a) may at any time be withdrawn by the person who gave or renewed it, by written notice to the person to whom it was given; and
-- (b) is deemed to have been withdrawn when, as the case may be,—
-  - (i) the notice under subsection (7)(a) specifying the medical practitioner by whom the authority or permission was given is revoked; or
-  - (ii) the notice under subsection (7)(b) specifying the institution, clinic, or place, in respect of which the authority or permission concerned was given or renewed is revoked; or
-  - (iii) the medical practitioner by whom the authority or permission was given dies, or ceases to work in the premises, clinic, or place to which the authority relates.
-
-(7) The Minister may from time to time, by notice in the *Gazette*,—
-
-- (a) specify any medical practitioner (by name) as a medical practitioner who may, subject to any general or specific conditions imposed by the Minister on the recommendation of the Director-General of Health, prescribe, administer, or supply controlled drugs for the purposes of this section:
-- (b) specify (by name or description) as a place at which controlled drugs may be prescribed, administered, or supplied for the purposes of this section—
-  - (i) any hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; or
-  - (ii) any clinic, or other place in which a medical practitioner for the time being specified under paragraph (a) works.
-
-(8) The Minister may from time to time, by notice in the *Gazette*, revoke or amend a notice under subsection (7).
-
-(9) This section does not apply to—
+(2) Subsection (1) does not apply to—
 
 - (a) the treatment of a patient, within the meaning of the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), while the patient is in an institution, within the meaning of that Act:
-- (b) the emergency treatment of a patient in a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001, for a period not exceeding 3 days:
-- (c) the treatment of any restricted person within the meaning of [section 25](#DLM436488).
+- (b) the emergency treatment of a patient in a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 for a period not exceeding 3 days:
+- (c) the treatment of any restricted person.
+
+(3) Subsection (1) is subject to [section 24A](#LMS9604).
+
+(4) In this section,—
+
+**health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
+**restricted person** has the same meaning as in [section 25(1)](#DLM436488).
 
 <details><summary>Amendment history</summary>
 
-- Section 24: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 24(1A): amended, on 1 July 2014, by [section 45](../2013/141-medicines-amendment-act-2013.md#DLM4640418) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 24(1A): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 24(1A): amended, on 22 October 2003, by [section 4(1)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218102) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 24(7)(a): amended, on 22 October 2003, by [section 4(2)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218102) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 24: replaced, on 31 January 2018, by [section 7](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984417) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+
+</details>
+
+<a id="LMS9604"></a>
+
+#### 24A Medical practitioners, nurse practitioners, designated prescriber nurses, and designated prescriber pharmacists may prescribe controlled drugs to people dependent on controlled drugs
+
+(1) [Section 24(1)](#DLM436475) does not apply to a medical practitioner who—
+
+- (a) is specified under subsection (7)(a) (**a specified medical practitioner**); or
+- (b) is—
+  - (i) working in a place specified under subsection (7)(b) (**a specified place**); and
+  - (ii) authorised, in writing by a specified medical practitioner working in the specified place, to prescribe controlled drugs; or
+- (c) is—
+  - (i) employed as a medical officer in a hospital care institution specified under subsection (7)(b)(i); and
+  - (ii) authorised, in writing by the person in charge of that institution, who is acting under the general or specific directions of a Medical Officer of Health, to prescribe controlled drugs.
+
+(2) [Section 24(1)](#DLM436475) does not apply to a nurse practitioner, designated prescriber nurse, or designated prescriber pharmacist who is—
+
+- (a) working in a specified place; and
+- (b) authorised, in writing by a specified medical practitioner working in the specified place, to prescribe controlled drugs.
+
+(3) [Section 24(1)](#DLM436475) does not apply to a medical practitioner, nurse practitioner, designated prescriber nurse, or designated prescriber pharmacist who is acting in accordance with a written permission that is given—
+
+- (a) by a medical practitioner to whom subsection (1)(a), (b), or (c) applies; and
+- (b) for a specified period not exceeding 3 months.
+
+(4) A permission given under subsection (3) may from time to time be renewed for a further specified period not exceeding 3 months by—
+
+- (a) the medical practitioner who gave it; or
+- (b) any other medical practitioner to whom subsection (1)(a), (b), or (c) applies.
+
+(5) A period specified under subsection (3)(b) or (4) may be longer than 3 months if the Medical Officer of Health agrees.
+
+(6) A permission given under subsection (3) or renewed under subsection (4)—
+
+- (a) may at any time be withdrawn by the medical practitioner who gave or renewed it, by written notice to the person to whom it was given; and
+- (b) is deemed to have been withdrawn when the medical practitioner who gave or renewed it is no longer a medical practitioner to whom subsection (1)(a), (b), or (c) applies.
+
+(7) The Minister may from time to time, by notice in the *Gazette*,—
+
+- (a) specify by name any medical practitioner as a medical practitioner who may, subject to any general or special conditions imposed by the Minister on the recommendation of the Director-General of Health, prescribe, administer, or supply controlled drugs for the purpose of this section:
+- (b) specify by name or description as a place at which controlled drugs may be prescribed, administered, or supplied for the purposes of this section—
+  - (i) any hospital care institution; or
+  - (ii) any clinic, or other place in which a medical practitioner specified under paragraph (a) works.
+
+(8) When, for the purposes of subsection (2)(b), a specified medical practitioner authorises a nurse practitioner, designated prescriber nurse, or designated prescriber pharmacist to prescribe controlled drugs, the specified medical practitioner must comply with any applicable guidelines issued by the Director-General of Health.
+
+(9) The Minister may, from time to time, by notice in the *Gazette*, revoke or amend a notice under subsection (7).
+
+(10) In this section,—
+
+**designated prescriber nurse** means a registered nurse who—
+
+- (a) is a designated prescriber; and
+- (b) is acting within his or her scope of practice
+
+**designated prescriber pharmacist** means a pharmacist who—
+
+- (a) is a designated prescriber; and
+- (b) is acting within his or her scope of practice
+
+**hospital care institution** has the same meaning as in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 31 January 2018, by [section 7](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984417) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 
 </details>
 
@@ -3102,11 +3128,17 @@ Any controlled drug not specified in [clause 1](#DLM1269151) is presumed to be f
 
 16 October 1978
 
+<a id="LMS9217"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069), and shall be read together with and deemed part of the Misuse of Drugs Act 1975 (hereinafter referred to as “the principal Act”).
 
+<a id="LMS9288"></a>
+
 ## Part 2 Special provisions relating to detection, enforcement, and sentencing
+
+<a id="LMS9246"></a>
 
 #### 10 Interpretation
 
@@ -3181,12 +3213,14 @@ in relation to a Class A controlled drug or a Class B controlled drug
 - Section 10(1) **organised criminal enterprise**: inserted, on 1 February 1998, by [section 3(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Section 10(1) **prescribed cannabis offence**: inserted, on 1 February 1998, by [section 3(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Section 10(1) **private communication**: replaced, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 10(1) **proper officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 10(3): replaced, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 10(3): amended, on 31 October 2003, by [section 3(2)](../2003/107-misuse-of-drugs-amendment-act-no-2-2003.md#DLM219987) of the Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107).
 - Section 10(3) **postal article**: repealed, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 10(3) **proper officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
+
+<a id="LMS9247"></a>
 
 #### 11 Application of Part
 
@@ -3200,6 +3234,8 @@ This Part shall apply notwithstanding anything in the Postal Services Act 1998 o
 </details>
 
 ### Special powers of Police and Customs officers
+
+<a id="LMS9249"></a>
 
 #### 12 Allowing delivery of unlawfully imported drugs or precursor substances for purpose of detection, etc
 
@@ -3234,6 +3270,8 @@ as the case may require.
 
 </details>
 
+<a id="LMS9251"></a>
+
 #### 12D International controlled delivery and liability for offences
 
 (1) In this section, an **international controlled delivery** means allowing a controlled drug or precursor substance (or substance substituted in the place of a controlled drug or precursor substance) to pass through or into the territory of 1 or more countries—
@@ -3265,6 +3303,8 @@ as the case may require.
 
 </details>
 
+<a id="LMS9254"></a>
+
 #### 13A Power to detain on belief of internal concealment
 
 (1) If any constable or officer of Customs has reasonable cause to believe that any person has any Class A controlled drug or Class B controlled drug secreted within that person’s body for any unlawful purpose, the constable or officer of Customs may cause that person to be detained under this section.
@@ -3283,6 +3323,8 @@ as the case may require.
 
 </details>
 
+<a id="LMS9255"></a>
+
 #### 13B Duties of officer in ordering detention
 
 On causing any person to be detained under section 13A, a constable or an officer of Customs shall as soon as possible, unless the detention sooner ceases in accordance with paragraph (a) or paragraph (b) or paragraph (c) of section 13H,—
@@ -3299,6 +3341,8 @@ On causing any person to be detained under section 13A, a constable or an office
 - Section 13B(c): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
+
+<a id="LMS9256"></a>
 
 #### 13C Internal examination of detained person
 
@@ -3330,6 +3374,8 @@ On causing any person to be detained under section 13A, a constable or an office
 
 </details>
 
+<a id="LMS9257"></a>
+
 #### 13D Certificate by person conducting examination
 
 (1) The medical practitioner or other person who conducts an examination of any person detained under section 13A shall, on concluding the examination, certify the results of the examination in whichever of the following forms is appropriate:
@@ -3349,6 +3395,8 @@ On causing any person to be detained under section 13A, a constable or an office
 - Section 13D: inserted, on 1 October 1985, by section 2 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
 
 </details>
+
+<a id="LMS9258"></a>
 
 #### 13E Detention warrant
 
@@ -3389,6 +3437,8 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
+<a id="LMS9260"></a>
+
 #### 13EA Searches associated with detention warrant
 
 (1) If the circumstances in subsection (2) exist, a constable or a Customs officer may undertake any of the following in relation to a person (**person A**):
@@ -3421,6 +3471,8 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
+<a id="LMS9262"></a>
+
 #### 13EB Definition of rub-down search
 
 (1) For the purposes of this section, section 13EA and sections 13ED to 13M, a **rub-down search** means a search of a clothed person in which the person conducting the search may do all or any of the following:
@@ -3452,6 +3504,8 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
+<a id="LMS9264"></a>
+
 #### 13EC Definition of strip search
 
 (1) For the purposes of this section, section 13EA, and sections 13ED to 13M, a **strip search** means a search where the person conducting the search may require the person being searched to remove, raise, lower, or open all or any of that latter person’s clothing.
@@ -3478,6 +3532,8 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
+<a id="LMS9265"></a>
+
 #### 13ED Restrictions on searches associated with detention warrant
 
 (1) A rub-down search or strip search, or both, may be carried out only by a person of the same sex as the person to be searched, and no strip search may be carried out in view of any person who is not of the same sex as the person to be searched.
@@ -3495,6 +3551,8 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 </details>
 
+<a id="LMS9266"></a>
+
 #### 13EE Reporting search associated with detention warrant
 
 A constable or a Customs officer who undertakes a search under section 13EA must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)(b) to,—
@@ -3509,6 +3567,8 @@ A constable or a Customs officer who undertakes a search under section 13EA must
 - Section 13EE(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
+
+<a id="LMS9267"></a>
 
 #### 13F On grant of warrant, Judge to appoint barrister or solicitor and medical practitioner
 
@@ -3541,6 +3601,8 @@ and to report to the Judge if the medical practitioner is not so satisfied in an
 
 </details>
 
+<a id="LMS9268"></a>
+
 #### 13G Rights of access to person in detention
 
 (1) The following persons shall at all times have the right of access to any person who is being detained under section 13A:
@@ -3566,6 +3628,8 @@ and to report to the Judge if the medical practitioner is not so satisfied in an
 
 </details>
 
+<a id="LMS9269"></a>
+
 #### 13H Expiry of detention
 
 The detention of any person under section 13A shall cease in each of the following circumstances:
@@ -3582,6 +3646,8 @@ The detention of any person under section 13A shall cease in each of the followi
 - Section 13H(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
+
+<a id="LMS9270"></a>
 
 #### 13I Renewal of warrants
 
@@ -3634,6 +3700,8 @@ provided that no detention under section 13A shall continue for longer than 21 d
 
 </details>
 
+<a id="LMS9271"></a>
+
 #### 13J Powers of officers of Customs
 
 The powers conferred by sections 13A to 13I may be exercised by any officer of Customs only in respect of offences against the principal Act involving the importation into or the exportation from New Zealand of any Class A controlled drug or Class B controlled drug.
@@ -3643,6 +3711,8 @@ The powers conferred by sections 13A to 13I may be exercised by any officer of C
 - Section 13J: inserted, on 1 October 1985, by section 2 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
 
 </details>
+
+<a id="LMS9273"></a>
 
 #### 13K Inadmissibility of certain confessions or admissions by detained person
 
@@ -3655,6 +3725,8 @@ The powers conferred by sections 13A to 13I may be exercised by any officer of C
 - Section 13K: inserted, on 1 October 1985, by section 2 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
 
 </details>
+
+<a id="LMS9274"></a>
 
 #### 13L Appeal against grant or renewal of detention warrant, etc
 
@@ -3689,6 +3761,8 @@ The powers conferred by sections 13A to 13I may be exercised by any officer of C
 
 </details>
 
+<a id="LMS9275"></a>
+
 #### 13M Commissioner of Police and Chief Executive of New Zealand Customs Service to report to Parliament
 
 The Commissioner of Police shall include in every annual report prepared by the Commissioner for the purposes of section 101 of the Policing Act 2008, and the Chief Executive of the New Zealand Customs Service shall include in every annual report prepared by the Chief Executive for submission to Parliament, the following information in respect of the period under review:
@@ -3715,9 +3789,13 @@ The Commissioner of Police shall include in every annual report prepared by the 
 
 ### Imposition of fines
 
+<a id="LMS9277"></a>
+
 #### 38 Fine may reflect illicit gains
 
 In any case where any person is convicted of a drug dealing offence and the court by which he is convicted is satisfied on the balance of probabilities that any money or assets owned by the offender at the date of his trial has or have been acquired by him directly or indirectly from the offence, the court may, having regard to the amount of such money or the value of such assets, impose a fine greater than it would otherwise have imposed on the offender for the offence.
+
+<a id="LMS9278"></a>
 
 #### 39 Court may impose greater fine having regard to previous dealings
 
@@ -3732,6 +3810,8 @@ the court may, having regard to the amount of such money or the value of such as
 
 (3) Notwithstanding anything in subsection (2), where the court is satisfied that the information on which such an application for the exercise of the court’s powers could be based has come into the prosecutor’s hands too late for him to give 5 days’ notice as required by that subsection, the court may allow the prosecutor to give such shorter notice as may be necessary in the circumstances, but shall, if requested to do so by the defendant, postpone sentencing to a date not earlier than 5 days after the prosecutor gives such notice.
 
+<a id="LMS9279"></a>
+
 #### 40 Court’s power not to be exercised in certain cases
 
 (1) The power conferred by section 39(1) shall not be exercised by any court—
@@ -3739,13 +3819,15 @@ the court may, having regard to the amount of such money or the value of such as
 - (a) in respect of any conduct in relation to which the defendant has been charged with a drug dealing offence but acquitted of that charge:
 - (b) in respect of any money or assets in relation to which the power has been previously exercised by any court.
 
-(2) The powers conferred by sections 38 and 39(1) shall not be exercised by any District Court so as to impose a fine greater than the maximum prescribed by section 6(3) of the principal Act.
+(2) The powers conferred by sections 38 and 39(1) shall not be exercised by the District Court so as to impose a fine greater than the maximum prescribed by section 6(3) of the principal Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 40(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 40(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
+
+<a id="LMS9280"></a>
 
 #### 41 Inability of offender to explain source of money or assets may be evidence
 
@@ -3753,11 +3835,15 @@ the court may, having regard to the amount of such money or the value of such as
 
 (2) Where, on any application for the exercise of the court’s power under section 39, the court is satisfied in accordance with subsection (1)(a) of that section that the offender has committed any previous drug dealing offence, and the offender fails to explain to the court’s satisfaction the source of any money or assets owned by him, the court may accept that as evidence that the money or assets was or were derived by the offender from that previous drug dealing offence.
 
+<a id="LMS9281"></a>
+
 #### 42 Court may treat alienated property as offender’s
 
 Where, in any case to which section 38 or section 39 applies, it appears to the court that any disposition of money or assets has been made, whether for value or not, by or on behalf of or by direction of or in the interests of the defendant to defeat the exercise of the court’s power under those sections, the court may, on the application of the prosecutor or of its own motion, treat the money or assets as belonging to the offender for the purposes of those sections.
 
 ### Enforcement of fines
+
+<a id="LMS9284"></a>
 
 #### 43 Enforcement of fines
 
@@ -3767,30 +3853,35 @@ Where, in any case to which section 38 or section 39 applies, it appears to the 
 
 (3) In subsection (2), **Registrar**—
 
-- (a) means any Registrar of the High Court or a District Court; and
+- (a) means any Registrar of the High Court or the District Court; and
 - (b) includes any Deputy Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 13 February 2012, by [section 4](../2011/41-misuse-of-drugs-amendment-act-1978-amendment-act-2011.md#DLM3557703) of the Misuse of Drugs Amendment Act 1978 Amendment Act 2011 (2011 No 41).
 - Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
+<a id="LMS9285"></a>
+
 #### 45 Fine imposed in District Court may be enforced in High Court
 
-Where any District Court sentences an offender on conviction of a drug dealing offence to pay a fine and the Registrar of that court is satisfied that payment of that fine may be more effectively enforced in the High Court, he may file a certificate to that effect under his hand in that court, containing full particulars of the conviction and the amount of the fine, and thereafter payment of the fine shall be enforced as if the fine had been imposed in the High Court.
+Where the District Court sentences an offender on conviction of a drug dealing offence to pay a fine and the Registrar of that court is satisfied that payment of that fine may be more effectively enforced in the High Court, he may file a certificate to that effect under his hand in that court, containing full particulars of the conviction and the amount of the fine, and thereafter payment of the fine shall be enforced as if the fine had been imposed in the High Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 45 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 45 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 45: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 45: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 45: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
 ### Administration of Part
+
+<a id="LMS9287"></a>
 
 #### 48 Part to be administered by Ministry of Justice
 
@@ -3802,6 +3893,8 @@ This Part shall be administered by the Ministry of Justice.
 - Section 48: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
+
+<a id="LMS9300"></a>
 
 ## Schedule 2 Statement of rights
 
@@ -3815,13 +3908,19 @@ This Part shall be administered by the Ministry of Justice.
 
 You have been detained under section 13A of the Misuse of Drugs Amendment Act 1978 because it is believed that you have secreted within your body any Class A controlled drugs or Class B controlled drugs for an unlawful purpose.
 
+<a id="LMS9289"></a>
+
 ##### **Read this notice carefully. It tells you what rights you have while the detention continues.**
+
+<a id="LMS9290"></a>
 
 ###### Medical examinations:
 
 You will be asked if you wish to undergo certain types of medical examination that may help to determine whether or not you have any Class A controlled drugs or Class B controlled drugs secreted within your body.
 
 For this reason, a doctor will be asked to see you to explain just what is involved in each type of examination.
+
+<a id="LMS9291"></a>
 
 ##### **No such examination may take place without your consent**
 
@@ -3831,15 +3930,21 @@ If you refuse your consent, you may change your mind later. Just tell one of the
 
 If you decide not to have an examination, that fact, and any reasons you give for it, may be put before the Judge in any further proceedings.
 
+<a id="LMS9292"></a>
+
 ###### Detention warrant:
 
 As soon as possible after detaining you, the officer must apply to a District Court Judge for a warrant to authorise your continued detention.
 
 If the Judge grants the warrant, you may be detained for up to 7 days, or such shorter period as the Judge may order. However, a warrant may be renewed by a Judge for further periods of up to 7 days each, if the Judge is satisfied that there are still reasonable grounds for believing that you have any Class A controlled drugs or Class B controlled drugs secreted within your body. You may not be detained for longer than 21 days.
 
+<a id="LMS9293"></a>
+
 ###### Searches:
 
 If a detention warrant is issued there are certain circumstances in which a constable or a Customs officer may undertake a rub-down search or strip search, or both.
+
+<a id="LMS9294"></a>
 
 ###### Supervising lawyer and doctor:
 
@@ -3847,13 +3952,19 @@ If the Judge issues a detention warrant, he or she must appoint a lawyer and a d
 
 However, you are also entitled to arrange for your own lawyer or doctor to visit and advise you.
 
+<a id="LMS9295"></a>
+
 ###### Right of appeal:
 
 You may appeal to the High Court against the issue or renewal of a detention warrant, or against any condition of detention imposed by the District Court Judge. If you wish to appeal, consult the court lawyer or your own lawyer.
 
+<a id="LMS9296"></a>
+
 ###### Visiting rights:
 
 While you are detained, the court lawyer and the court doctor may visit you at any time. Your own lawyer, your own doctor, and any other person you may reasonably wish to see may call on you at any reasonable time.
+
+<a id="LMS9297"></a>
 
 ###### End of detention:
 
@@ -3863,9 +3974,13 @@ You must also be released if a medical examination shows that you do not have an
 
 If you are arrested, your detention under section 13A of the Misuse of Drugs Amendment Act 1978 will cease, and you will then be detained under arrest. From then on, you will have all the rights of an arrested person.
 
+<a id="LMS9298"></a>
+
 ###### Court access:
 
 You will not be entitled to appear in court while you are in detention. However, the court lawyer and your own lawyer will be entitled to address the court on appeal against a detention warrant or a condition of detention, or where an application is made for a renewal of the warrant.
+
+<a id="LMS9299"></a>
 
 ###### Further advice:
 
@@ -3884,11 +3999,15 @@ This is only a brief summary of your rights. If there is anything you do not und
 
 see section 1(2)
 
+<a id="LMS9301"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Misuse of Drugs Amendment Act 1992](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266202), and shall be read together with and deemed part of the Misuse of Drugs Act 1975 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 July 1992.
+
+<a id="LMS9302"></a>
 
 #### 6 Transitional provisions
 
@@ -3944,11 +4063,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 19](../2016/104-statutes-amendment-act-2016.md#DLM6623840)
 
+[Misuse of Drugs Amendment Act 2016](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984400) (2016 No 80)
+
 [Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830412) (LI 2016/89)
 
 [Misuse of Drugs Amendment Act 2015](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603802) (2015 No 106)
 
-Medicines Amendment Act 2013 (2013 No 141): [sections 41–47](../2013/141-medicines-amendment-act-2013.md#DLM4640409)
+Medicines Amendment Act 2013 (2013 No 141): Part 2 [subpart 1](../2013/141-medicines-amendment-act-2013.md#DLM4096210)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
@@ -3958,7 +4079,7 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133), [333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3359902)
+Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): [clause 3](../../../secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md#DLM3832914)
 
