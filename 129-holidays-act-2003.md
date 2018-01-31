@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 31 January 2018
 
 **Assent:** 17 December 2003
 
@@ -1632,7 +1632,7 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 (2) Subsection (1) does not prevent an employer and employee from agreeing that the employee will produce proof of sickness or injury for sick leave provided to the employee in addition to the entitlement set out in [section 65](#DLM237161).
 
-(3) For the purposes of this section, **proof of sickness or injury** may include a certificate from a medical practitioner that—
+(3) For the purposes of this section, **proof of sickness or injury** may include a certificate from a health practitioner that—
 
 - (a) the employee is not fit to attend work because of sickness or injury; or
 - (b) the employee cannot attend work—
@@ -1644,15 +1644,16 @@ An employee is not entitled to be paid for any sick leave that has not been take
 - (a) this section does not prevent an employer who is otherwise legally authorised to so require, from requiring an employee to establish that there are no relevant health and safety reasons or hygiene reasons that would prevent the employee from working:
 - (b) subsection (1) or subsection (1A) does not give the employer the right to require the employee to obtain the proof from a person specified by the employer.
 
-(5) In this section, **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+(5) In this section, **health practitioner** has the same meaning as in [section 5](48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
 
 <details><summary>Amendment history</summary>
 
 - Section 68(1A): substituted, on 1 April 2011, by [section 14(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172351) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 68(3): amended, on 31 January 2018, by [section 4(1)](../2016/76-holidays-amendment-act-no-2-2016.md#DLM6984008) of the Holidays Amendment Act (No 2) 2016 (2016 No 76).
 - Section 68(3): amended, on 1 April 2011, by [section 14(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172351) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 68(3)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 68(4): substituted, on 22 October 2004, by [section 10(2)](../2004/85-holidays-amendment-act-2004.md#DLM315904) of the Holidays Amendment Act 2004 (2004 No 85).
-- Section 68(5): added, on 1 April 2011, by [section 14(3)](../2010/126-holidays-amendment-act-2010.md#DLM3172351) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 68(5): replaced, on 31 January 2018, by [section 4(2)](../2016/76-holidays-amendment-act-no-2-2016.md#DLM6984008) of the Holidays Amendment Act (No 2) 2016 (2016 No 76).
 
 </details>
 
@@ -2416,6 +2417,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+
+[Holidays Amendment Act (No 2) 2016](../2016/76-holidays-amendment-act-no-2-2016.md#DLM6984000) (2016 No 76)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
