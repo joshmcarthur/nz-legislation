@@ -9,9 +9,9 @@ assent: "2016-11-07"
 
 # Children, Young Persons, and Their Families Amendment Act (No 2) 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/75/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/75/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 31 January 2018
 
 **Assent:** 7 November 2016
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Social Development.
+This Act is administered by Oranga Tamariki—Ministry for Children.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -38,6 +38,12 @@ This Act is the Children, Young Persons, and Their Families Amendment Act (No 2)
 (1) This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
 
 (2) Any provision that has not earlier been brought into force comes into force on the day that is 2 years after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 31 January 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2017/204-children-young-persons-and-their-families-amendment-act-no-2-2016-commencement.md#DLM7370609) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 Commencement Order 2017 (LI 2017/204).
+
+</details>
 
 <a id="DLM6983906"></a>
 
@@ -158,5 +164,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Children, Young Persons, and Their Families Amendment Act (No 2) 2016 Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/204-children-young-persons-and-their-families-amendment-act-no-2-2016-commencement.md#DLM7370604) (LI 2017/204)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
