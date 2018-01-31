@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 31 January 2018
 
 **Assent:** 1 December 1982
 
@@ -909,7 +909,7 @@ Friendly Societies Act 1974 s 61 (UK)
 (1) A registered society or branch shall not pay any sum of money upon the death of a member or other person whose death is, or ought to be, entered in any register of deaths, except upon the production—
 
 - (a) of a death certificate (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the death of the member or other person; or
-- (ab) of a doctor's certificate (within the meaning of [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
+- (ab) of a certificate of cause of death (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
 - (b) of the grant of probate of the will of the member or other person or of letters of administration to his estate.
 
 (2) Subsection (1)(a) shall not apply to deaths at sea or out of New Zealand, nor to a death where the body cannot be found, nor to any death certified by a coroner to be the subject of a pending inquiry, nor to any case where the Registrar, on being satisfied of the fact of death, grants an exemption from this section.
@@ -920,6 +920,7 @@ Friendly Societies Act 1974 s 61 (UK)
 
 - Section 45(1)(a): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(1)(ab): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 45(1)(ab): amended, on 31 January 2018, by [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 45(2): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
@@ -3816,9 +3817,13 @@ Every application, investigation, proceeding, action, or other matter concerning
 
 see section 2
 
+<a id="LMS8781"></a>
+
 #### 1 Title
 
 This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
+
+<a id="LMS8782"></a>
 
 #### 2 Commencement
 
@@ -3836,9 +3841,13 @@ This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](
 
 ### Amendments to Friendly Societies and Credit Unions Act 1982
 
+<a id="LMS8784"></a>
+
 #### 63 Principal Act
 
 Sections 64 to 85 amend the Friendly Societies and Credit Unions Act 1982 (the principal Act).
+
+<a id="LMS8785"></a>
 
 #### 86 Transitional provision for registered societies and branches
 
@@ -3847,6 +3856,8 @@ Sections 64 to 85 amend the Friendly Societies and Credit Unions Act 1982 (the p
 (2) The Friendly Societies and Credit Unions Act 1982, as in force before the commencement of this section, continues to apply to a registered society or branch in relation to financial years that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
 
 (3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
+
+<a id="LMS8786"></a>
 
 #### 87 Transitional provision for credit unions
 
@@ -3875,6 +3886,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 8](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962218)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 9](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971805)
+
+Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
