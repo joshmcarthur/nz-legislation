@@ -10,9 +10,9 @@ gazetted: "2013-02-28"
 
 # Commodity Levies (Rock Lobster) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/27-commodity-levies-rock-lobster-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/27-commodity-levies-rock-lobster-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/27-commodity-levies-rock-lobster-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/27/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/27-commodity-levies-rock-lobster-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/27-commodity-levies-rock-lobster-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/27-commodity-levies-rock-lobster-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/27/en/2018-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 February 2018
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 25th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -47,15 +47,27 @@ This order is the Commodity Levies (Rock Lobster) Order 2013.
 
 This order comes into force on 1 April 2013.
 
-2019-02-25
-
-[Commodity Levies (Rock Lobster) Order 2013](#DLM5028031)
-
-See Explanatory Note for date of expiry if not already expired or revoked
-
 <details><summary>Amendment history</summary>
 
 - Order: confirmed, on 18 December 2013, by [section 9(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md) of the Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142).
+
+</details>
+
+<a id="LMS9754"></a>
+
+#### 2A Extension and revocation
+
+This order is extended until the close of 24 February 2024 and, unless further extended or sooner revoked, is revoked on that date.
+
+2024-02-25
+
+[Commodity Levies (Rock Lobster) Order 2013](#DLM5028031)
+
+Order revoked on close of 24 February 2024 unless extended or revoked prior to this date
+
+<details><summary>Amendment history</summary>
+
+- Clause 2A: inserted, on 1 February 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/295-commodity-levies-rock-lobster-amendment-order-2017.md) of the Commodity Levies (Rock Lobster) Amendment Order 2017 (LI 2017/295).
 
 </details>
 
@@ -76,7 +88,7 @@ In this order, unless the context otherwise requires,—
 **levy year** means,—
 
 - (a) for the first levy year, the period starting on 1 April 2013 and ending on 30 September 2013:
-- (b) for the last levy year, the period starting on 1 October 2018 and ending on 24 February 2019:
+- (b) for the last levy year, the period starting on 1 October 2023 and ending on 24 February 2024:
 - (c) in every other case, a 1-year period starting on 1 October and ending on 30 September
 
 **mediator** means—
@@ -95,6 +107,12 @@ In this order, unless the context otherwise requires,—
 **rock lobster** means spiny rock lobster of the species *Jasus edwardsii*
 
 **stock** has the meaning given to it by [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **levy year** paragraph (b): amended, on 1 February 2018, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/295-commodity-levies-rock-lobster-amendment-order-2017.md) of the Commodity Levies (Rock Lobster) Amendment Order 2017 (LI 2017/295).
+
+</details>
 
 ### Levy imposed
 
@@ -293,7 +311,13 @@ NZ RLIC must—
 
 #### 20 Remuneration of persons conducting compliance audit
 
-A person appointed as an auditor under [section 15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Act must be remunerated by NZ RLIC at a rate determined by the Minister for Primary Industries after consultation with NZ RLIC.
+A person appointed as an auditor under [section 15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Act must be remunerated by NZ RLIC at a rate determined by the Minister of Fisheries after consultation with NZ RLIC.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20: amended, on 1 February 2018, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/295-commodity-levies-rock-lobster-amendment-order-2017.md) of the Commodity Levies (Rock Lobster) Amendment Order 2017 (LI 2017/295).
+
+</details>
 
 ### Mediation of disputes
 
@@ -395,7 +419,7 @@ Each party must pay its own costs in relation to the mediation.
 
 #### 30 Appeal to District Court
 
-(1) A party to a dispute who is dissatisfied with the mediator's decision under [clause 28](#DLM5028026) may appeal to a District Court against the decision.
+(1) A party to a dispute who is dissatisfied with the mediator's decision under [clause 28](#DLM5028026) may appeal to the District Court against the decision.
 
 (2) The appeal must be brought by the filing of a notice of appeal—
 
@@ -414,17 +438,13 @@ Each party must pay its own costs in relation to the mediation.
 
 (6) The filing of a notice of appeal does not operate as a stay of any process for the enforcement of the mediator's decision.
 
+<details><summary>Amendment history</summary>
+
+- Clause 30(1): amended, on 1 February 2018, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/295-commodity-levies-rock-lobster-amendment-order-2017.md) of the Commodity Levies (Rock Lobster) Amendment Order 2017 (LI 2017/295).
+
+</details>
+
 Michael Webster,<br>for Clerk of the Executive Council.
-
-<a id="DLM5028095"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 April 2013, imposes a levy on rock lobster. The levy must be paid by any person who owns quota in rock lobster stocks in accordance with the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191). The levy is payable to NZ Rock Lobster Industry Council Limited. Prior to this order, a levy was imposed in respect of quota in rock lobster stocks by the [Commodity Levies (Fish) Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/50-commodity-levies-fish-order-2002.md). That order expires at the close of 10 March 2013 and, in respect of rock lobster, is replaced by this order.
-
-Under [section 12](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227337) of the Commodity Levies Act 1990, this order will be deemed to be revoked at the close of 30 June 2014 unless it is confirmed by an Act of Parliament passed on or before that date. The order will then be deemed to be revoked 6 years after it is made, by virtue of [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990, unless the order is earlier revoked or extended.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -438,12 +458,14 @@ This is a reprint of the Commodity Levies (Rock Lobster) Order 2013 that incorpo
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Commodity Levies (Rock Lobster) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/295-commodity-levies-rock-lobster-amendment-order-2017.md) (LI 2017/295)
 
 Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142): [section 9(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md)
