@@ -10,7 +10,9 @@ gazetted: "2017-08-10"
 
 # Education (2018 School Staffing) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/207/en/2017-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/207/en/2018-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 7th day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Education.
 
 This order is made under [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 on the advice and with the consent of the Executive Council.
 
@@ -99,7 +107,7 @@ This order applies only to State schools, and only to the 2018 school year.
 
 **BLENNZ** means the Blind and Low Vision Education Network NZ
 
-**community of learning** has the same meaning as in [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**community of learning** means a group of schools that the Minister has approved as a community of learning for the purpose of this order
 
 **community of learning role** means the role of Community of Learning Leadership, or the role of Community of Learning Teacher (Across Community), or the role of Community of Learning Teacher (Within School)
 
@@ -151,6 +159,12 @@ This order applies only to State schools, and only to the 2018 school year.
 **special school** means a special school established under [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964.
 
 (2) In this order, unless the context otherwise requires, any term or expression that is defined in [section 2(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and used, but not defined, in this order has the same meaning as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **community of learning**: replaced, on 1 February 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/4-education-2018-school-staffing-amendment-order-2018.md) of the Education (2018 School Staffing) Amendment Order 2018 (LI 2018/4).
+
+</details>
 
 <a id="DLM7372674"></a>
 
@@ -1485,41 +1499,24 @@ The [Education (2016 School Staffing) Order 2015](https://github.com/joshmcarthu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7372845"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 7 September 2017, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2018 school year.
-
-The changes from the [Education (2017 School Staffing Order) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/179-education-2017-school-staffing-order-2016.md) are as follows:
-
-- *[clause 6(1)](#DLM7372611)* is changed to—
-  - remove certain defined terms (board, primary school, principal, and teacher) that are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (the **Act**) and apply in this order:
-  - amend the definition of community of learning to reflect recent amendments to the Act regarding communities of learning:
-  - add a new definition of a mentor teacher:
-- *[clause 6(2)](#DLM7372611)* is changed to indicate that terms or expressions that are also defined in [section 2(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the same meaning as in the order:
-- *[clauses 16 to 18](#DLM7372721)* are changed to add a salary unit, where the principal of the school is appointed to be the principal of 2 or more schools, which includes primary schools, intermediate schools, special schools, high schools, area schools, and restricted composite schools:
-- *[clause 28](#DLM7372739)* is changed to—
-  - clarify that the grade for a principal employed at a special school listed in any of [Schedules 6 to 8](#DLM7372838) is the grade specified in the appropriate column of the applicable schedule:
-  - remove the weightings in relation to students enrolled at Westbridge Residential School and Halswell Residential College or Salisbury School in determining the principal grading roll:
-  - provide that the principal's grade for a principal appointed to be the principal of 2 or more schools is based on the combined roll range of each of the schools:
-- *[clause 29](#DLM7372742)* is changed to add a mentor teacher allowance to the total regular staffing allowance, and a new clause is added to [Part 3](#DLM7372740) to set out the conditions and calculation for the allowance:
-- *[Part 4](#DLM7372787)* is changed to update the process for estimating, notifying, and confirming rolls. For instance,—
-  - *[clause 59(1)](#DLM7372789)* specifies a date (30 September 2017) by which the Secretary must give the board of every school written notice of the rolls estimated for that school:
-  - *[clause 59(5)](#DLM7372789)* provides that a board may request a review of an estimated roll notified by the Secretary under *[clause 58(1)](#DLM7372785)*:
-  - *[clause 59(6)](#DLM7372789)*specifies that, if a review is requested by the board, the Secretary must review the estimate of the roll and either confirm it as the provisional roll, or amend it and confirm the amended roll as the provisional roll.
-  - *[clause 60](#DLM7372791)* provides that a board’s written notice of a school’s roll and Māori-medium roll must be in the form and manner determined by the Secretary:
-  - *[clause 61(2)](#DLM7372792)* is changed to—
-    - remove the date by which the Secretary must give a board written notice of the Secretary’s estimate of a school’s rolls (in the case where the Secretary is satisfied that the rolls notified are not accurate or the Secretary did not receive the board’s notice); and
-    - clarify that the Secretary’s estimate of the rolls (with an additional calculation for area schools) will have effect as the school’s confirmed rolls:
-- the references to “Child, Youth and Family students” are replaced with references to “Ministry for Vulnerable Children, Oranga Tamariki students” in *[clause 67](#DLM7372804)* and in the heading of *[Schedule 6](#DLM7372838)*:
-- *[Schedule 8](#DLM7372842)*, which sets out the entitlement staffing, principal’s grade, and salary units for regional hospital and health schools, is updated to reflect increases in the rolls for the Central Regional Health School, the Northern Health School, and the Southern Regional Health School:
-- minor changes are made to certain clauses to reflect the new school year, to give effect to the above-noted changes, and for clarification.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 August 2017.
 
-This order is administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (2018 School Staffing) Order 2017 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Education (2018 School Staffing) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/4-education-2018-school-staffing-amendment-order-2018.md) (LI 2018/4)
