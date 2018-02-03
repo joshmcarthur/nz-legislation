@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2018-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 3 February 2018
 
 **Assent:** 13 June 1973
 
@@ -66,6 +66,8 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
+**operator** has the same meaning as in [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003
+
 **partner**, in relation to any ratepayer, means the civil union partner or de facto partner of the ratepayer, being a civil union partner or de facto partner who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable
 
 **preceding tax year** means the period of 12 months ending with 31 March preceding the commencement of the rating year in respect of which the application is made
@@ -85,7 +87,16 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 **rating year** means a period of 12 months beginning on 1 July
 
-**residential property** means a rating unit under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made; but does not include any unit that is also used principally for commercial or industrial or business or farming purposes
+**resident** has the same meaning as in [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003
+
+**residential property** means—
+
+- (a) a rating unit under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made, but does not include any unit that is also used principally for commercial or industrial or business or farming purposes; or
+- (b) a rating unit under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) that is used as a retirement village at the commencement of the rating year in respect of which an application for a refund under [section 7A](#LMS10174) is made
+
+**residential unit** has the same meaning as in [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003
+
+**retirement village** has the meaning specified in [section 6](../2003/112-retirement-villages-act-2003.md#DLM220831) of the Retirement Villages Act 2003
 
 **spouse**, in relation to any ratepayer, means the wife or husband of the ratepayer, being a wife or husband who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable
 
@@ -108,13 +119,13 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(3)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) **income**: replaced, on 1 July 1994, by section [2(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332317) of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 2(1) **income**: replaced, on 1 July 1994, by [section 2(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332317) of the Rates Rebate Amendment Act 1994 (1994 No 58).
 - Section 2(1) **income**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **income** paragraph (b): amended, on 7 July 2010, by [section 4](../2010/81-rates-rebate-amendment-act-2010.md#DLM3043805) of the Rates Rebate Amendment Act 2010 (2010 No 81).
 - Section 2(1) **income** paragraph (c): replaced, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 2(1) **income** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income** paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) **income** paragraph (d)(iii): amended, on 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 2(1) **income** paragraph (d)(iii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **income** paragraph (d)(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income** paragraph (d)(vi): amended (with effect from 1 April 2007), on 19 December 2007, by [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
@@ -123,6 +134,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **operator**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) **partner**: inserted, on 1 July 2006, by [section 5(4)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **preceding income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **preceding tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -132,9 +144,10 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **rates**: amended, on 1 July 2006, by [section 4(1)(a)](../2006/29-rates-rebate-amendment-act-2006.md#DLM374374) of the Rates Rebate Amendment Act 2006 (2006 No 29).
 - Section 2(1) **rates** paragraph (a): repealed, on 1 July 2006, by [section 4(1)(b)](../2006/29-rates-rebate-amendment-act-2006.md#DLM374374) of the Rates Rebate Amendment Act 2006 (2006 No 29).
 - Section 2(1) **rating year**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **residential property**: amended, on 1 July 2006, by [section 4(2)](../2006/29-rates-rebate-amendment-act-2006.md#DLM374374) of the Rates Rebate Amendment Act 2006 (2006 No 29).
-- Section 2(1) **residential property**: amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) **residential property**: amended (with effect on 1 April 1974), on 19 July 1974, by section 2(3) of the Rates Rebate Amendment Act 1974 (1974 No 29).
+- Section 2(1) **resident**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 2(1) **residential property**: replaced (with effect from 1 July 2018), on 3 February 2018, by [section 4(1)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 2(1) **residential unit**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 2(1) **retirement village**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) **spouse**: replaced, on 1 July 2006, by [section 5(5)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -280,6 +293,56 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 </details>
 
+<a id="LMS10174"></a>
+
+#### 7A Refund to resident of retirement village of contribution towards rates
+
+(1) This section applies to a resident of a retirement village—
+
+- (a) who has a residential unit in the retirement village that is not separately rated; and
+- (b) who contributes to the outgoings of the retirement village.
+
+(2) A resident may apply for a refund of the amount of the rates contribution that the resident would be entitled to receive as a rebate under section 3 if—
+
+- (a) the residential unit were separately rated and the resident were the ratepayer; and
+- (b) the amount of the resident’s rates contribution in any rating year is the amount of the rates payable in respect of the residential unit for that rating year.
+
+(3) For the purpose of calculating a resident’s income in accordance with [section 3](#DLM409673) (as applied by subsection (2)), the resident’s income for the preceding tax year includes the income for that tax year of a spouse, a partner, or any other person who was ordinarily resident in the residential unit at the commencement of the rating year for which an application for a refund is made.
+
+(4) An application for a refund must—
+
+- (a) be made on a form provided for the purpose by the Secretary for Local Government; and
+- (b) be verified by the declaration of the resident; and
+- (c) be accompanied by a certificate in writing signed by the operator of the retirement village specifying—
+  - (i) the total amount of the rates payable in respect of that retirement village for the rating year; and
+  - (ii) the amount of the resident’s rates contribution, and if subsection (5) applies, the amount of the resident’s annual contribution and the total amount of the annual contributions made by all residents of the retirement village; and
+  - (iii) that the resident’s rates contribution was made under a written agreement between the operator and the resident; and
+- (d) be left at the public office of the territorial authority in whose district the property is situated (whether the rates are payable to that territorial authority or to any other local authority) or be sent by post addressed to that office.
+
+(5) If no part of the resident’s annual contribution to the outgoings of the retirement village is specifically made in respect of rates, then, for the purposes of this section, the resident is deemed to have contributed in respect of rates an amount that bears to the total amount of rates payable in respect of the retirement village the same proportion as the amount of the resident’s contribution bears to the total amount of the contributions of all the residents of the retirement village.
+
+(6) After being satisfied that the application has been properly completed, the chief executive of the territorial authority, or an officer authorised by the chief executive for the purpose, must—
+
+- (a) credit any refund amount to the rates account of the retirement village and notify the operator and the resident in accordance with subsection (8); or
+- (b) if the resident requests, pay any refund amount to the resident.
+
+(7) On receipt of a refund amount under subsection (6)(a), the operator must—
+
+- (a) credit the refund amount to any amount that the resident owes, or may be liable to pay, as a contribution to the outgoings of the retirement village; or
+- (b) pay the refund amount to the resident.
+
+(8) A notice under subsection (6)(a) must state the resident’s name, the refund amount, the rating year that the refund amount applies to, and when the refund amount was credited.
+
+(9) [Section 5(4)](#DLM409689) applies to the application with all necessary modifications.
+
+(10) In this section, **rates contribution** means, in relation to a resident of a retirement village, that part of the resident’s contribution to the outgoings of the retirement village that is made (whether specifically or by virtue of subsection (5)) towards the rates payable in respect of the retirement village.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 5](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515106) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+
+</details>
+
 <a id="DLM409709"></a>
 
 #### 8 Provisions applying where system of rating by instalments in force
@@ -319,14 +382,16 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 #### 9 Refund to territorial authorities of rebates granted
 
-(1) Where any ratepayer has been granted a rebate of rates pursuant to [section 5](#DLM409689) (including any payment made to the ratepayer pursuant to paragraph (d) of subsection (1) of [section 8](#DLM409709)) or a refund of rates under [section 6](#DLM409698) or [section 7](#DLM409702), the Secretary for Local Government shall, on application made to him by the territorial authority on a form provided by him for the purpose, and being satisfied that the rebate or refund has been properly granted in accordance with the provisions of the said section 5 or section 6 or section 7, as the case may be, refund the amount of the rebate or refund to the territorial authority out of money appropriated by Parliament.
+(1) Where any ratepayer has been granted a rebate of rates pursuant to [section 5](#DLM409689) (including any payment made to the ratepayer pursuant to [section 8(1)(d)](#DLM409709)) or any person has been granted a refund of rates under [section 6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174), the Secretary for Local Government shall, on application made to him by the territorial authority on a form provided by him for the purpose, and being satisfied that the rebate or refund has been properly granted in accordance with [section 5](#DLM409689), [6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174), as the case may be, refund the amount of the rebate or refund to the territorial authority out of money appropriated by Parliament.
 
 (2) The Secretary for Local Government may from time to time pay to any territorial authority, out of money appropriated by Parliament, such amounts as the Secretary thinks fit by way of advances in anticipation of refunds to be made to the territorial authority pursuant to subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1): amended (with effect from 1 July 2018), on 3 February 2018, by [section 6(a)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515109) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 9(1): amended (with effect from 1 July 2018), on 3 February 2018, by [section 6(b)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515109) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 9(1): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 9(1): amended, on 1 April 1979, by [section 6](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 9(1): amended, on 1 April 1979, by [section 6](../1978/35-rates-rebate-amendment-act-1978.md#DLM21216) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 
 </details>
 
@@ -336,26 +401,30 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 (1) Where—
 
-- (a) any ratepayer has been granted a rebate of rates pursuant to [section 5](#DLM409689) (including any payment made to the ratepayer pursuant to paragraph (d) of subsection (1) of [section 8](#DLM409709)) or a refund of rates under [section 6](#DLM409698) or [section 7](#DLM409702); and
-- (b) the Secretary for Local Government has declined to refund to the territorial authority the amount of the rebate or refund granted, or any part thereof, on the ground that the ratepayer was not entitled to a rebate or refund or was granted a rebate or refund in excess of the amount to which he was entitled,—
+- (a) any ratepayer has been granted a rebate of rates pursuant to [section 5](#DLM409689) (including any payment made to the ratepayer pursuant to [section 8(1)(d)](#DLM409709)) or any person has been granted a refund of rates under [section 6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174); and
+- (b) the Secretary for Local Government has declined to refund to the territorial authority the amount of the rebate or refund granted, or any part thereof, on the ground that the ratepayer or person was not entitled to a rebate or refund or was granted a rebate or refund in excess of the amount to which he was entitled,—
 
 the amount of the rebate or refund granted, or, as the case may be, the amount of the excess, shall be deemed to be a rate payable to the territorial authority in respect of the property, and shall be payable and recoverable accordingly.
 
 (2) Where, in any case to which subsection (1) does not apply,—
 
-- (a) a rates rebate or refund has been granted under [section 5](#DLM409689) or [section 6](#DLM409698); and
-- (b) the ratepayer was not entitled to the rebate or refund or was granted a rebate or refund in excess of the amount to which he was entitled,—
+- (a) a rates rebate or refund has been granted under [section 5](#DLM409689), [6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174); and
+- (b) the ratepayer or person was not entitled to the rebate or refund or was granted a rebate or refund in excess of the amount to which he was entitled,—
 
-the amount of the rebate or refund granted, or, as the case may be, the amount of the excess, may be recovered from the ratepayer as a debt due to the Crown.
+the amount of the rebate or refund granted, or, as the case may be, the amount of the excess, may be recovered from the ratepayer or person as a debt due to the Crown.
 
 <details><summary>Amendment history</summary>
 
 - Section 10(1): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 10(1)(a): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 10(1)(a): amended, on 1 April 1979, by [section 7](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(1)(a): amended (with effect from 1 July 2018), on 3 February 2018, by [section 7(1)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515110) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 10(1)(a): amended, on 1 April 1979, by [section 7](../1978/35-rates-rebate-amendment-act-1978.md#DLM21217) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(1)(b): amended (with effect from 1 July 2018), on 3 February 2018, by [section 7(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515110) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 10(1)(b): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(2): amended (with effect from 1 July 2018), on 3 February 2018, by [section 7(5)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515110) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 10(2): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(2)(a): amended (with effect from 1 July 2018), on 3 February 2018, by [section 7(3)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515110) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 10(2)(a): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(2)(b): amended (with effect from 1 July 2018), on 3 February 2018, by [section 7(4)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515110) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 10(2)(b): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 
 </details>
@@ -390,7 +459,7 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 <details><summary>Amendment history</summary>
 
 - Section 12: replaced, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 12: amended, on 1 July 1989, pursuant to section 87 of the Public Finance Act 1989 (1989 No 44).
+- Section 12: amended, on 1 July 1989, pursuant to [section 87](../1989/44-public-finance-act-1989.md#DLM163176) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -458,6 +527,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Rates Rebate (Retirement Village Residents) Amendment Act 2018](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836000) (2018 No 1)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Rates Rebate (Specified Amounts) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/110-rates-rebate-specified-amounts-order-2017.md) (LI 2017/110)
@@ -470,9 +541,9 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 [Rates Rebate Amendment Act 2010](../2010/81-rates-rebate-amendment-act-2010.md#DLM3043800) (2010 No 81)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 299
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Rates Rebate Amendment Act 2006](../2006/29-rates-rebate-amendment-act-2006.md#DLM374367) (2006 No 29)
 
@@ -480,7 +551,7 @@ Rates Rebate Order 2006 (SR 2006/60)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 5](../2005/3-relationships-statutory-references-act-2005.md#DLM333781)
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): [section YA 2](../2007/97-income-tax-act-2007.md#DLM1522977)
 
 War Pensions Amendment Act 2003 (2003 No 18): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
 
@@ -513,5 +584,3 @@ Rates Rebate Amendment Act 1979 (1979 No 106)
 Rates Rebate Amendment Act 1978 (1978 No 35)
 
 Rates Rebate Amendment Act 1976 (1976 No 32)
-
-Rates Rebate Amendment Act 1974 (1974 No 29)
