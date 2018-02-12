@@ -10,9 +10,9 @@ gazetted: "2017-05-18"
 
 # Financial Markets Conduct (Shares in Investment Companies) Designation Notice 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/104/en/2017-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/104/en/2018-02-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 June 2017
+**Version as at:** 12 February 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -113,11 +113,14 @@ This notice applies to shares if—
 
 - (a) the shares are issued after the commencement of this notice by an investment company; and
 - (b) either or both of [clauses 6](#DLM7244633) and [8](#DLM7244637) apply; and
-- (c) the shares are not NZX Main Board shares or ASX shares.
+- (c) the shares are not NZX Main Board shares or ASX shares; and
+- (d) the shares are not redeemable shares (within the meaning of [section 8(1)(b)(iii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Act).
 
 <details><summary>Amendment history</summary>
 
+- Clause 5(c): amended, on 12 February 2018, by [clause 4(1)](../2018/6-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#LMS7730) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2018 (LI 2018/6).
 - Clause 5(c): amended, on 9 June 2017, by [clause 5](116-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#DLM7276513) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017 (LI 2017/116).
+- Clause 5(d): inserted, on 12 February 2018, by [clause 4(2)](../2018/6-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#LMS7730) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2018 (LI 2018/6).
 
 </details>
 
@@ -134,7 +137,15 @@ This notice applies to shares if—
 (2) The following are disregarded in applying subclause (1)(b):
 
 - (a) a director appointment that can be made under [section 153(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320696) or [154](../../../act/public/1993/105-companies-act-1993.md#DLM320697) of the Companies Act 1993; or
-- (b) a director appointment that can be made by the board of the investment company pursuant to a power in the constitution of the company to appoint 1 or more additional directors to the board to fill a vacancy, provided that the terms of the appointment or the investment company’s constitution requires that the director must retire (but can be reappointed by shareholders) at the first annual meeting of shareholders after the appointment.
+- (b) a director appointment that can be made by the board of the investment company pursuant to a power in the constitution of the company to appoint 1 or more additional directors to the board to fill a vacancy, provided that the terms of the appointment or the investment company’s constitution requires that the director must retire (but can be reappointed by shareholders) at the first annual meeting of shareholders after the appointment; or
+- (c) a director appointment that can be made by a director of the investment company pursuant to a power in the constitution of the company to appoint an alternate director.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(2)(b): amended, on 12 February 2018, by [clause 5(1)](../2018/6-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#LMS7731) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2018 (LI 2018/6).
+- Clause 6(2)(c): inserted, on 12 February 2018, by [clause 5(2)](../2018/6-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#LMS7731) of the Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2018 (LI 2018/6).
+
+</details>
 
 <a id="DLM7244634"></a>
 
@@ -268,6 +279,7 @@ Nick Kynoch,<br>General Counsel.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2018**
 - **Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017**
 
 This notice comes into force on 19 May 2017. The notice declares that certain shares in investment companies are managed investment products rather than equity securities for the purposes of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (the **Act**), and that the company that issues the shares is a managed investment scheme. The notice also declares that an offer of the shares that could otherwise be made as an unregulated offer in reliance on the exclusion in Schedule 1 of the Act for offers made through a licensed intermediary (eg, a licensed crowd funding service provider) is required to be made as a regulated offer.
@@ -294,6 +306,7 @@ The FMA is therefore satisfied that making the declaration is necessary or desir
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2018**
 - **Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -315,5 +328,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2018](../2018/6-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#LMS7723) (LI 2018/6)
 
 [Financial Markets Conduct (Shares in Investment Companies) Designation Amendment Notice 2017](116-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md#DLM7276500) (LI 2017/116)
