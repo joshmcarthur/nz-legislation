@@ -10,7 +10,7 @@ gazetted: "2009-10-29"
 
 # Fisheries (Remaining Cost Recovery Settlement Balance) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/326-fisheries-remaining-cost-recovery-settlement-balance-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/326-fisheries-remaining-cost-recovery-settlement-balance-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/326-fisheries-remaining-cost-recovery-settlement-balance-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/326/en/2009-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/326-fisheries-remaining-cost-recovery-settlement-balance-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/326-fisheries-remaining-cost-recovery-settlement-balance-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/326-fisheries-remaining-cost-recovery-settlement-balance-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/326/en/2018-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Pursuant to [section 265A(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399341) of the Fisheries Act 1996, the Minister of Fisheries gives the following notice.
 
@@ -30,7 +30,7 @@ This notice comes into force on the day after the date of its notification in th
 
 <a id="DLM2453806"></a>
 
-#### 3 Intrepretation
+#### 3 Interpretation
 
 In this notice, unless the context otherwise requires,—
 
