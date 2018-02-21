@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2017
+**Version as at:** 21 February 2018
 
 **Assent:** 4 December 1964
 
@@ -6041,6 +6041,12 @@ Sections 61HA(2A) and (7) repealed; see subs (7)
 - (b) it is revoked, or taken to have been invalid for past operation, at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2019-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md)
+
+This Order deemed revoked on the close of 30 June 2019 unless earlier confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 61IA: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -7437,16 +7443,13 @@ Notwithstanding anything to the contrary in this Act,—
 
 <a id="DLM363951"></a>
 
-#### 75A Beneficiaries in institutions under Alcoholism and Drug Addiction Act 1966
+#### 75A Beneficiaries in treatment centres under Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
-Notwithstanding anything to the contrary in this Act, where a beneficiary, or any other person in respect of whom a benefit is payable, is a resident of an institution certified under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) (not being a psychiatric security institution within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)) or of any institution which is fulfilling a similar purpose to an institution certified under that Act, the rate of any benefit payable in respect of the period of residence in such institution shall be determined by the chief executive after taking into account all of the beneficiary's financial circumstances and commitments.
+Despite anything to the contrary in this Act, where a beneficiary, or any other person in respect of whom a benefit is payable, is a resident in a treatment centre under the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041) (not being a psychiatric security institution within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)) or of any institution that is fulfilling a similar purpose to a treatment centre under that Act, the rate of any benefit payable in respect of the period of detention in that treatment centre or institution must be determined by the chief executive after taking into account all of the beneficiary's financial circumstances and commitments.
 
 <details><summary>Amendment history</summary>
 
-- Section 75A: inserted, on 14 October 1981, by section 12 of the Social Security Amendment Act 1981 (1981 No 46).
-- Section 75A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 75A: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 75A: amended, on 1 November 1992, pursuant to [section 137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 75A: replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 
 </details>
 
@@ -17642,6 +17645,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md)
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
+
 Property Law Amendment Act 2016 (2016 No 66): [section 9](../2016/66-property-law-amendment-act-2016.md#DLM6944727)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -17862,8 +17867,6 @@ Student Loan Scheme Act 1992 (1992 No 141): [section 89](https://github.com/josh
 
 Social Security Amendment Act (No 4) 1992 (1992 No 99)
 
-Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): [section 137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250)
-
 [Social Security Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) (1992 No 15)
 
 Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13): section 172(2)
@@ -17907,8 +17910,6 @@ Social Security Amendment Act 1984 (1984 No 8)
 Friendly Societies and Credit Unions Act 1982 (1982 No 118): [section 161(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310)
 
 [Social Security Amendment Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) (1982 No 16)
-
-Social Security Amendment Act 1981 (1981 No 46)
 
 Social Security Amendment Act (No 2) 1980 (1980 No 158)
 
