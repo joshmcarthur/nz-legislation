@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 February 2018
 
 **Assent:** 23 October 1981
 
@@ -1383,9 +1383,15 @@ An employer who defaults in complying with an attachment order made in the High 
 
 (1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md)*.
 
-(2) [Section 37A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) of the Alcoholism and Drug Addiction Act 1966 (as inserted by subsection (1)) shall come into force on the date appointed for the commencement of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
+(2) *\[Repealed\]*
 
 1927 No 35 ss 41, 42, 44; 1935 No 29 s 3; 1939 No 39 [s 58(c)](../1939/39-statutes-amendment-act-1939.md#DLM228687); 1954 No 49 s 7(3); 1967 No 154 s 2(1); 1971 No 53 [s 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): repealed, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
+
+</details>
 
 <a id="DLM53756"></a>
 
@@ -1664,19 +1670,29 @@ An employer who defaults in complying with an attachment order made in the High 
 
 see section 2
 
+<a id="LMS13645"></a>
+
 #### 1 Title
 
 This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+<a id="LMS13646"></a>
 
 #### 2 Commencement
 
 This Act comes into force 6 months after the date on which it receives the Royal assent.
 
+<a id="LMS13647"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Crimes Act 1961.
 
+<a id="LMS13649"></a>
+
 ## Part 2 Amendments to other enactments and transitional provision
+
+<a id="LMS13648"></a>
 
 #### 12 Transitional provision
 
@@ -1700,6 +1716,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Summary Offences (Possession of High-power Laser Pointers) Amendment Act 2014](../2014/49-summary-offences-possession-of-high-power-laser-pointers-amendment-act-2014.md#DLM4270900) (2014 No 49)
@@ -1714,7 +1732,7 @@ Crimes Amendment Act (No 3) 2011 (2011 No 79): [section 10](../2011/79-crimes-am
 
 Judicature (High Court Rules) Amendment Act 2008 (2008 No 90): [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md)
 
-Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [127](../2008/72-policing-act-2008.md#DLM1102367), [128](../2008/72-policing-act-2008.md#DLM1102378), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [127](../2008/72-policing-act-2008.md#DLM1102368), [128](../2008/72-policing-act-2008.md#DLM1102378), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008](../2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md#DLM1151800) (2008 No 43)
 
