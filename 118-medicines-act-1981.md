@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 21 February 2018
 
 **Assent:** 23 October 1981
 
@@ -2012,7 +2012,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 - (b) officers and employees of any district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000:
 - (c) people providing, or employed in providing, hospital care (within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)):
 - (d) managers of prisons within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
-- (e) managers and superintendents of institutions within the meaning of the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
+- (e) managers of treatment centres within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
 - (f) authorised prescribers:
 - (g) delegated prescribers:
 - (ga) *\[Repealed\]*
@@ -2032,6 +2032,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 - Section 49A(3)(b): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 49A(3)(c): substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 49A(3)(d): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 49A(3)(e): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 49A(3)(f): replaced, on 1 July 2014, by [section 27](../2013/141-medicines-amendment-act-2013.md#DLM4096193) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 49A(3)(g): replaced, on 1 July 2014, by [section 27](../2013/141-medicines-amendment-act-2013.md#DLM4096193) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 49A(3)(ga): repealed, on 1 July 2014, by [section 27](../2013/141-medicines-amendment-act-2013.md#DLM4096193) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -4315,6 +4316,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464)
 
