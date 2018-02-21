@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 21 February 2018
 
 **Assent:** 29 August 2006
 
@@ -204,7 +204,7 @@ In this Act, unless the context otherwise requires,—
 
 **death in official custody or care** means the death of any of the following:
 
-- (a) a patient who is required to be detained in an institution pursuant to an order under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) of the Alcoholism and Drug Addiction Act 1966 (whether or not the death occurred in the institution):
+- (a) a patient within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041) (whether or not the death occurred in a treatment centre):
 - (b) a child or young person who has been placed in a residence within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) or [364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Oranga Tamariki Act 1989 (whether or not the death occurred in the residence):
 - (c) a child or young person who—
   - (i) is in the custody or care of an iwi social service, a cultural social service, a residential disability care operator, or the director of a child and family support service pursuant to [section 43](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150012), [78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [101](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420), [102](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150423), [110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441), [139](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151023), [140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026), [141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029), [142](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151035), [234](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [238](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948), or [345](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154077) of the Oranga Tamariki Act 1989; or
@@ -331,6 +331,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 **chief coroner**: replaced, on 21 July 2016, by [section 7(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **death**: amended, on 21 July 2016, by [section 7(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **death in official custody or care**: replaced, on 21 July 2016, by [section 7(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **death in official custody or care** paragraph (a): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 9 **death in official custody or care** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 9 **death in official custody or care** paragraph (c)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 9 **dentist**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -845,7 +846,7 @@ A coroner is not required to view any body.
 
 (4) Subsections (1) to (3) apply to the following (but, for the purposes of this subsection, the references in subsection (3) to [sections 74](#DLM377816) and [71](#DLM377809) must be read as references to [sections 25(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) and [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) of the Coroners Act 1988 respectively):
 
-- (a) depositions transmitted to the Secretary under [section 24(2)](#DLM377545) of the Coroners Act 1951; and
+- (a) depositions transmitted to the Secretary under section 24(2) of the Coroners Act 1951; and
 - (b) any document that is not a certificate or notice specified in [section 28(3)](#DLM377549) but was given by a coroner to the Secretary under the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md).
 
 1988 No 111 [s 44(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
@@ -3769,6 +3770,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
