@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2017
+**Version as at:** 21 February 2018
 
 **Assent:** 18 December 1991
 
@@ -189,7 +189,7 @@ Title
 **receiving carer** means—
 
 - (a) a carer of a qualifying child who the Commissioner determines under [section 17](#DLM253548) is a receiving carer of the child; or
-- (b) a person who is entitled to receive child support under [section 58(1)](#DLM254094) or [68(1)](#DLM254300)
+- (b) a person who is entitled to receive child support under [section 58(1)](#DLM254094) or [68(1)](#DLM254321)
 
 **social security benefit** means—
 
@@ -2960,7 +2960,7 @@ In this Part, unless the context otherwise requires,—
 **hospital patient** means a person who is, for the time being,—
 
 - (a) a patient in a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; or
-- (b) a resident of an institution certified under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md)
+- (b) a patient within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041)
 
 **income**—
 
@@ -2994,6 +2994,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89B: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89B **hospital patient** paragraph (b): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 89B **income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B **income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -4006,7 +4007,7 @@ Child Support (Assessment) Act 1989 s 98C (Aust); Child Support Legislation Amen
 
 - (a) [section 98](#DLM255320) (which sets the minimum liability in respect of child support):
 - (b) [section 106(2) to (4)](#DLM255352) (which relate to the orders that may be made):
-- (ba) [section 106A](#DLM255352) (further provision on orders for re-establishment costs situations if income increases):
+- (ba) [section 106A](#DLM6762124) (further provision on orders for re-establishment costs situations if income increases):
 - (bb) [section 106B](#DLM6804019) (further provision on orders for offsetting of liabilities situations):
 - (c) [section 107](#DLM255357) (which relates to implementation of orders):
 - (d) [section 119(1)(a)](#DLM255385) (which relates to the cessation of orders).
@@ -4520,20 +4521,20 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 <details><summary>Amendment history</summary>
 
 - Section 96Y: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 96Y heading: amended, on 25 February 2016, by [section 33(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y heading: amended, on 25 February 2016, by [section 33(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96Y(1): amended, on 25 February 2016, by [section 33(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(1): amended, on 25 February 2016, by [section 33(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Y(2): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96Y(2): amended, on 25 February 2016, by [section 33(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96Y(3): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96Y(3)(b): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96Y(4): amended, on 25 February 2016, by [section 33(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(2): amended, on 25 February 2016, by [section 33(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(3): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(3)(b): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(4): amended, on 25 February 2016, by [section 33(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96Y(5): amended, on 25 February 2016, by [section 33(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96Y(6): amended, on 25 February 2016, by [section 33(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96Y(7): inserted, on 25 February 2016, by [section 33(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 96Y(8): inserted, on 25 February 2016, by [section 33(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(5): amended, on 25 February 2016, by [section 33(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(6): amended, on 25 February 2016, by [section 33(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(7): inserted, on 25 February 2016, by [section 33(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(8): inserted, on 25 February 2016, by [section 33(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391553) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -6262,7 +6263,7 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 (2) Before making a decision under subsection (1)(b)(i), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
 
-(3) In this section and [sections 135GA](#DLM6763402) and [180A(1)(b)(i)](#DLM257024),—
+(3) In this section and [sections 135GA](#DLM6763402) and [180A(1)(b)(i)](#DLM6803475),—
 
 **serious hardship**, in relation to a liable person,—
 
@@ -6301,7 +6302,7 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 (2) The Commissioner may grant relief to a liable person from the payment of initial late payment penalties or incremental penalties or both in the manner prescribed by [section 135A](#DLM256036) if—
 
-- (a) the Commissioner has under [section 180A](#DLM257024) written off some or all of the benefit component of an amount of child support (as defined in section 180A(2)) that is payable by the liable person to the Crown under this Act; and
+- (a) the Commissioner has under [section 180A](#DLM6803475) written off some or all of the benefit component of an amount of child support (as defined in section 180A(2)) that is payable by the liable person to the Crown under this Act; and
 - (b) the Commissioner is satisfied that those penalties relate to, or arise from, some or all of that written-off benefit component; and
 - (c) the Commissioner is satisfied—
   - (i) that recovery of those penalties would place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)); or
@@ -9366,7 +9367,7 @@ Notwithstanding [section 247](#DLM257709) of this Act, a Family Court shall hear
 
 in respect of the enforcement of the liability of any person to pay maintenance under that Act which is due but unpaid at the close of 30 June 1992 under a maintenance order as if those sections and those Parts had not been amended or repealed by the Family Proceedings Amendment Act 1991.
 
-(2) In this section, **maintenance order** has the same meaning as it had in section 2 of the Family Proceedings Act 1980 immediately before the amendment of that definition by the Family Proceedings Amendment Act 1991.
+(2) In this section, **maintenance order** has the same meaning as it had in [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728) of the Family Proceedings Act 1980 immediately before the amendment of that definition by the Family Proceedings Amendment Act 1991.
 
 <details><summary>Amendment history</summary>
 
@@ -9632,7 +9633,7 @@ child support under a formula assessment shall, notwithstanding [section 18](#DL
 (2) The following provisions do not apply to a pending proceeding:
 
 - (a) [section 226A](#DLM6026506):
-- (b) [section 226B](#DLM257320):
+- (b) [section 226B](#DLM6026507):
 - (c) [section 226C](#DLM6026508):
 - (d) [section 226D](#DLM6026515).
 
@@ -9790,7 +9791,7 @@ In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise r
 (3) Subclause (1) does not prevent—
 
 - (a) [section 179A(3)](#DLM6439595) from applying in relation to child support payments in respect of a child support year ending before 1 April 2015; or
-- (b) where [section 179A(3)](#DLM6439595) applies in relation to any such payments, relief being given under [section 135F(a)(i)](#DLM256036) in respect of any related penalties.
+- (b) where [section 179A(3)](#DLM6439595) applies in relation to any such payments, relief being given under [section 135F(a)(i)](#DLM256047) in respect of any related penalties.
 
 (4) Subclause (1) does not limit the application of [sections 17 to 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 in relation to financial support in respect of a child support year ending before 1 April 2015.
 
@@ -9940,7 +9941,7 @@ The amendments made by [sections 4(1)](../2016/1-taxation-annual-rates-for-20151
 
 #### 8C Amendment of sections 25, 51, 90(1), and 180 and replacement of section 27 (election by receiving carer to end formula assessment, etc)
 
-The amendments made by [sections 10](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525), [11](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391526), [24](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391544), [28(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548), [65](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391574), and [65](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391603) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016—
+The amendments made by [sections 10](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525), [11](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391526), [24](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391544), [28(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548), [52](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391574), and [65](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391603) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016—
 
 - (a) apply only in relation to child support in respect of the child support year commencing on 1 April 2015 or a later child support year; but
 - (b) do not apply in relation to a formula assessment as it applies in respect of a qualifying child if, on or before the date on which the [Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391502) receives the Royal assent, a receiving carer of the child makes an election under [section 27](#DLM253566) of this Act that the liability of every liable parent to pay child support to the receiving carer in respect of the child under the formula assessment is to end.
@@ -10184,7 +10185,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the [Child Support Amendment Act 1994](../1993/15-child-support-amendment-act-1993.md#DLM293093), and shall be read together with and deemed part of the Child Support Act 1991 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Child Support Amendment Act 1994](../1994/74-child-support-amendment-act-1994.md#DLM332905), and shall be read together with and deemed part of the Child Support Act 1991 (hereinafter referred to as “the principal Act”).
 
 (2) Except as otherwise provided in sections 5(2), 6(2), 8(3), and 9(4), this Act shall come into force on the date on which it receives the Royal assent.
 
@@ -10206,6 +10207,8 @@ see section 1(2)
 1996-07-26
 
 26 July 1996
+
+<a id="LMS13064"></a>
 
 #### 1 Short Title and application
 
@@ -10538,6 +10541,8 @@ This Act is the [Child Support Amendment Act 2006](../2006/42-child-support-amen
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS13065"></a>
+
 ## Part 1 Amendments to Child Support Act 1991
 
 <a id="DLM2189344"></a>
@@ -10660,6 +10665,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [section 383](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645)
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -10694,7 +10701,7 @@ District Courts Amendment Act 2011 (2011 No 30): [section 43](https://github.com
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-[Child Support Amendment Act 2008 (2008 No 75)](../2008/75-child-support-amendment-act-2008.md#DLM1301670)
+[Child Support Amendment Act 2008](../2008/75-child-support-amendment-act-2008.md#DLM1301670) (2008 No 75)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
