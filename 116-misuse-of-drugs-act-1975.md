@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 21 February 2018
 
 **Assent:** 10 October 1975
 
@@ -1028,7 +1028,7 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 - (aa) *\[Repealed\]*
 - (b) a hospital care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001:
 - (c) managers of prisons within the meaning of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
-- (d) managers and superintendents of institutions within the meaning of the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
+- (d) managers of treatment centres within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
 - (e) medical practitioners:
 - (f) dentists:
 - (fa) midwives:
@@ -1050,6 +1050,7 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 - Section 20(3)(aa): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
 - Section 20(3)(b): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 20(3)(c): replaced, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 20(3)(d): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 20(3)(fa): inserted, on 28 August 1990, by section 15 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 20(3)(fa): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 20(3)(fb): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
@@ -1204,7 +1205,7 @@ SR 1966/82 rr 13(2), 21, 35
 
 (2) Subsection (1) does not apply to—
 
-- (a) the treatment of a patient, within the meaning of the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), while the patient is in an institution, within the meaning of that Act:
+- (a) the treatment of a patient, within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041), while the patient is in a treatment centre, within the meaning of that Act:
 - (b) the emergency treatment of a patient in a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 for a period not exceeding 3 days:
 - (c) the treatment of any restricted person.
 
@@ -1219,6 +1220,7 @@ SR 1966/82 rr 13(2), 21, 35
 <details><summary>Amendment history</summary>
 
 - Section 24: replaced, on 31 January 2018, by [section 7](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984417) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 24(2)(a): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 
 </details>
 
@@ -4060,6 +4062,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 19](../2016/104-statutes-amendment-act-2016.md#DLM6623840)
 
