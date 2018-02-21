@@ -10,9 +10,9 @@ gazetted: "1996-11-28"
 
 # Health (Retention of Health Information) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/343/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/343/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 February 2018
 
 Michael Hardie Boys, Governor-General
 
@@ -94,9 +94,9 @@ In these regulations, unless the context otherwise requires, the term **provider
 - (b) *\[Revoked\]*
 - (c) a rest home operator within the meaning of [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001:
 - (d) a residential disability care operator (within the meaning of [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001):
-- (e) Children’s Health Camps—The New Zealand Foundation for Child and Family Health and Development recognised by the [Children’s Health Camps Board Dissolution Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md):
+- (e) Children’s Health Camps—The New Zealand Foundation for Child and Family Health and Development recognised by the Children’s Health Camps Board Dissolution Act 1999:
 - (f) *\[Revoked\]*
-- (g) a manager of a certified institution within the meaning of the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
+- (g) a manager of a treatment centre within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../../../act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
 - (h) a health practitioner within the meaning of [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003:
 - (i) any person who provides ambulance services to the public:
 - (j) any person employed by the School Dental Service to carry on the practice of dentistry:
@@ -110,6 +110,7 @@ In these regulations, unless the context otherwise requires, the term **provider
 - Regulation 4(d): substituted, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Regulation 4(e): substituted, on 1 April 2000, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Regulation 4(f): revoked, on 1 April 2000, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Regulation 4(g): replaced, on 21 February 2018, by [section 122(3)](../../../act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Regulation 4(h): substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 4(k): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -229,6 +230,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(3)](../../../act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
