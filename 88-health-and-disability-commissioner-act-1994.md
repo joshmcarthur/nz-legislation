@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 21 February 2018
 
 **Assent:** 20 October 1994
 
@@ -43,7 +43,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): Part 4 and sections 76(1), (2), 81(1), and (3) brought into force, on 1 July 1996, by the [Health and Disability Commissioner Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209625) (SR 1996/79).
+- Section 1(3): Part 4 and sections 76(1), (2), 81(1), and (3) brought into force, on 1 July 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md#DLM209630) of the Health and Disability Commissioner Act Commencement Order 1996 (SR 1996/79).
 
 </details>
 
@@ -89,7 +89,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 
 **disciplinary proceedings** means proceedings of a disciplinary nature taken under any former health registration enactment or the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)
 
-**document** has the meaning given to it by section 2(1) of the Official Information Act 1982
+**document** has the meaning given to it by [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the Official Information Act 1982
 
 **former health registration enactment** means any of the former enactments specified in [Schedule 1](#DLM334189)
 
@@ -99,7 +99,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 
 - (a) premises used to provide health care services within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974), in compliance with that Act; or
 - (b) a children’s health camp operated by Children’s Health Camps—The New Zealand Foundation for Child and Family Health and Development; or
-- (c) a certified institution within the meaning of the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md)
+- (c) a treatment centre within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041)
 
 **health care procedure** means any health treatment, health examination, health teaching, or health research administered to or carried out on or in respect of any person by any health care provider; and includes any provision of health services to any person by any health care provider
 
@@ -170,6 +170,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 - Section 2(1) **disciplinary proceedings**: amended, on 18 September 2004, by [section 3(2)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) **former health registration enactment**: inserted, on 18 September 2004, by [section 3(4)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) **health care institution**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2(1) **health care institution** paragraph (c): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 2(1) **health practitioner**: inserted, on 18 September 2004, by [section 3(4)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) **health practitioner** second paragraph (b)(iii): added, on 1 October 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **health professional body**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
@@ -194,7 +195,7 @@ In this Act, unless the context otherwise requires, the term **health care provi
 - (d) *\[Repealed\]*
 - (e) Children’s Health Camps—The New Zealand Foundation for Child and Family Health and Development:
 - (f) *\[Repealed\]*
-- (g) a manager of a certified institution within the meaning of the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
+- (g) a manager of a treatment centre within the meaning of the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041):
 - (h) any health practitioner:
 - (i) any person who provides ambulance services to the public:
 - (j) any person employed by the School Dental Service to carry on the practice of dentistry:
@@ -207,6 +208,7 @@ In this Act, unless the context otherwise requires, the term **health care provi
 - Section 3(d): repealed, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(e): substituted, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Section 3(f): repealed, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Section 3(g): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 3(h): substituted, on 18 September 2004, by [section 4](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206882) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 
 </details>
@@ -2046,6 +2048,8 @@ Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intell
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Health and Disability Commissioner Amendment Act 2013](../2013/120-health-and-disability-commissioner-amendment-act-2013.md#DLM5622500) (2013 No 120)
@@ -2060,7 +2064,7 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/
 
 Human Tissue Act 2008 (2008 No 28): [section 90](../2008/28-human-tissue-act-2008.md#DLM1154304)
 
-Health and Disability Commissioner Amendment Act 2007 (2007 No 62)
+[Health and Disability Commissioner Amendment Act 2007](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968322) (2007 No 62)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
