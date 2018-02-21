@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 21 February 2018
 
 **Assent:** 11 April 2011
 
@@ -304,7 +304,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (o) all applications, submissions, and appeals under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or to the Environment Court under any other Act:
 - (p) all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court:
 - (q) proceedings before the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529):
-- (r) proceedings before a Tribunal under [subpart 2](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351424) of Part 2 of the Prisoners' and Victims' Claims Act 2005 in respect of 1 or more victims' claims under that subpart.
+- (r) proceedings before a Tribunal under [subpart 2](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351434) of Part 2 of the Prisoners' and Victims' Claims Act 2005 in respect of 1 or more victims' claims under that subpart.
 
 (2) To avoid any doubt, subsection (1)(e)(v) applies, without limitation, to the following proceedings:
 
@@ -3376,8 +3376,6 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512)
 
-[Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md)
-
 [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232)
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
@@ -3394,8 +3392,11 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
+[Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Schedule 2: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -3475,7 +3476,7 @@ The Tribunal is to be serviced by employees of the Ministry, and the Ministry mu
 
 (3) A member ceases to hold office if he or she is adjudged bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298).
 
-2000 No 42 [s 62(6), (7), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); 2008 No 66 [Schedule 1 cl 3(1)](../2008/66-real-estate-agents-act-2008.md#DLM1152187)
+2000 No 42 [s 62(6), (7), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); 2008 No 66 Schedule 1 [cl 3(1)](../2008/66-real-estate-agents-act-2008.md#DLM1152190)
 
 <a id="DLM3143046"></a>
 
@@ -3668,7 +3669,7 @@ The Ministry must provide the administrative support necessary to enable the Rev
 
 #### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
 
-Item relating to Legal Services Agency in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331113) of Schedule 1: omit.
+Item relating to Legal Services Agency in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: omit.
 
 <a id="DLM3143075"></a>
 
@@ -3797,6 +3798,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
