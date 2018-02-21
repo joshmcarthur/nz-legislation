@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 21 February 2018
 
 **Assent:** 15 June 1992
 
@@ -1424,13 +1424,13 @@ Subject to the provisions of any other enactment, every special patient shall be
 **institution** means—
 
 - (a) a prison; and
-- (b) a certified institution under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md); and
+- (b) a treatment centre under the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041); and
 - (c) a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014
 
 **superintendent**,—
 
 - (a) in relation to a prison, means the manager of that prison; and
-- (b) in relation to a certified institution under the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), means the chief resident officer of that institution; and
+- (b) in relation to a treatment centre under the [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041), means the manager of that treatment centre; and
 - (c) in relation to a residence established under [section 114](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751246) of the Public Safety (Public Protection Orders) Act 2014, means the residence manager within the meaning of that Act.
 
 (2) The superintendent of an institution, or any other officer of the institution authorised by the superintendent, may make an application under [section 8A](#DLM262796) in respect of a person detained in the institution if the superintendent has reasonable grounds to believe that the person may be mentally disordered.
@@ -1463,10 +1463,10 @@ Subject to the provisions of any other enactment, every special patient shall be
 
 - Section 45 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(1) **institution** paragraph (a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 45(1) **institution** paragraph (b): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 45(1) **institution** paragraph (b): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 45(1) **institution** paragraph (c): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 45(1) **superintendent** paragraph (a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 45(1) **superintendent** paragraph (b): amended, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 45(1) **superintendent** paragraph (b): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 45(1) **superintendent** paragraph (c): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 45(2): replaced, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(3): replaced, on 1 April 2000, by [section 32(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
@@ -4103,6 +4103,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 8](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887948)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
+
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 [Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984300) (2016 No 79)
 
