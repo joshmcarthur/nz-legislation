@@ -10,9 +10,9 @@ gazetted: "2017-07-27"
 
 # Local Government Members (2017/18) (Local Authorities) Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2017-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2018-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 October 2017
+**Version as at:** 22 February 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -421,7 +421,7 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
-| Chairperson | 98,059 |
+| Chairperson | 97,425 |
 | Deputy Chairperson/Executive Committee Chairperson | 58,325 |
 | Chairperson Policy and Planning Committee and Taranaki Solid Waste Management Committee | 54,436 |
 | Chairperson Consents and Regulatory Committee | 50,548 |
@@ -489,6 +489,7 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 <details><summary>Amendment history</summary>
 
 - Schedule Part 1 Southland Regional Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
+- Schedule Part 1 Taranaki Regional Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
 - Schedule Part 1 Wellington Regional Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
 
 </details>
@@ -1184,7 +1185,7 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
-| Mayor | 131,712 |
+| Mayor | 131,714 |
 | Deputy Mayor | 61,478 |
 | Standing Committee Chairperson (5) | 51,641 |
 | Portfolio Leader (3) | 46,723 |
@@ -1582,8 +1583,8 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 | --- | --- |
 | Mayor | 131,066 |
 | Deputy Mayor | 60,684 |
-| Committee Chairperson (4) | 48,952 |
-| Deputy Committee Chairperson (4) | 42,479 |
+| Committee Chairperson (5) | 48,952 |
+| Deputy Committee Chairperson (3) | 42,479 |
 | Councillor | 40,456 |
 
 |  |
@@ -1708,17 +1709,17 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
-| Mayor | 134,271 |
-| Deputy Mayor and Chair Hearings Committee and Chair CEO Performance Panel | 64,228 |
-| Chair Finance and Performance Committee and Deputy Chair Hearings Committee | 52,268 |
-| Chair Arts, Culture and Heritage Committee and Deputy Chair Community Development Committee | 48,946 |
-| Chair Economic Development Committee | 50,938 |
-| Chair Audit and Risk Committee | 47,617 |
-| Chair Sport and Recreation Committee and Deputy Chair Economic Development Committee | 50,939 |
-| Deputy Chair Finance and Performance and Arts Culture and Heritage Committees | 48,946 |
-| Chair Planning and Strategy Committee and Deputy Chair Sport and Recreation Committee and CEO Performance Panel | 53,597 |
+| Mayor | 133,047 |
+| Deputy Mayor and Chair Hearings Committee and Chair CEO Performance Panel | 70,870 |
+| Chair Finance and Performance Committee and Deputy Chair Hearings Committee | 54,039 |
+| Chair Arts, Culture and Heritage Committee and Deputy Chair Community Development Committee | 50,052 |
+| Chair Economic Development Committee | 52,710 |
+| Chair Audit and Risk Committee | 48,723 |
+| Chair Sport and Recreation Committee and Deputy Chair Economic Development Committee | 52,045 |
+| Deputy Chair Finance and Performance and Deputy Chair Arts Culture and Heritage Committees | 48,946 |
+| Chair Planning and Strategy Committee and Deputy Chair Sport and Recreation Committee and CEO Performance Panel | 55,368 |
 | Deputy Chair Audit and Risk Committee | 45,624 |
-| Chair Community Development Committee and Deputy Chair Planning and Strategy Committee | 50,939 |
+| Chair Community Development Committee and Deputy Chair Planning and Strategy Committee | 52,045 |
 | Councillor | 44,294 |
 
 |  |
@@ -2819,6 +2820,18 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2 Hastings District Council: amended (with effect on 29 January 2018), on 22 February 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Nelson City Council: amended (with effect on 21 September 2017), on 22 February 2018, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 14 December 2017), on 22 February 2018, by [clause 4(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 July 2017), on 22 February 2018, by [clause 4(4)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
 - Schedule Part 2 Thames–Coromandel District Council: amended (with effect on 5 September 2017), on 19 October 2017, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
 - Schedule Part 2 Waipa District Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
 - Schedule Part 2 Whanganui District Council: amended (with effect on 1 July 2017), on 19 October 2017, by [clause 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017 (LI 2017/278).
@@ -2839,7 +2852,8 @@ Len Cook,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- **Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017**
+- **[Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md)**
+- **[Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md)**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -2876,7 +2890,8 @@ This determination clarifies that when a member is acting in the role of mayor o
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- **Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017**
+- **[Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md)**
+- **[Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md)**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -2897,5 +2912,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) (LI 2018/14)
 
 [Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) (LI 2017/278)
