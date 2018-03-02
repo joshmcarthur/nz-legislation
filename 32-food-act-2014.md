@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 2 March 2018
 
 **Assent:** 6 June 2014
 
@@ -41,7 +41,7 @@ This Act is the Food Act 2014.
 
 (3) The following provisions come into force on the day after the date on which this Act receives the Royal assent:
 
-- (a) [sections 279](#DLM2996406) (but only as it relates to disposal upon recall under [section 284](#DLM2996413)), [282](#DLM2996410), [283](#DLM2996412) (except subsections (1)(a) and (8)), 284, [285(1)(o) and (p) and (2)](#DLM2996414), [286](#DLM2996415), [287](#DLM2996416), [288](#DLM2996417), [289](#DLM2996419), and [292](#DLM2996424):
+- (a) [sections 279](#DLM2996406) (but only as it relates to disposal upon recall under [section 284](#DLM2996413)), [282](#DLM2996410), [283](#DLM2996412) (except subsections (1)(a) and (8)), [284](#DLM2996413), [285(1)(o) and (p) and (2)](#DLM2996414), [286](#DLM2996415), [287](#DLM2996416), [288](#DLM2996417), [289](#DLM2996419), and [292](#DLM2996424):
 - (b) [sections 419](#DLM6087090) and [420(1)](#DLM2996583).
 
 (4) Any other provision of this Act must be treated as if it were in force to the extent necessary for the operation of a provision to which subsection (3)(a) applies, including, without limitation,—
@@ -162,7 +162,7 @@ This Act applies to food for sale and food-related accessories.
 
 - (a) [section 27](#DLM3384500) (which allows winemakers to apply for their winemaking operations to be included in a registered food control plan or a national programme); and
 - (b) [sections 32 to 34](../1999/93-animal-products-act-1999.md#DLM34376) of the Animal Products Act 1999 (which provide for the relationship between the food safety regime under this Act and risk management programmes under the Animal Products Act 1999 by recognising the general equivalence of food control plans and risk management programmes); and
-- (c) sections 15A to 15C of the Wine Act 2003 (which provide for the relationship between the food safety regime under this Act and wine standards management plans).
+- (c) [sections 15A to 15C](../2003/114-wine-act-2003.md#DLM6760838) of the Wine Act 2003 (which provide for the relationship between the food safety regime under this Act and wine standards management plans).
 
 (6) If there is any conflict, duplication, or inconsistency between the requirements of this Act and the requirements of the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) or the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) in relation to an animal product or wine, the requirements of those other Acts prevail.
 
@@ -530,7 +530,9 @@ This Act binds the Crown.
 - (c) does not include—
   - (i) any tobacco; or
   - (ii) any cosmetics; or
-  - (iii) any substances used only as medicines (within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)), any controlled drugs (within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)), or any psychoactive substance (within the meaning of the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900)); or
+  - (iii) any substance that—
+    - (A) is used only as a medicine or is a controlled drug or psychoactive substance; but
+    - (B) is not the subject of a declaration referred to in paragraph (b)(vii); or
   - (iv) any inedible food-related accessory; or
   - (v) anything that is declared by the Governor-General, by Order in Council made under [section 393](#DLM2996535), not to be food for the purposes of this Act.
 
@@ -538,7 +540,22 @@ This Act binds the Crown.
 
 (3) However, the food in its final consumable form must still comply with the applicable requirements of this Act.
 
-(4) In this section, **animal** has the meaning given to it by [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999.
+(4) In this section,—
+
+**animal** has the meaning given by [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999
+
+**controlled drug** has the meaning given by [section 2](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
+
+**medicine** has the meaning given by [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981
+
+**psychoactive substance** has the meaning given by [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(c)(iii): replaced, on 2 March 2018, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 9(4): replaced, on 2 March 2018, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Meaning of food business
 
@@ -734,11 +751,18 @@ In achieving the purpose of this Act, the Minister, the chief executive, and all
 - (h) dealing with applications for registration by importers; and
 - (i) establishing and maintaining the public registers; and
 - (j) monitoring compliance with the applicable requirements of this Act; and
+- (ja) undertaking contingency planning for incidents that may affect the safety and suitability of food; and
 - (k) monitoring and implementing the enforcement system under this Act and working collaboratively with territorial authorities and other regulatory bodies; and
 - (l) co-ordinating the response to emergencies that may undermine the purpose of this Act; and
 - (m) conducting, on application, reviews of certain decisions made by relevant territorial authorities or designating the persons to conduct those reviews; and
 - (n) conducting, on application, reviews of certain decisions made by persons acting under his or her delegated authority; and
 - (o) carrying out any functions that are incidental and related to, or consequential upon, the roles set out in paragraphs (a) to (n).
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(ja): inserted, on 2 March 2018, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996102"></a>
 
@@ -1134,9 +1158,16 @@ A food control plan is a plan designed for a particular food business to identif
 
 #### 41 Food control plan: form
 
-A food control plan must be in writing in a form acceptable to the appropriate registration authority for the plan.
+A food control plan must be in writing and—
 
-1999 No 93 [s 17(1)(a)](../1999/93-animal-products-act-1999.md#DLM34328)
+- (a) be submitted for registration in a form acceptable to the appropriate authority; and
+- (b) comply with the requirements of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 2 March 2018, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996130"></a>
 
@@ -1165,21 +1196,28 @@ A food control plan must set out—
   - (v) corrective actions; and
   - (vi) operator verification activities; and
   - (vii) document control and record keeping; and
+- (ha) if [subpart 1](#LMS19088) of Part 3A applies, any matters relating to the tracing of food and recall of food that are required by any regulations made under [section 133C](#LMS19087) and any notice under [section 405](#DLM2996554); and
 - (i) any validation information as appropriate; and
 - (j) any other matters that may be specified in regulations or in notices under [section 405](#DLM2996554).
 
 1999 No 93 [s 17(1)(b), (c), (2)](../1999/93-animal-products-act-1999.md#DLM34328)
 
+<details><summary>Amendment history</summary>
+
+- Section 42(ha): inserted, on 2 March 2018, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM3435502"></a>
 
-#### 43 Regulations about food control plans
+#### 43 Regulations and notices about food control plans
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) stating matters relating to the content and purpose of a food control plan for the food sectors referred to in [section 21(3)(a)](#DLM2996110):
 - (b) prescribing controls, restrictions, requirements, and prohibitions in relation to a food sector, including provisions about how a food sector must manage or deal with risks that arise from trading in food:
-- (c) prescribing verification requirements, including provisions that deal with the frequency, intensity, and cost of verification:
-- (d) prescribing requirements for the registration of food control plans and providing for the manner and form in which a person must register a food control plan:
+- (c) requiring a food control plan to be differentiated from other information kept by the operator and prescribing how this must be done:
+- (d) prescribing requirements for the registration of food control plans, including the manner and form in which the operator must provide the food control plan for registration:
 - (e) prescribing conditions, or restrictions on conditions, that the registration authority may impose on the registration of a food control plan:
 - (f) prescribing requirements for the validation and evaluation of food control plans:
 - (g) providing for any other matters that may be necessary or desirable to give effect to or to administer the registration of food control plans:
@@ -1191,6 +1229,21 @@ A food control plan must set out—
 - (m) prescribing any other matters that may be necessary for the purpose of giving effect to the implementation of food control plans.
 
 (2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
+
+(3) The chief executive may, by notice under [section 405](#DLM2996554),—
+
+- (a) set requirements as to how persons who operate under food control plans are to demonstrate competency (in relation to the safety and suitability of food, food production, and food processing and handling), the appropriate training for those persons, and the staff training to be provided:
+- (b) set requirements for the validation and evaluation of food control plans:
+- (c) supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 43 heading: amended, on 2 March 2018, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 43(1)(c): replaced, on 2 March 2018, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 43(1)(d): replaced, on 2 March 2018, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 43(3): inserted, on 2 March 2018, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Amendments to food control plans
 
@@ -1347,23 +1400,36 @@ If there is any inconsistency between the requirements of a registered food cont
 
 - (a) be made in writing in a form or manner approved by the appropriate registration authority; and
 - (b) include the information described in subsection (2) or, as the case may be, subsection (3); and
-- (c) be accompanied by the fee (if any) that is prescribed or set under section 204 or 205.
+- (c) be accompanied by the fee (if any) that is prescribed or set under [section 204](#DLM2996315) or [205](#DLM6087077).
 
 (2) For a food control plan that is based on an official template or model, the information referred to in subsection (1)(b) is—
 
 - (a) the information required under [section 42(a) to (e)](#DLM2996130) that provides a comprehensive and accurate representation of all the requirements of those paragraphs; and
-- (b) the reference number of the official template or model used; and
-- (c) confirmation of the verifier or verification agency that will carry out verification functions in respect of the plan.
+- (b) the reference number of the official template or model; and
+- (c) confirmation of the operator’s verifier or verification agency.
 
 (3) For a food control plan that is not based on an official template or model, the information referred to in subsection (1)(b) is—
 
 - (a) either of the following:
   - (i) the information required under [section 42(a) to (e) and (h)(ii)](#DLM2996130) that provides a comprehensive and accurate representation of all the requirements of those paragraphs and a list of the contents of the food control plan:
   - (ii) a copy of the entire food control plan; and
-- (b) unless waived by the chief executive on a case-by-case basis or by notice under [section 405](#DLM2996554), a report of an independent evaluation, carried out not more than 6 months before the date of the application for registration, of the validity of the food control plan in terms of [sections 41](#DLM2996129) and [42](#DLM2996130); and
+- (b) unless waived under subsection (4), a report of an independent evaluation, carried out not more than 6 months before the date of the application for registration, of the validity of the food control plan in terms of [sections 41](#DLM2996129) and [42](#DLM2996130); and
 - (c) confirmation of the verifier or verification agency that will carry out verification functions in respect of the plan.
 
+(4) The chief executive may waive the requirement to provide an independent evaluation of the validity of a food control plan—
+
+- (a) on a case-by-case basis; or
+- (b) by notice under [section 405](#DLM2996554).
+
 1999 No 93 [s 20(2), (3)](../1999/93-animal-products-act-1999.md#DLM34345)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): replaced, on 2 March 2018, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 53(3)(b): amended, on 2 March 2018, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 53(4): inserted, on 2 March 2018, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996151"></a>
 
@@ -1397,9 +1463,17 @@ The registration authority must register a food control plan if satisfied that�
   - (ii) if the plan applies to more than 1 food business, every operator of the food businesses and the operator of the plan are New Zealand residents within the meaning of either of those sections of that Act; and
 - (d) either,—
   - (i) if the plan applies to 1 food business, the operator of the food business is able to comply with the requirements of this Act; or
-  - (ii) if the plan applies to more than 1 food business, every operator of the food businesses and the operator of the plan are able to comply with the requirements of this Act.
+  - (ii) if the plan applies to more than 1 food business, every operator of the food businesses and the operator of the plan are able to comply with the requirements of this Act; and
+- (e) the plan is clear enough to be readily understood by the operator, the relevant registration authority, and the operator’s verifier or verification agency.
 
 1999 No 93 [s 22](../1999/93-animal-products-act-1999.md#DLM34351)
+
+<details><summary>Amendment history</summary>
+
+- Section 56(d)(ii): amended, on 2 March 2018, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 56(e): inserted, on 2 March 2018, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996154"></a>
 
@@ -1430,9 +1504,17 @@ The registration authority must register a food control plan if satisfied that�
 
 (3) In this section, **significant change in circumstances means**—
 
-- (a) any change in the information that the applicant has provided in respect of the application for registration of the food control plan under [section 53](#DLM2996150) in respect of the information required under [section 42(a) to (e)](#DLM2996130) and under [section 55](#DLM2996152):
+- (a) if the application is for registration of a food control plan under [section 53(3)](#DLM2996150), any change in the information that the applicant—
+  - (i) has provided in the food control plan to meet the requirements of [section 42(a) to (e)](#DLM2996130):
+  - (ii) has provided under [section 55](#DLM2996152):
 - (b) any change in the procedures set out in the food control plan that relate to the matters referred to in [section 42(h)(ii)](#DLM2996130):
 - (c) any matter that results in the food control plan not meeting the criteria under [section 56](#DLM2996153).
+
+<details><summary>Amendment history</summary>
+
+- Section 58(3)(a): replaced, on 2 March 2018, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996156"></a>
 
@@ -1489,6 +1571,21 @@ The registration authority must register a food control plan if satisfied that�
 
 (3) The registration may be renewed for further periods in accordance with [Part 2](#DLM2996832) of Schedule 4.
 
+<a id="LMS18448"></a>
+
+#### 61A Clarity of food control plans not based on official template or model
+
+If a registration authority considers that a food control plan that is not based on an official template or model does not comply with [section 56(e)](#DLM2996153),—
+
+- (a) the authority may require the operator of the plan to amend the plan to comply with [section 56(e)](#DLM2996153); and
+- (b) the operator must amend the plan accordingly within 6 months after the date the operator received the authority’s requirement to amend the plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: inserted, on 2 March 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 ### Suspension of operations under registered food control plan
 
 <a id="DLM2996161"></a>
@@ -1500,11 +1597,19 @@ The registration authority must register a food control plan if satisfied that�
 - (a) the food control plan may not be, or is no longer, effective (for example, because of a failure to have the plan verified in accordance with the applicable requirements of this Act); or
 - (b) the food traded under the food control plan does not meet, or no longer meets, the applicable requirements of this Act; or
 - (c) the food traded under the food control plan may pose a risk to human life or public health; or
-- (d) there is or has been a serious failure of operations or there are or have been other matters (including non-compliance with the conditions of registration) under the plan that cast doubt on the safety and suitability of food traded under it.
+- (d) there is or has been a serious failure of operations or there are or have been other matters (including non-compliance with the conditions of registration) under the plan that cast doubt on the safety and suitability of food traded under it; or
+- (e) in the case of a registered food control plan that is not based on an official template or model, the operator has failed to comply with a requirement under [section 61A](#LMS18448).
 
 (2) The maximum period of suspension under this section is 3 months.
 
 1999 No 93 [s 27](../1999/93-animal-products-act-1999.md#DLM34363)
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1)(d): amended, on 2 March 2018, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 62(1)(e): inserted, on 2 March 2018, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996162"></a>
 
@@ -1581,7 +1686,8 @@ The registration authority must register a food control plan if satisfied that�
   - (i) surrendered the registration of the plan; or
   - (ii) failed to surrender the registration of the plan despite reasonable efforts by the registration authority to contact the operator; or
 - (f) the operator of the plan has transferred the food business covered by the plan to a new operator, but the registration authority is not satisfied of the matters in [section 56(c) or (d)](#DLM2996153) in relation to the new operator; or
-- (g) the operator of the plan has failed to pay any fees or charges imposed or prescribed by or under this Act or any regulations made under this Act (excluding any infringement fee).
+- (g) the operator of the plan has failed to pay any fees or charges imposed or prescribed by or under this Act or any regulations made under this Act (excluding any infringement); or
+- (h) in the case of a registered food control plan that is not based on an official template or model, the operator has failed to comply with a requirement under [section 61A](#LMS18448).
 
 (2) If the registration authority decides to cancel the registration of a food control plan, the registration authority—
 
@@ -1591,6 +1697,13 @@ The registration authority must register a food control plan if satisfied that�
 - (b) may notify the cancellation in the *Gazette*.
 
 1999 No 93 [s 28(1)](../1999/93-animal-products-act-1999.md#DLM34365)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1)(g): amended, on 2 March 2018, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 67(1)(h): inserted, on 2 March 2018, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996168"></a>
 
@@ -1667,7 +1780,7 @@ The purpose of this subpart is to set out provisions about the nature, content, 
 
 (1) A national programme is a programme designed to identify, control, manage, and eliminate or minimise hazards or other relevant factors for the purpose of achieving safe and suitable food by—
 
-- (a) imposing controls on a food business in relation to matters such as (without limitation) good operating practice, documentation requirements, verification requirements, and registration requirements; and
+- (a) imposing controls on a food business in relation to matters such as (without limitation) good operating practice, documentation requirements, verification requirements, registration requirements, and traceability and recall requirements; and
 - (b) managing the relevant risks in a manner that ensures the level of control placed on food businesses in a food sector is, among other things, proportional to the level of risk that the food sector generally poses to public health.
 
 (2) A national programme must require every person or food business that is subject to it to comply with the applicable requirements of this Act.
@@ -1676,13 +1789,19 @@ The purpose of this subpart is to set out provisions about the nature, content, 
 
 (4) Accordingly, a level 3 national programme generally imposes a higher level of control on a food business than a level 2 or level 1 national programme, and a level 2 national programme generally imposes a higher level of control than a level 1 national programme.
 
+<details><summary>Amendment history</summary>
+
+- Section 74(1)(a): amended, on 2 March 2018, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM2996178"></a>
 
 #### 75 How national programme may be imposed
 
-(1) A national programme may be imposed by regulations made under [section 76](#DLM2996179) and, if required, supplemented by specifications set by the chief executive by notice under [section 405](#DLM2996554).
+(1) A national programme may be imposed by regulations made under [section 76](#DLM2996179).
 
-(2) Any regulations or specifications referred to in subsection (1) may—
+(2) Any regulations made under [section 76](#DLM2996179) or notice referred to in section 76(3) may—
 
 - (a) apply to particular food businesses or food sectors or to classes of food businesses or food sectors:
 - (b) specify different requirements for different food businesses or food sectors or different classes of food businesses or food sectors:
@@ -1692,9 +1811,16 @@ The purpose of this subpart is to set out provisions about the nature, content, 
 
 1999 No 93 [ss 38(2)](../1999/93-animal-products-act-1999.md#DLM34391), [39(3), (4)](../1999/93-animal-products-act-1999.md#DLM34393)
 
+<details><summary>Amendment history</summary>
+
+- Section 75(1): replaced, on 2 March 2018, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 75(2): amended, on 2 March 2018, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM2996179"></a>
 
-#### 76 Regulations about national programmes
+#### 76 Regulations and notices about national programmes
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
@@ -1713,7 +1839,20 @@ The purpose of this subpart is to set out provisions about the nature, content, 
 
 (2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
+(3) The chief executive may, by notice under [section 405](#DLM2996554),—
+
+- (a) set requirements as to how persons who operate under national programmes are to demonstrate competence (in relation to the safety and suitability of food, food production, and food processing and handling), the appropriate training for those persons, and the staff training to be provided; and
+- (b) specify information or other material (including any declarations) that must be provided in an application for registration; and
+- (c) supplement regulations made under this section.
+
 1999 No 93 [s 39(1)](../1999/93-animal-products-act-1999.md#DLM34393)
+
+<details><summary>Amendment history</summary>
+
+- Section 76 heading: amended, on 2 March 2018, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 76(3): inserted, on 2 March 2018, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996180"></a>
 
@@ -1728,9 +1867,16 @@ A national programme may not be held invalid merely because it—
 
 <a id="DLM2996181"></a>
 
-#### 78 Requirements of national programme to prevail in cases of inconsistency with other regulations or specifications made under this Act
+#### 78 Requirements of national programme to prevail in cases of inconsistency with other regulations or notices made under this Act
 
-If there is any inconsistency between the requirements of a national programme and the provisions of any other regulations or specifications made under this Act, the requirements of the national programme prevail.
+If there is any inconsistency between the requirements of a national programme and the provisions of any other regulations or notices made under this Act, the requirements of the national programme prevail.
+
+<details><summary>Amendment history</summary>
+
+- Section 78 heading: amended, on 2 March 2018, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 78: amended, on 2 March 2018, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Requirement for food businesses subject to national programme to register
 
@@ -1798,8 +1944,14 @@ An application for registration must—
 - (f) include the position or designation of the person who is responsible for the day-to-day management of the food business, as nominated by the person in control of the food business; and
 - (g) include the scope of the operations of the food business; and
 - (h) include confirmation of the verifier or verification agency that will carry out the verification functions in respect of the food business; and
-- (i) include any further information or other material (including declarations, if appropriate) that may be required by notice under [section 405](#DLM2996554) or by regulations made under this Act; and
+- (i) include any further information or other material (including declarations, if appropriate) that may be required by any regulations made under this Act or any notice under [section 405](#DLM2996554); and
 - (j) be accompanied by the fee (if any) that is prescribed or set under [section 204](#DLM2996315) or [205](#DLM6087077).
+
+<details><summary>Amendment history</summary>
+
+- Section 83(i): replaced, on 2 March 2018, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM5416743"></a>
 
@@ -1847,7 +1999,7 @@ The registration authority must register a food business that is subject to a na
 
 (1) If the registration authority is the chief executive and decides to register a food business that is subject to a national programme, the registration authority must, as soon as practicable,—
 
-- (a) enter the information required by [clause 7](#DLM2996855) of Schedule 5 on the relevant public register; and
+- (a) enter the information required by [clause 7](#DLM2996857) of Schedule 5 on the relevant public register; and
 - (b) give the operator written notice specifying the date on which the registration takes effect, the duration of registration (if prescribed by regulations made under [section 76(1)(e)](#DLM2996179)), and any conditions imposed under [section 89](#DLM5416748).
 
 (2) If the registration authority is not the chief executive and decides to register a food business that is subject to a national programme, the registration authority must, as soon as practicable,—
@@ -2048,7 +2200,7 @@ A monitoring programme must specify its purpose, and may—
 
 <a id="DLM5416759"></a>
 
-#### 103 Regulations about monitoring programmes
+#### 103 Regulations and notices about monitoring programmes
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for 1 or both of the following purposes:
 
@@ -2070,7 +2222,16 @@ A monitoring programme must specify its purpose, and may—
   - (iii) any other matters that the Minister considers relevant; and
 - (d) be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
+(4) The chief executive may, by notice under [section 405](#DLM2996554), supplement regulations made under this section.
+
 1999 No 93 [s 39(3), (4)](../1999/93-animal-products-act-1999.md#DLM34393)
+
+<details><summary>Amendment history</summary>
+
+- Section 103 heading: amended, on 2 March 2018, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 103(4): inserted, on 2 March 2018, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996201"></a>
 
@@ -2087,9 +2248,16 @@ A monitoring programme must specify its purpose, and may—
 - (g) provision of information:
 - (h) surveillance and the consequences of surveillance.
 
-(2) The chief executive may, by notice under [section 405](#DLM2996554), supplement any regulations referred to in [section 103](#DLM5416759) by providing for any other matters necessary to give effect to the monitoring programme that have not been provided for by the regulations.
+(2) *\[Repealed\]*
 
-(3) A notice referred to in subsection (1) or (2) must not be inconsistent with the regulations.
+(3) A notice referred to in subsection (1) must not be inconsistent with the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(2): repealed, on 2 March 2018, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 104(3): amended, on 2 March 2018, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996202"></a>
 
@@ -2173,12 +2341,19 @@ In this Part, a reference to food imported for the purpose of sale includes a re
 
 - (a) ensure that the importer’s operations comply with any applicable requirements of this Act; and
 - (b) import only food that meets all applicable requirements of this Act; and
-- (c) maintain procedures and processes to demonstrate that the record-keeping requirements of this Act in relation to the source or traceability and processing and handling of the food imported by the importer are being complied with; and
-- (d) comply with [section 294](#DLM2996427) and comply with [section 295](#DLM5431600), which, if the importer's food business is not operating under a risk-based measure, applies as if the reference to a recognised person (other than a verifier) were a reference to any recognised person (including a verifier).
+- (c) maintain procedures and processes to demonstrate that the record-keeping requirements of this Act in relation to the traceability and processing and handling of the food imported by the importer are being complied with; and
+- (d) comply with [section 294](#DLM2996427) and comply with [section 295](#DLM5431600), which, if the importer's food business is not operating under a risk-based measure, applies as if the reference to a recognised person or recognised agency (other than a verifier or verification agency) were a reference to any recognised person or recognised agency (including a verifier or verification agency).
 
 (2) To avoid doubt, subsection (1) applies whether or not the importer is registered under this Act.
 
 1999 No 93 [s 51](../1999/93-animal-products-act-1999.md#DLM34811)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1)(c): amended, on 2 March 2018, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 110(1)(d): amended, on 2 March 2018, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996221"></a>
 
@@ -2454,6 +2629,143 @@ A surrender takes effect—
 
 - (a) by using the JBMS; or
 - (b) by using another means for the time being generally or specifically approved in writing by the chief executive.
+
+<a id="LMS19093"></a>
+
+## Part 3A Tracing, recall, and verification
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19088"></a>
+
+### Subpart 1 Tracing and recall
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19085"></a>
+
+#### 133A Application of this subpart
+
+This subpart applies to a person who—
+
+- (a) trades in food; and
+- (b) is specified by regulations made under [section 133C(1)(a)](#LMS19087) as a person to whom this subpart applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19086"></a>
+
+#### 133B Tracing and recall
+
+A person to whom this subpart applies must, in accordance with any regulations made under [section 133C](#LMS19087) and any notice under [section 405](#DLM2996554),—
+
+- (a) have in place procedures for—
+  - (i) tracing food; and
+  - (ii) recalling food; and
+- (b) conduct simulations or other tests of those procedures; and
+- (c) implement those procedures to trace and recall food.
+
+<details><summary>Amendment history</summary>
+
+- Section 133B: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19087"></a>
+
+#### 133C Regulations and notices relating to tracing and recall of food
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+- (a) specifying a person who trades in food as a person to whom this subpart applies:
+- (b) setting requirements that apply to that person in relation to—
+  - (i) the content of procedures referred to in [section 133B(a)](#LMS19086); and
+  - (ii) the conducting of simulations and other tests of those procedures; and
+  - (iii) the implementation of those procedures to trace food and recall food:
+- (c) specifying matters in relation to tracing and recall that must be included (if applicable) in a food control plan or a national programme.
+
+(2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
+
+(3) The chief executive may, by notice under [section 405](#DLM2996554), supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 133C: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19092"></a>
+
+### Subpart 2 Verification
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19089"></a>
+
+#### 133D Application
+
+This subpart applies to a person who—
+
+- (a) trades in food; and
+- (b) is specified by regulations made under [section 133F(1)(a)](#LMS19091) as a person to whom this subpart applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 133D: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19090"></a>
+
+#### 133E Verification
+
+A person to whom this subpart applies must ensure that the person’s operations are verified in accordance with any regulations made under [section 133F](#LMS19091) and any notice under [section 405](#DLM2996554).
+
+<details><summary>Amendment history</summary>
+
+- Section 133E: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19091"></a>
+
+#### 133F Regulations and notices relating to verification
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+
+- (a) specifying a person who trades in food as a person to whom this subpart applies:
+- (b) specifying the operations or the part of the person’s operations that must be verified:
+- (c) prescribing requirements relating to the exercise, carrying out, and managing of verification functions and activities:
+- (d) specifying matters in relation to verification that must be included in a food control plan.
+
+(2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
+
+(3) The chief executive may, by notice under [section 405](#DLM2996554),—
+
+- (a) prescribe requirements relating to the verification of those operations, including requirements relating to the frequency, intensity, and cost of verification; and
+- (b) supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 133F: inserted, on 2 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996245"></a>
 
@@ -2862,6 +3174,20 @@ Nothing in [section 155](#DLM6087050) or [156](#DLM6087051) prevents a recognise
 - (a) in the agency's or person's capacity as a recognised agency or a recognised person; or
 - (b) while purporting to act as a recognised agency or a recognised person.
 
+<a id="LMS19112"></a>
+
+#### 157A Recognised agency and recognised person accountable to chief executive
+
+(1) A recognised agency is, in carrying out its specified functions and activities in relation to a food business, accountable to the chief executive.
+
+(2) A recognised person is, in carrying out his or her specified functions and activities in relation to a food business, accountable to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 157A: inserted, on 2 March 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 ### Suspension of recognition
 
 <a id="DLM6087054"></a>
@@ -3163,17 +3489,26 @@ If the chief executive is required to consult a person or a category or class of
 
 #### 174 Duties of territorial authority
 
-A territorial authority must—
+(1) A territorial authority must—
 
 - (a) take all reasonable steps to ensure it has adequate resources and capability to carry out its role, functions, and duties and to exercise its powers under this Act:
 - (b) take all reasonable steps to ensure its functions, duties, and powers under this Act are managed, performed, and exercised in accordance with any relevant national outcomes issued under [section 175](#DLM2996281):
 - (c) take all reasonable steps to ensure that relevant persons who are employed or engaged by the territorial authority are able to carry out their functions and activities under this Act, including verification, investigation, and enforcement activities:
 - (d) take all reasonable steps to ensure that relevant persons who are employed or engaged by the territorial authority for the purposes of this Act maintain their competencies:
 - (e) take all reasonable steps to ensure that any person who is employed, engaged, or used by the territorial authority is not placed in a situation that compromises his or her impartiality or independence in relation to the performance of his or her functions or activities under this Act:
-- (f) monitor its performance of its functions and duties and its exercise of its powers under this Act and provide written reports on these matters to the chief executive annually or at intervals specified in a notice under section 405 (which reports must include any details specified in the notice under that section):
+- (f) monitor its performance of its functions and duties and its exercise of its powers under this Act and provide written reports on these matters to the chief executive annually or at intervals specified in a notice referred to in subsection (2):
 - (g) provide capability to respond as required in an emergency situation:
-- (h) if it is being reviewed under [section 185](#DLM2996295), facilitate the conduct of the review and provide any information required under [section 189](#DLM2996306) by the person conducting the review:
+- (h) if it is being reviewed under [section 185](#DLM2996295), facilitate the conduct of the review and provide any information required under [section 189](#DLM2996300) by the person conducting the review:
 - (i) carry out any other function, duty, or direction imposed or given by or under this Act.
+
+(2) The chief executive may, by notice under [section 405](#DLM2996554), specify the intervals at which the reports required by subsection (1)(f) must be provided and any details to be included in the reports.
+
+<details><summary>Amendment history</summary>
+
+- Section 174(1)(f): amended, on 2 March 2018, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 174(2): inserted, on 2 March 2018, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### National outcomes for territorial authorities
 
@@ -3635,13 +3970,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (d) differ for otherwise similar services provided to different categories of persons:
 - (e) differ depending on the amount of service required or the components of the service required for the particular person or class of persons.
 
-(5) If regulations prescribe a formula for determining a fee or charge, the formula may specify the value attributed to any component of that formula.
+(5) If regulations prescribe a formula for determining a fee or charge, the value to be attributed to a component of that formula may—
+
+- (a) be specified in the formula; or
+- (b) be specified by the chief executive by notice under [section 405](#DLM2996554).
 
 (6) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 198](#DLM2996310) and [201](#DLM2996313) have been met.
 
 (7) This section does not limit or affect [section 205](#DLM6087077).
 
 (8) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
+
+<details><summary>Amendment history</summary>
+
+- Section 204(5): replaced, on 2 March 2018, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM6087077"></a>
 
@@ -3813,7 +4157,7 @@ A dispute between a person and the chief executive about the person’s liabilit
 
 #### 214 Levy regulations are confirmable instruments
 
-The explanatory note of regulations made under [section 207](#DLM2996324) must indicate that—
+The explanatory note of regulations made under [section 207](#DLM2996317) must indicate that—
 
 - (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
@@ -5474,7 +5818,7 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 
 <a id="DLM2996424"></a>
 
-#### 292 Require production of information for purpose of determining safety and suitability of food
+#### 292 Chief executive may require information from operator to determine safety and suitability of food
 
 (1) This section applies if the chief executive reasonably suspects that an operator of a food business has any information described in subsection (2) that the chief executive considers is necessary for the purpose of determining the safety and suitability of food to protect human life or public health.
 
@@ -5492,6 +5836,58 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 (4) A copy made under subsection (3), certified by the chief executive or the food safety officer as a true and correct copy, is presumed to be a true and correct copy, until the contrary is proved.
 
 (5) [Subpart 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842) of Part 4 of the Search and Surveillance Act 2012 (privilege and confidentiality) applies to requirements made, and the copying of information, under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 292 heading: replaced, on 2 March 2018, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19144"></a>
+
+#### 292A Chief executive may require information to determine safety of food
+
+(1) This section applies if the chief executive—
+
+- (a) identifies that the consumption of a food may pose a serious risk of illness or injury to consumers; and
+- (b) considers that urgent action may be needed to protect consumers from that risk.
+
+(2) The chief executive may require a person who is not an operator of a food business to provide the information described in subsection (3) if—
+
+- (a) the chief executive reasonably considers the information is necessary and relevant to determine—
+  - (i) the safety status of food; or
+  - (ii) the extent of the risk referred to in subsection (1)(a); or
+  - (iii) the action needed to protect consumers from that risk; and
+- (b) the chief executive reasonably believes that the person has the information.
+
+(3) The information is information about—
+
+- (a) food or anything that may become food or anything that has become food:
+- (b) a food-related accessory used in producing or processing and handling food for sale:
+- (c) any place used for the production, processing and handling, or sale of food:
+- (d) anything that is or is likely to be a hazard.
+
+(4) A requirement to provide information under this section must be in writing.
+
+(5) The chief executive—
+
+- (a) may require the information to be provided to the chief executive or a food safety officer; and
+- (b) may require the information to be provided within a time specified by the chief executive; and
+- (c) may copy the information or require a food safety officer to copy the information.
+
+(6) A copy that is made under subsection (5) and certified by the chief executive or the food safety officer as a true and correct copy is presumed to be a true and correct copy until the contrary is proved.
+
+(7) No person is excused from compliance with a requirement to provide information under this section by reason only that compliance with that requirement would constitute breach of any contract or agreement.
+
+(8) No evidence of any information that has directly or indirectly been obtained as a result of a person’s compliance with a requirement to provide information under this section may be used against the person in any criminal proceeding, except in a criminal proceeding that concerns the falsity of the information.
+
+2009 No 35 [s 9(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140839)
+
+<details><summary>Amendment history</summary>
+
+- Section 292A: inserted, on 2 March 2018, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996425"></a>
 
@@ -5514,13 +5910,19 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 
 (5) [Subpart 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842) of Part 4 of the Search and Surveillance Act 2012 (privilege and confidentiality) applies to requirements made, and the copying of information, under this section.
 
-### Powers of verifiers
+### Rights of access of verifiers, verification agencies, recognised persons, and recognised agencies
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 2 March 2018, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996427"></a>
 
-#### 294 Verifiers' rights of access and certain verifier powers
+#### 294 Rights of access and related powers and duties of verifiers and verification agencies
 
-(1) The operator of a food business that is operating under a risk-based measure must provide a verifier with the following:
+(1) The operator of a food business that is operating under a risk-based measure must provide a verifier or verification agency with the following:
 
 - (a) reasonable access to the places covered by the risk-based measure that is being verified; and
 - (b) reasonable access to the risk-based measure; and
@@ -5528,58 +5930,82 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 - (d) reasonable access to documents that are required to be kept under the risk-based measure; and
 - (e) reasonable access to food and to food-related accessories that are used in connection with the risk-based measure or that ought to be used in connection with the risk-based measure.
 
-(2) A verifier must do the following:
+(2) The following duties apply:
 
-- (a) give the operator reasonable notice of the verifier's intention to carry out the verification; and
-- (b) identify himself or herself on entry to the place and when asked at any time by any person at the place.
+- (a) a verifier or verification agency must give the operator reasonable notice of the verifier’s or verification agency’s intention to carry out the verification; and
+- (b) the verifier or each person authorised by the verification agency to carry out the verification must identify himself or herself on entry to the place and when asked at any time by any person at the place.
 
-(3) A verifier is not required to comply with subsection (2)(a) if giving notice would defeat the purpose of the particular visit.
+(3) A verifier or verification agency is not required to comply with subsection (2)(a) if giving notice would defeat the purpose of the particular visit.
 
-(4) A verifier may do 1 or both of the following if necessary for the purpose of the verification:
+(4) A verifier or verification agency may do 1 or both of the following if necessary for the purpose of the verification:
 
 - (a) open food-related accessories, such as containers and packages, used in connection with the risk-based measure and verify their contents:
 - (b) identify or mark food and food-related accessories.
 
-(5) A verifier may ask an operator or another person for assistance in carrying out a verification.
+(5) A verifier or verification agency may ask an operator or another person for assistance in carrying out a verification.
 
 (6) A person providing assistance under subsection (5) is protected from civil and criminal liability for an act that the person does or omits to do—
 
-- (a) under the supervision of, and as instructed by, the verifier; and
+- (a) under the supervision of, and as instructed by, the verifier or verification agency; and
 - (b) in good faith.
 
 (7) [Subpart 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842) of Part 4 of the Search and Surveillance Act 2012 (privilege and confidentiality) applies to any information or document required to be produced under this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 294 heading: replaced, on 2 March 2018, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 294(1): amended, on 2 March 2018, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 294(2): replaced, on 2 March 2018, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 294(3): amended, on 2 March 2018, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 294(4): amended, on 2 March 2018, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 294(5): amended, on 2 March 2018, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 294(6)(a): amended, on 2 March 2018, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM5431600"></a>
 
-#### 295 Recognised persons' rights of access
+#### 295 Rights of access and related powers and duties of recognised persons and recognised agencies
 
-(1) The operator of a food business must provide a recognised person (other than a verifier) with the following, so as to enable the person to perform functions or duties or exercise powers:
+(1) The operator of a food business must provide a recognised person or recognised agency (other than a verifier or verification agency) with the following, so as to enable the person or agency to perform functions or duties or exercise powers:
 
 - (a) reasonable access to places used by the operator for the business; and
 - (b) reasonable access to information relating to the business; and
 - (c) reasonable access to documents relating to the business; and
 - (d) reasonable access to food and to food-related accessories.
 
-(2) A recognised person must do the following:
+(2) The following duties apply:
 
-- (a) give the operator reasonable notice of the recognised person's intention to perform the functions or duties or exercise the powers; and
-- (b) identify himself or herself on entry to the place and when asked at any time by any person at the place.
+- (a) a recognised person or recognised agency must give reasonable notice of the person's or agency’s intention to perform the functions or duties or exercise the powers; and
+- (b) the recognised person or each person authorised by the recognised agency for the purposes of paragraph (a) must identify himself or herself on entry to the place and when asked at any time by any person at the place.
 
-(3) A recognised person is not required to comply with subsection (2)(a) if giving notice would defeat the purpose of the particular visit.
+(3) A recognised person or recognised agency is not required to comply with subsection (2)(a) if giving notice would defeat the purpose of the particular visit.
 
-(4) A recognised person may do 1 or both of the following if necessary for the purpose of performing the functions or duties or exercising the powers:
+(4) A recognised person or recognised agency may do 1 or both of the following if necessary for the purpose of performing the functions or duties or exercising the powers:
 
 - (a) open food-related accessories, such as containers and packages:
 - (b) identify or mark food and food-related accessories.
 
-(5) A recognised person may ask an operator or another person for assistance in performing the functions or duties or exercising the powers.
+(5) A recognised person or recognised agency may ask an operator or another person for assistance in performing the functions or duties or exercising the powers.
 
 (6) A person providing assistance under subsection (5) is protected from civil and criminal liability for an act that the person does or omits to do—
 
-- (a) under the supervision of, and as instructed by, the recognised person; and
+- (a) under the supervision of, and as instructed by, the recognised person or recognised agency; and
 - (b) in good faith.
 
 (7) [Subpart 5](../2012/24-search-and-surveillance-act-2012.md#DLM2136842) of Part 4 of the Search and Surveillance Act 2012 (privilege and confidentiality) applies to any information or document required to be produced under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 295 heading: replaced, on 2 March 2018, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 295(1): amended, on 2 March 2018, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 295(2): replaced, on 2 March 2018, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 295(3): amended, on 2 March 2018, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 295(4): amended, on 2 March 2018, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 295(5): amended, on 2 March 2018, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 295(6)(a): amended, on 2 March 2018, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Powers and duties of food safety officers
 
@@ -6062,9 +6488,9 @@ If this Act requires a food safety officer to reasonably believe something befor
 
 <a id="DLM2996454"></a>
 
-#### 321 Matters may be completed by different food safety officer
+#### 321 Matters may be continued by different food safety officer
 
-(1) An action initiated or taken under this Act by a food safety officer may be completed by another food safety officer.
+(1) An action initiated or taken under this Act by a food safety officer may be continued by another food safety officer.
 
 (2) Without limiting subsection (1), if an officer has given any notice, authorisation, or consent under this Act (whether or not subject to conditions), any food safety officer may—
 
@@ -6072,6 +6498,13 @@ If this Act requires a food safety officer to reasonably believe something befor
 - (b) revoke or withdraw it; or
 - (c) vary it; or
 - (d) revoke or vary any condition on or subject to which it was given.
+
+<details><summary>Amendment history</summary>
+
+- Section 321 heading: amended, on 2 March 2018, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 321(1): amended, on 2 March 2018, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Search warrants
 
@@ -6085,7 +6518,13 @@ If this Act requires a food safety officer to reasonably believe something befor
 - (b) [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) (application must be verified):
 - (c) [section 100](../2012/24-search-and-surveillance-act-2012.md#DLM2136791) (mode of application for search warrant).
 
-(2) An application for a search warrant is made to an issuing officer.
+(2) A constable or a food safety officer may apply to an issuing officer for a search warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 322(2): replaced, on 2 March 2018, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996456"></a>
 
@@ -6463,7 +6902,7 @@ An interim compliance order or a compliance order must state—
 
 (3) An exemption under this section may have retrospective effect.
 
-(4) This section is not limited by [section 33](#DLM2996093).
+(4) This section is not limited by [section 33](#DLM5416733).
 
 1999 No 93 [s 9(1), (5)](../1999/93-animal-products-act-1999.md#DLM34305)
 
@@ -6651,7 +7090,13 @@ Before recommending the making of regulations under [section 345](#DLM2996484), 
 
 (1) The chief executive may delegate under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 all or any of his or her functions, duties, and powers under this Act.
 
-(2) Subsection (1) does not apply to the chief executive's powers in [sections 289](#DLM2996419) and [410](#DLM2996557).
+(2) Subsection (1) does not apply to the chief executive's power in [section 410](#DLM2996557).
+
+<details><summary>Amendment history</summary>
+
+- Section 353(2): amended, on 2 March 2018, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Review of decisions
 
@@ -7023,7 +7468,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (w) the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302); or
 - (x) the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900); or
 - (y) any other Act enacted in substitution for any of the Acts specified in paragraphs (a) to (x); or
-- (z) any other Act that is declared by the Governor-General, by Order in Council made under [section 394](#DLM3400903), to be an Act for the purposes of this subsection.
+- (z) any other Act that is declared by the Governor-General, by Order in Council made under [section 394](#DLM2996536), to be an Act for the purposes of this subsection.
 
 (4) The persons are—
 
@@ -7036,7 +7481,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (g) the Medical Officer of Health, as defined in the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
 - (h) a management agency that administers pest management plans under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
 - (i) a person who is an operator of an animal product business, as defined in the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
-- (j) a person who is an operator of a wine business, as defined in the [Wine Act 2003](../1999/93-animal-products-act-1999.md#DLM33501):
+- (j) a person who is an operator of a wine business, as defined in the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446):
 - (k) any other person who is declared by the Governor-General, by Order in Council made under [section 394](#DLM2996536), to be a person for the purposes of this subsection.
 
 <a id="DLM2996508"></a>
@@ -7490,7 +7935,13 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (9) The regulations may confer a discretion on the Minister, the chief executive, a food safety officer, or a territorial authority.
 
-(10) This section must be read in conjunction with [sections 383 to 392](#DLM2996525).
+(10) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 381(10): repealed, on 2 March 2018, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996524"></a>
 
@@ -7506,7 +7957,7 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 <a id="DLM2996525"></a>
 
-#### 383 Regulations about standards in relation to food
+#### 383 Regulations and notices about standards in relation to food
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting standards in relation to food that specify the criteria that the composition of food, and the sampling and testing of food to determine its composition, must meet to ensure that food is safe and suitable.
 
@@ -7536,8 +7987,8 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 (4) Regulations referred to in subsection (3)(k) may (without limitation)—
 
 - (a) specify how residue levels are to be determined for specified foods:
-- (b) prohibit the sale of any food containing residues of a substance that exceed limits specified by a notice under [section 406(1)(u)](#DLM5431612):
-- (c) provide for exemptions from specified requirements of the regulations where the residues present in the food concerned are within allowable limits specified in a notice under [section 406(1)(u)](#DLM5431612) and the food complies with any other requirements specified in the notice.
+- (b) prohibit the sale of any food containing residues of a substance that exceed limits specified by a notice under subsection (8):
+- (c) provide for exemptions from specified requirements of the regulations where the residues present in the food concerned are within allowable limits specified in a notice under subsection (8) and the food complies with any other requirements specified in the notice.
 
 (5) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting food standards that food-related accessories must meet to ensure that food is safe and suitable.
 
@@ -7553,9 +8004,25 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 (7) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
+(8) The chief executive may, by notice under [section 405](#DLM2996554),—
+
+- (a) specify the maximum amount of contaminants or residues that may be present in food:
+- (b) set requirements in relation to the matters specified in paragraph (a):
+- (c) provide for the matters referred to in subsection (4)(b) and (c):
+- (d) supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 383 heading: amended, on 2 March 2018, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 383(4)(b): amended, on 2 March 2018, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 383(4)(c): amended, on 2 March 2018, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 383(8): inserted, on 2 March 2018, by [section 36(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM2996526"></a>
 
-#### 384 Regulations about risk-based measures and related matters
+#### 384 Regulations and notices about risk-based measures and related matters
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations relating to all or any of the following:
 
@@ -7565,9 +8032,18 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 (2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
+(3) The chief executive may, by notice under [section 405](#DLM2996554), supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 384 heading: amended, on 2 March 2018, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 384(3): inserted, on 2 March 2018, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM2996527"></a>
 
-#### 385 Regulations about grading schemes
+#### 385 Regulations and notices about grading schemes
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting up a grading scheme that—
 
@@ -7595,6 +8071,15 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 (4) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
+(5) The chief executive may, by notice under [section 405](#DLM2996554), supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 385 heading: amended, on 2 March 2018, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 385(5): inserted, on 2 March 2018, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM2996528"></a>
 
 #### 386 Regulations about approved documents, materials, or facilities, or persons or classes of persons
@@ -7614,7 +8099,7 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 <a id="DLM2996529"></a>
 
-#### 387 Regulations about imported food
+#### 387 Regulations and notices about imported food
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out all or any of the following for imported food:
 
@@ -7622,7 +8107,8 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 - (b) different requirements for different categories of food, based on criteria, descriptions, food groups, import pathways, origins, risks, or types:
 - (c) requirements that specify which different categories of food require clearance under [section 109](#DLM2996218), and requirements that specify other matters related to the clearance of that food:
 - (d) restrictions or prohibitions on, or requirements for, dealing with food that is not cleared:
-- (e) requirements that can be applied to imported food in accordance with the regulations by a notice under section 405:
+- (e) requirements relating to the safety and suitability of food and to good operating practice:
+- (ea) controls, restrictions, requirements, and prohibitions in relation to a food sector, including how a food sector must manage or deal with risks that arise from trading in food:
 - (f) how the requirements may or must be met:
 - (g) when the requirements must be met:
 - (h) who is responsible for ensuring that the requirements are met:
@@ -7634,21 +8120,45 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 (3) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
+(4) The chief executive may, by notice under [section 405](#DLM2996554),—
+
+- (a) set requirements relating to the form or manner of applications for registration as an importer; and
+- (b) specify—
+  - (i) which imported food category a particular food fits into for the purposes of regulations made under this section; and
+  - (ii) conditions and criteria that attach to a particular food fitting within or continuing to fit within a particular category; and
+  - (iii) conditions and criteria that determine the basis for movement between particular categories; and
+  - (iv) requirements for providing samples and information about imported food and monitoring imported food that will assist in determining the risk of an imported food or determining an imported food’s categorisation; and
+- (c) supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 387 heading: amended, on 2 March 2018, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 387(1)(e): replaced, on 2 March 2018, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 387(1)(ea): inserted, on 2 March 2018, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 387(4): inserted, on 2 March 2018, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM3435521"></a>
 
 #### 388 Regulations about verification functions in relation to importers
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing verification requirements in relation to the operations of registered importers, including provisions that deal with the frequency, intensity, and cost of verification.
+<details><summary>Amendment history</summary>
 
-(2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
+- Section 388: repealed, on 2 March 2018, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2996530"></a>
 
-#### 389 Regulations about recognised agencies, persons, and classes of persons
+#### 389 Regulations and notices about recognised agencies, persons, and classes of persons
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under [subpart 1](#DLM6087023) of Part 4:
+- (ab) prescribing requirements that agencies, persons, and classes of persons under [subpart 1](#DLM6087023) of Part 4 must comply with in order to maintain recognition:
 - (b) prescribing competencies, qualifications, experience, or other requirements that must be met—
   - (i) in order for a person to be recognised as a recognised agency or a recognised person under [subpart 1](#DLM6087023) of Part 4:
   - (ii) in order for a class of persons to be recognised as a recognised class under [subpart 1](#DLM6087023) of Part 4:
@@ -7658,9 +8168,19 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 (2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
 
+(3) The chief executive may, by notice under [section 405](#DLM2996554), supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 389 heading: amended, on 2 March 2018, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 389(1)(ab): inserted, on 2 March 2018, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 389(3): inserted, on 2 March 2018, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM2996531"></a>
 
-#### 390 Regulations about information
+#### 390 Regulations and notices about information
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting requirements for all or any of the following for a person or a class of persons:
 
@@ -7675,6 +8195,19 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 - (c) the details to be included in the public registers.
 
 (3) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
+
+(4) The chief executive may, by notice under [section 405](#DLM2996554),—
+
+- (a) set requirements for all or any of the matters described in subsection (1)(a) to (c):
+- (b) set requirements for all or any of the matters described in subsection (2)(a) to (c):
+- (c) supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 390 heading: amended, on 2 March 2018, by [section 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 390(4): inserted, on 2 March 2018, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996532"></a>
 
@@ -7725,7 +8258,7 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 
 <a id="DLM2996537"></a>
 
-#### 395 Regulations about other matters
+#### 395 Regulations and notices about other matters
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for any matters that are—
 
@@ -7733,6 +8266,15 @@ In the 12 months after the commencement date of regulations under this Act, a pe
 - (b) contemplated by this Act, necessary for its administration, or necessary to give it full effect.
 
 (2) Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with [section 379](#DLM2996518).
+
+(3) The chief executive may, by notice under [section 405](#DLM2996554), supplement regulations made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 395 heading: amended, on 2 March 2018, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 395(3): inserted, on 2 March 2018, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996538"></a>
 
@@ -7750,7 +8292,7 @@ The purpose of [sections 397 to 402](#DLM2996541) is to give effect to New Zeala
 
 #### 397 Minister may adopt joint food standards
 
-(1) The Minister may, by notice, adopt a joint food standard (**adopted joint food standard**) for food manufactured or prepared for sale or sold in New Zealand, or imported into New Zealand, if subsections (2) and (3) are complied with.
+(1) The Minister may, by notice, adopt a joint food standard (**adopted joint food standard**) for food manufactured or prepared for sale or sold in New Zealand, or imported into, or exported from, New Zealand, if subsections (2) and (3) are complied with.
 
 (2) In adopting a joint food standard under subsection (1), the Minister must take into account the following matters:
 
@@ -7761,6 +8303,15 @@ The purpose of [sections 397 to 402](#DLM2996541) is to give effect to New Zeala
 - (e) any other matters that the Minister considers relevant.
 
 (3) The Minister must not adopt a joint food standard under subsection (1) unless he or she is satisfied that adequate consultation on the joint food standard has taken place under the Food Standards Australia New Zealand Act 1991 (Australia).
+
+(4) The effect of adopting a joint food standard is that a person who manufactures or prepares food for sale in New Zealand, or sells food in New Zealand, or imports food into, or exports food from, New Zealand must comply with the requirements of the adopted food standard in relation to that food.
+
+<details><summary>Amendment history</summary>
+
+- Section 397(1): amended, on 2 March 2018, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 397(4): inserted, on 2 March 2018, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996543"></a>
 
@@ -7799,7 +8350,19 @@ The purpose of [sections 397 to 402](#DLM2996541) is to give effect to New Zeala
 - (a) give effect to an amendment or a revocation of a joint food standard; or
 - (b) correct an error or omission in that standard.
 
-(2) [Sections 398](#DLM2996543) and [399](#DLM6087088) apply, subject to any necessary modifications, in respect of any amendment or revocation of an adopted joint food standard.
+(2) An amendment to an adopted food standard under subsection (1)(a) or (b) must, subject to this section, be adopted in the same way as a joint food standard is adopted.
+
+(3) [Sections 397](#DLM2996541) and [398](#DLM2996543) apply, subject to any necessary modifications, in respect of—
+
+- (a) the adoption of an amendment to an adopted food standard except that [section 397(2) and (3)](#DLM2996541) does not apply if the amendment corrects an error or omission in that standard:
+- (b) the revocation of an adopted food standard.
+
+<details><summary>Amendment history</summary>
+
+- Section 400(2): replaced, on 2 March 2018, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 400(3): inserted, on 2 March 2018, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996546"></a>
 
@@ -7832,7 +8395,7 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 
 #### 404 Minister may issue domestic food standards
 
-(1) The Minister may, by notice, issue food standards (**domestic food standards**) for food manufactured or prepared for sale or sold in New Zealand, or imported into New Zealand, if—
+(1) The Minister may, by notice, issue food standards (**domestic food standards**) for food manufactured or prepared for sale or sold in New Zealand, or imported into, or exported from, New Zealand, if—
 
 - (a) standards have been or are being developed under the Australia–New Zealand Joint Food Standards Agreement for inclusion in the Australia New Zealand Food Standards Code, but New Zealand has chosen, under an annex of the Agreement, to opt out of the standards; and
 - (b) subsection (2) is complied with.
@@ -7849,6 +8412,12 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 
 (4) [Sections 398 to 402](#DLM2996543) apply, subject to any necessary modifications, in respect of a domestic food standard issued under subsection (1).
 
+<details><summary>Amendment history</summary>
+
+- Section 404(1): amended, on 2 March 2018, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM2996552"></a>
 
 ### Subpart 6 Notices
@@ -7857,65 +8426,39 @@ The purpose of [section 404](#DLM2996550) is to allow, in certain limited and ex
 
 <a id="DLM2996554"></a>
 
-#### 405 Notices relating to general matters
+#### 405 Notices
 
-(1) The chief executive may issue notices setting specifications or requirements for the following general matters:
+(1) The chief executive may issue notices that—
 
-- (a) the form or manner of applications for registration as an importer:
-- (b) waivers by the chief executive of the requirement for an independent evaluation report on the validity of food control plans:
-- (c) the exercise and carrying out and managing of verification powers and functions:
-- (d) the value to be attributed to a component of a formula that determines fees or charges.
+- (a) set requirements or specify matters that are permitted by this Act; or
+- (b) are permitted by a provision of this Act to supplement regulations made under this Act.
 
-(2) The chief executive may issue notices specifying—
+(2) The chief executive must not issue a notice under subsection (1)(b) unless satisfied that the notice—
 
-- (a) which imported food category a particular food fits into for the purposes of regulations made under section 387:
-- (b) conditions and criteria that attach to a particular food fitting within or continuing to fit within a particular category:
-- (c) conditions and criteria that determine the basis for movement between particular categories:
-- (d) requirements for providing samples and information about and monitoring imported food that will assist in determining the risk of an imported food or determining an imported food's categorisation.
+- (a) sets out matters of detail to elaborate on matters provided for in the regulations; or
+- (b) sets out procedures, methodologies, forms, or other matters of an administrative nature relating to matters provided for in the regulations; or
+- (c) sets out how requirements imposed by the regulations may or must be met; or
+- (d) otherwise supplements matters of general principle set out in the regulations.
 
-(3) The chief executive may issue notices setting specifications or requirements—
+(3) If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
 
-- (a) that are contemplated by this Act or its regulations; or
-- (b) that are necessary or desirable to give effect to this Act or its regulations; or
-- (c) that are necessary to amplify the manner in which the requirements of regulations under this Act must be met; or
-- (d) that are desirable to amplify the manner in which the requirements of regulations under this Act may be met.
+<details><summary>Amendment history</summary>
+
+- Section 405: replaced, on 2 March 2018, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM5431612"></a>
 
 #### 406 Notices relating to specifications or requirements for specific matters
 
-(1) [Section 405](#DLM2996554) includes the power to issue notices setting specifications or requirements for the following specific matters:
+<details><summary>Amendment history</summary>
 
-- (a) exemptions from the requirement to operate under a registered food control plan or national programme, for the purposes of [section 33](#DLM5416733):
-- (b) food control plan templates or models, for the purposes of [section 39 or 40](#DLM2996127):
-- (c) amending, replacing, or revoking food control plan templates or models, for the purposes of [section 44(1)](#DLM3435504):
-- (d) a period of time relating to an amended, replaced, or revoked food control plan template or model, for the purposes of [section 44(2) or (3)](#DLM3435504):
-- (e) significant amendments to food control plans, for the purposes of [section 45(5) or 46(6)](#DLM3435505):
-- (f) the verification requirements for food control plans, including the frequency, intensity, and cost of verification:
-- (g) the validation and evaluation of food control plans:
-- (h) how persons who operate under food control plans are to demonstrate competency (in relation to the safety and suitability of food, food production, and food processing and handling), the appropriate training for those persons, and the staff training to be provided:
-- (i) supplementing national programmes, for the purposes of section 75:
-- (j) controls, restrictions, requirements, and prohibitions in relation to a food sector, including how a food sector must manage or deal with risks that arise from trading in food:
-- (k) the verification requirements for national programmes, including the frequency, intensity, and cost of verification:
-- (l) how persons who operate under national programmes are to demonstrate their competency (in relation to the safety and suitability of food, food production, and food processing and handling), the appropriate training for those persons, and the staff training to be provided:
-- (m) the safety and suitability of food and good operating practice:
-- (n) applications for registration of food businesses subject to a national programme, for the purposes of [section 83](#DLM5416742):
-- (o) for the purposes of [section 104](#DLM2996201):
-- (p) competencies, qualifications, experience, or other requirements that must be met—
-  - (i) in order for a person to be recognised as a recognised agency or a recognised person under [subpart 1](#DLM6087023) of Part 4:
-  - (ii) in order for a class of persons to be recognised as a recognised class under [subpart 1](#DLM6087023) of Part 4:
-  - (iii) by a recognised agency, recognised person, or recognised class:
-- (q) performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or by a recognised person or recognised class when it is carrying out, its specified functions and activities:
-- (r) notification of the termination of contracts with verifiers or verification agencies under [section 170](#DLM6087072):
-- (s) the intervals between written reports and the details to be included in the reports, for the purposes of [section 174(f)](#DLM2996279):
-- (t) approving documents, materials, or facilities or persons or classes of persons, and suspending or withdrawing the approval of documents, materials, or facilities or persons or classes of persons, for the purposes of [section 291](#DLM2996422):
-- (u) the maximum amounts of contaminants or residues that may be present in food:
-- (v) exemptions for food that is to be exported, for the purposes of [section 347](#DLM2996486):
-- (w) collecting information, for the purposes of [section 367(2)(a)](#DLM2996506):
-- (x) keeping information, for the purposes of [section 367(2)(b)](#DLM2996506):
-- (y) for the purposes of [section 383(4)](#DLM2996525).
+- Section 406: repealed, on 2 March 2018, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
-(2) References in this Act to a notice issued under [section 405](#DLM2996554) must be treated as including a reference to a notice issued under this section, unless this Act otherwise provides or the context otherwise requires.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2996555"></a>
 
@@ -7968,19 +8511,29 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 
 #### 409 Application of Legislation Act 2012 to certain notices
 
-(1) A notice issued under [section 104](#DLM2996201), [405](#DLM2996554), [406(1)(a) to (u), or (w) to (y)](#DLM5431612), [427](#DLM2996591), [435](#DLM2996602), [436](#DLM2996603), [437](#DLM2996604), or [438](#DLM3435523) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(1) A notice issued under [section 427](#DLM2996591), [435](#DLM2996602), [436](#DLM2996603), [437](#DLM2996604), or [438](#DLM3435523) or [section 405](#DLM2996554) by virtue of [section 33](#DLM5416733), [39](#DLM2996127), [40](#DLM2996128), [44](#DLM3435504), [45](#DLM3435505), [46](#DLM3435508), [75](#DLM2996178), [103](#DLM5416759), [104](#DLM2996201), [133C](#LMS19087), [133F](#LMS19091), [170](#DLM6087072), [174](#DLM2996279), [291](#DLM2996422), [347](#DLM2996486), [383](#DLM2996525), [387](#DLM2996529), [389](#DLM2996530), or [390](#DLM2996531), is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (2) However, a notice is neither a disallowable instrument nor a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) if the notice is issued—
 
-- (a) under section 405(1)(b) in respect of a specified business; or
-- (b) under [section 405(2)](#DLM2996554) in respect of a specified business or a specified food or brand of food; or
-- (c) under [section 406(1)(a), (1)(e), or (1)(t)](#DLM5431612) in respect of a specified business; or
+- (a) under [section 405](#DLM2996554) by virtue of [section 53(4)(b)](#DLM2996150) in respect of a specified business; or
+- (b) under [section 405](#DLM2996554) by virtue of [section 387(4)(b)](#DLM2996529); or
+- (c) under [section 405](#DLM2996554) by virtue of [section 33(4)](#DLM5416733), [45(5)](#DLM3435505), [46(6)](#DLM3435508), or [291](#DLM2996422); or
 - (d) under [section 435](#DLM2996602) in respect of a specified individual; or
 - (e) under [section 436](#DLM2996603) in respect of a specified agency; or
 - (f) under [section 437](#DLM2996604) in respect of a specified individual or agency; or
 - (g) under [section 438](#DLM3435523) in respect of a specified importer.
 
 (3) If a notice issued under this Act is not subject to subsection (1) or (2), the notice is neither a disallowable instrument nor a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 409(1): amended, on 2 March 2018, by [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 409(1): amended, on 2 March 2018, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 409(2)(a): replaced, on 2 March 2018, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 409(2)(b): replaced, on 2 March 2018, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 409(2)(c): replaced, on 2 March 2018, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996557"></a>
 
@@ -8054,7 +8607,10 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 
 (2) The [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) is repealed by [section 420](#DLM2996583). *See* that section and [section 2](#DLM6087002) for the staggered commencement of the repeal of different provisions of that Act.
 
-(3) However, despite the repeal of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md), the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108), and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act's introductory period, unless they are sooner revoked by regulations made under this Act.
+(3) However, despite the repeal of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md),—
+
+- (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
+- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act.
 
 (4) Each food sector will have an authorised period to make the transition from the requirements of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) and the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) to the new requirements of this Act. That period will start on the relevant appointed date and end on a date that the Governor-General, by Order in Council, may specify by regulations made under this Act. The effect of allowing an authorised transition period for each food sector is intended to provide food businesses across the entire food industry with a staggered and orderly transition to the new requirements of this Act.
 
@@ -8070,6 +8626,24 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 (7) A food business that is not in existence immediately before the relevant appointed date and that only starts to operate on or after that date must operate under the applicable risk-based measure (if any) for its food sector. Alternatively, it may choose to operate under a food control plan, if a food control plan is not the applicable risk-based measure for its food sector.
 
 (8) On the close of 3 years after the relevant appointed date for subsection (4), this Act's introductory period ends, unless extended to a date up to 2 years later by regulations made under this Act. By the end of this Act's introductory period, every food business must be operating under the applicable risk-based measure (if any), unless an exemption under this Act applies to the food business.
+
+LI 2015/310 2019-03-02
+
+[Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md)
+
+1 March 2016 appointed as start of “introductory period” (see s 415) by LI 2015/310, Schedule 1, cl 1(a). Regulations continue in force until close of 3 years after that date (see s 415(b)(i)).
+
+2021-03-01
+
+[Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)
+
+continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act
+
+<details><summary>Amendment history</summary>
+
+- Section 413(3): replaced, on 2 March 2018, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996563"></a>
 
@@ -8167,7 +8741,11 @@ In this subpart, **Act's introductory period** means the period that—
 
 (2) The other provisions of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) are repealed on the date or dates appointed by Order in Council for the purpose of their repeal (*see* [section 2(1)](#DLM6087002)).
 
-(3) Despite subsection (2), the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108), the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md), and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act's introductory period, or until earlier revoked by regulations made under this Act, and while continued may be amended as if that Act had not been repealed.
+(3) Despite subsection (2),—
+
+- (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
+- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act; and
+- (c) the regulations continued by paragraph (a) or (b) may be amended as if the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) had not been repealed.
 
 2014-06-07
 
@@ -8183,13 +8761,20 @@ see s 420(2) and 2(1); dated appointed in LI 2015/310, Schedule 1, cl 7
 
 LI 2015/310 2019-03-02
 
-[Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md)
+[Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md)
 
-1 March 2016 appointed as start of “introductory period” (see s 415) by LI 2015/310, Schedule 1, cl 1(a). Regulations continue in force until close of 3 years after that date.
+1 March 2016 appointed as start of “introductory period” (see s 415) by LI 2015/310, Schedule 1, cl 1(a). Regulations continue in force until close of 3 years after that date (see s 415(b)(i)).
+
+2021-03-01
+
+[Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)
+
+continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act
 
 <details><summary>Amendment history</summary>
 
 - Section 420(2): 1 March 2016 appointed as the date for the purpose of commencing the repeals effected by that section, on 1 March 2016, by [clause 7](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md#DLM6684163) of Schedule 1 of the Food Regulations 2015 (LI 2015/310).
+- Section 420(3): replaced, on 2 March 2018, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -8223,6 +8808,22 @@ LI 2015/310 2019-03-02
 - (b) the date on which this Act's introductory period ends.
 
 (5) A food standard that is issued under [section 11M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981 and is in force on the relevant appointed date is treated as if it had been issued as an emergency notice under this Act.
+
+(6) If a food standard to which subsection (2) applies cannot be amended under [section 404](#DLM2996550) because the requirements of section 404(1)(a) are not satisfied, the Minister may, by notice, amend the standard if the Minister—
+
+- (a) is satisfied that the amendment could have been made under [section 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981 (had it been in force); and
+- (b) is satisfied that the amendment does not have the effect of extending the application of the standard; and
+- (c) has taken into account the matters described in [section 404(2)](#DLM2996550); and
+- (d) is satisfied that there has been appropriate consultation on the amendment in accordance with [section 379](#DLM2996518).
+
+(7) [Sections 398 to 402](#DLM2996543) apply, subject to any necessary modifications, in respect of an amendment made under subsection (6).
+
+<details><summary>Amendment history</summary>
+
+- Section 421(6): inserted, on 2 March 2018, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 421(7): inserted, on 2 March 2018, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996585"></a>
 
@@ -8488,7 +9089,13 @@ The following documents may incorporate material by reference under [Schedule 6]
 
 (3) A reference in a document to a specific edition of a specified standard work of reference means that the specific edition must be used.
 
-(4) A standard work of reference is a work of reference that the chief executive considers is accepted internationally or by an industry as a standard one to refer to on its subject matter. Examples are the *Food Chemicals Codex* and the *Pharmaceutical Codex*.
+(4) A standard work of reference is a work of reference that the chief executive considers is accepted internationally or by an industry as a standard one to refer to on its subject matter. An example is the *Codex Alimentarius*.
+
+<details><summary>Amendment history</summary>
+
+- Section 445(4): amended, on 2 March 2018, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Other enactments
 
@@ -9421,7 +10028,7 @@ Examples include but are not limited to—
 This food sector does not include—
 
 - manufacturers of vegetable proteins or other protein products sector (subject to food control plans):
-- processors of nuts or seeds (subject to food control plans).
+- processors of nuts or seeds (subject to national programme level 2).
 
 <a id="DLM2996733"></a>
 
@@ -9451,7 +10058,7 @@ Examples include but are not limited to food businesses that prepare or manufact
 
 This food sector does not include—
 
-- processors of herbs or spices (subject to food control plans):
+- processors of herbs or spices (subject to national programme level 3):
 - horticultural production and packing operations (subject to national programme level 1).
 
 <a id="DLM2996737"></a>
@@ -9772,6 +10379,13 @@ This food sector does not include—
 
 - food businesses that undertake distribution, transportation, or storage of food that is incidental to an alternative primary activity:
 - persons that are exempt from the requirement to operate under a national programme under [section 349](#DLM2996489) (certain persons covered by the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501)) and [section 350](#DLM2996490) (certain persons covered by the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4: amended, on 2 March 2018, by [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Schedule 2 Part 4: amended, on 2 March 2018, by [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996786"></a>
 
@@ -10582,7 +11196,7 @@ In this schedule,—
 
 (1) An amendment to, or a replacement of, material (other than a standard work of reference to which [section 445](#DLM2996617) applies) that is incorporated by reference in a specified document (the **original document**) has legal effect as part of the original document only if a specified document made after the making of the original document states that the particular amendment or replacement has that effect.
 
-(2) If the specified document is an adopted joint food standard, subclause (1) applies as if the second reference in that subclause to a specified document were a reference to the relevant notice under [section 400](#DLM2996607).
+(2) If the specified document is an adopted joint food standard, subclause (1) applies as if the second reference in that subclause to a specified document were a reference to the relevant notice under [section 400](#DLM2996545).
 
 <a id="DLM2996878"></a>
 
@@ -10590,7 +11204,7 @@ In this schedule,—
 
 (1) A specified document may not state that an amendment to, or replacement of, material that is incorporated by reference in the specified document (the **original document**) has effect as part of the original document unless the amendment or replacement material is of the same general character as the material amended or replaced.
 
-(2) If the specified document is an adopted joint food standard, subclause (1) applies as if the first reference in that subclause to a specified document were a reference to the relevant notice under [section 400](#DLM2996607).
+(2) If the specified document is an adopted joint food standard, subclause (1) applies as if the first reference in that subclause to a specified document were a reference to the relevant notice under [section 400](#DLM2996545).
 
 <a id="DLM2996879"></a>
 
@@ -10603,7 +11217,13 @@ In this schedule,—
 
 (2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the specified document of that material.
 
-(3) Subclauses (1) and (2) do not apply to an adopted joint food standard.
+(3) Subclauses (1) and (2) do not apply to an adopted joint food standard or a standard work of reference (as defined in [section 445(4)](#DLM2996617)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 5(3): amended, on 2 March 2018, by [section 55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996880"></a>
 
@@ -10611,7 +11231,7 @@ In this schedule,—
 
 (1) Material that is incorporated by reference in a specified document (the **original document**) that expires or that is revoked or that ceases to have effect ceases to have legal effect as part of the original document only if a specified document made after the making of the original document states that the material ceases to have legal effect.
 
-(2) If the specified document is an adopted joint food standard, subclause (1) applies as if the second reference in that subclause to a specified document were a reference to the relevant notice under [section 400](#DLM2996607).
+(2) If the specified document is an adopted joint food standard, subclause (1) applies as if the second reference in that subclause to a specified document were a reference to the relevant notice under [section 400](#DLM2996545).
 
 <a id="DLM2996881"></a>
 
@@ -10685,9 +11305,16 @@ In this schedule,—
 
 (1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a specified document or to an amendment to, or replacement of, that material.
 
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material by reference.
+(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to a specified document that incorporates material by reference.
 
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in regulations to be presented to the House of Representatives.
+(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a specified document to be presented to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 9(2): amended, on 2 March 2018, by [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Schedule 6 clause 9(3): amended, on 2 March 2018, by [section 55(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM2996883"></a>
 
@@ -11328,6 +11955,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Safety Law Reform Act 2018 (2018 No 3): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
