@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2017
+**Version as at:** 2 March 2018
 
 **Assent:** 24 October 1957
 
@@ -108,11 +108,14 @@ Title
 - (ha) [section 105C](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503532) of the Credit Contracts and Consumer Finance Act 2003; or
 - (i) [section 162](../1999/142-animal-welfare-act-1999.md#DLM51911) of the Animal Welfare Act 1999; or
 - (j) [section 357](../2003/51-gambling-act-2003.md#DLM210713) of the Gambling Act 2003; or
-- (ja) [section 235A](../2000/24-employment-relations-act-2000.md#DLM6803822) of the Employment Relations Act 2000; or
+- (jaa) [section 235A](../2000/24-employment-relations-act-2000.md#DLM6803822) of the Employment Relations Act 2000; or
 - (ja) [section 74](../2013/53-psychoactive-substances-act-2013.md#DLM5043105) of the Psychoactive Substances Act 2013; or
 - (jb) [section 138](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977110) of the Health and Safety at Work Act 2015; or
 - (jba) [section 82](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966549) of the Outer Space and High-altitude Activities Act 2017; or
 - (jc) [section 153](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888415) of the Fire and Emergency New Zealand Act 2017; or
+- (jca) [section 219](../2014/32-food-act-2014.md#DLM2996333) of the Food Act 2014; or
+- (jd) section 125B of the Animal Products Act 1999; or
+- (je) section 96B of the Wine Act 2003; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
 
 **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -153,11 +156,14 @@ Title
 - Section 2(1) **infringement notice** paragraph (ha): inserted, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) **infringement notice** paragraph (i): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (j): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 2(1) **infringement notice** first paragraph (ja): inserted, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 2(1) **infringement notice** second paragraph (ja): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 2(1) **infringement notice** paragraph (jaa): inserted (as paragraph (ja)), on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 2(1) **infringement notice** paragraph (ja): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **infringement notice** paragraph (jb): inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **infringement notice** paragraph (jba): inserted, on 21 December 2017, by [section 91(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966566) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 - Section 2(1) **infringement notice** paragraph (jc): inserted, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 2(1) **infringement notice** paragraph (jca): inserted, on 2 March 2018 by [section 253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) **infringement notice** paragraph (jd): inserted, on 2 March 2018 by [section 253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) **infringement notice** paragraph (je): inserted, on 2 March 2018 by [section 253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement offence**: inserted, on 1 November 1987, by [section 2(3)](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122222) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) **medical practitioner**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
@@ -3841,7 +3847,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 (5) Subsection (4) is subject to [section 100L(1)(a) and (3)](#DLM2603838).
 
-(6) If an appeal under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the motor vehicle would otherwise be required to be impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435033) of that Act,—
+(6) If an appeal under [section 102](../1998/110-land-transport-act-1998.md#DLM435070) or [110](../1998/110-land-transport-act-1998.md#DLM435089) of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the motor vehicle would otherwise be required to be impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of that Act,—
 
 - (a) the Registrar must release the motor vehicle to the person who is registered in respect of that vehicle; and
 - (b) that person is not liable for any fees and costs payable under an enactment in respect of the motor vehicle.
@@ -7520,6 +7526,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Safety Law Reform Act 2018 (2018 No 3): [section 253](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
