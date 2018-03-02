@@ -10,9 +10,9 @@ gazetted: "1998-09-10"
 
 # Biosecurity (National American Foulbrood Pest Management Plan) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/260/en/2013-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/260/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 September 2013
+**Version as at:** 2 March 2018
 
 **Former title:** Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998
 
@@ -24,7 +24,7 @@ At Wellington this 7th day of September 1998
 
 Present: <br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -36,7 +36,7 @@ This order is administered by the Ministry for Primary Industries.
 
 </details>
 
-Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315704) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Agriculture, makes the following order.
+Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315704) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Agriculture, makes the following order.
 
 **Order**
 
@@ -162,7 +162,7 @@ The organism *Paenibacillus larvae larvae*, also known as *Bacillus larvae*, the
 
 #### 6 Management agency
 
-(1) The management agency responsible for implementing the plan is the National Beekeepers' Association of New Zealand Incorporated.
+(1) The management agency responsible for implementing the plan is the Apiculture New Zealand Incorporated.
 
 (2) The management agency must, in implementing the plan, work towards achieving the objectives of the plan.
 
@@ -328,12 +328,13 @@ The plan remains in force until 1 April 2023.
 
 (1) No person may use any drug, substance, or mixture of substances in relation to apiaries, honey bees, appliances, or bee products that has the effect of masking, obscuring, or concealing symptoms of American foulbrood or increasing the difficulty of detecting the disease or *Paenibacillus larvae larvae*.
 
-(2) The provisions of subclause (1) do not apply where a drug is used in accordance with an approval granted under section 25(2) of the Apiaries Act 1969, or with a standard or specification made under [Part 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34396) of the Animal Products Act 1999 or a regulated control scheme made under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of that Act.
+(2) The provisions of subclause (1) do not apply where a drug is used in accordance with an approval granted under section 25(2) of the Apiaries Act 1969, or with an animal product standard made under [Part 4](../../../act/public/1999/93-animal-products-act-1999.md#DLM34396) of the Animal Products Act 1999 or a regulated control scheme made under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of that Act.
 
 (3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 14(2): amended, on 2 March 2018, by [section 255(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Clause 14(2): amended, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Clause 14(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -818,7 +819,7 @@ Where an authorised person, or person referred to in [clause 32(2)](#DLM258695),
 
 #### 41 Funding of plan
 
-The plan is to be funded by the National Beekeepers' Association of New Zealand Incorporated from the levy paid under the [Biosecurity (American Foulbrood – Apiary and Beekeeper Levy) Order 2003](../2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md#DLM219291).
+The plan is to be funded by the Apiculture New Zealand Incorporated from the levy paid under the [Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003](../2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md#DLM219291).
 
 <details><summary>Amendment history</summary>
 
@@ -842,7 +843,7 @@ No compensation is payable by the management agency in respect of losses incurre
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 September 1998.
 
@@ -854,13 +855,15 @@ This is a reprint of the Biosecurity (National American Foulbrood Pest Managemen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Safety Law Reform Act 2018 (2018 No 3): [section 255](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
 
 [Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449500) (SR 2013/311)
 
