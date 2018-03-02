@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 2 March 2018
 
 **Assent:** 25 October 1956
 
@@ -711,7 +711,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 **document** has the same meaning as in [section 2](../1982/156-official-information-act-1982.md#DLM64790) of the Official Information Act 1982
 
-**Health Benefits Limited** has the same meaning as in section 2(1) of the Health Sector (Transfers) Act 1993
+**Health Benefits Limited** has the same meaning as in [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
 **health information**, in relation to an identifiable individual, means—
 
@@ -2011,23 +2011,23 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 #### 69C Application of sections 69S to 69ZC generally
 
-(1) A drinking-water supplier who, on or after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md), commences supplying drinking water using a new drinking-water supply that is a large, medium, minor, small, neighbourhood, or rural agricultural drinking-water supply, must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that drinking-water supply, on and after the commencement of supply.
+(1) A drinking-water supplier who, on or after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council, commences supplying drinking water using a new drinking-water supply that is a large, medium, minor, small, neighbourhood, or rural agricultural drinking-water supply, must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that drinking-water supply, on and after the commencement of supply.
 
-(2) A networked supplier or operator of a designated port or airport who uses a large drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
+(2) A networked supplier or operator of a designated port or airport who uses a large drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
 
-(3) A networked supplier or operator of a designated port or airport who uses a medium drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2010 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
+(3) A networked supplier or operator of a designated port or airport who uses a medium drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2010 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
 
-(4) A networked supplier or operator of a designated port or airport who uses a minor drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2011 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
+(4) A networked supplier or operator of a designated port or airport who uses a minor drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2011 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
 
-(5) A networked supplier or operator of a designated port or airport who uses a small drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2012 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
+(5) A networked supplier or operator of a designated port or airport who uses a small drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2012 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
 
-(6) A networked supplier or operator of a designated port or airport who uses a neighbourhood drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2013 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
+(6) A networked supplier or operator of a designated port or airport who uses a neighbourhood drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2013 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
 
 (7) Despite subsections (2) to (6), a networked supplier or operator of a designated port or airport who uses a rural agricultural drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply on the latest of the following dates:
 
 - (a) 1 July 2013:
 - (b) the date on which the drinking-water standards are amended to make specific provision in respect of rural agricultural drinking-water supplies:
-- (c) any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
+- (c) any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
 
 (8) [Sections 69S to 69ZC](#DLM1410277) do not apply to a drinking-water supplier who—
 
@@ -2591,7 +2591,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 69R Commencement of drinking-water standards
 
-Drinking-water standards (and any amendments to those standards) come into force on a day specified in a notice under [section 69Q(1)](#DLM1410272) that is,—
+Drinking-water standards (and any amendments to those standards) come into force on a day specified in a notice under section 69Q(1) that is,—
 
 - (a) unless paragraph (b) applies, at least 2 years after the date of publication of that notice in the *Gazette*; or
 - (b) if [section 69P(2)](#DLM1410273) applies to the standards or amendments, at least 28 days after the date of publication of that notice in the *Gazette*.
@@ -4215,12 +4215,13 @@ The Director-General may, for the purpose of protecting the public, publish stat
 This Part does not apply to any water—
 
 - (a) supplied for food preparation use that is regulated under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); or
-- (b) that is subject to regulations or specifications made or issued under the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) or the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
+- (b) that is subject to regulations or notices made or issued under the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) or the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZZE: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 69ZZZE(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 69ZZZE(b): amended, on 2 March 2018, by [section 254(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -4424,14 +4425,14 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 (1) Every health practitioner who has reason to believe that any person professionally attended by him is suffering from a notifiable disease or from any sickness of which the symptoms create a reasonable suspicion that it is a notifiable disease shall—
 
-- (a) in the case of a notifiable infectious disease, forthwith inform the occupier of the premises and every person nursing or in immediate attendance on the patient of the infectious nature of the disease and the precautions to be taken, and forthwith give notices in the prescribed form to the medical officer of health, and, if the disease is specified in [section A](#DLM308730) of Part 1 of Schedule 1, to the local authority of the district:
+- (a) in the case of a notifiable infectious disease, forthwith inform the occupier of the premises and every person nursing or in immediate attendance on the patient of the infectious nature of the disease and the precautions to be taken, and forthwith give notices in the prescribed form to the medical officer of health, and, if the disease is specified in section A of Part 1 of [Schedule 1](#DLM308729), to the local authority of the district:
 - (b) in the case of a notifiable disease other than a notifiable infectious disease, forthwith give notice in the prescribed form to the medical officer of health.
 
 (2) *\[Repealed\]*
 
 (3) Every health practitioner who by post-mortem examination or otherwise becomes aware that any deceased person was affected with a notifiable disease shall forthwith give notice in the prescribed form to the medical officer of health.
 
-(3A) A health practitioner who gives notice of a notifiable disease under subsection (1) or (3) must not disclose identifying information of the patient or deceased person if the disease is specified in [section C](#DLM308729) of Part 1 of Schedule 1.
+(3A) A health practitioner who gives notice of a notifiable disease under subsection (1) or (3) must not disclose identifying information of the patient or deceased person if the disease is specified in section C of Part 1 of [Schedule 1](#DLM308729).
 
 (3B) Despite subsection (3A), a medical officer of health may require a health practitioner to disclose identifying information of the patient or deceased person if disclosure of the identifying information is necessary to respond effectively to a public health risk.
 
@@ -4470,7 +4471,7 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 (2) The person for the time being in charge of a medical laboratory to whom results are reported under subsection (1) (or who himself or herself becomes aware of results of a kind to which that subsection applies) must immediately tell the health practitioner for whom the test or other procedure concerned was undertaken, and the medical officer of health, of the infectious nature of the disease concerned.
 
-(2A) A person in charge of a medical laboratory who gives notice of a notifiable disease under subsection (2) must not disclose identifying information of a person who is, or has been, or may be or may have been, infected with a disease specified in [section C](#DLM308729) of Part 1 of Schedule 1.
+(2A) A person in charge of a medical laboratory who gives notice of a notifiable disease under subsection (2) must not disclose identifying information of a person who is, or has been, or may be or may have been, infected with a disease specified in section C of Part 1 of [Schedule 1](#DLM308729).
 
 (2B) Despite subsection (2A), a medical officer of health may require a person in charge of a medical laboratory to disclose identifying information of the person who is, or has been, or may be or may have been, infected with a disease if disclosure of the identifying information is necessary to respond effectively to a public health risk.
 
@@ -5533,7 +5534,7 @@ In assessing, for the purposes of an application for a public health order, whet
 (3) A public health order ceases to have effect at the close of the earliest of the following days:
 
 - (a) the last day of the period stated in the order or in the extension of the order or, if no period is stated in the order, the day that is 6 months after the date on which the order is made:
-- (b) the day (if any) on which the court cancels the order under [section 92ZR](#DLM7086345):
+- (b) the day (if any) on which the court cancels the order under [section 92ZR](#DLM7086363):
 - (c) the day (if any) on which the order is cancelled on appeal under [section 92ZT](#DLM7086366) or [92ZU](#DLM7086367):
 - (d) the day (if any) on which the Registrar cancels the order after being satisfied that the medical officer of health has certified that the order is no longer necessary to manage the public health risk posed by the individual.
 
@@ -5570,7 +5571,7 @@ In assessing, for the purposes of an application for a public health order, whet
 
 (2) Any direction previously given to an individual ceases to have effect when a public health order is made in respect of that individual.
 
-(3) However, the making of a public health order in respect of an individual does not of itself cancel a direction for a medical examination under [section 92K](#DLM7086355) or a medical examination order under [section 92ZH](#DLM7086351) in respect of the individual.
+(3) However, the making of a public health order in respect of an individual does not of itself cancel a direction for a medical examination under [section 92K](#DLM307448) or a medical examination order under [section 92ZH](#DLM7086351) in respect of the individual.
 
 (4) A medical officer of health may not give a direction under this Part to an individual while a public health order made in respect of that individual is in force.
 
@@ -7691,7 +7692,7 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 #### 112ZP Offences
 
-(1) Every person commits an offence against this Act who, without reasonable excuse, fails to comply with the requirements of any of [section 112J(1)](#DLM307905), [section 112Y(1)](#DLM307939), [(3)(e), or (4)(b)](#DLM307939), or [section 112Z](#DLM307941).
+(1) Every person commits an offence against this Act who, without reasonable excuse, fails to comply with the requirements of any of [section 112J(1)](#DLM307905), [section 112Y(1)](#DLM307939), (3)(e), or (4)(b), or [section 112Z](#DLM307941).
 
 (2) Every person commits an offence against this Act who, without reasonable excuse, fails to make available any information or specimens that the person is required to make available under any of [sections 112ZB](#DLM307946), [112ZC](#DLM307948), and [112ZD](#DLM307950).
 
@@ -8180,7 +8181,7 @@ Regulations made under this Act may provide for all or any of the following matt
 
 (5) *\[Repealed\]*
 
-(6) The Minister, before recommending the making of any regulations under [section 117](#DLM307994) or [section 119](#DLM308408) relating to hazardous substances (as defined in section 2 of the Hazardous Substances and New Organisms Act 1996), must consult the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011 about the contents of any such regulations, and shall take into account any submissions made by the Authority.
+(6) The Minister, before recommending the making of any regulations under [section 117](#DLM307994) or [section 119](#DLM308408) relating to hazardous substances (as defined in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996), must consult the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011 about the contents of any such regulations, and shall take into account any submissions made by the Authority.
 
 1920 No 45 s 133
 
@@ -9468,13 +9469,19 @@ Wool scouring
 
 see section 2
 
+<a id="LMS17444"></a>
+
 #### 1 Title
 
 (1) This Act is the [Health (National Cervical Screening Programme) Amendment Act 2004](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238112).
 
 (2) In this Act, the Health Act 1956 is called “the principal Act”.
 
+<a id="LMS17446"></a>
+
 ## Part 1 Preliminary provision
+
+<a id="LMS17445"></a>
 
 #### 2 Commencement
 
@@ -9482,7 +9489,11 @@ see section 2
 
 (2) The rest of this Act comes into force 12 months after the date on which this Act receives the Royal assent.
 
+<a id="LMS17452"></a>
+
 ## Part 2 Amendments to principal Act and transitional provisions
+
+<a id="LMS17450"></a>
 
 #### 6 Transitional provision
 
@@ -9503,6 +9514,8 @@ see section 2
 
 **NCSP register** means the register maintained under section 74A of the principal Act.
 
+<a id="LMS17451"></a>
+
 #### 7 Further transitional provision relating to enrolment in NCSP
 
 (1) The NCSP register is the same register that was maintained under section 74A of the principal Act immediately before the commencement of this section.
@@ -9519,9 +9532,13 @@ see section 2
 
 see section 2
 
+<a id="LMS17453"></a>
+
 #### 1 Title
 
 This Act is the [Health (Drinking Water) Amendment Act 2007](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969834).
+
+<a id="LMS17454"></a>
 
 #### 2 Commencement
 
@@ -9529,19 +9546,29 @@ This Act is the [Health (Drinking Water) Amendment Act 2007](../2007/92-health-d
 
 (2) The rest of this Act comes into force on 1 July 2008.
 
+<a id="LMS17463"></a>
+
 ## Part 1 Amendments to principal Act
+
+<a id="LMS17455"></a>
 
 #### 11 Existing drinking-water register continues
 
 Every person who is entered on the Ministry's register of community drinking-water suppliers in New Zealand immediately before the commencement of this section is deemed to be registered as a drinking-water supplier under section 69K of the principal Act (as inserted by section 7 of this Act).
 
+<a id="LMS17456"></a>
+
 #### 12 Existing register of recognised laboratories continues
 
 Every laboratory that is entered on the Ministry's register of recognised laboratories immediately before the commencement of this section is deemed to be registered as a recognised laboratory under section 69ZY(4) of the principal Act (as inserted by section 7 of this Act).
 
+<a id="LMS17457"></a>
+
 #### 13 Existing register of accredited drinking-water assessors continues
 
 Every person or agency who is entered on the Ministry's register of accredited drinking-water assessors immediately before the commencement of this section is deemed to be registered as an accredited drinking-water assessor under section 69ZX of the principal Act (as inserted by section 7 of this Act).
+
+<a id="LMS17461"></a>
 
 #### 14 Existing standards deemed to be issued
 
@@ -9567,6 +9594,8 @@ Every person or agency who is entered on the Ministry's register of accredited d
 
 (6) In this section, **specified period** means a period beginning with the commencement of this section and ending on 31 December 2014.
 
+<a id="LMS17462"></a>
+
 #### 15 Annual report to Parliament on implementation issues
 
 (1) The Minister must, on or before 30 June in 2010, 2011, 2012, 2013, and 2014, report to Parliament on—
@@ -9586,9 +9615,13 @@ Every person or agency who is entered on the Ministry's register of accredited d
 
 see section 2
 
+<a id="LMS17464"></a>
+
 #### 1 Title
 
 This Act is the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935).
+
+<a id="LMS17465"></a>
 
 #### 2 Commencement
 
@@ -9604,15 +9637,21 @@ This Act is the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1
 
 </details>
 
+<a id="LMS17469"></a>
+
 ## Part 3 Technical and miscellaneous provisions
 
 ### Savings and transitional provisions
+
+<a id="LMS17467"></a>
 
 #### 94 Exemptions under section 92E(1) of Health Act 1956
 
 (1) This section applies to notices given under section 92E(1) of the Health Act 1956 if those notices were in force immediately before the repeal of Part 3A of that Act.
 
 (2) On and after that repeal, those notices must be treated as if they were given under section 60 (exemptions), and may be revoked, varied, or added to, under that section accordingly.
+
+<a id="LMS17468"></a>
 
 #### 95 Entities appointed under Health Act 1956 to collect and distribute blood and controlled human substances
 
@@ -9635,6 +9674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Safety Law Reform Act 2018 (2018 No 3): [section 254](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
