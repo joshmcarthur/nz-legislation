@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 2 March 2018
 
 **Assent:** 8 September 1999
 
@@ -89,7 +89,7 @@ The object of this Act is to—
 
 - (c) *Animal product standards*
 
-  [Part 4](#DLM34396) provides for the setting of animal product standards that set criteria that must be met for particular animal products to be treated as fit for their intended purpose (whether or not those products are also produced under an individual risk management programme or a regulated control scheme), and for the setting of any technical specifications required to meet those standards:
+  [Part 4](#DLM34396) provides for the setting of animal product standards that set criteria that must be met for particular animal products to be treated as fit for their intended purpose (whether or not those products are also produced under an individual risk management programme or a regulated control scheme):
 
 - (d) *Exports of animal material and products*
 
@@ -109,7 +109,7 @@ The object of this Act is to—
 
 (3) The Ministry, under the Minister, is the regulatory agency responsible for the administration of this Act, with the following main functions:
 
-- (a) establishing the New Zealand standards and specifications relating to animal products that determine fitness for intended purpose:
+- (a) establishing the New Zealand standards relating to animal products that determine fitness for intended purpose:
 - (b) establishing and implementing regulated control schemes:
 - (c) providing official assurances:
 - (d) monitoring and auditing the risk management system:
@@ -119,8 +119,10 @@ The object of this Act is to—
 
 - Section 3(1)(a): amended, on 26 September 2002, by [section 4](../2002/29-animal-products-amendment-act-2002.md#DLM148006) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 3(1)(a): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 3(1)(c): amended, on 2 March 2018, by [section 57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 3(1)(d)(ii): substituted, on 1 June 2005, by [section 4](../2005/26-animal-products-amendment-act-2005.md#DLM338036) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 3(1)(d)(iii): substituted, on 1 June 2005, by [section 4](../2005/26-animal-products-amendment-act-2005.md#DLM338036) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 3(3)(a): amended, on 2 March 2018, by [section 57(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -129,10 +131,6 @@ The object of this Act is to—
 #### 4 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
-
-**accredited person** has the same meaning as recognised person
-
-**accredited risk management programme verifier** has the same meaning as recognised risk management programme verifier
 
 **animal** means any member of the animal kingdom, and includes—
 
@@ -152,7 +150,9 @@ but does not include a human being
 
 **animal product officer**, or **officer**, means a person appointed as an animal product officer under [section 78](#DLM35202), and includes the Director-General
 
-**animal product standard**, or **standard**, means a standard prescribed under [section 44](#DLM34399) or [section 46](#DLM34801) that specifies the criteria that must be met to determine fitness for intended purpose of any class or description of animal product
+**animal product standard** means a standard prescribed by regulations made under [section 44](#DLM34399) or issued by order under [section 46](#DLM34801)
+
+**automated electronic system** means a system that is the subject of an arrangement under [section 165B](#LMS19587)
 
 **client hunter** means a person who pays the operator of a game estate for the right to hunt or catch animals on the estate as if they were in the wild
 
@@ -191,7 +191,13 @@ and **contaminated** has a corresponding meaning
   - (iii) a transporter of dairy material from one place of processing or manufacture to another:
   - (iv) an operator of any premises where dairy material is processed or manufactured or stored:
   - (v) a transporter of dairy material to the place of export or sale for consumption or end use for purposes other than consumption:
-- (b) does not include persons (such as airline or shipping staff, stevedores, retailers, or wholesalers) handling the relevant product at the port of export or at the place of sale for consumption or use
+- (b) does not include—
+  - (i) persons (such as airline or shipping staff or stevedores) handling dairy material at the port of export:
+  - (ii) wholesalers or other persons (other than retailers) handling dairy material at the place of sale for consumption or use:
+  - (iii) retailers doing any or all of the following at the place of sale for consumption or use:
+    - (A) handling dairy material:
+    - (B) dividing or combining dairy material into smaller or larger quantities:
+    - (C) repackaging dairy material
 
 **dairy product**—
 
@@ -208,6 +214,8 @@ and **contaminated** has a corresponding meaning
 - (b) processes homekill or recreational catch at the same premises or place as the retail butcher processes or trades in regulated animal product
 
 **eaten**, or **edible**, includes eaten or edible by animals
+
+**export requirements** means requirements specified by the Director-General by notice under [section 167(1)](#DLM36133) for the purposes of [section 60](#DLM34835)
 
 **exporter** means a person who exports any animal material or product from New Zealand, whether or not for reward or for purposes of trade; and, where an exporter registered under [Part 5](#DLM34802) is based overseas, includes the New Zealand agent or representative of that exporter
 
@@ -254,6 +262,10 @@ and **homekill product** has a corresponding meaning
 
 **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax or email or other electronic means
 
+**infringement fee**, in relation to an infringement offence, means the amount set out in regulations made under [section 125E](#LMS19236) to be payable for the offence
+
+**infringement offence** means an offence identified in regulations made under [section 125E](#LMS19236) as an infringement offence
+
 **listed**, in relation to a homekill or recreational catch service provider, means currently listed under [section 76](#DLM34898)
 
 **marae** includes the area of land on which all buildings such as wharenui (meeting house), wharekai (dining room), ablution blocks, and any other associated buildings are situated
@@ -279,10 +291,10 @@ and **homekill product** has a corresponding meaning
 
 **parenterally** means administering a substance to a human or animal by a route other than orally or topically
 
-**permissible functions and activities** means verification functions and activities and other specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
+**permissible functions and activities** means specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
 
-- (a) verification functions and activities in relation to risk management programmes:
-- (b) other verification functions and activities in relation to regulated control schemes and export requirements:
+- (a) verification functions and activities:
+- (b) *\[Repealed\]*
 - (c) the provision of independent evaluations of the validity of risk management programmes for the purposes of [section 20(2)(b)](#DLM34345)
 
 **place** includes any building, conveyance, craft, fishing vessel, or structure; and includes any land, water, or other area where animals or animal material are produced or may be present
@@ -298,7 +310,7 @@ and **homekill product** has a corresponding meaning
   - (ii) a mammal or bird, or animal material derived from a mammal or bird, if in the opinion of the Minister it is appropriate that the primary processing of that mammal or bird or animal material should extend beyond the matters referred to in paragraphs (a) and (b); or
   - (iii) any other animal, or animal material derived from any other animal,—
 
-  processes those animals or that animal material to the extent specified by the Minister by notice in the *Gazette* after appropriate consultation in accordance with [section 163](#DLM36118) and after having regard to the following matters:
+  processes those animals or that animal material to the extent specified by the Minister by notice in the *Gazette* after consultation in accordance with [section 163](#DLM36118) and after having regard to the following matters:
 
   - (iv) industry practice in relation to the animal material concerned:
   - (v) the degree of processing and number of processing operations required in relation to the animal material:
@@ -338,10 +350,6 @@ but does not include hunters within the meaning of paragraph (b) of the definiti
   - (i) to the extent that the person carries out the specified functions and activities for which the class is recognised; and
   - (ii) while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with [section 112(1)(a)](#DLM4715480)
 
-**recognised risk management programme verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities in relation to risk management programmes
-
-**recognised risk management programme verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities in relation to risk management programmes
-
 **recreational catch** means a wild animal that—
 
 - (a) is killed, captured, taken, or harvested by a recreational hunter or fisher, or other person undertaking similar recreational activities (including a client hunter killing or catching an animal on a game estate, as if in the wild), for the use or consumption of the hunter, fisher, or other person in terms of [section 68](#DLM34884); and
@@ -356,6 +364,10 @@ and **recreational catch product** has a corresponding meaning
 **regulated animal product** means animal material or product for trade or export that is processed, or has been or is required to be processed, in accordance with [Parts 2 to 4](#DLM34308) (or with the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)); and does not include any homekill or recreational catch product, or any product processed by a homekill or recreational catch service provider that ceases to be regulated animal product in terms of [section 72](#DLM34893)
 
 **regulated control scheme** means a scheme of a kind described in [section 38](#DLM34391), and includes an emergency control scheme instituted under [section 41](#DLM34395)
+
+**regulated person** has the meaning given in [section 77A](#LMS18553)
+
+**regulations** means regulations made under this Act
 
 **rendering** means the breaking down of animal tissues into constituent fat and protein elements, whether by the application of heat and pressure or otherwise
 
@@ -383,6 +395,8 @@ and **recreational catch product** has a corresponding meaning
 - (b) a recognised person may carry out; or
 - (c) persons who are members of a recognised class may carry out
 
+**supplementary notice** means a notice issued under [section 167(2)](#DLM36133)
+
 **topically** means applying a substance externally to a part of the body of a human or animal
 
 **trade** means sell for human or animal consumption or use; and includes—
@@ -395,10 +409,18 @@ and **recreational catch product** has a corresponding meaning
 - (f) offering as a public prize or reward, or giving away for the purpose of advertisement or in the furtherance of any trade or business; and
 - (g) every other method of disposition for valuable consideration
 
-**verification** includes the ongoing checks carried out by recognised persons to determine whether—
+**verification** includes the application of methods, procedures, tests, and other checks to confirm,—
 
-- (a) operations that are subject to a risk management programme or a regulated control scheme are in compliance with the requirements of the programme or the scheme or of this Act:
-- (b) animal material or products for whose export an official assurance is required have been produced or processed in a way that meets the requirements for the official assurance
+- (a) in relation to a risk management programme or regulated control scheme,—
+  - (i) whether operations that are subject to the programme or scheme are being carried out in compliance with it; and
+  - (ii) the applicability of the programme or scheme to the operations of the relevant animal product business; and
+  - (iii) the effectiveness of the programme or scheme:
+- (b) in relation to animal material or animal products for whose export an official assurance is required, whether the animal material or animal products have been produced or processed in a way that meets the requirements for the official assurance:
+- (c) whether a regulated person has complied with a requirement imposed by or under this Act
+
+**verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities
+
+**verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities
 
 **wholesomeness**, in relation to any regulated animal product, means that the product does not contain or have attached to it, enclosed with it, or in contact with it anything that is offensive, or whose presence would be unexpected or unusual in product of that description
 
@@ -409,8 +431,8 @@ and **recreational catch product** has a corresponding meaning
 
 (2) For the purposes of this Act,—
 
-- (a) references to the requirements of [Parts 2 to 4](#DLM34308) include references to the requirements of any regulations, standards, specifications, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and similarly, references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, specifications, notices, or directions made for the purposes of that Part or provision:
-- (b) references to any regulations under, or made under, a particular Part include references to regulations made under [section 166](#DLM36129) of this Act or [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999, for the purposes of that Part.
+- (a) references to the requirements of [Parts 2 to 4](#DLM34308) include references to the requirements of any regulations, standards, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and similarly, references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, notices, or directions made for the purposes of that Part or provision:
+- (b) references to any regulations under, or made under, a particular Part include references to regulations made under any other section of this Act or [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999, for the purposes of that Part.
 
 (3) The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
@@ -420,14 +442,18 @@ and **recreational catch product** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) **accredited person**: substituted, on 1 June 2005, by [section 5(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) **accredited risk management programme verifier**: substituted, on 1 June 2005, by [section 5(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **accredited person**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **accredited risk management programme verifier**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **accredited verifier**: repealed, on 26 September 2002, by [section 5(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **animal product standard**: replaced, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **automated electronic system**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **client hunter**: inserted, on 26 September 2002, by [section 5(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **dairy material**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **dairy processing**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **dairy processor**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **dairy processor** paragraph (b): replaced, on 2 March 2018, by [section 58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **dairy product**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **export requirements**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **farm dairy**: inserted, on 1 June 2005, by [section 5(3)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **farm dairy operator**: inserted, on 1 June 2005, by [section 5(3)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **Food Act regime**: replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
@@ -435,29 +461,40 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **food safety programme**: repealed, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **Food Standards Code**: replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **game estate**: inserted, on 26 September 2002, by [section 5(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **infringement fee**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **infringement offence**: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **milk**: inserted, on 1 June 2005, by [section 5(5)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **national programme**: inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **notice of recognition**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **permissible functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **permissible functions and activities**: amended, on 2 March 2018, by [section 58(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **permissible functions and activities** paragraph (a): amended, on 2 March 2018, by [section 58(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **permissible functions and activities** paragraph (b): repealed, on 2 March 2018, by [section 58(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **primary processor** paragraph (b): substituted, on 26 September 2002, by [section 5(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **primary processor** paragraph (ca): inserted, on 1 June 2005, by [section 5(6)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **primary processor** paragraph (d): substituted, on 26 September 2002, by [section 5(4)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **primary processor** paragraph (d): amended, on 2 March 2018, by [section 58(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **public register**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised agency**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised class**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised person**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 4(1) **recognised risk management programme verifier**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 4(1) **recognised risk management programme verifying agency**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) **recognised risk management programme verifier**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **recognised risk management programme verifying agency**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **recognised verifying agency**: repealed, on 26 September 2002, by [section 5(5)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **recreational catch** paragraph (a): amended, on 26 September 2002, by [section 5(6)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **regulated animal product**: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 4(1) **regulated person**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **regulations**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **rendering**: inserted, on 26 September 2002, by [section 5(7)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **risk-based measure**: inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **risk factors**: amended, on 26 September 2002, by [section 5(8)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **specified functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 4(1) **verification**: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) **verification**: amended, on 26 September 2002, by [section 5(9)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 4(1) **verification** paragraph (a): amended, on 7 July 2010, by [section 4](../2010/47-animal-products-amendment-act-2010.md#DLM3039705) of the Animal Products Amendment Act 2010 (2010 No 47).
+- Section 4(1) **supplementary notice**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **verification**: replaced, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **verifier**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) **verifying agency**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(2)(a): amended, on 2 March 2018, by [section 58(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(2)(b): amended, on 2 March 2018, by [section 58(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -466,7 +503,13 @@ and **recreational catch product** has a corresponding meaning
 
 #### 5 Product processed fit for intended purpose
 
-The phrase **fit for intended purpose**, used in relation to animal product that has been processed in accordance with [Parts 2 to 4](#DLM34308), means that, by reason of animal material or product having had the relevant risk factors managed in accordance with Parts 2 and 3, and meeting any relevant animal product standards and associated specifications set under Part 4, the product is suitable for the purpose for which the product is specifically stated or could reasonably be presumed to be intended having regard to its nature, packaging, and identification.
+The phrase **fit for intended purpose**, used in relation to animal product that has been processed in accordance with [Parts 2 to 4](#DLM34308), means that, by reason of animal material or product having had the relevant risk factors managed in accordance with Parts 2 and 3, and meeting any relevant animal product standards and any supplementary notices, the product is suitable for the purpose for which the product is specifically stated or could reasonably be presumed to be intended having regard to its nature, packaging, and identification.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 2 March 2018, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34197"></a>
 
@@ -538,6 +581,20 @@ Except where the context otherwise requires,—
 
 </details>
 
+<a id="LMS17441"></a>
+
+#### 6C Transitional, savings, and related provisions relating to amending Acts
+
+(1) The transitional, savings, and related provisions set out in [Schedule 1](#LMS19824) have effect according to their terms.
+
+(2) The [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) contains transitional, savings, and related provisions relating to the enactment of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6C: inserted, on 2 March 2018, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 ### Application of Act generally
 
 <a id="DLM34300"></a>
@@ -551,12 +608,13 @@ Except where the context otherwise requires,—
 
 (2) The specific requirements of this Act apply principally to animal material and animal products that are intended for human or animal consumption, but may also apply or be made to apply to animal material and products intended for other purposes.
 
-(3) This Act applies to the processing of animal products that are also foods within the meaning of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) to the extent provided in [sections 32 to 34](#DLM34376).
+(3) This Act applies to the processing of animal products that are also foods within the meaning of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) to the extent provided in [sections 32 to 34A](#DLM34376).
 
 (4) This Act applies to the processing of animals that are homekill or recreational catch in the manner specified in [Part 6](#DLM34877).
 
 <details><summary>Amendment history</summary>
 
+- Section 7(3): amended, on 2 March 2018, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 7(3): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -565,17 +623,11 @@ Except where the context otherwise requires,—
 
 #### 8 Products and material excluded from ambit of Act
 
-(1) This Act does not apply to any animal material or animal product if and to the extent that—
-
-- (a) animal material or product of that kind is exempted from all or any of the provisions of this Act by Order in Council made under [section 9](#DLM34305); or
-- (b) *\[Repealed\]*
-
-(2) *\[Repealed\]*
+This Act does not apply to any animal material or animal product if and to the extent that animal material or product of that kind is exempted from all or any of the provisions of this Act by Order in Council made under [section 9](#DLM34305).
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1)(b): repealed, on 1 June 2005, by [section 7](../2005/26-animal-products-amendment-act-2005.md#DLM338064) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 8(2): repealed, on 1 June 2005, by [section 7](../2005/26-animal-products-amendment-act-2005.md#DLM338064) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 8: replaced, on 2 March 2018, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -595,7 +647,7 @@ Except where the context otherwise requires,—
 - (a) the risk to human or animal health of providing the exemption is negligible; or
 - (b) there are other sufficient safeguards, whether by way of regulated control scheme or in other legislation or by other means, to minimise any risk to human or animal health involved in providing the exemption.
 
-(3) In determining whether or not to make an order under this section, the Minister is to have regard to the following considerations:
+(3) In determining whether or not to make a recommendation under this section, the Minister is to have regard to the following considerations:
 
 - (a) the need to protect the health of consumers and users of animal products:
 - (b) the desirability of facilitating market access:
@@ -604,9 +656,16 @@ Except where the context otherwise requires,—
 - (e) the most effective way of managing the relevant risk factors:
 - (f) such other matters as the Minister considers relevant.
 
-(4) The Minister may not recommend the making of an order under this section unless satisfied that appropriate consultation has been carried out in accordance with [section 163](#DLM36118).
+(4) *\[Repealed\]*
 
 (5) An exemption under this section may have retrospective effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): amended, on 2 March 2018, by [section 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 9(4): repealed, on 2 March 2018, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34306"></a>
 
@@ -634,7 +693,7 @@ The object of this Part is to provide, as the main means for ensuring that anima
 
 <a id="DLM34310"></a>
 
-#### 12 What is a risk management programme?
+#### 12 What is a risk management programme
 
 (1) A risk management programme is a programme designed to both—
 
@@ -655,23 +714,25 @@ hazards and other risk factors in relation to the production and processing of a
 
 (4) A risk management programme for each type of animal material or product, each type of process or operation, and each set of premises or place may be formulated as a single stand-alone programme, or may form part of a larger risk management programme that applies to 1 or more materials, products, processes, operations, places, or premises within the same business or operation.
 
-(4A) A risk management programme may also apply to 1 or more comparable animal product businesses in cases where the Director-General has given approval under [section 17A](#DLM34334).
+(4A) A risk management programme may also apply to 1 or more comparable animal product businesses or parts of businesses in cases where the Director-General has given approval under [section 17A](#DLM34334).
 
 (5) A food control plan may be registered as a risk management programme in accordance with [section 34](#DLM34379).
 
 <details><summary>Amendment history</summary>
 
+- Section 12 heading: amended, on 2 March 2018, by [section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 12(3A): inserted, on 26 September 2002, by [section 8(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148021) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 12(4A): inserted, on 26 September 2002, by [section 8(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148021) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 12(4A): amended, on 2 March 2018, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 12(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
 <a id="DLM34313"></a>
 
-#### 13 Who must have a risk management programme?
+#### 13 Who must have a risk management programme
 
-(1) Subject to subsection (3), the following persons must operate under a registered risk management programme, whether as the registered holder of the programme or as a business to which the programme applies under [section 17A](#DLM34334), in respect of their production or processing of animal material or animal product:
+(1) Subject to subsection (3), the following persons must operate under a registered risk management programme, whether as the registered holder of the programme or as a business or part of a business to which the programme applies under [section 17A](#DLM34334), in respect of their production or processing of animal material or animal product:
 
 - (a) all primary processors of animal material:
 - (b) all secondary processors of animal products intended for human or animal consumption, except to the extent that they are subject to the Food Act regime:
@@ -695,6 +756,8 @@ hazards and other risk factors in relation to the production and processing of a
 
 <details><summary>Amendment history</summary>
 
+- Section 13 heading: amended, on 2 March 2018, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 13(1): amended, on 2 March 2018, by [section 65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 13(1): amended, on 1 June 2005, by [section 8(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338065) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 13(1): amended, on 26 September 2002, by [section 9(a)](../2002/29-animal-products-amendment-act-2002.md#DLM148022) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 13(1)(d): amended, on 26 September 2002, by [section 9(a)](../2002/29-animal-products-amendment-act-2002.md#DLM148022) of the Animal Products Amendment Act 2002 (2002 No 29).
@@ -708,7 +771,7 @@ hazards and other risk factors in relation to the production and processing of a
 
 #### 14 Director-General may grant limited exemption from requirement to have risk management programme
 
-(1) The Director-General may, by notice under [section 167](#DLM36133), exempt in whole or in part any producer or processor from the requirement to formulate or operate under a risk management programme—
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), exempt in whole or in part any producer or processor from the requirement to formulate or operate under a risk management programme—
 
 - (a) for such period as is specified in the notice; and
 - (b) on such conditions (if any) as may be specified in the notice.
@@ -721,6 +784,7 @@ hazards and other risk factors in relation to the production and processing of a
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1): amended, on 2 March 2018, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 14(3): repealed, on 26 September 2002, by [section 10(a)](../2002/29-animal-products-amendment-act-2002.md#DLM148023) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 14(4): amended, on 26 September 2002, by [section 10(b)](../2002/29-animal-products-amendment-act-2002.md#DLM148023) of the Animal Products Amendment Act 2002 (2002 No 29).
 
@@ -740,18 +804,17 @@ hazards and other risk factors in relation to the production and processing of a
 - (d) the type of premises or place in which the operations or processes are carried out in relation to the animal material or product in question; or
 - (e) any combination of the above.
 
-(3) The Minister may not recommend the making of an order under this section unless—
+(3) The Minister may not recommend the making of an order under this section unless satisfied that the order is necessary or desirable—
 
-- (a) the Minister is satisfied that the order is necessary or desirable—
-  - (i) in the interests of achieving the fitness for intended purpose of the animal product concerned; or
-  - (ii) for the purpose of facilitating access to overseas markets; and
-- (b) except where the Minister considers the making of the order a matter of urgency in the public interest, there has been appropriate consultation on the subject matter of the order in accordance with [section 163](#DLM36118).
+- (a) in the interests of achieving the fitness for intended purpose of the animal product concerned; or
+- (b) for the purpose of facilitating access to overseas markets.
 
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 June 2005, by [section 9(a)](../2005/26-animal-products-amendment-act-2005.md#DLM338066) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 1 June 2005, by [section 9(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338066) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 26 September 2002, by [section 11](../2002/29-animal-products-amendment-act-2002.md#DLM148024) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 15(3): replaced, on 2 March 2018, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -762,17 +825,19 @@ hazards and other risk factors in relation to the production and processing of a
 (1) The operator of a registered risk management programme has the following duties:
 
 - (a) to ensure that the operations of the animal product business do not contravene the relevant requirements of and under this Act, including the requirements set out in the risk management programme:
-- (b) to ensure that the risk management programme is consistent with the requirements of regulations and specifications in force from time to time under this Act:
+- (b) to ensure that the risk management programme is consistent with the requirements of regulations, notices, and orders in force from time to time under this Act:
 - (c) to adequately implement and resource all operations under the programme, including provision for the instruction, competency, and supervision of staff to ensure the delivery of animal product that is fit for intended purpose:
 - (d) to ensure that all operations under the programme are commensurate with the capability and the capacity of the premises or place, facilities, equipment, and staff to deliver animal product that is fit for intended purpose:
 - (e) to give relevant recognised agencies and recognised persons such freedom and access as will allow them to carry out their functions and activities under this Act, including verification functions and activities.
 
-(2) The operator of a registered risk management programme also has the duty to notify the Director-General, in advance where practicable, and otherwise as soon as possible, of any change in the operator's recognised risk management programme verifying agency.
+(2) The operator of a registered risk management programme also has the duty to notify the Director-General, in advance where practicable, and otherwise as soon as possible, of any change in the operator's verifying agency.
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(b): amended, on 2 March 2018, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 16(1)(e): amended, on 31 August 2012, by [section 5](../2012/59-animal-products-amendment-act-2012.md#DLM4443730) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 16(1)(e): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 16(2): amended, on 2 March 2018, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 16(2): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -796,11 +861,17 @@ hazards and other risk factors in relation to the production and processing of a
 
 - (a) set out the procedures the operator will use for identifying, controlling, managing, eliminating, or minimising risk factors:
 - (b) describe the steps the operator will take to confirm that the programme is working effectively:
-- (c) provide for appropriate corrective actions (including recall of product) to be undertaken where the product may not be fit for intended purpose or not in accordance with its labelling or identification:
-- (d) set out appropriate and auditable documentation and record keeping:
+- (ba) make provision in relation to tracing and recalling animal material and animal products as required by regulations made under [section 77C](#LMS18555) or any supplementary notice:
+- (c) provide for appropriate corrective actions (including recall) to be undertaken where animal material or animal products may be not fit for intended purpose or not in accordance with its labelling or identification:
+- (d) provide for appropriate and auditable documentation, record keeping, and reporting, including as required by—
+  - (i) regulations made under [section 77H(1)](#LMS18566) or any supplementary notice; or
+  - (ii) any notice referred to in [section 77H(2)](#LMS18566):
+- (da) make provision in relation to verification as required by regulations made under [section 77F](#LMS18559) or any supplementary notice:
 - (e) as appropriate to the operations under the risk management programme, contain the matters specified in, and otherwise comply with—
-  - (i) any relevant animal product standard or other requirement prescribed by regulations made under this Act:
-  - (ii) any relevant specifications set by the Director-General under [section 167](#DLM36133) (including location of reference material and documents recording specific procedures).
+  - (i) any relevant animal product standards, other regulations, and supplementary notices; and
+  - (ii) any other notices issued by the Director-General under [section 167](#DLM36133) (including location of reference material and documents recording specific procedures).
+
+(2A) A risk management programme must comply with any regulations or supplementary notice requiring it to be differentiated from other information kept by the operator and prescribing how this must be done.
 
 (3) In relation to hazards (and without limiting the requirements of subsection (2)), a risk management programme must demonstrate that the following matters have also been taken into account in its development:
 
@@ -812,7 +883,7 @@ hazards and other risk factors in relation to the production and processing of a
 - (f) establishment of procedures for the ongoing confirmation that the risk management programme is effective in managing the hazards:
 - (g) appropriate and auditable documentation and record keeping.
 
-(4) A proposed risk management programme must also make appropriate provision for verification activities and the rights of recognised risk management programme verifiers, as specified by the Director-General by notice under [section 167](#DLM36133).
+(4) *\[Repealed\]*
 
 (5) A risk management programme may contain, as a component part, an appropriate food control plan within the meaning of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) or components of a national programme.
 
@@ -821,9 +892,14 @@ hazards and other risk factors in relation to the production and processing of a
 - Section 17(1)(b): substituted, on 26 September 2002, by [section 12(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148025) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 17(1)(c)(ii): amended, on 26 September 2002, by [section 12(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148025) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 17(1)(c)(iii): added, on 26 September 2002, by [section 12(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148025) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 17(4): amended, on 7 July 2010, by [section 5](../2010/47-animal-products-amendment-act-2010.md#DLM3039706) of the Animal Products Amendment Act 2010 (2010 No 47).
-- Section 17(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 17(4): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17(2)(ba): inserted, on 2 March 2018, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(2)(c): replaced, on 2 March 2018, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(2)(d): replaced, on 2 March 2018, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(2)(da): inserted, on 2 March 2018, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(2)(e)(i): replaced, on 2 March 2018, by [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(2)(e)(ii): amended, on 2 March 2018, by [section 69(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(2A): inserted, on 2 March 2018, by [section 69(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(4): repealed, on 2 March 2018, by [section 69(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 17(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -836,10 +912,10 @@ hazards and other risk factors in relation to the production and processing of a
 
 (2) The Director-General may approve one person's risk management programme applying to all or part of the business or businesses of 1 or more other persons if satisfied that—
 
-- (a) the programme is appropriate to the other businesses or part-businesses, as well as to the business of the person whose programme it is; and
-- (b) the registered operator of the programme will have sufficient control, authority, and accountability for all matters covered by the programme in relation to the other businesses or part-businesses subject to its coverage; and
-- (c) the applicant for the approval has obtained the consent or otherwise taken into account the views of any person whose business or part-business is to be covered by the programme; and
-- (d) each person whose business or part-business is to be covered by the programme is aware of the implications for his or her business in the event of—
+- (a) the programme is appropriate to the other businesses or parts of businesses, as well as to the business of the person whose programme it is; and
+- (b) the registered operator of the programme will have sufficient control, authority, and accountability for all matters covered by the programme in relation to the other businesses or parts of businesses subject to its coverage; and
+- (c) the applicant for the approval has obtained the consent or otherwise taken into account the views of any person whose business or part of whose business is to be covered by the programme; and
+- (d) each person whose business or part of whose business is to be covered by the programme is aware of the implications for his or her business in the event of—
   - (i) a suspension or deregistration of the programme; or
   - (ii) the person whose programme it is ceasing to operate for any other reason.
 
@@ -852,8 +928,12 @@ hazards and other risk factors in relation to the production and processing of a
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 26 September 2002, by [section 13](../2002/29-animal-products-amendment-act-2002.md#DLM148026) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17A(2)(a): amended, on 2 March 2018, by [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17A(2)(b): amended, on 2 March 2018, by [section 70(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17A(2)(c): amended, on 2 March 2018, by [section 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 17A(2)(c): amended, on 1 June 2005, by [section 10(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338067) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 17A(2)(d): added, on 1 June 2005, by [section 10(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338067) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 17A(2)(d): amended, on 2 March 2018, by [section 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 17A(5): added, on 1 June 2005, by [section 10(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338067) of the Animal Products Amendment Act 2005 (2005 No 26).
 
 </details>
@@ -904,22 +984,24 @@ The register of risk management programmes must contain the following particular
 - (d) the types of animal material and animal product to which the programme applies:
 - (e) the principal categories of processing and other operations carried out under the programme:
 - (f) the location (if appropriate) and type of premises or place to which the programme applies (or, if more appropriate, a place where the general public can obtain up-to-date information of the location and type of premises or place to which the programme applies):
-- (g) the name of the recognised risk management programme verifying agency  responsible for the verification function under the programme:
+- (g) the name of the verifying agency responsible for verification of the programme:
 - (h) identification of any risk management programme whose registration amounts to an election under [section 32](#DLM34376):
 - (i) identification of any food control plan that is registered as a risk management programme under [section 34](#DLM34379):
-- (j) the date on which the most recent amendment to the risk management programme has been registered under [section 25](#DLM34359):
-- (k) the date of any update of the risk management programme under [section 26](#DLM34362):
+- (j) the date on which the most recent significant amendment to the risk management programme has been registered under [section 25](#DLM34359):
+- (k) the date of any notifications of minor amendments to the risk management programme under [section 26](#DLM34362):
 - (l) the date (and period, if appropriate) of any suspension of operations under the programme or any deregistration or surrender of registration of the programme:
 - (m) a brief indication of the reason for any such suspension or deregistration:
-- (n) such other particulars as may be prescribed by regulations made under this Act.
+- (n) any other particulars required by the regulations or any supplementary notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 19(f): amended, on 26 September 2002, by [section 14](../2002/29-animal-products-amendment-act-2002.md#DLM148028) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 19(g): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 19(g): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 19(g): replaced, on 2 March 2018, by [section 71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 19(i): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 19(j): amended, on 2 March 2018, by [section 71(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 19(j): amended, on 26 September 2002, by [section 16](../2002/29-animal-products-amendment-act-2002.md#DLM148030) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 19(k): amended, on 2 March 2018, by [section 71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 19(n): replaced, on 2 March 2018, by [section 71(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -935,23 +1017,28 @@ The register of risk management programmes must contain the following particular
   - (i) a copy of the risk management programme (or such number of copies as may be required by the Director-General); or
   - (ii) an outline of the contents of the risk management programme that complies with the requirements of the Director-General for such outlines; and
 - (b) subject to subsection (3), a copy of a report of an independent evaluation, carried out not more than 6 months before the date of the application for registration, of the validity of the risk management programme in terms of [sections 12](#DLM34310) and [17](#DLM34328); and
-- (c) the name of the recognised risk management programme verifying agency that has indicated it is prepared to undertake verification functions in respect of the programme; and
-- (d) such further information and other material (including declarations, where appropriate) as may be required by regulations made under this Act; and
+- (c) the name of the verifying agency that has indicated it is prepared to undertake verification of the programme; and
+- (d) such further information and other material (including declarations, where appropriate) as may be required by the regulations or any supplementary notice; and
 - (e) the prescribed fee (if any).
 
 (3) The Director-General may waive or modify the requirement to provide a copy of an independent evaluation report if—
 
-- (a) the risk management programme is fully based on a template, model, or code of practice approved under [section 12(3A)](#DLM34310); or
+- (a) the risk management programme is fully based on a template, model, or code of practice of a kind referred to in [section 12(3A)](#DLM34310); or
 - (b) the risk management programme is a multi-business risk management programme approved by the Director-General in accordance with [section 17A](#DLM34334); or
 - (c) the risks to human or animal health are negligible, and the Director-General is satisfied that the nature of the business does not require an independent evaluation report to ensure validity in terms of [sections 12](#DLM34310) and [17](#DLM34328).
+
+(4) The information and other material accompanying the application must be provided in a way that complies with any requirements prescribed by the regulations or any supplementary notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 20(2)(a): substituted, on 26 September 2002, by [section 17](../2002/29-animal-products-amendment-act-2002.md#DLM148031) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 20(2)(b): substituted, on 26 September 2002, by [section 17](../2002/29-animal-products-amendment-act-2002.md#DLM148031) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 20(2)(b): amended, on 1 June 2005, by [section 11(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338068) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 20(2)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(2)(c): replaced, on 2 March 2018, by [section 72(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 20(2)(d): amended, on 2 March 2018, by [section 72(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 20(3): added, on 1 June 2005, by [section 11(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338068) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 20(3)(a): amended, on 2 March 2018, by [section 72(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 20(4): inserted, on 2 March 2018, by [section 72(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -972,10 +1059,11 @@ The register of risk management programmes must contain the following particular
 - (a) the content of the risk management programme—
   - (i) complies with the requirements imposed by or under this Act; and
   - (ii) ensures that, as far as practicable, the animal product to be produced under the programme will be fit for intended purpose; and
+  - (iii) is clear enough to be readily understood by the operator, the Director-General, and the operator’s verifier; and
 - (b) the applicant is a fit and proper person to operate an animal product business, taking into account whether the applicant or any directors or managers of the business concerned have been convicted, whether in New Zealand or overseas, of any offence relating to fraud or dishonesty, or relating to management control or business activities in respect of businesses of a kind (whether in New Zealand or elsewhere) that are regulated under this Act; and
 - (c) the business, or its operator, is resident in New Zealand within the meaning of [section YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) or [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007.
 
-(1A) Nothing in subsection (1) requires the Director-General to register a risk management programme that purports to apply to a business or part-business of a person other than the applicant if the Director-General has not approved the programme's coverage of that business or part-business under [section 17A](#DLM34334).
+(1A) Nothing in subsection (1) requires the Director-General to register a risk management programme that purports to apply to a business or part of a business of a person other than the applicant if the Director-General has not approved the programme's coverage of that business or part of a business under [section 17A](#DLM34334).
 
 (2) Registration may be subject to any reasonable conditions that the Director-General specifies. The conditions may include, but are not limited to, conditions relating to the commencement of operations under the programme.
 
@@ -983,25 +1071,30 @@ The register of risk management programmes must contain the following particular
 
 - (a) a notice of registration; and
 - (b) a notice of any conditions imposed under subsection (2); and
-- (c) a registration number or other unique identifier; and
-- (d) an authorised copy of the registered risk management programme.
+- (c) a registration number or other unique identifier.
+- (d) *\[Repealed\]*
 
-(3A) The Director-General may, at any time, give the operator a notice in writing—
+(3A) The Director-General may give the operator a notice in writing—
 
 - (a) imposing further conditions as if they were imposed on registration under subsection (2); or
 - (b) amending or revoking any conditions imposed under that subsection.
 
-(4) The Director-General must, as soon as practicable after registering a risk management programme, supply the operator's recognised risk management programme verifying agency with an authorised copy of the registered risk management programme.
+(4) The Director-General must, as soon as practicable after registering a risk management programme, give the operator’s verifying agency a copy of the registered risk management programme.
 
 (5) Registration of a programme under this section continues in force until the programme is deregistered under [section 28](#DLM34365) or its registration is surrendered under [section 29](#DLM34370).
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(a)(iii): inserted, on 2 March 2018, by [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 22(1)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1A): inserted, on 1 June 2005, by [section 12(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338069) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 22(1A): amended, on 2 March 2018, by [section 74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 22(2): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 22(3)(c): amended, on 2 March 2018, by [section 74(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(3)(d): repealed, on 2 March 2018, by [section 74(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 22(3A): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 22(4): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 22(3A): amended, on 2 March 2018, by [section 74(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(4): amended, on 2 March 2018, by [section 74(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -1026,9 +1119,9 @@ The register of risk management programmes must contain the following particular
 
 (2) Nothing in this section prevents the registration in the name of a new operator, or in relation to new premises or a new place, of a risk management programme in substantially identical terms to those which applied to a former operator or premises.
 
-(2A) Nothing in this section prevents the extension of the programme to the business or part-business of another person in accordance with an approval given under [section 17A](#DLM34334).
+(2A) Nothing in this section prevents the extension of the programme to the business or part of the business of another person in accordance with an approval given under [section 17A](#DLM34334).
 
-(3) For the purposes of this section, the following circumstances will, except as otherwise specified by the Director-General by notice under [section 167](#DLM36133), be treated as involving a change in the operator of a registered risk management programme, and so require registration of a new risk management programme rather than amendment of an existing registered programme:
+(3) For the purposes of this section, the following circumstances will, except as otherwise specified by the Director-General by notice under [section 167(1)](#DLM36133), be treated as involving a change in the operator of a registered risk management programme, and so require registration of a new risk management programme rather than amendment of an existing registered programme:
 
 - (a) a change in the name of a company (but not in a company's shareholding):
 - (b) a change in the members of a partnership (but not in members' respective shares in the partnership):
@@ -1037,21 +1130,30 @@ The register of risk management programmes must contain the following particular
 <details><summary>Amendment history</summary>
 
 - Section 24(2A): inserted, on 26 September 2002, by [section 15](../2002/29-animal-products-amendment-act-2002.md#DLM148029) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 24(2A): amended, on 2 March 2018, by [section 75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 24(3): amended, on 2 March 2018, by [section 75(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
 <a id="DLM34359"></a>
 
-#### 25 Significant amendments to risk management programme
+#### 25 Registration of significant amendments to risk management programme
 
 (1) The operator of a registered risk management programme must amend that programme, and apply for registration of the amendment, where any change, event, or other matter means that the programme—
 
 - (a) is no longer appropriate, or will no longer be appropriate, to the animal material or product, processes, or premises or place covered by the programme; or
-- (b) otherwise impacts, or will impact, on the fitness for intended purpose of the animal product concerned or the content of the risk management programme as required under [section 17(1)](#DLM34328).
+- (b) otherwise impacts, or will impact, on the fitness for intended purpose of the animal product concerned or the content of the risk management programme as required under [section 17](#DLM34328).
 
 (2) The operator must amend the programme, and apply for registration of the amendment, before the event where the operator knows of the change, event, or other matter in advance, and in all other cases must do so without unreasonable delay.
 
-(3) The operator of a risk management programme may at any time apply to the Director-General, in a manner approved by the Director-General and on payment of the prescribed fee (if any), for registration of an amendment to the programme.
+(3) The operator of a risk management programme may at any time apply to the Director-General for registration of an amendment to the programme.
+
+(3A) An application under this section must be made in writing in a form or manner approved by the Director-General and be accompanied by—
+
+- (a) any information and other material required by the regulations or any supplementary notice; and
+- (b) the prescribed fee (if any).
+
+(3B) The information and other material accompanying the application must be provided in a way that complies with any requirements prescribed by the regulations or any supplementary notice.
 
 (4) [Sections 21 to 23](#DLM34350) apply to an application under this section, with any necessary modifications, as if it were an application for registration under [section 20](#DLM34345).
 
@@ -1059,7 +1161,7 @@ The register of risk management programmes must contain the following particular
 
 - (a) notify the applicant in writing accordingly; and
 - (b) where the amendment relates to future events or matters, specify the date or occasion on which the amendment takes effect or will apply; and
-- (c) supply to both the applicant and the appropriate recognised risk management programme verifying agency a certified copy of the amendment (or, where appropriate, of a redraft of the relevant part of the programme that incorporates the amendment); and
+- (c) give the applicant’s verifying agency a copy of the amendment (or, where appropriate, of a redraft of the relevant part of the programme that incorporates the amendment); and
 - (d) make an appropriate entry on the register of risk management programmes.
 
 (6) If the Director-General proposes to refuse to register an amendment, the Director-General must give the applicant—
@@ -1071,21 +1173,24 @@ The register of risk management programmes must contain the following particular
 
 (8) If a person acting under the delegated authority of the Director-General declines to register an amendment, the applicant may seek a review of that decision under [section 162](#DLM36111).
 
-(9) The Director-General may, by notice under [section 167](#DLM36133), specify matters in relation to amendments to risk management programmes and their amendment, including—
-
-- (a) specifying the kinds of amendments that require registration and those which do not; and
-- (b) specifying any amount of notice that may be required in respect of events or matters of a kind known to the operator in advance that will require an amendment to a registered risk management programme.
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 25 heading: amended, on 2 March 2018, by [section 76(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 25 heading: amended, on 26 September 2002, by [section 18](../2002/29-animal-products-amendment-act-2002.md#DLM148032) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 25(5)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 25(1)(b): amended, on 2 March 2018, by [section 76(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 25(3): amended, on 2 March 2018, by [section 76(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 25(3A): inserted, on 2 March 2018, by [section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 25(3B): inserted, on 2 March 2018, by [section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 25(5)(c): amended, on 2 March 2018, by [section 76(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 25(9): repealed, on 2 March 2018, by [section 76(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
 <a id="DLM34362"></a>
 
-#### 26 Updates of minor amendments to risk management programmes
+#### 26 Notification of minor amendments to risk management programmes
 
 (1) For the purpose of ensuring that a registered risk management programme continues to comply with the requirements of [section 17](#DLM34328), every operator of a risk management programme must from time to time notify the Director-General of all amendments to the risk management programme that—
 
@@ -1094,20 +1199,56 @@ The register of risk management programmes must contain the following particular
 
 (2) Notification of such amendments must—
 
-- (a) be made in a manner approved by the Director-General; and
-- (b) be made at such intervals as may be prescribed by regulations made under this Act, or otherwise by notice by the Director-General under [section 167](#DLM36133); and
-- (c) contain such details and be accompanied by such other material (including declarations and evaluation reports, if required) as may be prescribed by regulations made under this Act or by notice by the Director-General under [section 167](#DLM36133); and
-- (d) be accompanied by the prescribed fee (if any).
+- (a) be made in a form or manner approved by the Director-General; and
+- (b) be made at the intervals set out in the regulations or any supplementary notice; and
+- (c) be accompanied by—
+  - (i) any information and other material required by the regulations or any supplementary notice; and
+  - (ii) the prescribed fee (if any); and
+- (d) comply with any requirements in the regulations or any supplementary notice.
 
 (3) On being satisfied that the requirements of this section have been complied with, and that the registered risk management programme concerned continues to comply with the requirements of [section 17](#DLM34328), the Director-General must register the fact that the programme has been updated under this section.
 
-(4) The Director-General may, by notice under [section 167](#DLM36133), specify matters for the purposes of this section.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 26 heading: amended, on 2 March 2018, by [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 26(2)(a): amended, on 2 March 2018, by [section 77(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 26(2)(b): replaced, on 2 March 2018, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 26(2)(c): replaced, on 2 March 2018, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 26(2)(d): replaced, on 2 March 2018, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 26(4): repealed, on 2 March 2018, by [section 77(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS17969"></a>
+
+#### 26A Director-General may require amendment to improve clarity of registered risk management programme
+
+(1) If the Director-General considers that a registered risk management programme is not clear enough to be readily understood by the persons referred to in [section 22(1)(a)(iii)](#DLM34351), the Director-General may require the operator to amend the programme.
+
+(2) The operator must amend the programme to meet the Director-General’s requirements under subsection (1) within 6 months after the date the requirement is received.
+
+(3) If the operator fails to do so, the Director-General may—
+
+- (a) suspend operations under the programme in accordance with [section 27](#DLM34363); or
+- (b) remove the programme from the register in accordance with [section 28](#DLM34365).
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, on 2 March 2018, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34363"></a>
 
 #### 27 Suspension of operations under registered programme
 
-(1) The Director-General may at any time suspend any or all operations under a registered risk management programme for a period of up to 3 months if the Director-General has reasonable grounds to believe that the risk management programme may not be or is no longer effective, or that the animal product produced under the risk management programme does not meet or no longer meets the requirements of this Act.
+(1) The Director-General may suspend any or all operations under a registered risk management programme for a period of up to 3 months if the Director-General has reasonable grounds to believe that—
+
+- (a) the programme may not be or is no longer effective; or
+- (b) the animal product produced under the programme does not meet or no longer meets the requirements imposed by or under this Act; or
+- (c) suspension is permitted under [section 26A](#LMS17969).
 
 (2) The Director-General may impose conditions and requirements in respect of the implementation and operation of a suspension under this section.
 
@@ -1130,7 +1271,7 @@ The register of risk management programmes must contain the following particular
 - (c) which operations are suspended; and
 - (d) how the operator intends to deal with any affected animal material or product.
 
-(5) The Director-General must notify the appropriate recognised risk management programme verifying agency of any suspension under this section.
+(5) The Director-General must notify the operator’s verifying agency of any suspension under this section.
 
 (6) The Director-General may notify any suspension under this section in the *Gazette*.
 
@@ -1142,8 +1283,10 @@ The register of risk management programmes must contain the following particular
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): replaced, on 2 March 2018, by [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 27(4A): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 27(4B): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 27(5): amended, on 2 March 2018, by [section 79(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 27(5): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -1152,10 +1295,11 @@ The register of risk management programmes must contain the following particular
 
 #### 28 Deregistration of risk management programme
 
-(1) The Director-General may at any time remove a risk management programme from the register if the Director-General is satisfied that—
+(1) The Director-General may remove a risk management programme from the register if the Director-General is satisfied that—
 
 - (a) the Director-General would be justified under [section 27](#DLM34363) in suspending operations under the programme but, in light of repeated suspensions of operations under the risk management programme in the past under that section, it would be more appropriate to deregister the programme; or
 - (b) there is or has been such a serious failure of operations or other matters under the programme as to cast doubt on the fitness for intended purpose of the animal product produced under the programme; or
+- (ba) removal of the programme from the register is permitted under [section 26A](#LMS17969); or
 - (c) whether by reason of the passage of time, changing circumstances, or for any other reason, the risk management programme no longer ensures the fitness for intended purpose of animal product produced under the programme; or
 - (d) the operator of the programme is no longer a fit and proper person to operate or be responsible for the operation of an animal product business, taking into account any conviction of the operator or any director or manager of the animal product business concerned, whether in New Zealand or overseas, of any offence relating to fraud or dishonesty, or relating to management control or business activities in respect of businesses of a kind (whether in New Zealand or elsewhere) that are regulated under this Act; or
 - (e) the risk management programme has ceased to be relevant to the operations it purports to cover by reason of there being a change in the identity of—
@@ -1178,7 +1322,7 @@ The register of risk management programmes must contain the following particular
 (3) Where the Director-General determines to deregister a risk management programme, the Director-General must—
 
 - (a) give written notice of that fact to the operator of the programme, giving reasons and specifying the date on which the deregistration takes effect (which may not be earlier than the date of notification); and
-- (b) notify the appropriate recognised risk management programme verifying agency of that fact.
+- (b) notify the operator’s verifying agency of that fact.
 
 (4) Where a risk management programme is deregistered under this section, the Director-General may direct the operator or person in charge to take action appropriate to deal with any affected animal material or product and may exercise any of his or her other powers under [section 82](#DLM35214).
 
@@ -1190,24 +1334,26 @@ The register of risk management programmes must contain the following particular
 
 <details><summary>Amendment history</summary>
 
+- Section 28(1): amended, on 2 March 2018, by [section 80(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 28(1)(ba): inserted, on 2 March 2018, by [section 80(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 28(1)(c): substituted, on 26 September 2002, by [section 19](../2002/29-animal-products-amendment-act-2002.md#DLM148033) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 28(2): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 28(3)(b): amended, on 2 March 2018, by [section 80(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 28(3)(b): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
 
 <a id="DLM34368"></a>
 
-#### 28A Removal of animal product business from coverage of wider risk management programme
+#### 28A Removal of business or part of business from coverage of wider risk management programme
 
-(1) The Director-General may at any time remove any animal product business from the coverage of a registered risk management programme that applies to 2 or more comparable businesses if the Director-General is satisfied that deregistration of the programme would be appropriate under [section 28(1)](#DLM34365) if the animal product business were the only one operating under the programme.
+(1) The Director-General may remove any business or part of a business from the coverage of a registered risk management programme that applies to more than 1 comparable business if the Director-General is satisfied that deregistration of the programme would be appropriate under [section 28](#DLM34365) if the business or part of a business being removed were the only one operating under the programme.
 
-(2) Subsections (2) to (7) of [section 28](#DLM34365) apply in relation to the removal of the business from the coverage of the risk management programme as if references in these sections to deregistration of the programme were references to removal from the coverage of the programme.
+(2) [Section 28(2) to (7)](#DLM34365) applies in relation to the removal of the business or part of a business from the coverage of the risk management programme as if references in those subsections to deregistration of the programme were references to removal from the coverage of the programme.
 
 <details><summary>Amendment history</summary>
 
-- Section 28A: inserted, on 26 September 2002, by [section 20](../2002/29-animal-products-amendment-act-2002.md#DLM148034) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 28A heading: amended, on 7 July 2010, by [section 6](../2010/47-animal-products-amendment-act-2010.md#DLM3039707) of the Animal Products Amendment Act 2010 (2010 No 47).
+- Section 28A: replaced, on 2 March 2018, by [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -1215,13 +1361,13 @@ The register of risk management programmes must contain the following particular
 
 #### 29 Surrender of registration
 
-(1) The operator of a registered risk management programme may at any time surrender registration of the programme by notice in writing to the Director-General.
+(1) The operator of a registered risk management programme may surrender registration of the programme by notice in writing to the Director-General.
 
 (2) Where the operator or animal product business concerned ceases to operate as a producer or processor of animal material or animal product, that operator (or, where appropriate, the liquidator, receiver, executor, or other successor in title of the operator) must, within 30 days of so ceasing,—
 
 - (a) notify the Director-General in writing of that fact; and
 - (b) surrender the notice of registration to the Director-General; and
-- (c) notify the appropriate recognised risk management programme verifying agency of that fact.
+- (c) notify the operator’s verifying agency of that fact.
 
 (3) At the same time as notification under subsection (1) or subsection (2), the operator or other relevant person must also notify the Director-General of how it is proposed to deal with any remaining animal material or product covered by the risk management programme.
 
@@ -1234,29 +1380,41 @@ The register of risk management programmes must contain the following particular
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 2 March 2018, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 29(2)(c): amended, on 2 March 2018, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 29(2)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
 
 <a id="DLM34372"></a>
 
-#### 30 Risk management programme in conflict with regulations or specifications
+#### 30 Risk management programme in conflict with regulations, notices, or orders
 
-Where there is any conflict between the requirements of a registered risk management programme and those of any regulations or specifications made under this Act, whether by reason of a failure to amend or update the programme to reflect any new requirements or otherwise, the requirements of the regulations or specifications prevail.
+Where there is any conflict between the requirements of a registered risk management programme and those of the regulations or any notices or orders made under this Act, whether by reason of a failure to amend or update the programme to reflect any new requirements or otherwise, the requirements of the regulations, notices, or orders prevail.
+
+<details><summary>Amendment history</summary>
+
+- Section 30 heading: amended, on 2 March 2018, by [section 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 30: amended, on 2 March 2018, by [section 83(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 30: amended, on 2 March 2018, by [section 83(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Relationship between Food Act regime and risk management programmes
 
 <a id="DLM34374"></a>
 
-#### 31 Object of sections 32 to 34
+#### 31 Object of sections 32 to 34A
 
-The object of [sections 32 to 34](#DLM34376) is to recognise the general equivalence of food control plans and risk management programmes, and to minimise the problems of overlap of 2 separate legislative regimes, by—
+The object of [sections 32 to 34A](#DLM34376) is to recognise the general equivalence of food control plans and risk management programmes, and to minimise the problems of overlap of 2 separate legislative regimes, by—
 
 - (a) allowing, in [section 32](#DLM34376), a secondary processor of an animal product which is a food to elect to operate solely under a risk management programme and this Act, rather than under the equivalent Food Act regime (particularly where the food is for export, and may require official assurances); and
 - (b) providing, in [section 34](#DLM34379), for the registration of food control plans as risk management programmes, and allowing switching between plans and programmes in the case of persons who wish to operate principally under one regime, but may also need or wish to operate from time to time under the other regime in respect of all or part of their operations.
 
 <details><summary>Amendment history</summary>
 
+- Section 31 heading: amended, on 2 March 2018, by [section 84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 31: amended, on 2 March 2018, by [section 84(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 31: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 31: amended, on 26 September 2002, by [section 21](../2002/29-animal-products-amendment-act-2002.md#DLM148036) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 31(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
@@ -1301,15 +1459,17 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 
 #### 33 Implications of failure to elect in case of animal product which is food whose export requires an official assurance
 
-(1) Where a secondary processor operates under the Food Act regime rather than under a risk management programme in relation to any animal product that is for export, and overseas market access requirements as notified or made available by the Director-General under [section 60](#DLM34835) apply to that product,—
+(1) Where a secondary processor operates under the Food Act regime rather than under a risk management programme in relation to any animal product that is for export, and any export requirements apply to that product,—
 
 - (a) the product must meet the requirements imposed by or under this Act for the giving of official assurances, if any official assurance is to be given under this Act in relation to the product; and
 - (b) if it does not, it cannot be the subject of an official assurance under this Act.
 
-(2) For the purposes of subsection (1)(a), the secondary processor must operate under either a registered risk management programme or a food control plan that is registered as a risk management programme in accordance with [section 34](#DLM34379), and meet such additional requirements as may be notified or made available under [section 60](#DLM34835).
+(2) For the purposes of subsection (1)(a), the secondary processor must operate under either a registered risk management programme or a food control plan that is registered as a risk management programme in accordance with [section 34](#DLM34379), and meet any export requirements.
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): amended, on 2 March 2018, by [section 85(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 33(2): amended, on 2 March 2018, by [section 85(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 33(2): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 33(2): amended, on 26 September 2002, by [section 22](../2002/29-animal-products-amendment-act-2002.md#DLM148037) of the Animal Products Amendment Act 2002 (2002 No 29).
 
@@ -1317,26 +1477,34 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 
 <a id="DLM34379"></a>
 
-#### 34 Alternate or intermittent use of risk management programmes and food safety programmes
+#### 34 Alternate or intermittent use of risk management programmes and food control plans
 
 (1) A secondary processor who wishes to have a food control plan recognised as a risk management programme to be operated on an intermittent basis may apply to the Director-General for registration of the plan as a risk management programme.
 
-(2) The application must be in a manner approved by the Director-General and be accompanied by the prescribed fee (if any), and [sections 20(2) to 23](#DLM34345) apply to any such application as if it were an application under section 20(1).
+(2) [Sections 20(2) to (4)](#DLM34345) and [21 to 23](#DLM34350) apply to the application as if it were an application under section 20(1).
 
 (3) Where a food control plan is registered as a risk management programme,—
 
 - (a) its operator may operate under it only at the times and in the manner, and on the giving of such notification, as may be specified in conditions (if any) imposed under [section 22](#DLM34351); and
-- (b) during, or in respect of matters occurring during, any period when the operator operates under the plan as a risk management programme,—
-  - (i) for the purposes of this Act the operator is to be treated in respect of those operations as a person who is required to have a risk management programme in respect of those operations; and
-  - (ii) subject to any regulations made under this section, the Food Act regime does not apply to those operations; and
-- (c) during, or in respect of matters occurring during any period when the operator does not so operate, the operator is to be treated as subject to the Food Act regime, and, subject to any regulations made under this section, this Part does not apply in relation to that period or matters occurring during it; and
+- (b) during or in respect of matters occurring during any period when the operator operates under the plan as a risk management programme, unless the regulations or any supplementary notice provides otherwise,—
+  - (i) the operator is to be treated as a person who is required to have a risk management programme in respect of those operations; and
+  - (ii) the Food Act regime does not apply to those operations; and
+- (c) during or in respect of matters occurring during any period when the operator does not so operate, unless the regulations or any supplementary notice provides otherwise,—
+  - (i) the operator is to be treated as subject to the Food Act regime; and
+  - (ii) this Part does not apply in relation to that period or matters occurring during it; and
 - (d) despite anything in this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802), the risk management programme is subject to whichever audit or verification regime is specified by the Director-General under subsection (4).
 
 (4) In imposing conditions on registration under [section 22(3)](#DLM34351), the Director-General—
 
 - (a) must specify whether and to what extent the plan is to be subject to the verification requirements of this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); and
-- (b) in making such a specification, is to have regard to the desirability of continuity in verification services, functions, or requirements and to any overseas market access requirements notified or made available under [section 60](#DLM34835); and
+- (b) *\[Repealed\]*
 - (c) may impose such other conditions as are reasonable in light of the operator's proposed use of the plan.
+
+(4A) In imposing a condition under subsection (4)(a), the Director-General must have regard to—
+
+- (a) the desirability of continuity in verification services, functions, or requirements; and
+- (b) any export requirements; and
+- (c) any requirements set out in the regulations or any supplementary notice for determining whether all or any classes of registered food control plans are to be subject to the verification regime of this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802).
 
 (5) Before registering a food control plan as a risk management programme, the Director-General must advise the applicant of the conditions of the proposed registration and give the applicant the opportunity to withdraw the application.
 
@@ -1344,50 +1512,76 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 
 - (a) the applicant; and
 - (b) the chief executive of the agency for the time being responsible for the administration of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802), or the relevant territorial authority; and
-- (c) the applicant's recognised risk management programme verifying agency (if applicable); and
+- (c) the applicant's verifying agency (if applicable); and
 - (d) the applicant's verifier or verification agency under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802).
 
-(7) Regulations and specifications made under [sections 166](#DLM36129) and [167](#DLM36133) may provide for matters relating to the registration of food control plans as risk management programmes under this Act. Such regulations may—
-
-- (a) specify or set criteria for determining whether all or any 1 or more classes of such plans are to be subject to the verification regime of this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); and
-- (b) exempt persons or provide for their exemption, whether wholly, partially, or conditionally, from compliance with specified requirements imposed by or under either Act, where such exemptions are appropriate in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under the 2 Acts.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 34 heading: amended, on 2 March 2018, by [section 86(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 34(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(2): replaced, on 2 March 2018, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 34(3): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 34(3)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(3)(b): replaced, on 2 March 2018, by [section 86(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 34(3)(c): replaced, on 2 March 2018, by [section 86(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 34(3)(d): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 34(4)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 34(4)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(4)(b): repealed, on 2 March 2018, by [section 86(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 34(4)(c): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(4A): inserted, on 2 March 2018, by [section 86(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 34(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 34(6): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 34(6)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(6)(c): amended, on 2 March 2018, by [section 86(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 34(6)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 34(6)(d): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 34(7): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 34(7)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(7): repealed, on 2 March 2018, by [section 86(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
-### References to recognised risk management programme verifying agency
+<a id="LMS18315"></a>
+
+#### 34A Regulations may grant or provide for exemptions from this Act or Food Act 2014
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations exempting, or providing for the exemption of, persons from specified requirements imposed by or under this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802).
+
+(2) The Minister may not recommend the making under subsection (1) of regulations that grant an exemption unless satisfied that—
+
+- (a) granting the exemption is necessary or desirable in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under this Act and the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); and
+- (b) the extent of the exemption is not broader than is reasonably necessary for that purpose.
+
+(3) The Minister may not recommend the making under subsection (1) of regulations that provide for exemptions to be granted unless satisfied that the regulations permit an exemption to be granted only if—
+
+- (a) granting the exemption is necessary or desirable in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under this Act and the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); and
+- (b) the extent of the exemption is not broader than is reasonably necessary for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 2 March 2018, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+### References to verifying agency
 
 <details><summary>Amendment history</summary>
 
 - Heading: replaced, on 31 August 2012, by [section 6](../2012/59-animal-products-amendment-act-2012.md#DLM4443731) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Heading: amended, on 2 March 2018, by [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
 <a id="DLM34383"></a>
 
-#### 35 References to recognised risk management programme verifying agency
+#### 35 References to verifying agency
 
-A reference in this Part to a recognised risk management programme verifying agency, in relation to a risk management programme, must be treated as if it were a reference to a recognised risk management programme verifier if a recognised person carries out the verification functions and activities for that programme without being employed or engaged by a recognised agency.
+A reference in this Part to a verifying agency, in relation to a risk management programme, must be treated as if it were a reference to a verifier if a recognised person carries out the verification functions and activities for that programme without being employed or engaged by a recognised agency.
 
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 31 August 2012, by [section 7](../2012/59-animal-products-amendment-act-2012.md#DLM4443733) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 35 heading: amended, on 2 March 2018, by [section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 35: amended, on 2 March 2018, by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -1432,67 +1626,76 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 - (a) it is not feasible or practicable for the relevant risk factors to be managed by individual animal product business operators within individual risk management programmes (whether or not those operators would normally be required to have a risk management programme); or
 - (b) having regard to considerations of economic efficiency, or to legal considerations that may require the exercise of statutory authority for the successful management of risk factors, it is necessary or appropriate that the measures be imposed generally rather than being dealt with by way of individual risk management programmes; or
-- (c) the measures are additional to those normally required to meet New Zealand animal product standards, and are necessary to meet access requirements of overseas markets as notified or made available under [section 60](#DLM34835).
+- (c) the measures are additional to those normally required to meet New Zealand animal product standards, and are necessary to meet any export requirements.
 
 (2) A regulated control scheme may be imposed—
 
-- (a) by way of regulations made under [section 166](#DLM36129) on the recommendation of the Minister, supplemented by specifications and other requirements set by the Director-General under [section 40](#DLM34394):
-- (b) in the case of measures required to meet access requirements of overseas markets that have been notified or made available under [section 60](#DLM34835), by way of specifications and requirements set by the Director-General under [section 40](#DLM34394).
+- (a) by regulations made under [section 40](#DLM34394), which may be supplemented by supplementary notices; or
+- (b) by the Director-General by notice under [section 167(1)](#DLM36133) if—
+  - (i) export requirements have been specified under [section 60](#DLM34835); and
+  - (ii) the Director-General is satisfied that the risk management measures imposed by the scheme are necessary or desirable to meet those export requirements.
 
 <details><summary>Amendment history</summary>
 
 - Section 38(1)(a): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 38(1)(b): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 38(1)(c): amended, on 2 March 2018, by [section 90(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 38(2): replaced, on 2 March 2018, by [section 90(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
 <a id="DLM34393"></a>
 
-#### 39 Scope of regulated control schemes
+#### 39 Scope of regulated control scheme
 
-(1) A regulated control scheme must specify its prime purpose, and may—
+(1) A regulated control scheme must set out—
 
-- (a) apply to all or any 1 or more classes of animal material or product, person or business, process or operation, premises or place, or area:
-- (b) without limiting the generality of [section 38](#DLM34391), provide for matters such as surveying, monitoring, data collection, disease surveillance, sampling, testing, and analysis of or in relation to animal material and products and anything in the environment which may affect the suitability for its intended use of animal material or the fitness for intended purpose of animal products:
-- (c) authorise or provide for technical matters and specifications and matters of detail to be specified by the Director-General under [section 40](#DLM34394).
+- (a) its prime purpose; and
+- (b) the risk management measures that are imposed by the scheme.
 
-(2) No regulated control scheme may be held invalid merely because it—
+(2) The risk management measures may include (without limitation) requirements relating to the monitoring and testing (including surveying, monitoring, data collection, disease surveillance, sampling, testing, and analysis) of any or all of the following:
 
-- (a) confers any discretion on, or allows any matter to be determined or approved by, the Minister, the Director-General, or any animal product officer; or
-- (b) allows the Minister or the Director-General to impose specifications or requirements as to the performance of any activities.
+- (a) animal material:
+- (b) animal products:
+- (c) anything in the environment that may affect the fitness for intended purpose of animal material or animal products.
 
-(3) The Minister may not recommend the making of regulations for the purposes of imposing a regulated control scheme unless he or she—
+(3) A regulated control scheme may also include (without limitation) requirements that could be prescribed by regulations made—
 
-- (a) is satisfied that any 1 or more of the criteria specified in [section 38(1)](#DLM34391) apply; and
-- (b) is satisfied that appropriate consultation has been carried out in accordance with [section 163](#DLM36118).
+- (a) under [section 77C](#LMS18555) in relation to tracing and recalling animal material and animal products:
+- (b) under [section 77F](#LMS18559) in relation to verification of the scheme:
+- (c) under [section 77H](#LMS18566) in relation to record-keeping and reporting.
 
-(4) In determining whether or not to recommend the making of a regulated control scheme, or the content of such a scheme, the Minister is to have regard to—
+(4) [Section 166A(1)(a)(i), (d), and (e)](#LMS19693) applies in relation to a notice referred to in [section 38(2)(b)](#DLM34391) as if it were regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: replaced, on 2 March 2018, by [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="DLM34394"></a>
+
+#### 40 Regulations about regulated control schemes
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations imposing regulated control schemes.
+
+(2) The Minister may not recommend the making of regulations under subsection (1) unless the Minister is satisfied that at least 1 of the circumstances set out in [section 38(1)](#DLM34391) exists.
+
+(3) In determining whether to recommend the making of regulations under subsection (1), the Minister must have regard to the following:
 
 - (a) the need to protect the health of consumers and users of animal products:
 - (b) the most effective way of handling the relevant risk factors:
 - (c) the desirability of facilitating market access:
 - (d) the desirability of maintaining consistency between New Zealand animal product standards and any relevant standards, requirements, or recommended practices that apply or are accepted internationally:
 - (e) the relative costs of having the scheme or not having it, who bears the cost, and any positive and negative impacts on consumers and users:
-- (f) whether the scheme option proposed or selected is the most cost effective way of achieving its prime purpose:
-- (g) such other matters as the Minister considers relevant.
+- (f) whether the scheme option proposed or selected is the most cost-effective way of achieving its prime purpose:
+- (g) any other matters the Minister considers relevant.
 
 <details><summary>Amendment history</summary>
 
-- Section 39(b): substituted, on 7 July 2010, by [section 7](../2010/47-animal-products-amendment-act-2010.md#DLM3039708) of the Animal Products Amendment Act 2010 (2010 No 47).
+- Section 40: replaced, on 2 March 2018, by [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
-
-<a id="DLM34394"></a>
-
-#### 40 Director-General may set specifications and other requirements for purposes of regulated control schemes
-
-(1) The Director-General may from time to time, by notice under [section 167](#DLM36133), set specifications and other detailed requirements that—
-
-- (a) are specified or contemplated by or necessary or desirable to give effect to a regulated control scheme; or
-- (b) are necessary or desirable to meet overseas market access requirements that have been notified or made available under [section 60](#DLM34835); or
-- (c) are necessary or desirable to amplify the manner in which the requirements of any such scheme or requirements may or are to be met.
-
-(2) The Director-General may set specifications and other requirements under subsection (1)(a) or (c) only after having regard to the matters specified in [section 39(4)](#DLM34393) and (except where [section 163(5)](#DLM36118) applies) after appropriate consultation carried out in accordance with section 163.
 
 <a id="DLM34395"></a>
 
@@ -1505,10 +1708,10 @@ The object of this Part is to provide for regulated control schemes which are sp
   - (ii) the integrity or reputation of New Zealand exports of animal material or products; or
   - (iii) overseas market access for New Zealand exports of animal material or products; and
 - (b) it is not practicable in the circumstances of the particular case, in time to deal with the situation, to—
-  - (i) issue or amend regulations or specifications in accordance with [sections 39](#DLM34393) and [40](#DLM34394); or
+  - (i) make or amend regulations under [section 40](#DLM34394) or issue or amend a supplementary notice or a notice referred to in [section 38(2)(b)](#DLM34391); or
   - (ii) otherwise effectively alleviate or minimise the relevant risk.
 
-(2) Any such order may contain any of the matters specified in [sections 39](#DLM34393) and [40](#DLM34394).
+(2) Any such order may contain any matter that could be included in regulations made under [section 40](#DLM34394) or a supplementary notice.
 
 (3) Any such order must as soon as practicable be—
 
@@ -1529,7 +1732,7 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 (7) In the case of inconsistency between a Ministerial order under this section and any other regulated control scheme, the Ministerial order prevails.
 
-(8) A Ministerial order may be amended at any time in the same manner as it was made.
+(8) A Ministerial order may be amended  in the same manner as it was made.
 
 (9) Despite anything in [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
@@ -1537,34 +1740,58 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1)(b)(i): replaced, on 2 March 2018, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 41(2): amended, on 2 March 2018, by [section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 41(8): amended, on 2 March 2018, by [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
 <a id="DLM34396"></a>
 
-## Part 4 Animal product standards and specifications
+## Part 4 Animal product standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 2 March 2018, by [section 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34397"></a>
 
-#### 42 Object of this Part
+#### 42 Animal product standards
 
-The object of this Part is to provide for—
+(1) This Part provides for the setting of standards that must be met before any animal product produced or processed for reward or trade or for export from New Zealand may be considered fit for intended purpose.
 
-- (a) the setting of standards that must be met by any animal product intended for trade or processed for reward before it may be considered fit for intended purpose; and
-- (b) the setting of specifications that may be necessary or desirable to ensure such standards are met.
+(2) The standards may be set—
+
+- (a) by regulations made under [section 44](#DLM34399), which may be supplemented by supplementary notices; or
+- (b) by order made under [section 46](#DLM34801).
+
+<details><summary>Amendment history</summary>
+
+- Section 42: replaced, on 2 March 2018, by [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34398"></a>
 
-#### 43 Application of standards and specifications
+#### 43 Application of standards
 
-Standards and specifications set under this Part may apply in respect of any class or description of animal material or product, person or business, process or operation, equipment or other thing, premises or place, or area, and may apply regardless of whether or not a risk management programme is in place or required in respect of the relevant material or product, person or business, process or operation, premises or place, or area.
+Standards set under this Part may apply in respect of any class or description of animal material or product, person or business, process or operation, equipment or other thing, premises or place, or area, and may apply regardless of whether or not a risk management programme is in place or required in respect of the relevant material or product, person or business, process or operation, premises or place, or area.
+
+<details><summary>Amendment history</summary>
+
+- Section 43 heading: amended, on 2 March 2018, by [section 95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 43: amended, on 2 March 2018, by [section 95(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34399"></a>
 
 #### 44 Regulations may prescribe animal product standards
 
-(1) Regulations may be made under [section 166](#DLM36129), on the recommendation of the Minister, prescribing standards that specify the criteria that must be met to ensure that animal products produced or processed for reward or trade or for export from New Zealand are fit for intended purpose.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing standards that must be complied with to ensure that animal products produced or processed for reward or trade or for export from New Zealand are fit for their intended purpose.
 
 (2) Without limiting the generality of subsection (1), standards may be prescribed for the purposes of, or in relation to, all or any of the following matters:
 
@@ -1581,56 +1808,61 @@ Standards and specifications set under this Part may apply in respect of any cla
 - (k) the keeping of records and provision of returns and information:
 - (l) other matters relevant to the management of risk factors.
 
-(3) A standard may apply generally, or in relation to any 1 or more of the following:
+(3) *\[Repealed\]*
 
-- (a) any specified animal material or product, person or business, activity, or related matter or thing:
-- (b) any specified class or classes of animal material or product, person or business, activity, or related matter or thing:
-- (c) the same class of animal material or product, person or business, activity, or related matter or thing in different circumstances.
-
-(4) A standard may authorise or provide for specifications and matters of detail to be specified by the Director-General under [section 45](#DLM34800).
+(4) *\[Repealed\]*
 
 (5) Without limiting the generality of subsection (1), a class of animal material or product, person or business, activity, or matter may be defined by reference to the premises or place, area, or locality in which the relevant animal material or product or matter or thing, is produced, processed, or otherwise dealt with, or occurs.
 
-(6) No prescribed standard may be held invalid merely because it—
+(6) *\[Repealed\]*
 
-- (a) confers any discretion on, or allows any matter to be determined or approved by, the Minister, the Director-General, or any animal product officer; or
-- (b) allows the Minister, the Director-General, or any other person to impose requirements as to the performance of any activities.
-
-(7) In prescribing any standards under this section, the Minister is to have regard to—
+(7) In determining whether to make a recommendation under this section, the Minister is to have regard to—
 
 - (a) the need to protect the health of consumers and users of animal products:
 - (b) the desirability of facilitating market access:
 - (c) the desirability of maintaining consistency between New Zealand animal product standards and any relevant standards, requirements, or recommended practices that apply or are accepted internationally:
 - (d) such other matters as the Minister considers relevant.
 
-(8) The Minister may not recommend the prescribing of any animal product standard unless the Minister is satisfied that appropriate consultation has been carried out in accordance with [section 163](#DLM36118).
+(8) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): replaced, on 2 March 2018, by [section 96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 44(3): repealed, on 2 March 2018, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 44(4): repealed, on 2 March 2018, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 44(6): repealed, on 2 March 2018, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 44(7): amended, on 2 March 2018, by [section 96(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 44(8): repealed, on 2 March 2018, by [section 96(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34800"></a>
 
 #### 45 Director-General may issue specifications supplementary to animal product standards
 
-(1) The Director-General may from time to time, by notice under [section 167](#DLM36133), set specifications and other detailed requirements that—
+<details><summary>Amendment history</summary>
 
-- (a) are specified or contemplated by or necessary to give effect to any standard prescribed under [section 44](#DLM34399):
-- (b) are necessary or desirable to amplify the manner in which any such standard may or must be achieved.
+- Section 45: repealed, on 2 March 2018, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
-(2) The Director-General may set specifications under this section only after having regard to the matters specified in [section 44(7)](#DLM34399) and (except where [section 163(5)](#DLM36118) applies) after appropriate consultation carried out in accordance with section 163.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM34801"></a>
 
-#### 46 Emergency animal product standards and specifications
+#### 46 Emergency animal product standards
 
-(1) The Minister may, by order, issue emergency animal product standards and specifications if, in the opinion of the Minister,—
+(1) The Minister may, by order, issue emergency animal product standards if, in the opinion of the Minister,—
 
 - (a) an emergency or urgent situation has arisen involving risk to—
   - (i) human or animal health; or
   - (ii) the integrity or reputation of New Zealand exports of animal material or products; or
   - (iii) overseas market access for New Zealand exports of animal material or products; and
 - (b) it is not practicable in the circumstances of the particular case, in time to deal with the situation, to—
-  - (i) issue or amend regulations or specifications in accordance with [sections 44](#DLM34399) and [45](#DLM34800); or
+  - (i) make or amend regulations under [section 44](#DLM34399) or issue or amend a supplementary notice; or
   - (ii) otherwise effectively alleviate or minimise the relevant risk.
 
-(2) Any such order may contain any of the matters specified in [sections 44](#DLM34399) and [45](#DLM34800).
+(2) Any such order may contain any matter that could be included in regulations made under [section 44](#DLM34399) or a supplementary notice.
 
 (3) Any such order must as soon as practicable be—
 
@@ -1649,9 +1881,9 @@ Standards and specifications set under this Part may apply in respect of any cla
 
 (6) Before making an order under this section, the Minister must ensure that such consultation as is reasonable and practicable in the circumstances has been undertaken, but [section 163](#DLM36118) does not apply to an order under this section.
 
-(7) In the case of inconsistency between a Ministerial order under this section and any animal product standard or specification prescribed or issued under [section 44](#DLM34399) or [section 45](#DLM34800), the Ministerial order prevails.
+(7) In the case of inconsistency between a Ministerial order under this section and any animal product standard or supplementary notice, the Ministerial order prevails.
 
-(8) A Ministerial order may be amended at any time in the same manner as it was made.
+(8) A Ministerial order may be amended in the same manner as it was made.
 
 (9) Despite anything in [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
@@ -1659,6 +1891,12 @@ Standards and specifications set under this Part may apply in respect of any cla
 
 <details><summary>Amendment history</summary>
 
+- Section 46 heading: amended, on 2 March 2018, by [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(1): amended, on 2 March 2018, by [section 98(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(1)(b)(i): replaced, on 2 March 2018, by [section 98(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(2): amended, on 2 March 2018, by [section 98(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(7): amended, on 2 March 2018, by [section 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(8): amended, on 2 March 2018, by [section 98(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -1692,20 +1930,24 @@ The object of this Part is to facilitate sustainable international trade in anim
 - (a) the person is registered as an exporter under this Part; or
 - (b) the animal material or product or consignment or person concerned is exempted from the requirements of this section—
   - (i) by Order in Council made under [section 9](#DLM34305); or
-  - (ii) by regulations under this Act or by notice given by the Director-General under [section 50](#DLM34810).
+  - (ii) by the regulations or any supplementary notice; or
+  - (iii) by notice as referred to in [section 50](#DLM34810).
 
 (2) Subject to subsection (1)(b), this Part applies to—
 
 - (a) all animal products intended for human or animal consumption:
 - (b) all animal material or products in respect of which—
-  - (i) requirements are notified or made available under [section 60A](#DLM34837); and
+  - (i) export requirements apply; and
   - (ii) an official assurance is required:
 - (c) such other animal material or products as are specified by Order in Council made under [section 49](#DLM34809).
 
 <details><summary>Amendment history</summary>
 
 - Section 48(1)(b): amended, on 1 June 2005, by [section 14(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338072) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 48(1)(b)(ii): replaced, on 2 March 2018, by [section 99(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 48(1)(b)(iii): inserted, on 2 March 2018, by [section 99(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 48(2)(b): substituted, on 1 June 2005, by [section 14(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338072) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 48(2)(b)(i): replaced, on 2 March 2018, by [section 99(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -1723,26 +1965,39 @@ The object of this Part is to facilitate sustainable international trade in anim
 - (d) the class or description of premises or place, or the area, in which operations or processes were carried out in relation to the animal material or product exported or to be exported; or
 - (e) any combination of the above.
 
-(3) The Minister may not recommend the making of an order under this section unless—
+(3) The Minister may not recommend the making of an order under this section unless satisfied that the order is necessary or desirable—
 
-- (a) the Minister is satisfied that the order is necessary or desirable—
-  - (i) in the interests of protecting the health of humans or animals, or otherwise to ensure the fitness for intended purpose of the animal product concerned; or
-  - (ii) for the purpose of facilitating access to overseas markets; or
-  - (iii) to protect the integrity or reputation of New Zealand exports of animal material and products; and
-- (b) in the case of an order recommended on a ground specified in paragraph (a)(i), there has been appropriate consultation on the subject matter of the order in accordance with [section 163](#DLM36118).
+- (a) in the interests of protecting the health of humans or animals, or otherwise to ensure the fitness for intended purpose of the animal product concerned; or
+- (b) for the purpose of facilitating access to overseas markets; or
+- (c) to protect the integrity or reputation of New Zealand exports of animal material and products.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: replaced, on 2 March 2018, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34810"></a>
 
-#### 50 Director-General may exempt certain consignments
+#### 50 Director-General may exempt certain consignments, animal material or animal products, or persons
 
-(1) The Director-General may, by notice under [section 167](#DLM36133), exempt from all or any of the requirements of this Part any particular consignment or animal material or product or person, or class of consignments or animal material or products or persons, if the Director-General is satisfied that the consignment or animal material or product to be exported is—
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), exempt from all or any of the requirements of this Part any particular consignment or animal material or product or person, or class of consignments or animal material or products or persons, if the Director-General is satisfied that the consignment or animal material or product to be exported is—
 
 - (a) to be used for the purposes of research or development; or
 - (b) to be used as a trade sample or otherwise to assess any overseas market for the initial development of that market; or
 - (c) for the personal use or other non-commercial use of the person travelling with the consignment; or
-- (d) of a kind that may be exempted by the Director-General in accordance with any order or regulations made under this Act.
+- (d) of a kind that the regulations permit, or an Order in Council made under [section 9](#DLM34305) permits, to be exempted under this section.
 
-(2) An exemption under this section may be subject to such conditions as are specified in the notice.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 50 heading: amended, on 2 March 2018, by [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 50(1): amended, on 2 March 2018, by [section 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 50(1)(d): replaced, on 2 March 2018, by [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 50(2): repealed, on 2 March 2018, by [section 101(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34811"></a>
 
@@ -1752,19 +2007,20 @@ It is the duty of every exporter of animal material or products to which this Pa
 
 - (a) to ensure that their operations as an exporter do not contravene any relevant requirement of or under this Act; and
 - (b) to export only animal material or products that meet—
-  - (i) any relevant animal product standards and specifications; and
-  - (ii) any relevant requirements pertaining to exports notified or made available under [section 60A](#DLM34837); and
+  - (i) any relevant animal product standards and any supplementary notices; and
+  - (ii) any relevant export requirements; and
 - (c) to notify the Director-General as soon as possible, and in any case not later than 24 hours after the event or first knowledge of the event, in any case where animal material or products exported or to be exported by the exporter—
   - (i) are not fit, or are no longer fit, for intended purpose; or
   - (ii) are refused entry by the foreign government concerned; or
-  - (iii) do not or no longer meet relevant requirements notified or made available under [section 60A](#DLM34837); or
+  - (iii) do not or no longer meet relevant export requirements; or
   - (iv) do not have, or no longer have, the required official assurances; and
 - (d) to maintain procedures and processes to demonstrate that the record-keeping requirements of and under this Act in relation to the provenance and processing of the animal material or product exported by the exporter are being complied with.
 
 <details><summary>Amendment history</summary>
 
-- Section 51(b)(ii): substituted, on 1 June 2005, by [section 15(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338073) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 51(c)(iii): substituted, on 1 June 2005, by [section 15(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338073) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 51(b)(i): amended, on 2 March 2018, by [section 102(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 51(b)(ii): replaced, on 2 March 2018, by [section 102(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 51(c)(iii): replaced, on 2 March 2018, by [section 102(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -1810,12 +2066,13 @@ The register of exporters must contain the following particulars in relation to 
 - (a) the name and address (including the electronic address, if available) of the exporter:
 - (b) the date of registration and the date of expiry of that registration:
 - (ba) the date of any deregistration under [section 58](#DLM34825):
-- (c) such other particulars as may be required by or under this Act.
+- (c) any other particulars required by the Director-General by notice under [section 167(1)](#DLM36133).
 
 <details><summary>Amendment history</summary>
 
 - Section 53(b): substituted, on 26 September 2002, by [section 24](../2002/29-animal-products-amendment-act-2002.md#DLM148039) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 53(ba): inserted, on 26 September 2002, by [section 24](../2002/29-animal-products-amendment-act-2002.md#DLM148039) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 53(c): replaced, on 2 March 2018, by [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -1823,7 +2080,7 @@ The register of exporters must contain the following particulars in relation to 
 
 #### 54 Applications for registration
 
-(1) A person who intends to export any animal material or product to which this Part applies (other than animal material or product exempted under [section 9](#DLM34305) or [section 50](#DLM34810) or by regulations under this Act) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
+(1) A person who intends to export any animal material or product to which this Part applies (other than animal material or product exempted under [section 9](#DLM34305) or [section 50](#DLM34810) or by the regulations) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
 
 (2) On receipt of a properly made application accompanied by the prescribed fee (if any), the Director-General must register the applicant as an exporter unless the Director-General considers that—
 
@@ -1843,6 +2100,7 @@ The register of exporters must contain the following particulars in relation to 
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1): amended, on 2 March 2018, by [section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 54(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -1889,7 +2147,7 @@ Where the Director-General determines to register an applicant as an exporter, t
 - (b) the person is disqualified from being registered as an exporter by virtue of [section 54(3)](#DLM34820), or is not a fit and proper person to be registered as an exporter having regard to any conviction of a kind referred to in section 54(2)(a) that—
   - (i) arose after the person's registration as an exporter; or
   - (ii) first came to the attention of the Director-General after the person's registration as an exporter; or
-- (c) any failure to pay the annual fee or other fee prescribed under [section 57](#DLM34824) by the due date has persisted for more than 30 days.
+- (c) any failure to pay the annual fee or other fee prescribed for the purposes of [section 57](#DLM34824) by the due date has persisted for more than 30 days.
 
 (2) Before removing a person from the register, the Director-General must—
 
@@ -1909,6 +2167,7 @@ Where the Director-General determines to register an applicant as an exporter, t
 
 <details><summary>Amendment history</summary>
 
+- Section 58(1)(c): amended, on 2 March 2018, by [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 58(4): amended, on 26 September 2002, by [section 25](../2002/29-animal-products-amendment-act-2002.md#DLM148040) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -1943,19 +2202,22 @@ If a person acting under the delegated authority of the Director-General refuses
 
 #### 60 Export requirements
 
-(1) The Director-General may, by notice issued under this section, specify requirements in relation to all or any class or description of animal material or animal product intended for export, if the Director-General is satisfied that the setting of the requirements—
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), specify requirements in relation to all or any class or description of animal material or animal product intended for export, if the Director-General is satisfied that the setting of the requirements—
 
 - (a) is necessary or desirable for the purpose of facilitating access to overseas markets; or
 - (b) is in accordance with the requirements of the relevant authority of the importing country, or can reasonably be expected to satisfy the requirements of the relevant authority of the importing country; or
 - (c) is necessary or desirable to safeguard assurances provided by New Zealand.
 
-(2) In specifying requirements under subsection (1) the Director-General may, where he or she considers it necessary or desirable, specify the manner in which the export requirements may or must be met, when this may or must occur, who is responsible for ensuring the requirements are met, and any recording requirements that are to be complied with.
+(2) The Director-General may, in the notice, specify the manner in which the export requirements may or must be met, when this may or must occur, who is responsible for ensuring the requirements are met, and any recording requirements that are to be complied with.
 
-(3) Requirements specified under subsection (1) may include requirements that the Director-General is satisfied are necessary or desirable for the purpose of maintaining consistency with any standards, requirements, or recommended practices that apply or are accepted internationally.
+(3) The Director-General may, in the notice, specify requirements that the Director-General is satisfied are necessary or desirable for the purpose of maintaining consistency with any standards, requirements, or recommended practices that apply or are accepted internationally.
 
 <details><summary>Amendment history</summary>
 
 - Section 60: substituted, on 1 June 2005, by [section 17](../2005/26-animal-products-amendment-act-2005.md#DLM338075) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 60(1): amended, on 2 March 2018, by [section 106(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60(2): amended, on 2 March 2018, by [section 106(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60(3): amended, on 2 March 2018, by [section 106(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -1965,8 +2227,8 @@ If a person acting under the delegated authority of the Director-General refuses
 
 (1) The Director-General must—
 
-- (a) either notify or ensure that there is made available to registered exporters any export requirements specified under [section 60](#DLM34835); and
-- (b) make those requirements available for inspection free of charge, or for purchase at reasonable cost, to such exporters, operators of risk management programmes, and other persons as are affected by the requirements.
+- (a) either notify or ensure that there is made available to registered exporters any notices specifying export requirements; and
+- (b) make those notices available for inspection free of charge, or for purchase at reasonable cost, to such exporters, operators of risk management programmes, and other persons as are affected by the requirements.
 
 (2) Nothing in subsection (1) prevents the Director-General from—
 
@@ -1976,24 +2238,26 @@ If a person acting under the delegated authority of the Director-General refuses
 <details><summary>Amendment history</summary>
 
 - Section 60A: inserted, on 1 June 2005, by [section 17](../2005/26-animal-products-amendment-act-2005.md#DLM338075) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 60A(1)(a): amended, on 2 March 2018, by [section 107(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60A(1)(b): amended, on 2 March 2018, by [section 107(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
 <a id="DLM34839"></a>
 
-#### 60B Exemption from requirements of food standards where appropriate
+#### 60B Exemption from animal product standards where appropriate
 
-(1) The Director-General may, by notice under [section 167](#DLM36133), where satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market,—
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), exempt any 1 or more classes or descriptions of animal material or animal product that is intended for export from New Zealand from the requirements of any animal product standard or supplementary notice.
 
-- (a) exempt from the requirements of any food standards issued under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) or any standards specified by notice under [section 167](#DLM36133) of this Act any 1 or more classes or descriptions of animal material or animal product that is intended for export from New Zealand to any destination other than Australia:
-- (b) exempt from the requirements of any such food standards that apply only in New Zealand any 1 or more classes or descriptions of animal material or animal product that is intended for export to Australia.
+(2) The Director-General may do so only if satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market.
 
-(2) Regulations made under [section 166](#DLM36129) may also provide for exemptions of a kind referred to in subsection (1)(a) or (b).
+(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations granting exemptions of the kind referred to in subsection (1).
+
+(4) The Minister may not recommend the making of regulations under subsection (3) unless satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market.
 
 <details><summary>Amendment history</summary>
 
-- Section 60B: inserted, on 1 June 2005, by [section 17](../2005/26-animal-products-amendment-act-2005.md#DLM338075) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 60B(1)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 60B: replaced, on 2 March 2018, by [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2006,8 +2270,8 @@ If a person acting under the delegated authority of the Director-General refuses
 (2) Without limiting the matters to which an official assurance may apply, an official assurance is a general statement to a foreign government, or an agent of a foreign government, attesting that, as appropriate, any 1 or more of the following applies in respect of any animal material or animal product:
 
 - (a) any specified process has been completed under this Act with respect to the animal material or product concerned:
-- (b) the animal product concerned meets the applicable animal product standards set under this Act:
-- (c) any requirements specified by notice under [section 60A](#DLM34837) that are stated in the assurance have been met:
+- (b) the animal product concerned meets the applicable animal product standards and any supplementary notices:
+- (c) any export requirements that are stated in the assurance have been met:
 - (d) the situation in New Zealand, in relation to any matter concerning animal material or animal products, is as stated in the assurance.
 
 (3) An official assurance is not a guarantee that the contents of all or any particular consignment of animal material or animal products to which it relates—
@@ -2019,6 +2283,8 @@ If a person acting under the delegated authority of the Director-General refuses
 <details><summary>Amendment history</summary>
 
 - Section 61: substituted, on 1 June 2005, by [section 17](../2005/26-animal-products-amendment-act-2005.md#DLM338075) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 61(2)(b): amended, on 2 March 2018, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 61(2)(c): amended, on 2 March 2018, by [section 109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2049,7 +2315,13 @@ The Crown is not liable, and nor is the Director-General or any employee of the 
 
 (3) An official assurance may be communicated to its appropriate destination by writing, fax, electronic means, or any other form of communication that is accurate, clear, and verifiable.
 
-(4) The Director-General may, by notice under [section 167](#DLM36133), issue specifications setting out requirements and procedures for the issue and control of official assurances.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 62(4): repealed, on 2 March 2018, by [section 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34846"></a>
 
@@ -2059,9 +2331,18 @@ The Crown is not liable, and nor is the Director-General or any employee of the 
 
 (2) The Director-General need not issue an official assurance unless satisfied that the information obtained from the applicant justifies the giving of the assurance.
 
+(3) The Director-General may, by notice under [section 167(1)](#DLM36133), do either or both of the following:
+
+- (a) set out requirements and procedures for the issue and control of official assurances:
+- (b) set out other matters in relation to the obtaining of official assurances.
+
+(4) Matters set out in notices under subsection (3) are in addition to matters (if any) prescribed by regulations made under [section 166(1)(g)](#DLM36129).
+
 <details><summary>Amendment history</summary>
 
 - Section 63(1): amended, on 26 September 2002, by [section 27](../2002/29-animal-products-amendment-act-2002.md#DLM148043) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 63(3): inserted, on 2 March 2018, by [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 63(4): inserted, on 2 March 2018, by [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2114,13 +2395,15 @@ The Director-General may designate 1 or more persons employed within the Ministr
 
 <a id="DLM34855"></a>
 
-#### 65B What is a game estate?
+#### 65B What is a game estate
 
-A game estate is a place within which animals are kept (whether all of the time or only some of the time), as if in the wild, for the purpose of providing opportunities for persons to hunt or catch them as recreational catch as if in the wild, being animals of a species, kind, or description specified for the purposes of this section by notice under [section 167](#DLM36133).
+A game estate is a place within which animals are kept (whether all of the time or only some of the time), as if in the wild, for the purpose of providing opportunities for persons to hunt or catch them as recreational catch as if in the wild, being animals of a species, kind, or description specified for the purposes of this section by the Director-General by notice under [section 167(1)](#DLM36133).
 
 <details><summary>Amendment history</summary>
 
 - Section 65B: inserted, on 26 September 2002, by [section 29](../2002/29-animal-products-amendment-act-2002.md#DLM148045) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 65B heading: amended, on 2 March 2018, by [section 112(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 65B: amended, on 2 March 2018, by [section 112(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2141,13 +2424,14 @@ A game estate is a place within which animals are kept (whether all of the time 
 
 - (a) in accordance with [section 67](#DLM34880), have any game estate animal from his or her estate (whether or not caught or killed by a client hunter) killed or processed by a listed homekill or recreational catch service provider for the operator's own use or consumption as if the operator were the owner and farmer of the animal:
 - (b) sell or otherwise dispose of any parts of a game estate animal (including such things as skins, hides, and trophy heads) from the operator's estate, by whomever caught or killed or processed, that are not for human or animal consumption:
-- (c) sell or dispose of any parts of such an animal to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167](#DLM36133).
+- (c) sell or dispose of any parts of such an animal to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167(1)](#DLM36133).
 
 (5) A game estate operator who is listed under this Part may also present killed game estate animals for primary processing in accordance with [Parts 2 to 4](#DLM34308) for use or consumption as regulated animal product.
 
 <details><summary>Amendment history</summary>
 
 - Section 65C: inserted, on 26 September 2002, by [section 29](../2002/29-animal-products-amendment-act-2002.md#DLM148045) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 65C(4)(c): amended, on 2 March 2018, by [section 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2202,11 +2486,12 @@ The list of game estates must contain the following particulars in relation to e
 - (b) the address or location of the place comprising the game estate:
 - (c) the species or kinds of game estate animal available for hunting:
 - (d) the date on which the game estate was listed:
-- (e) such other particulars as may be prescribed by notice or regulations under this Act.
+- (e) any other particulars required by the Director-General by notice under [section 167(1)](#DLM36133).
 
 <details><summary>Amendment history</summary>
 
 - Section 65F: inserted, on 26 September 2002, by [section 29](../2002/29-animal-products-amendment-act-2002.md#DLM148045) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 65F(e): replaced, on 2 March 2018, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2345,7 +2630,7 @@ so long as the resulting homekill product is for the use or consumption of the a
 - (a) in the case of an animal belonging to a farmer, the farmer supplies the homekill product to an employee of the farmer who is employed in an ongoing manner in the farmer's daily farming operations, for the use or consumption of that employee (including his or her family or household); or
 - (b) the edible part of the homekill product is for the use or consumption of the owner (or the owner's family, household, or farm employee), and the only parts of the homekill product that are traded—
   - (i) are not for human or animal consumption; or
-  - (ii) are sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167](#DLM36133).
+  - (ii) are sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167(1)](#DLM36133).
 
 (3) Despite subsection (1), animal product from an animal that is killed at a location other than the animal owner's own property or a listed service provider's premises or place, or by a person other than the owner or a listed service provider, may nevertheless be treated as homekill product if—
 
@@ -2361,6 +2646,7 @@ so long as the resulting homekill product is for the use or consumption of the a
 
 - Section 67(1): substituted, on 26 September 2002, by [section 30(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148059) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 67(2)(b): substituted, on 26 September 2002, by [section 30(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148059) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 67(2)(b)(ii): amended, on 2 March 2018, by [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2380,13 +2666,14 @@ so long as the recreational catch product is for the use or consumption of the c
 - (a) the edible part of the product is for the use or consumption of the catcher (or members of the catcher's party or family or household); and
 - (b) the only parts of the recreational catch product that are traded—
   - (i) are not for human or animal consumption; or
-  - (ii) are sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167](#DLM36133).
+  - (ii) are sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167(1)](#DLM36133).
 
 (3) For the purposes of this Act, customary catch that is duly authorised under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) is to be treated as recreational catch that complies with the requirements of this section, so long as it is used for the purposes for which such catch is authorised.
 
 <details><summary>Amendment history</summary>
 
 - Section 68(2)(b): substituted, on 26 September 2002, by [section 31](../2002/29-animal-products-amendment-act-2002.md#DLM148060) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 68(2)(b)(ii): amended, on 2 March 2018, by [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2398,18 +2685,20 @@ so long as the recreational catch product is for the use or consumption of the c
 
 - (a) persons listed as homekill or recreational catch service providers under [section 76](#DLM34898):
 - (b) persons who are in the business of providing meals and who prepare and serve recreational catch as a meal to its catcher and members of the catcher's party:
-- (c) any other class of persons specified for the purposes of this section by regulations made under this Act.
+- (c) any other class of persons specified for the purposes of this section by the regulations or any supplementary notice.
 
 (2) Except as provided in [section 70](#DLM34888), a person listed as a homekill or recreational catch service provider under this Part is exempt from the requirement to operate under a risk management programme in respect of the processing of animal material or products that are homekill or recreational catch; and nothing in [Parts 2 to 4](#DLM34308) applies in respect of such operations.
 
 (3) Nothing in [section 131(2)(c)](#DLM35741) prevents a person referred to in paragraphs (a) to (c) of subsection (1) from trading or otherwise disposing of animal material derived from the processing of homekill or recreational catch if the animal material—
 
 - (a) is skins, hides, horns, antlers, or other material that is not for human or animal consumption; or
-- (b) is sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167](#DLM36133).
+- (b) is sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under [section 167(1)](#DLM36133).
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1)(c): amended, on 2 March 2018, by [section 117(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 69(3): added, on 26 September 2002, by [section 32](../2002/29-animal-products-amendment-act-2002.md#DLM148061) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 69(3)(b): amended, on 2 March 2018, by [section 117(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2446,7 +2735,7 @@ so long as the recreational catch product is for the use or consumption of the c
 - (a) the retail butcher must be listed as a homekill or recreational catch service provider:
 - (b) no animal that is homekill or recreational catch may be killed on or at any premises or place where regulated animal product is processed or traded:
 - (ba) regulated animal product must be processed and stored separately from any homekill or recreational catch animal material or product:
-- (c) the dual operator butcher must operate under a risk management programme in respect of all regulated animal products within the retail butchery business (and accordingly is deemed to have made an election under [section 32](#DLM34376)) at the premises or place concerned, and may not operate under the Food Act regime at the premises or place:
+- (c) the dual operator butcher must operate under a risk management programme in respect of all regulated animal products at the premises or place (and accordingly is deemed to have made an election under [section 32](#DLM34376) in respect of those animal products):
 - (d) in addition to any other matters required under [Part 2](#DLM34308), the risk management programme of the dual operator butcher must identify and specify the following matters:
   - (i) the unique risk factors inherent in having homekill or recreational catch processed in a place or premises where regulated animal products are also processed or traded:
   - (ii) the measures to be taken to ensure that homekill and recreational catch products are not confused with regulated animal products, and do not enter the dual operator's normal retail butcher trade or other trade in regulated animal products for human or animal consumption:
@@ -2454,10 +2743,14 @@ so long as the recreational catch product is for the use or consumption of the c
 
 (2) For the avoidance of doubt, homekill or recreational catch product may not be treated as regulated animal product merely because it is processed at any premises or place subject to a risk management programme as required by subsection (1)(c) and (d).
 
+(3) For the avoidance of doubt, subsection (1)(c) does not prevent a person from operating under the Food Act regime in respect of food that is not animal product.
+
 <details><summary>Amendment history</summary>
 
 - Section 71(1)(ba): inserted, on 26 September 2002, by [section 34](../2002/29-animal-products-amendment-act-2002.md#DLM148064) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 71(1)(c): replaced, on 2 March 2018, by [section 118(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 71(1)(d)(i): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 71(3): inserted, on 2 March 2018, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2465,9 +2758,15 @@ so long as the recreational catch product is for the use or consumption of the c
 
 #### 72 Product processed by homekill or recreational catch service provider ceases to be regulated animal product
 
-(1) If a homekill or recreational catch service provider at any time processes any animal product sourced from operations subject to a registered risk management programme or a regulated control scheme or the Food Act regime (or from premises licensed under the Meat Act 1981), then, unless subsection (2) applies, that product ceases to be regulated animal product, and cannot be traded.
+(1) If a homekill or recreational catch service provider processes any animal product sourced from operations subject to a registered risk management programme or a regulated control scheme or the Food Act regime (or from premises licensed under the Meat Act 1981), then, unless subsection (2) applies, that product ceases to be regulated animal product, and cannot be traded.
 
 (2) Subsection (1) does not apply to the processing of animal product by a dual operator butcher at the dual operator butcher's premises or place under the dual operator butcher's registered risk management programme for regulated animal products, and in this case the animal product remains regulated animal product that can be traded.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 2 March 2018, by [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Listing of homekill and recreational catch service providers
 
@@ -2503,7 +2802,13 @@ The list of homekill and recreational catch service providers must contain the f
 - (b) the premises or place or area of operations of the service provider where killing and processing of homekill or recreational catch is carried out:
 - (c) whether or not the service provider is a dual operator butcher:
 - (d) the date on which the service provider was listed:
-- (e) such other particulars as may be prescribed by or under this Act.
+- (e) any other particulars required by the Director-General by notice under [section 167(1)](#DLM36133).
+
+<details><summary>Amendment history</summary>
+
+- Section 74(e): replaced, on 2 March 2018, by [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM34897"></a>
 
@@ -2536,11 +2841,230 @@ Where the Director-General determines to list an applicant as a homekill or recr
 
 (4) The removal of a person from the list under this section does not affect their right to make a further application for listing under [section 75](#DLM34897).
 
+<a id="LMS18568"></a>
+
+## Part 6A General obligations
+
+<details><summary>Amendment history</summary>
+
+- Part 6A: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18553"></a>
+
+#### 77A Interpretation
+
+In this Part, **regulated person** means any of the following:
+
+- (a) the operator of an animal product business:
+- (b) the operator of a registered risk management programme:
+- (c) an exporter:
+- (d) a person subject to a regulated control scheme:
+- (e) a game estate operator:
+- (f) a homekill or recreational catch service provider:
+- (g) a person who is in charge of animal material, animal products, or animals for the purposes of an animal product business or a game estate:
+- (h) any other person—
+  - (i) who has, or is in a class of persons who have, any obligation under this Act; and
+  - (ii) who is, or is in a class of persons that is, specified by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 77A: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18556"></a>
+
+### Subpart 1 Tracing and recall
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18554"></a>
+
+#### 77B Tracing and recall requirements
+
+A regulated person must, as and when required by regulations made under [section 77C](#LMS18555) or any supplementary notice,—
+
+- (a) have in place any procedures for tracing and recalling animal material or animal products; and
+- (b) conduct simulations or other tests of those procedures; and
+- (c) implement those procedures to trace or recall animal material or animal products.
+
+<details><summary>Amendment history</summary>
+
+- Section 77B: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18555"></a>
+
+#### 77C Regulations relating to tracing and recall
+
+(1) The Governor-General may, by Order in Council, make regulations prescribing requirements that apply to regulated persons in relation to tracing and recalling animal material or animal products.
+
+(2) The regulations may (without limitation) do any or all of the following:
+
+- (a) identify the regulated persons who are required to have procedures for tracing and recalling animal material or animal products:
+- (b) set requirements relating to—
+  - (i) the content of those procedures:
+  - (ii) the conducting of simulations and other tests of those procedures:
+  - (iii) the implementation of those procedures to trace or recall animal material or animal products:
+- (c) specify matters in relation to tracing and recall that must be included in risk management programmes (*see* [section 17](#DLM34328)).
+
+<details><summary>Amendment history</summary>
+
+- Section 77C: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18560"></a>
+
+### Subpart 2 Verification
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18557"></a>
+
+#### 77D Verification
+
+A regulated person must comply with any requirements relating to verification that are prescribed by regulations made under [section 77F](#LMS18559) or any supplementary notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 77D: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18558"></a>
+
+#### 77E Obligation of persons subject to verification requirements
+
+A person who is subject to verification requirements under this Act must—
+
+- (a) give the verifier—
+  - (i) the access to places, things, and information that the verifier reasonably needs to undertake the verification; and
+  - (ii) any reasonable assistance requested by the verifier to undertake the verification; and
+- (b) comply with any other requirements relating to the verification set out in any of the following:
+  - (i) regulations made under [section 77F](#LMS18559) or any supplementary notice:
+  - (ii) if the person is the operator of a risk management programme, that programme:
+  - (iii) if the person is subject to a regulated control scheme, that scheme:
+  - (iv) if the person is subject to a notice made under [section 167(1)](#DLM36133), that notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 77E: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18559"></a>
+
+#### 77F Regulations relating to verification
+
+(1) The Governor-General may, by Order in Council, make regulations prescribing requirements in relation to verification of any or all of the following:
+
+- (a) risk management programmes:
+- (b) regulated control schemes:
+- (c) animal material or animal products for whose export an official assurance is required:
+- (d) compliance by regulated persons with requirements imposed by or under this Act.
+
+(2) The regulations may (without limitation) do any or all of the following:
+
+- (a) in relation to verification of risk management programmes or regulated control schemes, specify the operations, or the parts of the operations, that must be verified:
+- (b) set requirements relating to the frequency, intensity, and cost of verification:
+- (c) specify matters in relation to verification that must be included in risk management programmes (*see* [section 17](#DLM34328)):
+- (d) set out matters relating to the rights of verifiers and verifying agencies in relation to the undertaking of verification activities:
+- (e) set reporting requirements for verifiers (*see* [section 112H](#DLM4715490)):
+- (f) set out requirements relating to the exercise, carrying out, and managing of verification functions and activities (*see* [sections 112G](#DLM4715489) and [112H](#DLM4715490)).
+
+<details><summary>Amendment history</summary>
+
+- Section 77F: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18567"></a>
+
+### Subpart 3 Record keeping and reporting
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18565"></a>
+
+#### 77G Record-keeping and reporting requirements
+
+(1) A regulated person, recognised person, or recognised agency must—
+
+- (a) collect the required information; and
+- (b) keep that information in the required manner and for the required period; and
+- (c) give that information to—
+  - (i) the Director-General, an animal product officer, or an official assessor at all reasonable times on request; and
+  - (ii) any other person as required.
+
+(2) In this section,—
+
+**give**, in relation to information, includes—
+
+- (a) to give access to the information; and
+- (b) to permit the inspection of the information; and
+- (c) to permit the making of copies of the information
+
+**required** means required by any of the following:
+
+- (a) this Act:
+- (b) the regulations or any supplementary notice:
+- (c) a notice referred to in [section 77H(2)](#LMS18566).
+
+<details><summary>Amendment history</summary>
+
+- Section 77G: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS18566"></a>
+
+#### 77H Regulations and notices relating to record keeping and reporting
+
+(1) The Governor-General may, by Order in Council, make regulations prescribing requirements in relation to record keeping and reporting by regulated persons, recognised persons, and recognised agencies.
+
+(2) The Director-General may, by notice under [section 167(1)](#DLM36133), prescribe requirements in relation to record keeping and reporting by regulated persons, recognised persons, and recognised agencies (in addition to requirements (if any) prescribed by the regulations).
+
+(3) The regulations or notice may (without limitation) do any or all of the following:
+
+- (a) set requirements relating to—
+  - (i) what information must be collected:
+  - (ii) how, and for how long, the information must be kept:
+  - (iii) what information must be given under [section 77G(1)(c)](#LMS18565) and when, how, and to whom it must be given:
+- (b) specify matters in relation to record keeping and reporting that must be included in risk management programmes (*see* [section 17](#DLM34328)).
+
+<details><summary>Amendment history</summary>
+
+- Section 77H: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM35200"></a>
 
 ## Part 7 Officers, powers, etc
 
-### Appointment of officers
+### Animal product officers and official assessors
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 2 March 2018, by [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35202"></a>
 
@@ -2560,15 +3084,19 @@ Where the Director-General determines to list an applicant as a homekill or recr
 
 (2) The Minister may from time to time appoint as official assessors for the purposes of this Act persons employed in a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or in a Crown entity as defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), for the purpose of carrying out routine examinations of animal material and products for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act.
 
+(2A) A person must not be appointed as an official assessor unless the person has the competencies, qualifications, and experience, and meets any other prerequisites for appointment, set out in the regulations or any supplementary notice or by the Director-General by notice under [section 167(1)](#DLM36133).
+
 (3) An official assessor may be authorised, on his or her appointment, to exercise all of the powers and functions conferred on official assessors under this Act, or only those powers and functions specified in the assessor's instrument of appointment or subsequent written notice from the Director-General to the assessor.
 
 (4) No person is to be treated as employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), by reason only of the person's appointment under subsection (2).
 
-(5) The Minister may at any time suspend or revoke an appointment made under this section.
+(5) The Minister may suspend or revoke an appointment made under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 79(2): amended, on 26 September 2002, by [section 35](../2002/29-animal-products-amendment-act-2002.md#DLM148065) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 79(2A): inserted, on 2 March 2018, by [section 123(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 79(5): amended, on 2 March 2018, by [section 123(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2578,7 +3106,13 @@ Where the Director-General determines to list an applicant as a homekill or recr
 
 #### 80 Director-General may issue notices
 
-The Director-General may from time to time issue notices as specified in [section 167](#DLM36133).
+The Director-General may issue notices under [section 167](#DLM36133).
+
+<details><summary>Amendment history</summary>
+
+- Section 80: amended, on 2 March 2018, by [section 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35207"></a>
 
@@ -2608,7 +3142,7 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 #### 81A Director-General may require declarations as to supply or movement of animals, animal material, or animal products
 
-(1) The Director-General may, by notice under [section 167](#DLM36133), require the owner or person in control (or reasonably appearing to be in control) of any animal, animal material, or animal product to complete and supply, in accordance with the notice, a declaration under this section where—
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), require the owner or person in control (or reasonably appearing to be in control) of any animal, animal material, or animal product to complete and supply, in accordance with the notice, a declaration under this section where—
 
 - (a) there is to be a change of ownership in the animal, animal material, or animal product concerned; or
 - (b) the animal, animal material, or animal product is to be moved to a new premises, property, or place.
@@ -2644,6 +3178,7 @@ The Director-General may from time to time issue notices as specified in [sectio
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 26 September 2002, by [section 36](../2002/29-animal-products-amendment-act-2002.md#DLM148066) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 81A(1): amended, on 2 March 2018, by [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2683,11 +3218,11 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 (6) The notice continues in force until revoked, or until such earlier time as is specified in the notice.
 
-(7) A notice may at any time be amended or revoked in the same manner as that in which it was issued.
+(7) A notice may be amended or revoked in the same manner as that in which it was issued.
 
 (8) [Section 164(2) to (4)](#DLM36119) applies to the issue of notices under this section as if—
 
-- (a) they were notices of a kind listed in [section 167](#DLM36133); and
+- (a) they were notices made under [section 167(1)](#DLM36133); and
 - (b) [section 164(3)](#DLM36119) applied in cases where it was not possible, reasonable, or practical to notify a matter in accordance with section 164(2).
 
 (9) For the purposes of this section,—
@@ -2698,6 +3233,8 @@ The Director-General may from time to time issue notices as specified in [sectio
 <details><summary>Amendment history</summary>
 
 - Section 81B: inserted, on 26 September 2002, by [section 36](../2002/29-animal-products-amendment-act-2002.md#DLM148066) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 81B(7): amended, on 2 March 2018, by [section 126(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 81B(8)(a): amended, on 2 March 2018, by [section 126(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2711,7 +3248,7 @@ The Director-General may from time to time issue notices as specified in [sectio
 - (b) deregisters a risk management programme in accordance with [section 28](#DLM34365); or
 - (c) accepts a surrender of registration under [section 29](#DLM34370), in circumstances where no agreement has been reached on how it is proposed to deal with any remaining animal material or product covered by the risk management programme; or
 - (d) suspends export operations of an exporter in accordance with [section 58](#DLM34825); or
-- (e) suspends an operation subject to a regulated control scheme, or deregisters or accepts deregistration of an operator or operation that is subject to a regulated control scheme, as is provided for in the relevant regulations.
+- (e) suspends an operation subject to a regulated control scheme, or deregisters or accepts deregistration of an operator or operation that is subject to a regulated control scheme, as is provided for in the scheme.
 
 (2) In a situation to which this section applies, the Director-General may, whether immediately before, at the same time as, or after taking the relevant action referred to in subsection (1),—
 
@@ -2724,6 +3261,7 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 - Section 82(1)(d): amended, on 1 June 2005, by [section 18](../2005/26-animal-products-amendment-act-2005.md#DLM338082) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 82(1)(e): added, on 1 June 2005, by [section 18](../2005/26-animal-products-amendment-act-2005.md#DLM338082) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 82(1)(e): amended, on 2 March 2018, by [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2731,9 +3269,9 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 #### 83 Director-General may give statements as to New Zealand animal product standard
 
-(1) The Director-General may give statements in writing as to New Zealand animal product standard, upon request and on payment of the prescribed fee (if any), for any particular consignment or animal product or class of consignments or animal products, if the Director-General is satisfied that the animal product or consignment concerned has been processed in accordance with any applicable requirements of this Act to the relevant animal product standard.
+(1) The Director-General may give statements in writing as to New Zealand animal product standard, upon request and on payment of the prescribed fee (if any), for any particular consignment or animal product or class of consignments or animal products, if the Director-General is satisfied that the animal product or consignment concerned has been processed in accordance with any applicable requirements of this Act to the relevant animal product standard and any supplementary notices.
 
-(2) A statement as to New Zealand standard is not a guarantee that the contents of all or any particular consignment of animal products to which it relates—
+(2) A statement as to New Zealand animal product standard is not a guarantee that the contents of all or any particular consignment of animal products to which it relates—
 
 - (a) necessarily meet the commercial requirements of the consumer; or
 - (b) are fit for consumption or use no matter what the status or description of the consumer or user, or what has happened to the consignment or what has been its treatment in transit in New Zealand or since it left New Zealand; or
@@ -2741,14 +3279,17 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 (3) The Director-General may determine the form and content of a statement as to New Zealand animal product standard.
 
-(4) A statement as to New Zealand animal product standard may be withdrawn at any time by the Director-General if the Director-General is satisfied that—
+(4) A statement as to New Zealand animal product standard may be withdrawn by the Director-General if the Director-General is satisfied that—
 
 - (a) the statement was incorrectly or inappropriately given; or
 - (b) events or circumstances occurring since the statement was given mean that it no longer holds true, or is misleading.
 
 <details><summary>Amendment history</summary>
 
+- Section 83(1): amended, on 2 March 2018, by [section 128(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 83(1): amended, on 1 June 2005, by [section 19](../2005/26-animal-products-amendment-act-2005.md#DLM338083) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 83(2): amended, on 2 March 2018, by [section 128(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 83(4): amended, on 2 March 2018, by [section 128(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -2756,9 +3297,15 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 #### 84 Privileged statements by Director-General
 
-(1) The Director-General may from time to time, for the purpose of protecting the public, publish under this section statements relating to any animal material or animal product, or to any matter contained or implied in advertisements, either generally or in any particular advertisement or class or classes of advertisements, relating to any animal material or animal product.
+(1) The Director-General may from time to time, for the purpose of protecting or informing the public, publish under this section statements relating to any animal material or animal product, or to any matter contained or implied in advertisements, either generally or in any particular advertisement or class or classes of advertisements, relating to any animal material or animal product.
 
 (2) Every statement published under this section is protected by qualified privilege.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(1): amended, on 2 March 2018, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35220"></a>
 
@@ -2788,9 +3335,62 @@ The Director-General may from time to time issue notices as specified in [sectio
 
 #### 86 Delegation by Director-General
 
-The Director-General may delegate under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 all or any of his or her functions, powers, or duties under this Act, except the power to issue statements under [section 84](#DLM35219).
+The Director-General may delegate under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 all or any of his or her functions, powers, or duties under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 86: amended, on 2 March 2018, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Powers of animal product officers
+
+<a id="LMS19049"></a>
+
+#### 86A Power to issue improvement notice
+
+(1) An animal product officer may issue an improvement notice to any person if the officer reasonably believes that the person is failing, or has failed, to comply with 1 or more requirements imposed by or under this Act.
+
+(2) An improvement notice must state—
+
+- (a) the requirement that the officer reasonably believes the person is failing, or has failed, to comply with; and
+- (b) the reasons for the officer's reasonable belief; and
+- (c) the nature and extent of the failure to comply with the requirement; and
+- (d) the date by which the person must comply with the requirement; and
+- (e) the person's right, under [section 86B](#LMS19057), to seek a review of the decision to issue the improvement notice.
+
+(3) An animal product officer may, by written notice, withdraw an improvement notice, but may reissue it if subsection (1) applies.
+
+(4) An improvement notice must be served in accordance with [section 165](#DLM36120).
+
+(5) A person to whom an improvement notice is issued must comply with the notice, subject to any extension of the date by which the person must comply with the applicable requirement that the animal product officer may grant on the person’s request.
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 2 March 2018, by [section 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19057"></a>
+
+#### 86B Review of improvement notice
+
+(1) A person to whom an improvement notice is issued under [section 86A](#LMS19049) may apply to the Director-General to have the decision to issue it reviewed.
+
+(2) [Section 162(2) to (8)](#DLM36111) applies in relation to the application and review as if the decision to issue the notice were a decision to which that section applies.
+
+(3) The Director-General may initiate a review of a decision to issue an improvement notice on the Director-General’s own initiative and without an application for review being made.
+
+(4) For the purposes of subsection (3), [section 162(3A), (4), (6), (7), and (8)](#DLM36111) applies in relation to the review as if—
+
+- (a) the decision to issue the notice were a decision to which that section applies and the person to whom it was issued had applied for a review; and
+- (b) the maximum time allowed under [section 162(4)](#DLM36111) were 120 days from the date on which the improvement notice was issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 86B: inserted, on 2 March 2018, by [section 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35224"></a>
 
@@ -2875,9 +3475,9 @@ For the purposes of determining or ensuring the compliance of animal material or
 
 (1) An animal product officer may condemn, and require the owner or person in control to destroy, dispose of, or otherwise rectify,—
 
-- (a) any animal product which in the opinion of the officer, reasonably formed in the light of any relevant standards and specifications for the time being in force, is not fit for intended purpose:
+- (a) any animal product which in the opinion of the officer, reasonably formed in the light of any relevant animal product standards and any supplementary notices, is not fit for intended purpose:
 - (b) any animal material, or other input, substance, or thing which in the reasonable opinion of the officer has contributed to, or may have contributed to, any animal product not being fit for intended purpose:
-- (c) any animal material or animal product which in the opinion of the officer, reasonably formed in the light of any relevant standards and specifications for the time being in force, is contaminated or diseased or otherwise not in compliance with this Act.
+- (c) any animal material or animal product which in the opinion of the officer, reasonably formed in the light of any relevant animal product standards and any supplementary notices, is contaminated or diseased or otherwise not in compliance with this Act.
 
 (2) An animal product officer may seize and detain, and if necessary dispose of or arrange for the disposal of or otherwise rectify,—
 
@@ -2905,6 +3505,8 @@ the officer is entitled, without sampling and testing or examining the other ani
 
 <details><summary>Amendment history</summary>
 
+- Section 90(1)(a): amended, on 2 March 2018, by [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 90(1)(c): amended, on 2 March 2018, by [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 90(2A): inserted, on 26 September 2002, by [section 38(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148070) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 90(5): amended, on 26 September 2002, by [section 38(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148070) of the Animal Products Amendment Act 2002 (2002 No 29).
 
@@ -2974,6 +3576,37 @@ the officer is entitled, without sampling and testing or examining the other ani
 
 </details>
 
+<a id="LMS19109"></a>
+
+#### 91B Matters may be continued by different animal product officer
+
+(1) An action initiated or taken under this Act by an animal product officer may be continued by another animal product officer.
+
+(2) Without limiting subsection (1), if an officer has given any notice, authorisation, or consent under this Act (whether or not subject to conditions), any animal product officer may—
+
+- (a) take further action in relation to that notice, authorisation, or consent; or
+- (b) revoke or withdraw it; or
+- (c) vary it; or
+- (d) revoke or vary any condition on or subject to which it was given.
+
+<details><summary>Amendment history</summary>
+
+- Section 91B: inserted, on 2 March 2018, by [section 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19231"></a>
+
+#### 91C Opinion or belief of animal product officer
+
+If this Act requires an animal product officer to hold a particular opinion or belief about something before exercising a power, it is sufficient if a more senior animal product officer or the Director-General holds that opinion or belief and directs the animal product officer to exercise the power.
+
+<details><summary>Amendment history</summary>
+
+- Section 91C: inserted, on 2 March 2018, by [section 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM35235"></a>
 
 #### 92 Powers under search warrant
@@ -3002,8 +3635,14 @@ the officer is entitled, without sampling and testing or examining the other ani
 
 (3) Every official assessor must, in the performance of his or her powers and functions,—
 
-- (a) use his or her best endeavours to comply with and give effect to any relevant performance standards or other requirements issued by the Director-General by notice under [section 167](#DLM36133); and
+- (a) use his or her best endeavours to comply with and give effect to any relevant performance standards or other requirements prescribed by the regulations or any supplementary notice or by the Director-General by notice under [section 167(1)](#DLM36133); and
 - (b) comply with any lawful direction given by the Director-General under [section 81](#DLM35207).
+
+<details><summary>Amendment history</summary>
+
+- Section 93(3)(a): amended, on 2 March 2018, by [section 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Search warrants
 
@@ -3123,14 +3762,16 @@ No animal product officer, official assessor, recognised person employed under t
 
 This Part—
 
-- (a) establishes a procedure for the recognition of agencies (including recognised risk management programme verifying agencies) that are responsible for managing and carrying out specified functions and activities for the purposes of this Act; and
-- (b) establishes a procedure for the recognition of persons (including recognised risk management programme verifiers) or classes of persons who are to carry out specified functions and activities for the purposes of this Act; and
+- (a) establishes a procedure for the recognition of agencies (including verifying agencies) that are responsible for managing and carrying out specified functions and activities for the purposes of this Act; and
+- (b) establishes a procedure for the recognition of persons (including verifiers) or classes of persons who are to carry out specified functions and activities for the purposes of this Act; and
 - (c) sets out the duties of recognised agencies, recognised persons, and recognised classes, and when their recognition can be suspended or withdrawn; and
 - (d) provides for the establishment and maintenance of a public register of recognised agencies, recognised persons, and recognised classes, and for the public to access the register.
 
 <details><summary>Amendment history</summary>
 
 - Section 99: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 99(a): amended, on 2 March 2018, by [section 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 99(b): amended, on 2 March 2018, by [section 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -3143,8 +3784,8 @@ In this Part,—
 **requirements of this Act** means any requirements or procedures specified in—
 
 - (a) this Act; or
-- (b) regulations made under this Act; or
-- (c) a notice issued under [section 167](#DLM36133)
+- (b) the regulations or any supplementary notice; or
+- (c) a notice issued under [section 167(1)](#DLM36133)
 
 **specified conviction** means—
 
@@ -3157,6 +3798,8 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 100: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 100 **requirements of this Act** paragraph (b): replaced, on 2 March 2018, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 100 **requirements of this Act** paragraph (c): replaced, on 2 March 2018, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -3607,7 +4250,7 @@ Recognised agencies and recognised persons must pay the prescribed fee, charge, 
 - (d) has systems, processes, and procedures to manage appropriately any conflict of interest that might arise while carrying out those functions and activities; and
 - (e) complies with all conditions of recognition imposed under [section 111](#DLM4715478); and
 - (f) complies with all applicable directions given under [section 81](#DLM35207); and
-- (g) complies with all applicable requirements of this Act.
+- (g) complies with all other applicable requirements of this Act.
 
 (2) When carrying out its specified functions and activities, a recognised agency must also ensure that each recognised person that the agency manages and supplies (if any)—
 
@@ -3619,6 +4262,7 @@ Recognised agencies and recognised persons must pay the prescribed fee, charge, 
 <details><summary>Amendment history</summary>
 
 - Section 112G: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112G(1)(g): amended, on 2 March 2018, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -3634,7 +4278,7 @@ When carrying out his or her specified functions and activities, a recognised pe
 - (d) maintains appropriate confidentiality (particularly in respect of commercially sensitive matters) relating to operations and activities the person comes into contact with in the course of carrying out those functions and activities (except to the extent that the person is required to report under paragraph (e) or otherwise for the purposes of this Act), including matters relating to design, technology, systems, personnel, and practices; and
 - (e) reports to the Ministry (or any other specified authority), in accordance with any applicable requirements of this Act,—
   - (i) any matter that a recognised person is required to report; and
-  - (ii) for a recognised risk management programme verifier, any failure to comply with, or any inadequacy in, a risk management programme; and
+  - (ii) for a verifier, any failure to comply with, or any inadequacy in, a risk management programme; and
   - (iii) for a recognised person who carries out functions and activities in relation to a regulated control scheme, any failure to comply with the scheme; and
 - (f) complies with all conditions of recognition imposed under [section 111](#DLM4715478); and
 - (g) complies with all applicable directions given under [section 81](#DLM35207); and
@@ -3643,6 +4287,7 @@ When carrying out his or her specified functions and activities, a recognised pe
 <details><summary>Amendment history</summary>
 
 - Section 112H: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112H(e)(ii): amended, on 2 March 2018, by [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -3658,6 +4303,20 @@ Nothing in [section 112G](#DLM4715489) or [112H](#DLM4715490) prevents a recogni
 <details><summary>Amendment history</summary>
 
 - Section 112I: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+
+</details>
+
+<a id="LMS19136"></a>
+
+#### 112IA Recognised agency and recognised person accountable to Director-General
+
+(1) A recognised agency is, in carrying out its specified functions and activities, accountable to the Director-General.
+
+(2) A recognised person is, in carrying out his or her specified functions and activities, accountable to the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 112IA: inserted, on 2 March 2018, by [section 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -3787,7 +4446,7 @@ A suspension under [section 112J](#DLM4715493) or an extension of a suspension u
 
 (2) However, before withdrawing recognition, the Director-General must consult the agency or person in accordance with [section 112X](#DLM4716812) about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
-(3) The notification given to the agency or person in accordance with [section 112X(a)(i)](#DLM4716815) must—
+(3) The notification given to the agency or person in accordance with [section 112X(a)(i)](#DLM4716812) must—
 
 - (a) specify the grounds for the proposed withdrawal; and
 - (b) include a copy (or an adequate summary) of all material information the Director-General relies on in proposing to withdraw the recognition.
@@ -3952,7 +4611,7 @@ A surrender takes effect on the later of—
   - (v) a list of any members of the class whose recognition has been suspended, withdrawn, or surrendered and the date on which the suspension, withdrawal, or surrender takes effect; and
 - (c) the specified functions and activities of each recognised agency, recognised person, and recognised class; and
 - (d) the date on which each agency, person, and class was recognised and the duration of that recognition; and
-- (e) any other particulars that are prescribed in regulations made under this Act.
+- (e) any other particulars required by the regulations or any supplementary notice.
 
 (2) A suspension of recognition that is recorded on the public register must specify—
 
@@ -3968,6 +4627,7 @@ A surrender takes effect on the later of—
 <details><summary>Amendment history</summary>
 
 - Section 112T: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112T(1)(e): amended, on 2 March 2018, by [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -3990,7 +4650,7 @@ The Director-General must—
 
 #### 112V Removal from public register
 
-(1) The Director-General must, as soon as practicable, remove the name of a recognised agency, recognised person, or recognised class from the public register if the period for which the recognition is granted expires and is not extended under section 112C(3)(b) or renewed.
+(1) The Director-General must, as soon as practicable, remove the name of a recognised agency, recognised person, or recognised class from the public register if the period for which the recognition is granted expires and is not extended under [section 112C(3)(b)](#DLM4715483) or renewed.
 
 (2) Subsection (3) applies if the recognition of a recognised agency, a person who is recognised under [section 103](#DLM4715469), or a recognised class is—
 
@@ -4064,15 +4724,18 @@ If the Director-General is required to consult a person or a category or class o
 
 #### 112Y Director-General may require notification of termination of contracts
 
-(1) The Director-General may, by notice under [section 167](#DLM36133), require any recognised risk management programme verifier or recognised risk management programme verifying agency to notify the Director-General of the termination of any contract with a client for managing or carrying out verification functions and activities.
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), require any verifier or verifying agency to notify the Director-General of the termination of any contract with a client for managing or carrying out verification functions and activities.
 
-(2) The notice may apply generally or to any particular case or class of case.
+(2) *\[Repealed\]*
 
-(3) The recognised risk management programme verifier or recognised risk management programme verifying agency must notify the Director-General in writing of the termination as soon as practicable, and in no case later than 7 days after it occurs.
+(3) The verifier or verifying agency must notify the Director-General in writing of the termination as soon as practicable, and in no case later than 7 days after it occurs.
 
 <details><summary>Amendment history</summary>
 
 - Section 112Y: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112Y(1): amended, on 2 March 2018, by [section 141(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 112Y(2): repealed, on 2 March 2018, by [section 141(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 112Y(3): amended, on 2 March 2018, by [section 141(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -4111,7 +4774,7 @@ If the Director-General is required to consult a person or a category or class o
 - (c) justifiability, in that costs should be collected only to meet the reasonable costs (including indirect costs) for the provision or exercise of the relevant function, power, or service:
 - (d) transparency, in that costs should be identified and allocated as closely as practicable in relation to tangible service provision for the recovery period in which the service is provided.
 
-(3) Costs should not be recovered under this Part unless there has been appropriate consultation with affected parties in accordance with [section 163](#DLM36118), and the parties involved have been given sufficient time and information to make an informed contribution.
+(3) Costs should not be recovered under this Part unless there has been consultation with affected parties in accordance with [section 163](#DLM36118), and the parties involved have been given sufficient time and information to make an informed contribution.
 
 (4) Nothing in subsection (3) or [section 163](#DLM36118) requires consultation in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the purview of any general consultation or any consultation carried out for the purposes of [section 116](#DLM35722), and a failure to comply with subsection (3) does not affect the validity of any regulations made for the purposes of this Part.
 
@@ -4119,6 +4782,12 @@ If the Director-General is required to consult a person or a category or class o
 
 - (a) is determined by calculations that involve an averaging of costs or potential costs:
 - (b) takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee or charge but which are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
+
+<details><summary>Amendment history</summary>
+
+- Section 113(3): amended, on 2 March 2018, by [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35718"></a>
 
@@ -4145,7 +4814,7 @@ The methods by which costs may be recovered under this Part are as follows:
 
 #### 115 Cost recovery to relate generally to a financial year
 
-(1) Except as provided in subsection (2), any regulations under this Part that set a fee, charge, or levy that applies in any financial year—
+(1) Except as provided in subsection (2), any regulations that set a fee, charge, or levy that applies in any financial year—
 
 - (a) must have been made before the start of that financial year; but
 - (b) except as the regulations may otherwise provide, apply in that year and all subsequent years until revoked or replaced.
@@ -4161,6 +4830,7 @@ The methods by which costs may be recovered under this Part are as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 115(1): amended, on 2 March 2018, by [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 115(2): amended, on 26 September 2002, by [section 40](../2002/29-animal-products-amendment-act-2002.md#DLM148072) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -4169,13 +4839,13 @@ The methods by which costs may be recovered under this Part are as follows:
 
 #### 115A Application of section 115(1) to assurances in respect of export licences issued under Dairy Industry Restructuring Act 2001
 
-[Section 115(1)](#DLM35720) does not apply to assurances given in respect of export licences issued under the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) until the financial year beginning 1 July 2010.
-
 <details><summary>Amendment history</summary>
 
-- Section 115A: inserted, on 15 December 2007, by [section 22](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063018) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 115A: repealed, on 2 March 2018, by [section 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM35722"></a>
 
@@ -4193,9 +4863,12 @@ The methods by which costs may be recovered under this Part are as follows:
 
 #### 117 Fees and charges to be prescribed by regulations
 
-(1) Regulations may be made under this Act, on the recommendation of the Minister, prescribing fees and charges for the purposes of this Act.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees and charges for the purposes of this Act, including fees or charges—
 
-(2) The fees may be prescribed using any 1 or more of the methods specified in [section 114(a) to (f)](#DLM35718), or any combination of those methods.
+- (a) for applications, renewals, or related matters under this Act (for example, for applications for registration under [Part 2](#DLM34308) or [5](#DLM34802) or for applications for recognition under [Part 8](#DLM4715459)); and
+- (b) payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing registration under [Part 2](#DLM34308) or [5](#DLM34802), for ongoing listing under [Part 6](#DLM34877), or for ongoing recognition under [Part 8](#DLM4715459)).
+
+(2) The fees and charges may be prescribed using any 1 or more of the methods specified in [section 114(a) to (f)](#DLM35718), or any combination of those methods.
 
 (3) Different fees and charges, or different rates or types of fee or charge, may be prescribed in respect of different classes or descriptions of animal material, animal products, persons or businesses, operations, or other matters, or any combination of them.
 
@@ -4207,13 +4880,16 @@ The methods by which costs may be recovered under this Part are as follows:
 - (d) differ for otherwise similar services provided to different categories of person:
 - (e) differ depending on the amount of service required or the components of the service required for the particular person or class of person.
 
-(4A) Where regulations prescribe a formula for determining a fee or charge, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Director-General under [section 167](#DLM36133).
+(4A) Where regulations prescribe a formula for determining a fee or charge, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Director-General by notice under [section 167(1)](#DLM36133).
 
 (5) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 113](#DLM35717) and [115](#DLM35720) have been met.
 
 <details><summary>Amendment history</summary>
 
+- Section 117(1): replaced, on 2 March 2018, by [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 117(2): amended, on 2 March 2018, by [section 145(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 117(4A): inserted, on 26 September 2002, by [section 41](../2002/29-animal-products-amendment-act-2002.md#DLM148073) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 117(4A): amended, on 2 March 2018, by [section 145(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -4221,7 +4897,7 @@ The methods by which costs may be recovered under this Part are as follows:
 
 #### 118 Regulations may impose levies
 
-(1) Regulations may be made under this Act, on the recommendation of the Minister, prescribing levies for the purposes of this Act.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing levies for the purposes of this Act, including levies payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing registration under [Part 2](#DLM34308) or [5](#DLM34802), for ongoing listing under [Part 6](#DLM34877), or for ongoing recognition under [Part 8](#DLM4715459)).
 
 (2) Different levies or rates of levy or bases on which an amount of levy is to be calculated or ascertained may be prescribed for different purposes, and different levies or rates of levy or bases for calculation may be set for different classes or descriptions of animal material, animal products, persons or businesses, operations, or other matters, or any combination of them.
 
@@ -4239,6 +4915,15 @@ The methods by which costs may be recovered under this Part are as follows:
   and provide for related matters, including procedures and remuneration for arbitrators or mediators.
 
 (4) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 113](#DLM35717) and [115](#DLM35720) have been met.
+
+(5) Where regulations prescribe a formula for determining a levy, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Director-General by notice under [section 167(1)](#DLM36133).
+
+<details><summary>Amendment history</summary>
+
+- Section 118(1): replaced, on 2 March 2018, by [section 146(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 118(5): inserted, on 2 March 2018, by [section 146(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35726"></a>
 
@@ -4273,9 +4958,18 @@ The methods by which costs may be recovered under this Part are as follows:
 
 #### 121 Exemptions, waivers, and refunds
 
-(1) Regulations made under this Act may provide for exemptions from, or waivers or refunds of, any fee, levy, or charge payable under this Act, in whole or in part, in any class of case.
+(1) The regulations may provide for exemptions from, or waivers or refunds of, any fee, levy, or charge payable under this Act, in whole or in part, in any class of case.
 
 (2) Any such regulations may authorise the Director-General to grant an exemption, waiver, or refund in any particular case or class of case.
+
+(3) An exemption or a waiver granted under this section expires on the date specified in it, which must not be more than 5 years after the exemption is granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 121(1): amended, on 2 March 2018, by [section 147(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 121(3): inserted, on 2 March 2018, by [section 147(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35729"></a>
 
@@ -4323,6 +5017,18 @@ The explanatory note of regulations made under [section 118](#DLM35725) must ind
 
 These regulations deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
 
+2019-07-01
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45309)
+
+These regulations deemed revoked at the close of 30 June 2019 unless confirmed prior to that date.
+
+2019-07-01
+
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/93-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS44375)
+
+These regulations deemed revoked at the close of 30 June 2019 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -4332,6 +5038,134 @@ These regulations deemed revoked on close of 30 June 2015 unless confirmed prior
 <a id="DLM35733"></a>
 
 ## Part 10 Offences, penalties, and proceedings
+
+### Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19232"></a>
+
+#### 125A Proceedings for infringement notices
+
+(1) This section applies when a person is alleged to have committed an infringement offence.
+
+(2) The person may—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice as provided in [section 125B](#LMS19233) and, in that case, [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 applies with all necessary modifications.
+
+(3) Proceedings commenced in the way described in subsection (2)(a) do not require leave of a District Court Judge or Registrar under [section 21(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 125A: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19233"></a>
+
+#### 125B Issue and cancellation of infringement notices
+
+(1) An infringement notice may be served on a person if an animal product officer—
+
+- (a) observes the person committing an infringement offence; or
+- (b) reasonably believes that the person is committing an infringement offence; or
+- (c) reasonably believes that the person has committed an infringement offence.
+
+(2) An infringement notice may be cancelled by an animal product officer if—
+
+- (a) the interests of justice require cancellation; and
+- (b) neither the particulars of a reminder notice nor a notice of hearing relating to the infringement notice has been filed in a District Court.
+
+(3) An infringement notice is cancelled by the service of a cancellation notice.
+
+(4) An infringement notice or a cancellation notice may be served by an animal product officer personally delivering it to the person alleged to have committed the infringement offence.
+
+(5) Alternatively, an infringement notice or a cancellation notice may be served by post addressed to,—
+
+- (a) if the person is a natural person,—
+  - (i) the address of the person's last-known place of residence; or
+  - (ii) the address on the person's driver licence; or
+  - (iii) the person's address on the latest electoral roll; or
+  - (iv) the person's last-known registered address, if the person has or has had a registered address for any purpose; or
+  - (v) the person's address in the latest telephone directory; or
+  - (vi) the address of the person's last-known place of business; or
+- (b) if the person is not a natural person,—
+  - (i) the person's last-known registered address, if the person has or has had a registered address for any purpose; or
+  - (ii) the person's address in the latest telephone directory; or
+  - (iii) the address of the person's last-known place of business.
+
+(6) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice or a cancellation notice served under subsection (5) is treated as having been served on the person when it was posted.
+
+<details><summary>Amendment history</summary>
+
+- Section 125B: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19234"></a>
+
+#### 125C Form of infringement notice
+
+(1) An infringement notice must be in the form set out in the regulations.
+
+(2) The form must contain the following details:
+
+- (a) sufficient details to inform the person served with the notice of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee for the offence; and
+- (c) the time within which the infringement fee must be paid; and
+- (d) the address of the place at which the infringement fee must be paid; and
+- (e) a statement of the person's right to ask for a hearing; and
+- (f) a statement of the person's right to ask for cancellation of the notice; and
+- (g) a statement of what will happen if the person does not pay the infringement fee or ask for a hearing or ask for cancellation of the notice; and
+- (h) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 125C: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19235"></a>
+
+#### 125D Payment of infringement fees
+
+All infringement fees paid for infringement offences must be paid to the Ministry.
+
+<details><summary>Amendment history</summary>
+
+- Section 125D: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19236"></a>
+
+#### 125E Regulations about infringement offences
+
+The Governor-General may, by Order in Council, make regulations to do all or any of the following:
+
+- (a) identify the offences in or under this Act that are infringement offences:
+- (b) identify as an infringement offence an offence against [section 135](#DLM35758) for failing to comply with a specified provision, direction, condition, notice, or requirement:
+- (c) set out notices and forms required for the purposes of [sections 125A to 125D](#LMS19232):
+- (d) set out the amounts, up to $1,000, of infringement fees that are payable for infringement offences, including different fees for a first offence, a second offence, and subsequent offences.
+
+<details><summary>Amendment history</summary>
+
+- Section 125E: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM35734"></a>
 
@@ -4447,7 +5281,7 @@ These regulations deemed revoked on close of 30 June 2015 unless confirmed prior
 
 #### 130 Offence to export unless registered
 
-(1) A person commits an offence against this Act who, being a person who is required to be registered as an exporter in relation to the animal material or product concerned, without being so registered exports any animal material or animal product to which [Part 5](#DLM34802) applies other than in accordance with an exemption granted under [section 9](#DLM34305) or [section 50](#DLM34810) or by regulations made under this Act.
+(1) A person commits an offence against this Act who, being a person who is required to be registered as an exporter in relation to the animal material or product concerned, without being so registered exports any animal material or animal product to which [Part 5](#DLM34802) applies other than in accordance with an exemption granted under [section 9](#DLM34305) or [section 50](#DLM34810) or by the regulations or any supplementary notice.
 
 (2) *\[Repealed\]*
 
@@ -4458,6 +5292,7 @@ These regulations deemed revoked on close of 30 June 2015 unless confirmed prior
 
 <details><summary>Amendment history</summary>
 
+- Section 130(1): amended, on 2 March 2018, by [section 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 130(2): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 130(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -4541,13 +5376,13 @@ These regulations deemed revoked on close of 30 June 2015 unless confirmed prior
 
 (1) A person commits an offence against this Act who threatens, assaults, or intentionally obstructs or hinders—
 
-- (a) any animal product officer, official assessor, or recognised risk management programme verifier; or
+- (a) any animal product officer, official assessor, or verifier; or
 - (b) an assistant of such a person; or
 - (c) any recognised agency, recognised person, or other authorised person (including a person having functions or powers under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)),—
 
 who is acting in the exercise or performance of a function, power, or duty under this Act or under any risk management programme.
 
-(2) A person commits an offence against this Act who, with intent to deceive, personates or pretends to be an animal product officer, official assessor, recognised risk management programme verifier or recognised risk management programme verifying agency, or a person referred to in subsection (1)(c).
+(2) A person commits an offence against this Act who, with intent to deceive, personates or pretends to be an animal product officer, an official assessor, or an agency or a person referred to in subsection (1)(c).
 
 (3) A person who commits an offence against this section is liable,—
 
@@ -4558,13 +5393,31 @@ who is acting in the exercise or performance of a function, power, or duty under
 
 <details><summary>Amendment history</summary>
 
-- Section 133(1)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 133(1)(a): amended, on 2 March 2018, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 133(1)(c): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 133(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 133(1)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 133(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 133(2): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 133(2): amended, on 2 March 2018, by [section 150(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 133(3): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
+
+<a id="LMS19305"></a>
+
+#### 133A Offences involving automated electronic system
+
+(1) A person commits an offence who intentionally obstructs or hinders an automated electronic system that is doing an action under [section 165B](#LMS19587).
+
+(2) A person commits an offence who knowingly damages or impairs an automated electronic system.
+
+(3) A person who commits an offence against this section is liable on conviction,—
+
+- (a) for a body corporate, to a fine not exceeding $250,000:
+- (b) for an individual, to imprisonment for a term not exceeding 3 months and a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A: inserted, on 2 March 2018, by [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -4603,7 +5456,7 @@ who is acting in the exercise or performance of a function, power, or duty under
 (1) A person commits an offence who, without reasonable excuse, fails to comply with—
 
 - (a) any provision of this Act; or
-- (b) any provision of any regulations made under this Act the failure to comply with which is specified in those regulations as an offence; or
+- (b) any provision of the regulations the failure to comply with which is identified in the regulations as an offence; or
 - (c) any direction, condition, notice, or requirement lawfully given, made, or imposed by or under this Act.
 
 (2) In proceedings for an offence against this section it is not necessary for the prosecution to show that the defendant intended to commit the offence.
@@ -4615,6 +5468,7 @@ who is acting in the exercise or performance of a function, power, or duty under
 
 <details><summary>Amendment history</summary>
 
+- Section 135(1)(b): replaced, on 2 March 2018, by [section 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 135(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4658,7 +5512,7 @@ In any proceedings for an offence against this Act relating to the sale of anima
 (1) In any proceedings for an offence against this Act, a certificate or document (including electronic copy) of any of the following kinds is admissible in evidence and, in the absence of proof to the contrary, is sufficient evidence of the matter stated in the certificate or of the contents of the document, as the case may require:
 
 - (a) a certificate purporting to be signed by the Director-General, or by a delegate of the Director-General, to the effect that, at any specified date or period,—
-  - (i) a named person or body is or was, or is not or was not, an official assessor, an animal product officer, a recognised risk management programme verifier, a recognised risk management programme verifying agency, a recognised person, a recognised agency, or an employee of the Ministry; or
+  - (i) a named person or body is or was, or is not or was not, an official assessor, an animal product officer, a verifier, a verifying agency, a recognised person, a recognised agency, or an employee of the Ministry; or
   - (ii) a specified risk management programme was or was not registered, or was or was not amended, deregistered, or surrendered under [Part 2](#DLM34308); or
   - (iia) any matter was or was not recorded on the risk management programme register; or
   - (iii) a named person was or was not registered as an exporter under [Part 5](#DLM34802) or listed as a homekill or recreational catch service provider under [Part 6](#DLM34877), or that the person's registration or listing was made, removed, or withdrawn; or
@@ -4675,14 +5529,14 @@ In any proceedings for an offence against this Act relating to the sale of anima
   - (i) the person has delegated the exercise or performance of the power or function specified in the certificate to the person specified in the certificate; or
   - (ii) the person has delegated the exercise of the power or function specified in the certificate to persons of a kind or description specified in the certificate, and that a named person specified in the certificate is a person of that kind or description:
 - (c) a certificate purporting to be signed by an analyst, a recognised agency, or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
-- (d) a document purporting to be a copy of any material incorporated by reference into any regulation or notice or order under [section 167](#DLM36133):
+- (d) a document purporting to be a copy of any material incorporated by reference into any regulation or notice or order under [section 168](#DLM36143):
 - (e) a document purporting to be a copy of a registered risk management programme:
 - (f) a document purporting to be a copy of an official assurance or a statement given under [section 83](#DLM35217):
 - (g) a document purporting to be a copy of a notice or direction or approval or specification (including a copy of any material incorporated by reference) or requirement given under this Act.
 
 (2) The production of a certificate or document purporting to be a certificate or document to which subsection (1) applies is prima facie evidence that it is such a certificate or document, without proof of the signature of the person purporting to have signed it or of its nature.
 
-(3) No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
+(3) No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations, notices, or orders made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
 
 (4) A certificate or document to which subsection (1) applies is not admissible in evidence unless—
 
@@ -4693,12 +5547,15 @@ In any proceedings for an offence against this Act relating to the sale of anima
 
 <details><summary>Amendment history</summary>
 
+- Section 140(1)(a)(i): amended, on 2 March 2018, by [section 153(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 140(1)(a)(i): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)(a)(i): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 140(1)(a)(iia): inserted, on 1 June 2005, by [section 23](../2005/26-animal-products-amendment-act-2005.md#DLM338088) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)(a)(vii): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 140(1)(c): amended, on 31 August 2012, by [section 13(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443797) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)(d): amended, on 2 March 2018, by [section 153(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 140(3): amended, on 2 March 2018, by [section 153(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 140(3): amended, on 31 August 2012, by [section 13(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443797) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(3): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 
@@ -4740,17 +5597,41 @@ Where a body corporate is convicted of an offence against this Act, every direct
 
 (2) Despite subsection (1), where a principal is charged under this Act in relation to the act or omission of an agent for an offence against any of [sections 126](#DLM35734), [127](#DLM35735), [128](#DLM35737), [131(1)(b)](#DLM35741), 131(1)(c), and 131(2)(b), it is a good defence to the charge if the principal proves that the principal took all reasonable steps to prevent the commission of the offence or the commission of offences of that kind.
 
-<a id="DLM35772"></a>
+<a id="LMS19324"></a>
 
-#### 145 Time limit for filing charging document for offence against section 129 or 135
+#### 144A Order to pay amount because of commercial gain
 
-(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against [section 129](#DLM35738) or [135](#DLM35758) of this Act ends on the date that is 2 years after the date on which the offence was committed.
+(1) This section applies to a person convicted of an offence against any of [sections 126](#DLM35734), [127](#DLM35735) (other than paragraph (1)(c)), [128](#DLM35737), [129](#DLM35738), [130](#DLM35740), [131](#DLM35741), [132](#DLM35746), [133A](#LMS19305), [134](#DLM35753), and [135](#DLM35758).
 
-(2) Nothing in subsection (1) affects the application of [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 in relation to any offence not mentioned in that subsection.
+(2) The court may make an order under subsection (4) or (5) if it is satisfied that the offence was committed in the course of producing a commercial gain.
+
+(3) The court may make the order in addition to, or instead of, a penalty that the court may impose under the relevant offence provision.
+
+(4) The court may make an order under this subsection whether or not the person is a body corporate. The order is that the person pay an amount up to 3 times the value of the commercial gain resulting from committing the offence.
+
+(5) The court may make an order under this subsection if the person is a body corporate and the value of the gain cannot be readily ascertained. The order is that the person pay an amount up to 10% of the combined turnover of the body corporate and every interconnected body corporate it has over the period of the offending.
+
+(6) The court must assess the value of a gain that is readily ascertainable.
+
+(7) An amount that the court orders to be paid under this section is recoverable in the same manner as a fine.
+
+(8) In this section, **interconnected** and **turnover** have the same meanings as in the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
 
 <details><summary>Amendment history</summary>
 
-- Section 145: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 144A: inserted, on 2 March 2018, by [section 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="DLM35772"></a>
+
+#### 145 Charging documents
+
+Despite anything to the contrary in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), a charging document in respect of any offence against this Act may be filed in any case within 4 years after the time when the offence was committed or within any longer time allowed by that other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 145: replaced, on 2 March 2018, by [section 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -4785,7 +5666,7 @@ Where a body corporate is convicted of an offence against this Act, every direct
 
 #### 147 Application for compliance order
 
-(1) The Director-General may at any time apply to the District Court for a compliance order of a kind specified in [section 146](#DLM35774).
+(1) The Director-General may apply to the District Court for a compliance order of a kind specified in [section 146](#DLM35774).
 
 (2) Every application to the District Court under this section must be made by originating application.
 
@@ -4793,6 +5674,7 @@ Where a body corporate is convicted of an offence against this Act, every direct
 
 <details><summary>Amendment history</summary>
 
+- Section 147(1): amended, on 2 March 2018, by [section 155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 147(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 147(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 147(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -4859,9 +5741,9 @@ After considering an application for a compliance order, the court may—
 
 #### 152 Change or cancellation of compliance order
 
-(1) Without limiting [section 151(5)](#DLM35779), any person directly affected by a compliance order may at any time apply to the District Court in the prescribed manner to change or cancel the order.
+(1) Without limiting [section 151(5)](#DLM35779), any person directly affected by a compliance order may apply to a District Court in the manner set out in rules made under [section 157](#DLM35789) to change or cancel the order.
 
-(2) The applicant must, within 5 working days after making the application, serve notice of the application in the prescribed manner on the Director-General and on any other person (outside the Ministry) who was directly affected by the original order.
+(2) The applicant must, within 5 working days after making the application, serve notice of the application in the manner set out in the rules on the Director-General and on any other person (outside the Ministry) who was directly affected by the original order.
 
 (3) Before deciding an application to change or cancel a compliance order, the court must hear the applicant, the Director-General, and any person directly affected by the original compliance order who wishes to be heard.
 
@@ -4872,7 +5754,8 @@ After considering an application for a compliance order, the court may—
 
 <details><summary>Amendment history</summary>
 
-- Section 152(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 152(1): amended, on 2 March 2018, by [section 156(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 152(2): amended, on 2 March 2018, by [section 156(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -4962,87 +5845,92 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 
 ## Part 11 Miscellaneous provisions
 
-### Identification and related systems
-
-<a id="DLM35792"></a>
-
-#### 158 Identification systems and devices
-
-(1) The Director-General may from time to time, by notice under [section 167](#DLM36133), specify or approve—
-
-- (a) systems and devices providing for the identification, differentiation, or security of animal material, animal products, premises or places, and associated things:
-- (b) the persons who may operate or apply such systems and devices:
-- (c) the persons who manufacture identification, differentiation, and security systems and devices, and the security of the processes used to manufacture them:
-- (d) conditions on the use and security of the identification systems or devices.
-
-(2) The Director-General may specify or approve identification, differentiation, or security systems and devices and persons under this section for any of the following purposes:
-
-- (a) facilitating the management and auditing of risks in relation to animal material and products:
-- (b) marking the presence or absence in animal material or products of particular qualities or standards relating to the purposes of this Act:
-- (c) indicating the intended purpose of any animal material or product:
-- (d) supporting requirements in relation to official assurances.
-
-(3) In determining whether or not to approve an identification, differentiation, or security system or device under this section, the Director-General must have regard to the need for methods of identification that—
-
-- (a) provide unique, clear, and lasting identification, differentiation, or security having regard to the purpose for which identification, differentiation, or security is needed; and
-- (b) do not create confusion with any other generally used system of identification, differentiation, or security; and
-- (c) minimise the risk of misuse of the identification, differentiation, or security system or device.
-
-(4) Regulations made under this Act may apply prohibitions, restrictions, requirements, or conditions on persons or classes of persons in respect of their use of identification, differentiation, or security systems or devices specified or approved under this section.
-
-(5) In this section, **device** includes a device that, whether or not also serving identification or differentiation purposes, may also operate as a security device to prevent or hinder tampering with any identification device, container, or packaging, or the contents of the container or packaging.
+### Identification, differentiation, and security systems and devices
 
 <details><summary>Amendment history</summary>
 
-- Section 158(1)(d): amended, on 26 September 2002, by [section 44](../2002/29-animal-products-amendment-act-2002.md#DLM148076) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Heading: replaced, on 2 March 2018, by [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="DLM35792"></a>
+
+#### 158 Identification, differentiation, and security systems and devices
+
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), approve systems and devices for any of the following purposes:
+
+- (a) facilitating the management and auditing of risks in relation to animal material and animal products:
+- (b) marking the presence or absence in animal material or animal products of particular qualities or standards relating to the purposes of this Act:
+- (c) indicating the intended purpose of any animal material or animal product:
+- (d) supporting requirements in relation to official assurances.
+
+(2) In determining whether to approve a system or device, the Director-General must have regard to the need to—
+
+- (a) provide unique, clear, and lasting identification, differentiation, or security having regard to the purpose for which identification, differentiation, or security is needed; and
+- (b) not create confusion with any other generally used systems or devices; and
+- (c) minimise the risk of misuse of approved systems and devices.
+
+(3) The Director-General may also, by notice under [section 167(1)](#DLM36133), do all or any of the following:
+
+- (a) set out persons or classes of persons who may operate or use approved systems or devices:
+- (b) if a system or device is approved only if it is manufactured by an approved manufacturer, approve persons as manufacturers of the system or device:
+- (c) set out requirements relating to the use and security of approved systems or devices:
+- (d) set out requirements relating to the security of the processes used to manufacture approved systems or devices:
+- (e) set out requirements relating to the approval of systems or devices.
+
+(4) A person using an approved system or device for the purposes of this Act must comply with any requirements prescribed by the regulations or any supplementary notice in relation to its use.
+
+(5) In this section,—
+
+**approved system or device** means a system or device that is approved under subsection (1)
+
+**system or device** means a system or device that provides for the identification, differentiation, or security of animal material, animal products, premises or other places, or other matters or things.
+
+<details><summary>Amendment history</summary>
+
+- Section 158: replaced, on 2 March 2018, by [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
 ### Recordkeeping requirements and use of information
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 2 March 2018, by [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 <a id="DLM35796"></a>
 
 #### 159 Records and returns
 
-(1) The following persons must keep such records and other information in relation to animal material, animal products, and associated things, and make such returns to the Director-General as may be required by or under regulations or other specifications or requirements made by or under this Act:
-
-- (a) operators of animal product businesses:
-- (b) operators of registered risk management programmes:
-- (c) exporters:
-- (d) persons subject to a regulated control scheme:
-- (e) dual operator butchers:
-- (f) homekill or recreational catch service providers:
-- (g) recognised persons:
-- (h) recognised agencies.
-
-(2) The following persons must also keep such records and information, and make such returns to the Director-General or other appropriate person in the Ministry, as may be required by or under a registered risk management programme:
-
-- (a) the operator of the risk management programme:
-- (b) recognised risk management programme verifiers and recognised risk management programme verifying agencies who carry out verification functions and activities in relation to the programme:
-- (c) any other recognised person or recognised agency who undertakes functions or activities in relation to the programme.
-
-(3) For the purposes of this Act, the Director-General may, in any particular case or class of cases, by notice under [section 167](#DLM36133),—
-
-- (a) require records and other information additional to those specified in regulations to be kept and provided to the Director-General by any person referred to in subsections (1) and (2); and
-- (b) specify the manner and form in which such records and other information are to be kept and provided.
-
 <details><summary>Amendment history</summary>
 
-- Section 159(1)(g): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 159(2)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 159(2)(b): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 159(2)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 159: repealed, on 2 March 2018, by [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM36100"></a>
 
 #### 160 Records to be available for inspection, etc
 
-A person who is required by or under [section 159](#DLM35796) to keep records or any other information must at all reasonable times—
+<details><summary>Amendment history</summary>
 
-- (a) permit the Director-General, any animal product officer, or any official assessor to inspect and make copies of any such record or information; and
-- (b) on demand from the Director-General, any animal product officer, or any official assessor, provide access to all relevant information required to be kept under this Act in the person's possession with respect to any animal material or animal product or thing subject to this Act or any associated thing.
+- Section 160: repealed, on 2 March 2018, by [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+*\[Repealed\]*
+
+### Use of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 March 2018, by [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM36101"></a>
 
@@ -5088,7 +5976,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
   - (xie) the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
   - (xii) any other Act enacted in substitution for any of the above enactments:
 - (b) any primary producer, processor, transporter of animal material or product, or exporter:
-- (c) any recognised risk management programme verifier or recognised risk management programme verifying agency:
+- (c) any verifier or verifying agency:
 - (d) any other person or body having functions or duties under this Act:
 - (e) any other person or body having an involvement in 1 or more risk management programmes or food control plans whose proper performance of their functions or duties depends on the supply of the relevant information:
 - (f) any management agency that is charged with the administration of pest management plans or pathway management plans under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
@@ -5109,7 +5997,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - Section 161(5)(a)(xic): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(a)(xid): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(a)(xie): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 161(5)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)(c): amended, on 2 March 2018, by [section 158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 161(5)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 161(5)(e): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(f): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -5126,11 +6014,11 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 (1) This section applies to any of the following decisions made under this Act by a person acting under the delegated authority of the Director-General:
 
 - (a) a decision to refuse to register a risk management programme under [section 23](#DLM34356) or an amendment to a programme under [section 25](#DLM34359):
-- (b) a decision to suspend all or any operations under a risk management programme under [section 27](#DLM34363), or to deregister a programme under [section 28](#DLM34365), or to remove an animal product business or part-business from coverage of a programme under [section 28A](#DLM34368):
+- (b) a decision to suspend all or any operations under a risk management programme under [section 27](#DLM34363), or to deregister a programme under [section 28](#DLM34365), or to remove an animal product business or part of a business from coverage of a programme under [section 28A](#DLM34368):
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) a decision to refuse to register a person as an exporter under [section 56](#DLM34823):
-- (f) a decision to deregister an exporter or to suspend export operations under [section 58](#DLM34825):
+- (f) a decision to deregister an exporter under [section 58](#DLM34825):
 - (g) a decision to refuse to list an operation as a game estate under [section 65I](#DLM34869), or to delist a game estate under [section 65J](#DLM34871):
 - (h) a decision to refuse an application to recognise an agency under [section 101](#DLM4715467):
 - (i) a decision to refuse an application to recognise a person under [section 103](#DLM4715469):
@@ -5138,9 +6026,10 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - (k) a decision to exclude any members, or categories of members, from the recognition of a class under [section 105(5)](#DLM4715471):
 - (l) a decision to vary a condition of recognition under [section 111](#DLM4715478), unless the variation is made on the application of the recognised agency, the recognised person, or a member of the recognised class in accordance with the terms of that application:
 - (m) a decision to suspend, or to extend the suspension of, recognition of an agency, a person, or a class under [section 112J](#DLM4715493) or [112K](#DLM4715494):
-- (n) a decision to withdraw recognition of an agency, a person, or a class under [section 112N](#DLM4715499) or [112O](#DLM4716800).
+- (n) a decision to withdraw recognition of an agency, a person, or a class under [section 112N](#DLM4715499) or [112O](#DLM4716800):
+- (o) any decision specified by the regulations as a decision that is subject to review under this section.
 
-(2) A person who is dissatisfied with any such decision may seek a review of the decision by the Director-General or by a person designated by the Director-General who was not involved in making the original decision.
+(2) A person who is dissatisfied with any such decision may seek a review of the decision by the Director-General.
 
 (3) An application for a review must—
 
@@ -5148,7 +6037,9 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - (b) state the grounds on which it is believed that the original decision was inappropriate; and
 - (c) be provided to the Director-General within 30 days after the original decision was notified to the applicant.
 
-(4) The Director-General, or a person designated by the Director-General who was not involved in the original decision, must review the matter within 60 days, or within such extended period not exceeding a further 30 days as the Director-General or designated person may specify by notice in writing to the applicant.
+(3A) The Director-General may conduct the review personally or designate another person who was not involved in the original decision to conduct the review.
+
+(4) The Director-General or designated person must review the matter within 60 days, or within such extended period not exceeding a further 30 days as the Director-General or designated person may specify by notice in writing to the applicant.
 
 (5) For the purposes of a review, the Director-General or designated person may require the applicant to supply information additional to that contained in the application for review within a specified time. The time taken to supply any such information (or allowed for its supply, if the information is not in fact supplied) is not to be counted for the purposes of the time limits specified in subsection (4).
 
@@ -5156,14 +6047,16 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 (7) The Director-General or designated person must, as soon as practicable, notify the applicant for review of his or her decision on the review in writing, giving reasons for the decision.
 
-(8) A decision by the Director-General under this section is final, unless determined otherwise by a court of law of competent jurisdiction.
+(8) A decision by the Director-General or a designated person under this section is final, unless determined otherwise by a court of law of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
 - Section 162(1): amended, on 31 August 2012, by [section 14(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(b): substituted, on 26 September 2002, by [section 45(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148077) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 162(1)(b): amended, on 2 March 2018, by [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 162(1)(c): repealed, on 31 August 2012, by [section 14(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(d): repealed, on 31 August 2012, by [section 14(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(f): amended, on 2 March 2018, by [section 159(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 162(1)(g): added, on 26 September 2002, by [section 45(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148077) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 162(1)(h): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(i): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -5172,6 +6065,11 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - Section 162(1)(l): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(m): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 162(1)(n): inserted, on 31 August 2012, by [section 14(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443798) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 162(1)(o): inserted, on 2 March 2018, by [section 159(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 162(2): amended, on 2 March 2018, by [section 159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 162(3A): inserted, on 2 March 2018, by [section 159(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 162(4): amended, on 2 March 2018, by [section 159(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 162(8): amended, on 2 March 2018, by [section 159(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -5179,52 +6077,93 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 <a id="DLM36118"></a>
 
-#### 163 Consultation requirements for making of certain Orders in Council, specifications, etc
+#### 163 Consultation requirements for making of certain Orders in Council, regulations, and notices
 
-(1) Before making any recommendation for the making of an Order in Council or regulations under [section 9](#DLM34305) (exclusion from ambit of Act), [section 15](#DLM34321) (inclusion within requirement to have risk management programme), [section 38](#DLM34391) (regulated control schemes), [section 44](#DLM34399) (animal product standards), [section 49](#DLM34809) (inclusion within requirement for exporters to be registered), or [section 118](#DLM35725) (levies), the Minister—
+(1) Before making any recommendation for the making of an Order in Council or regulations under a provision listed in subsection (2), the Minister—
 
 - (a) must be satisfied that the Director-General has carried out consultation in accordance with subsection (3) and has advised the Minister of the results of any such consultation; and
 - (b) must take into account the results of that consultation.
 
-(2) Before setting any specifications or requirements for the purposes of any regulated control scheme or animal product standards under [section 40(1)(a) or (c)](#DLM34394) or [section 45](#DLM34800), the Director-General must consult in accordance with subsection (3) and take into account the results of that consultation.
+(1A) Before making a notice to supplement a regulation made under a provision listed in subsection (2), the Director-General must—
+
+- (a) carry out consultation in accordance with subsection (3); and
+- (b) take into account the results of that consultation.
+
+(2) The provisions referred to in subsections (1) and (1A) are as follows:
+
+- (a) [section 9](#DLM34305) (Exemptions from ambit of Act by Order in Council):
+- (b) [section 15](#DLM34321) (Certain persons may be required to have risk management programme by Order in Council):
+- (c) [section 40](#DLM34394) (Regulations about regulated control schemes):
+- (d) [section 44](#DLM34399) (Regulations may prescribe animal product standards):
+- (e) [section 49](#DLM34809), if the order is made on the ground set out in section 49(3)(a) (Registration of exporters of non-edible, etc, material or products may be required by Order in Council):
+- (f) [section 77C](#LMS18555) (Regulations relating to tracing and recall):
+- (g) [section 77F](#LMS18559) (Regulations relating to verification):
+- (h) [section 77H](#LMS18566) (Regulations and notices relating to record keeping and reporting):
+- (i) [section 118](#DLM35725) (Levies):
+- (j) [section 125E](#LMS19236) (Regulations about infringement offences):
+- (k) [section 166](#DLM36129) (Regulations).
 
 (3) The Director-General must—
 
-- (a) do everything reasonably practicable on his or her part to consult with the persons or organisations that appear to the Director-General to be representative of the interests of persons likely to be substantially affected by the making of the relevant order or regulations or the setting of the relevant specifications or requirements referred to in subsections (1) and (2); and
-- (b) in the case of a proposed Order in Council, advise the Minister of the results of any such consultation.
+- (a) do everything reasonably practicable on his or her part to consult with the persons or organisations that appear to the Director-General to be representative of the interests of persons likely to be substantially affected by the making of the relevant Order in Council, regulations, or notice; and
+- (b) in the case of a proposed Order in Council or proposed regulations, advise the Minister of the results of any such consultation.
 
 (4) The process for such consultation should, to the extent practicable in the circumstances, include—
 
-- (a) the giving of adequate and appropriate notice of the intention to make the order or set the specifications or requirements; and
+- (a) the giving of adequate and appropriate notice of the intention to make the Order in Council, regulations, or notice; and
 - (b) the provision of a reasonable opportunity for interested persons to make submissions; and
 - (c) adequate and appropriate consideration of any such submissions.
 
-(5) This section does not apply in respect of the making of any order by the Minister or the setting of any specifications or requirements by the Director-General if the Minister or Director-General considers it necessary or desirable in the public interest that the order be made, or the specifications or requirements be set, as a matter of urgency.
+(5) This section does not apply in relation to any Order in Council, regulations, or notice if the Minister or Director-General considers it necessary or desirable in the public interest that the Order in Council, regulations, or notice be made or issued as a matter of urgency.
 
-(6) A failure to comply with this section does not affect the validity of any order or regulations made or any specifications or requirements set under this Act.
+(6) A failure to comply with this section does not affect the validity of any Order in Council, regulations, or notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 163 heading: amended, on 2 March 2018, by [section 160(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(1): amended, on 2 March 2018, by [section 160(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(1A): inserted, on 2 March 2018, by [section 160(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(2): replaced, on 2 March 2018, by [section 160(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(3)(a): amended, on 2 March 2018, by [section 160(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(3)(b): amended, on 2 March 2018, by [section 160(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(4)(a): amended, on 2 March 2018, by [section 160(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(5): replaced, on 2 March 2018, by [section 160(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 163(6): replaced, on 2 March 2018, by [section 160(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM36119"></a>
 
-#### 164 Notification of certain matters
+#### 164 Notification of notices under section 167
 
-(1) This section applies to notices issued by the Director-General that are of a kind listed in [section 167](#DLM36133).
+(1) This section applies to notices issued by the Director-General under [section 167](#DLM36133) (other than notices in relation to the matters set out in [section 60](#DLM34835)).
 
 (2) Where any notice to which this section applies affects only 1 person or a small number of persons, and the identity of those persons is known, the Director-General must—
 
 - (a) notify the persons of the matter individually in accordance with [section 165](#DLM36120); and
 - (b) either—
-  - (i) supply them with a copy of the specifications, requirements, exemption, or other matter concerned; or
+  - (i) supply them with a copy of the notice; or
   - (ii) notify them where they may inspect a copy free of charge (which may include inspection by electronic means) or obtain a copy on payment of a reasonable charge.
 
-(3) Where it is not possible or practicable to notify a matter to which this section applies in accordance with subsection (2), the Director-General must—
+(3) For any other notice, the Director-General must—
 
-- (a) either publish the specifications, requirements, exemption, or other matter concerned in the *Gazette*, or notify their making or existence in the *Gazette*; and
-- (b) where the Director-General considers it practicable, cause them to be brought to the attention of persons likely to be affected by them by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
+- (a) publish the notice, or notification that it has been issued, in the *Gazette*; and
+- (b) where the Director-General considers it practicable, cause the notice to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
 
-(4) If the specifications, requirements, exemption, or other matter concerned are notified only, and not published, in the *Gazette*,—
+(4) If the notice is not published in full in the *Gazette*,—
 
 - (a) the Director-General must make copies available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines; and
 - (b) the *Gazette* notice must specify where a copy may be inspected or obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 164 heading: amended, on 2 March 2018, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 164(1): replaced, on 2 March 2018, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 164(2)(b)(i): amended, on 2 March 2018, by [section 161(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 164(3): replaced, on 2 March 2018, by [section 161(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 164(4): amended, on 2 March 2018, by [section 161(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 <a id="DLM36120"></a>
 
@@ -5283,57 +6222,197 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 </details>
 
+### Automated electronic systems
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 March 2018, by [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19587"></a>
+
+#### 165B Arrangement for system
+
+(1) The Director-General may arrange for the use of an automated electronic system to do the actions described in subsection (2) that this Act or another enactment allows or requires the persons described in subsection (3) to do for the purposes of this Act.
+
+(2) The actions are—
+
+- (a) exercising a power:
+- (b) carrying out a function:
+- (c) carrying out a duty:
+- (d) making a decision, including making a decision by—
+  - (i) analysing information that a person described in subsection (3) holds or has access to about a person, goods, or craft; and
+  - (ii) applying criteria predetermined by the Director-General to the analysis:
+- (e) doing an action for the purpose of exercising a power, carrying out a function or duty, or making a decision:
+- (f) communicating the exercising of a power, carrying out of a function or duty, or making of a decision.
+
+(3) The persons are—
+
+- (a) the Director-General:
+- (b) animal product officers:
+- (c) official assessors:
+- (d) persons designated under [section 65](#DLM34850) to issue official assurances.
+
+(4) The Director-General may make an arrangement only if satisfied that—
+
+- (a) the system has the capacity to do the action with reasonable reliability; and
+- (b) a process is available under which a person affected by an action done by the system can have the action reviewed by a person described in subsection (3) without undue delay.
+
+(5) A system used in accordance with an arrangement may include components outside New Zealand.
+
+(6) The Director-General must consult the Privacy Commissioner about including in an arrangement actions that involve the collection or use of personal information.
+
+<details><summary>Amendment history</summary>
+
+- Section 165B: inserted, on 2 March 2018, by [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19588"></a>
+
+#### 165C Effect of use of system
+
+(1) This section applies to an action done by an automated electronic system.
+
+(2) An action allowed or required by this Act done by the system—
+
+- (a) is treated as an action done properly by the appropriate person referred to in [section 165B(3)](#LMS19587); and
+- (b) is not invalid by virtue only of the fact that it is done by the system.
+
+(3) If an action allowed or required by another enactment done by the system is done in accordance with any applicable provisions in the enactment on the use of an automated electronic system, the action—
+
+- (a) is treated as an action done properly by the appropriate person referred to in [section 165B(3)](#LMS19587); and
+- (b) is not invalid by virtue only of the fact that it is done by the system.
+
+(4) If the system operates in such a way as to render the action done or partly done by the system clearly wrong, the action may be done by the appropriate person referred to in [section 165B(3)](#LMS19587).
+
+<details><summary>Amendment history</summary>
+
+- Section 165C: inserted, on 2 March 2018, by [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
 ### Regulations, notices, etc
 
 <a id="DLM36129"></a>
 
 #### 166 Regulations
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing requirements, criteria, specifications, procedures, and related matters in relation to risk management programmes and the amending and updating of risk management programmes, and to elections to operate under a risk management programme under [section 32](#DLM34376) or the registration of a food control plan as a risk management programme under [section 34](#DLM34379):
-- (b) prescribing requirements, criteria, specifications, and other related matters in respect of regulated control schemes in accordance with [section 38](#DLM34391):
-- (c) prescribing animal product standards, including criteria, specifications, and other related matters, in accordance with [section 44](#DLM34399):
-- (d) prescribing exemptions for any class of consignment, animal material or product, or person for the purposes of [section 50](#DLM34810), including prescribing conditions in respect of any such exemption and authorising the Director-General to exempt or impose conditions in relation to any consignment, animal material or product, or person of a prescribed class:
+- (a) *\[Repealed\]*
+- (aa) prescribing, in relation to risk management programmes (*see* [section 17](#DLM34328)),—
+  - (i) requirements relating to the content of programmes:
+  - (ii) other requirements relating to programmes:
+  - (iii) how programmes are to be differentiated from other information kept by operators:
+- (ab) prescribing, in relation to the registration of risk management programmes (*see* [sections 19](#DLM34341) and [20](#DLM34345)),—
+  - (i) the particulars to be shown in the register:
+  - (ii) when part only of a risk management programme may be lodged and the parts that must be lodged:
+  - (iii) information and other material that must accompany applications for registration:
+  - (iv) how accompanying information and material is to be provided to the Director-General:
+- (ac) prescribing, in relation to significant amendments to registered risk management programmes (*see* [section 25](#DLM34359)),—
+  - (i) the kinds of amendments that require registration under [section 25](#DLM34359) and those that do not:
+  - (ii) how long before a known change, event, or other matter an application for registration of an amendment to the programme must be made:
+  - (iii) information and other material that must accompany applications for registration:
+  - (iv) how accompanying information and material is to be provided to the Director-General:
+  - (v) other requirements relating to registration of significant amendments:
+- (ad) prescribing, in relation to minor amendments to registered risk management programmes (*see* [section 26](#DLM34362)),—
+  - (i) the intervals at which notification must be given to the Director-General:
+  - (ii) information and other material that must accompany a notification:
+  - (iii) other requirements relating to notification of minor amendments:
+- (ae) prescribing, in relation to the relationship between the Food Act regime and risk management plans (*see* [sections 32 to 34](#DLM34376)),—
+  - (i) when and to what extent [section 34(3)(b) or (c)](#DLM34379) does not apply:
+  - (ii) requirements for determining whether all or any classes of registered food control plans are to be subject to the verification regime of this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
+  - (iii) any other requirements relating to elections to operate under a risk management programme under [section 34](#DLM34379):
+  - (iv) matters relating to the registration of food control plans as risk management programmes:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) prescribing, in relation to exports,—
+  - (i) exemptions for any class of consignment, animal material or product, or person for the purposes of [section 48](#DLM34806):
+  - (ii) the kinds of consignments and animal material and products in relation to which the Director-General may grant exemptions under [section 50(1)](#DLM34810):
 - (e) prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under [Part 8](#DLM4715459):
 - (ea) prescribing competencies, qualifications, experience, or other requirements that must be met—
   - (i) in order for a person to be recognised as a recognised agency or a recognised person under [Part 8](#DLM4715459):
   - (ii) in order for a class of persons to be recognised as a recognised class under [Part 8](#DLM4715459):
+  - (iia) in order for an agency, a person, or a class of persons to maintain recognition:
   - (iii) by a recognised agency, recognised person, or recognised class:
   - (iv) by an official assessor:
 - (eb) prescribing performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person, a recognised class, or an official assessor when it is carrying out, its specified functions and activities:
 - (ec) prescribing any particulars that must be contained in the public register:
 - (f) prescribing procedures and requirements relating to the registration of exporters:
 - (g) prescribing procedures and requirements for applying for and obtaining official assurances, and otherwise prescribing matters in relation to official assurances:
-- (h) prescribing procedures and requirements relating to the use by persons of identification, differentiation, and security systems and devices approved or specified under [section 158](#DLM35792), including prohibitions, restrictions, and conditions on the use of such systems and devices:
-- (i) prescribing fees, charges, or levies for the purposes of this Act in accordance with the requirements for regulations made under [section 117](#DLM35723) or [118](#DLM35725), including—
-  - (i) fees or charges for applications, renewals, or related matters under this Act (for example, for applications for registration under [Part 2](#DLM34308) or [5](#DLM34802) or for applications for recognition under [Part 8](#DLM4715459)):
-  - (ii) fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing registration under [Part 2](#DLM34308) or [5](#DLM34802), for ongoing listing under [Part 6](#DLM34877), or for ongoing recognition under [Part 8](#DLM4715459)):
-- (j) prescribing records, returns, or information in relation to animal material or animal products or associated things which any person or class of persons may be required to keep or provide to the Director-General or any animal product officer or official assessor:
+- (ga) specifying persons, or classes of persons, for the purposes of the definition of regulated person in [section 77A](#LMS18553):
+- (h) prescribing requirements relating to the use of approved systems or devices (*see* [section 158(4)](#DLM35792)):
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
 - (k) *\[Repealed\]*
 - (ka) prescribing procedures and requirements for the listing of game estates:
 - (l) prescribing procedures and requirements for the listing of homekill and recreational catch service providers:
 - (m) prescribing for the purposes of [section 69](#DLM34886) classes of persons who may kill or process for reward homekill or recreational catch without requiring to be listed as homekill or recreational catch service providers:
 - (n) prescribing forms and procedures for the purposes of this Act:
 - (o) specifying matters which constitute offences for the purposes of [section 135(1)(b)](#DLM35758):
+- (oa) specifying decisions as decisions that are subject to review under [section 162](#DLM36111):
+- (ob) permitting supplementary notices to be made to supplement specified provisions of the regulations (*see* [section 167(2)(b)](#DLM36133)):
 - (p) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-(2) Regulations made under this Act may—
-
-- (a) authorise the Minister or the Director-General to issue or impose any approval, requirement, prohibition, specification, restriction, condition, direction, instruction, or order in any particular case or class of cases:
-- (b) authorise an animal product officer or official assessor to issue or impose any requirement, prohibition, condition, direction, or instruction in any particular case or class of cases:
-- (c) exempt from compliance with or from the application of any provisions of the regulations any animal material, animal product, process, operation, person, place, premises, or area, or authorise the Minister or the Director-General to grant such exemptions as the regulations may specify.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 166(1)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 166(1): amended, on 2 March 2018, by [section 163(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(a): repealed, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(aa): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(ab): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(ac): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(ad): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(ae): inserted, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(b): repealed, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(c): repealed, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(d): replaced, on 2 March 2018, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(e): replaced, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)(ea): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(ea)(iia): inserted, on 2 March 2018, by [section 163(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(eb): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)(ec): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)(i): replaced, on 31 August 2012, by [section 16(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)(ga): inserted, on 2 March 2018, by [section 163(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(h): replaced, on 2 March 2018, by [section 163(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(i): repealed, on 2 March 2018, by [section 163(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(j): repealed, on 2 March 2018, by [section 163(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(k): repealed, on 31 August 2012, by [section 16(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)(ka): inserted, on 26 September 2002, by [section 47](../2002/29-animal-products-amendment-act-2002.md#DLM148081) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 166(1)(oa): inserted, on 2 March 2018, by [section 163(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)(ob): inserted, on 2 March 2018, by [section 163(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(2): repealed, on 2 March 2018, by [section 163(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19693"></a>
+
+#### 166A Scope of regulations
+
+(1) Regulations made under this Act may do any or all of the following:
+
+- (a) authorise the Minister or Director-General to—
+  - (i) impose requirements, conditions, restrictions, or prohibitions:
+  - (ii) issue approvals, directions, instructions, or orders:
+- (b) authorise an animal product officer or official assessor to—
+  - (i) impose requirements, conditions, restrictions, or prohibitions:
+  - (ii) issue directions or instructions:
+- (c) exempt, or authorise the Minister or Director-General to exempt, any animal material, animal product, person, place, business, process, operation, activity, or other matter or thing from any provision of the regulations:
+- (d) authorise the Minister, the Director-General, or an animal product officer to decide a matter:
+- (e) confer any other discretion on the Minister, the Director-General, or an animal product officer.
+
+(2) The regulations may—
+
+- (a) apply generally, or in relation to any specified, or specified class of, animal materials, animal products, persons, places, businesses, processes, operations, activities, or other matters or things:
+- (b) make the same provision for all cases or different provisions for different cases or classes of case.
+
+(3) If a provision of this Act permits regulations to prescribe requirements, the regulations may prescribe requirements, specifications, criteria, procedures, conditions, or other matters of a similar kind.
+
+<details><summary>Amendment history</summary>
+
+- Section 166A: inserted, on 2 March 2018, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -5341,62 +6420,54 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 #### 167 Notices
 
-(1) The Director-General may from time to time issue notices for the following purposes:
+(1) The Director-General may issue notices under this subsection to do anything that a provision of this Act permits to be done by notice under this subsection.
 
-- (a) exempting under [section 14](#DLM34318) any animal product producer or processor from the requirement to operate under a risk management programme:
-- (b) setting specifications in relation to risk management programmes for the purposes of [sections 17](#DLM34328) and [34](#DLM34379):
-- (ba) specifying for the purposes of [section 24(3)](#DLM34357) the circumstances that will not be treated as involving a change in the operator of a registered risk management programme:
-- (c) specifying matters in relation to the amendment of risk management programmes under [section 25](#DLM34359), including specifying the kinds of changes that do not constitute an amendment requiring registration, and specifying the amount of notice of a future amendment that may be required:
-- (d) specifying matters in relation to the updating of risk management programmes under [section 26](#DLM34362):
-- (e) notifying requirements in relation to the termination of contracts with recognised risk management programme verifiers or recognised risk management programme verifying agencies under [section 112Y](#DLM4716814):
-- (f) setting specifications for the purposes of, or imposing, a regulated control scheme for overseas market access purposes under [section 40(1)(b)](#DLM34394):
-- (g) setting specifications under a regulated control scheme in accordance with section 40:
-- (h) setting specifications and providing for matters of detail in relation to animal product standards in accordance with [section 45](#DLM34800):
-- (i) exempting under [section 50](#DLM34810) any particular consignment or animal material or product or person, or class of consignments, animal material or products, or persons, from the export requirements of [Part 5](#DLM34802):
-- (j) specifying particulars to be shown on the register of exporters under [section 53(c)](#DLM34817):
-- (ja) specifying under [section 60](#DLM34835) requirements that must be met in relation to animal material or product intended for export:
-- (jb) notifying any exemption under [section 60B](#DLM34839) from the requirements of any food standard:
-- (k) setting specifications in relation to the issue and control of official assurances under [section 62](#DLM34845):
-- (l) specifying matters in relation to the obtaining of official assurances under [section 63](#DLM34846):
-- (la) specifying species, kinds, or description of animals to be treated as game estate for the purposes of [section 65B](#DLM34855):
-- (lb) specifying other particulars to be shown in the register of game estates kept under [section 65F](#DLM34863):
-- (lc) for the purposes of [sections 67(2)](#DLM34880), [68(2)](#DLM34884), and [69(3)](#DLM34886), imposing conditions in respect of the sale or disposal to renderers of any parts of a homekill or recreational catch product:
-- (ld) requiring the making of declarations under [section 81A](#DLM35209), and specifying matters in relation to the declarations:
-- (m) specifying requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under [Part 8](#DLM4715459):
-- (maa) specifying competencies, qualifications, experience, or other requirements that must be met—
-  - (i) in order for a person to be recognised as a recognised agency or a recognised person under [Part 8](#DLM4715459):
-  - (ii) in order for a class of persons to be recognised as a recognised class under [Part 8](#DLM4715459):
-  - (iii) by a recognised agency, recognised person, or recognised class:
-  - (iv) by an official assessor:
-- (maab) specifying performance standards or other requirements that must be met by a recognised agency when it is managing or carrying out, or a recognised person, a recognised class, or an official assessor when it is carrying out, its specified functions and activities:
-- (ma) specifying the value to be attributed to any component of a formula of a kind referred to in [section 117(4A)](#DLM35723) that determines fees or charges:
-- (n) notifying, and setting specifications in relation to, identification and differentiation systems and security devices specified or approved under [section 158](#DLM35792) for the purposes of this Act:
-- (o) specifying records and other information to be kept and returns to be made by any person for the purposes of [section 159](#DLM35796).
-- (p) *\[Repealed\]*
-- (q) *\[Repealed\]*
+(2) The Director-General may issue notices under this subsection to prescribe matters,—
 
-(2) Any notice under subsection (1) must be notified in accordance with [section 164](#DLM36119).
+- (a) if a provision of this Act refers to regulations and supplementary notices (for example by requiring something to be done in accordance with regulations and any supplementary notice), to supplement those regulations; or
+- (b) if the regulations permit supplementary notices to be made to supplement provisions of the regulations, to supplement those provisions of the regulations.
 
-(3) A notice made under subsection (1)(ma) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) The Director-General must not issue a notice under subsection (2) unless satisfied that the notice—
+
+- (a) sets out matters of detail to elaborate on matters provided for in the regulations; or
+- (b) sets out procedures, methodologies, forms, or other matters of an administrative nature relating to matters provided for in the regulations; or
+- (c) sets out how requirements imposed by the regulations may or must be met; or
+- (d) otherwise supplements matters of general principle set out in the regulations.
+
+(4) If a provision of this Act requires the Minister to be satisfied of any matter before recommending the making of regulations, the Director-General may not issue a notice under subsection (2) to supplement those regulations unless the Director-General is satisfied of that matter.
+
+(5) A notice may—
+
+- (a) apply generally, or in relation to any specified, or specified class of, animal materials, animal products, persons, businesses, activities, or other matters or things:
+- (b) make the same provision for all cases or different provisions for different cases or classes of case:
+- (c) impose any conditions, restrictions, or prohibitions.
+
+(6) A notice issued under this section (other than one in relation to the matters set out in [section 60](#DLM34835)) must be notified in accordance with [section 164](#DLM36119).
+
+(7) If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
 
 <details><summary>Amendment history</summary>
 
-- Section 167(1)(ba): inserted, on 26 September 2002, by [section 48(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(e): replaced, on 31 August 2012, by [section 17(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(ja): inserted, on 26 September 2002, by [section 48(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(ja): amended, on 20 September 2007, by [section 4](../2007/39-animal-products-amendment-act-2007.md#DLM968001) of the Animal Products Amendment Act 2007 (2007 No 39).
-- Section 167(1)(jb): inserted, on 1 June 2005, by [section 26](../2005/26-animal-products-amendment-act-2005.md#DLM338091) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 167(1)(la): inserted, on 26 September 2002, by [section 48(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(lb): inserted, on 26 September 2002, by [section 48(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(lc): inserted, on 26 September 2002, by [section 48(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(ld): inserted, on 26 September 2002, by [section 48(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(m): replaced, on 31 August 2012, by [section 17(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(maa): inserted, on 31 August 2012, by [section 17(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(maab): inserted, on 31 August 2012, by [section 17(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(ma): inserted, on 26 September 2002, by [section 48(4)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(p): repealed, on 31 August 2012, by [section 17(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(q): repealed, on 31 August 2012, by [section 17(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 167: replaced, on 2 March 2018, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19703"></a>
+
+#### 167A Application of Legislation Act 2012 to notices
+
+(1) The following notices issued under [section 167(1)](#DLM36133) are neither disallowable instruments nor legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act:
+
+- (a) a notice issued for the purposes of [section 38(2)(b)](#DLM34391) or [60](#DLM34835):
+- (b) a notice that—
+  - (i) is issued for the purposes of [section 14](#DLM34318), [24](#DLM34357), [50](#DLM34810), [81A](#DLM35209), or [112Y](#DLM4716814); and
+  - (ii) applies only to a particular named person.
+
+(2) Any other notice issued under [section 167(1)](#DLM36133), and any notice issued under section 167(2), is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 167A: inserted, on 2 March 2018, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
 
@@ -5419,10 +6490,56 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 (5) If any amendment to material incorporated by reference under this section (other than to any standard work of reference) is made, that amendment does not take effect until the date specified for that purpose by the Director-General by notification in the *Gazette*.
 
-(6) The Director-General must—
+(6) A **standard work of reference** is a work of reference that the Director-General considers is accepted internationally or by an industry as a standard one to refer to on its subject matter. An example is the *Codex Alimentarius*.
 
-- (a) make available for inspection free of charge, at the head office of the Ministry and at such other places as the Director-General determines as necessary or appropriate, copies of all material incorporated in an instrument by reference under this section; and
-- (b) either make copies of such material available for purchase, at reasonable cost, or advise where copies of the material may be obtained.
+<details><summary>Amendment history</summary>
+
+- Section 168(6): replaced, on 2 March 2018, by [section 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19777"></a>
+
+#### 168A Availability and proof of material incorporated by reference
+
+(1) If material (other than a standard work of reference) is incorporated by reference in an instrument under [section 168](#DLM36143), a copy of the material and any amendment to the material must be—
+
+- (a) certified as a correct copy of the material by the Director-General; and
+- (b) retained by the Director-General.
+
+(2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the instrument of that material.
+
+(3) The Director-General must—
+
+- (a) make copies of all material incorporated in an instrument by reference available for inspection, free of charge, at the head office of the Ministry and at other places that the Director-General determines are appropriate; and
+- (b) make copies of the material available, free of charge, on an Internet site maintained by or on behalf of the Ministry; and
+- (c) either make copies of the material available for purchase, at reasonable cost, or advise where copies of the material may be obtained.
+
+(4) The Director-General may comply with subsection (3)(b) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry to a copy of the material that is available, free of charge, on an Internet site maintained by or on behalf of someone else.
+
+(5) The Director-General is not required to comply with subsection (3)(b) or (c) if doing so would infringe copyright in the material or be inconsistent with any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 168A: inserted, on 2 March 2018, by [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS20040"></a>
+
+#### 168B Application of Legislation Act 2012 to incorporating instruments and incorporated material
+
+(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in an instrument under [section 168](#DLM36143) or to an amendment to that material.
+
+(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to an instrument that incorporates material by reference.
+
+(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in an instrument to be presented to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 168B: inserted, on 2 March 2018, by [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
 
 ### Repeals, amendments, and transitional provisions
 
@@ -5450,6 +6567,128 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 </details>
 
+<a id="LMS19824"></a>
+
+## Schedule 1 Transitional, savings, and related provisions relating to amending Acts
+
+[s 6C](#LMS17441)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 2 March 2018, by [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+</details>
+
+<a id="LMS19823"></a>
+
+## Part 1 Provisions relating to Food Safety Law Reform Act 2018
+
+<a id="LMS19809"></a>
+
+#### 1 Operator of existing RMP to provide information now required with application to register programme
+
+(1) The Director-General may, by notice under [section 167(1)](#DLM36133), require operators of existing RMPs to provide all or part of the additional information to the Director-General in the manner and within the period specified in the notice.
+
+(2) The operator must provide the information as required by the notice.
+
+(3) If the operator fails to do so, the Director-General may—
+
+- (a) suspend operations under the existing RMP in accordance with [section 27](#DLM34363); or
+- (b) remove the existing RMP from the register in accordance with [section 28](#DLM34365).
+
+(4) For the purposes of subclause (3), [sections 27(1)(c)](#DLM34363) and [28(1)(ba)](#DLM34365) are to be read as including a reference to suspension or removal under this clause.
+
+(5) This clause is repealed on the date that is 2 years after the commencement date.
+
+(6) In this clause,—
+
+**additional information** means information or material that the operator of the existing RMP—
+
+- (a) has not provided to the Director-General; and
+- (b) would have been required by [section 20](#DLM34345) to provide with an application for registration of the existing RMP had the application been made on the day on which the relevant notice under subclause (1) was issued
+
+**commencement date** means the date on which [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 comes into force
+
+**existing RMP** means a risk management programme that was registered before the commencement date.
+
+2022-03-01
+
+[Animal Products Act 1999](#DLM33501)
+
+refer s 1(5) above — (1)(6) commencement date means the date on which section 73 of the Food Safety Law Reform Act 2018 (2018 No 3)— comes into force 2 years after assent or by OIC and clause 1(5) is repealed 2 years after that. If section 73 does come into force by OIC, this date will need to be changed. Sara is going to add a comment line under the commencement section of the Food Safety Law Reform Act 2018 to alert the compiler to change the date here if the commencement order brings into force section 73 any earlier. (Doreen 13 March 2017).
+
+### Saving of notices issued by Director-General
+
+<a id="LMS19819"></a>
+
+#### 2 Interpretation
+
+In this clause and [clauses 3 to 5](#LMS19820),—
+
+**4-year date** means the date that is 4 years after the commencement date
+
+**commencement date** means the date on which [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 comes into force
+
+**existing notice** means a notice that was issued by the Director-General under this Act and was in force immediately before the commencement date
+
+**new section 167** means [section 167](#DLM36133) as inserted by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018.
+
+<a id="LMS19820"></a>
+
+#### 3 Saving of notices where empowering provisions continued or replaced
+
+(1) This clause applies to an existing notice (a **continuing notice**) that—
+
+- (a) was made only under 1 or more of the following:
+  - (i) [section 167(1)(a)](#DLM36133) (for [section 14](#DLM34318)):
+  - (ii) [section 167(1)(f)](#DLM36133) (for [sections 38](#DLM34391) and [40](#DLM34394)):
+  - (iii) [section 167(1)(i)](#DLM36133) (for [section 50](#DLM34810)):
+  - (iv) [section 167(1)(j)](#DLM36133) (for [section 53](#DLM34817)):
+  - (v) [section 60](#DLM34835) or [167(1)(ja)](#DLM36133) (for [sections 60](#DLM34835) and [60A](#DLM34837)):
+  - (vi) [section 167(1)(jb)](#DLM36133) (for [section 60B](#DLM34839)):
+  - (vii) [section 167(1)(k) or (l)](#DLM36133) (for [sections 62](#DLM34845), [63](#DLM34846), and [64](#DLM34848)):
+  - (viii) [section 167(1)(ld)](#DLM36133) (for [section 81A](#DLM35209)):
+  - (ix) [section 167(1)(ma)](#DLM36133) (for [section 117(4A)](#DLM35723)):
+  - (x) [section 167(1)(n)](#DLM36133) (for [section 158](#DLM35792)):
+  - (xi) [section 167(1)(o)](#DLM36133) (for [section 159](#DLM35796)); or
+- (b) is declared by Order in Council under [clause 5](#LMS19822) to be a continuing notice.
+
+(2) A continuing notice continues in force as if it were a notice issued under new [section 167(1) or (2)](#DLM36133) (as the case requires) for the purposes of,—
+
+- (a) if the provision for the purposes of which it was made remains in force (with or without modifications), that provision; or
+- (b) otherwise, the provision of the Act that, with or without modification, replaces or corresponds to the provision for the purposes of which it was made.
+
+(3) A continuing notice may be amended or revoked as if it were a notice issued under new [section 167(1) or (2)](#DLM36133) (as the case requires).
+
+<a id="LMS19821"></a>
+
+#### 4 Transitional arrangement for other notices
+
+(1) This clause applies in relation to an existing notice that is not a continuing notice.
+
+(2) Until the 4-year date, a notice to which this clause applies—
+
+- (a) continues in force as if—
+  - (i) it were a notice issued under new [section 167(1) or (2)](#DLM36133) (as the case requires); and
+  - (ii) the provision for the purposes of which it was made had not been amended or repealed by [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018; and
+- (b) may be amended or revoked by the Director-General by notice under [section 167](#DLM36133) as in force immediately before the commencement date as if [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 had not commenced; and
+- (c) may be revoked by the Director-General by notice under new [section 167](#DLM36133) or by the regulations.
+
+(3) On the 4-year date, any notice to which this clause applies that remains in force is revoked.
+
+<a id="LMS19822"></a>
+
+#### 5 Order in Council declaring notices to be continuing notices
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare an existing notice, or a class of existing notices, to be a continuing notice or notices for the purposes of [clause 3](#LMS19820).
+
+(2) The Minister may not recommend the making of an order under this clause unless satisfied that, for each notice to which the order applies, there is an enactment in this Act as amended by the [Food Safety Law Reform Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)—
+
+- (a) that, with or without modification, replaces or corresponds to the enactment under which the notice was made; and
+- (b) under which the notice could be made.
+
+(3) An Order in Council cannot be made under this clause on or after the 4-year date.
+
 <a id="DLM36149"></a>
 
 ## Schedule
@@ -5468,17 +6707,25 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 see section 2
 
+<a id="LMS17309"></a>
+
 #### 1 Title
 
 This Act is the [Animal Products Amendment Act 2012](../2012/59-animal-products-amendment-act-2012.md#DLM4443702).
+
+<a id="LMS17310"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS17311"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Animal Products Act 1999.
+
+<a id="LMS17312"></a>
 
 #### 18 Transitional provision for agencies or persons recognised under principal Act
 
@@ -5500,6 +6747,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Food Safety Law Reform Act 2018 (2018 No 3): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -5510,7 +6759,7 @@ Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-st
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
-Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [sections 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) and [18(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843)
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [sections 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839), [18(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -5524,15 +6773,9 @@ National Animal Identification and Tracing Act 2012 (2012 No 2): [section 75](..
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-[Animal Products Amendment Act 2010](../2010/47-animal-products-amendment-act-2010.md#DLM3039700) (2010 No 47)
-
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
-Dairy Industry Restructuring Amendment Act 2007 (2007 No 107): [section 22](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063018)
-
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
-[Animal Products Amendment Act 2007](../2007/39-animal-products-amendment-act-2007.md#DLM967994) (2007 No 39)
 
 [Animal Products Amendment Act 2005](../2005/26-animal-products-amendment-act-2005.md#DLM338029) (2005 No 26)
 
