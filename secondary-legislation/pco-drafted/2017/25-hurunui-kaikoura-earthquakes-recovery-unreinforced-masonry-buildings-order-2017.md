@@ -10,7 +10,9 @@ gazetted: "2017-02-27"
 
 # Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/25/en/2017-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/25/en/2018-03-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 March 2018
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 27th day of February 2017
 
 Present:<br>The Right Hon Bill English presiding in Council
 
-This order is made under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of the Hurunui/Kaikōura Earthquakes Recovery Act 2016—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
+
+This order is made under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of the [Hurunui/Kaikōura Earthquakes Recovery Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the joint recommendation of the relevant Ministers made in accordance with [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of that Act.
@@ -92,7 +100,7 @@ This Part modifies provisions of the [Building Act 2004](../../../act/public/200
 
 #### 7 Classification of dangerous street-facing unreinforced masonry buildings
 
-(1) This clause modifies [sections 121](../../../act/public/2004/72-building-act-2004.md#DLM306896), [122](../../../act/public/2004/72-building-act-2004.md#DLM306897), and 133AB of the Building Act.
+(1) This clause modifies [sections 121](../../../act/public/2004/72-building-act-2004.md#DLM306896), [122](../../../act/public/2004/72-building-act-2004.md#DLM306897), and [133AB](../../../act/public/2004/72-building-act-2004.md#DLM7333573) of the Building Act.
 
 (2) A building is also **dangerous** for the purposes of the Building Act if—
 
@@ -150,6 +158,23 @@ This Part modifies provisions of the [Building Act 2004](../../../act/public/200
 
 (2) [Section 128A](../../../act/public/2004/72-building-act-2004.md#DLM5769524) applies to a person who fails to comply with a notice issued in respect of a dangerous street-facing unreinforced masonry building that is given to that person under [section 125(2)](../../../act/public/2004/72-building-act-2004.md#DLM307301) of the Building Act (as modified by [clause 9](#DLM7117326)).
 
+(3) However, it is a defence if a person referred to in subclause (2) proves, in respect of the offence under [section 128A](../../../act/public/2004/72-building-act-2004.md#DLM5769524), that—
+
+- (a) the person has taken reasonable steps towards complying with the notice within 1 year of the date on which the notice is issued; and
+- (b) the work required to be carried out on the dangerous street-facing unreinforced masonry building under the notice has been completed within 18 months of the date on which the notice is issued.
+
+(4) In this order, a person is treated as having taken **reasonable steps towards complying with the notice** only if—
+
+- (a) the design of the building work required under the notice has been, or is being, carried out or reviewed by a chartered professional engineer; and
+- (b) a programme of work is available to the territorial authority for inspection that shows that the building work required under the notice will be completed within 18 months of the date on which the notice is issued.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(3): inserted, on 9 March 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/33-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-amendment.md) of the Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018 (LI 2018/33).
+- Clause 10(4): inserted, on 9 March 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/33-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-amendment.md) of the Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018 (LI 2018/33).
+
+</details>
+
 <a id="DLM7117362"></a>
 
 #### 11 Measures to avoid immediate danger
@@ -165,6 +190,22 @@ This Part modifies provisions of the [Building Act 2004](../../../act/public/200
 (1) This clause modifies [sections 131 to 132A](../../../act/public/2004/72-building-act-2004.md#DLM307308) of the Building Act.
 
 (2) A territorial authority is not required to review or amend its dangerous building policy, in respect of dangerous street-facing unreinforced masonry buildings that become dangerous buildings for the purposes of the Building Act, only as a result of this order.
+
+<a id="LMS20307"></a>
+
+#### 12A Time limit for filing charging document
+
+(1) This clause modifies [section 378](../../../act/public/2004/72-building-act-2004.md#DLM309030) of the Building Act.
+
+(2) This clause applies to the limitation period in respect of an offence to which [clause 10](#DLM7117359) applies if the person has taken reasonable steps towards complying with the notice within 1 year of the date on which the notice is issued.
+
+(3) The limitation period ends on the date that is 12 months after the date when the matter giving rise to the charge first became known, or should have become known, to any of the persons referred to in [section 378(a) to (d)](../../../act/public/2004/72-building-act-2004.md#DLM309030).
+
+<details><summary>Amendment history</summary>
+
+- Clause 12A: inserted, on 9 March 2018, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/33-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-amendment.md) of the Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018 (LI 2018/33).
+
+</details>
 
 <a id="DLM7117321"></a>
 
@@ -316,6 +357,10 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018**
+
 **This note is not part of the order, but is intended to indicate its general effect.**
 
 This order is made under the [Hurunui/Kaikōura Earthquakes Recovery Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) (the **Recovery Act**) and its effect is temporary. It comes into effect on 28 February 2017 and is revoked on 31 March 2018. The Recovery Act enables orders to be made that grant exemptions from, modify, or extend the provisions of certain enactments. (For simplicity, a reference, in this statement of reasons, to the modification of provisions of an enactment includes the granting of an exemption from, and the extension of, the provisions of the enactment.)
@@ -383,7 +428,7 @@ Some of the other effects of *[clauses 7](#DLM7117303) and [8](#DLM7117316)* are
 
 *[Clause 12](#DLM7117366)* modifies [sections 131 to 132A](../../../act/public/2004/72-building-act-2004.md#DLM307308) of the Building Act so that a territorial authority is not required to review or amend its dangerous building policy in respect of buildings affected by this order. This will enable building owners to be notified promptly of the securing requirements without requiring a territorial authority to have to first consult with its community on an amendment to the dangerous building policy.
 
-*[Clause 13](#DLM7117321)* provides that a building consent is not needed for work required under this order except as stated in that clause. Work to demolish all or a part of a building affected by this order will require a building consent unless the work to remove a building element falls within existing exemptions in [Schedule 1](../../../act/public/2004/72-building-act-2004.md#DLM5770964) of the Building Act.
+*[Clause 13](#DLM7117321)* provides that a building consent is not needed for work required under this order except as stated in that clause. Work to demolish all or a part of a building affected by this order will require a building consent unless the work to remove a building element falls within existing exemptions in Schedule 1 of the Building Act.
 
 #### Relevant Minister’s reasons
 
@@ -451,6 +496,10 @@ The controls are—
 - the Ministry of Business, Innovation, and Employment will provide information on how owners of heritage buildings can consider heritage values when managing their considerations more widely:
 - Heritage New Zealand Pouhere Taonga has been consulted on the proposals in this order in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of the Recovery Act.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
+
+- **Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018**
+
 **Regulatory impact statement**
 
 The regulatory impact analysis requirements apply to this proposal but have not been met, due to the time frame for consideration. The order will be subject to a post-implementation review.
@@ -459,4 +508,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 27 February 2017.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Order 2017 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/33-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-amendment.md) (LI 2018/33)
