@@ -9,9 +9,9 @@ assent: "1953-11-25"
 
 # Designs Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2018-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 14 March 2018
 
 **Assent:** 26 November 1953
 
@@ -1170,7 +1170,7 @@ Registered Designs Act 1949 s 33 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 43(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -1337,9 +1337,17 @@ This Act shall be in force in Tokelau.
 
 #### 51 Saving
 
-Nothing in this Act shall be construed as authorizing or requiring the Commissioner to register a design the use of which would, in his opinion, be contrary to law or morality.
+(1) Nothing in this Act shall be construed as authorizing or requiring the Commissioner to register a design the use of which would, in his opinion, be contrary to law or morality.
+
+(2) However, the Commissioner may register a design even if its use is restricted or prohibited under the [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190).
 
 1939 No 26 s 71; Registered Designs Act 1949 s 43(1) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2): inserted, on 14 March 2018, by [section 21(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821054) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
 
 <a id="DLM282002"></a>
 
@@ -1409,7 +1417,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 5](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962205)
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 5](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962205)
+
+Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43): [section 21](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821054)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
