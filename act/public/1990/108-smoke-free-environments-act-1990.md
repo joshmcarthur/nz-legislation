@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2018-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 14 March 2018
 
 **Assent:** 28 August 1990
 
@@ -137,6 +137,8 @@ Title
   - (i) a seller whose business is or includes offering the product for sale (whether by retail or wholesale); and
   - (ii) a person (whether the purchaser or a person acting on the purchaser's behalf) who is at a distance from the seller's place of business; and
 - (b) contains a term providing for the product to be delivered by or on behalf of the seller to, or to a place or person chosen by, the purchaser
+
+**large retailer**, in relation to a person that is alleged to have committed an offence in a certain accounting period, means a retailer whose total turnover in the prior accounting period exceeded $50 million (as accounting period and turnover are defined by [section 2(1)](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986, except that in those definitions body corporate is to be read as any retailer)
 
 **licensed premises** means any premises, or any part of any premises, on which alcohol is sold pursuant to a licence under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)
 
@@ -319,6 +321,7 @@ and **advertise** has a corresponding meaning
 - Section 2(1) **hospital care institution**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **internal area**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **Internet sale**: inserted, on 23 July 2012, by [section 7(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 2(1) **large retailer**: inserted, on 14 March 2018, by [section 4](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821016) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 2(1) **licensed premises**: replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **managers**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **manufacturer**: amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -374,15 +377,21 @@ This Act shall bind the Crown.
 (1) The purposes of this Act are, in general, as follows:
 
 - (a) to reduce the exposure of people who do not themselves smoke to any detrimental effect on their health caused by smoking by others; and
-- (b) to regulate and control the marketing, advertising, and promotion of tobacco products, whether directly or through the sponsoring of other products, services, or events; and
+- (b) to regulate and control the marketing, advertising, and promotion of tobacco products (whether directly, including through the appearance of tobacco products and packages, or through the sponsoring of other products, services, or events) in order to improve public health by—
+  - (i) discouraging people from taking up smoking or using tobacco products; and
+  - (ii) encouraging people to quit smoking and to stop using tobacco products; and
+  - (iii) discouraging people who have quit smoking, or who no longer use tobacco products, from resuming smoking or tobacco use; and
+  - (iv) reducing people's exposure to smoke from tobacco products; and
 - (c) to monitor and regulate the presence of harmful constituents in tobacco products and tobacco smoke; and
-- (d) to establish a Health Sponsorship Council.
+- (d) to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
 
 (2) Subsection (1) does not limit or affect the particular purposes, stated in [sections 4](#DLM223921) and [21](#DLM223984), of Parts 1 and 2.
 
 <details><summary>Amendment history</summary>
 
 - Section 3A: inserted, on 23 July 2011, by [section 8](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3640007) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 3A(1)(b): replaced, on 14 March 2018, by [section 5(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821019) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 3A(1)(d): replaced, on 14 March 2018, by [section 5(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821019) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
@@ -934,6 +943,11 @@ The purpose of this Part is—
   - (i) imposing controls on the marketing, advertising, or promotion of tobacco products and their association through sponsorship with other products and events; and
   - (ii) requiring health messages and other information to be displayed on, or included with, packages containing tobacco products, and on automatic vending machines; and
   - (iii) prohibiting the sale of toy tobacco products to people younger than 18 years; and
+- (aa) to require the standardised appearance of tobacco products and packages (including messages and information) for tobacco products in order to—
+  - (i) reduce the appeal of smoking and tobacco products, particularly for young people; and
+  - (ii) further reduce any social and cultural acceptance and approval of smoking and tobacco products; and
+  - (iii) make warning messages and images more noticeable and effective; and
+  - (iv) reduce the likelihood of consumers acquiring false perceptions about the harmful effects of tobacco products; and
 - (b) to reduce some of the harmful effects of tobacco products on the health of users by monitoring and regulating the presence of harmful substances in the products and in tobacco smoke; and
 - (c) to facilitate the harmonisation of the laws of New Zealand and Australia relating to the labelling of tobacco products (including, without limitation, requirements relating to the display of health messages).
 
@@ -941,6 +955,7 @@ The purpose of this Part is—
 
 - Section 21: substituted, on 29 July 1997, by [section 6](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409919) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 21(a)(iii): added, on 11 December 2003, by [section 15](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235562) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 21(aa): inserted, on 14 March 2018, by [section 6](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821020) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
@@ -1081,11 +1096,16 @@ Nothing in [section 22(1)](#DLM223988) applies to any of the following:
 
 #### 24 Use of trade marks, etc, on goods other than tobacco products, or in relation to sponsored events
 
+(1AA) In this section, **non-tobacco article** means an article that is not—
+
+- (a) a tobacco product; or
+- (b) a package or container in which a tobacco product is sold or shipped.
+
 (1) No person shall use, otherwise than in a private capacity, a tobacco product trade mark—
 
-- (a) on any article other than a tobacco product or a package or container in which a tobacco product is sold or shipped; or
+- (a) on any non-tobacco article; or
 - (b) for the purpose of advertising or identifying to the public—
-  - (i) any article other than a tobacco product; or
+  - (i) any non-tobacco article; or
   - (ii) any service, activity, or event; or
   - (iii) any scholarship, fellowship, or other educational benefit,—
 
@@ -1093,13 +1113,13 @@ even though that person would be, but for this Act, entitled to use the trade ma
 
 (2) Where a trade mark includes the company name, or part of the company name, of a manufacturer, importer, or distributor in New Zealand of any tobacco product, no person shall, otherwise than in a private capacity, use that company name for the purpose of advertising or identifying to the public—
 
-- (a) any article other than a tobacco product; or
+- (a) any non-tobacco article; or
 - (b) any service, activity, or event; or
 - (c) any scholarship, fellowship, or other educational benefit,—
 
 even though that person would be, but for this Act, entitled to use that trade mark or company name for that purpose.
 
-(3) No person shall distribute, sell, or offer or expose for sale any article, other than a tobacco product or a package or container in which a tobacco product is sold or shipped, that bears a trade mark of a tobacco product that is sold in New Zealand.
+(3) No person shall distribute, sell, or offer or expose for sale any non-tobacco article that bears a trade mark of a tobacco product that is sold in New Zealand.
 
 (4) Nothing in subsections (1) to (3) shall apply to a trade mark or company name that, during the year ending with 31 March 1990, was applied to tobacco products and other articles sold at retail in New Zealand if the estimated retail value of those other articles sold during that year exceeded one-quarter of the estimated retail value of those tobacco products sold during that year.
 
@@ -1107,6 +1127,16 @@ even though that person would be, but for this Act, entitled to use that trade m
 
 - (a) was in use in New Zealand for that purpose before 17 May 1990; or
 - (b) was in use for that purpose at any time before that trade mark or company name was first used, in New Zealand, for application to, or in connection with, any tobacco product or smoking accessory.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1AA): inserted, on 14 March 2018, by [section 7(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821021) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 24(1)(a): replaced, on 14 March 2018, by [section 7(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821021) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 24(1)(b)(i): replaced, on 14 March 2018, by [section 7(3)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821021) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 24(2)(a): replaced, on 14 March 2018, by [section 7(4)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821021) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 24(3): amended, on 14 March 2018, by [section 7(5)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821021) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
 
 <a id="DLM223999"></a>
 
@@ -1285,7 +1315,13 @@ purchases or attempts to purchase any tobacco product.
 
 (2) No person shall import for sale, sell, pack, or distribute any tobacco product labelled or otherwise described as suitable for chewing, or for any other oral use (other than smoking).
 
-### Sale and labelling
+### Sale and messages and information
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 14 March 2018, by [section 8](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821023) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
 
 <a id="DLM4613641"></a>
 
@@ -1472,30 +1508,26 @@ Every person who offers a tobacco product or herbal smoking product for sale (by
 
 **cigarette** includes the tobacco product commonly known as a cigarillo
 
-**loose cigarettes** means cigarettes that are not contained in a package
-
 **loose tobacco** means—
 
 - (a) tobacco prepared for smoking in hand-rolled cigarettes:
 - (b) pipe tobacco.
 
-(2) No person may—
-
-- (a) sell by retail; or
-- (b) offer for sale by retail—
-
-loose cigarettes in amounts of fewer than 20 cigarettes.
+(2) *\[Repealed\]*
 
 (3) No manufacturer, importer, distributor, or retailer may sell or offer for sale—
 
 - (a) cigarettes in a package that contains fewer than 20 cigarettes; or
 - (b) loose tobacco in a package that contains less than 30 grams of loose tobacco.
 
-(4) Nothing in subsection (2) or subsection (3)(a) applies in respect of cigars (other than cigarillos).
+(4) Nothing in subsection (3)(a) applies in respect of cigars (other than cigarillos).
 
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 29 July 1997, by [section 9](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409923) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 30A(1) **loose cigarettes**: repealed, on 14 March 2018, by [section 9(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821025) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 30A(2): repealed, on 14 March 2018, by [section 9(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821025) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 30A(4): amended, on 14 March 2018, by [section 9(3)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821025) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
@@ -1515,20 +1547,49 @@ No manufacturer or importer may offer for sale or export any tobacco product or 
 
 </details>
 
+<a id="LMS21954"></a>
+
+#### 31A Standardised packaging of tobacco products
+
+(1) A tobacco product—
+
+- (a) must comply with regulations under this Part; and
+- (b) if sold or offered for sale,—
+  - (i) must be contained in a package; and
+  - (ii) must be packaged in a quantity that complies with regulations under this Part.
+
+(2) The package for a tobacco product—
+
+- (a) must comply with [section 32(1)](#DLM224335) (which relates to messages and information); and
+- (b) other than part of the package that is wrapping or lining, may display the brand or company name for the product, but only in accordance with regulations under this Part; and
+- (c) must comply with regulations under this Part in all other respects.
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 14 March 2018, by [section 10](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821026) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
+
 <a id="DLM224335"></a>
 
-#### 32 Labelling and health messages for tobacco products
+#### 32 Messages and information required for tobacco products
 
-(1) A manufacturer, importer, distributor, or retailer must not sell a tobacco product or offer a tobacco product for sale unless—
+(1) The package for a tobacco product must comply with the following requirements:
 
-- (a) the package containing it displays, in accordance with regulations under this Part, as many of the following things as the regulations require:
-  - (i) a message relating to the effects of its use on health:
+- (a) the package must display, in accordance with regulations under this Part, as many of the following things as the regulations require:
+  - (i) a message relating to—
+    - (A) the harmful health, social, cultural, or economic effects, or other harmful effects, of using the product:
+    - (B) the beneficial effects of stopping the use of the product or of not using the product:
   - (ii) a list of the harmful constituents of the product:
-  - (iii) if the tobacco product is intended for smoking, a list of the harmful constituents, and their respective quantities, present in the smoke:
-  - (iv) whether as part of or in addition to any message relating to the effects of its use on health, a photograph or picture intended to have effect as a warning relating to the effects of its use on health; and
-- (b) if the regulations so require, there is placed inside the package with the product a leaflet containing—
-  - (i) information (prescribed by the regulations for tobacco products generally, or tobacco products of a class to which the product belongs) relating to the effects of the use of the product on health; and
-  - (ii) if the tobacco product is intended for smoking, as much of the following information (stated, as the regulations may require, by reference to the class of tobacco product to which it belongs, or its brand as a tobacco product of any class or variant of a brand of a tobacco product of any class) as the regulations require:
+  - (iii) if the product is intended for smoking, a list of the harmful constituents, and their respective quantities, present in the smoke:
+  - (iv) whether as part of or in addition to any message about effects, a photograph or picture relating to—
+    - (A) the harmful health, social, cultural, or economic effects, or other harmful effects, of using the product:
+    - (B) the beneficial effects of stopping the use of the product or of not using the product; and
+- (b) if required by the regulations, the package must contain a leaflet with—
+  - (i) information (prescribed by the regulations for tobacco products generally, or tobacco products of a class to which the product belongs) relating to—
+    - (A) the harmful health, social, cultural, or economic effects, or other harmful effects, of using the product:
+    - (B) the beneficial effects of stopping the use of the product or of not using the product; and
+  - (ii) if the product is intended for smoking, as much of the following information (stated, as the regulations may require, by reference to the class of tobacco product to which the product belongs, or to the product's brand as a tobacco product of any class or variant of a brand of a tobacco product of any class) as the regulations require:
     - (A) a list of the harmful constituents, and their respective quantities, present in the product:
     - (B) a list of the additives, and their respective quantities, present in the product:
     - (C) a list of the harmful constituents, and their respective quantities, present in the smoke.
@@ -1542,23 +1603,31 @@ No manufacturer or importer may offer for sale or export any tobacco product or 
 <details><summary>Amendment history</summary>
 
 - Section 32: substituted, on 10 December 2004, by [section 24](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235580) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 32 heading: replaced, on 14 March 2018, by [section 11(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821028) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 32(1): replaced, on 14 March 2018, by [section 11(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821028) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
 <a id="DLM224338"></a>
 
-#### 32AA Labelling and health messages for herbal smoking products
+#### 32AA Messages and information required for herbal smoking products
 
 (1) No manufacturer, importer, distributor, or retailer may sell or offer for sale a herbal smoking product unless—
 
 - (a) the package containing it displays, in accordance with regulations under this Part, as many of the following things as the regulations require:
-  - (i) a message relating to the effects of the use of herbal smoking products on health:
+  - (i) a message relating to—
+    - (A) the harmful health, social, cultural, or economic effects, or other harmful effects, of using the product:
+    - (B) the beneficial effects of stopping the use of the product or of not using the product:
   - (ii) a list of the harmful constituents, and their respective quantities, present in the product:
   - (iii) a list of the constituents, and their respective quantities, present in the product:
   - (iv) a list of the harmful constituents, and their respective quantities, present in the smoke:
-  - (v) whether as part of or in addition to any message relating to the effects of the use of herbal smoking products on health, a photograph or picture intended to have effect as a warning relating to the effects of the use of the herbal smoking products on health; and
-- (b) if the regulations so require, a leaflet containing either or both of the following (as the regulations may require) is placed inside the package with the herbal smoking products:
-  - (i) information relating to the effects of the use of herbal smoking products on health:
+  - (v) whether as part of or in addition to any message about effects, a photograph or picture relating to—
+    - (A) the harmful health, social, cultural, or economic effects, or other harmful effects, of using the product:
+    - (B) the beneficial effects of stopping the use of the product or of not using the product; and
+- (b) if required by the regulations, the package containing the product contains a leaflet with as much of the following information as the regulations require:
+  - (i) information relating to—
+    - (A) the harmful health, social, cultural, or economic effects, or other harmful effects, of using the product:
+    - (B) the beneficial effects of stopping the use of the product or of not using the product; and
   - (ii) a list of the harmful constituents, and their respective quantities, present in the smoke.
 
 (2) In subsection (1), **harmful constituent** means a substance declared by the regulations to be a harmful constituent for the purposes of that subsection.
@@ -1570,6 +1639,8 @@ No manufacturer or importer may offer for sale or export any tobacco product or 
 <details><summary>Amendment history</summary>
 
 - Section 32AA: inserted, on 10 December 2004, by [section 24](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235580) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 32AA heading: replaced, on 14 March 2018, by [section 12(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821029) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 32AA(1): replaced, on 14 March 2018, by [section 12(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821029) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
@@ -1650,27 +1721,35 @@ No manufacturer or importer may offer for sale or export any tobacco product or 
 
 (1) Every person who, without reasonable excuse, publishes any advertisement for a tobacco product in contravention of [section 22](#DLM223988) commits an offence and is liable,—
 
-- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $50,000; or
-- (b) in any other case, to a fine not exceeding $10,000.
+- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $600,000; or
+- (b) in the case of a large retailer, to a fine not exceeding $200,000; or
+- (c) in any other case, to a fine not exceeding $50,000.
 
 (1A) A person who, without reasonable excuse, allows a tobacco product, tobacco package, or tobacco carton to be visible in contravention of [section 23A(1) or (2)](#DLM223994) commits an offence and is liable to a fine not exceeding $10,000.
 
 (2) Every person who, without reasonable excuse, uses any trade mark or company name in contravention of subsection (1) or subsection (2) of [section 24](#DLM223998), or who distributes, sells, or offers or exposes for sale any article in contravention of subsection (3) of that section commits an offence and is liable,—
 
-- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $50,000; or
-- (b) in any other case, to a fine not exceeding $10,000.
+- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $600,000; or
+- (b) in the case of a large retailer, to a fine not exceeding $200,000; or
+- (c) in any other case, to a fine not exceeding $50,000.
 
 (3) Every manufacturer, importer, distributor, or retailer of tobacco products who, in contravention of [section 25(1)](#DLM223999), sponsors (within the meaning of section 25(2)) an organised activity commits an offence and is liable,—
 
-- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $50,000; or
-- (b) in any other case, to a fine not exceeding $10,000.
+- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $600,000; or
+- (b) in the case of a large retailer, to a fine not exceeding $200,000; or
+- (c) in any other case, to a fine not exceeding $50,000.
 
 (3A) Every manufacturer, importer, distributor, or retailer of tobacco products who, in contravention of [section 25A(1)](#DLM3640014), sponsors (within the meaning of [section 25(2)](#DLM223999)) any organised activity, commits an offence and is liable,—
 
-- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $50,000; or
-- (b) in any other case, to a fine not exceeding $10,000.
+- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $600,000; or
+- (b) in the case of a large retailer, to a fine not exceeding $200,000; or
+- (c) in any other case, to a fine not exceeding $50,000.
 
-(4) Every manufacturer, distributor, importer, or retailer of tobacco products who distributes or supplies any tobacco product in contravention of [section 28(1)](#DLM224305) commits an offence and is liable to a fine not exceeding $50,000.
+(4) Every manufacturer, importer, distributor, or retailer of tobacco products who distributes or supplies any tobacco product in contravention of [section 28(1)](#DLM224305) commits an offence and is liable,—
+
+- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $600,000; or
+- (b) in the case of a large retailer, to a fine not exceeding $200,000; or
+- (c) in any other case, to a fine not exceeding $50,000.
 
 (4A) It is a defence to a charge in respect of a contravention of [section 28(1)](#DLM224305) if the person charged proves that he or she was merely giving a normal trade discount or normal trade rebate.
 
@@ -1711,20 +1790,14 @@ No manufacturer or importer may offer for sale or export any tobacco product or 
 - (a) in the case of a person who is a body corporate, to a fine not exceeding $10,000; and
 - (b) in the case of a person who is a not a body corporate, to a fine not exceeding $4,000.
 
-(7A) Every person commits an offence and is liable to a fine not exceeding $2,000 who,—
-
-- (a) sells or offers for sale any cigarettes in contravention of [section 30A(2)](#DLM224324); or
-- (b) being a manufacturer, importer, distributor, or retailer, sells or offers for sale any cigarettes or tobacco in contravention of [section 30A(3)](#DLM224324).
+(7A) Every person commits an offence and is liable to a fine not exceeding $2,000 who, being a manufacturer, importer, distributor, or retailer, sells or offers for sale any cigarettes or tobacco in contravention of [section 30A(3)](#DLM224324).
 
 (8) Every person commits an offence and is liable to a fine not exceeding $10,000 who, being a manufacturer or importer, offers for sale or export any tobacco product that—
 
 - (a) contains, or generates in its smoke, any harmful constituent prohibited by regulations made under this Part for the purposes of [section 31(a)](#DLM224332); or
 - (b) contains, or generates in its smoke, any harmful constituent in excess of the level permitted by regulations made under this Part for the purposes of [section 31(b)](#DLM224332), as determined in accordance with any tests so prescribed.
 
-(9) Every manufacturer, importer, distributor, or retailer of tobacco products who sells or offers for sale any tobacco product knowing that it contravenes [section 32(1)](#DLM224335) commits an offence and is liable,—
-
-- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $10,000; or
-- (b) in the case of a retailer, to a fine not exceeding $4,000.
+(9) *\[Repealed\]*
 
 (9A) Every manufacturer, importer, distributor, or retailer of herbal smoking products who sells or offers for sale a herbal smoking product knowing that it contravenes [section 32AA(1)](#DLM224338) commits an offence and is liable,—
 
@@ -1745,9 +1818,22 @@ commits an offence and is liable to a fine not exceeding $10,000.
 <details><summary>Amendment history</summary>
 
 - Section 36 heading: amended, on 23 July 2011, by [section 15(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(1)(a): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(1)(b): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(1)(c): inserted, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 36(1A): replaced, on 23 July 2012, by [section 15(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(2)(a): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(2)(b): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(2)(c): inserted, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 36(3): amended, on 23 July 2012, by [section 15(3)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(3)(a): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(3)(b): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(3)(c): inserted, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 36(3A): inserted, on 23 July 2012, by [section 15(4)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(3A)(a): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(3A)(b): replaced, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(3A)(c): inserted, on 14 March 2018, by [section 13(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 36(4): replaced, on 14 March 2018, by [section 13(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 36(4A): inserted, on 11 December 2003, by [section 26(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(5AA): inserted, on 23 July 2012, by [section 15(5)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(5AAB): inserted, on 23 July 2012, by [section 15(5)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
@@ -1759,10 +1845,64 @@ commits an offence and is liable to a fine not exceeding $10,000.
 - Section 36(7): substituted, on 23 July 2011, by [section 15(6)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(7AAA): inserted, on 23 July 2011, by [section 15(6)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418541) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(7AA): inserted, on 10 March 2004, by [section 26(6)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 36(7A): inserted, on 29 July 1997, by [section 12](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409927) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 36(7A): replaced, on 14 March 2018, by [section 13(3)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 36(8): substituted, on 29 July 1997, by [section 12](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409927) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 36(9): repealed, on 14 March 2018, by [section 13(4)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821030) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 36(9A): inserted, on 10 December 2004, by [section 26(7)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(10): amended, on 10 December 2004, by [section 26(8)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235589) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+
+</details>
+
+<a id="LMS22233"></a>
+
+#### 36AA Offence in respect of standardised packaging of tobacco products
+
+(1) This section applies to—
+
+- (a) a person who manufactures, distributes, sells, offers for sale, or otherwise supplies a tobacco product knowing that the product contravenes [section 31A(1)](#LMS21954); or
+- (b) a person who distributes, sells, offers for sale, or otherwise supplies a tobacco product in a package knowing that the package contravenes [section 31A(2)](#LMS21954); or
+- (c) a person who does the following knowing that a package for a tobacco product contravenes [section 31A(2)](#LMS21954):
+  - (i) manufactures, distributes, sells, offers for sale, or otherwise supplies the package; or
+  - (ii) packages, or arranges for the packaging of, a tobacco product in the package.
+
+(2) The person commits an offence and is liable on conviction,—
+
+- (a) in the case of a manufacturer, an importer, or a distributor, to a fine not exceeding $600,000; or
+- (b) in the case of a large retailer, to a fine not exceeding $200,000; or
+- (c) in any other case, to a fine not exceeding $50,000.
+
+(3) However, the person does not commit an offence against this section in relation to a tobacco product or a package for a tobacco product if—
+
+- (a) the product or package is intended for export; and
+- (b) the product or package has not been sold or supplied at retail, or offered for retail sale, in New Zealand.
+
+(4) In proceedings for an offence against this section,—
+
+- (a) the prosecutor need not assert in the charging document that the exception in subsection (3) does not apply; and
+- (b) the burden of proving that the exception applies is on the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 36AA: inserted, on 14 March 2018, by [section 14](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821031) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
+
+<a id="LMS22273"></a>
+
+#### 36AAB Presumption about large retailer
+
+(1) This section applies to proceedings for—
+
+- (a) an offence against [section 36](#DLM224380) for which the maximum fine for a large retailer is separately specified:
+- (b) an offence against [section 36AA](#LMS22233).
+
+(2) In proceedings for the offence, a defendant who is not a manufacturer, an importer, or a distributor is presumed to be a large retailer unless there is evidence to the contrary.
+
+(3) Evidence to the contrary must include financial statements of the defendant that are sufficient to determine whether the defendant is a large retailer.
+
+<details><summary>Amendment history</summary>
+
+- Section 36AAB: inserted, on 14 March 2018, by [section 14](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821031) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
@@ -1847,7 +1987,8 @@ In this section and [sections 38B to 39](#DLM3913931),—
 - (g) [section 36(6A)](#DLM224380) (which relates to contravening [section 30(1)](#DLM224315) by selling, or after selling them delivering or arranging for the delivery of, herbal smoking products to people younger than 18 years)—maximum infringement fee amount $400:
 - (h) [section 36(7)](#DLM224380) (which relates to contravening [section 30(6)](#DLM224315), which in certain circumstances requires point-of-sale purchase age information or warnings to be displayed by a person who offers a tobacco product or herbal smoking product for sale by retail)—maximum infringement fee amount $400:
 - (i) [section 36(7AAA)](#DLM224380) (which relates to contravening [section 30(6A)](#DLM224315), which in certain circumstances requires purchase age information or warnings to be made visible by a person who offers a tobacco product or herbal smoking product for Internet sale (by retail or wholesale))—maximum infringement fee amount $400:
-- (j) [section 36(7A)](#DLM224380) (which relates to contravening [section 30A(2) or (3)](#DLM224324), both of which impose restrictions on the sale of certain tobacco products in small quantities)—maximum infringement fee amount $400:
+- (j) [section 36(7A)](#DLM224380) (which relates to contravening [section 30A(3)](#DLM224324), which imposes restrictions on the sale of certain tobacco products in small quantities)—maximum infringement fee amount $400:
+- (ja) [section 36AA(2)](#LMS22233) (which relates to contravening [section 31A](#LMS21954), which requires tobacco products and packages to comply with certain standardised packaging requirements), except that a person commits the infringement offence if the product or package contravenes section 31A(1) or (2) regardless of the person's knowledge of the contravention—maximum infringement fee amount $1,000:
 - (k) [section 36A(2)](#DLM224391) (which relates to contravening [section 36A(1)](#DLM224391), which prohibits sale of a toy tobacco product to a person younger than 18 years)—maximum infringement fee amount $400.
 
 1989 No 63 [s 162A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
@@ -1865,6 +2006,8 @@ In this section and [sections 38B to 39](#DLM3913931),—
 - Section 38A **infringement offence** paragraph (h): inserted, on 23 July 2012, by [section 16(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 38A **infringement offence** paragraph (i): inserted, on 23 July 2012, by [section 16(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 38A **infringement offence** paragraph (j): inserted, on 23 July 2012, by [section 16(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 38A **infringement offence** paragraph (j): amended, on 14 March 2018, by [section 15(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821034) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 38A **infringement offence** paragraph (ja): inserted, on 14 March 2018, by [section 15(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821034) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 38A **infringement offence** paragraph (k): inserted, on 23 July 2012, by [section 16(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418543) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 
 </details>
@@ -1945,7 +2088,13 @@ All infringement fees paid in respect of infringement offences must be paid into
 - (b) prescribing records and registers for the purposes of this Part; prescribing the manner in which and the period during which any such records and registers are to be kept; and prescribing the persons to whom, and the conditions on which, any such records and registers may be available for searching, inspection, and copying:
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (e) prescribing the form, size, and content of information and messages to be displayed with, on, or in packages of, tobacco products or herbal smoking products, or on automatic vending machines that dispense tobacco products; and prescribing the circumstances and manner in which the information and messages are to be so displayed:
+- (e) prescribing for the purposes of [sections 32(3)](#DLM224335) and [32AA(3)](#DLM224338)—
+  - (i) the form, size, and content of messages to be displayed on automatic vending machines that dispense tobacco products or on automatic vending machines that dispense herbal smoking products:
+  - (ii) the circumstances and manner in which the messages must be displayed:
+- (ea) prescribing for the purposes of [section 32AA(1)](#DLM224338)—
+  - (i) the form, size, and content of messages and information to be displayed with, on, or in the package for a herbal smoking product:
+  - (ii) the photographs and pictures to be displayed as part of or in addition to messages about effects relating to a herbal smoking product:
+  - (iii) the circumstances and manner in which the messages, information, photographs, and pictures must be displayed:
 - (f) prescribing the class or classes of tobacco products or herbal smoking products to which [section 33](#DLM224373) is to apply, and regulating the tests that are to be conducted under that section:
 - (g) specifying harmful constituents of tobacco products or herbal smoking products for the purposes of this Part:
 - (ga) prohibiting harmful constituents of tobacco products or herbal smoking products for the purposes of [section 31(a)](#DLM224332):
@@ -1957,7 +2106,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 - (id) prescribing for the purposes of [section 23(3)(b)](#DLM223989) (on Internet sales) requirements with which a tobacco product and price information under section 23(3) must comply:
 - (ie) prescribing for the purposes of [section 23A(5)(b)](#DLM223994) acceptable forms of visible delivery of all or any of tobacco products, tobacco packages, and tobacco cartons:
 - (if) prescribing for the purposes of [section 23A(6)](#DLM223994) ways in which a class or classes of people who offer tobacco products for sale may allow a tobacco product, tobacco package, or tobacco carton to be visible:
-- (ig) prescribing for the purposes of [section 29AA](#DLM224311) requirements with which point-of-sale health information or warnings signs under that section must comply:
+- (ig) prescribing for the purposes of [section 29AA](#DLM4613641) requirements with which point-of-sale health information or warnings signs under that section must comply:
 - (ih) prescribing for the purposes of [section 29AAB](#DLM4613642) requirements that a person who offers a tobacco product for Internet sale (by retail or wholesale) make visible as required by section 29AAB health information or warnings, and prescribing requirements with which that information or those warnings must comply:
 - (ii) prescribing for the purposes of [section 30(6)(b)](#DLM224315) requirements with which a notice for the public (to the effect that the sale of tobacco products and herbal smoking products to people who are younger than 18 years is prohibited) under section 30(6) must comply:
 - (ij) prescribing for the purposes of [section 30(6A)](#DLM224315) requirements that a person who offers a tobacco product or herbal smoking product for Internet sale (by retail or wholesale) make visible as required by section 30(6A) tobacco product and herbal smoking product purchase age information or warnings, and prescribing requirements with which that information or those warnings must comply:
@@ -2009,34 +2158,19 @@ All infringement fees paid in respect of infringement offences must be paid into
 - (d) the minimum area of that information or those warnings:
 - (e) any official attribution (which may, without limitation, be or include “Ministry of Health Warning”) that that information is, or that those warnings are, to contain.
 
-(7) This subsection applies to regulations under this section if they are the first regulations made after the commencement of [section 28](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 that (substantively, or by amending existing regulations)—
+(7) *\[Repealed\]*
 
-- (a) require tobacco products sold or offered for sale to display a photograph or picture intended to have effect as a warning relating to the effects of their use on health; or
-- (b) require a leaflet to be placed inside packages of tobacco products sold or offered for sale; or
-- (c) require herbal smoking products sold or offered for sale to display a message or list; or
-- (d) require herbal smoking products sold or offered for sale to display a photograph or picture intended to have effect as a warning relating to the effects of their use on health; or
-- (e) require a leaflet to be placed inside packages of herbal smoking products sold or offered for sale, or a warning relating to the effects of their use on health; or
-- (f) require manufacturers and importers of herbal smoking products to conduct either or both of the following:
-  - (i) a test for the constituents of each brand of the product sold by the manufacturers or importers, and the respective quantities of those constituents:
-  - (ii) a test for the constituents of the smoke of each brand of the product sold by the manufacturers or importers that is intended to be smoked, and the respective quantities of those constituents; or
-- (g) require manufacturers and importers of tobacco products or herbal smoking products conducting tests for the constituents of each brand sold by the manufacturers or importers, and the respective quantities of those constituents, to test each variant of the brand separately; or
-- (h) require manufacturers and importers of tobacco products or herbal smoking products conducting tests for the constituents of the smoke of each brand of the product sold by the manufacturers or importers that is intended to be smoked, and the respective quantities of those constituents, to test each variant of the brand separately; or
-- (i) require manufacturers and importers of tobacco products to file with the Director-General returns showing all additives used in the manufacture of the tobacco products sold by the manufacturer or importer; or
-- (j) require manufacturers and importers of tobacco products to file with the Director-General returns showing by brand variant—
-  - (i) the weight of tobacco (or the weight of tobacco and of each additive) used in the manufacture of the tobacco products sold by the manufacturer or importer; and
-  - (ii) the quantity of each variant of a brand of tobacco product sold by the manufacturer or importer; and
-  - (iii) the recommended price of each variant of a brand of tobacco product sold by the manufacturer or importer during the previous year.
+(8) *\[Repealed\]*
 
-(8) If regulations to which subsection (7) applies are made after 31 January and before 1 July in any year, they must come into force no sooner than 1 February in the next year.
-
-(9) If regulations to which subsection (7) applies are made after 30 June in any year and before 1 February in the next year, they must come into force no sooner than 1 February in the year after that next year.
+(9) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 39(1)(a): substituted, on 29 July 1997, by [section 14(1)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409929) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 39(1)(c): repealed, on 23 July 2012, by [section 17(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418553) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 39(1)(d): repealed, on 11 December 1998, by [section 7(3)(b)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409920) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
-- Section 39(1)(e): amended, on 10 December 2004, by [section 28(1)(a)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 39(1)(e): replaced, on 14 March 2018, by [section 16(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821036) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 39(1)(ea): inserted, on 14 March 2018, by [section 16(1)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821036) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Section 39(1)(f): amended, on 10 December 2004, by [section 28(1)(b)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 39(1)(g): substituted, on 29 July 1997, by [section 14(3)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409929) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 39(1)(g): amended, on 10 December 2004, by [section 28(1)(c)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -2066,9 +2200,69 @@ All infringement fees paid in respect of infringement offences must be paid into
 - Section 39(6C): inserted, on 23 July 2012, by [section 17(5)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418553) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 39(6D): inserted, on 23 July 2012, by [section 17(5)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418553) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 39(6E): inserted, on 23 July 2012, by [section 17(5)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418553) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
-- Section 39(7): added, on 10 December 2004, by [section 28(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 39(8): added, on 10 December 2004, by [section 28(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 39(9): added, on 10 December 2004, by [section 28(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235592) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 39(7): repealed, on 14 March 2018, by [section 16(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821036) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 39(8): repealed, on 14 March 2018, by [section 16(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821036) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 39(9): repealed, on 14 March 2018, by [section 16(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821036) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
+
+<a id="LMS22393"></a>
+
+#### 39A Regulations for standardised packaging (including messages and information)
+
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) prescribing for the purposes of [section 31A(1)(a)](#LMS21954) requirements, or options permitted, for all or any aspects of the appearance of a tobacco product:
+- (b) prescribing for the purposes of [section 31A(1)(b)(ii)](#LMS21954) the quantity or quantities in which a tobacco product must be packaged:
+- (c) prescribing for the purposes of [section 32(1)](#DLM224335)—
+  - (i) the form, size, and content of messages and information to be displayed with, on, or in the package for a tobacco product:
+  - (ii) the photographs and pictures to be displayed as part of or in addition to messages about effects relating to a tobacco product:
+  - (iii) the circumstances and manner in which the messages, information, photographs, and pictures must be displayed:
+- (d) prescribing for the purposes of [section 31A(2)(b)](#LMS21954) requirements, or options permitted, for the display of the brand or company name on the package for a tobacco product, including the circumstances and manner in which the name is to be displayed:
+- (e) prescribing for the purposes of [section 31A(2)(c)](#LMS21954) requirements, or options permitted, for all or any other aspects of the appearance of the package for a tobacco product:
+- (f) providing for any other related matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations under subsection (1)(a) or (e) may (without limitation) do all or any of the following:
+
+- (a) require a tobacco product, or the package for a tobacco product, to be a prescribed size and shape:
+- (b) prohibit a tobacco product, or the package for a tobacco product, from displaying any words or other marks unless they are permitted by [section 31A(2)(b)](#LMS21954) or the regulations:
+- (c) specify types of words or other marks that are permitted to be displayed on a tobacco product or the package for a tobacco product (for example, bar codes or marks used to record manufacturing information or to detect legitimate products or packages):
+- (d) specify requirements for the display of the permitted words or marks, including the circumstances and manner in which the words or marks are to be displayed (for example, the typeface or font, size, colour, and position of the words or marks):
+- (e) prohibit any type of feature from a tobacco product or the package for a tobacco product (for example, any feature designed to promote the product by changing the appearance of the product or package after retail sale or by making a noise or smell).
+
+(3) Regulations under subsection (1)(b)—
+
+- (a) may, for example, prescribe the number of cigarettes or the weight of loose tobacco that must be contained in a package; but
+- (b) must not prescribe a quantity that does not comply with [section 30A(3)](#DLM224324).
+
+(4) Regulations under subsection (1) may (without limitation) prescribe—
+
+- (a) requirements or options for all parts of a product or a package (for example, all surfaces of a package must be a consistent drab brown colour with a matt finish):
+- (b) separate requirements or options for different parts of a product or a package (for example, any plastic or other wrapping must be consistently transparent, uncoloured, and unmarked):
+- (c) separate requirements or options for—
+  - (i) different classes of tobacco product:
+  - (ii) the packages for different classes of tobacco product.
+
+(5) In this section,—
+
+**appearance** includes—
+
+- (a) anything that may affect a person's senses; and
+- (b) any aspect of design, such as shape, size, colour, texture, or material
+
+**cigarette**—
+
+- (a) does not include a cigar; but
+- (b) includes the tobacco product commonly known as a cigarillo
+
+**loose tobacco** means—
+
+- (a) tobacco prepared for smoking in hand-rolled cigarettes:
+- (b) pipe tobacco.
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 14 March 2018, by [section 17](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821037) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
@@ -2221,6 +2415,29 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 </details>
 
+<a id="LMS22407"></a>
+
+#### 41BA Search warrant
+
+(1) An enforcement officer may apply for a search warrant in respect of any place.
+
+(2) The enforcement officer must apply in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012.
+
+(3) An issuing officer may issue a search warrant in respect of the place if satisfied that there are reasonable grounds—
+
+- (a) to suspect that an offence has been, is being, or will be committed against this Act; and
+- (b) to believe that there is evidential material in the place.
+
+(4) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+
+(5) In this section, **evidential material** and **issuing officer** have the meanings given by [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 41BA: inserted, on 14 March 2018, by [section 18](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821045) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
+
 <a id="DLM224722"></a>
 
 #### 41C Purposes for which powers may be used
@@ -2297,6 +2514,30 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 - Section 41F(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41F(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41F(4): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS24291"></a>
+
+## Part 3 Transitional provisions for certain amendments
+
+<details><summary>Amendment history</summary>
+
+- Part 3: inserted, on 14 March 2018, by [section 19](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821049) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
+
+<a id="LMS24292"></a>
+
+#### 42 Transitional provisions for certain amendments
+
+(1) The transitional provisions set out in the [Schedule](#LMS24296) have effect for the purposes of this Act.
+
+(2) The provisions relate to amendments made to this Act by the [Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821003) or any later amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 42: inserted, on 14 March 2018, by [section 19](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821049) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 
 </details>
 
@@ -2610,6 +2851,53 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 *\[Repealed\]*
 
+<a id="LMS24296"></a>
+
+## Schedule Transitional provisions for certain amendments
+
+[s 42](#DLM224731)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 14 March 2018, by [section 20](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821052) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+</details>
+
+<a id="LMS24298"></a>
+
+#### 1 Interpretation
+
+In this schedule, **amendment Act** means the [Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821003).
+
+<a id="LMS24299"></a>
+
+#### 2 No transitional period for manufacturers, importers, or persons who package
+
+To avoid doubt, there is no transitional period for a manufacturer or an importer or for a person who packages, or arranges for the packaging of, a tobacco product.
+
+<a id="LMS24301"></a>
+
+#### 3 Transitional period of 6 weeks for distributors
+
+(1) Despite anything in this Act, a distributor does not commit an offence against this Act in the 6-week transitional period if the act that would have constituted the offence would not have been an offence against the Act as it was, and as the regulations made under it were, immediately before the commencement of the amendment Act.
+
+(2) In this clause, **6-week transitional period** means the period of 6 weeks starting at the commencement of the amendment Act.
+
+<a id="LMS24306"></a>
+
+#### 4 Transitional period of 12 weeks for other relevant persons
+
+(1) Despite anything in this Act, any other relevant person does not commit an offence against this Act in the 12-week transitional period if the act that would have constituted the offence would not have been an offence against the Act as it was, and as the regulations made under it were, immediately before the commencement of the amendment Act.
+
+(2) In this clause,—
+
+**12-week transitional period** means the period of 12 weeks starting at the commencement of the amendment Act
+
+**other relevant person**—
+
+- (a) means a person who sells, offers for sale, or otherwise supplies a tobacco product or a package for a tobacco product; but
+- (b) does not include a manufacturer, an importer, a distributor, or a person who packages, or arranges for the packaging of, a tobacco product.
+
 **Reprints notes**
 
 ### 1 General
@@ -2629,6 +2917,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+
+[Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821003) (2016 No 43)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
