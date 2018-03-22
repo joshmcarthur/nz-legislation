@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2018-03-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 22 March 2018
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -521,7 +521,7 @@ SR 1993/250 cl 4
 
 (4) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate stated in clause 3 of [Schedule 1](#DLM115004).
 
-(5) Subsection (4) does not apply to a resident assessed as requiring care (as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(5) Subsection (4) does not apply to a resident assessed as requiring care (as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
 (6) However, the chief executive may, at the chief executive’s discretion,—
 
@@ -1072,7 +1072,7 @@ This section establishes the New Zealand Superannuation Fund (the **Fund**).
 
 (3) The Guardians must ensure that the accounts are not overdrawn at any time.
 
-(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), 65ZH(1)(g) and (h), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
+(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), [65ZH(1)(g) and (h)](../1989/44-public-finance-act-1989.md#DLM6185120), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
 
 (5) Money in the accounts is public money for the purpose of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808). Other Fund money is not public money for that purpose.
 
@@ -1759,7 +1759,7 @@ The Social Security (Disability Services) Regulations 1993 (SR 1993/250) are con
 
 #### 79 Transitional provision for existing New Zealand superannuation entitlements
 
-Every person who, immediately before the commencement of this section, was entitled to receive New Zealand superannuation entitlements under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or the Social Security (Disability Services) Regulations 1993 is entitled to receive the corresponding New Zealand superannuation entitlements under [Part 1](#DLM113985).
+Every person who, immediately before the commencement of this section, was entitled to receive New Zealand superannuation entitlements under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the Social Welfare (Transitional Provisions) Act 1990 or the Social Security (Disability Services) Regulations 1993 is entitled to receive the corresponding New Zealand superannuation entitlements under [Part 1](#DLM113985).
 
 1990 No 26 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
@@ -2865,15 +2865,13 @@ New Zealand Labour Party
 
 New Zealand National Party
 
-United Future New Zealand
-
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 1 Green Party: added, on 20 November 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 - Schedule 4 Part 1 New Zealand Labour Party: added, on 20 November 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 - Schedule 4 Part 1 New Zealand National Party: inserted, on 13 January 2005, by [clause 3](../../../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md#DLM304133) of the New Zealand Superannuation (Political Commitment) Order 2004 (SR 2004/431).
 - Schedule 4 Part 1 Progressive Coalition Party: repealed, on 17 December 2016, by [section 70](../2016/104-statutes-amendment-act-2016.md#DLM6623847) of the Statutes Amendment Act 2016 (2016 No 104).
-- Schedule 4 Part 1 United Future New Zealand: added, on 20 November 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
+- Schedule 4 Part 1 United Future New Zealand: repealed, on 22 March 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/13-new-zealand-superannuation-political-commitment-order-2018.md#LMS10889) of the New Zealand Superannuation (Political Commitment) Order 2018 (LI 2018/13).
 
 </details>
 
@@ -2885,14 +2883,12 @@ New Zealand Labour Party
 
 New Zealand National Party
 
-United Future New Zealand
-
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 2 New Zealand Labour Party: added, on 20 November 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216852) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 - Schedule 4 Part 2 New Zealand National Party: inserted, on 13 January 2005, by [clause 4](../../../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md#DLM304134) of the New Zealand Superannuation (Political Commitment) Order 2004 (SR 2004/431).
 - Schedule 4 Part 2 Progressive Coalition Party: repealed, on 17 December 2016, by [section 70](../2016/104-statutes-amendment-act-2016.md#DLM6623847) of the Statutes Amendment Act 2016 (2016 No 104).
-- Schedule 4 Part 2 United Future New Zealand: added, on 20 November 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216852) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
+- Schedule 4 Part 2 United Future New Zealand: repealed, on 22 March 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/13-new-zealand-superannuation-political-commitment-order-2018.md#LMS10889) of the New Zealand Superannuation (Political Commitment) Order 2018 (LI 2018/13).
 
 </details>
 
@@ -3036,9 +3032,13 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 see section 2
 
+<a id="LMS24423"></a>
+
 #### 1 Title
 
 This Act is the [Social Assistance (Living Alone Payments) Amendment Act 2013](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365202).
+
+<a id="LMS24424"></a>
 
 #### 2 Commencement
 
@@ -3047,15 +3047,21 @@ This Act comes into force on the earlier of—
 - (a) a date appointed by the Governor-General by Order in Council:
 - (b) 2 September 2013.
 
+<a id="LMS24425"></a>
+
 #### 3 Principal Act amended
 
 This Part amends the New Zealand Superannuation and Retirement Income Act 2001.
+
+<a id="LMS24426"></a>
 
 #### 12 Transitional provision for living alone payment
 
 (1) This section applies to a person who is receiving a living alone payment under section 13 of the principal Act immediately before the commencement of this Act.
 
 (2) On or after the commencement of this Act, the person is entitled to receive the single living alone rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) if, and so long as, he or she continues to be living alone within the meaning of section 13 of the principal Act (as it read immediately before the commencement of this Act).
+
+<a id="LMS24427"></a>
 
 #### 13 Transitional provision for living alone payment on basis of Social Security Appeal Authority's decision
 
@@ -3064,6 +3070,8 @@ This Part amends the New Zealand Superannuation and Retirement Income Act 2001.
 (2) On or after the commencement of this Act, the person is entitled to receive the single living alone rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) if, and so long as, there is no change in the person's circumstances affecting the person's entitlement to the living alone payment under section 13 of the principal Act (as it read immediately before the commencement of this Act).
 
 (3) This section overrides section 12.
+
+<a id="LMS24428"></a>
 
 #### 14 References to living alone payment
 
@@ -3079,6 +3087,8 @@ This Part amends the New Zealand Superannuation and Retirement Income Act 2001.
 **single living alone rate** means the rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) that is payable to a single person who is living alone
 
 **single sharing accommodation rate** means the rate of New Zealand superannuation specified in clause 1(b) of Schedule 1 of the principal Act (as amended by this Act) that is payable to a single person who is not living alone.
+
+<a id="LMS24429"></a>
 
 #### 15 Savings provision for person whose spouse or partner dies before commencement of this Act
 
@@ -3117,7 +3127,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 11](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971836)
+[New Zealand Superannuation (Political Commitment) Order 2018](../../../secondary-legislation/pco-drafted/2018/13-new-zealand-superannuation-political-commitment-order-2018.md#LMS10884) (LI 2018/13)
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 11](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971836)
 
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): [clauses 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md)
 
