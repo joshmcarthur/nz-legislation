@@ -9,11 +9,19 @@ assent: "2016-12-05"
 
 # Compensation for Live Organ Donors Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2016-12-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 March 2018
 
 **Assent:** 5 December 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -531,13 +539,13 @@ Before [section 7](49-district-court-act-2016.md#DLM6942275) of the District Cou
 **employee** means a person who receives, or is entitled to receive,—
 
 - (a) any amount that is treated as income from employment; or
-- (b) any salary, wages, or other income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies
+- (b) any income to which [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies
 
 **employer**—
 
 - (a) means a person, other than a person acting for an employer as a PAYE intermediary (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), who pays, or is liable to pay,—
   - (i) any amount that, in relation to any other person, is treated as income from employment; and
-  - (ii) any salary, wages, or other income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies; but
+  - (ii) any income to which [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies; but
 - (b) does not include a person who is an employer solely by reason of any of [section RD 5(1)(b)(iii), (6)(b) to (c), and (7)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007
 
 **income from employment** has the meaning given by paragraph (a) of the definition of income from employment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -553,6 +561,13 @@ Before [section 7](49-district-court-act-2016.md#DLM6942275) of the District Cou
 **tax year** has the meaning given by [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 (2) For the purpose of defining the terms earnings as an employee, earnings as a self-employed person, and earnings as a shareholder-employee, [sections 9 to 15](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100608) of the Accident Compensation Act 2001 must be read with the necessary modifications, including that references to the Corporation must be read as references to the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(1) **employee** paragraph (b): replaced (with effect on 30 March 2017), on 29 March 2018, by [section 419(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 clause 1(1) **employer** paragraph (a)(ii): replaced (with effect on 30 March 2017), on 29 March 2018, by [section 419(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM6965109"></a>
 
@@ -1167,20 +1182,20 @@ After [section 14(1)(a)(i)](../2006/40-kiwisaver-act-2006.md#DLM379709), insert:
 
 > - (ia) section RD 5(1)(b)(iiib) (which relates to payments paid under the Compensation for Live Organ Donors Act 2016):
 
-**Legislative history**
+**Reprints notes**
 
-2015-06-25 Introduction (Bill 39–1)
+### 1 General
 
-2015-08-26 First reading and referral to Health Committee
+This is a reprint of the Compensation for Live Organ Donors Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-09-21 Reported from Health Committee (Bill 39–2)
+### 2 Legal status
 
-2016-10-19 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-11-09 Committee of the whole House (Bill 39–3)
+### 3 Editorial and format changes
 
-2016-11-30 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-12-05 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Health.
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 419](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12409)
