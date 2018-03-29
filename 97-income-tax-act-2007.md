@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2017
+**Version as at:** 29 March 2018
 
 **Assent:** 1 November 2007
 
@@ -586,7 +586,7 @@ A person must pay the following types of income or ancillary tax under the relev
 - (d) RLWT under [subpart RL](#DLM6890112) (Residential land withholding tax), if the person is described in [section RL 2](#DLM6890114) (Vendors: who must pay, and how?).
 - (e) *\[Repealed\]*
 
-ancillary tax, further income tax, income tax, non-complying trust, pay, qualifying company election tax, RLWT, taxable distribution, withdrawal tax
+ancillary tax, further income tax, income tax, non-complying trust, pay, qualifying company election tax, RLWT, taxable distribution
 
 2004 No 35 s [BF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -596,6 +596,7 @@ ancillary tax, further income tax, income tax, non-complying trust, pay, qualify
 - Section BF 1(e): repealed, on 2 June 2016, by [section 4](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516016) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section BF 1 list of defined terms **further FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 6(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BF 1 list of defined terms **RLWT**: inserted, on 1 July 2016, by [section 39(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656224) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section BF 1 list of defined terms **withdrawal tax**: repealed, on 29 March 2018 (with effect on 2 June 2016), by [section 5](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175215) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -837,11 +838,11 @@ amount, business, income, personal property
 
 <a id="DLM6662300"></a>
 
-#### CB 6A Disposal within 2 years: bright-line test for residential land
+#### CB 6A Disposal within 5 years: bright-line test for residential land
 
-**Disposal within 2 years**
+**Disposal within 5 years**
 
-(1) An amount that a person derives from disposing of residential land is income of the person, if the bright-line date for the residential land is within 2 years of—
+(1) An amount that a person derives from disposing of residential land is income of the person, if the bright-line date for the residential land is within 5 years of—
 
 - (a) the date on which the instrument to transfer the land to the person was registered—
   - (i) under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
@@ -850,7 +851,7 @@ amount, business, income, personal property
 
 **Subdivision**
 
-(2) Despite subsection (1), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the **undivided land**) is income of the person if the bright-line date for the residential land is within 2 years of—
+(2) Despite subsection (1), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the **undivided land**) is income of the person if the bright-line date for the residential land is within 5 years of—
 
 - (a) the date on which the instrument to transfer the undivided land to the person was registered—
   - (i) under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
@@ -859,13 +860,13 @@ amount, business, income, personal property
 
 **Leases with perpetual right of renewal**
 
-(3) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 2 years of the grant of the leasehold estate.
+(3) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 5 years of the grant of the leasehold estate.
 
 **Contingent interest**
 
-(4) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 2 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
+(4) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 5 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
 
-**Start of 2-year period for transfers by registration if trustees change**
+**Start of 5-year period for transfers by registration if trustees change**
 
 (4B) If the person referred to in subsection (1)(a) or (2)(a) is a trustee of a trust who has been transferred the land or undivided land from a trustee of the trust, the date on which the instrument was registered is treated as occurring on—
 
@@ -904,9 +905,16 @@ amount, bright-line date, date of acquisition, dispose, estate, income, interest
 <details><summary>Amendment history</summary>
 
 - Section CB 6A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 4(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567212) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section CB 6A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 6A(1) heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 6A(1): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 6A(2): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(d)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 6A(3): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(e)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(3): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 6A(4): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(f)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(4): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section CB 6A(4B) heading: inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 6A(4B) heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 6(1)(g)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21144) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 6A(4B): inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CB 6A(5): amended (with effect on 1 April 2008), on 30 March 2017, by [section 7](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832323) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CB 6A list of defined terms **trustee**: inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -1292,7 +1300,7 @@ associated person, consolidated group, council-controlled organisation, local au
 
 <a id="DLM6663109"></a>
 
-#### CB 16A Main home exclusion for disposal within 2 years
+#### CB 16A Main home exclusion for disposal within 5 years
 
 **Main home exclusion**
 
@@ -1319,6 +1327,7 @@ beneficiary, bright-line date, dispose, dwelling, land, main home, person, princ
 <details><summary>Amendment history</summary>
 
 - Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 8(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567220) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section CB 16A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 7(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21167) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -1884,7 +1893,7 @@ amount, effective look-through interest, income, look-through company
 (5) In the formula in subsection (4),—
 
 - (a) **untaxed reserves** is the amount given by the formula in subsection (6):
-- (b) **reserves imputation credit** is the total amount of credits in the company’s imputation account, up to the maximum permitted ratio for the untaxed reserves under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios) and is treated as an attached imputation credit included in the dividend calculated under this section:
+- (b) **reserves imputation credit** is the total amount given by the formula in subsection (7B), up to the maximum permitted ratio for the untaxed reserves under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios) and is treated as an attached imputation credit included in the dividend calculated under this section.
 - (c) **effective interest** is the person’s effective look-through interest for an LTC on the relevant day under subsection (1)(a) or (b).
 
 **Formula**
@@ -1899,10 +1908,23 @@ dividends – assessable income – exit exemption.
 
 - (a) **dividends** is the sum of the amounts that would be dividends if the following events occurred for the company or the amalgamating company (the **company**), immediately before it became an LTC or amalgamated with an LTC:
   - (i) it disposed of all of its property, other than cash, to an unrelated person at market value for cash; and
-  - (ii) it met all of its liabilities at market value, excluding income tax payable through disposing of the property or meeting the liabilities; and
+  - (ii) it met all of its liabilities at market value, including income tax liabilities for the disposal year but excluding income tax liabilities that would arise solely from meeting all of its liabilities at market value or from disposing of all of its property; and
   - (iii) it was liquidated, with the amount of cash remaining being distributed to shareholders without imputation credits attached:
 - (b) **assessable income** is the total assessable income that the company would derive by taking the actions described in paragraph (a)(i) and (ii) less the amount of any deduction that the company would have for taking those actions:
 - (c) **exit exemption** is the amount given by the formula in [section CX 63(2)](#DLM3682200) (Dividends derived after ceased to be look-through company), treating the amount described in paragraph (a) as a dividend paid by the company for the purposes of section CX 63(1), if section CX 63 would apply to a dividend paid by the company.
+
+**Formula**
+
+(7B) For the purposes of subsection (5)(b), the amount of reserves imputation credit is calculated using the formula—
+
+current credits + future amounts.
+
+**Definition of items in formula**
+
+(7C) In the formula in subsection (7B),—
+
+- (a) **current credits** is the amount of the balance in the company’s imputation credit account on the relevant day:
+- (b) **future amounts** is an amount of income tax payable for an earlier income year but not paid on or before the relevant day, less refunds due for the earlier income year but paid after the relevant day.
 
 **Formula**
 
@@ -1915,22 +1937,22 @@ dividends – assessable income – exit exemption.
 (9) In the formula in subsection (8),—
 
 - (a) **balances** is the sum of the following amounts:
-  - (i) the balance in the company’s imputation credit account:
-  - (ii) an amount of income tax payable for an earlier income year but not paid before the relevant day, less refunds due for the earlier income year but paid after the relevant day:
+  - (i) the balance in the company’s imputation credit account on the relevant day:
+  - (ii) an amount of income tax payable for an earlier income year but not paid on or before the relevant day, less refunds due for the earlier income year but paid after the relevant day:
 - (b) **tax rate** is the basic tax rate for the income year of the company that contains the relevant day described in subsection (10):
 - (c) **balances imputation credit** is the amount of the item **balances** in paragraph (a), and is treated as an attached imputation credit included in the dividend calculated under this section:
 - (d) **effective interest** is the person’s effective look-through interest for an LTC on the relevant day under subsection (1)(a) or (b).
 
 **Relevant day**
 
-(10) In subsections (7) and (9)(a), the relevant day for measuring relevant items in the formulas is—
+(10) In this section, the relevant day for measuring relevant items in the formulas is—
 
 - (a) the last day of the income year before the income year described in subsection (1)(a), as applicable; or
 - (b) the day of the amalgamation described in subsection (1)(b), as applicable.
 
 **Income tax and refund**
 
-(11) For the purposes of subsection (9)(a)(ii),—
+(11) For the purposes of subsections (7C)(b) and (9)(a)(ii),—
 
 - (a) income tax payable is income tax that would, when paid, give rise to a credit in the company’s imputation credit account under [sections OB 4 to OB 29](#DLM1518705) (which relate to imputation credits):
 - (b) a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under [sections OB 30 to OB 59](#DLM1518762) (which relate to imputation debits).
@@ -1940,6 +1962,16 @@ amalgamating company, amalgamation, amount, assessable income, basic tax rate, c
 <details><summary>Amendment history</summary>
 
 - Section CB 32C: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 14(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832332) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CB 32C(5)(b): replaced, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(7)(a)(ii): replaced, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(7B) heading: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(7B): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(7C) heading: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(7C): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(9)(a)(i): amended, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(9)(a)(ii): amended, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(10): amended, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CB 32C(11): amended, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 8(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12275) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -2674,7 +2706,7 @@ company, dividend, transfer of value
 
 **When shares are cancelled**
 
-(2B) The market value of any transfer from the shareholder to the company on the cancellation of a share of the shareholder's rights as a shareholder is zero.
+(2B) The market value of any transfer from the shareholder to the company on the cancellation of a share or the shareholder’s rights as a shareholder is zero.
 
 **Provision of services for less than market value**
 
@@ -2693,6 +2725,7 @@ arrangement, close company, company, market value, pay, services, share, shareho
 - Section CD 5(2): replaced (with effect on 1 April 2008), on 30 March 2017, by [section 16(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030407) (and see [section 16(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030407)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 5(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 5(2B): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 9(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12276) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 5 list of defined terms **market value**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms **share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms **shareholder**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 12(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178410) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2943,9 +2976,12 @@ amount, dividend, emigrating company, shareholder
 
 #### CD 15 Tax credits linked to dividends
 
-**Imputation credits**
+**Imputation credits and withholding taxes**
 
-(1) The amount of a dividend is increased by an imputation credit attached to the dividend.
+(1) The amount of a dividend includes—
+
+- (a) an imputation credit attached to the dividend:
+- (b) an amount of RWT or NRWT, as applicable, withheld from or paid in relation to the dividend.
 
 **Relationship with sections CD 16 and CD 17**
 
@@ -2960,19 +2996,30 @@ amount, dividend, emigrating company, shareholder
 - (c) [Part O](#DLM1518630) (Memorandum accounts); or
 - (d) [Part R](#DLM1519723) (General collection rules).
 
+**Beneficiary income**
+
+(3B) Despite subsection (1)(b) and for the purposes of [section HC 6](#DLM1517263) (Beneficiary income), an amount excluded from beneficiary income under section HC 6(2)(c) is not included in the amount of a dividend.
+
 **Arrangement for dividend from another company**
 
 (4) [Section GB 37](#DLM1517006) (Arrangements for payment of dividend by other companies) may apply to treat an imputation credit as not being included in the amount of a dividend.
 
-amount, arrangement, dividend, imputation credit, income, tax
+amount, arrangement, dividend, imputation credit, income, NRWT, pay, RWT, RWT substitution payment, tax, tax credit
 
 2004 No 35 s [CD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section CD 15(1) heading: replaced, on 1 April 2017, by [section 17(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832340) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CD 15(1): replaced, on 1 April 2017, by [section 17(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832340) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 15(1) heading: replaced, on 29 March 2018, by [section 10(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15(1): replaced, on 29 March 2018, by [section 10(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15(3B) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 10(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) (and see [section 10(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15(3B): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 10(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) (and see [section 10(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 15 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 17(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832340) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 15 list of defined terms **NRWT**: inserted, on 29 March 2018, by [section 10(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15 list of defined terms **pay**: inserted, on 29 March 2018, by [section 10(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15 list of defined terms **RWT**: inserted, on 29 March 2018, by [section 10(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15 list of defined terms **RWT substitution payment**: inserted, on 29 March 2018, by [section 10(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 15 list of defined terms **tax credit**: inserted, on 29 March 2018, by [section 10(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175216) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -3549,6 +3596,20 @@ available subscribed capital, bonus issue in lieu, company, consideration, divid
 
 </details>
 
+<a id="LMS31553"></a>
+
+#### CD 29C Transfers to shareholders by ASX-listed Australian company of shares in subsidiary
+
+When an ASX-listed Australian company makes a transfer to shareholders of shares in a subsidiary company, the transfer is not a dividend if [section ED 2B](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) applies to the transfer.
+
+ASX-listed Australian company, company, dividend, share, shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section CD 29C: inserted, on 29 March 2018 (with effect on 1 April 2016 and applying for the 2016–17 and later income years), by [section 12(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175218) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1512641"></a>
 
 #### CD 30 Transfer by unit trust of legal interest after beneficial interest vests
@@ -3753,8 +3814,9 @@ amalgamated company, amalgamating company, amalgamation, amount, dividend, resid
   - (i) the comparative value method:
   - (ii) the deemed rate of return method:
   - (iii) the cost method:
-  - (iv) the fair dividend rate method.
+  - (iv) the fair dividend rate method; and
 - (c) *\[Repealed\]*
+- (d) the amount is excluded income under [section CX 57B](#LMS32754) (Amounts derived during periods covered by calculation methods).
 
 **Exclusion for interests in FIFs resident in Australia**
 
@@ -3770,22 +3832,24 @@ amalgamated company, amalgamating company, amalgamation, amount, dividend, resid
 - (a) the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
 - (b) the FIF is a foreign PIE equivalent.
 
-amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, income year, life insurance, liquidation, loss, pay, portfolio investment entity
+amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, excluded income, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, income year, life insurance, liquidation, loss, pay, portfolio investment entity
 
 2004 No 35 s [CD 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CD 36(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 19(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 36(b): substituted, on 1 April 2008, by [section 315(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172373) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CD 36(1)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by [section 19(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(1)(b): substituted, on 1 April 2008, by [section 315(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172373) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 36(1)(b)(iv): amended, on 29 March 2018, by [section 13(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175221) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36(1)(c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 19(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(1)(d): inserted, on 29 March 2018, by [section 13(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175221) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 5(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324012) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(2): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 5(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324012) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 19(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 19(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 19(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms **direct income interest**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 19(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36 list of defined terms **excluded income**: inserted, on 29 March 2018, by [section 13(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175221) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 19(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 19(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400132) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms **grey list company**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 5(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324012) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -3905,7 +3969,7 @@ amount, company, dividend, shareholder, transfer of value
 - (b) the amount payable by the company is income of the borrower in the tax year or an earlier tax year; and
 - (c) the amount payable by the company is—
   - (i) payable without any amount of tax being withheld and paid under the PAYE rules, the RWT rules, or the NRWT rules:
-  - (ii) a fully-imputed dividend.
+  - (ii) a fully imputed dividend.
 
 **Daily loan balance: company nominating amount**
 
@@ -3940,19 +4004,21 @@ amount, company, dividend, shareholder, transfer of value
 
 (14) *\[Repealed\]*
 
-accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, fully-imputed dividend, income, income year, interest, loan, New Zealand, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax year, variable principal debt instrument
+accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, fully imputed, income, income year, interest, loan, New Zealand, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax year, variable principal debt instrument
 
 2004 No 35 s [CD 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CD 39(9)(c): replaced (with effect on 1 April 2008), on 30 March 2017, by [section 20(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832343) (and [see section 20(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832343)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 39(9)(c)(ii): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 14(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12277) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 39(13) heading: repealed, on 24 February 2016, pursuant to [section 74(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39(13): repealed, on 24 February 2016, by [section 74(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39(14) heading: repealed, on 24 February 2016, pursuant to [section 74(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39(14): repealed, on 24 February 2016, by [section 74(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39 list of defined terms **attributed repatriation**: repealed, on 24 February 2016, by [section 74(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section CD 39 list of defined terms **fully-imputed dividend**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 20(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832343) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 39 list of defined terms **fully-imputed dividend**: repealed, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 14(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12277) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 39 list of defined terms **fully imputed**: inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 14(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12277) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 39 list of defined terms **New Zealand repatriation amount**: repealed, on 24 February 2016, by [section 74(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -4414,13 +4480,24 @@ This subsection is overridden by subsection (6).
 
 **Capital gain amount: consideration when debt forgiven within economic group**
 
-(8B) The amount of a debt to which section EW 46C (Consideration when debt forgiven within economic group) applies does not give rise to a capital gain amount if section CD 43(6D) does not apply to it.
+(8B) The amount of a debt to which [section EW 46C](#DLM7217226) (Consideration when debt forgiven within economic group) applies does not give rise to a capital gain amount if [section CD 43(6D)](#DLM1512674) does not apply to it.
+
+**Capital gain amount: FIF income calculated using fair dividend rate or cost methods**
+
+(8C) A company derives a capital gain amount for the purposes of this section in relation to an attributing interest in a FIF for which the company uses the fair dividend rate method or the cost method to calculate their FIF income for a period. The capital gain amount is an amount equal to the greater of—
+
+- (a) the total amount of dividends and gains on disposal derived from the interest in the period that is excluded income under [section CX 57B](#LMS32754) (Amounts derived during periods covered by calculation methods) reduced by the total amount of FIF income the company has from that interest for the same period; and
+- (b) zero.
+
+**Gains on disposal**
+
+(8D) For the purposes of subsection (8C)(a), a gain on disposal is the difference between the consideration on disposal of the interest and the cost of acquisition of the interest.
 
 **When capital losses arise**
 
 (9) For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration that is less than—
 
-- (a) the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
+- (a) for property that is a building for which no depreciation loss arises under [section EE 48(2) and (3)](#DLM1514660) (Effect of disposal or event), the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
 - (b) the cost of the property to the company at the date of disposal, if the property is not an item of depreciable property.
 
 **Capital loss amount**
@@ -4505,9 +4582,9 @@ commonality interest × ownership interest.
 
 **Meaning of capital property**
 
-(18) In this section, **capital property** means property of the company that is not revenue account property.
+(18) In this section, **capital property** means property of the company that is not revenue account property, and includes an attributing interest in a FIF for which income is calculated using either the fair dividend rate method or the cost method.
 
-adjusted tax value, amalgamated company, amalgamating company, amalgamation, amount, assessable income, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, depreciable property, dividend, group of persons, income, liquidation, market value circumstance, market value interest, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee, voting interest
+adjusted tax value, amalgamated company, amalgamating company, amalgamation, amount, assessable income, attributing interest, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, cost method, depreciable property, dividend, fair dividend rate method, FIF, FIF income, group of persons, income, liquidation, market value circumstance, market value interest, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee, voting interest
 
 2004 No 35 s [CD 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -4517,8 +4594,13 @@ adjusted tax value, amalgamated company, amalgamating company, amalgamation, amo
 - Section CD 44(7)(db): inserted (with effect on 28 March 2012), on 24 February 2016, by [section 75(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391618) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 23(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) (and see [section 23(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(8B): inserted (with effect on 1 April 2008), on 30 March 2017, by [section 23(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) (and see [section 23(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(8C) heading: inserted, on 29 March 2018, by [section 16(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44(8C): inserted, on 29 March 2018, by [section 16(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44(8D) heading: inserted, on 29 March 2018, by [section 16(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44(8D): inserted, on 29 March 2018, by [section 16(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44(9) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 23(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 23(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(9)(a): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 16(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44(9BA) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 23(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9BA): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 23(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9B) heading: inserted (with effect on 28 March 2012), on 24 February 2016, by [section 75(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391618) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -4544,9 +4626,15 @@ adjusted tax value, amalgamated company, amalgamating company, amalgamation, amo
 - Section CD 44(16): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 21(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178416) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(18): amended, on 29 March 2018, by [section 16(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44 list of defined terms **adjusted tax value**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 23(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms **assessable income**: inserted (with effect on 1 April 2008), on 29 August 2011, by [section 4(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819601) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CD 44 list of defined terms **attributing interest**: inserted, on 29 March 2018, by [section 16(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44 list of defined terms **cost method**: inserted, on 29 March 2018, by [section 16(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44 list of defined terms **depreciable property**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 23(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44 list of defined terms **fair dividend rate method**: inserted, on 29 March 2018, by [section 16(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44 list of defined terms **FIF**: inserted, on 29 March 2018, by [section 16(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44 list of defined terms **FIF income**: inserted, on 29 March 2018, by [section 16(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12278) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44 list of defined terms **group of persons**: inserted, on 30 March 2017, by [section 23(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms **market value circumstance**: inserted, on 30 March 2017, by [section 23(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms **market value interest**: inserted, on 30 March 2017, by [section 23(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832346) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -5022,7 +5110,7 @@ accommodation, amount, business, income year, minister of religion
 
 **If benefits arise under approved schemes**
 
-(7) The value of the benefit is zero if the benefit arises under a share purchase scheme.
+(7) *\[Repealed\]*
 
 **Disposal of rights under share purchase option**
 
@@ -5048,12 +5136,14 @@ value before reduction × period employed as non-resident ÷ period employed.
 
 (11) The employee is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
 
-amount, amount of tax, associated person, employee, employer, employment income, income year, non-resident, pay, pay period, PAYE income payment form period, share, share purchase agreement, share purchase scheme, transitional resident
+amount, amount of tax, associated person, employee, employer, employment income, income year, non-resident, pay, pay period, PAYE income payment form period, share, share purchase agreement, transitional resident
 
 2004 No 35 s [CE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CE 2(7) heading: repealed, on 29 March 2018, pursuant to [section 18(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12279) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(7): repealed, on 29 March 2018, by [section 18(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12279) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 2(10) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2(10): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2(11) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -5063,6 +5153,7 @@ amount, amount of tax, associated person, employee, employer, employment income,
 - Section CE 2 list of defined terms **employment income**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2 list of defined terms **pay period**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2 list of defined terms **PAYE income payment form period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 66(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912553) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CE 2 list of defined terms **share purchase scheme**: repealed, on 29 March 2018, by [section 18(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12279) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -5150,7 +5241,7 @@ Commissioner, employee, pay, share, share purchase agreement
 - (i) *\[Repealed\]*
 - (j) a premium for income protection insurance that an employer is liable to pay or make a contribution towards for the benefit of an employee.
 
-additional transport costs, amount, associated person, close company, contribution, dividend, employee, employer, employer’s superannuation contribution, employment, employment-related loan, expenditure on account of an employee, FBT rules, life insurance policy, pay, premium, superannuation category 1 scheme, superannuation category 2 scheme, superannuation category 3 scheme, trustee
+additional transport costs, amount, contribution, employee, employer, employer’s superannuation contribution, employment, employment-related loan, expenditure on account of an employee, FBT rules, pay, premium
 
 2004 No 35 s [CE 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -5167,7 +5258,15 @@ additional transport costs, amount, associated person, close company, contributi
 - Section CE 5(3)(h): repealed, on 30 March 2017, by [section 25(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832349) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5(3)(i): repealed, on 30 March 2017, by [section 25(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832349) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5 list of defined terms **amount**: inserted, on 1 April 2015, by [section 16(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735832) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5 list of defined terms **associated person**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms **close company**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms **dividend**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 5 list of defined terms **employment**: inserted, on 1 April 2015, by [section 16(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735832) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5 list of defined terms **life insurance policy**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms **superannuation category 1 scheme**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms **superannuation category 2 scheme**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms **superannuation category 3 scheme**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms **trustee**: repealed, on 29 March 2018, by [section 21](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12280) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -6396,11 +6495,17 @@ amount, income, income year, interest, measurement period, reporting bank
 
 **Income: amount of expenditure**
 
-(2) Te Pou Tupua derives income in the income year equal to the amount of the expenditure.
+(2) Te Pou Tupua is treated as deriving income for the income year of an amount equal to the amount of the expenditure.
+
+amount, income, income year
 
 <details><summary>Amendment history</summary>
 
 - Section CH 11: inserted, on 21 March 2017, by [section 26(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831481) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+- Section CH 11(2): amended, on 29 March 2018 (with effect on 21 March 2017), by [section 23(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12282) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CH 11 list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 23(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12282) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CH 11 list of defined terms **income**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 23(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12282) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CH 11 list of defined terms **income year**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 23(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12282) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -6601,7 +6706,7 @@ FIF income, income
   - (xiii) *\[Repealed\]*
   - (xiv) the annuity or pension exemption in [section EX 43](#DLM1515551) (Non-resident’s pension or annuity exception):
   - (xv) an exemption for a non-attributing active FIF given by [sections EX 50](#DLM1515572), [EX 18A(2)(b)(i)](#DLM2543371), and [EX 21B](#DLM2550747) (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
-- (d) if the person is a natural person and not acting as a trustee,—
+- (d) if the person is a natural person,—
   - (i) the total cost, calculated under [section EX 68](#DLM1515735) (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
   - (ii) the person includes, in a return for the year, FIF income or loss from an attributing interest in a FIF:
   - (iii) the person has, in the return for 1 of the preceding 4 income years (the **earlier year**), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under [section EX 68](#DLM1515735), at all times in the earlier year when the person is a New Zealand resident; and
@@ -6644,7 +6749,7 @@ FIF income, income
   - (ii) is required by a court order to settle on the trust the proceeds of damages or compensation for the beneficiaries of the trust:
 - (d) the settlor of the trust is the Accident Compensation Corporation.
 
-accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing active FIF, non-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust
+accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing active FIFnon-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust
 
 2004 No 35 s [CQ 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -6658,6 +6763,7 @@ accounting period, amount, associated person, attributable FIF income method, at
 - Section CQ 5(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)(c)(xv): amended (with effect on 1 July 2011), on 30 March 2017, by [section 29(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832354) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CQ 5(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 5(1)(d): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CQ 5(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1B) heading: inserted, on 1 April 2008, by [section 322(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172384) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CQ 5(1B): inserted, on 1 April 2008, by [section 322(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172384) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6785,6 +6891,38 @@ amount, business, fixed establishment, general insurance, gross, income, insuran
 - Section CR 3(1): amended, on 21 December 2010, by [section 32(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123486) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CR 3 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 32(2)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123486) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CR 3 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 32(2)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123486) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
+<a id="LMS32303"></a>
+
+#### CR 3B Lloyd’s of London: income from life insurance premiums
+
+**What this section applies to**
+
+(1) This section applies to a premium a portion of which is treated as having a source in New Zealand under [section YD 8B](#LMS36389) (Apportionment of life insurance premiums derived by Lloyd’s of London) if—
+
+- (a) the policyholder pays the premium for a life insurance policy to Lloyd’s of London or an agent of Lloyd’s of London; and
+- (b) the life insurance policy is described in subsection (3); and
+- (c) the life insurance policy is offered or was offered or entered into within New Zealand.
+
+**Amount of income**
+
+(2) Ten percent of the gross premium derived by Lloyd’s of London is income of Lloyd’s of London.
+
+**Types of life insurance policies**
+
+(3) The life insurance policy referred to in subsection (1) is a life insurance policy that—
+
+- (a) is made available to the general public; and
+- (b) is not a profit participation policy or a savings product policy or both; and
+- (c) does not provide for a benefit that is an annuity.
+
+income, life insurance policy, Lloyd’s of London, offered or was offered or entered into, pay, premium, profit participation policy, savings product policy, source in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Section CR 3B: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 25(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175245) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -8165,13 +8303,14 @@ amount, Commissioner, exempt income, foreign-sourced amount, income, income tax,
 
 #### CV 17 Non-exempt charities: taxation of tax-exempt accumulation
 
-An amount of income of a person under [section HR 12](#DLM6200551) (Non-exempt charities: taxation of tax-exempt accumulation) is income of the person for the income year that contains the day 1 year after the day of final decision.
+An amount of income of a person under [section HR 12](#DLM6200551) (Non-exempt charities: treatment of tax-exempt accumulation) is income of the person for the income year that contains the day 1 year after the day of final decision.
 
 day of final decision, person, income, income year, year
 
 <details><summary>Amendment history</summary>
 
 - Section CV 17: replaced (with effect on 14 April 2014), on 30 June 2014, by [section 22](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735850) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CV 17: amended (with effect on 14 April 2014), on 29 March 2018, by [section 31](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175255) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -8565,7 +8704,7 @@ company, dividend, deductible foreign equity distribution, exempt income, fixed-
 
 (6) The dividend must not be derived by a trustee in trust for a sickness, accident, or death benefit fund from a company registered as an insurer under the Accident Insurance Act 1998 that is under the control of the trustee.
 
-amount, company, council-controlled organisation, deduction, dividend, exempt income, foreign company, friendly society, income year, local authority, net income, New Zealand, resident in New Zealand, sickness, accident, or death benefit fund, tax avoidance arrangement, trustee, wholly-owned group of companies
+company, council-controlled organisation, dividend, exempt income, foreign company, friendly society, local authority, New Zealand, resident in New Zealand, sickness, accident, or death benefit fund, trustee, wholly-owned group of companies
 
 2004 No 35 [s CW 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -8576,6 +8715,11 @@ amount, company, council-controlled organisation, deduction, dividend, exempt in
 - Section CW 10(2): repealed, on 29 August 2011, by [section 8(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388814) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(4) heading: repealed (with effect on 1 April 2015), on 30 March 2017, pursuant to [section 31](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030409) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10(4): repealed (with effect on 1 April 2015), on 30 March 2017, by [section 31](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030409) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 10 list of defined terms **amount**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms **deduction**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms **income year**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms **net income**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms **tax avoidance arrangement**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -9278,15 +9422,22 @@ amount, employee, employer, exempt income, overtime, pay
 
 (7) The time limit referred to in subsection (5) does not apply if exceptional circumstances arise beyond the control of the employer and employee that require the employee to continue to work away from their employer's workplace after the period expires. However, an extension of time must be limited to the period for which the employee is unable, because of the exceptional circumstances, to return to their employer's workplace.
 
+**Meaning of employer’s workplace**
+
+(7B) In this section, **employer’s workplace** means the workplace of the employer at which the employee normally works.
+
 **Relationship with FBT rules**
 
 (8) To the extent to which the expenditure of an employer described in subsection (1) gives rise to a fringe benefit, the fringe benefit tax rules override this section.
 
-accommodation, amount, business, employee, employer, employment, employment income, exempt income, fringe benefit, fringe benefit tax rules, pay, workplace
+accommodation, amount, business, employee, employer, employer’s workplace, employment, employment income, exempt income, fringe benefit, fringe benefit tax rules, pay, workplace
 
 <details><summary>Amendment history</summary>
 
 - Section CW 17CB: inserted, on 1 April 2015, by [section 26](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735877) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 17CB(7B) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by [section 34(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175259) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 17CB(7B): inserted, on 29 March 2018 (with effect on 1 April 2015), by [section 34(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175259) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 17CB list of defined terms **employer’s workplace**: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -9603,6 +9754,180 @@ Fees paid by the Crown to jurors and to witnesses, other than expert witnesses, 
 exempt income, pay
 
 2004 No 35 s [CW 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="LMS32342"></a>
+
+#### CW 26B Exempt ESS
+
+An amount derived from an exempt ESS is exempt income.
+
+amount, exempt ESSexempt income
+
+<details><summary>Amendment history</summary>
+
+- Section CW 26B: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS32492"></a>
+
+#### CW 26C Meaning of exempt ESS
+
+**Exempt ESS**
+
+(1) **Exempt ESS** means—
+
+- (a) a scheme that had the Commissioner’s approval under [section DC 12](#DLM1513788) (Loans to employees under share purchase schemes) before that section’s repeal by the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200):
+- (b) an arrangement of which the Commissioner has been notified under [section 63B(1)](../1994/166-tax-administration-act-1994.md#LMS32667) of the Tax Administration Act 1994, if—
+  - (i) the arrangement meets the criteria in subsections (2) to (9) of this section; and
+  - (ii) the Commissioner has received all forms due under [section 63B(2) and (3)](../1994/166-tax-administration-act-1994.md#LMS32667) of the Tax Administration Act 1994.
+
+**Purchase of shares**
+
+(2) The arrangement must provide that—
+
+- (a) the shares are available for no more than their market value at the date of purchase or subscription; and
+- (b) the market value of the shares purchased or subscribed for by an employee, or a trustee for an employee, under the arrangement is less than or equal to $5,000 in a year; and
+- (c) the difference between the market value of the shares purchased or subscribed for by an employee or a trustee and the amount that an employee spends on buying shares under the arrangement is less than or equal to $2,000 in a year.
+
+**Eligibility**
+
+(3) The arrangement must provide that—
+
+- (a) a full-time permanent employee to whom an offer under the arrangement is made is eligible to participate in the arrangement, on an equal basis with 90% or more of other full-time permanent employees to whom an offer under the arrangement is not subject to foreign security disclosure rules; and
+- (b) if it applies to part-time employees, those employees to whom an offer under the arrangement is made are eligible to participate in the arrangement, on an equal basis with 90% or more of other part-time employees to whom an offer under the arrangement is not subject to foreign security disclosure rules; and
+- (c) if it applies to seasonal workers, those employees to whom an offer under the arrangement is made are eligible to participate in the arrangement, on an equal basis with 90% or more of other seasonal workers to whom an offer under the arrangement is not subject to foreign security disclosure rules; and
+- (d) if it requires that an employee spend a minimum amount on buying shares, it requires no more than $1,000 to be spent in a year; and
+- (e) if it requires that an employee must have a minimum period of employment or service before the employee is eligible to participate, it requires—
+  - (i) no more than 3 years full-time work, for full-time employees; and
+  - (ii) no more than an accumulated period that is the equivalent of 3 years full-time work, for other employees.
+
+**Payments**
+
+(4) The arrangement must provide that—
+
+- (a) if it requires that an employee must buy the shares for more than nominal consideration,—
+  - (i) a loan for the cost of the shares is available to the employee; or
+  - (ii) the employee may pay for or buy the shares in regular instalments of a month or less, and any regular instalments are subject to paragraph (d)(ii); and
+- (b) any loan to an employee to buy shares is free of interest and other charges; and
+- (c) any loan or regular instalments have a maximum term of 60 months and a minimum term of 36 months; and
+- (d) any loan to an employee to buy shares is repayable by regular instalments of a month or less, but—
+  - (i) the loan is repayable early in full or in part at the employee’s discretion; and
+  - (ii) in the case of an employee who is on unpaid or parental leave for more than a month, the regular instalments are suspended while on leave and the term of the loan is extended as appropriate.
+
+**Serious hardship**
+
+(5) The arrangement must provide, in the case of serious hardship that results or may result from an employee’s continued participation in the exempt ESS, that, with the employee’s agreement,—
+
+- (a) any regular instalments and any other terms related to payment by the employee may be varied; or
+- (b) the employee may withdraw from the arrangement, and any shares are bought from the employee for their market value on the day of withdrawal, subject to the repayment of any outstanding loan.
+
+**Withdrawal**
+
+(6) The arrangement must provide that the employee may withdraw from the arrangement on giving 1 month’s notice to the relevant party. Any shares must be bought from the employee for the lesser of their market value on the day of withdrawal and their cost to the employee, subject to the repayment of any outstanding loan.
+
+**Period of restriction**
+
+(7) The arrangement must provide that,—
+
+- (a) if the employee has not acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of and that period of restriction is the shorter of—
+  - (i) a period of 3 years starting on the date the employee acquired the shares, or the period of repayment of a loan made to them under the scheme for this purpose, whichever is longer; and
+  - (ii) a period starting on the date the employer acquired the shares and ending on the date the employee ends their employment with the company that employs them, or a company in the same group of companies if the employee is transferred; or
+- (b) if the employee has acquired the shares for market value, there is a period of restriction during which the shares must not be disposed of and that period of restriction is no longer than the shorter of—
+  - (i) the shortest period in paragraph (a)(i) and (ii); and
+  - (ii) any period of restriction provided by the arrangement, if that period finishes on or after the date on which the employee has no further repayment obligations for a loan made to them under the scheme.
+
+**End of period of restriction: general rule**
+
+(8) When the period of restriction provided by subsection (7) ends, the arrangement must provide that—
+
+- (a) the shares are transferred to the employee if the employee is still employed by the relevant company and they have not already been transferred; or
+- (b) if the employee chooses, the shares are purchased for the lesser of—
+  - (i) the cost of the shares to the employee:
+  - (ii) the market value of the shares on the date the period of restriction ends.
+
+**End of period of restriction: certain cases**
+
+(9) Despite subsection (8), when a period of restriction ends because the employee’s employment ends through their death, accident, sickness, redundancy, or retirement at normal retiring age, the arrangement must provide that—
+
+- (a) the shares are transferred to the former employee if they have not already been transferred, or transferred to the legal representative of the employee’s estate, as appropriate; or
+- (b) if the employee chooses, the shares are purchased for the lesser of—
+  - (i) the cost of the shares to the employee:
+  - (ii) the market value of the shares on the date the period of restriction ends.
+
+amount, arrangement, Commissioner, company, employee, employer, employment, exempt ESSgroup of companies, interest, loan, market value, normal retiring age, notice, pay, share, trustee, year
+
+<details><summary>Amendment history</summary>
+
+- Section CW 26C: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS32494"></a>
+
+#### CW 26D Meaning of employee
+
+For the purposes of [section CW 26C](#LMS32492), **employee**—
+
+- (a) means a person that is employed by a company; but
+- (b) does not include a person who,—
+  - (i) is a director of the company, unless they are employed by the company:
+  - (ii) is a corporation sole, a body corporate, or an unincorporated body:
+  - (iii) with any associated person, holds 10% or more of the issued capital of the company.
+
+associated person, company, director, employment
+
+<details><summary>Amendment history</summary>
+
+- Section CW 26D: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS32496"></a>
+
+#### CW 26E Meaning of normal retiring age
+
+For the purposes of [section CW 26C](#LMS32492), **normal retiring age** means,—
+
+- (a) for an employee other than 1 to whom paragraph (b) applies, no less than 60 years of age:
+- (b) for a female employee who is entitled under a contract of employment entered into before 1 April 1978 with the company that employs her to retire before 60 years of age, no less than 55 years of age:
+- (c) for any employee, an age that is earlier than the age referred to in paragraph (a) or (b) and that the Commissioner considers reasonable given the nature of the employment or the general terms of employment in the business or occupation of the employee.
+
+business, Commissioner, company, employee, employment, normal retiring age
+
+<details><summary>Amendment history</summary>
+
+- Section CW 26E: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS32498"></a>
+
+#### CW 26F Meaning of share
+
+For the purposes of [section CW 26C](#LMS32492), **share** means, for a company whose shares are made available under an exempt ESS, a fully paid ordinary share that ranks equally with, and has the same designation as, an existing ordinary voting share in the company.
+
+company, exempt ESSshare
+
+<details><summary>Amendment history</summary>
+
+- Section CW 26F: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS32500"></a>
+
+#### CW 26G Meaning of trustee
+
+For the purposes of [section CW 26C](#LMS32492), **trustee** means a group of persons appointed to administer an exempt ESS of a company that employs an employee, and to hold shares under that scheme on trust for the employee during any period of restriction described in section CW 26C(7).
+
+company, employee, exempt ESSgroup of persons, share, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section CW 26G: inserted, on 29 March 2018, by [section 35](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175261) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Certain income of transitional resident
 
@@ -10057,13 +10382,24 @@ amount, charitable purpose, council-controlled organisation, exempt income, inco
 
 #### CW 40C Te Pou Tupua
 
+**Exempt income**
+
 (1) An amount of income derived by Te Pou Tupua (as defined in the [Te Awa Tupua (Whanganui River Claims Settlement) Act 2017](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821)) is exempt income.
 
+**Exclusion**
+
 (2) However, subsection (1) does not apply for an amount of income under [section CH 11](#DLM7194502) (Te Awa Tupua and Te Pou Tupua).
+
+amount, exempt income, income
 
 <details><summary>Amendment history</summary>
 
 - Section CW 40C: inserted, on 21 March 2017, by [section 26(3)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+- Section CW 40C(1) heading: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 40C(2) heading: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 40C list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 40C list of defined terms **exempt income**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 40C list of defined terms **income**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -10100,12 +10436,12 @@ amount, charitable purpose, council-controlled organisation, exempt income, inco
 
 (5) In this section and [sections CW 42](#DLM1513271) and [CW 43](#DLM1513273), **tax charity** means,—
 
-- (a) a trustee or trustees of a trust, a society, or an institution, registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
-- (b) a trustee or trustee of a trust, a society, or an institution (the **entity**), that—
+- (a) a trustee, a society, or an institution, registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
+- (b) a trustee, a society, or an institution (the **entity**), that—
   - (i) has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367); and
   - (ii) intends to complete the process of preparing an application described in subparagraph (i); and
   - (iii) has not been notified by the Commissioner that the entity is not a tax charity:
-- (c) a trustee or trustee of a trust, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) is unavailable:
+- (c) a trustee, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) is unavailable:
 - (d) a person who is removed from the register, in the period starting with the day they are registered on the register and ending with the earlier of the following days:
   - (i) the day on which the person does not comply with the person's rules contained in the register:
   - (ii) the day of final decision.
@@ -10121,6 +10457,9 @@ amount, business, charitable purpose, council-controlled organisation, day of fi
 - Section CW 41(4): substituted, on 1 April 2008, by [section 331](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172401) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 41(5) heading: added, on 1 July 2008, by [section 20(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(5): added, on 1 July 2008, by [section 20(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(5)(a): amended, on 29 March 2018 (with effect on 1 July 2008), by [section 37(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12286) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 41(5)(b): amended, on 29 March 2018 (with effect on 1 July 2008), by [section 37(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12286) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 41(5)(c): amended, on 29 March 2018 (with effect on 1 July 2008), by [section 37(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12286) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 41(5)(c): amended (with effect on 14 April 2014), on 30 June 2014, by [section 30(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41(5)(d): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by [section 30(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41 list of defined terms **day of final decision**: inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by [section 30(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -11091,13 +11430,16 @@ assessable income, employee, employer, employment, fringe benefit
 
 (4) Subsection (3) does not apply to interest, dividends, or an allowance under subsection (2)(b).
 
-dividend, employee, employer, employment, exempt income, expenditure on account of an employee, fringe benefit, interest, life insurance policy, pay, premium
+dividend, employee, employer, employment, exempt income, fringe benefit, interest, pay
 
 2004 No 35 s [CX 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CX 5(2)(a): repealed, on 30 March 2017, by [section 36](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832356) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CX 5 list of defined terms **expenditure on account of an employee**: repealed, on 29 March 2018, by [section 38](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12287) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CX 5 list of defined terms **life insurance policy**: repealed, on 29 March 2018, by [section 38](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12287) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CX 5 list of defined terms **premium**: repealed, on 29 March 2018, by [section 38](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12287) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -12406,6 +12748,30 @@ actuarially determined, amount, arrangement, available subscribed capital, compa
 
 </details>
 
+<a id="LMS32660"></a>
+
+#### CX 55B Proceeds from disposal of certain shares and financial arrangements
+
+**Disposal of shares**
+
+(1) An amount that a foreign PIE equivalent derives for an income year from the disposal of a share is excluded income of the foreign PIE equivalent for the income year.
+
+**Disposal of financial arrangements**
+
+(2) An amount that a foreign PIE equivalent derives for an income year from the disposal of a financial arrangement is excluded income of the foreign PIE equivalent for the income year.
+
+**Exclusion**
+
+(3) Subsection (2) does not apply to an amount of interest referred to in [schedule 6](#DLM2918738), table 1B, row 6 (Prescribed rates: PIE investments and retirement scheme contributions).
+
+amount, excluded income, financial arrangement, foreign PIE equivalent, income year, interest, share
+
+<details><summary>Amendment history</summary>
+
+- Section CX 55B: inserted, on 29 March 2018 (with effect on 1 April 2012 and applying for the 2012–13 and later income years), by [section 39(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175274) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1513477"></a>
 
 #### CX 56 Attributed income of certain investors in multi-rate PIEs
@@ -12534,6 +12900,34 @@ amount, excluded income, investor, investor class, multi-rate PIE, PIE
 <details><summary>Amendment history</summary>
 
 - Section CX 57: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 66(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400231) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### Foreign investment income
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 March 2018, by [section 40](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175277) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS32754"></a>
+
+#### CX 57B Amounts derived during periods covered by calculation methods
+
+**When this section applies**
+
+(1) This section applies when a person derives an amount other than FIF income from an attributing interest in a FIF in a period for which they have used a calculation method referred to in [section EX 59(1)](#DLM1515690) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method) to calculate their FIF income or loss.
+
+**Excluded income**
+
+(2) The amount derived is excluded income of the person.
+
+amount, attributing interest, calculation method, excluded income, FIF, FIF income, FIF loss
+
+<details><summary>Amendment history</summary>
+
+- Section CX 57B: inserted, on 29 March 2018, by [section 40](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175277) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -12864,7 +13258,7 @@ excess expenditure, excluded income, farm-out arrangement, transferor
 
 (1) For the purposes of [section CD 44(7)(e)](#DLM1512703) (Available capital distribution amount), a company derives a capital gain amount if—
 
-- (a) before 1 April 1988, a net profit or gain was derived by the company to which section 4(5) of the Income Tax Act 1976 applied immediately before those provisions were repealed by section 31(1) of the Income Tax Amendment Act (No 5) 1988; or
+- (a) before 1 April 1988, a net profit or gain was derived by the company to which section 4(5) of the Income Tax Act 1976 applied immediately before that provision was repealed by section 31(1) of the Income Tax Amendment Act (No 5) 1988; or
 - (b) an amount is derived by the company that is attributable to—
   - (i) a deduction allowed in the 1985–86 or 1986–87 tax year for livestock under section 86E of the Income Tax Act 1976; or
   - (ii) a revaluation of livestock in any of the 1986–87 to 1991–92 tax years under section 86A of the Income Tax Act 1976; or
@@ -12883,6 +13277,7 @@ amount, bonus issue, company, dividend, trading stock
 
 <details><summary>Amendment history</summary>
 
+- Section CZ 9(1)(a): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 43](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12289) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CZ 9(1)(a): amended, on 30 March 2017, by [section 42](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -14310,6 +14705,13 @@ deduction, general permission, interest, pay, stapled debt security
 
 (1B) A person who has a negative base price adjustment under [section EW 31(4)](#DLM1515304) for a financial arrangement is allowed a deduction for an amount of the negative base price adjustment up to the maximum of their amount of self-remission for the financial arrangement.
 
+**Deduction: cessation of LTCs and dissolution of limited partnerships**
+
+(1C) A person who has a negative base price adjustment under [section EW 31(4)](#DLM1515304) for a financial arrangement is allowed a deduction for an amount of the negative base price adjustment to the extent to which—
+
+- (a) [section EW 47B](#LMS34037) (Cessation of LTCs and dissolution of partnerships) applies; and
+- (b) the amount is equal to or less than the consideration that they are treated as having paid, or that is or will be payable, by them for or under the relevant financial arrangement, under [section EW 47B(2)(a)](#LMS34037).
+
 **Link with subpart DA**
 
 (2) This section supplements the general permission and overrides all the general limitations.
@@ -14322,6 +14724,8 @@ assessable income, deduction, financial arrangement, general limitation, general
 
 - Section DB 11(1B) heading: inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by [section 46(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030417) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 11(1B): inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by [section 46(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030417) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 11(1C) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 44(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12290) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DB 11(1C): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 44(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12290) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DB 11 list of defined terms **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 46(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030417) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -14509,11 +14913,11 @@ amount, business use, Commissioner, deduction, income year
 
 <a id="DLM6663117"></a>
 
-#### DB 18A Ring-fenced allocations: disposal of residential land within 2 years
+#### DB 18A Ring-fenced allocations: disposal of residential land within 5 years
 
 **When this section applies**
 
-(1) This section applies to an amount of a person’s deductions (**bright-line deductions**) under [section DB 23](#DLM1513625), for an income year, that relate to residential land for which the person derives income solely under [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land).
+(1) This section applies to an amount of a person’s deductions (**bright-line deductions**) under [section DB 23](#DLM1513625), for an income year, that relate to residential land for which the person derives income solely under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land).
 
 **Basis for allocation of deductions: formula**
 
@@ -14544,18 +14948,20 @@ deduction, dispose, income, income year, land, loss balance, net income, residen
 <details><summary>Amendment history</summary>
 
 - Section DB 18A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 10(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567225) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section DB 18A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 45(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21146) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DB 18A(1): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 45(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21146) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM6663120"></a>
 
-#### DB 18AB Deduction cap: disposal of residential land within 2 years to associated persons
+#### DB 18AB Deduction cap: disposal of residential land within 5 years to associated persons
 
 **When this section applies**
 
 (1) This section applies to a person (**person A**) if, for an income year,—
 
-- (a) person A derives income solely under [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) from disposing of residential land to an associated person; and
+- (a) person A derives income solely under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) from disposing of residential land to an associated person; and
 - (b) person A has deductions for expenditure or loss in relation to the disposal of the land (**residential land deductions**).
 
 **Deduction cap for person A and transfer to associated person**
@@ -14567,6 +14973,8 @@ associated person, deduction, dispose, income, income year, land, person, reside
 <details><summary>Amendment history</summary>
 
 - Section DB 18AB: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 10(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567225) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section DB 18AB heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 46(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21168) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DB 18AB(1)(a): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 46(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21168) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -14847,6 +15255,40 @@ associated mining operations, capital limitation, deduction, general limitation,
 - Section DB 23 list of defined terms **mining operations**: inserted, on 1 April 2014, by [section 32(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747906) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms **policyholder base allowable deduction**: inserted (with effect on 1 July 2010), on 30 March 2017, by [section 49(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030418) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 23 list of defined terms **portfolio investment entity**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 73(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400237) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="LMS32717"></a>
+
+#### DB 23B Revenue account property: certain intra-group transactions
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a company that is part of a consolidated group at a time during an income year derives an amount of income from a transaction or arrangement with another company in the consolidated group at the same time; and
+- (b) the transaction or arrangement relates to an excepted financial arrangement that—
+  - (i) is revenue account property; and
+  - (ii) ceases to exist, whether through redemption or cancellation, or on amalgamation or liquidation, or otherwise; and
+- (c) the amount is excluded income under [section FM 8](#DLM1516642) (Transactions between group companies: income).
+
+**No deduction for expenditure incurred**
+
+(2) Despite [section DB 23](#DLM1513625), the company is denied a deduction for expenditure incurred in relation to the excepted financial arrangement as the cost of revenue account property.
+
+**No deduction for closing value**
+
+(3) Despite [section DB 49](#DLM1513726), the company is denied a deduction for the value that the excepted financial arrangement had at the end of the previous income year.
+
+**Link with subpart DA**
+
+(4) This section overrides the general permission. The other general limitations still apply.
+
+amalgamation, amount, arrangement, cancellation, company, consolidated group, deduction, excepted financial arrangement, excluded income, general permission, income, income year, liquidation, revenue account property
+
+<details><summary>Amendment history</summary>
+
+- Section DB 23B: inserted, on 29 March 2018 (with effect on 1 April 2016 and applying for the 2016–17 and later income years), by [section 47(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175284) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -16192,6 +16634,30 @@ amount, deduction, foreign investment PIE, general permission, income, loss, not
 
 </details>
 
+<a id="LMS32733"></a>
+
+#### DB 54C Certain expenditure incurred by foreign PIE equivalents
+
+**When this section applies**
+
+(1) This section applies for an income year when a foreign PIE equivalent incurs expenditure or loss in deriving an amount to which [section CX 55B](#LMS32660) (Proceeds from disposal of certain shares and financial arrangements) applies.
+
+**No deduction**
+
+(2) The foreign PIE equivalent is denied a deduction for the amount of the expenditure or loss.
+
+**Link with subpart DA**
+
+(3) This section overrides the general permission.
+
+amount, deduction, foreign PIE equivalent, general permission, income year
+
+<details><summary>Amendment history</summary>
+
+- Section DB 54C: inserted, on 29 March 2018 (with effect on 1 April 2012 and applying for the 2012–13 and later income years), by [section 48(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175287) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 ### Exempt income
 
 <details><summary>Amendment history</summary>
@@ -17028,210 +17494,49 @@ amount, associated person, business, capital limitation, deduction, employee, em
 
 #### DC 12 Loans to employees under share purchase schemes
 
-**Deduction**
+<details><summary>Amendment history</summary>
 
-(1) An employing company that provides financial assistance to an employee by way of an interest-free loan under a share purchase scheme is allowed a deduction for providing the assistance, under the following conditions:
+- Section DC 12: repealed, on 29 March 2018, by [section 49](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175290) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-- (a) the scheme must have the Commissioner’s approval, which must be given if the scheme meets all the criteria set out in [sections DC 13](#DLM1513791) and [DC 14](#DLM1513793); and
-- (b) the deduction is allowed only for the 5 years after the date of the loan.
+</details>
 
-**Amount, and timing, of deduction**
-
-(2) The amount of the deduction in each income year is equal to the interest that would have been payable by the employing company for the income year if the amount of the loan had been borrowed by the company at an interest rate of 10% annually with interest calculated with monthly rests, and as if repayments by the employee under the scheme were repayments of the notional loan by the company.
-
-**Shares issued by another group company**
-
-(3) Subsection (4) applies when—
-
-- (a) an employing company is a member of a group of companies; and
-- (b) an employee of the employing company acquires under a share purchase scheme a share issued by another company (the **issuing company**) in the group; and
-- (c) financial assistance is provided to the employee by way of an interest-free loan under the share purchase scheme; and
-- (d) the scheme has the Commissioner’s approval, which must be given if the scheme meets all the criteria set out in [sections DC 13](#DLM1513791) and [DC 14](#DLM1513793).
-
-**Deduction for issuing company**
-
-(4) The issuing company is entitled to the deduction that the employing company would have been allowed under subsections (1) and (2) had the employing company provided the loan. The employing company is not allowed a deduction for the loan under those subsections.
-
-**Link with subpart DA**
-
-(5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
-
-amount, capital limitation, Commissioner, company, deduction, employee, employing company, general limitation, general permission, group of companies, income year, interest, pay, share, share purchase scheme, supplement, year
-
-2004 No 35 s [DC 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1513791"></a>
 
 #### DC 13 Criteria for approval of share purchase schemes: before period of restriction ends
 
-**What this section does**
-
-(1) This section sets out the criteria, relating to the provisions of a share purchase scheme on the period of restriction, that the Commissioner applies in determining whether or not to approve the scheme.
-
-**Purchase of shares**
-
-(2) The scheme must provide for—
-
-- (a) the shares to be available for no more than their market value at the date of purchase or subscription; and
-- (b) the amount that an employee spends on buying shares under the scheme or any similar scheme to be $2,340 or less in a 3 year period.
-
-**Eligibility**
-
-(3) The scheme must provide for—
-
-- (a) employees to be eligible to participate equally in the scheme, that is,—
-  - (i) every full-time permanent employee on an equal basis with every other full-time permanent employee; and
-  - (ii) if the scheme applies to part-time employees and seasonal employees, every part-time employee on an equal basis with every other part-time employee and every seasonal employee on an equal basis with every other seasonal employee; and
-- (b) any minimum period of employment or service before employees are eligible to participate,—
-  - (i) for full-time employees, to be no more than 3 years’ full-time work; and
-  - (ii) for other employees, an accumulated period that is the equivalent of 3 years’ full-time work.
-
-**Loans to employees**
-
-(4) The scheme must provide for—
-
-- (a) a loan to an employee to buy shares to be free of interest and other charges; and
-- (b) any minimum amount of loan to be $624 or less; and
-- (c) employees to be able to repay the loan by regular equal instalments at intervals of 1 month or less over a period of between 3 years and 5 years from the date of the loan; and
-- (d) employees to be able to choose to repay some or all of the loan before the due date for repayment.
-
-**Shares held on trust**
-
-(5) The scheme must provide for—
-
-- (a) the trustee of the scheme to hold the shares in trust for the employee; and
-- (b) the trustee to pay any dividends directly to the employee; and
-- (c) the dividends to be treated as having been derived by the employee; and
-- (d) the trustee to be prohibited from applying the amount of any dividend to the repayment of a sum owing to the company or to the trustee; and
-- (e) the employee to be prohibited from charging or disposing of their rights or interests in the shares.
-
-**Hardship**
-
-(6) The scheme must provide for a trustee who is satisfied that the employee’s continued participation in the scheme has resulted or would result in serious hardship,—
-
-- (a) with the employee’s agreement, to vary the terms of the repayment of a loan under the scheme; or
-- (b) with the employee’s agreement, to allow the employee to withdraw from the scheme as if they had ended their employment in the circumstances described in [section DC 14(4)](#DLM1513793).
-
-**Withdrawal from scheme**
-
-(7) The scheme must provide for—
-
-- (a) an employee to be able to withdraw from the scheme on giving 3 months’ notice to the trustee; and
-- (b) the employee to be treated for the purposes of the scheme as if they ended their employment with the company on the date the notice takes effect, with the effect that [section DC 14(4) and (5)](#DLM1513793) then apply.
-
-amount, Commissioner, company, dividend, employee, interest, notice, pay, period of restriction, share, share purchase scheme, trustee, year
-
-2004 No 35 s [DC 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section DC 13(5)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 83(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178454) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DC 13: repealed, on 29 March 2018, by [section 49](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175290) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1513793"></a>
 
 #### DC 14 Criteria for approval of share purchase schemes: when period of restriction ends
 
-**What this section does**
-
-(1) This section sets out the criteria, relating to the provisions of a share purchase scheme on the period when the period of restriction ends, that the Commissioner applies in determining whether or not to approve the scheme.
-
-**General rule**
-
-(2) The scheme must provide for—
-
-- (a) the trustee—
-  - (i) to transfer the shares to the employee if the employee is still employed by the company; or
-  - (ii) at the option of the employee, to buy the shares at their market value on the date of purchase; or
-- (b) the trustee to apply subsection (3) or (4), if either applies, in priority to paragraph (a).
-
-**Death, accident, sickness, redundancy, or retirement at normal retiring age**
-
-(3) If the period of restriction ends because the employee ends their employment through death, accident, sickness, redundancy, or retirement at normal retiring age, the scheme must provide for—
-
-- (a) the trustee to transfer the shares to the legal representative of the employee’s estate or to the former employee; or
-- (b) at the option of the legal representative or former employee, the trustee to buy the shares at their market value on the date of purchase, subject to the repayment of any outstanding loan under the scheme for the shares.
-
-**Employment ends for other reason**
-
-(4) If the period of restriction ends because the employee ends their employment for any reason other than a reason described in subsection (3), the scheme must provide for the trustee to buy the shares at their market value on the date on which the employee ends their employment, subject to the repayment of any outstanding loan under the scheme for the shares.
-
-**Purchase price when trustee buys shares**
-
-(5) If the trustee buys the shares when the period of restriction ends, the scheme must provide for the purchase price to be no more than the price paid for the shares by the employee.
-
-Commissioner, company, employee, normal retiring age, pay, period of restriction, share, share purchase scheme, trustee
-
-2004 No 35 s [DC 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section DC 14(4): amended (with effect on 1 April 2008), on 7 December 2009, by [section 13](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226525) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DC 14: repealed, on 29 March 2018, by [section 49](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175290) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1513795"></a>
 
 #### DC 15 Some definitions
 
-**Definitions**
-
-(1) In this section, and in [sections DC 12 to DC 14](#DLM1513788),—
-
-**employee**—
-
-- (a) means a person that—
-  - (i) is employed by a company:
-  - (ii) is not a corporation sole, a body corporate, or an unincorporated body:
-- (b) does not include—
-  - (i) a director of the company; or
-  - (ii) a person who, with any associated person, holds 10% or more of the issued capital of the company
-  - (iii) *\[Repealed\]*
-
-**employing company**, for an employee, means the company that employs the employee
-
-**normal retiring age** means,—
-
-- (a) for an employee other than one to whom paragraph (b) applies, no less than 60 years of age:
-- (b) for a female employee who is entitled under a contract of employment entered into before 1 April 1978 with the employing company to retire before 60 years of age, no less than 55 years of age:
-- (c) for any employee, an age that is earlier than the age referred to in paragraph (a) or (b) and that the Commissioner considers reasonable given the nature of the employment or the general terms of employment in the business or occupation of the employee
-
-**share**, for a company whose shares are made available under a share purchase scheme, means a fully paid ordinary share that ranks equally with, and has the same designation as, an existing ordinary voting share in the company
-
-**trustee** means a person or group of persons appointed to administer a share purchase scheme of an employing company, and to hold shares under that scheme on trust for an employee during the period of restriction.
-
-**Meaning of period of restriction**
-
-(2) In this section, and in [sections DC 13](#DLM1513791) and [DC 14](#DLM1513793),—
-
-- (a) **period of restriction** is defined in subsections (3) and (4); and
-- (b) for the purposes of this definition, if an employing company is part of a group of companies, and an employee is transferred to another company in the group, the employee is treated as continuing in their employment.
-
-**Shorter of 2 periods**
-
-(3) **Period of restriction** means the shorter of—
-
-- (a) a period of 3 years starting on the date the employee buys or subscribes for the shares, or the period of repayment of a loan made to them under the scheme for this purpose, whichever is longer; and
-- (b) a period starting on the date the employee buys or subscribes for the shares and ending on the date the employee ends their employment with the employing company.
-
-This subsection is overridden by subsection (4).
-
-**Different period**
-
-(4) If the employee buys or subscribes for the shares at market value, and the rules of the scheme provide a period of restriction, that period applies, but it must be no shorter than the period of repayment of a loan made under the scheme for the purpose, and must be no longer than the period described in subsection (3) that would apply in the absence of this subsection.
-
-associated person, company, director, employee, employing company, group of companies, group of persons, local authority, normal retiring age, pay, period of restriction, public authority, share, share purchase scheme, trustee, year
-
-2004 No 35 s [DC 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section DC 15(1) **employee** paragraph (a): replaced (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 23(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985840) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DC 15(1) **employee** paragraph (b)(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 23(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985840) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DC 15(1) **employee** paragraph (b)(iii): repealed (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 23(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985840) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 15: repealed, on 29 March 2018, by [section 49](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175290) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1513808"></a>
 
@@ -18208,7 +18513,7 @@ asset, associated, company, deduction, dividend, fringe benefit tax, group of co
 
 **Which persons?**
 
-(3) A person excludes a company other than a close company and, for the purposes of this subpart, a reference in the definition of **close company** to a natural person includes a reference to a trustee.
+(3) A person excludes a company other than a close company.
 
 **Exclusions**
 
@@ -18249,6 +18554,7 @@ amount, asset, business, close company, company, deduction, fringe benefit tax, 
 <details><summary>Amendment history</summary>
 
 - Section DG 3: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 3(3): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DG 3(4)(c): repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 27 February 2014, by [section 35(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933100) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
@@ -18926,7 +19232,7 @@ amount, company, debt value, deduction, group of companies, income year, interes
   - (ii) secondly, [section DG 12](#DLM5494541), if applicable:
   - (iii) thirdly, [section DG 11](#DLM5494531), if neither applies; and
 - (b) the person—
-  - (i) is not a company, other than a company acting as a trustee; and
+  - (i) is not a company; and
   - (ii) has a voting interest in company A; and
   - (iii) has interest expenditure for which they are allowed a deduction.
 
@@ -18944,13 +19250,15 @@ amount, company, debt value, deduction, group of companies, income year, interes
 
 Company Y has 2 shareholders: Thomas, who has borrowed $200,000 to acquire a 50% interest in the company, and Brent, who has borrowed $10,000 to buy his 50% interest. Each has a share of the remaining net asset balance of $22,500. The formula is ($65,000 − $20,000) × 50% = $22,500. Since Thomas's debt value is greater than his share of the net asset balance, Thomas must apportion 11.25% of his total interest expenditure (sections DG 14 and DG 13(7)–(9)). The formula is 22,500/200,000. Since Brent's debt value is less than his share of the net asset balance, all Brent's interest expenditure must be apportioned (sections DG 14 and DG 13(5)).
 
-amount, company, deduction, income year, interest, interest expenditure, net asset balance, share, trustee, voting interest
+amount, company, deduction, income year, interest, interest expenditure, net asset balance, share, voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section DG 14: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DG 14(1): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)(a)(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 24 February 2016, by [section 106(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391666) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DG 14(1)(b): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)(a)(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 24 February 2016, by [section 106(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391666) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 14(1)(b)(i): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DG 14 list of defined terms **trustee**: repealed, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -19553,7 +19861,7 @@ attributable FIF income method, calculation method, capital limitation, deductio
   - (xiii) *\[Repealed\]*
   - (xiv) the annuity or pension exemption in [section EX 43](#DLM1515551) (Non-resident’s pension or annuity exception):
   - (xv) an exemption given by [sections EX 50](#DLM1515572), [EX 18A(2)(b)(i)](#DLM2543371), and [EX 21B](#DLM2550747) (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
-- (d) if the person is a natural person and not acting as a trustee,—
+- (d) if the person is a natural person,—
   - (i) the total cost, calculated under [section EX 68](#DLM1515735) (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
   - (ii) the person includes, in a return for the year, FIF income or loss from an attributing interest in a FIF:
   - (iii) the person has, in the return for 1 of the preceding 4 income years (the **earlier year**), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under [section EX 68](#DLM1515735), at all times in the earlier year when the person is a New Zealand resident; and
@@ -19605,6 +19913,7 @@ accounting period, amount, attributable FIF income method, attributing interest,
 - Section DN 6(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(d): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DN 6(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1B) heading: inserted, on 1 April 2008, by [section 344(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172433) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B): inserted, on 1 April 2008, by [section 344(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172433) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -19687,6 +19996,26 @@ accounting period, amount, attributed CFC income, attributable FIF income method
 - Section DN 8 list of defined terms **election commencement year**: inserted, on 2 November 2012, by [section 25(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691308) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DN 8 list of defined terms **elective attributing CFC**: inserted, on 2 November 2012, by [section 25(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691308) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DN 8 list of defined terms **elective attributing FIF**: inserted, on 2 November 2012, by [section 25(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691308) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="LMS32746"></a>
+
+#### DN 9 Treatment of certain costs incurred in acquiring FIF interests
+
+**No deduction**
+
+(1) A person is denied a deduction for an amount of expenditure that they incur in acquiring a FIF interest from which income under [section CX 57B](#LMS32754) (Amounts derived during periods covered by calculation methods) is derived.
+
+**Link with subpart DA**
+
+(2) This section overrides the general permission.
+
+amount, deduction, FIF interestgeneral permission, income
+
+<details><summary>Amendment history</summary>
+
+- Section DN 9: inserted, on 29 March 2018, by [section 51](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12293) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -21899,6 +22228,10 @@ amount, associated mining operations, capital limitation, deduction, general lim
   - (ii) keeps appropriate records that are sufficient to enable the Commissioner to verify the calculations used by the mineral miner; and
 - (d) chooses to apply this section in the way described in [section EJ 20E(2)](#DLM6036019) (Certain mining expenditure spread on basis of units of production).
 
+**What this section does not apply to**
+
+(1B) This section does not apply to an amount of mining outgoing excess of a loss-attributing qualifying company.
+
 **No deduction (with exception)**
 
 (2) The mineral miner is denied a deduction for the expenditure except to the extent quantified and allocated under [section EJ 20E](#DLM6036019).
@@ -21912,6 +22245,8 @@ associated mining operations, capital limitation, Commissioner, deduction, finan
 <details><summary>Amendment history</summary>
 
 - Section DU 7: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 41(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198202) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DU 7(1B) heading: inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09, 2009–10, and 2010–11 income years), by [section 59(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175300) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DU 7(1B): inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09, 2009–10, and 2010–11 income years), by [section 59(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175300) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -22166,7 +22501,7 @@ assessable income, capital limitation, deduction, exempt income limitation, gene
 
 (8) The formula in [section DV 3](#DLM1514139) is used to calculate the maximum deduction that the master superannuation fund is allowed for expenditure of the member superannuation fund treated as being incurred by the master superannuation fund.
 
-**Amount of deduction when master fund is portfolio tax rate entity**
+**Amount of deduction when master fund is multi-rate PIE**
 
 (8B) Despite subsection (8), a master superannuation fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member superannuation fund. However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
 
@@ -22192,6 +22527,7 @@ amount, assessable income, capital limitation, Commissioner, deduction, exempt i
 
 - Section DV 2(6): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 102(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(8B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 102(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2(8B) heading: amended, on 29 March 2018 (with effect on 1 April 2008), by section 60 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DV 2(8B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 102(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2 list of defined terms **investor interest**: repealed (with effect on 1 April 2010), on 21 December 2010, by [section 43](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123491) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DV 2 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 102(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400273) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -23116,6 +23452,26 @@ deduction, general limitation, general permission, income year, R&D repayment ta
 
 </details>
 
+<a id="LMS33459"></a>
+
+#### DV 28 Exempt employee share schemes
+
+**When this section applies**
+
+(1) This section applies when a person is party to an exempt ESS.
+
+**No deduction**
+
+(2) The person is denied a deduction for expenditure or loss in relation to the exempt ESS, except to the extent to which the expenditure or loss relates to establishing or managing the exempt ESS.
+
+exempt ESS, deduction
+
+<details><summary>Amendment history</summary>
+
+- Section DV 28: inserted, on 29 March 2018 (applying on and after that date, or 6 April 2017 if shares under the exempt ESS were acquired after that date in other than the ordinary course of the exempt ESS), by [section 62(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175307) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1514187"></a>
 
 ### Subpart DW Expenditure specific to certain industries
@@ -23214,6 +23570,26 @@ amount, deduction, depreciation loss, film, general permission, income, insurer,
 - Section DW 3 heading: amended, on 2 November 2012, by [section 26(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985843) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 3(2)(b): amended, on 2 November 2012, by [section 26(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985843) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 3(2)(c): repealed, on 2 November 2012, by [section 26(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985843) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="LMS33475"></a>
+
+#### DW 3B Lloyd’s of London: deductions for life insurance business
+
+**No deductions**
+
+(1) Lloyd’s of London is denied a deduction for expenditure incurred in deriving income under section [CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums).
+
+**Link with subpart DA**
+
+(2) This section overrides the general permission.
+
+deduction, general permission, income, Lloyd’s of London, premium
+
+<details><summary>Amendment history</summary>
+
+- Section DW 3B: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 63(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175310) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -24241,8 +24617,8 @@ deduction, excepted financial arrangement, income, income year, original share, 
 - (b) livestock valued under [subpart EC](#DLM1514340) (Valuation of livestock):
 - (c) an excepted financial arrangement valued under [subpart ED](#DLM1514482) (Valuation of excepted financial arrangements):
 - (d) a film or a film right to which [sections EJ 4 to EJ 8](#DLM1515097) (which relate to films) apply:
-- (e) a specified lease or a lease to which [section EJ 10](#DLM1515118) (Personal property lease payments) applies:
-- (f) property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which [sections EJ 12 to EJ 20](#DLM1515128) (which relate to petroleum mining) apply:
+- (e) property under a specified lease or a lease to which [section EJ 10](#DLM1515118) (Personal property lease payments) applies:
+- (f) property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which [sections DT 1](#DLM1514039), [DT 5](#DLM1514054), and [EJ 12 to EJ 20](#DLM1515128) (which relate to petroleum mining) apply:
 - (fb) property that arises as a result of mining development expenditure or mining exploration expenditure to which [sections EJ 20B to EJ 20E](#DLM6036007) (which relate to mineral mining) apply:
 - (fc) property fitted to an aircraft engine as part of an aircraft engine overhaul to which [section DW 5](#DLM7276307) (Aircraft operators: aircraft engines and aircraft engine overhauls) applies:
 - (g) a financial arrangement valued under [subpart EW](#DLM1515229) (Financial arrangements rules).
@@ -24260,6 +24636,8 @@ aircraft engine, aircraft engine overhaul, deduction, excepted financial arrange
 
 <details><summary>Amendment history</summary>
 
+- Section EA 2(1)(e): replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 64(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175313) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EA 2(1)(f): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 64(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175313) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EA 2(1)(fb): inserted, on 1 April 2014, by [section 45](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747918) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EA 2(1)(fc): inserted, on 1 April 2017, by [section 54(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030422) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EA 2 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 54(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030422) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -26915,6 +27293,78 @@ company, dividend, excepted financial arrangement, resident in New Zealand, reve
 
 2004 No 35 s [ED 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS33554"></a>
+
+#### ED 2B Transfers to shareholders by ASX-listed Australian company of shares in subsidiary
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a company (the **splitting company**) is an ASX-listed Australian company under subsection (8); and
+- (b) the splitting company transfers the shares in a company (the **subsidiary**) owned by the splitting company to the shareholders of the splitting company; and
+- (c) for each shareholder (the **participating shareholder**) who holds shares in the subsidiary immediately after the transfer of shares (the **share transfer**), any difference between the participating shareholder’s proportion of the total shares in the subsidiary held immediately after the share transfer and the participating shareholder’s proportion of the total shares in the splitting company held by participating shareholders immediately before the share transfer, is negligible or may be ignored under subsection (2); and
+- (d) the share transfer is not a payment of assessable income or exempt income under the Income Tax Assessment Act 1936 (Aust).
+
+(2) For the purpose of subsection (1)(c), a difference between a shareholder’s proportion of the total shares in the subsidiary and the shareholder’s proportion of the total shares in the splitting company held by participating shareholders may be ignored if the difference arises from the transfer or non-transfer of ownership interests under the share transfer, where—
+
+- (a) the ownership interests have a market value that is a negligible proportion of the total market value of ownership interests in the subsidiary; and
+- (b) each transfer or non-transfer is intended to facilitate the share transfer or is the direct result of impossibility or impracticability for a shareholder caused by the requirements of laws relating to securities.
+
+**Cost of shares in splitting company after transfer**
+
+(3) The cost for a shareholder of the shares in the splitting company that are held by the shareholder after the share transfer is the amount calculated using the formula—
+
+cost before transfer × value after transfer ÷ (value acquired shares + value after transfer).
+
+**Cost of shares in new company**
+
+(4) The cost for a shareholder of the shares acquired in the share transfer is the amount calculated using the formula—
+
+cost before transfer × value acquired shares ÷ (value acquired shares + value after transfer).
+
+**Definition of items in formulas**
+
+(5) In the formulas in subsections (3) and (4),—
+
+- (a) **cost before transfer** is the cost for the shareholder, immediately before the share transfer, of the shares in the splitting company held by the shareholder immediately after the share transfer:
+- (b) **value after transfer** is the market value of the shares in the splitting company held by the shareholder immediately after the share transfer:
+- (c) **value acquired shares** is the market value of the shares in the subsidiary held by the shareholder immediately after the share transfer.
+
+**Available subscribed capital amounts**
+
+(6) Immediately after the share transfer, the available subscribed capital,—
+
+- (a) for each share held in the subsidiary, is—
+  - (i) the amount given by [section CD 43](#DLM1512674) (Available subscribed capital (ASC) amount) for the share; or
+  - (ii) zero, if it is impractical to recognise an amount of available subscribed capital for the shares held in the subsidiary:
+- (b) for the shares held in the splitting company, equals the amount of the available subscribed capital for the shares in the splitting company held immediately before the share transfer, reduced by the total amount given by paragraph (a) for the shares held in the subsidiary immediately after the share transfer.
+
+**Not dividend**
+
+(7) The transfer of the shares in the subsidiary to the shareholders in the splitting company is not a dividend.
+
+**Meaning of ASX-listed Australian company**
+
+(8) **ASX-listed Australian company** means a company that—
+
+- (a) is resident in Australia; and
+- (b) is treated as resident in no tax jurisdiction other than Australia under each agreement that—
+  - (i) is between Australia and another tax jurisdiction; and
+  - (ii) would be a double tax agreement if negotiated between New Zealand and the other tax jurisdiction; and
+- (c) is included on the official list of ASX Limited, a market licensee under Chapter 7 of the Corporations Act 2001 (Aust); and
+- (d) is not an entity described in [schedule 25](#DLM1523380), part B (Foreign investment funds); and
+- (e) is required under the Income Tax Assessment Act 1997 (Aust) and Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
+
+amount, ASX-listed Australian company, available subscribed capital, company, dividend, double tax agreement, market value, resident in Australia, share, shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section ED 2B: inserted, on 29 March 2018 (with effect on 1 April 2016 and applying for the 2016–17 and later income years), by [section 65(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175314) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section ED 2B(8)(c): replaced, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 65(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175314) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM4884503"></a>
 
 #### ED 3 Part-year tax calculations for transfers: general insurance OCR
@@ -27217,7 +27667,7 @@ The following property is not **depreciable property**:
 - (g) property that its owner chooses, under [section EE 8](#DLM1514515), to treat as not depreciable:
 - (h) property that its owner chooses, under [section EE 38](#DLM1514633), to deal with under that section:
 - (i) property for whose cost a person other than the property’s owner is allowed a deduction:
-- (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which [section DU 6(4)](#DLM1514106) (Depreciation) applies.
+- (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act.
 
 aircraft engine, aircraft engine overhaul, building, deduction, depreciable intangible property, depreciable property, dispose, excepted financial arrangement, financial arrangement, land, own, property, trading stock
 
@@ -27230,6 +27680,7 @@ aircraft engine, aircraft engine overhaul, building, deduction, depreciable inta
 - Section EE 7(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 65(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736050) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(e): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 46(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 7(fb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 59(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832384) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 7(j): amended, on 29 March 2018 (with effect on 1 April 2014), by [section 66](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175320) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EE 7 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 59(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832384) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 7 list of defined terms **aircraft engine overhaul**: inserted, on 1 April 2017, by [section 59(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832384) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 7 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -28314,7 +28765,7 @@ acquire, annual rate, design registration, excluded depreciable property, fixed 
 
 **When section EE 18B or EE 19 applied to patent application**
 
-(7) If [sections EE 18B](#DLM6763702) and [EE 19](#DLM1514556) do not to the patent, but have applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent.
+(7) If [sections EE 18B](#DLM6763702) and [EE 19](#DLM1514556) do not apply to the patent, but have applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent.
 
 **How rate expressed**
 
@@ -28330,6 +28781,7 @@ acquire, amount, deduction, depreciation loss, income year, legal life
 - Section EE 34(5): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 122(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391691) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 34(6): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 122(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391691) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 34(7) heading: amended (with effect on 1 April 2015), on 24 February 2016, by [section 122(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391691) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 34(7): amended, on 29 March 2018 (with effect on 1 April 2015), by [section 67](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175321) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EE 34(7): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 122(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391691) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -28803,7 +29255,7 @@ acquire, amount, associated person, deduction, depreciable intangible property, 
 
 **Exclusions**
 
-(2) [Sections EE 48 to EE 52](#DLM1514660) do not apply when—
+(2) [Sections EE 48 to EE 51](#DLM1514660) do not apply when—
 
 - (a) a person disposes of an item of intangible property as part of an arrangement to replace it with an item of the same kind:
 - (b) a person’s patent application has concluded because a patent is granted to the person in relation to the application:
@@ -28820,6 +29272,7 @@ arrangement, consideration, design registration, design registration application
 - Section EE 44 heading: amended, on 30 March 2017, by [section 61(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832386) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 44(1): amended, on 30 March 2017, by [section 61(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832386) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 44(1): amended (with effect on 1 April 2008), on 21 December 2010, by [section 51](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425545) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 44(2): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 68](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12295) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EE 44(2)(bb): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 124(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391697) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 44(2)(c): amended (with effect on 4 September 2010), on 29 August 2011, by [section 24](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945111) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 44(2)(d): added (with effect on 4 September 2010), on 29 August 2011, by [section 24](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945111) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -29551,7 +30004,7 @@ acquire, amount, associated person, deduction, depreciation loss, own, petroleum
 - (b) [section EE 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
 - (c) section EG 19(5) of the Income Tax Act 1994:
 - (d) the provision described in [section EZ 22(4)](#DLM1516058) (Base value and total deductions in [section EE 56](#DLM1514702): before 1 April 1995); and
-- (e) [section EZ 23BA(3)](#DLM7281588) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
+- (e) [section EZ 23BA(4)](#DLM7281588) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
 
 **Second amount for purposes of subsection (1)**
 
@@ -29598,6 +30051,7 @@ acquire, adjusted tax value, amount, assessable income, associated person, busin
 
 - Section EE 60(2)(d): amended, on 1 April 2017, by [section 67(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030427) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 60(2)(e): inserted, on 1 April 2017, by [section 67(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030427) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 60(2)(e): amended, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 69(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12296) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EE 60(3)(a)(ib): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 126(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391699) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 60(3B) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 47(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165958) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 60(3B): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 31(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955119) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -33599,7 +34053,7 @@ amount, Commissioner, deduction, employee, employer, income year, return of inco
 
 **When this section applies**
 
-(1) This section applies when a person is allowed a deduction for expenditure under [section DB 34](#DLM1513660) (Research or development) that is not interest and is incurred—
+(1) This section applies when a person is allowed a deduction for expenditure that is not interest and is incurred—
 
 - (a) on market development for a product that has resulted from expenditure incurred by the person on research or development; and
 - (b) before the person begins commercial production or commercial use of the product.
@@ -33614,6 +34068,12 @@ amount, Commissioner, deduction, employee, employer, income year, return of inco
 deduction, development, income year, research
 
 2004 No 35 s [EJ 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 22(1): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 76(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175329) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1515155"></a>
 
@@ -33810,7 +34270,7 @@ aircraft engine, associated person, business, deduction, income year, notice, no
 
 (7) For the purposes of [sections CC 12](#DLM1512533) and [FA 10](#DLM1516286) (which relate to a lessor acquiring a lease asset when a lease ends), the amount of consideration received by the lessor for a disposal of an aircraft engine or aircraft after the term of a finance lease of the aircraft engine or aircraft does not include an amount of consideration allocated under subsection (3) to the unexpired portion of the scheduled overhaul period for the aircraft engine or aircraft.
 
-aircraft engine, aircraft engine overhaul, deduction, depreciable year, dispose, finance lease, income, income year, scheduled overhaul period, unpriced aircraft engine
+aircraft engine, aircraft engine overhaul, deduction, depreciable yeardispose, finance lease, income, income year, scheduled overhaul period, unpriced aircraft engine
 
 <details><summary>Amendment history</summary>
 
@@ -35362,9 +35822,7 @@ amount, financial arrangement, income, income year, spreading method
 
 **Trustee of personal injury compensation trust**
 
-(2) A trustee who holds a financial arrangement in trust to manage compensation paid for personal injury under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the Accident Insurance Act 1988, any of the former Acts as defined in section 13 of the Accident Insurance Act 1998, the Workers' Compensation Act 1956, or a court order does not use any of the spreading methods for the financial arrangement if the trustee is a cash basis person.
-
-The typo in the first reference to the Accident Insurance Act (should be 1998 not 1988) is included in queries database. (CB)
+(2) A trustee who holds a financial arrangement in trust to manage compensation paid for personal injury under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the Accident Insurance Act 1998, any of the former Acts as defined in section 13 of the Accident Insurance Act 1998, the Workers' Compensation Act 1956, or a court order does not use any of the spreading methods for the financial arrangement if the trustee is a cash basis person.
 
 **Cash basis person**
 
@@ -35377,6 +35835,7 @@ cash basis person, financial arrangement, income year, pay, spreading method, tr
 <details><summary>Amendment history</summary>
 
 - Section EW 13(2): substituted, on 1 April 2009, by [section 6(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825903) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 13(2): amended, on 29 March 2018 (with effect on 1 April 2009), by [section 77](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175330) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 13(2): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -35796,14 +36255,14 @@ amount, business, Commissioner, company, derivative instrument, fair value metho
 - (b) *Determination G22: Optional conversion convertible notes denominated in New Zealand dollars convertible at the option of the holder:*
 - (c) *Determination G22A: Optional convertible notes denominated in New Zealand dollars:*
 - (d) *\[Repealed\]*
-- (e) a method other than those set out in paragraphs (a) to (d) if the alternative—
+- (e) a method other than those set out in paragraphs (a) to (c) if the alternative—
   - (i) has regard to the purposes of the financial arrangements rules under [section EW 1(3)](#DLM1515231); and
-  - (ii) is for a financial arrangement similar to 1 to which the methods set out in paragraphs (a) to (d) may apply; and
-  - (iii) results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using 1 of the methods set out in paragraphs (a) to (d).
+  - (ii) is for a financial arrangement similar to 1 to which the methods set out in paragraphs (a) to (c) may apply; and
+  - (iii) results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using 1 of the methods set out in paragraphs (a) to (c).
 
 **Succeeding determinations**
 
-(2) For the purposes of this section, the determinations set out in subsection (1)(a), (c), and (d) include a determination that succeeds the determination.
+(2) For the purposes of this section, the determinations set out in subsection (1)(a) and (c) include a determination that succeeds the determination.
 
 amount, financial arrangement, financial arrangements rules, income year
 
@@ -35813,6 +36272,10 @@ amount, financial arrangement, financial arrangements rules, income year
 
 - Section EW 15H: inserted, on 1 April 2008, by [section 366](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172458) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15H(1)(d): repealed (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 79(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736063) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15H(1)(e): amended, on 29 March 2018 (with effect on 1 April 2011), by [section 78(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) (and see [section 78(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 15H(1)(e)(ii): amended, on 29 March 2018 (with effect on 1 April 2011), by [section 78(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) (and see [section 78(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 15H(1)(e)(iii): amended, on 29 March 2018 (with effect on 1 April 2011), by [section 78(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) (and see [section 78(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 15H(2): amended, on 29 March 2018 (with effect on 1 April 2011), by [section 78(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) (and see [section 78(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175331) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -36441,7 +36904,11 @@ financial arrangement
 - (a) from the fair value method and the financial arrangement is not subject to a creditor workout:
 - (b) from the market value method to a method for IFRS under [section EW 15B](#DLM1629848).
 
-amount, associated person, business, consideration, creditor workout, fair value method, financial arrangement, fixed establishment, legal defeasance, maturity, New Zealand, New Zealand resident, pay
+**Cessation of LTCs and dissolution of partnerships**
+
+(14) A person that is party to a financial arrangement in their capacity as owner or partner of a look-through company or a partnership must calculate a base price adjustment as at the date of disposal of the financial arrangement under [section HB 4(3) or (6)](#DLM3676684) or [HG 4](#DLM1185062) (which relate to cessation of LTCs and dissolution of partnerships) if they are also a party in a capacity other than as owner or partner (**private capacity**). They calculate the base price adjustment under this subsection in their private capacity.
+
+amount, associated person, business, consideration, creditor workout, fair value method, financial arrangement, fixed establishment, legal defeasance, look-through company, maturity, New Zealand, New Zealand resident, partner, partnership, pay
 
 2004 No 35 s [EW 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -36452,8 +36919,13 @@ amount, associated person, business, consideration, creditor workout, fair value
 - Section EW 29(13) heading: added, on 1 April 2008, by [section 378(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172494) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 29(13): amended (with effect on 1 April 2008), on 29 August 2011, by [section 33](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388822) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 29(13): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 146(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266301) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 29(14) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 79(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29(14): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 79(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 29 list of defined terms **creditor workout**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 146(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266301) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 29 list of defined terms **fair value method**: inserted, on 1 April 2008, by [section 378(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172494) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 29 list of defined terms **look-through company**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 79(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29 list of defined terms **partner**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 79(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29 list of defined terms **partnership**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 79(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12298) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -36529,7 +37001,9 @@ consideration − income + expenditure + amount remitted.
 (7) **Consideration** is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement. For the purposes of this subsection, the following are ignored:
 
 - (a) non-contingent fees, if the relevant method is not the IFRS financial reporting method in [section EW 15D](#DLM1629852):
-- (b) non-integral fees, if the relevant method is the IFRS financial reporting method in [section EW 15D](#DLM1629852).
+- (b) non-integral fees, if the relevant method is—
+  - (i) the IFRS financial reporting method in [section EW 15D](#DLM1629852):
+  - (ii) the modified fair value method in [section EW 15G](#DLM1629862).
 
 Dear Pedant: I know that subs (7) ended in a fullstop rather than “; and” as suggested in the amendment Act (s 379(1) of 2007 No 109), but it seemed churlish to be a stickler about this in view of the circumstances. (CB)
 
@@ -36558,7 +37032,7 @@ Dear Pedant: I know that subs (7) ended in a fullstop rather than “; and” as
   - (ii) by law; but
 - (b) does not include a remission that is self-remission.
 
-amount, consideration, deduction, dividend, financial arrangement, IFRS, income, income year, non-contingent fee, non-integral fee, pay, self-remission
+amount, consideration, deduction, dividend, fair value method, financial arrangement, IFRS, income, income year, non-contingent fee, non-integral fee, pay, self-remission
 
 2004 No 35 s [EW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -36570,10 +37044,11 @@ amount, consideration, deduction, dividend, financial arrangement, IFRS, income,
 - Section EW 31(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 147(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178492) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended, on 1 April 2008, by [section 379(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31(7)(a): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EW 31(7)(b): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 31(7)(b): replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 80(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175332) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 31(8): amended, on 26 September 2010, by [section 41](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 31(9)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 147(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178492) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(11): replaced (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by [section 73(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832401) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 31 list of defined terms **fair value method**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 80(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175332) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 31 list of defined terms **IFRS**: inserted, on 1 April 2008, by [section 379(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31 list of defined terms **non-integral fee**: inserted, on 1 April 2008, by [section 379(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172495) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31 list of defined terms **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 73(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832401) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -36918,17 +37393,17 @@ accrued entitlement, consideration, financial arrangement, pay
 
 **Consideration is market value: self remission**
 
-(4) The amount of self-remission for the financial arrangement is subtracted from the market value, under subsection (3), of the accrued entitlement on the date of the disposal.
+(4) *\[Repealed\]*
 
-accrued entitlement, associated person, business, consideration, financial arrangement, pay, self-remission
+accrued entitlement, associated person, business, consideration, financial arrangement, pay
 
 2004 No 35 s [EW 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section EW 39(4) heading: inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by [section 74(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030430) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section EW 39(4): inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by [section 74(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030430) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section EW 39 list of defined terms **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 74(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030430) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 39(4) heading: repealed, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), pursuant to [section 81(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12299) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 39(4): repealed, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 81(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12299) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 39 list of defined terms **self-remission**: repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 81(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12299) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -37245,6 +37720,40 @@ amount, consideration, employee, group of persons, income, look-through company,
 amount, consideration, financial arrangement, legal defeasance, money
 
 2004 No 35 s [EW 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+### Consideration for cessation of LTCs and dissolution of partnerships
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 82(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12303) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS34037"></a>
+
+#### EW 47B Cessation of LTCs and dissolution of partnerships
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person is required to calculate a base price adjustment under [section EW 29(14)](#DLM1515300) in their private capacity; and
+- (b) the person has an accrued entitlement.
+
+**Consideration limited to owner’s interests**
+
+(2) The person is treated as—
+
+- (a) having paid all the consideration paid, or that is or will be payable, by them for or under the relevant financial arrangement, multiplied by the proportion of their owner’s interests or partner’s interests in the financial arrangement in their non-private capacity; and
+- (b) having been paid the market value, on the date of disposal, of the accrued entitlement, multiplied by the proportion of their owner’s interests or partner’s interests in the financial arrangement in their non-private capacity.
+
+dispose, financial arrangement, owner’s interestpartner, partner’s interests
+
+<details><summary>Amendment history</summary>
+
+- Section EW 47B: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 82(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12303) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Consideration when anti-avoidance provision applies
 
@@ -39478,10 +39987,10 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 (2) A CFC is a non-attributing active CFC—
 
 - (a) under [section EX 21D](#DLM2550753), if the CFC meets the requirements of that section and paragraph (b) does not apply:
-- (b) under [EX 21E](#DLM2550756), if—
-  - (i) the CFC meets the requirements of [section EX 21C](#DLM2550751) for the use of an applicable accounting standard in the application of [EX 21E](#DLM2550756); and
-  - (ii) the person chooses to use the applicable accounting standard in applying [EX 21E](#DLM2550756); and
-  - (iii) the CFC meets the requirements of [EX 21E](#DLM2550756).
+- (b) under [section EX 21E](#DLM2550756), if—
+  - (i) the CFC meets the requirements of [section EX 21C](#DLM2550751) for the use of an applicable accounting standard in the application of [section EX 21E](#DLM2550756); and
+  - (ii) the person chooses to use the applicable accounting standard in applying [section EX 21E](#DLM2550756); and
+  - (iii) the CFC meets the requirements of [section EX 21E](#DLM2550756).
 
 **Insurer meeting requirements of determination**
 
@@ -39491,16 +40000,27 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 
 (4) In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in [section EX 21D](#DLM2550753) or [EX 21E](#DLM2550756), an interest holder must not use the result of a test applied to a test group that includes a CFC if the person, or a member of a wholly-owned group to which the person belongs, uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
 
-accounting period, CFC, group of companies, non-attributing active CFC
+**Part-period calculations**
+
+(5) [Section EX 21F](#LMS33774) sets out the requirements for a non-attributing active CFC when an interest holder holds an income interest for only part of an accounting period.
+
+accounting period, CFC, group of companies, income interest, non-attributing active CFC
 
 <details><summary>Amendment history</summary>
 
 - Section EX 21B: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 162(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400360) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21B(1): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 44(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 21B(2)(b): amended, on 29 March 2018, by [section 84(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 21B(2)(b)(i): amended, on 29 March 2018, by [section 84(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 21B(2)(b)(ii): amended, on 29 March 2018, by [section 84(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 21B(2)(b)(iii): amended, on 29 March 2018, by [section 84(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21B(4) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 24(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324029) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21B(4): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 24(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324029) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21B(4): amended (with effect on 1 July 2009), on 30 June 2014, by [section 89](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736082) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21B(5) heading: inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 84(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 21B(5): inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 84(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21B list of defined terms **group of companies**: inserted (with effect on 30 June 2009), on 2 November 2012, by [section 44(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691325) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 21B list of defined terms **income interest**: inserted, on 29 March 2018, by [section 84(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -39934,6 +40454,39 @@ accounting period, associated non-attributing active CFC, attributable CFC amoun
 
 </details>
 
+<a id="LMS33774"></a>
+
+#### EX 21F Part-period calculations
+
+**When this section applies**
+
+(1) This section applies for the purposes of [sections EX 21B](#DLM2550747), [EX 21C](#DLM2550751), and [EX 21E](#DLM2550756) when an interest holder holds an income interest for only part of an accounting period (the **part-period**).
+
+**Requirements**
+
+(2) The interest holder may determine that a CFC is a non-attributing active CFC if—
+
+- (a) the CFC meets the requirements of [section EX 21C](#DLM2550751) for the use of applicable accounting standard in the application of [section EX 21E](#DLM2550756); and
+- (b) the person chooses to use the applicable accounting standard in [EX 21E](#DLM2550756); and
+- (c) the CFC meets the requirements of [section EX 21E](#DLM2550756), having regard to the accounts for the part-period; and
+- (d) the person, or a company that is part of the person’s group of companies, holds an income interest in the CFC for the part-period.
+
+**Determination for interest holders**
+
+(3) A determination under subsection (2) applies for the interest holder and no other person.
+
+**Alternative default method**
+
+(4) If the requirements of subsection (2) are not met, the interest holder must use the default test set out in [section EX 21D](#DLM2550753), applying the test to the full accounting period.
+
+accounting period, CFC, company, group of companies, income interest, non-attributing active CFC
+
+<details><summary>Amendment history</summary>
+
+- Section EX 21F: inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 85](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175335) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 ### Non-attributing Australian CFCs
 
 <details><summary>Amendment history</summary>
@@ -39957,7 +40510,10 @@ accounting period, associated non-attributing active CFC, attributable CFC amoun
 - (b) the CFC's liability for income tax has not been reduced by—
   - (i) an exemption from income tax for income derived from business activities carried on outside Australia:
   - (ii) a special allowance, relief, or exemption with respect to offshore banking units; and
-- (c) the CFC is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company.
+- (c) the CFC—
+  - (i) is not a unit trust; or
+  - (ii) is a unit trust that is subject under Australian law to income tax on its income in the same way as a company; or
+  - (iii) is a unit trust whose units are owned by an entity resident in Australia as described in paragraph (a)(iii), and either the unit holder meets the requirements of paragraph (a)(ii) or the unit trust is treated as part of the head company of a consolidated group subject under Australian law to tax on its income.
 
 **No attributed CFC income or loss**
 
@@ -39973,7 +40529,7 @@ accounting period, attributed CFC income, attributed CFC loss, CFC, double tax a
 
 - Section EX 22: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 163(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400374) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 22(1)(b)(ii): amended (with effect on 1 April 2014), on 30 June 2014, by [section 92(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047354) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 22(1)(c): inserted (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), on 30 June 2014, by [section 92(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047354) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 22(1)(c): replaced, on 29 March 2018 (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), by [section 86(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12304) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -40832,7 +41388,7 @@ amount, FIF income, life insurance policy, New Zealand resident, year
 
 (10) For the purposes of subsections (6)(d) and (8)(a), a non-ordinary share in a foreign company is—
 
-- (a) a fixed-rate share:
+- (a) a fixed-rate share that meets the requirements of the definition of **fixed-rate share**, paragraph (f)(i) or (f)(iii), or both:
 - (b) a non-participating redeemable share:
 - (c) an interest in a non-resident holding directly or indirectly assets of which 80% or more by value at a time in the income year—
   - (i) consist of fixed-rate foreign equities, or financial arrangements providing funds to a person; and
@@ -40859,7 +41415,7 @@ amount, FIF income, life insurance policy, New Zealand resident, year
   - (ii) a trust with a trustee who settles property on the relevant trust, directly or through the trustees of other trusts; and
 - (b) is not the trustee of a trust.
 
-accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, request, share, shareholder, superannuation scheme, tax, trustee
+accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, request, share, shareholder, superannuation scheme, tax, trustee
 
 2004 No 35 s [EX 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -40887,6 +41443,7 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by [section 173(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(a): substituted (with effect on 30 June 2009), on 29 August 2011, by [section 39(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819625) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 46(10)(a): amended, on 29 March 2018 (with effect on 30 June 2009), by [section 88(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12305) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 46(10)(c): substituted, on 1 April 2008, by [section 392(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(10)(c)(i): amended (with effect on 1 April 2009), on 7 December 2009, by [section 30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 173(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -40900,6 +41457,7 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 32(9)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 32(9)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms **fixed-rate foreign equity**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 173(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms **fixed-rate share**: inserted, on 29 March 2018 (with effect on 30 June 2009), by [section 88(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12305) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 46 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 173(12)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **foreign PIE**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 173(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -42048,7 +42606,7 @@ accounting period, amount, attributing interest, calculation method, CFC, compan
 
 **No income other than FIF income**
 
-(2) The person is treated as not having any income from the interest for the period other than FIF income and, in particular, any dividends derived in the period from the interest and any income gained from disposing of the interest in the period are disregarded.
+(2) An amount, other than FIF income, that is derived in the period from the interest is excluded income under [section CX 57B](#LMS32754) (Amounts derived during periods covered by calculation methods).
 
 **Exception to subsection (2): fees rebate**
 
@@ -42065,7 +42623,7 @@ accounting period, amount, attributing interest, calculation method, CFC, compan
 
 (4) The interest is not trading stock in the period and accordingly subpart [EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, income, life insurance, loss, portfolio investment entity, trading stock
+amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, excluded income, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, income, life insurance, loss, portfolio investment entity, trading stock
 
 2004 No 35 s [EX 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42077,10 +42635,13 @@ amount, attributing interest, calculation method, company, comparative value met
 - Section EX 59(1C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 181(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59(2): replaced, on 29 March 2018, by [section 89(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175339) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 59(2B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 181(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(2B): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 181(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **direct income interest**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 181(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59 list of defined terms **dividend**: repealed, on 29 March 2018, by [section 89(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175339) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 59 list of defined terms **excluded income**: inserted, on 29 March 2018, by [section 89(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175339) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 59 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 181(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 181(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400397) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms **grey list company**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 40(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324045) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -42711,7 +43272,7 @@ amount, Commissioner, dispose, FIF, grey list company, income tax, income year, 
 
 (1) This section applies when the cost of a person’s attributing interest in a FIF is being measured for the purposes of—
 
-- (a) the natural person $50,000 threshold in [sections CQ 5(1)(d) or (e)](#DLM1512887) (When FIF income arises) and [DN 6(1)(d) or (e)](#DLM1513906) (When FIF loss arises):
+- (a) the $50,000 threshold in [sections CQ 5(1)(d) or (e)](#DLM1512887) (When FIF income arises) and [DN 6(1)(d) or (e)](#DLM1513906) (When FIF loss arises):
 - (b) the comparative value method:
 - (c) the deemed rate of return method:
 - (d) the fair dividend rate method:
@@ -42774,6 +43335,7 @@ accounting period, amount, attributing interest, comparative value method, cost 
 
 <details><summary>Amendment history</summary>
 
+- Section EX 68(1)(a): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 68(2) heading: substituted, on 1 April 2008, by [section 401](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172547) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(2): substituted, on 1 April 2008, by [section 401](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172547) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(3) heading: repealed, on 1 April 2008, by [section 401](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172547) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -43035,11 +43597,12 @@ amount, assessment, attributable FIF income method, attributed CFC income, attri
 
 (12) A notice to the Commissioner under this section must be given in the form and by the means prescribed by the Commissioner.
 
-attributable FIF income method, attributed CFC loss, CFC, Commissioner, elective attributing CFC, elective attributing FIF, FIF, income interest, income year, net attributable FIF loss, non-attributing active CFC, non-attributing active FIF, non-attributing Australian CFC, notice
+attributable FIF income method, attributed CFC loss, CFC, Commissioner, elective attributing CFC, elective attributing FIF, FIF, income interest, income year, net attributable FIF loss, non-attributing active CFC, non-attributing Australian CFC, notice
 
 <details><summary>Amendment history</summary>
 
 - Section EX 73: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 52(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691331) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 73 list of defined terms **non-attributing active FIF**: repealed, on 29 March 2018, by [section 90](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12306) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -43395,6 +43958,10 @@ life insurance, life insurance policy
 
 (2) A person carrying on a business of providing life insurance in an income year is treated as not carrying on a business of providing life insurance while the person has full reinsurance.
 
+**Exclusion: Lloyd’s of London**
+
+(2B) Except for the reference to life insurer in [section EY 8](#DLM1515783) where Lloyd’s of London is treated as a life insurer, Lloyd’s of London is treated as not being a life insurer in relation to its business of providing life insurance, the premium from which is income of Lloyd’s of London under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums).
+
 **Inclusion**
 
 (3) An association of persons, a body of persons, or a trustee is treated as carrying on a business of providing life insurance to the extent to which—
@@ -43413,9 +43980,18 @@ life insurance, life insurance policy
 
 (5) [Subpart HE](#DLM1517458) (Mutual associations) does not apply to the business of providing life insurance of the association, body, or trustee.
 
-business, full reinsurance, income year, life insurance, life insurance policy, life insurer, trustee
+business, full reinsurance, income year, life insurance, life insurance policy, life insurer, Lloyd’s of Londonpremium, trustee
 
 2004 No 35 s [EY 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EY 10(2B) heading: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 91(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175340) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EY 10(2B): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 91(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175340) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EY 10 list of defined terms **Lloyd’s of London**: inserted, on 29 March 2018 (with effect on 1 April 2017), by [section 91(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175340) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EY 10 list of defined terms **premium**: inserted, on 29 March 2018 (with effect on 1 April 2017), by [section 91(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175340) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1515797"></a>
 
@@ -45773,7 +46349,7 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
 
 **Total deductions increased by reduction in base value**
 
-(4) For the purposes of [section EE 56](#DLM1514702), the amount of the reduction in base value under subsection (2) is included as an increase in the item total deductions for the aircraft engine or aircraft.
+(4) For the purposes of [section EE 60](#DLM1514717), an amount equal to the difference between the reduction required by subsection (2) and the reduction required by subsection (3) is included as a decrease in the item total deductions for the aircraft engine or aircraft.
 
 **Fair and reasonable proportion of base value and adjusted tax value**
 
@@ -45787,6 +46363,7 @@ adjusted tax value, aircraft engine, aircraft engine overhaul, unpriced aircraft
 <details><summary>Amendment history</summary>
 
 - Section EZ 23BA: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 91(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832432) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EZ 23BA(4): replaced, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 92(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12307) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -49543,7 +50120,7 @@ amount, business, settlement of relationship property
 
 **When this section applies**
 
-(1) This section applies for the purposes of [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) when residential land is transferred on a settlement of relationship property.
+(1) This section applies for the purposes of [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) when residential land is transferred on a settlement of relationship property.
 
 **Transfer at cost**
 
@@ -49558,6 +50135,7 @@ date of transfer, dispose, residential land, settlement of relationship property
 <details><summary>Amendment history</summary>
 
 - Section FB 3A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 12(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567232) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FB 3A(1): amended, on 29 March 2018 (applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 93(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21147) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FB 3A(3): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 13 May 2016, by [section 42(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786605) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
@@ -50121,7 +50699,7 @@ amount, attributing interest, cash basis person, company, deduction, de facto pa
 
 **Exceptions to general rule**
 
-(3) [Sections FC 3 to FC 6](#DLM1516383) and [FC 10](#DLM1516372) override this section.
+(3) Sections [ED 2B](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) and [FC 3 to FC 6](#DLM1516383) and [FC 10](#DLM1516372) override this section.
 
 dispose, market value, property
 
@@ -50131,6 +50709,7 @@ dispose, market value, property
 
 - Section FC 2(1): amended, on 30 March 2017, by [section 99(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832440) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 2(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 204](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400532) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 2(3): amended, on 29 March 2018 (with effect on 1 April 2016), by [section 94](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175341) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FC 2(3): amended, on 30 March 2017, by [section 99(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832440) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 2(3): amended, on 2 November 2012, by [section 67](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505114) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section FC 2 list of defined terms **property**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -50324,7 +50903,7 @@ cash basis person, financial arrangement, property, trustee
 
 **Residential land**
 
-(2) [Section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) does not apply to the transfer of the residential land, including any intervening transfer to an executor or administrator.
+(2) [Section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) does not apply to the transfer of the residential land, including any intervening transfer to an executor or administrator.
 
 **Cost of residential land**
 
@@ -50338,6 +50917,7 @@ deduction, dispose, income, land, person, residential land
 <details><summary>Amendment history</summary>
 
 - Section FC 9: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 15(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567235) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 9(2): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 95(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21148) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -50388,9 +50968,16 @@ deduction, dispose, income, land, person, residential land
 - (a) to a period beginning on or after the transfer date; and
 - (b) in a way that the person could have allocated the deduction but for the adjudication or procedure under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298).
 
+adjusted tax value, amount, deduction, depreciable property, revenue account property
+
 <details><summary>Amendment history</summary>
 
 - Section FC 10: inserted, on 30 March 2017, by [section 100](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832441) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FC 10 list of defined terms **adjusted tax value**: inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 96](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12309) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 96](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12309) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms **deduction**: inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 96](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12309) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms **depreciable property**: inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 96](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12309) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms **revenue account property**: inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 96](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12309) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -50494,7 +51081,7 @@ attributable FIF income method, CFC, FIF, income, income interest, interest, New
 
 (1B) For the purposes of this subpart and the definition of **non-resident owning body**,—
 
-- (a) a non-resident includes a person who meets the requirements of [sections FE 2(1)(cc), (d), or (db)](#DLM1516400):
+- (a) a non-resident includes a person who meets the requirements of section FE 2(1)(cc), (d), or (db):
 - (b) in determining the relationship between the amount of a company’s debt relating to a member and the level of ownership interests in the company relating to the member, the level of each type of ownership interest in the company is considered, despite [section FE 39](#DLM1516546).
 
 **Ownership interests**
@@ -50534,6 +51121,7 @@ associated person, attributable FIF income method, CFC, company, double tax agre
 - Section FE 2(1)(g)(ic): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 51(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1B) heading: inserted, on 30 March 2017, by [section 101(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832444) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B): inserted, on 30 March 2017, by [section 101(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832444) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FE 2(1B)(a): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 97](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12310) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FE 2(4): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 106(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736104) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(5) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 51(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(5): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 51(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324058) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -50557,7 +51145,7 @@ associated person, attributable FIF income method, CFC, company, double tax agre
 
 (1) This subpart applies to a natural person or trustee not described in [section FE 2(1)(g)](#DLM1516400) with the following modifications:
 
-- (a) the New Zealand group of a natural person other than a trustee is made up of the person and all associated persons who—
+- (a) the New Zealand group of a natural person is made up of the person and all associated persons who—
   - (i) are resident in New Zealand; or
   - (ii) are carrying on business in New Zealand through a fixed establishment in New Zealand; or
   - (iii) derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
@@ -50585,6 +51173,7 @@ attributable FIF income method, amount, associated person, business, CFC, double
 <details><summary>Amendment history</summary>
 
 - Section FE 3: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 208(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400535) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 3(1)(a): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FE 3(1)(a): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 107(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736105) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 3(1)(a)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 52(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324059) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 3(1)(b): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 107(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736105) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -50615,16 +51204,13 @@ attributable FIF income method, amount, associated person, business, CFC, double
 
 - (a) meets the requirements of [section FE 2](#DLM1516400) in the income year; and
 - (b) is not, at any time in the income year, a reporting bank for a New Zealand banking group, or part of a New Zealand banking group; and
-- (c) is not a natural person other than a person acting as a trustee
+- (c) is not a natural person
 
 **excess debt outbound company** for an income year is an excess debt entity that meets the requirements of [section FE 2(1)(e) or (f)](#DLM1516400), and none of the requirements of section FE 2(1)(a) to (d)
 
 **linked trustee**, for a person, is a trustee to whom the person has provided money under a settlement or arrangement
 
-**natural person** for an income year is a natural person who—
-
-- (a) meets the requirements of [section FE 2](#DLM1516400) in the income year; and
-- (b) is a person who is not acting as a trustee
+**natural person**, for an income year, is a natural person who meets the requirements of [section FE 2](#DLM1516400) in the income year
 
 **reporting bank** for a New Zealand banking group is a person who—
 
@@ -50640,8 +51226,10 @@ excess debt entity, income year, New Zealand banking group, reporting bank, trus
 <details><summary>Amendment history</summary>
 
 - Section FE 4(1) heading: inserted, on 1 April 2015, by [section 108(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736106) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 4(1) **excess debt entity** paragraph (c): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FE 4(1) **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 209(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400538) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 4(1) **linked trustee**: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 108(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736106) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 4(1) **natural person**: replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FE 4(1) **non-resident owning body**: repealed, on 30 March 2017, by [section 102(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030444) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 4(1) **reporting bank**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 209(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400538) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 4(2) heading: repealed, on 30 March 2017, pursuant to [section 102(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030444) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -51002,7 +51590,7 @@ amount, excess debt entity, income year, New Zealand, New Zealand banking group,
 
 (3) A choice of control threshold under [section FE 27](#DLM1516515), or an election to include certain other companies in a New Zealand group under [section FE 30](#DLM1516522), is made by providing notice to the Commissioner with the return of income for the relevant income year.
 
-assessment, Commissioner, company, excess debt entity, income year, New Zealand, notice, return of income
+assessment, Commissioner, company, income year, New Zealand, notice, return of income
 
 2004 No 35 s [FG 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -51010,6 +51598,7 @@ assessment, Commissioner, company, excess debt entity, income year, New Zealand,
 
 - Section FE 9(3): amended (with effect on 1 April 2008), on 30 March 2017, by [section 103](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832445) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 9 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 9 list of defined terms **excess debt entity**: repealed, on 29 March 2018 (with effect on 30 March 2017), by [section 98](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12311) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -52883,11 +53472,13 @@ amount, business, deduction, fixed establishment, foreign bank, income tax liabi
 
 (3) If the branch makes an amount available to the bank as a notional repayment of the amount referred to in subsection (1), recording the transaction in their accounting records for an income year, the amount is treated as a repayment of some or all of the amount of the notional loan.
 
-amount, approved issuer levy, financial arrangement, income year, interest, money lent, NRWT, NRWT rules, pay, source in New Zealand
+amount, approved issuer, financial arrangement, income year, interest, money lent, NRWT, NRWT rules, pay, source in New Zealand
 
 <details><summary>Amendment history</summary>
 
 - Section FG 2: inserted, on 30 March 2017, by [section 105(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832447) (and see [section 105(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832447)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FG 2 list of defined terms **approved issuer**: inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 99](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12312) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FG 2 list of defined terms **approved issuer levy**: repealed, on 29 March 2018 (with effect on 30 March 2017), by [section 99](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12312) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -53776,7 +54367,7 @@ amount, arrangement, company, consolidated group, dividend, income, pay, share
 
 (7) *\[Repealed\]*
 
-amalgamated company, amalgamation, company, consolidated group, nominated company, pay, resident’s restricted amalgamation, tax
+amalgamated company, amalgamation, company, consolidated group, pay, resident’s restricted amalgamation, tax
 
 2004 No 35 ss [NH 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 6(1), (2), (5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -53799,6 +54390,7 @@ amalgamated company, amalgamation, company, consolidated group, nominated compan
 - Section FM 30 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 30 list of defined terms **foreign dividend**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 30 list of defined terms **further FDP**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms **nominated company**: repealed, on 29 March 2018 (with effect on 30 March 2017), by [section 101](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12314) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FM 30 list of defined terms **policyholder credit account**: repealed, on 30 March 2017, by [section 112(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832461) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -53969,7 +54561,7 @@ agent, amount, assessment, Commissioner, company, consolidated group, income tax
 
 **Eligible for and entitled to membership**
 
-(2) If a company is eligible under [section FM 31](#DLM1516715) and entitled to join the consolidated group, it may choose to join the consolidated group by notifying the Commissioner.
+(2) If a company is eligible under [section FM 31](#DLM1516715), it may choose to join the consolidated group by notifying the Commissioner.
 
 **Joint and several liability**
 
@@ -53979,6 +54571,12 @@ Commissioner, company, consolidated group, income tax, notice, notify, pay
 
 2004 No 35 s [FD 7(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section FM 36(2): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 102](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175343) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1516730"></a>
 
 #### FM 37 Leaving consolidated group
@@ -53987,12 +54585,18 @@ A company leaves a consolidated group if—
 
 - (a) it chooses to leave the consolidated group and notifies the Commissioner of its election, *see* [section FM 39](#DLM1516736); or
 - (b) it no longer meets the eligibility criteria set out in [section FM 31](#DLM1516715), *see* [section FM 40](#DLM1516738); or
-- (c) when it is not a nominated company, it is no longer entitled to be in the same consolidated group as the nominated company, *see* [section FM 40](#DLM1516738); or
+- (c) when it is not a nominated company, it is not eligible to continue as part of the same consolidated group as the nominated company, *see* [section FM 40](#DLM1516738); or
 - (d) it is part of a consolidated group that no longer has a nominated company, *see* [section FM 41](#DLM1516740).
 
 Commissioner, company, consolidated group, nominated company, notify
 
 2004 No 35 s [FD 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FM 37(c): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 103](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175344) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### When membership starts and stops
 
@@ -54009,7 +54613,7 @@ Commissioner, company, consolidated group, nominated company, notify
 
 **Condition**
 
-(2) Despite subsection (1), this section applies only if a company forming or joining a consolidated group remains entitled to be in the consolidated group either at the start of the relevant income year or for the notice period, as applicable.
+(2) Despite subsection (1), this section applies only if a company forming or joining a consolidated group remains eligible to be in the consolidated group either at the start of the relevant income year or for the notice period, as applicable.
 
 **Setting out income year in notice**
 
@@ -54039,6 +54643,12 @@ Commissioner, company, consolidated group, nominated company, notify
 arrangement, Commissioner, company, consolidated group, consolidation rules, income year, notice, notice period, working day
 
 2004 No 35 ss [FD 4(3)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FD 7(3)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FM 38(2): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 104](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175345) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1516736"></a>
 
@@ -54072,28 +54682,28 @@ Commissioner, company, consolidated group, income year, notice, notify
 
 <a id="DLM1516738"></a>
 
-#### FM 40 Losing eligibility or entitlement to be part of consolidated group
+#### FM 40 Losing eligibility to be part of consolidated group
 
 **When this section applies**
 
-(1) This section applies when a company is no longer eligible to be part of a consolidated group or, if it is not the nominated company, when it is no longer entitled to be in the same consolidated group as the nominated company.
+(1) This section applies when a company is no longer eligible to be part of a consolidated group or, if it is not the nominated company, when it is not eligible to continue as part of the same consolidated group as the nominated company.
 
 **Effective date**
 
 (2) Unless subsections (3) or (4) apply, the company is treated as leaving the consolidated group from the start of the income year in which the relevant event occurs, making it no longer—
 
 - (a) eligible to be part of the consolidated group; or
-- (b) if it is not the nominated company, entitled to be in the same consolidated group as the nominated company.
+- (b) if it is not the nominated company, eligible to continue as part of the same consolidated group as the nominated company.
 
 **First income year**
 
-(3) Despite subsection (2), if a company becomes no longer eligible or entitled to be in the consolidated group in the same income year in which it joined the group, the company is treated as leaving the consolidated group on the day it joined the group.
+(3) Despite subsection (2), if a company becomes no longer eligible to be in the consolidated group in the same income year in which it joined the group, the company is treated as leaving the consolidated group on the day it joined the group.
 
 **Notifying date**
 
 (4) Despite subsections (2) and (3), the company may notify the Commissioner that it is leaving the consolidated group from the date on which its eligibility or its entitlement ended. For the notice to be effective, the company must—
 
-- (a) provide the notice within 20 working days after the date on which the company’s eligibility or entitlement ended, although the Commissioner may agree to extend this period if it is reasonable to do so in the circumstances; and
+- (a) provide the notice within 20 working days after the date on which the company’s eligibility ended, although the Commissioner may agree to extend this period if it is reasonable to do so in the circumstances; and
 - (b) provide part-year financial statements under [section FM 14](#DLM1516654).
 
 **Anti-avoidance measure**
@@ -54106,6 +54716,11 @@ arrangement, Commissioner, company, consolidated group, consolidation rules, inc
 
 <details><summary>Amendment history</summary>
 
+- Section FM 40 heading: amended, on 29 March 2018 (with effect on 1 April 2008), by [section 105(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175346) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FM 40(1): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 105(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175346) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FM 40(2)(b): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 105(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175346) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FM 40(3): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 105(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175346) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FM 40(4)(a): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 105(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175346) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FM 40(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 74(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933101) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FM 40 list of defined terms **tax year**: inserted (with effect on 1 April 2008), on 27 February 2014, by [section 74(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933101) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
@@ -54203,7 +54818,7 @@ company, further income tax, imputation credit account, imputation group
 
 (2) A company that is part of a consolidated group is eligible to be part of an imputation group at a particular time if, at the time,—
 
-- (a) all companies in the consolidated group meet the criteria set out in subsection (1) and are part of the imputation group; and
+- (a) all companies in the consolidated group meet the criteria set out in subsection (1) and are part of or would be part of the imputation group; and
 - (b) for an imputation group that includes or will include companies from more than 1 consolidated group, the companies in the consolidated groups are part of a single wholly-owned group of companies from the earliest date on which a credit arose and remains uncancelled in the imputation credit account of a consolidated group or an imputation group, all of whose members are, or would be, in the imputation group.
 
 **Restriction when company of certain type**
@@ -54232,6 +54847,7 @@ arrangement, company, consolidated group, double tax agreement, imputation credi
 
 - Section FN 4(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 73(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198272) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FN 4(1)(g): amended, on 17 July 2013, by [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4(2)(a): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 106](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175347) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FN 4(3)(b): replaced, on 1 April 2014, by [section 73(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198272) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FN 4(4) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FN 4(4): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -54709,7 +55325,7 @@ amalgamated company, amalgamating company, amalgamation, amount, income year, pr
 
 **Revenue account property**
 
-(6) If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation. But this subsection does not apply to land that is revenue account property merely because of the 2-year bright-line test or the 10-year rule in any of [sections CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437) (which relate to the disposal of land), in which case [section FO 17(3)](#DLM1516815) may apply.
+(6) If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation. But this subsection does not apply to land that is revenue account property merely because of the 5-year bright-line test or the 10-year rule in any of [sections CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437) (which relate to the disposal of land), in which case [section FO 17(3)](#DLM1516815) may apply.
 
 **Depreciation loss**
 
@@ -54722,6 +55338,7 @@ amalgamated company, amalgamating company, amortising property, amount, deductio
 <details><summary>Amendment history</summary>
 
 - Section FO 10(4)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FO 10(6): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 107(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21149) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FO 10(6): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 16(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567238) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
@@ -54921,11 +55538,11 @@ acquire, adjusted tax value, amalgamated company, amalgamating company, amortisi
 (2) The amalgamating company is treated as having disposed of the land to the amalgamated company at the market value of the land at the date of the amalgamation if—
 
 - (a) the land is not revenue account property of the amalgamating company, and the disposal of the land would give rise to income for the amalgamated company under any of sections [CB 6A to CB 14](#DLM6662300) (which relate to the disposal of land):
-- (b) the land is revenue account property of the amalgamating company but not merely because of the 2-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the land is, or may be, revenue account property of the amalgamated company because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14.
+- (b) the land is revenue account property of the amalgamating company but not merely because of the 5-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the land is, or may be, revenue account property of the amalgamated company because of the 5-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14.
 
-**Disposal of land within 2-year bright-line test or 10-year rule**
+**Disposal of land within 5-year bright-line test or 10-year rule**
 
-(3) If the land is, or may be, revenue account property of the amalgamating company because of the 2-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the amalgamated company disposes of the land within the relevant 2-year or 10-year period after the amalgamating company acquired it, an amount derived from the disposal is income of the amalgamated company under whichever is applicable of sections CB 6A to CB 14.
+(3) If the land is, or may be, revenue account property of the amalgamating company because of the 5-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the amalgamated company disposes of the land within the relevant 5-year or 10-year period after the amalgamating company acquired it, an amount derived from the disposal is income of the amalgamated company under whichever is applicable of sections CB 6A to CB 14.
 
 amalgamated company, amalgamating company, amount, income, land, resident’s restricted amalgamation, revenue account property
 
@@ -54935,8 +55552,11 @@ amalgamated company, amalgamating company, amount, income, land, resident’s re
 
 - Section FO 17(2) heading: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section FO 17(2): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FO 17(2)(b): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 108(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21169) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FO 17(3) heading: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FO 17(3) heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 108(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21169) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FO 17(3): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FO 17(3): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 108(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21169) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -57387,7 +58007,7 @@ company, ownership interest
 
 (1) This section applies when—
 
-- (a) a company owns residential land directly or indirectly for which the relevant date in [sections CB 6A(1)(a) or (b)](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) is within 2 years of a disposal of shares that paragraph (c) of this section applies to (**company residential land**); and
+- (a) a company owns residential land directly or indirectly for which the relevant date in [section CB 6A(1)(a) or (b)](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) is within 5 years of a disposal of shares that paragraph (c) of this section applies to (**company residential land**); and
 - (b) residential land owned directly or indirectly by the company makes up 50% or more, by market value, of the assets of the company; and
 - (c) 50% or more of the shares in the company, by market value, are disposed of within a 12-month period, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300).
 
@@ -57404,6 +58024,7 @@ company, dispose, residential land, share, shareholder
 <details><summary>Amendment history</summary>
 
 - Section GB 52: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section GB 52(1)(a): amended, on 29 March 2018 (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 110(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21150) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -57417,7 +58038,7 @@ company, dispose, residential land, share, shareholder
 
 - (a) the trustees of a trust own residential land directly or indirectly (**trust residential land**); and
 - (b) trust residential land makes up 50% or more, by market value, of the assets of the trust; and
-- (c) the trust’s trust deed changes, a decision-maker under the trust deed changes, or an arrangement under the trust changes, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land).
+- (c) the trust’s trust deed changes, a decision-maker under the trust deed changes, or an arrangement under the trust changes, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land).
 
 **Market value disposal**
 
@@ -57428,6 +58049,7 @@ amount, arrangement, dispose, land, residential land, trustee
 <details><summary>Amendment history</summary>
 
 - Section GB 53: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section GB 53(1)(c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 111(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21151) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -58211,7 +58833,7 @@ close relative, company, double tax agreement, flat-owning company, income year,
 
 (1) A shareholder in a qualifying company must be 1 of the following:
 
-- (a) a natural person other than a trustee; or
+- (a) a natural person; or
 - (b) a trustee of a trust, but only if subsection (2) applies in relation to dividends derived by the trustee; or
 - (c) another qualifying company.
 
@@ -58239,6 +58861,7 @@ beneficiary income, company, dividend, income year, memorandum account, non-cash
 
 <details><summary>Amendment history</summary>
 
+- Section HA 7(1)(a): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HA 7(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 251(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400597) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 7(4): added (with effect on 1 April 2008), on 6 October 2009, by [section 251(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400597) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 7 list of defined terms **memorandum account**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 251(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400597) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -59947,11 +60570,17 @@ arrangement, beneficiary income, company, complying trust, distribution, foreign
 (2) The trustees of the trust are treated in that capacity as if they were a notional single person, and are jointly and severally liable to satisfy the income tax liability of the notional single person. They must—
 
 - (a) calculate the trust’s taxable income for a tax year; and
-- (b) for that tax year, provide a joint return of income for the trust under [section 42(1)(a)](../1994/166-tax-administration-act-1994.md#DLM351328) of the Tax Administration Act 1994.
+- (b) for that tax year, provide a joint return of income for the trust under [section 33(1)](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994.
 
 income, income tax liability, return of income, tax year, taxable income, trustee
 
 2004 No 35 s [HD 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HC 2(2)(b): amended, on 29 March 2018, by [section 113](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175354) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1517255"></a>
 
@@ -60044,12 +60673,16 @@ amount, beneficiary income, income, income year, trustee, trustee income
   - (i) the date on which the trustee files the return of income for the income year; or
   - (ii) the date by which the trustee must file a return for the income year under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994.
 
+(1C) Beneficiary income includes an RWT substitution payment made to a beneficiary under [section RE 2(7)](#DLM1520194) (Resident passive income) to the extent to which the payment meets the requirements of subsection (1) or is paid on a date referred to in subsection (1B).
+
 **Exclusions**
 
 (2) Beneficiary income does not include—
 
 - (a) an amount of income derived by a trustee of a trust in an income year in which the trust is a superannuation fund; or
-- (b) an amount of income derived by a trustee that is income to which [sections CC 3(2)](#DLM1512512) (Financial arrangements) and [EW 50](#DLM1515359) (Income when debt forgiven to trustee) apply.
+- (b) an amount of income derived by a trustee that is income to which [sections CC 3(2)](#DLM1512512) (Financial arrangements) and [EW 50](#DLM1515359) (Income when debt forgiven to trustee) apply; or
+- (c) an amount by which a tax credit of a beneficiary for resident withholding tax is reduced under [section LB 3(6)](#DLM1517919) (Tax credits for resident withholding tax); or
+- (d) an amount of a tax credit of a beneficiary allocated under [section LB 3(5)](#DLM1517919).
 
 **Deriving beneficiary income in same year**
 
@@ -60068,6 +60701,10 @@ amount, beneficiary income, income, income year, pay, return of income, superann
 - Section HC 6(1)(b): substituted (with effect on 1 April 2009), on 7 December 2009, by [section 43(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1B) heading: inserted (with effect on 1 April 2009), on 7 December 2009, by [section 43(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1B): inserted (with effect on 1 April 2009), on 7 December 2009, by [section 43(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 6(1C): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 114(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HC 6(2)(b): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 114(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HC 6(2)(c): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 114(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HC 6(2)(d): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 114(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) (and see [section 114(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12315) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 6(3) heading: substituted (with effect on 1 April 2009), on 7 December 2009, by [section 43(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(3): substituted (with effect on 1 April 2009), on 7 December 2009, by [section 43(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(4) heading: repealed (with effect on 1 April 2009), on 7 December 2009, by [section 43(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226536) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -61031,7 +61668,7 @@ agent, amount, beneficiary income, community trust, income tax liability, income
 
 **Election to satisfy tax liability**
 
-(1) A person who is a trustee, settlor, or beneficiary of a trust as described in subsection (2) may choose to satisfy the income tax liability of the trustee of the trust as described in subsection (2).
+(1) A person who is a trustee, settlor, or beneficiary of a trust as described in subsection (2) may choose to satisfy the income tax liability of the trustee of the trust.
 
 **Trustee treated as making election**
 
@@ -61065,6 +61702,7 @@ agent, Commissioner, complying trust, distribution, election expiry date, income
 
 <details><summary>Amendment history</summary>
 
+- Section HC 33(1): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 116(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175356) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 33(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 188(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391778) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -61284,6 +61922,13 @@ agent, assessment, Commissioner, tax
 - (b) provide all returns required of their principal under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
 - (c) satisfy their principal’s income tax liability.
 
+**Assessments, returns, and payments of tax by agents for Lloyd’s of London**
+
+(2B) An agent described in [section HD 17B(2)](#LMS34200) (Lloyd’s of London: agents for life insurance)—
+
+- (a) is not subject to subsection (2) for income derived under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums); and
+- (b) must meet the obligations described in [section HR 13(3)(a) and (b)](#LMS34648) (Lloyd’s of London: life insurance) but only to the extent described in [section HD 17B(3)](#LMS34200).
+
 **Joint and several liability**
 
 (3) If 2 or more persons are liable as agents in relation to the same tax, the liability is joint and several.
@@ -61299,6 +61944,8 @@ agent, assessment, income, income tax liability, return of income, tax, tax cred
 <details><summary>Amendment history</summary>
 
 - Section HD 3(1): amended, on 21 February 2017, by [section 81(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HD 3(2B) heading: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 117(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175357) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 3(2B): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 117(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175357) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HD 3 list of defined terms **business**: repealed, on 21 February 2017, by [section 81(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section HD 3 list of defined terms **New Zealand**: repealed, on 21 February 2017, by [section 81(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
@@ -61551,14 +62198,20 @@ absentee, agent, assessment, Commissioner, company, debenture, debenture holder,
 - (a) a company has provided returns within the time allowed by [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for providing returns for the tax year in which the company is liquidated; and
 - (b) the Commissioner has not issued a notice of assessment of the company for the tax year before the end of 4 years following the end of the tax year in which the company is liquidated.
 
+**Meaning of company in voting interest or market value interest tests**
+
+(8B) When applying [sections YC 2 to YC 6](#DLM1523060) (which relate to voting and market value interests) for the purposes of the definitions of **controlling shareholder** and **interested shareholder** in subsection (9), the reference to **company** in sections YC 2 to YC 6 includes a company that is acting in the capacity of trustee.
+
 **Some definitions**
 
 (9) In this section,—
 
+**company** includes a company that is acting in the capacity of trustee
+
 **controlling shareholder**, for a company, means—
 
 - (a) a person whose voting interest or market value interest in the company at the time of the arrangement, together with any interests of an associated person, is 50% or more; and
-- (b) if the person or associated person is a company, the voting interest or market value interest of the person or associated person is calculated as if they were not a company and as if [sections YC 4](#DLM1523065) (Look-through rule for corporate shareholders) and [YC 6](#DLM1523076) (Disregarding certain securities) did not apply
+- (b) if the person or associated person is a company, the voting interest or market value interest of the person or associated person is calculated as if they were not a company and as if [sections YC 4](#DLM1523065) (Look-through rule for corporate shareholders) and [YC 6](#DLM1523076) did not apply
 
 **director** means,—
 
@@ -61569,9 +62222,19 @@ absentee, agent, assessment, Commissioner, company, debenture, debenture holder,
 
 **penalties and interest** means a civil penalty or amount payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 that is part of the tax obligation.
 
-agent, amount, arrangement, assessment, associated person, Commissioner, company, controlling shareholder, director, income tax, income tax liability, interested shareholder, liquidation, market value, market value interest, New Zealand, notice, notify, penalties and interest, return of income, tax, tax year, time bar, voting interest
+agent, amount, arrangement, assessment, associated person, Commissioner, company, controlling shareholder, director, income tax, income tax liability, interested shareholder, liquidation, market value, market value interest, New Zealand, notice, notify, penalties and interest, return of income, tax, tax year, time bar, trustee, voting interest
 
 2004 No 35 s [HK 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HD 15(8B) heading: inserted, on 29 March 2018, by [section 119(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15(8B): inserted, on 29 March 2018, by [section 119(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15(9) **company**: inserted, on 29 March 2018, by [section 119(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15(9) **controlling shareholder** paragraph (b): amended, on 29 March 2018, by [section 119(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15 list of defined terms **trustee**: inserted, on 29 March 2018, by [section 119(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1517424"></a>
 
@@ -61634,6 +62297,40 @@ agent, building society, business, fixed establishment, income, income tax, insu
 agent, business, Commissioner, double tax agreement, fixed establishment, income, insurer, New Zealand, pay, premium
 
 2004 No 35 s [FC 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="LMS34200"></a>
+
+#### HD 17B Lloyd’s of London: agents for life insurance
+
+**When this section applies**
+
+(1) This section applies when Lloyd’s of London derives income from the payment of a premium under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums).
+
+**Agents paying premium or providing funds**
+
+(2) The person treated as agent for Lloyd’s of London is—
+
+- (a) a person, including a broker or agent, who pays the premium to Lloyd’s of London; or
+- (b) a person described in subsection (4)(b).
+
+**Liability of agents**
+
+(3) The person liable as agent is only liable to calculate the taxable income, provide the return and pay the income tax in relation to the premium the person pays to Lloyd’s of London and not in relation to all the premium income of Lloyd’s of London for the tax year.
+
+**Banks or non-bank deposit takers**
+
+(4) If a premium is paid by a registered bank, or a licensed non-bank deposit taker, on behalf of a person to Lloyd’s of London or to some other person, acting on behalf of Lloyd’s of London, not carrying on a business in New Zealand through a fixed establishment in New Zealand,—
+
+- (a) the bank or licensed non-bank deposit taker is not an agent of Lloyd’s of London; and
+- (b) the person who provides the bank or licensed non-bank deposit taker with the funds from which the premium is paid is an agent of Lloyd’s of London.
+
+agent, business, deduction, fixed establishment, general permission, income, income tax, licensed non-bank deposit taker, life insurance policy, Lloyd’s of London, New Zealand, pay, premium, registered bank, return of income, tax year, taxable income
+
+<details><summary>Amendment history</summary>
+
+- Section HD 17B: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 120(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175365) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Absentees
 
@@ -62453,11 +63150,18 @@ entering partner, partner, partnership, return of income, small partnership
 
 (6) This section overrides [sections HG 5 to HG 10](#DLM1185064).
 
-amount, associated person, dispose, partner, partner’s interests, partnership, settlement of relationship property
+**Market value of debt owed**
+
+(7) In this section, in relation to a limited partnership, the market value of a partner’s interest in a financial arrangement as debtor must take into account the amount of any adjustment for credit impairment.
+
+amount, associated person, dispose, financial arrangement, partner, partner’s interests, partnership, settlement of relationship property
 
 <details><summary>Amendment history</summary>
 
 - Section HG 4: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 270(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178571) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 4(7) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 122(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12319) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HG 4(7): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by [section 122(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12319) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HG 4 list of defined terms **financial arrangement**: inserted, on 29 March 2018 (with effect on 1 April 2011), by [section 122(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12319) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -63607,8 +64311,8 @@ benefit fund PIE, Commissioner, company, foreign investment PIE, foreign investm
 - (a) is not resident in New Zealand; and
 - (b) is—
   - (i) a company:
-  - (ii) a superannuation scheme:
-  - (iii) the trustee of a trust that would be a unit trust if it had more than 1 subscriber, purchaser, or contributor participating as beneficiaries under the trust; and
+  - (ii) a superannuation scheme.
+  - (iii) *\[Repealed\]*
 - (c) meets the requirements relating to investment types, income sources, and maximum shareholding in investments in [sections HM 11 to HM 13](#DLM2888727); and
 - (d) has investors that would qualify as an investor class under [section HM 14](#DLM2888733) taking into account the limitations under [sections HM 21(1)](#DLM2888748) and [HM 22](#DLM2888750); and
 - (e) if it has investors who are resident in New Zealand, those investors meet the requirements relating to investor interests in [section HM 15](#DLM2888735) taking into account the limitations under [sections HM 21(2) to (4)](#DLM2888748) and [HM 22](#DLM2888750).
@@ -63617,7 +64321,7 @@ benefit fund PIE, Commissioner, company, foreign investment PIE, foreign investm
 
 (2) A trust that is, for Australian tax purposes, a managed investment trust under the Income Tax Assessment Act 1997 (Australia) is a foreign PIE equivalent if it meets the requirement in subsection (1)(a).
 
-company, investor, investor class, investor interest, resident in New Zealand, superannuation scheme, trustee, unit trust
+company, investor, investor class, investor interest, resident in New Zealand, superannuation scheme
 
 2007 No 97 s HL 5(1)
 
@@ -63625,10 +64329,14 @@ company, investor, investor class, investor interest, resident in New Zealand, s
 
 - Section HM 3: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 3(1) heading: inserted (with effect on 2 November 2012), on 2 November 2012, by [section 87(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505144) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 3(1)(b)(ii): amended, on 29 March 2018, by [section 123(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175369) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 3(1)(b)(iii): repealed, on 29 March 2018, by [section 123(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175369) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 3(1)(e): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 85(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 3(2) heading: inserted (with effect on 2 November 2012), on 2 November 2012, by [section 87(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505144) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 3(2): inserted (with effect on 2 November 2012), on 2 November 2012, by [section 87(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505144) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 3(2): amended (with effect on 2 November 2012), on 30 March 2017, by [section 140](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832495) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HM 3 list of defined terms **trustee**: repealed, on 29 March 2018, by [section 123(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175369) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 3 list of defined terms **unit trust**: repealed, on 29 March 2018, by [section 123(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175369) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -63853,7 +64561,7 @@ The entity must be—
 
 - (a) a company:
 - (b) a superannuation scheme:
-- (c) the trustee of a trust that would be a unit trust if there were more than 1 subscriber, purchaser, or contributor participating as beneficiaries under the trust:
+- (c) *\[Repealed\]*
 - (d) a separate identifiable fund forming part of a life insurer that holds investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund:
 - (e) the trustees of a group investment fund in relation to income derived by them to the extent to which the income is not treated as income derived by a company under paragraph (a).
 
@@ -63862,6 +64570,7 @@ company, life insurance policy, life insurer, superannuation scheme, trustee, un
 <details><summary>Amendment history</summary>
 
 - Section HM 9: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 9(c): repealed, on 29 March 2018, by [section 125](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175371) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 9(d): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 88(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353311) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 9(e): added (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 88(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353311) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -63986,9 +64695,9 @@ amount, associated person, attributed PIE income, dividend, FIF income, income, 
 - (b) a foreign PIE equivalent:
 - (c) a land investment company.
 
-**Voting interests: companies other than unit trusts**
+**Voting and market interests: companies other than unit trusts**
 
-(2) The investment must carry voting interests in the company of no more than 20%. This subsection does not apply to a unit trust. Subsection (5) overrides this subsection.
+(2) The investment must not carry voting interests or market value interests of more than 20%. This subsection does not apply to a unit trust. Subsection (5) overrides this subsection.
 
 **Investments in unit trusts**
 
@@ -64013,19 +64722,22 @@ amount, associated person, attributed PIE income, dividend, FIF income, income, 
 
 (7) [Section HM 55H(4) and (5)](#DLM4025519) apply in the case of a breach of subsection (6).
 
-company, foreign investment PIE, foreign investment variable-rate PIE, foreign PIE equivalent, investor class, land investment company, market value, PIE, resident in New Zealand, share, unit trust, voting interest
+company, foreign investment PIE, foreign investment variable-rate PIE, foreign PIE equivalent, investor class, land investment company, market value, market value interest, PIE, resident in New Zealand, share, unit trust, voting interest
 
 2007 No 97 s HL 10(3)–(5)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 13: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 13(2) heading: replaced, on 29 March 2018, by [section 126(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175372) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 13(2): replaced, on 29 March 2018, by [section 126(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175372) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 13(6) heading: added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 60(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819645) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 13(6): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 60(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819645) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 13(7) heading: added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 60(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819645) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 13(7): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 60(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819645) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 13 list of defined terms **foreign investment PIE**: inserted, on 29 August 2011, by [section 60(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819645) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 13 list of defined terms **foreign investment variable-rate PIE**: inserted (with effect on 29 August 2011), on 27 February 2014, by [section 88](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198288) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HM 13 list of defined terms **market value interest**: inserted, on 29 March 2018, by [section 126(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175372) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 13 list of defined terms **resident in New Zealand**: inserted, on 29 August 2011, by [section 60(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819645) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -64532,7 +65244,7 @@ Commissioner, notify, PIE
 - (a) it becomes resident in New Zealand:
 - (b) it is treated under a double tax agreement as resident in New Zealand.
 
-(2) A foreign PIE equivalent loses its status if it no longer meets the requirements set out in [section HM 3(b) to (e)](#DLM2888706) at the end of 2 consecutive quarters. The loss of status takes effect from the first day of the third quarter.
+(2) A foreign PIE equivalent loses its status if it no longer meets the requirements set out in [section HM 3(1)(b) to (e)](#DLM2888706) at the end of 2 consecutive quarters. The loss of status takes effect from the first day of the third quarter.
 
 double tax agreement, foreign PIE equivalent, quarter, resident in New Zealand
 
@@ -64542,6 +65254,7 @@ double tax agreement, foreign PIE equivalent, quarter, resident in New Zealand
 
 - Section HM 30: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 30(1): replaced, on 2 November 2012, by [section 96(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505153) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 30(2): amended, on 29 March 2018, by [section 127](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175373) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 30 list of defined terms **double tax agreement**: inserted, on 2 November 2012, by [section 96(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505153) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -65113,7 +65826,7 @@ amount, Commissioner, income tax liability, income year, multi-rate PIE, notify,
 
 **When this section applies**
 
-(1) This section applies when a multi-rate PIE chooses for a tax year to calculate its income tax liability for exiting investors and remaining investors. The PIE must notify the Commissioner under [section 31C](../1994/166-tax-administration-act-1994.md#DLM2878441) of the Tax Administration Act 1994 of this election.
+(1) This section applies when a multi-rate PIE chooses for a tax year to calculate its income tax liability for exiting investors and remaining investors. The PIE must notify the Commissioner under [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994 of the calculation option and of the applicable attribution period.
 
 **Calculation for exiting investors**
 
@@ -65136,14 +65849,15 @@ amount, Commissioner, income tax liability, income year, multi-rate PIE, notify,
 
 (5) The PIE is not required to pay provisional tax under [subpart RC](#DLM1519798) (Provisional tax) for the tax year.
 
-amount, Commissioner, exit level, exit period, income tax liability, income year, investor, multi-rate PIE, notify, pay, PIE, provisional tax, tax year
+amount, attribution period, Commissioner, exit level, exit period, income tax liability, income year, investor, multi-rate PIE, notify, pay, PIE, provisional tax, tax year
 
 2007 No 97 s HL 24(1)–(4)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 42: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 42(1): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 24 February 2016, by [section 190(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391780) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HM 42(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by [section 128(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12320) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 42 list of defined terms **attribution period**: inserted, on 29 March 2018 (with effect on 1 April 2010), by [section 128(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12320) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 42 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -65183,7 +65897,7 @@ deduction, income, income tax liability, income year, notice, notified investor 
 
 **Quarterly calculation**
 
-(1) A multi-rate PIE that does not choose to calculate and pay its income tax liability under the exit calculation or provisional tax calculation options, must calculate its tax liability for each quarter of the tax year using the formula set out in [section HM 47](#DLM2888811). The notice requirements are set out in [section 31C](../1994/166-tax-administration-act-1994.md#DLM2878441) of the Tax Administration Act 1994.
+(1) A multi-rate PIE that does not choose to calculate and pay its income tax liability under the exit calculation or provisional tax calculation options, must calculate its tax liability for each quarter of the tax year using the formula set out in [section HM 47](#DLM2888811). The PIE must notify the Commissioner under [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994 of the calculation option and of the applicable attribution period.
 
 **Quarterly payment**
 
@@ -65201,17 +65915,18 @@ deduction, income, income tax liability, income year, notice, notified investor 
 
 (5) The PIE is not required to pay provisional tax under [subpart RC](#DLM1519798) (Provisional tax) for the tax year.
 
-amount, Commissioner, exit level, exit period, income tax liability, investor interest, multi-rate PIE, notice, pay, PIE, provisional tax, quarter, tax year, working day
+amount, attribution period, Commissioner, exit level, exit period, income tax liability, investor interest, multi-rate PIE, notice, pay, PIE, provisional tax, quarter, tax year, working day
 
 2007 No 97 s HL 22
 
 <details><summary>Amendment history</summary>
 
 - Section HM 43: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 43(1): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 24 February 2016, by [section 191(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391781) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HM 43(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by [section 129(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12321) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 43(3): amended, on 2 November 2012, by [section 102(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985881) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 43(3): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 97(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 43(4): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 97(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123521) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 43 list of defined terms **attribution period**: inserted, on 29 March 2018 (with effect on 1 April 2010), by [section 129(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12321) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 43 list of defined terms **zero-rated investor**: repealed, on 2 November 2012, by [section 102(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985881) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -65222,7 +65937,7 @@ amount, Commissioner, exit level, exit period, income tax liability, investor in
 
 **When this section applies**
 
-(1) This section applies when a multi-rate PIE chooses to calculate its income tax liability on an income year basis and pay provisional tax by notifying the Commissioner before the start of the income year or when choosing to become a PIE. Notification regarding the type of PIE and attribution period is made under [section 31C](../1994/166-tax-administration-act-1994.md#DLM2878441) of the Tax Administration Act 1994.
+(1) This section applies when a multi-rate PIE chooses to calculate its income tax liability on an income year basis and pay provisional tax by notifying the Commissioner before the start of the income year or when choosing to become a PIE. The PIE must notify the Commissioner under [section 31B](../1994/166-tax-administration-act-1994.md#DLM350795) of the Tax Administration Act 1994 of the calculation option and of the applicable attribution period.
 
 **When this section does not apply**
 
@@ -65236,16 +65951,18 @@ amount, Commissioner, exit level, exit period, income tax liability, investor in
 
 (3) If the calculation of the liability results in a negative amount, the loss must be carried forward to a later tax year, and [section HM 64](#DLM2888855) does not apply.
 
-foreign investment PIE, income tax liability, income year, multi-rate PIE, notify, pay, PIE, provisional tax, tax year
+attribution period, Commissioner, foreign investment PIE, income tax liability, income year, multi-rate PIE, notify, pay, PIE, provisional tax, tax year
 
 2007 No 97 s HL 23(1), (2)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 44: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 44(1): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 24 February 2016, by [section 192(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391782) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HM 44(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by [section 130(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12322) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 44(1B) heading: inserted, on 29 August 2011, by [section 73(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819664) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 44(1B): inserted, on 29 August 2011, by [section 73(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819664) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 44 list of defined terms **attribution period**: inserted, on 29 March 2018 (with effect on 1 April 2010), by [section 130(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12322) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 44 list of defined terms **Commissioner**: inserted, on 29 March 2018 (with effect on 1 April 2010), by [section 130(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12322) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 44 list of defined terms **foreign investment PIE**: inserted, on 29 August 2011, by [section 73(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819664) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -66427,22 +67144,25 @@ amount, formation loss, loss balance, multi-rate PIE, pay, PIE, quarter, tax, ta
 
 **When this section applies**
 
-(1) This section applies when an entity becomes a multi-rate PIE that—
+(1) This section applies when an entity either becomes a multi-rate PIE or is a multi-rate PIE that has calculated and paid tax under the provisional tax calculation option under [section HM 44](#DLM2888805) that—
 
 - (a) calculates and pays tax using the exit calculation or quarterly calculation option under [section HM 42](#DLM2888801) or [HM 43](#DLM2888803); and
 - (b) has a formation loss.
 
 **Amount carried forward**
 
-(2) The amount of formation loss may be carried forward under [Part I](#DLM1517683) (Losses) to the quarter in which the entity becomes a PIE.
+(2) The amount of formation loss may be carried forward under [Part I](#DLM1517683) (Losses) to the quarter in which the entity either becomes a PIE or changes its calculation option from the provisional tax calculation option to the exit calculation or quarterly calculation option.
 
-amount, formation loss, multi-rate PIE, pay, PIE, quarter
+amount, formation loss, multi-rate PIE, pay, PIE, provisional tax, quarter
 
 2007 No 97 s HL 30(1)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 67: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 67(1): amended, on 29 March 2018, by [section 133(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175375) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 67(2): amended, on 29 March 2018, by [section 133(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175375) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 67 list of defined terms **provisional tax**: inserted, on 29 March 2018, by [section 133(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175375) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -66450,15 +67170,17 @@ amount, formation loss, multi-rate PIE, pay, PIE, quarter
 
 #### HM 68 When formation losses carried forward are less than 5% of formation investment value
 
-If the total amount of formation loss carried forward under [section HM 67](#DLM2888863) is less than 5% of the total market value of the PIE’s investments at the time it becomes a PIE, it may allocate to an attribution period the amount not already allocated, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for the attribution period.
+If the total amount of formation loss carried forward under [section HM 67](#DLM2888863) is less than 5% of the total market value of the PIE’s investments at the time it either becomes a PIE or changes its calculation option from the provisional tax calculation option to the exit calculation or quarterly calculation option, it may allocate to an attribution period the amount not already allocated, when calculating under [section HM 35(5)](#DLM2888783) the taxable amount of an investor class for the attribution period.
 
-amount, attribution period, formation loss, investor class, market value, PIE
+amount, attribution period, formation loss, investor class, market value, PIE, provisional tax
 
 2007 No 97 s HL 30(3)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 68: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 68: amended, on 29 March 2018, by [section 134(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175376) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 68 list of defined terms **provisional tax**: inserted, on 29 March 2018, by [section 134(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175376) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 68 list of defined terms **taxable amount**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -66469,7 +67191,7 @@ amount, attribution period, formation loss, investor class, market value, PIE
 
 **What this section applies to**
 
-(1) This section applies to spread the formation loss over the period of 3 years from the date the entity becomes a PIE when the amount of formation loss carried forward under [section HM 67](#DLM2888863) is 5% or more of the total market value of the PIE’s investments at the time it becomes a PIE.
+(1) This section applies to spread the formation loss over the period of 3 years from the date the entity either becomes a PIE or changes its calculation option from the provisional tax calculation option to the exit calculation or quarterly calculation option when the amount of formation loss carried forward under [section HM 67](#DLM2888863) is 5% or more of the total market value of the PIE’s investments at the time it becomes a PIE.
 
 **Amount**
 
@@ -66492,14 +67214,16 @@ initial loss × days ÷ 1095.
 
 (5) After the end of the period of 3 years referred to in subsection (1), any residual formation loss may be allocated to an attribution period when a calculation is made under [section HM 35(5)](#DLM2888783) of the taxable amount for an investor class.
 
-amount, attribution period, formation loss, investor class, market value, PIE, tax year
+amount, attribution period, formation loss, investor class, market value, PIE, provisional tax, tax year
 
 2007 No 97 s HL 30(4), (5)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 69: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 69(1): amended, on 29 March 2018, by [section 135(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175377) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 69(5): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 74(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955156) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 69 list of defined terms **provisional tax**: inserted, on 29 March 2018, by [section 135(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175377) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 69 list of defined terms **taxable amount**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -67210,12 +67934,12 @@ dispose, financial institution, financial institution special purpose vehicle, i
 
 **Property transferred and parties reconstituted**
 
-(1) When a company or a trustee of a trust (the **vehicle**) stops being an financial institution special purpose vehicle for any reason, other than on unwind, the following apply:
+(1) When a company or a trustee of a trust (the **vehicle**) stops being a financial institution special purpose vehicle for any reason, other than on unwind, the following apply:
 
-- (a) the relevant financial institution is treated as disposing of its property (the **property**) that has been subject to [section HR 9(b)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
-- (b) the vehicle is treated as acquiring the property immediately after the vehicle stops being an financial institution special purpose vehicle:
-- (c) the relevant financial institution is treated as not being a party to an arrangement (the **arrangement**) that it was treated as being a party to under [section HR 9(c)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
-- (d) the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being an financial institution special purpose vehicle.
+- (a) the relevant financial institution is treated as disposing of its property (the **property**) that has been subject to [section HR 9(b)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being a financial institution special purpose vehicle:
+- (b) the vehicle is treated as acquiring the property immediately after the vehicle stops being a financial institution special purpose vehicle:
+- (c) the relevant financial institution is treated as not being a party to an arrangement (the **arrangement**) that it was treated as being a party to under [section HR 9(c)](#DLM2575743) in relation to the vehicle immediately before the vehicle stops being a financial institution special purpose vehicle:
+- (d) the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being a financial institution special purpose vehicle.
 
 **Property transferred: market value**
 
@@ -67239,13 +67963,13 @@ arrangement, company, consideration, dispose, financial institution, financial i
 
 - Section HR 10: added (with effect on 1 April 2008), on 6 October 2009, by [section 294(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266501) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 10 heading: amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1): amended, on 29 March 2018 (with effect on 1 June 2010), by [section 136](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175378) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HR 10(1)(a): amended, on 29 March 2018 (with effect on 1 June 2010), by [section 136](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175378) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HR 10(1)(a): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(a): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(b): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(b): amended, on 29 March 2018 (with effect on 1 June 2010), by [section 136](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175378) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HR 10(1)(c): amended, on 29 March 2018 (with effect on 1 June 2010), by [section 136](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175378) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HR 10(1)(c): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(c): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(d): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(2)(c)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)(d): amended, on 29 March 2018 (with effect on 1 June 2010), by [section 136](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175378) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HR 10(3): amended (with effect on 1 June 2010), on 7 September 2010, by [section 79(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 10(4): substituted (with effect on 1 June 2010), on 7 September 2010, by [section 79(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 10 list of defined terms **financial institution**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 79(5)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186425) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -67308,39 +68032,108 @@ charitable purposes, consideration, financial arrangement, financial arrangement
 
 <a id="DLM6200551"></a>
 
-#### HR 12 Non-exempt charities: taxation of tax-exempt accumulation
+#### HR 12 Non-exempt charities: treatment of tax-exempt accumulations
 
-**When this section applies**
+**Who this section applies to**
 
-(1) This section applies on and after the day of final decision (the **end date**).
+(1) This section applies to—
+
+- (a) a person (**person A**) who—
+  - (i) is registered on the register of charitable entities under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) for a period; and
+  - (ii) derives exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to charities) in the same period; and
+  - (iii) is deregistered as a charitable entity on the end date:
+- (b) a person (**person B**) who derives exempt income under [section CW 42](#DLM1513271) for a period that comes to an end on the end date.
 
 **When this section does not apply**
 
-(2) This section does not apply if the person—
+(2) This section does not apply if—
 
-- (a) meets, on the day before the end date, the requirements to derive exempt income under a provision in [subpart CW](#DLM1513125) excluding [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to charities):
-- (b) is re-registered on the register of charitable entities (the **register**) under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) within 1 year of the end date.
+- (a) for person A, they are re-registered on the register of charitable entities within 1 year of the end date:
+- (b) for person B, they meet the requirements of [section CW 42(1)](#DLM1513271) within 1 year of the end date.
 
-**Taxation of tax-exempt accumulation**
+**Treatment of income**
 
-(3) The person has an amount of income, derived on the day that is a year after the end date, equal to the greater of zero or the value of net assets that the person held on the end date, but ignoring—
+(3) Person A or person B, as applicable, has an amount of income derived on the day that is 1 year after the end date that is equal to the value of assets that the person held on the end date less the liabilities of the person on that date, but ignoring—
 
-- (a) assets distributed or applied in the year after the end date, for charitable purposes; and
-- (b) assets distributed or applied in the year after the end date, in accordance with the person's rules contained on the register; and
-- (c) assets received from the Crown—
+- (a) assets that are disposed of or transferred within 1 year of the end date, together with any rights and obligations, to another person—
+  - (i) for charitable purposes:
+  - (ii) in accordance with the person’s rules described in subsection (4):
+- (b) assets received from the Crown—
   - (i) to settle a Treaty of Waitangi claim:
-  - (ii) in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463); and
-- (d) assets, other than money, gifted or left to the person when the person met the requirements to derive exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271).
+  - (ii) in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
+- (c) assets other than money gifted or left to the person when they met the requirements to derive exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271).
 
-**Meaning of net assets**
+**Person’s rules**
 
-(4) In this section, **net assets** means the assets of the person held on the end date, less the liabilities of the person on the end date.
+(4) In subsection (3)(a)(ii), the person’s rules are, as appropriate—
 
-day of final decision, exempt income, income, net assets
+- (a) for person A, the person’s rules set out in the register of charitable entities immediately before the person’s removal from the register:
+- (b) for person B, the governing instrument that applies immediately before the end date.
+
+**Negative amounts**
+
+(5) For the purposes of the calculation in subsection (3), if the amount is negative, it is treated as zero.
+
+**References to assets and liabilities**
+
+(6) In this section, references to **assets** and **liabilities**, as applicable,—
+
+- (a) mean the assets and liabilities owned, controlled, or held, wholly or in part, immediately before the end date; and
+- (b) include—
+  - (i) all assets of any kind; and
+  - (ii) all liabilities, including debts, charges, duties, contracts, or other obligations, whether present, future, actual, contingent, payable, or to be observed or performed in New Zealand or elsewhere.
+
+**Meaning of end date**
+
+(7) In this section, **end date** means—
+
+- (a) for person A, the day of final decision:
+- (b) for person B, the day on which the requirements of [section CW 42(1)](#DLM1513271) are no longer met.
+
+amount, asset, charitable purpose, day of final decision, end date, exempt income, income, liabilities, New Zealand, real property, share, year
 
 <details><summary>Amendment history</summary>
 
-- Section HR 12: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 129(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736132) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39); and applying (as amended, with effect on 14 April 2014, on 24 February 2016): (a) on and after 1 April 2015, unless paragraph (b) or (c) applies; (b) on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because section 32(1)(f) of the Charities Act 2005 applies; (c) on and after 1 April 2017, if the person’s activities involve the provision of housing as part of achieving the person’s objectives and purposes and paragraph (b) does not apply.
+- Section HR 12: replaced, on 29 March 2018 (with effect on 6 April 2016), by [section 137](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175379) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+### Lloyd’s of London: life insurance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 March 2018 (with effect on 1 April 2017 applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 138(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS34648"></a>
+
+#### HR 13 Lloyd’s of London: life insurance
+
+**What this section applies to**
+
+(1) This section applies for the purposes of the obligations imposed by [section BB 2](#DLM1512322) (Main obligations) on underwriters of Lloyd’s of London who derive income (**premium income**) under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums) in an income year in relation to that income.
+
+**Lloyd’s of London single person**
+
+(2) All underwriters of Lloyd’s of London who derive premium income in the income year are treated as if they were a notional single person, and are jointly and severally liable for meeting the obligations of the notional single person for the income year.
+
+**Taxable income and return of income**
+
+(3) Subject to [section HD 17B](#LMS34200) (Lloyd’s of London: agents for life insurance), the underwriters of Lloyd’s of London must—
+
+- (a) calculate the taxable income that relates to the premium income for the notional single person described in subsection (2) for the corresponding tax year; and
+- (b) for that tax year, provide a joint return of income and satisfy the income tax liability that relates to the premium income for the notional single person.
+
+**Underwriters of Lloyd’s of London**
+
+(4) In this section, underwriters of Lloyd’s of London has the same meaning as Lloyd’s of London.
+
+income, income tax liability, income year, Lloyd’s of LondonNew Zealand, return of income, tax year, taxable income
+
+<details><summary>Amendment history</summary>
+
+- Section HR 13: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 138(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -67620,7 +68413,10 @@ ASC, Commissioner, company, income year, Inland Revenue Acts, memorandum account
 
 **When this section applies**
 
-(1) This section applies when an entity that is a look-through company (an **LTC**) at the end of the 2016–17 income year ceases to be an LTC because of an amendment to LTC-related provisions, in [section 288](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (the **cessation**).
+(1) This section applies when an entity that is a look-through company (an **LTC**) at the end of the 2016–17 or 2017–18 income years ceases to be an LTC (the **cessation**)—
+
+- (a) on the first day of application for an amendment to LTC-related provisions, in [section 288](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017; and
+- (b) because of an amendment to LTC-related provisions, in [section 288](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of that Act.
 
 **Exemption**
 
@@ -67635,6 +68431,7 @@ company, income year, look-through company, tax position
 <details><summary>Amendment history</summary>
 
 - Section HZ 4E: inserted, on 1 April 2017, by [section 145](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030450) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HZ 4E(1): replaced, on 29 March 2018 (with effect on 1 April 2017), by [section 139](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12324) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -68148,7 +68945,7 @@ amount, associated person, attributed CFC net loss, FIF net loss, loss balance, 
 
 (3) This section overrides [sections IA 3 to IA 7](#DLM1517691).
 
-company, general insurance, group of companies, income, insurer, non-resident, non-resident entertainer, non-resident passive income, schedular income, schedular income tax liability, schedular policyholder base income, tax loss, tax year
+company, general insurance, group of companies, income, insurer, non-resident, non-resident passive income, schedular income, schedular income tax liability, schedular policyholder base income, tax loss, tax year
 
 2004 No 35 s [ID 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -68157,6 +68954,7 @@ company, general insurance, group of companies, income, insurer, non-resident, n
 - Section IA 8(1)(aa): inserted, on 1 July 2010, by [section 297(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 8(1)(a): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 297(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 8(1)(d): repealed, on 2 November 2012, by [section 113](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985888) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section IA 8 list of defined terms **non-resident entertainer**: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 144](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175395) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 8 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 297(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400817) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -68299,11 +69097,11 @@ commonality period, company, tax loss, tax year
 
 **Measuring common voting interests**
 
-(3) In subsection (1)(a), a person's common voting interest in the relevant companies at a particular time is the percentage of their voting interests under [section YC 2](#DLM1523060) (Voting interests) in each of the companies at the time.
+(3) In subsection (1)(a) and [section IC 4(1)(a)](#DLM1517726), a person’s common voting interest in the relevant companies at a particular time is the percentage of their voting interests under [sections YC 2](#DLM1523060), [YC 4(1) to (3)](#DLM1523065), [YC 5](#DLM1523074), and [YC 6](#DLM1523076) (which relate to voting interests) in each of the companies at the time.
 
 **Measuring common market value interests**
 
-(4) In subsection (1)(b), a person's common market value interest in the relevant companies at a particular time is the percentage of their market value interests under [section YC 3](#DLM1523063) (Market value interests) in each of the companies at the time.
+(4) In subsection (1)(b), a person's common market value interest in the relevant companies at a particular time is the percentage of their market value interests under [sections YC 3](#DLM1523063), [YC 4(1) to (3)](#DLM1523065), [YC 5](#DLM1523074), and [YC 6](#DLM1523076) (which relate to market value interests) in each of the companies at the time.
 
 **Common interest percentages**
 
@@ -68330,9 +69128,10 @@ common market value interest, common voting interest, company, foreign investmen
 - Section IC 3(2D) heading: inserted, on 29 August 2011, by [section 90(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388839) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2D): inserted, on 29 August 2011, by [section 90(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388839) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(3) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section IC 3(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(3): replaced, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 146(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175397) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IC 3(4) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3(4): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(4): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 146(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175397) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IC 3(5) heading: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3(5): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 82(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955158) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3 list of defined terms **foreign investment PIE**: inserted, on 29 August 2011, by [section 90(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388839) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -69875,7 +70674,7 @@ amount, assessable income, company, mineral miner, mining development expenditur
 
 (1) This section applies in a tax year in which a petroleum miner with a tax loss for the tax year—
 
-- (a) relinquishes a petroleum permit for which they have a deduction under [section DT 7](#DLM1514058) (Exploratory well expenditure); or
+- (a) relinquishes a petroleum permit for which they have a deduction under [section DT 5](#DLM1514054) (Petroleum development expenditure); or
 - (b) incurs expenditure on removal or restoration operations for which they have a deduction under [section DT 16](#DLM1514080) (Removal or restoration operations).
 
 **Net losses reduced**
@@ -69899,6 +70698,7 @@ amount, CFC, deduction, New Zealand, petroleum miner, petroleum permit, relinqui
 
 <details><summary>Amendment history</summary>
 
+- Section IS 5(1)(a): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 147(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IS 5(2): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 71(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226568) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -70482,7 +71282,7 @@ Commissioner, foreign attributed income, foreign income tax, imputation credit, 
 - (a) first, use a tax credit to satisfy the person’s income tax liability for a tax year that is before the tax year referred to in subsection (1):
 - (b) second, use a tax credit to satisfy the person’s income tax liability for a tax year that is later than the tax year referred to in subsection (1), applying this paragraph to earlier tax years before later tax years:
 - (c) third, pay the person’s provisional tax for a tax year that is later than the tax year referred to in subsection (1), applying this paragraph to earlier tax years before later tax years:
-- (d) fourth, treat a tax credit as tax paid in excess and as transferable under [Part 10B](../1994/166-tax-administration-act-1994.md#DLM357953) of the Tax Administration Act 1994:
+- (d) fourth, treat a tax credit as tax paid in excess and as transferable under [section LB 1B](#LMS34582) (Treatment of tax credits of certain companies with shareholders who are employees) or [Part 10B](../1994/166-tax-administration-act-1994.md#DLM357953) of the Tax Administration Act 1994:
 - (e) fifth, refund a tax credit by applying [sections RB 4](#DLM1519796), [RM 2 to RM 8](#DLM1520416), and [RM 10](#DLM1520433) (which relate to refunds and their use), as applicable, and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 **Time bar**
@@ -70507,6 +71307,7 @@ assessment, Commissioner, income tax liability, PAYE, provisional tax, RWT, tax 
 - Section LA 6(1)(h): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)(i): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 102(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198303) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section LA 6(2)(d): amended, on 29 March 2018 (with effect on 1 April 2017), by [section 152(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175403) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by [section 68(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6 compare note: amended, on 1 April 2008, by [section 433(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -70670,6 +71471,40 @@ amount, amount of tax, associated person, close company, Commissioner, employee,
 
 </details>
 
+<a id="LMS34582"></a>
+
+#### LB 1B Treatment of tax credits of certain companies with shareholders who are employees
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a company to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income derived by shareholders who are employees) applies, pays an amount to a person who is both a shareholder and an employee of the company; and
+- (b) the amount is paid or allocated—
+  - (i) under [section GB 29](#DLM1516979) (Attribution rule: calculation); or
+  - (ii) as a shareholder salary, being a payment treated as income other than from a PAYE income payment under [section RD 3B(1)(b)](#DLM7224992) or [RD 3C(1)(b)](#DLM7224994); and
+- (c) an amount of tax has been withheld from the payment in relation to which the company has, or will have, a tax credit under [section LB 1](#DLM1517915).
+
+**Use of tax credits**
+
+(2) Despite [section LA 6(2)(a) to (c)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items), the company may apply to have an amount of the company’s tax credit transferred under section LA 6(2)(d) to the person, treating the amount as tax paid in excess.
+
+**Treatment for company**
+
+(3) The amount of the company’s tax credit under [section LB 1](#DLM1517915) is reduced by the amount that is transferred to the shareholder and, for the purposes of [section OB 32](#DLM1518766) (ICA refund of income tax), the amount transferred is treated as a refund of income tax.
+
+**Treatment for shareholder**
+
+(4) The amount of the shareholder’s tax credit under [section LB 1](#DLM1517915) is increased by the amount that is transferred under subsection (2).
+
+amount, amount of tax, company, employee, income, income tax, pay, PAYE income payment, shareholder, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section LB 1B: inserted, on 29 March 2018 (with effect on 1 April 2017), by [section 154](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12327) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1517917"></a>
 
 #### LB 2 Tax credits for provisional tax payments
@@ -70689,7 +71524,7 @@ agent, amount, pay, provisional tax, tax credit, tax year
 
 **Tax credit**
 
-(1) A person has a tax credit for a tax year equal to the amount of tax withheld and paid in relation to their resident passive income for the tax year if the evidential requirements of section 78D of the Tax Administration Act 1994 are met.
+(1) A person has a tax credit for a tax year equal to the amount of tax withheld and paid in relation to their resident passive income for the tax year if the evidential requirements of section 78D of the Tax Administration Act 1994 are met. The amount of tax includes a payment of RWT for a non-cash dividend.
 
 **Exclusion**
 
@@ -70699,31 +71534,63 @@ agent, amount, pay, provisional tax, tax credit, tax year
 
 (3) For a multi-rate PIE and an investor in a multi-rate PIE, the amount of a tax credit is limited to the extent allowed under [subpart HM](#DLM2918505) (Portfolio investment entities).
 
-**Exclusion: Trustees' RWT substitution payment**
+**Detached tax credits**
 
-(4) No credit exists under subsection (1) for an amount of tax equal to the amount of an RWT substitution payment that a trustee has paid to the person in relation to the tax.
+(4) A trustee of a trust may detach some or all of a tax credit referred to in subsection (1) for resident passive income—
 
-**Effect of RWT substitution payment**
+- (a) that is derived by the trustee in an income year; and
+- (b) that is distributed to a person (**person A**) who is a beneficiary of the trust in—
+  - (i) the income year referred to in paragraph (a); or
+  - (ii) the extended period referred to in [section HC 6(1)(b)](#DLM1517263) (Beneficiary income); and
+- (c) in relation to which the trustee makes an RWT substitution payment under [section RE 2(7)](#DLM1520194).
 
-(5) A person who pays an RWT substitution payment has a tax credit for a tax year equal to the payment.
+**Allocation and tax credits**
 
-amount of tax, investor, multi-rate PIE, replacement payment, resident passive income, RWT substitution payment, tax credit, tax withheld, tax year, trustee
+(5) The trustee may, in a return of income for the income year referred to in subsection (4)(a), choose to allocate, for that year, an amount to a beneficiary of the trust that is equal to some or all of the amount of the detached tax credit referred to in subsection (4). The trustee has a tax credit equal to the amount that is not allocated to a beneficiary, and a beneficiary has a tax credit for the amount that is allocated to them.
+
+**Treatment of amounts**
+
+(6) Despite subsection (1), an amount of a tax credit that person A would have under this section in the absence of subsections (4) and (5) must be reduced by an amount equal to the RWT substitution payment received by person A.
+
+**Evidential requirements**
+
+(7) Subsection (5) does not apply in the circumstances set out in [section HD 4(b)](#DLM1517386) (Treatment of principals).
+
+**Meaning of detached tax credit**
+
+(8) A **detached tax credit**, for a beneficiary and an income year, means an amount equal to the amount of an RWT substitution payment referred to in subsection (4)(c) that meets the requirements of subsection (4)(a) and (b).
+
+amount, amount of tax, Commissioner, detached tax creditincome tax liability, income year, investor, multi-rate PIE, notify, replacement payment, resident passive income, RWT substitution payment, tax credit, tax withheld, tax year, trustee, trustee income
 
 2004 No 35 ss [LD 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 1(2)(b)(ix), (x)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 8B(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section LB 3(1): amended, on 29 March 2018, by [section 155(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LB 3(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 313(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 3(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 313(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LB 3(4) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 99(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945120) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section LB 3(4): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 99(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945120) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section LB 3(5) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 99(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945120) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section LB 3(5): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 99(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945120) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LB 3(4) heading: replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(4): replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(5) heading: replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(5): replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(6) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(6): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(7) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(7): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(8) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3(8): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3 list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3 list of defined terms **Commissioner**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3 list of defined terms **detached tax credit**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3 list of defined terms **income tax liability**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 3 list of defined terms **income year**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LB 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 313(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 3 list of defined terms **notify**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LB 3 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 313(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400840) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 3 list of defined terms **resident withholding tax**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LB 3 list of defined terms **RWT substitution payment**: inserted (with effect on 1 April 2008), on 29 August 2011, by [section 99(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945120) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LB 3 list of defined terms **trustee**: added (with effect on 1 April 2008), on 29 August 2011, by [section 99(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945120) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LB 3 list of defined terms **trustee income**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 155(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) (and see [section 155(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175405) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -71284,7 +72151,7 @@ absentee, company, income tax, Maori authority, public authority, trustee
 - (ab) an entity that, but for this paragraph, no longer meets the requirements of this subsection, but only for the period starting on the day it fails to meet those requirements and ending on the later of—
   - (i) the day the entity is removed from the register of charitable entities under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
   - (ii) the day on which all reasonably contemplated administrative appeals and Court proceedings, including appeal rights, are finalised or exhausted in relation to the person's charitable status.
-- (ac) a community housing entity, if the gift is made in a tax year that the entity meets the requirements to derive exempt income under [section CW 42B](#DLM6191758) (Community housing trusts and companies):
+- (ac) a community housing entity, if the gift is made at a time the entity is eligible to derive exempt income under [section CW 42B](#DLM6191758) (Community housing trusts and companies):
 - (b) a public institution maintained exclusively for any 1 or more of the purposes within New Zealand set out in paragraph (a):
 - (bb) a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (bc) a tertiary education institution:
@@ -71304,6 +72171,7 @@ charitable or other public benefit gift, charitable purpose, community housing e
 - Section LD 3(2): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 201(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391794) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3(2)(ab): inserted, on 30 June 2014, by [section 131(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LD 3(2)(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by [section 131(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736137) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section LD 3(2)(ac): amended, on 29 March 2018 (with effect on 14 April 2014), by [section 157](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175408) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LD 3(2)(bb): inserted, on 1 July 2008, by [section 31](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328064) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LD 3(2)(bc): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 201(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391794) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 3 list of defined terms **charitable or other public benefit**: repealed (with effect on 1 April 2008), on 2 November 2012, by [section 115(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985889) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -72559,6 +73427,14 @@ amount, associated person, Commissioner, foreign income tax, income tax liabilit
 - (d) the amount of foreign income tax paid by the person in relation to the CFC from which the income is derived:
 - (e) the amount of foreign tax paid, under legislation of another country or territory that is equivalent of the international tax rules, by a foreign company in relation to income derived by the CFC.
 
+**Credits for parent companies and group companies**
+
+(1B) For the purposes of this section and [sections LK 2](#DLM1518138), [LK 3](#DLM1518144), and [LK 6](#DLM1518151), a company that is part of a group of companies that includes a person with attributed CFC income has a tax credit for the tax year corresponding to the income year of an amount that is equal to an amount of foreign income tax paid by the group company in relation to the CFC from which the income is derived.
+
+**Residence requirements**
+
+(1C) For the purposes of subsection (1B), the residence requirements set out in [section IC 7](#DLM1517735) (Residence of company A) do not apply to disallow the use of the tax credit by group companies under [section LK 6](#DLM1518151).
+
 **Amount adjusted**
 
 (2) The amount of the person’s credit in subsection (1) may be reduced or increased if [section LK 7](#DLM1518157) applies.
@@ -72569,7 +73445,7 @@ amount, associated person, Commissioner, foreign income tax, income tax liabilit
 
 **Tax withheld**
 
-(4) In subsection (1), a payment of income tax or foreign income tax by the CFC includes a payment of an amount of tax withheld from income.
+(4) In subsections (1) and (1B), a payment of income tax or foreign income tax by the CFC or person, as applicable, includes an amount of tax withheld from income in New Zealand or another country or territory.
 
 **When subsection (7) applies**
 
@@ -72604,7 +73480,7 @@ amount, associated person, Commissioner, foreign income tax, income tax liabilit
 
 (9) For the purposes of subsections (5) to (8), the refund is treated as received by the person, whether it is received by the person, a person who paid the foreign income tax, or a person associated with either of them.
 
-accounting period, amount, amount of tax, assessable income, assessment, associated person, attributed CFC income, CFC, Commissioner, controlled foreign company, corresponding income year, foreign income tax, income tax, income tax liability, income year, international tax rules, New Zealand tax, notice, NRWT, pay, quarantined amount, segment of foreign-sourced income, tax credit, tax withheld, tax year
+accounting period, amount, amount of tax, assessable income, assessment, associated person, attributed CFC income, CFC, Commissioner, company, controlled foreign company, corresponding income year, foreign income tax, group of companies, income, income tax, income tax liability, income year, international tax rules, New Zealand tax, notice, NRWT, pay, quarantined amount, segment of foreign-sourced income, tax credit, tax withheld, tax year
 
 2004 No 35 s [LC 4(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -72613,8 +73489,14 @@ accounting period, amount, amount of tax, assessable income, assessment, associa
 - Section LK 1(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 340(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 70(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166023) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LK 1(1)(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 70(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166023) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LK 1(1B) heading: inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 160(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 1(1B): inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 160(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 1(1C) heading: inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 160(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 1(1C): inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 160(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by [section 340(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by [section 340(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1(4): replaced, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 160(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 1(4): amended, on 29 March 2018 (with effect on 1 July 2009), by [section 160(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LK 1(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 340(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(5): added (with effect on 1 April 2008), on 6 October 2009, by [section 340(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 340(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -72628,8 +73510,11 @@ accounting period, amount, amount of tax, assessable income, assessment, associa
 - Section LK 1 list of defined terms **assessment**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 340(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1 list of defined terms **associated person**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 340(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 340(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1 list of defined terms **company**: inserted, on 29 March 2018, by [section 160(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LK 1 list of defined terms **conduit tax relief**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 340(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1 list of defined terms **CTR company**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 340(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1 list of defined terms **group of companies**: inserted, on 29 March 2018, by [section 160(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 1 list of defined terms **income**: inserted, on 29 March 2018, by [section 160(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175411) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LK 1 list of defined terms **international tax rules**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 340(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1 list of defined terms **New Zealand tax**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 340(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1 list of defined terms **notice**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 340(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -72644,7 +73529,7 @@ accounting period, amount, amount of tax, assessable income, assessment, associa
 
 **Amount of credit**
 
-(1) For the purposes of [section LK 1(1)](#DLM1518135), the amount of a tax credit for a tax year for a person is equal to an amount calculated using the formula—
+(1) For the purposes of [section LK 1(1) and (1B)](#DLM1518135), the amount of a tax credit for a tax year for a person is equal to an amount calculated using the formula—
 
 section EX 18 income interest × (tax paid − excluded foreign tax).
 
@@ -72653,16 +73538,33 @@ section EX 18 income interest × (tax paid − excluded foreign tax).
 (2) In the formula,—
 
 - (a) **section EX 18 income interest** is the income interest of the person used to calculate attributed CFC income under [section EX 18](#DLM1515461) (Formula for calculating attributed CFC income or loss) for the accounting period corresponding to the tax year:
-- (b) **tax paid** is the amount of income tax or foreign income tax paid or payable by the CFC for the accounting period corresponding to the tax year, including an amount withheld by another person and paid or payable on behalf of the CFC:
+- (b) **tax paid** is the amount of income tax or foreign income tax paid or payable by the CFC or the person or, when [section LK 1(1B)](#DLM1518135) applies, the group company, for the accounting period corresponding to the tax year, including an amount withheld by another person and paid or payable on behalf of the CFC:
 - (c) **excluded foreign tax** is an amount of foreign income tax paid in a country or territory listed in [schedule 27](#DLM1523389) (Countries and types of income with unrecognised tax) to the extent to which the foreign income tax is paid on the types of income listed in the schedule.
 
-accounting period, amount, attributed CFC income, CFC, foreign income tax, income interest, income tax, pay, tax credit, tax year
+**Modifications to formula: section LK 1(1)(d)**
+
+(3) For the purposes of the formula in this section, when [section LK 1(1)(d)](#DLM1518135) applies to provide a tax credit for a tax year when foreign income tax is paid by the person in relation to the CFC from which the income is derived, the calculation of the amount of the tax credit is made under subsection (1), ignoring the [section EX 18](#DLM1515461) income interest in subsection (2)(a).
+
+**Modifications to formula: section LK 1(1B)**
+
+(4) For the purposes of the formula in this section, when [section LK 1(1B)](#DLM1518135) applies to provide a tax credit for a tax year to a group company, the calculation of the amount of the tax credit is made under subsection (1), ignoring the [section EX 18](#DLM1515461) income interest in subsection (2)(a).
+
+accounting period, amount, attributed CFC income, CFC, company, foreign income tax, group of companies, income, income interest, income tax, pay, tax credit, tax year
 
 2004 No 35 s [LC 4(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section LK 2(1): amended, on 29 March 2018 (with effect on 1 July 2009), by [section 161(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12329) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LK 2(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 341(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400887) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 2(2)(b): amended, on 29 March 2018 (with effect on 1 July 2009), by [section 161(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12329) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 2(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 161(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12329) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 2(3): inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 161(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12329) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 2(4) heading: inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 161(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12329) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 2(4): inserted, on 29 March 2018 (with effect on 1 July 2009), by [section 161(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12329) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 2 list of defined terms **company**: inserted, on 29 March 2018, by section 161(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 2 list of defined terms **group of companies**: inserted, on 29 March 2018, by section 161(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LK 2 list of defined terms **income**: inserted, on 29 March 2018, by section 161(5) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -74179,7 +75081,7 @@ Commissioner, home vendor mortgage, loan, notice
 
 #### MA 1 What this Part does
 
-This Part identifies the tax credits to which a person is entitled—
+This Part identifies the tax credits to which a natural person is entitled—
 
 - (a) under the family scheme for a tax year, *see* [subparts MA to MF](#DLM1518407) and [MZ](#DLM1518621) (which relate to working for families tax credits):
 - (b) under the superannuation savings scheme for a year beginning on 1 July and ending on 30 June, *see* [subpart MK](#DLM1518599) (Tax credits for KiwiSaver schemes and complying superannuation funds):
@@ -74189,6 +75091,7 @@ This Part identifies the tax credits to which a person is entitled—
 <details><summary>Amendment history</summary>
 
 - Section MA 1: substituted, on 1 April 2008, by [section 453](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172749) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 1: amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section MA 1(bb): inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 205(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391798) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MA 1(c): repealed, on 1 April 2013, by [section 6](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691721) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
@@ -75747,7 +76650,7 @@ civil union partner, de facto partner, income-tested benefit, in-work tax credit
 - (a) a PAYE income payment that is—
   - (i) not excluded under subsection (3), although it does not matter if the person also derives income of the type described in subsection (3); and
   - (ii) not a benefit or allowance described in [section MD 8](#DLM1518530); or
-- (b) income to which [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies; or
+- (b) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies; or
 - (c) income from a business carried on for profit; or
 - (d) an amount paid or benefit provided—
   - (i) by a person (the **claimant**), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at a rate specified in [section RD 10B](#DLM7273014) (Amounts of tax for schedular payments); and
@@ -75786,6 +76689,7 @@ amount, business, child, child tax credit, civil union partner, close company, c
 - Section MD 9(1): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 126(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9(1): amended (with effect on 1 April 2008), on 2 November 2012, by [section 126(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985897) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 360(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(2)(b): replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 163](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12330) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section MD 9(2)(c): amended (with effect on 1 July 2008), on 6 October 2009, by [section 360(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(d): added (with effect on 1 July 2008), on 6 October 2009, by [section 360(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(d)(i): replaced, on 1 April 2017, by [section 84](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912583) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -76136,11 +77040,17 @@ For the purposes of [section MD 14](#DLM1518559), in the calculation of family s
 
 - (a) [section MB 1(1)(a) and (b)](#DLM1518454) (Adjustments for calculation of family scheme income) does not apply; and
 - (b) any income from employment that is derived in the calendar month as a result of an extra pay period that occurs in that month is disregarded; and
-- (c) for a person who derives, for part of an income year, income to which [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies, or income from a business, the assessable income and any expenditure incurred in deriving that income that is allowed as a deduction are treated as derived and incurred, respectively, at a uniform daily rate throughout that part of the income year.
+- (c) for a person who derives, for part of an income year, income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies, or income from a business, the assessable income and any expenditure incurred in deriving that income that is allowed as a deduction are treated as derived and incurred, respectively, at a uniform daily rate throughout that part of the income year.
 
 assessable income, business, deduction, family scheme income, income, income from employment, income year, pay period
 
 2004 No 35 s [KD 2(6C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section MD 15(c): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 164](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12331) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1641670"></a>
 
@@ -77123,6 +78033,8 @@ employee, private domestic worker, salary or wages
 
 #### MX 1 When subpart applies
 
+**When this subpart applies**
+
 (1) This subpart applies to a person for an income year when—
 
 - (a) the person chooses that the subpart apply to the person for the income year; and
@@ -77147,6 +78059,7 @@ capital contribution, company, group of companies, income year, intellectual pro
 <details><summary>Amendment history</summary>
 
 - Section MX 1: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 213(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391803) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MX 1(1) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by [section 165](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175419) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -77237,6 +78150,8 @@ contractor R&D consideration, employee, income year, R&D group, R&D material, sa
 
 #### MX 4 R&D loss tax credits
 
+**Amount of tax credit**
+
 (1) For a tax year, the person has a tax credit equal to the least of the following:
 
 - (a) $500,000 multiplied by the basic tax rate for a company, if the tax year is the 2015–16 tax year:
@@ -77258,6 +78173,7 @@ basic tax rate, company, net loss, R&D expenditure, R&D labour expenditure, R&D 
 <details><summary>Amendment history</summary>
 
 - Section MX 4: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 213(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391803) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MX 4(1) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by [section 166](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175420) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -77517,7 +78433,7 @@ memorandum account
 
 **Tax year**
 
-(3) A memorandum account is maintained for a tax year unless a provision in this Part expressly states otherwise.
+(3) A memorandum account is maintained for a tax year and each subsequent tax year unless a provision in this Part expressly states otherwise.
 
 **Tables**
 
@@ -77541,6 +78457,7 @@ ASC account, branch equivalent tax account, Commissioner, CTR account, imputatio
 - Section OA 2(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 81(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 2(1)(d): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 81(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 2(1)(f): repealed, on 1 July 2010, by [section 372(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400921) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 2(3): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 167](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175421) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OA 2 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 176(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832544) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 2 list of defined terms **policyholder credit account**: repealed, on 1 April 2017, by [section 176(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832544) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -77738,40 +78655,36 @@ amount, ASC debit, BETA person, branch equivalent tax debit, consolidated group,
 
 (1) The opening balance of a memorandum account at the start of a tax year or income year, as applicable, is the closing balance of the account in the previous tax year or income year, as applicable.
 
-**Credit date**
+**Credits and debits forming opening balances**
 
-(2) The credit date or debit date for an opening balance is,—
-
-- (a) for an imputation credit account, the first day of the tax year:
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) for a branch equivalent tax account of a BETA person, the first day of the income year:
-- (e) for an ASC account, the first day of the tax year:
-- (f) *\[Repealed\]*
-- (g) for a Maori authority credit account, the first day of the tax year.
+(2) The amount of each credit or debit that forms part of the opening balance of a memorandum account is treated as recorded in the relevant memorandum account on the date on which it was originally recorded.
 
 **First year**
 
-(3) If a consolidated group, company, or person starts a memorandum account during a tax year, no credit for an opening balance arises in the account. But this subsection does not apply—
+(3) If a consolidated group, company, or person starts a memorandum account during a tax year, the treatment of existing credits and debits is set out as follows:
 
-- (a) when the companies of 2 or more consolidated imputation groups choose to combine to form, or to join, an imputation group, for which *see* [section OP 3(2)](#DLM1519416) (Changes in consolidated imputation groups):
-- (b) when the companies that are part of an imputation group choose to convert their status to that of a consolidated group that is a consolidated imputation group, for which *see* [section OP 3(3)](#DLM1519416):
-- (c) to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see* [section OP 4](#DLM1519418) (Resident imputation subgroups).
+- (a) when the companies of 2 or more consolidated imputation groups choose to combine to form, or to join, an imputation group, *see* [section OP 3(2)](#DLM1519416) (Changes in consolidated imputation groups):
+- (b) when the companies that are part of an imputation group choose to convert their status to that of a consolidated group that is a consolidated imputation group, *see* [section OP 3(3)](#DLM1519416):
+- (c) for a resident imputation subgroup associated with a trans-Tasman imputation group, *see* [section OP 4](#DLM1519418) (Resident imputation subgroups).
 
-ASC account, BETA person, branch equivalent tax account, company, consolidated group, consolidated imputation group, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, resident imputation subgroup, tax year, trans-Tasman imputation group
+amount, company, consolidated group, consolidated imputation group, imputation group, income year, memorandum account, resident imputation subgroup, tax year, trans-Tasman imputation group
 
 2004 No 35 ss [ME 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 10(1A)–(1C), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section OA 7(2)(b): repealed, on 1 April 2017, by [section 179(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OA 7(2)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 84(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 7(2)(d): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 84(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 7(2)(f): repealed, on 1 July 2010, by [section 375(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 7(2) heading: replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 168(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OA 7(2): replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 168(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OA 7(3): replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 168(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OA 7 list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 168(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OA 7 list of defined terms **ASC account**: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 168(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OA 7 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 84(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 7 list of defined terms **consolidated BETA account**: repealed, on 1 July 2012, by [section 84(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 7 list of defined terms **BETA person**: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 168(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OA 7 list of defined terms **branch equivalent tax account**: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 168(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OA 7 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 84(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 179(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 7 list of defined terms **imputation credit account**: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 168(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OA 7 list of defined terms **Maori authority credit account**: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 168(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175422) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OA 7 list of defined terms **PCA company**: repealed, on 30 March 2017, by [section 179(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 7 list of defined terms **PCA person**: repealed, on 30 March 2017, by [section 179(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 7 list of defined terms **policyholder credit account**: repealed, on 1 July 2010, by [section 375(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -78178,7 +79091,7 @@ amount, combined imputation and CTR ratio, dividend, imputation credit, income t
 
 - (a) a company that—
   - (i) *\[Repealed\]*
-  - (ii) is acting in the capacity of trustee, other than a trustee of a group investment fund described in paragraph (c) of the definition of **company** in [section YA 1](#DLM1520575) (Definitions); or
+  - (ii) *\[Repealed\]*
   - (iii) has a constitution that prohibits a distribution to a shareholder; or
   - (iv) derives only exempt income other than income exempt under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from equity); or
   - (v) under a double tax agreement, is treated as not being resident in New Zealand; or
@@ -78200,7 +79113,7 @@ company, Crown Research Institute, double tax agreement, exempt income, group in
 
 - Section OB 1(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 119(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198342) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 1(2)(a)(i): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 378(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 1(2)(a)(ii): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 214(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391828) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section OB 1(2)(a)(ii): repealed, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OB 1(2)(a)(iv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 128(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505163) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section OB 1(2)(a)(iv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 91(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324110) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 1(2)(e): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -78227,7 +79140,7 @@ company, Crown Research Institute, double tax agreement, exempt income, group in
 (2) Despite meeting the residency requirements, a company is not eligible to make an election referred to in subsection (1) if—
 
 - (a) the company—
-  - (i) is a company referred to in [section OB 1(2)(a)(ii) to (iv)](#DLM1518696), and (b) to (f); or
+  - (i) is a company referred to in [section OB 1(2)(a)(iii)](#DLM1518696) or (iv), and (b) to (f); or
   - (ii) is treated as resident in a country other than Australia under an agreement between Australia and the other country that would be a double tax agreement if negotiated between New Zealand and that other country; or
 - (b) an earlier election has been revoked by the Commissioner under subsection (7)(b), and the company has not shown the Commissioner that it has taken adequate steps to prevent the grounds of revocation occurring again.
 
@@ -78283,6 +79196,7 @@ Australian ICA company, Commissioner, company, dividend, double tax agreement, i
 - Section OB 2 heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 120(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747962) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(1) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 120(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747962) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(1): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 120(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747962) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section OB 2(2)(a)(i): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OB 2(2)(a)(i): amended, on 1 April 2008, by [section 493(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172829) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 2(2)(a)(ii): substituted, on 1 April 2008, by [section 493(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172829) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 2(3) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 120(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747962) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -79779,7 +80693,7 @@ ICA company, imputation credit, imputation debit, life insurer, policyholder bas
 
 **When this section applies**
 
-(1) This section applies for an ICA company and a tax year (the **current year**) when the company has an R&D loss tax credit under [section MX 4](#DLM6767143) (R&D loss tax credits) for the current year, or an earlier tax year, that does not give rise to R&D repayment tax under [section MX 6](#DLM6767147) (Reinstatement of R&D tax losses and R&D repayment tax) before or in the income year corresponding to the current year.
+(1) This section applies for an ICA company and a tax year (the **current year**) when the company has an R&D loss tax credit under [section MX 4](#DLM6767143) (R&D loss tax credits) for the current year, or an earlier tax year, that does not give rise to R&D repayment tax under [section MX 7](#DLM6767150) (Reinstatement of R&D tax losses and R&D repayment tax) before or in the income year corresponding to the current year.
 
 **Debit**
 
@@ -79801,6 +80715,7 @@ amount, ICA company, imputation credit, imputation debit, R&D loss tax credit, t
 <details><summary>Amendment history</summary>
 
 - Section OB 47B: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 215(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391829) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section OB 47B(1): amended, on 29 March 2018 (with effect on 1 April 2015), by [section 170](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12333) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -81304,7 +82219,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 
 | **Row** | **Imputation credit** | **Credit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Provisional tax and income tax paid | day of payment | [section OB 4](#DLM1518705) |
 | 3 | Deposit into tax pooling account | day of payment | [section OB 5](#DLM1518708) |
 | 4 | Transfer from tax pooling account | day of credit | [section OB 6](#DLM1518710) |
@@ -81338,6 +82253,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 
 <details><summary>Amendment history</summary>
 
+- Table O1 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O1 row 5B: inserted, on 1 April 2008, by [section 497](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172837) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Table O1 row 5C: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 214(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 7B: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 399(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -81356,7 +82272,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 
 | **Row** | **Imputation debit** | **Debit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening debt balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Imputation credit attached to dividend paid | day of payment | [section OB 30](#DLM1518762) |
 | 3 | Allocation of provisional tax | day of notice of allocation | [section OB 31](#DLM1518764) |
 | 4 | Refund of income tax | day of refund | [section OB 32](#DLM1518766) |
@@ -81394,6 +82310,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 
 <details><summary>Amendment history</summary>
 
+- Table O2 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O2 row 7B: inserted, on 1 July 2010, by [section 400(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O2 row 8: repealed, on 1 April 2017, by [section 215(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O2 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 400(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -82832,17 +83749,29 @@ BETA person, branch equivalent tax account, branch equivalent tax debit, residen
 
 | **Row** | **Branch equivalent tax credit** | **Credit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Income tax paid on foreign income derived in income year | day on which return of income for income year is filed | [section OE 19](#DLM1519237) |
+
+<details><summary>Amendment history</summary>
+
+- Table O9 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Table O10: person's branch equivalent tax debits
 
 | **Row** | **Branch equivalent tax debit** | **Debit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening debit balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Credit balance applied to satisfy income tax liability | day of election | [section OE 20](#DLM1519246) |
 | 3 | Refund of income tax for attributed CFC income | day of refund | [section OE 21](#DLM1519248) |
 | 4 | Credit balance when New Zealand residence ends | day of cessation | [section OE 22](#DLM1519250) |
+
+<details><summary>Amendment history</summary>
+
+- Table O10 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1519260"></a>
 
@@ -83010,16 +83939,28 @@ amount, ASC account, ASC account company, ASC debit, ICA company, imputation cre
 
 | **Row** | **ASC credit** | **Credit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Amount by which ASC is more than proceeds on redemption of shares | day on which shares are redeemed | [section OF 4](#DLM1519269) |
+
+<details><summary>Amendment history</summary>
+
+- Table O11 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Table O12: ASC debits
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Row** | **ASC debit** | **Debit date** | **Further defined** |
-| 1 | Opening debit balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Transfer of credit balance to imputation credit account | set out in section OF 5 | [section OF 5](#DLM1519275) |
+
+<details><summary>Amendment history</summary>
+
+- Table O12 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1519284"></a>
 
@@ -84069,7 +85010,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 
 | **Row** | **Maori authority credit** | **Credit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Provisional tax and income tax paid | day of payment | [section OK 2](#DLM1519343) |
 | 3 | Tax paid to another Maori authority | day of payment | [section OK 3](#DLM1519345) |
 | 4 | Further income tax paid | day of payment | [section OK 4](#DLM1519347) |
@@ -84083,6 +85024,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 
 <details><summary>Amendment history</summary>
 
+- Table O17 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O17 row 4B: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 225(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O17 row 6B: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 118(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819722) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Table O17 row 7: repealed, on 1 April 2017, by [section 225(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -84093,7 +85035,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 
 | **Row** | **Maori authority debit** | **Debit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening debit balance | 1 April | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Maori authority credit attached to distribution paid | day of distribution | [section OK 10](#DLM1519360) |
 | 3 | Allocation of provisional tax | day of notice of allocation | [section OK 11](#DLM1519362) |
 | 4 | Refund of income tax | day of refund | [section OK 12](#DLM1519364) |
@@ -84107,6 +85049,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 
 <details><summary>Amendment history</summary>
 
+- Table O18 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O18 row 6: repealed, on 1 April 2017, by [section 226](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832608) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 444(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401016) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O18 row 7: amended (with effect on 1 April 2008), on 7 December 2009, by [section 94](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516271) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -84206,11 +85149,22 @@ company, consolidated group, memorandum account
 
 **Opening balances**
 
-(4) The opening balances for the imputation credit account of the consolidated imputation group referred to in subsection (3) are set out in [section OA 7](#DLM1518661) (Opening balances of memorandum accounts).
+(4) The opening balance for a tax year for the imputation credit account of the consolidated imputation group is determined as follows:
 
-company, consolidated group, consolidated imputation group, imputation credit account, imputation group
+- (a) for an imputation group to which subsection (2) applies, the opening balance is equal to the amount that is the sum of the opening balances of each imputation group that is part of the consolidated imputation group:
+- (b) for an imputation group to which subsection (3) applies, the opening balance is the amount that is the sum of the opening balances of the imputation groups that chose to convert their status.
+
+amount, company, consolidated group, consolidated imputation group, imputation credit account, imputation group, tax year
 
 2004 No 35 s [ME 10(1A), (1B), (1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OP 3(4): replaced, on 29 March 2018 (with effect on 1 April 2008), by [section 171(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175423) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 3 list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 171(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175423) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 3 list of defined terms **tax year**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 171(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175423) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1519418"></a>
 
@@ -84227,9 +85181,21 @@ company, consolidated group, consolidated imputation group, imputation credit ac
 - (a) will be part of the subgroup if the credit or debit arises before the subgroup is formed; or
 - (b) is part of the subgroup if the credit or debit arises when or after the subgroup is formed.
 
-company, imputation credit account, imputation group, resident imputation subgroup, trans-Tasman imputation group
+**Opening balances**
+
+(3) The opening balance of the imputation credit account is an amount equal to the sum of the opening balances of each company that is part of the resident imputation subgroup.
+
+amount, company, imputation credit account, imputation group, resident imputation subgroup, trans-Tasman imputation group
 
 2004 No 35 s [ME 10(1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OP 4(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 172(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175424) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 4(3): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 172(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175424) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 4 list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 172(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175424) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1519420"></a>
 
@@ -84245,7 +85211,7 @@ company, imputation credit account, imputation group, resident imputation subgro
 
 - (a) [section OP 7](#DLM1519425), row 2 (payment of tax):
 - (b) [section OP 8](#DLM1519427), row 3 (deposit in tax pooling account):
-- (bb) [section OP 11B](#DLM1632240), row 6B (tax credit for research and development expenditure):
+- (bb) *\[Repealed\]*
 - (c) [section OP 12](#DLM1519435), row 7 (dividend derived with imputation credit).
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
@@ -84278,7 +85244,7 @@ company, consolidated imputation group, imputation credit, imputation credit acc
 
 <details><summary>Amendment history</summary>
 
-- Section OP 5(2)(bb): inserted, on 1 April 2008, by [section 513](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172858) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 5(2)(bb): repealed, on 29 March 2018 (with effect on 1 April 2009), by [section 173](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OP 5(2)(c): amended, on 1 April 2017, by [section 227(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(2)(d): repealed, on 1 April 2017, by [section 227(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(2)(e): repealed (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84693,7 +85659,15 @@ company, consolidated imputation group, dividend, imputation credit, interest, p
 
 - (a) an imputation credit described in a row of table O1: imputation credits, arises in the imputation credit account of a group company; and
 - (b) an imputation debit described in a row of table O20: imputation debits of consolidated imputation groups, arises in the imputation credit account of the group; and
-- (c) the debit is not offset by a credit arising in the group account before or on the same date on which the credit arose in the group company’s account.
+- (c) the debit is not offset by a credit arising in the group account before or on the same date on which the credit arose in the group company’s account; and
+- (d) to the extent to which a debit referred to in paragraph (b) is not offset under paragraph (c), a debit balance immediately arises in the imputation credit account of the group.
+
+**Amount of credit**
+
+(1B) The amount of the credit referred to in subsection (1) that is transferred to the imputation credit account of the group is limited to the lesser of—
+
+- (a) the amount of the debit balance in the imputation credit account of the group referred to in subsection (1)(d); and
+- (b) the amount of the credit balance of the imputation credit account of the group company referred to in subsection (1)(a), determined at the time of the debit to the imputation credit account of the group referred to in subsection (1)(b).
 
 **Table reference**
 
@@ -84720,6 +85694,10 @@ amount, company, consolidated imputation group, imputation credit, imputation cr
 
 <details><summary>Amendment history</summary>
 
+- Section OP 22(1)(c): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 174(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175425) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 22(1)(d): inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 174(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175425) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 22(1B) heading: inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 174(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175425) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 22(1B): inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 174(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175425) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OP 22(2): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -85541,7 +86519,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 
 | **Row** | **Imputation credit** | **Credit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April or when group starts | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Income tax paid for group tax liability | day of payment | [section OP 7](#DLM1519425) |
 | 3 | Group funds paid into tax pooling account | day of payment | [section OP 8](#DLM1519427) |
 | 4 | Transfer from tax pooling account | day of credit or refund | [section OP 9](#DLM1519429) |
@@ -85561,12 +86539,13 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 | 17 | Group company's credit | set out in section OP 22 | [section OP 22](#DLM1519455) |
 | 18 | Debit for loss of shareholder continuity that cancels credit for tax pooling account deposit that is refunded | day of refund | [section OP 23](#DLM1519457) |
 | 19 | Reversal of debit for tax advantage arrangement | debit date for debit | [section OP 24](#DLM1519459) |
-| 20 | NRWT on non-resident withholding income derived by group company that is Australian ICA company | day on which amount is withheld | [section OP 25](#DLM1519461) |
+| 20 | NRWT on non-resident passive income derived by group company that is Australian ICA company | day on which amount is withheld | [section OP 25](#DLM1519461) |
 | 21 | Amount of tax for schedular payment to group company that is also Australian ICA company | day on which amount is withheld | [section OP 26](#DLM1519463) |
 | 22 | Schedular income tax liability paid by group company that is Australian ICA company | day of payment | [section OP 27](#DLM1519465) |
 
 <details><summary>Amendment history</summary>
 
+- Table O19 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O19 row 6B: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 239(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 8: repealed, on 1 April 2017, by [section 239(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 9: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 459(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -85574,6 +86553,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 - Table O19 row 14: repealed, on 1 April 2017, by [section 239(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 15: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O19 row 16: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O19 row 20: amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 176(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12336) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O19 row 22: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 219(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391836) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -85582,7 +86562,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 
 | **Row** | **Imputation debit** | **Debit date** | **Further defined** |
 | --- | --- | --- | --- |
-| 1 | Opening debit balance | 1 April or when group starts | [section OA 7](#DLM1518661) |
+| 1 | *\[Repealed\]* |  |  |
 | 2 | Imputation credit attached to dividend paid by group company | day of payment | [section OP 28](#DLM1519468) |
 | 3 | Provisional tax allocated by group to underpaid company | day of notice of allocation | [section OP 29](#DLM1519470) |
 | 4 | Refund of income tax or provisional tax to group | day of refund | [section OP 30](#DLM1519472) |
@@ -85610,6 +86590,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 
 <details><summary>Amendment history</summary>
 
+- Table O20 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O20 row 7B: inserted, on 1 July 2010, by [section 460(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O20 row 8: repealed, on 1 April 2017, by [section 240(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832622) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O20 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 460(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -88871,10 +89852,8 @@ amount, assessment, balance date, Commissioner, corresponding income year, GST r
 
 (2) The person may choose to take the disposal of the asset into account in adjusting their taxable supplies for the relevant taxable period and income year, by subtracting the value, including GST, of the asset from—
 
-- (a) the total taxable supplies for a taxable period for the purposes of the formula in [section RC 11(1)](#DLM1519833), in proportion to the output tax which is attributed under [section 20(4)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of that Act to that taxable period for the supply of the asset:
+- (a) the total taxable supplies for a taxable period for the purposes of the formula in [section RC 11(1)](#DLM1519833), in proportion to the output tax which is attributed under [section 20(4)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of the Goods and Services Tax Act 1985 to that taxable period for the supply of the asset:
 - (b) the base amount of total taxable supplies for the corresponding income year under [section RC 8(2)](#DLM1519816), in proportion to the output tax which is attributed under [section 20(4)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of that Act to a taxable period in that income year for the supply of the asset.
-
-Linked to GST Act 1985, as previous subsection contained references to it. Also added to QD (SH)
 
 **Informing Commissioner**
 
@@ -88891,6 +89870,7 @@ amount, base amount, business, Commissioner, GST, GST ratio, income year, inform
 <details><summary>Amendment history</summary>
 
 - Section RC 19(2): substituted, on 1 April 2008, by [section 534](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172913) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 19(2)(a): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 184](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175434) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RC 19(3): amended, on 2 June 2016, by [section 54(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516063) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 19 list of defined terms **inform**: inserted, on 2 June 2016, by [section 54(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516063) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
@@ -89704,16 +90684,15 @@ amount, annual gross income, Commissioner, employee, extra pay, income, income y
 
 **When this section applies**
 
-(1) This section applies for an income year for a person who is a shareholder and an employee of a company that is not a look-through company and is a close company or has 25 or fewer shareholders if—
+(1) This section applies for an income year for a person who is a shareholder and an employee of a company that is not a look-through company and is a close company or has 25 or fewer shareholders if the person elects to apply this section and—
 
-- (a) the person does not derive as an employee payments of salary or wages—
-  - (i) of a regular amount for regular pay periods of 1 month or less throughout the income year; or
-  - (ii) that total 66% or more of the annual gross income of the person in the corresponding tax year as an employee; or
+- (a) the person does not derive as an employee payments of salary or wages of a regular amount for regular pay periods of 1 month or less throughout the income year:
+- (ab) the person derives less than 66% of their annual gross income as an employee from payments of salary or wages of a regular amount for regular pay periods throughout the income year:
 - (b) an amount is paid as income that may later be allocated to the person as an employee for the income year.
 
 **When this section does not apply**
 
-(2) This section does not apply for an income year if it or [section RD 3C](#DLM7224994) did previously apply but then, for 1 of the last 3 income years, ceased to apply for the person.
+(2) *\[Repealed\]*
 
 **Income other than PAYE**
 
@@ -89724,6 +90703,11 @@ amount, annual gross income, close company, employee, income, income year, pay, 
 <details><summary>Amendment history</summary>
 
 - Section RD 3B: inserted, on 30 March 2017, by [section 261](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832643) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RD 3B(1): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 187(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12343) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 3B(1)(a): replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 187(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12343) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 3B(1)(ab): inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 187(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12343) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 3B(2) heading: repealed, on 29 March 2018 (with effect on 30 March 2017), pursuant to [section 187(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12343) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section RD 3B(2): repealed, on 29 March 2018 (with effect on 30 March 2017), by [section 187(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12343) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -89733,14 +90717,14 @@ amount, annual gross income, close company, employee, income, income year, pay, 
 
 **When this section applies**
 
-(1) This section applies for an income year for a person who is a shareholder and an employee of a company that is not a look-through company and is a close company or has 25 or fewer shareholders if—
+(1) This section applies for an income year for a person who is a shareholder and an employee of a company that is not a look-through company and is a close company or has 25 or fewer shareholders if the person elects to apply this section and—
 
 - (a) the person derives as an employee payments of salary or wages of a regular amount for regular pay periods; but
 - (b) an amount is paid as income that may later be allocated to the person as an employee for the income year.
 
 **When this section does not apply**
 
-(2) This section does not apply for an income year if it or [section RD 3B](#DLM7224992) did previously apply but then, for 1 of the last 3 income years, ceased to apply for the person.
+(2) *\[Repealed\]*
 
 **PAYE**
 
@@ -89755,6 +90739,9 @@ amount, close company, employee, income, income year, pay, pay period, PAYE inco
 <details><summary>Amendment history</summary>
 
 - Section RD 3C: inserted, on 30 March 2017, by [section 261](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832643) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RD 3C(1): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 188(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12344) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 3C(2) heading: repealed, on 29 March 2018 (with effect on 30 March 2017), pursuant to [section 188(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12344) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 3C(2): repealed, on 29 March 2018 (with effect on 30 March 2017), by [section 188(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12344) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -90000,6 +90987,25 @@ accommodation, amount, employee, employer, employment, pay, pay period, PAYE inc
 - (a) it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 - (b) when a week ends with a Saturday, the total of the increase for the week, and of the salary or wages for the week excluding the increase, and of any other salary or wages that the person earns for the week, is more than $4.
 
+**Remedial payments for certain entitlements**
+
+(3) A remedial payment made in relation to 1 or more of a person’s entitlements under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), an employment agreement, or both, is treated as an extra pay if—
+
+- (a) the payment is made to a person in connection with their employment; and
+- (b) but for this subsection, the payment would be a payment of salary or wages or an extra pay, or a combination of both; and
+- (c) the payment is made to the person to meet all or part of a shortfall in 1 or more previous payments to the person who has an entitlement under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), or an employment agreement, or both.
+
+**Exclusion**
+
+(4) A payment made to a person to address some or all of a failure to pay the person any salary or wages for a pay period is excluded from a remedial payment under subsection (3). If more than 1 payment is made to the person to address the failure, this subsection applies to exclude only the first of these payments.
+
+**Meaning of employment agreement**
+
+(5) For the purposes of subsection (3), an **employment agreement** has the meaning given by [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000 except that—
+
+- (a) it includes an individual employment contract continued in force by [section 242(1)](../2000/24-employment-relations-act-2000.md#DLM61490) of that Act; and
+- (b) it excludes a contract for services described in paragraph (b) of the definition.
+
 amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “extra pay”
@@ -90007,6 +91013,12 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 <details><summary>Amendment history</summary>
 
 - Section RD 7(1)(bb): inserted, on 1 April 2017, by [section 56(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) (and see [section 56(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(3): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(4) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(4): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(5) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(5): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7 list of defined terms **amount of tax**: inserted, on 1 April 2017, by [section 56(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -90100,7 +91112,7 @@ amount of tax, pay, PAYE income payment
 
 **PAYE income payments other than schedular payments**
 
-(1) The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under [section RA 5](#DLM1519735) (Tax obligations for employment-related taxes) is the relevant amount under [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments). Subsections (2) and (3) and [sections RD 12 to RD 20](#DLM1519966) override this subsection.
+(1) The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under [section RA 5](#DLM1519735) (Tax obligations for employment-related taxes) is the relevant amount under [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments). Subsections (2), (2B), (2C), (2D), and (3) and [sections RD 12 to RD 20](#DLM1519966) override this subsection.
 
 **Choosing rate for extra pay**
 
@@ -90113,6 +91125,14 @@ amount of tax, pay, PAYE income payment
 **Relationship with section RD 17**
 
 (2B) Despite subsection (2), a person must not choose a rate set out in [schedule 2](#DLM1523232), part B, table 1 that is lower than the rate that would apply to the amount of extra pay under [section RD 17](#DLM1519976).
+
+**Rates for extra pays: non-resident seasonal workers**
+
+(2C) The amount of tax for an extra pay that is paid to a non-resident seasonal worker is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 1B (Basic tax rates for PAYE income payments). This rate applies for both a worker who has notified their employer under [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom section 24B(3C) of that Act applies. This subsection overrides subsection (2).
+
+**Rates for extra pays: non-notified tax codes**
+
+(2D) The amount of tax for an extra pay that is paid to an employee who has not notified their employer of their tax code is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 5.
 
 **Schedular payments**
 
@@ -90127,19 +91147,25 @@ amount of tax, pay, PAYE income payment
 
 (4) The Commissioner may provide tables for the calculation of an amount of tax for a PAYE income payment that may incorporate other relevant information.
 
-amount, amount of tax, Commissioner, employee, employer, extra pay, gross, income, income tax liability, income year, notify, pay, PAYE income payment, schedular payment, tax code, taxable income
+amount, amount of tax, Commissioner, employee, employer, extra pay, gross, income, income tax liability, income year, non-resident seasonal worker, notify, pay, PAYE income payment, schedular payment, tax code, taxable income
 
 2004 No 35 ss [NC 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 8(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), Income Tax (Withholding Payments) Regulations 1979, regulation 3
 
 <details><summary>Amendment history</summary>
 
+- Section RD 10(1): amended, on 29 March 2018, by [section 198(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2)(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2)(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2C) heading: inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2C): inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2D) heading: inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2D): inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(3)(a): replaced, on 1 April 2017, by [section 90](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912602) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 10(3)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 124(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933103) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RD 10 list of defined terms **non-resident seasonal worker**: inserted, on 29 March 2018, by [section 198(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -90404,6 +91430,15 @@ amount of tax, business, employer, employment, PAYE income payment, private dome
 
 (1B) For the purposes of calculating the amount that is the annualised value referred to in subsection (1)(b), the amount of the extra pay referred to in subsection (1)(a) is excluded.
 
+**Exclusion: non-resident seasonal workers and non-notified tax codes**
+
+(1C) This section does not apply to—
+
+- (a) a non-resident seasonal worker who—
+  - (i) has a tax code under [section 24B(3C)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994; or
+  - (ii) has notified their employer of their tax code under [section 24B(3)(gb)](../1994/166-tax-administration-act-1994.md#DLM1252632) of that Act:
+- (b) an employee who has a no notification tax code under [section 24B(3B)](../1994/166-tax-administration-act-1994.md#DLM1252632) of that Act.
+
 **Rates applying**
 
 (2) For the sum of the amounts referred to in subsection (1) listed in the following paragraphs, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in the relevant row of [schedule 2](#DLM1523232), part B, table 1 (Basic tax rates for PAYE income payments):
@@ -90431,7 +91466,7 @@ extra pay + annualised amount + low threshold amount.
   - (iii) for secondary code SH, $48,001:
   - (iv) for secondary code ST, $70,001.
 
-amount, amount of tax, employee, extra pay, notify, pay, PAYE income payment
+amount, amount of tax, employee, extra pay, non-resident seasonal worker, notify, pay, PAYE income payment, tax code
 
 2004 No 35 s [NC 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -90441,13 +91476,17 @@ amount, amount of tax, employee, extra pay, notify, pay, PAYE income payment
 - Section RD 17(1): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(1C) heading: inserted, on 29 March 2018, by [section 206(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 17(1C): inserted, on 29 March 2018, by [section 206(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17 list of defined terms **non-resident seasonal worker**: inserted, on 29 March 2018, by [section 206(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 17 list of defined terms **tax code**: inserted, on 29 March 2018, by [section 206(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -90644,7 +91683,7 @@ amount of tax, business, Commissioner, company, employer, employer monthly sched
 
 - (a) the employer or PAYE intermediary must not withhold the amount of tax for a PAYE income payment to the employee; and
 - (b) information concerning the employee must not be included in an employer monthly schedule; and
-- (c) the **no notification** rate referred to in [section 24B(3)(h)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
+- (c) the **no notification** rate referred to in [section 24B(3B)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
 
 **When subsection (3) no longer applies**
 
@@ -90664,6 +91703,7 @@ amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, e
 
 <details><summary>Amendment history</summary>
 
+- Section RD 23(3)(c): amended, on 29 March 2018 (with effect on 2 June 2016), by [section 209(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 23 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 23 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -91108,12 +92148,10 @@ amount, business, Commissioner, employee, employer, employment-related loan, fin
 
 **Limitation**
 
-(2) Subsection (1) applies only when an employee derives income that—
+(2) Subsection (1) applies only when an employee derives an amount that—
 
 - (a) is salary or wages, an extra pay, a dividend, or interest; and
-- (b) the amount payable by the company is—
-  - (i) payable without any amount of tax being withheld and paid under the PAYE rules, the RWT rules, or the NRWT rules:
-  - (ii) a fully-imputed dividend; and
+- (b) is payable by the relevant employer without any amount of tax being withheld and paid under the PAYE rules, the RWT rules, or the NRWT rules, or is a fully imputed dividend; and
 - (c) is income of the employee in the tax year in which it is applied to repay the loan, or in an earlier income year.
 
 **Amounts derived and applied in different tax years**
@@ -91127,13 +92165,14 @@ amount, business, Commissioner, employee, employer, employment-related loan, fin
 
 (4) The employee may treat the amount as derived in the earlier income year, but must notify the Commissioner of their decision within the time allowed to the employer for providing a return of income for the income year, or a longer time if the Commissioner allows.
 
-amount, amount of tax, Commissioner, dividend, employee, employer, employment-related loan, extra pay, fully-imputed dividend, income, income year, interest, notify, NRWT rules, pay, PAYE rules, return of income, RWT rules, salary or wages, tax year
+amount, amount of tax, Commissioner, dividend, employee, employer, employment-related loan, extra pay, fully-imputed dividendincome, income year, interest, notify, NRWT rules, pay, PAYE rules, return of income, RWT rules, salary or wages, tax year
 
 2004 No 35 s [ND 1E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section RD 36(2)(b): replaced (with effect on 1 April 2008), on 30 March 2017, by [section 264(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030456) (and see [section 264(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030456)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RD 36(2): amended, on 29 March 2018, by [section 211(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12347) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 36(2)(b): replaced, on 29 March 2018, by [section 211(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12347) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 36 list of defined terms **amount of tax**: inserted (with effect on 1 April 2008), on 21 December 2010, by [section 128(2)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123541) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 36 list of defined terms **fully-imputed dividend**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 264(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030456) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RD 36 list of defined terms **non-resident passive income**: amended (with effect on 1 April 2008), on 21 December 2010, by [section 128(2)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123541) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -91644,7 +92683,7 @@ cash pay − tax on cash pay + taxable value of all fringe benefits.
 **pay** means—
 
 - (a) salary or wages; and
-- (b) income to which [section RD 3(2) to (4)](#DLM1519941) applies; and
+- (b) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies; and
 - (c) an amount attributed under [section GB 29](#DLM1516979) (Attribution rule: calculation); and
 - (d) an extra pay; and
 - (e) a schedular payment
@@ -91663,6 +92702,7 @@ amount, associated person, dividend, employee, employer, extra pay, FBT, fringe 
 - Section RD 51(3)(b)(ii): repealed, on 1 April 2008, by [section 43(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328084) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 51(4)(b)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 43(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328084) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 51(4)(b)(ii): repealed, on 1 April 2008, by [section 43(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328084) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 51(6) **pay** paragraph (b): replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 212](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12348) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -91674,7 +92714,7 @@ amount, associated person, dividend, employee, employer, extra pay, FBT, fringe 
 
 (1) This section applies in relation to the following persons when an employer does not have sufficient information to complete a calculation under [section RD 50](#DLM1520086) or [RD 51](#DLM1520091):
 
-- (a) a shareholder-employee who derives salary or wages, or income to which [section RD 3(2) to (4)](#DLM1519941) applies; or
+- (a) a shareholder-employee who derives salary or wages, or income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies; or
 - (b) an employee receiving attributed income under [section GB 29](#DLM1516979) (Attribution rule: calculation) from a company or trust that is their employer.
 
 **Calculations under sections RD 50 and RD 51 not required**
@@ -91694,6 +92734,7 @@ company, employee, employer, FBT, fringe benefit, income, income year, pay, sala
 
 <details><summary>Amendment history</summary>
 
+- Section RD 52(1)(a): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 213](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12349) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 52(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 65(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 52(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 65(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 52(3)(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 65(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981122) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -91865,7 +92906,7 @@ amount, associated person, business, Commissioner, employee, employer, FBT, frin
 
 **Schedule 5 rate**
 
-(3) In the formulas, **schedule 5 rate** is the rate of GST specified in schedule 5, [clause 6(b), (c), (d), or (e)](#DLM1523327) for the employer and the relevant quarter and relevant income year, as applicable.
+(3) In the formulas, **schedule 5 rate** is the rate of GST specified in schedule 5, [clause 10(b) to (e)](#DLM1523331) for the employer and the relevant quarter and relevant income year, as applicable.
 
 amount, associated person, employee, employer, FBT, fringe benefit, GST, income year, motor vehicle, pay, quarter
 
@@ -91874,6 +92915,7 @@ amount, associated person, employee, employer, FBT, fringe benefit, GST, income 
 <details><summary>Amendment history</summary>
 
 - Section RD 57(1): amended, on 1 April 2008, by [section 541](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172920) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 57(3): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 214(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12350) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -92524,7 +93566,7 @@ amount, pay, resident passive income, RWT rules
 
 (8) The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income. There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-amount, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share
+amount, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT-exempt statusRWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share
 
 2004 No 35 s [NF 1(2), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -92564,6 +93606,8 @@ amount, beneficiary, beneficiary income, building society, Commissioner, company
 - Section RE 2 list of defined terms **portfolio investment entity**: inserted (with effect from 1 April 2008), on 29 May 2008, by [section 44(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2 list of defined terms **resident in New Zealand**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 525(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178713) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2 list of defined terms **RWT**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms **RWT-exempt status**: inserted, on 29 March 2018, by [section 218(5)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 2 list of defined terms **RWT exemption certificate**: repealed, on 29 March 2018, by [section 218(5)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2 list of defined terms **RWT proxy**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms **RWT substitution payment**: inserted (with effect on 1 April 2008), on 29 August 2011, by [section 124(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 129(2)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123542) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -92683,6 +93727,10 @@ amount, Australian ICA company, close of trading spot exchange rate, Commissione
 
 (2) For the purposes of determining whether person A is required under [section RE 4](#DLM1520200) to withhold RWT, the payment is treated as not consisting of resident passive income if person A has established that person B holds an RWT exemption certificate issued under [section RE 27](#DLM1520294).
 
+**No obligation in relation to non-cash dividends**
+
+(2B) [Section RE 4](#DLM1520200) does not apply in relation to a dividend referred to in [section RE 14C](#LMS35573).
+
 **No obligation if person B transitional resident**
 
 (3) If person A receives an amount of resident passive income while acting as agent or bare trustee for person B, they are not required to withhold RWT in relation to the amount when—
@@ -92693,9 +93741,19 @@ amount, Australian ICA company, close of trading spot exchange rate, Commissione
 - (b) person A receives the payment during the period from the particular source; and
 - (c) person A has no reasonable grounds for believing that the payment is not exempt income of person B under [section CW 27](#DLM1513226).
 
-amount, exempt income, notify, pay, resident passive income, RWT, RWT exemption certificate, transitional resident, trustee
+amount, dividend, exempt income, notify, pay, resident passive income, RWT, RWT-exempt statustransitional resident, trustee
 
 2004 No 35 s [NF 2(7), (7B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RE 5(2B) heading: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 220(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175473) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 5(2B): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 220(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175473) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 5 list of defined terms **dividend**: inserted, on 29 March 2018 (with effect on 1 April 2017), by [section 220(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175473) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 5 list of defined terms **RWT-exempt status**: inserted, on 29 March 2018, by [section 220(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175473) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 5 list of defined terms **RWT exemption certificate**: repealed, on 29 March 2018, by [section 220(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175473) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1520206"></a>
 
@@ -92872,7 +93930,7 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 
 **When this section applies**
 
-(1) This section applies when a company that is not a trustee or a Maori authority is entitled to receive a payment of resident passive income other than a replacement payment under a share-lending arrangement.
+(1) This section applies when a company that is not a Maori authority is entitled to receive a payment of resident passive income other than a replacement payment under a share-lending arrangement.
 
 **Notification required**
 
@@ -92886,14 +93944,16 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 
 (4) If the company does not notify the person making the payment, the person must apply the higher withholding rate set out in [section RE 19(3)](#DLM1520273).
 
-company, Maori authority, notify, pay, replacement payment, resident passive income, RWT, share-lending arrangement, trustee
+company, Maori authority, notify, pay, replacement payment, resident passive income, RWT, share-lending arrangement
 
 2004 No 35 s [NF 2B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RE 11(1): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 11(3): amended (with effect on 1 April 2008), on 6 October 2009, by [section 529(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178715) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 11(3): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 11 list of defined terms **trustee**: repealed, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -92934,10 +93994,10 @@ company, Maori authority, notify, pay, replacement payment, resident passive inc
 
 - (a) the payment of resident passive income that consists of interest is made in the 2010–11 tax year to—
   - (i) a portfolio investment entity; or
-  - (ii) a company that is not a trustee or a Maori authority; and
+  - (ii) a company that is not a Maori authority; and
 - (b) the tax rate under subsection (3)(a) would be 0.33 in the absence of this subsection.
 
-amount of tax, Commissioner, company, foreign withholding tax, income year, interest, Maori authority, pay, portfolio investment entity, resident passive income, trustee
+amount of tax, Commissioner, company, foreign withholding tax, income year, interest, Maori authority, pay, portfolio investment entity, resident passive income
 
 2004 No 35 s [NF 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -92952,11 +94012,12 @@ amount of tax, Commissioner, company, foreign withholding tax, income year, inte
 - Section RE 12(5) heading: amended (with effect on 1 April 2010), on 7 September 2010, by [section 115(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 12(5): added, on 1 April 2010 (applying for the 2010–11 income year), by [section 108(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226587) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12(5)(a): substituted (with effect on 1 April 2010), on 7 September 2010, by [section 115(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section RE 12(5)(a)(ii): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 12 list of defined terms **company**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms **income year**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms **Maori authority**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 115(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 12 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RE 12 list of defined terms **trustee**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 115(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955178) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section RE 12 list of defined terms **trustee**: repealed, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -93018,7 +94079,8 @@ amount, amount of tax, Commissioner, company, dividend, foreign withholding tax,
 (1) This section applies when a person makes a payment of resident passive income that consists of a non-cash dividend other than—
 
 - (a) a bonus issue in lieu:
-- (b) a share issued under a profit distribution plan.
+- (b) a share issued under a profit distribution plan:
+- (c) a dividend referred to in [section RE 14C](#LMS35573).
 
 **When this section does not apply**
 
@@ -93057,6 +94119,7 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, foreign withh
 
 - Section RE 14 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by [section 147(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 14(1): replaced (with effect on 1 October 2012), on 2 November 2012, by [section 147(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RE 14(1)(c): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 224(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175477) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 14(1B) heading: inserted, on 1 April 2017, by [section 267(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832652) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 14(1B): inserted, on 1 April 2017, by [section 267(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832652) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 14(2) formula: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 141(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736147) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -93099,6 +94162,26 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, foreign withh
 <details><summary>Amendment history</summary>
 
 - Section RE 14B: inserted, on 1 April 2017, by [section 268](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832653) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="LMS35573"></a>
+
+#### RE 14C Non-cash dividends distributed through intermediaries
+
+[Sections RE 5](#DLM1520202) and [RE 14](#DLM1520237) do not apply in relation to a non-cash dividend when—
+
+- (a) a company or trustee of a trust—
+  - (i) derives the dividend from a foreign company; and
+  - (ii) distributes the dividend to a shareholder in the company or to a beneficiary of the trust, as applicable, who is in either case a natural person; and
+  - (iii) acts as an intermediary in relation to the distribution of the dividend; and
+- (b) the distribution is made in the same income year in which the dividend is derived.
+
+company, foreign company, income year, non-cash dividend, shareholder, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section RE 14C: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 225(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175478) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -93798,7 +94881,7 @@ amount, amount of tax, associated person, business, Commissioner, company, divid
 
 **What this section does**
 
-(1) This section applies for the purposes of [sections RF 2C](#DLM2627292), and [RF 12D to RF 12J](#DLM7227940) to provide an outline of the provisions relating to the taxation of non-resident financial arrangement income and to describe the key terms used in the provisions. This section—
+(1) This section applies for the purposes of [sections RF 2C](#DLM7226969) and [RF 12D to RF 12J](#DLM7227940) to provide an outline of the provisions relating to the taxation of non-resident financial arrangement income and to describe the key terms used in the provisions. This section—
 
 - (a) operates only as an aid to understanding; and
 - (b) does not override the definition of any term used in this Act; and
@@ -93842,6 +94925,7 @@ amount, approved issuer, associated person, deduction, financial arrangement, fi
 <details><summary>Amendment history</summary>
 
 - Section RF 2B: inserted, on 30 March 2017, by [section 274](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832663) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2B(1): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 230](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12352) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -95083,7 +96167,7 @@ amount, amount of tax, retirement savings scheme, retirement scheme contribution
 
 (2) This subpart applies for a residential land purchase amount in relation to a disposal of residential land located in New Zealand by a person (the **vendor**) to another person (the **purchaser**) if—
 
-- (a) the relevant residential land purchase amount would be income of the vendor under [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land), ignoring sections CB 6A(6) and [CB 16A](#DLM6663109) (which relate to the bright-line test); and
+- (a) the relevant residential land purchase amount would be income of the vendor under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land), ignoring sections CB 6A(6) and [CB 16A](#DLM6663109) (which relate to the bright-line test); and
 - (b) the vendor is an offshore RLWT person.
 
 **How this subpart applies to joint owners**
@@ -95117,6 +96201,7 @@ dispose, land, offshore RLWT person, residential land, residential land purchase
 <details><summary>Amendment history</summary>
 
 - Section RL 1: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RL 1(2)(a): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 231(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21152) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RL 1(4B) heading: inserted, (with effect on 1 July 2016), on 21 February 2017, by [section 95](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RL 1(4B): inserted, (with effect on 1 July 2016), on 21 February 2017, by [section 95](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
@@ -95250,14 +96335,16 @@ current purchase price − security discharge amount − outstanding rates.
 (8) In this section, **licensed security holder** means a person who has a mortgage or other security over the relevant residential land, if that person is—
 
 - (a) a registered bank:
-- (b) a licensed NBDT, as defined in [section 4](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013.
+- (b) a licensed non-bank deposit taker.
 
-amount, amount of tax, company, dispose, licensed security holder, registered bank, residential land, residential land purchase amount, RLWT
+amount, amount of tax, company, dispose, licensed non-bank deposit taker, licensed security holder, registered bank, residential land, residential land purchase amount, RLWT
 
 <details><summary>Amendment history</summary>
 
 - Section RL 4: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RL 4(1): amended (with effect on 1 July 2016), on 21 February 2017, by [section 97](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034426) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 4(8)(b): amended, on 29 March 2018, by [section 232(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175487) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RL 4 list of defined terms **licensed non-bank deposit taker**: inserted, on 29 March 2018, by [section 232(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175487) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -97306,11 +98393,13 @@ Commissioner, interest, tax pooling intermediary
 
 On 1 April 2010, X Ltd borrowed $1m from Foreign Parent Ltd, repayable on 31 March 2025. Foreign Parent also has a New Zealand branch. On 31 March each year from 2011 to 2016, X makes an interest payment of $60,000 to Foreign Parent. As Foreign Parent has a New Zealand branch, these interest payments are not non-resident passive income, so no NRWT is required to be withheld. Once the amendments to section RF 2(1)(d) are enacted, any interest payments by X to Foreign Parent will be non-resident passive income. On 30 September 2016, X makes a one-off interest payment of $400,000 and agrees with Foreign Parent that no further interest will be paid. X calculates that $35,000 of this payment covers the period from 1 April 2016 to the date on which the amendments to section RF 2(1)(d) are enacted. The remaining $365,000 is treated as a prepayment that is paid on the date of enactment, so X is required to withhold NRWT of $36,500.
 
-amount, approved issuer levy, financial arrangement, income year, interest, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand
+amount, approved issuer, financial arrangement, income year, interest, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand
 
 <details><summary>Amendment history</summary>
 
 - Section RZ 13: inserted, on 30 March 2017, by [section 287](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832702) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RZ 13 list of defined terms **approved issuer**: inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 241](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12357) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RZ 13 list of defined terms **approved issuer levy**: repealed, on 29 March 2018 (with effect on 30 March 2017), by [section 241](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12357) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -97625,7 +98714,8 @@ In this Act, unless the context requires otherwise,—
 **asset**—
 
 - (a) is defined in [section DG 3](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) and [sections CC 1(2B)](#DLM1512507) and [CW 8B](#DLM1513142) (which relate to the treatment of certain income):
-- (b) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
+- (b) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure):
+- (c) is defined in [section HR 12(6)](#DLM6200551) (Non-exempt charities: treatment of tax exempt accumulations) for the purposes of that section
 
 **asset base**, for a class of life insurance policy, means a segregated or identifiable group, or proportion of a group, of assets attributable to the class
 
@@ -97645,6 +98735,8 @@ In this Act, unless the context requires otherwise,—
 **association**, in [subpart HE](#DLM1517458) (Mutual associations), and [sections CB 33](#DLM1512501), [CB 34](#DLM1512503), and [DV 19](#DLM1514181), (which relate to mutual associations), means a body or association of persons, whether incorporated or not
 
 **association rebate** is defined in [section HE 3](#DLM1517463) (Association rebates) for the purposes of [subpart HE](#DLM1517458) (Mutual associations) and [sections CB 34](#DLM1512503) and [DV 19](#DLM1514181) (which relate to mutual associations)
+
+**ASX-listed Australian company** is defined in [section ED 2B(8)](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary)
 
 **attributable CFC amount** is defined in [section EX 20B](#DLM2547211) (Attributable CFC amount)
 
@@ -97789,7 +98881,7 @@ In this Act, unless the context requires otherwise,—
 
 **bribe** is defined in [section DB 45(4)](#DLM1513696) (Bribes) for the purposes of that section
 
-**bright-line date** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section, [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years), and [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994
+**bright-line date** is defined in [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) for the purposes of that section, [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years), and [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994
 
 **broodmare** means a broodmare that is bloodstock
 
@@ -97896,7 +98988,7 @@ In this Act, unless the context requires otherwise,—
 - (a) the purpose of a trust, society, or institution is charitable under this Act if the purpose would meet the public benefit requirement apart from the fact that the beneficiaries of the trust, or the members of the society or institution, are related by blood:
 - (b) a marae has a charitable purpose if—
   - (i) the physical structure of the marae is situated on land that is a Maori reservation referred to in Te Ture Whenua Maori Act 1993 (the Maori Land Act 1993); and
-  - (ii) the funds of the marae are not used for a purpose other than the administration and maintenance of the land and of the physical structure of the marae, or not used for a purpose that is a charitable purpose other than under this paragraph
+  - (ii) the funds of the marae are not used for a purpose other than the administration and maintenance of the land and of the physical structure of the marae, or are used for a purpose that is a charitable purpose
 
 **charitable trust** is defined in [section HC 13](#DLM1517283) (Charitable trusts) for the purposes of the trust rules
 
@@ -97936,8 +99028,8 @@ In this Act, unless the context requires otherwise,—
 **close company**—
 
 - (a) means, at any time, a company to which 1 of the following applies:
-  - (i) at the time there are 5 or fewer natural persons the total of whose voting interests in the company is more than 50% (treating all natural persons associated at the time as 1 natural person); or
-  - (ii) at the time a market value circumstance exists for the company and there are 5 or fewer natural persons the total of whose market value interests in the company is more than 50% (treating all natural persons associated at the time as 1 natural person); and
+  - (i) at the time there are 5 or fewer natural persons or trustees the total of whose voting interests in the company is more than 50% (treating all natural persons associated at the time as 1 person); or
+  - (ii) at the time a market value circumstance exists for the company and there are 5 or fewer natural persons or trustees the total of whose market value interests in the company is more than 50% (treating all natural persons associated at the time as 1 person); and
 - (b) *\[Repealed\]*
 - (c) does not include a special corporate entity
 
@@ -98037,10 +99129,11 @@ In this Act, unless the context requires otherwise,—
 - (a) means a body corporate or other entity that has a legal existence separate from that of its members, whether it is incorporated or created in New Zealand or elsewhere:
 - (ab) does not include a partnership:
 - (abb) does not include a look-through company, except in the PAYE rules, the FBT rules, the NRWT rules, the RWT rules, the ESCT rules, the RSCT rules, and for the purposes of [subpart FO](#DLM1516775) (Amalgamation of companies):
+- (abc) does not include a company that is acting in the capacity of trustee:
 - (ac) includes a listed limited partnership:
 - (ad) includes a foreign corporate limited partnership:
 - (b) includes a unit trust:
-- (c) includes a group investment fund that is not a designated group investment fund, but only to the extent to which the fund results from investments made into it that are—
+- (c) includes a trustee of a group investment fund that is not a designated group investment fund, but only to the extent to which the fund results from investments made into it that are—
   - (i) not from a designated source, as defined in [section HR 3(5)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds); and
   - (ii) not made before 23 June 1983, including an amount treated as invested at that date under the definition of **pre-1983 investment** in [section HR 3(8)](#DLM1517644):
 - (d) includes an airport operator:
@@ -98049,7 +99142,8 @@ In this Act, unless the context requires otherwise,—
 - (g) includes a society registered under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
 - (h) includes a friendly society:
 - (i) includes a building society:
-- (j) is further defined in [section EX 30(7)](#DLM1515512) (Direct income interests in FIFs) for the purposes of that section
+- (j) is further defined in [section EX 30(7)](#DLM1515512) (Direct income interests in FIFs) for the purposes of that section:
+- (k) is defined in [section HD 15(9)](#DLM1517413) (Asset stripping of companies) for the purposes of that section:
 
 **company dividend statement** means a statement required by [section 67](../1994/166-tax-administration-act-1994.md#DLM351841) of the Tax Administration Act 1994 to be completed and retained by a company for a dividend
 
@@ -98117,6 +99211,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies); and
 - (b) [section GB 4](#DLM1516880) (Arrangements for grouping tax losses: companies); and
+- (bb) [Section HA 6](#DLM1517141) (Corporate requirements); and
 - (c) [sections IA 3](#DLM1517691) and [IA 4](#DLM1517693) (which relate to the use of tax losses); and
 - (d) [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward); and
 - (e) [section IC 1](#DLM1517717) (Company A making tax loss available to company B); and
@@ -98320,7 +99415,7 @@ In this Act, unless the context requires otherwise,—
 
 **current value** is defined in [section HR 3(4)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
 
-**date of acquisition** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section, [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years), and [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994
+**date of acquisition** is defined in [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) for the purposes of that section, [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years), and [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994
 
 **date of transfer**, in [subpart FB](#DLM1516327) (Transfers of relationship property), and in the definitions of **year of transfer**, for property transferred under a relationship agreement, means the date on which the property was transferred
 
@@ -98429,6 +99524,8 @@ In this Act, unless the context requires otherwise,—
 
 **designated sources** is defined in [section HR 3(5)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
+**detached tax credit** is defined in [section LB 3(8)](#DLM1517919) (Tax credits for resident withholding tax) for the purposes of that section and [sections HC 6](#DLM1517263) and [RE 2](#DLM1520194) (which relate to RWT substitution payments)
+
 **development** is defined in [section DB 35](#DLM1513662) (Some definitions) for the purposes of that section, [section DB 34](#DLM1513660), and [subpart MX](#DLM6767131) (which relate to research and development)
 
 **development investments**
@@ -98517,7 +99614,7 @@ In this Act, unless the context requires otherwise,—
 
 **distant workplace** is defined in [section CW 16B(5)](#DLM6439779) (Accommodation expenditure: out-of-town secondments and projects)
 
-**distinctive work clothing** is defined in [section CX 30(2)](#DLM1513395) (Distinctive work clothing) for the purposes of sections CX 30 and [CW 17CC](#DLM6191734) (Payments for distinctive work clothing) and section CW 17CC (Payment for distinctive work clothing)
+**distinctive work clothing** is defined in [section CX 30(2)](#DLM1513395) (Distinctive work clothing) for the purposes of sections CX 30 and [CW 17CC](#DLM6191734) (Payments for distinctive work clothing)
 
 **distribution** is defined in [section HC 14](#DLM1517287) (Distributions from trusts) for the purposes of the trust rules
 
@@ -98551,15 +99648,15 @@ In this Act, unless the context requires otherwise,—
 
 **dwelling**—
 
-- (a) means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place; but
+- (a) means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
 - (b) does not include any of the following, in whole or part:
   - (i) a hospital:
   - (ii) a hotel, motel, inn, hostel, or boardinghouse:
   - (iii) a serviced apartment for which paid services in addition to the supply of accommodation are provided to a resident, and in relation to which a resident does not have quiet enjoyment, as that term is used in [section 38](../1986/120-residential-tenancies-act-1986.md#DLM95082) of the Residential Tenancies Act 1986:
   - (iv) a convalescent home, nursing home, or hospice:
   - (v) a rest home or retirement village, except to the extent that, in relation to a relevant place, it is, or can reasonably be foreseen to be, occupied as a person's principal place of residence for independent living:
-  - (vi) a camping ground
-- (c) despite paragraph (b)(iii) and (v), for the purposes of [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years) and the definition of **residential land**—
+  - (vi) a camping ground:
+- (c) despite paragraph (b)(iii) and (v), for the purposes of [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years) and the definition of **residential land**—
   - (i) includes a serviced apartment described in paragraph (b)(iii):
   - (ii) does not include, in whole or part, a rest home or retirement village
 
@@ -98614,13 +99711,13 @@ In this Act, unless the context requires otherwise,—
 **employee**—
 
 - (a) means a person who receives or is entitled to receive a PAYE income payment:
-- (ab) for the purposes of the FBT rules, includes a shareholder-employee who has chosen under [section RD 3(3)](#DLM1519941) to treat amounts paid to them in the income year in their capacity as employee as income other than from a PAYE income payment:
+- (ab) for the purposes of the FBT rules, includes a shareholder-employee:
 - (ac) despite paragraph (a), in [sections CE 1](#DLM1512779), [CE 1B](#DLM6439711), and [CW 16B to CW 16F](#DLM6439779) (which relate to accommodation provided in connection with employment), includes an employee provided with accommodation or an accommodation payment as described in section CE 1(3)(a) (Amounts derived in connection with employment):
-- (b) in sections [CW 17](#DLM1513183), [CW 17B](#DLM2539604), [CW 17C](#DLM2539606), [CW 17CB](#DLM6440600), [CW 17CC](#DLM6191734), and [CW 18](#DLM1513185) (which relate to expenditure, reimbursement, and allowances of employees) includes a person to whom [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies:
+- (b) in sections [CW 17](#DLM1513183), [CW 17B](#DLM2539604), [CW 17C](#DLM2539606), [CW 17CB](#DLM6440600), [CW 17CC](#DLM6191734), and [CW 18](#DLM1513185) (which relate to expenditure, reimbursement, and allowances of employees) includes a person to whom [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
 - (c) in the FBT rules, and in the definition of **shareholder-employee** (paragraph (b)), does not include a person if the only PAYE income payment received or receivable is—
   - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c) and (7)](#DLM1519947) (Salary or wages):
   - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A, I, and W (Standard rates of tax for schedular payments) for which the person is liable for income tax under [section BB 1](#DLM1512320) (Imposition of income tax):
-- (d) is defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 14](#DLM1513788) (which relate to share purchase schemes):
+- (d) is defined in [section CW 26D](#LMS32494) (Meaning of employee) for the purposes of [section CW 26C](#LMS32492) (Meaning of exempt ESS)
 - (db) does not include an owner of a look-through company or a person who has a look-through interest for a look-through company, unless the owner or person is a working owner:
 - (e) for an employer, means an employee of the employer
 
@@ -98685,20 +99782,28 @@ In this Act, unless the context requires otherwise,—
 
 **employer’s superannuation contribution** means a superannuation contribution made by an employer for the benefit of 1 or more of their employees
 
-**employing company** is defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 14](#DLM1513788) (which relate to share purchase schemes)
+**employer’s workplace** is defined in [section CW 17CB(7B)](#DLM6440600) (Payments for certain work-related meals) for the purposes of that section
+
+**employing company**
 
 **employment** has a meaning corresponding to the meaning of **employee**, and—
 
 - (a) includes the activities performed by the Governor-General, a member of Parliament, or a judicial officer that give rise to an entitlement to receive a PAYE income payment for the activities:
 - (b) is defined in [section ME 2(1)](#DLM1518572) (Meaning of employment for this subpart) for the purposes of [subpart ME](#DLM1518563) (Minimum family tax credit) and the definition of **full-time earner**
 
-**employment income** means an amount that is income under [section CE 1](#DLM1512779) (Amounts derived in connection with employment), and includes salary or wages or other income to which [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies
+**employment income** means an amount that is income under [section CE 1](#DLM1512779) (Amounts derived in connection with employment), and includes—
+
+- (a) salary or wages to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
+- (b) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies
 
 **employment limitation** is defined in [section DA 2(4)](#DLM1513558) (General limitations)
 
 **employment-related loan** means a loan that is a fringe benefit
 
-**end date** is defined in [section RA 15(3)](#DLM1519761) (Payment dates for interim and other tax payments) for the purposes of that section
+**end date**—
+
+- (a) is defined in [section HR 12(7)](#DLM6200551) (Non-exempt charities: treatment of tax-exempt accumulations) for the purposes of that section:
+- (b) is defined in [section RA 15(3)](#DLM1519761) (Payment dates for interim and other tax payments) for the purposes of that section
 
 **engaged in full-time work**
 
@@ -98819,6 +99924,8 @@ In this Act, unless the context requires otherwise,—
   - (iii) is not an option any term of which is altered at any time after the specified time (whether under a provision for roll-over or extension or under an option held at the specified time by the option holder or the grantor of the option, or both, or any other person, or otherwise), except when the term is altered under a binding contract entered into before the specified time no term of which is altered at any time after the specified time
 
 **excluded preference share** is defined in [section YC 18B](#DLM2540607) (Corporate reorganisations not affecting economic ownership) for the purposes of that section
+
+**exempt ESS** is defined in [section CW 26C](#LMS32492) (Meaning of exempt ESS)
 
 **exempt income** is defined in [section BD 1(2)](#DLM1512361) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
@@ -99292,7 +100399,12 @@ In this Act, unless the context requires otherwise,—
 - (a) acquiring land partly from the Crown, partly from the Maori owners, and partly from a holding company of the company; and
 - (b) carrying on a forestry business on the land
 
-**formation loss**, for a PIE, means an amount of tax loss or a loss balance arising from a period before the entity became a PIE as described in [sections HM 66 to HM 70](#DLM2888861) (which relate to the treatment of formation losses)
+**formation loss**, for a PIE,—
+
+- (a) means an amount of tax loss or a loss balance arising from a period before the entity became a PIE as described in [sections HM 66 to HM 70](#DLM2888861) (which relate to the treatment of formation losses); and
+- (b) includes a loss balance of a multi-rate PIE when the loss balance is carried forward under [section HM 44(3)](#DLM2888805) (Provisional tax calculation option) because the PIE—
+  - (i) has chosen for an income year to calculate its income tax liability using the provisional tax calculation option under [section HM 44](#DLM2888805); and
+  - (ii) for the next corresponding tax year, chooses to use either the exit calculation option under [section HM 42](#DLM2888801) (Exit calculation option) or the quarterly calculation option under [section HM 43](#DLM2888803) (Quarterly calculation option) to calculate its income tax liability
 
 **former Financial Reporting Act** is defined in [section EZ 32F(4)](#DLM6031269) (Applicable accounting standard for [section EX 21E](#DLM2550756): former generally accepted accounting practice without IFRS) for the purposes of that section and section EX 21E
 
@@ -99329,7 +100441,7 @@ In this Act, unless the context requires otherwise,—
 
 **fully imputed**,—
 
-- (a) for the purposes of sections [CB 26](#DLM1512473), [CB 32C](#DLM3683701), [CD 39](#DLM1512666), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), [RF 10](#DLM1520345), and [schedule 6](#DLM2918738), table 1B (which relate to distributions by PIEs and certain dividends), means the amount calculated under [section RF 9(2)](#DLM1520331) (When dividends fully imputed):
+- (a) for the purposes of sections [CB 26](#DLM1512473), [CB 32C](#DLM3683701), [CD 39](#DLM1512666), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), and [RF 10](#DLM1520345), and [schedule 6](#DLM2918738), table 1B (which relate to distributions by PIEs and certain dividends), means the amount calculated under [section RF 9(2)](#DLM1520331) (When dividends fully imputed):
 - (b) for the purposes of [sections CW 15](#DLM1513178), [HA 14](#DLM1517158), [HA 16](#DLM1517172), and [HA 19](#DLM1517178) (which relate to dividends paid by qualifying companies), and [RE 2](#DLM1520194) (Resident passive income) means the amount calculated under [section HA 15(2)](#DLM1517160) (Fully imputed distributions)
 
 **fund provider**, for a person and a KiwiSaver scheme or a complying superannuation fund of which they are a member, means the trustees of the scheme or fund
@@ -99389,7 +100501,7 @@ In this Act, unless the context requires otherwise,—
 
 **gifting settlor** is defined in [section EX 46(12)](#DLM1515559) (Limits on choice of calculation methods)
 
-**goods**, in [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), in sections[CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [EA 3](#DLM1514272) (Prepayments), and in the definitions of **R&D expenditure**, **R&D material**, and of **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+**goods**, in [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), in sections[CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [EA 3](#DLM1514272) (Prepayments), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
 **government screen production payment**
 
@@ -99397,7 +100509,7 @@ In this Act, unless the context requires otherwise,—
 
 **Government Superannuation Fund** means the fund established under the Government Superannuation Fund Act 1956
 
-**grandparented charity** means, for an entity, a charity that, before 3 May 2016,—
+**grandparented charity** means, for an entity, a tax charity that, before 3 May 2016,—
 
 - (a) is an owner of the entity:
 - (b) has entered into an arrangement to become an owner of the entity
@@ -99522,7 +100634,7 @@ In this Act, unless the context requires otherwise,—
 
 **high-priced livestock** means an animal of a type set out in [schedule 17](#DLM1523350), column 1 (Types and classes of livestock) to which both the following apply:
 
-- (a) a person acquires it for a acquisition price that is at least—
+- (a) a person acquires it for an acquisition price that is at least—
   - (i) $500; and
   - (ii) 5 times the national average market value, in the income year of acquisition or in the previous income year, whichever is greater, for the class in [schedule 17](#DLM1523350), column 2 in which the livestock is able to be classified at the end of the income year of acquisition; and
 - (b) at the time the person acquires it,—
@@ -99633,7 +100745,9 @@ In this Act, unless the context requires otherwise,—
   - (ii) an earner in relation to compensation for loss of earnings other than as an employee, as defined under regulations made under section 167 of that Act, under the Accident Rehabilitation and Compensation Insurance Act 1992; or
   - (iii) a self-employed person, as defined in section 13 of that Act, under the Accident Insurance Act 1998, for compensation paid under schedule 1, part 2, clause 7 of that Act; or
   - (iv) a self-employed person, as defined in [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Act, under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), for compensation paid under schedule 1, part 2, [clause 32](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104829) of that Act:
-- (c) in [sections DA 2(4)](#DLM1513558) and [DE 1](#DLM1513841), includes salary, wages, or other income to which [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies:
+- (c) in [sections DA 2(4)](#DLM1513558) and [DE 1](#DLM1513841), includes—
+  - (i) salary or wages to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
+  - (ii) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies
 - (d) in [section DA 2(4)](#DLM1513558), includes excluded income derived by a person from employment
 
 **income from forestry** is defined in [section EH 34](#DLM1514895) (Meaning of income from forestry)
@@ -99705,10 +100819,10 @@ In this Act, unless the context requires otherwise,—
 
 **initial provisional tax liability**, means—
 
-- (a) for a person who is not a natural person, or a person who is a natural person and a trustee of a trust, a provisional tax liability for a tax year in which the person starts to derive income from a taxable activity when—
+- (a) for a person who is not a natural person, a provisional tax liability for a tax year in which the person starts to derive income from a taxable activity when—
   - (i) they did not derive income from a taxable activity in any of the 4 previous tax years; and
   - (ii) they have residual income tax of $60,000 or more in the tax year; and
-- (b) for a person who is a natural person and not a trustee of a trust, a provisional tax liability for a tax year when—
+- (b) for a person who is a natural person, a provisional tax liability for a tax year when—
   - (i) they did not have residual income tax of more than $2,500 in any of the 4 previous tax years; and
   - (ii) they have residual income tax of $60,000 or more in the tax year; and
   - (iii) in the tax year, they stopped deriving income from employment and then started to derive income from a taxable activity
@@ -99975,9 +101089,14 @@ In this Act, unless the context requires otherwise,—
 
 **levy**, for a statutory producer board, means a sum payable by a member of the board under a power of the board to require or request the member to pay an amount of levy
 
-**liabilities** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
+**liabilities**—
+
+- (a) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure):
+- (b) is defined in [section HR 12(6)](#DLM6200551) (Non-exempt charities: treatment of tax-exempt accumulations) for the purposes of that section
 
 **licence-specific assets** is defined in [section DZ 5(6)](#DLM1514215) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
+
+**licensed non-bank deposit taker** means a licensed NBDT as defined in [section 4](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
 
 **licensed security holder** is defined in [section RL 4(8)](#DLM6890128) (How much RLWT?) for the purposes of section RL 4
 
@@ -100111,6 +101230,8 @@ In this Act, unless the context requires otherwise,—
 
 **living alone payment**
 
+**Lloyd’s of London** means a person who is a Lloyd’s underwriter who carries on insurance business referred to in [section 200](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478559) of the Insurance (Prudential Supervision) Act 2010 under a licence issued to Lloyd’s under [section 205](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478566) of that Act
+
 **loan**,—
 
 - (a) has the same meaning as **money lent**:
@@ -100144,7 +101265,9 @@ In this Act, unless the context requires otherwise,—
 - (c) that is not treated under, or for the purposes of, a double tax agreement as not resident in New Zealand; and
 - (d) for which there are 5 or fewer look-through counted owners, treating look-through counted owners who are relatives, ignoring any later death or dissolution of marriage, union, or relationship, as 1 person; and
 - (e) for which all owners have only look-through interests; and
-- (eb) for which an owner that is a trustee of a trust does not make a distribution to a company that is directly or indirectly a beneficiary of the trust; and
+- (eb) for which an owner that is a trustee of a trust does not make a distribution to a company that is directly or indirectly a beneficiary of the trust, unless the company is—
+  - (i) a grandparented Maori authority for the entity:
+  - (ii) a tax charity that has no control or influence in relation to the operation of the entity and no control or influence in relation to the distributions of the trust; and
 - (ec) for which no owner is a tax charity, unless the tax charity is a grandparented charity for the entity; and
 - (ed) for which an owner that is a trustee of a trust does not make a distribution of income to a tax charity that is a beneficiary of the trust, unless the tax charity has no control or influence in relation to the operation of the entity and no control or influence in relation to the distributions of the trust; and
 - (ee) for which no owner is a Maori authority, unless the Maori authority is a grandparented Maori authority for the entity; and
@@ -100160,7 +101283,7 @@ In this Act, unless the context requires otherwise,—
 **look-through counted owner** means, for an entity, a person who—
 
 - (a) is a natural person that—
-  - (i) is not a trustee; and
+  - (i) *\[Repealed\]*
   - (ii) has a look-through interest for the entity:
 - (b) is a natural person who has derived, as beneficiary income of a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years:
 - (bb) is a natural person who,—
@@ -100176,7 +101299,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) *\[Repealed\]*
 - (b) every other shareholder has the same rights, proportionally, as the person in relation to a distribution by the entity or LTC; and
-- (c) the entity or LTC has only shareholders that are natural persons, or corporate trustees
+- (c) the entity or LTC has only shareholders that are natural persons, or trustees
 
 **loss**—
 
@@ -100486,7 +101609,10 @@ In this Act, unless the context requires otherwise,—
 
 **national standard cost scheme** means the livestock valuation method specified in [section EC 22](#DLM1514397) (National standard cost scheme)
 
-**natural person** is defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
+**natural person**—
+
+- (a) does not include a natural person who is acting in the capacity of trustee:
+- (b) is further defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
 
 **natural resource** includes—
 
@@ -100504,7 +101630,7 @@ In this Act, unless the context requires otherwise,—
 
 **net asset balance** is defined in [section DG 11(7)](#DLM5494531) (Interest expenditure: close companies) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
 
-**net assets** is defined in [section HR 12](#DLM6200551) (Non-exempt charities: taxation of tax-exempt accumulation) for the purposes of that section
+**net assets** is defined in [section HR 12](#DLM6200551) (Non-exempt charities: treatment of tax-exempt accumulation) for the purposes of that section
 
 **net attributable CFC income**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under [section EX 20C(1)(a)](#DLM2547215) (Net attributable CFC income or loss)
 
@@ -100740,7 +101866,7 @@ In this Act, unless the context requires otherwise,—
 
 **non-taxable bonus issue** means a bonus issue that is not a taxable bonus issue
 
-**normal retiring age** is defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 14](#DLM1513788) (which relate to share purchase schemes)
+**normal retiring age** is defined in [section CW 26E](#LMS32496) (Meaning of normal retiring age) for the purposes of [section CW 26C](#LMS32492) (Meaning of exempt ESS)
 
 **notice** is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -100798,7 +101924,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) has a fixed establishment in New Zealand; or
   - (iii) has an agent in New Zealand
 
-**offered or was offered or entered into**, in [sections EY 12](#DLM1515800) (Meaning of life reinsurance) and [EY 48](#DLM1515968) (Non-resident life insurers with life insurance policies in New Zealand), has the same meaning as **offered or entered into in New Zealand**
+**offered or was offered or entered into**, in [sections CR 3B](#LMS32303), [EY 12](#DLM1515800), [EY 48](#DLM1515968), and [YD 8B](#LMS36389) (which relate to life insurance and life reinsurance), has the same meaning as **offered or entered into in New Zealand**
 
 **off-market cancellation** means a share cancellation that is not an on-market cancellation
 
@@ -100819,7 +101945,7 @@ In this Act, unless the context requires otherwise,—
   - (iv) all beneficiaries and all discretionary beneficiaries of the trust are offshore RLWT persons:
   - (v) a beneficiary, including a discretionary beneficiary (a **beneficiary**), that is an offshore RLWT person has received a distribution from the trust in 1 of the last 4 years before the relevant disposal of residential land and, if the beneficiary is a natural person, the total distributions to the beneficiary for the relevant year are more than $5,000:
   - (vi) the trust has disposed of residential land within 4 years before the relevant disposal of residential land and the trust has a beneficiary, including a discretionary beneficiary, that is an offshore RLWT person:
-- (c) a person, if—
+- (c) a person, other than a statutory trustee company, if—
   - (i) the person is incorporated outside New Zealand:
   - (ii) the person is not a natural person and is registered outside New Zealand:
   - (iii) the person is constituted under foreign law:
@@ -101005,7 +102131,7 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section CW 16B(5)](#DLM6439779) (Accommodation expenditure: out-of-town secondments and projects); and
 - (b) is given an extended meaning in [section CW 16D(4)](#DLM6439793) (Accommodation expenditure: conferences and overnight stays) for the purposes of that section
 
-**period of restriction** is defined in [section DC 15(2) to (4)](#DLM1513795) (Some definitions) for the purposes of [sections DC 13 to DC 15](#DLM1513791) (which relate to share purchase schemes)
+**period of restriction**
 
 **permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -101328,7 +102454,7 @@ In this Act, unless the context requires otherwise,—
 
 **principal caregiver** is defined in [section MC 10](#DLM1518492) (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
 
-**principal settlor** is defined in [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years) for the purposes of that section
+**principal settlor** is defined in [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years) for the purposes of that section
 
 **private domestic worker** means a person employed by any other person if—
 
@@ -101873,7 +102999,7 @@ In this Act, unless the context requires otherwise,—
 **savings product policy** means a life insurance policy, other than an annuity, that may or may not have a life risk component and that has or will have a surrender value which—
 
 - (a) is greater than zero; and
-- (b) does not arise wholly from the payback of a some or all of a policyholder's premiums relating to life risk
+- (b) does not arise wholly from the payback of some or all of a policyholder's premiums relating to life risk
 
 **schedular income** means income of any of the following types:
 
@@ -101886,7 +103012,8 @@ In this Act, unless the context requires otherwise,—
 - (f) non-resident passive income of the kind referred to in [section RF 2(3)](#DLM1520312) (Non-resident passive income):
 - (g) income to which [section YD 6](#DLM1523147) (Apportionment of income from sea transport) applies:
 - (h) *\[Repealed\]*
-- (i) income to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies
+- (i) income to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies:
+- (j) income under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums)
 
 **schedular income tax liability** means the amount determined under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income)
 
@@ -101942,10 +103069,8 @@ In this Act, unless the context requires otherwise,—
 
 **self-remission** means, for a person,—
 
-- (a) for the purposes of [section EW 31(11)](#DLM1515304) (Base price adjustment formula), a remission amount for a financial arrangement under which, and to the extent to which, because of the operation of [section HB 1](#DLM3676672) or [HG 2](#DLM1185059) (which relate to LTCs and partnerships), the person is also liable as debtor in their capacity of owner or partner:
-- (b) for the purposes of [section EW 39(4)](#DLM1515328) (Consideration affected by unfavourable factors), the amount by which the consideration for the disposal of a financial arrangement is affected by a factor described in section EW 39(1)(d), to the extent to which:
-  - (i) the disposal occurs under [section HB 4(3) or (6)](#DLM3676684) or [HG 4](#DLM1185062) (which relate to cessation of an LTC and dissolution of a partnership); and
-  - (ii) immediately before the disposal, the person is also liable as debtor in their capacity of owner or partner because of the operation of [section HB 1](#DLM3676672) or [HG 2](#DLM1185059)
+- (a) for the purposes of [section EW 31(11)](#DLM1515304) (Base price adjustment formula), a remission amount for a financial arrangement under which, and to the extent to which, because of the operation of [section HB 1](#DLM3676672) or [HG 2](#DLM1185059) (which relate to LTCs and partnerships), the person is also liable as debtor in their capacity of owner or partner
+- (b) *\[Repealed\]*
 
 **separated person**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **spouse** and **civil union partner**, means a person who is separated and living apart from their spouse or civil union partner, whether under an agreement for separation, or under a court order, or otherwise
 
@@ -101960,7 +103085,7 @@ In this Act, unless the context requires otherwise,—
   - (i) an act or failure to act on the part of a person that has the effect of making the person a settlor; or
   - (ii) a transaction or series of transactions that a person enters into and that has the effect of making the person a settlor; and
 - (b) includes a settlement that a person is treated as making because the person is treated as being a settlor of the settlement; but
-- (c) in the definition of **principal settlor** in [section CB 16A(3)](#DLM6663109) (Main home exclusion for disposal within 2 years), does not include either services provided to a trust for less than market value, or a transfer of value except if that value is transferred by 1 or more of the following:
+- (c) in the definition of **principal settlor** in [section CB 16A(3)](#DLM6663109) (Main home exclusion for disposal within 5 years), does not include either services provided to a trust for less than market value, or a transfer of value except if that value is transferred by 1 or more of the following:
   - (i) a beneficiary:
   - (ii) a trustee:
   - (iii) a person with power of appointment or removal of trustees:
@@ -101969,9 +103094,9 @@ In this Act, unless the context requires otherwise,—
 
 **settlement of relationship property** is defined in [section FB 1B(a)](#DLM6759410) (Meaning of settlement of relationship property and property) for the purposes of [subpart FB](#DLM1516327) (Transfers of relationship property)
 
-**settlement of relationship property** is defined in [section FB 1B](#DLM6759410) (Meaning of settlement of relationship property) for the purposes of [subpart FB](#DLM1516327) (Transfers of relationship property)
+**settlement of relationship property**
 
-**settlement of relationship property** is defined in [section FB 1(3)](#DLM1516328) (What this subpart does) for the purposes of [subpart FB](#DLM1516327) (Transfers of relationship property)
+**settlement of relationship property**
 
 **settlor**,—
 
@@ -101994,7 +103119,7 @@ In this Act, unless the context requires otherwise,—
   - (iii) the investor’s interest does not result from an investment made in the fund on or before 22 June 1983, including an amount treated as invested at that date as **pre-1983 investments** under [section HR 3(8)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds):
 - (e) does not include a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
 - (f) is further defined in [section CE 6](#DLM1512795) (Meaning of share: when share acquired) for the purposes of [sections CE 2 to CE 4](#DLM1512781) and [CE 7](#DLM1512798) (which relate to share purchase agreements):
-- (g) is further defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 15](#DLM1513788) (which relate to share purchase schemes)
+- (g) is further defined in [section CW 26F](#LMS32498) (Meaning of share) for the purposes of [section CW 26C](#LMS32492) (Meaning of exempt ESS)
 
 **share-lending arrangement** means an arrangement, entered into on or after 1 July 2006, that is a returning share transfer, and—
 
@@ -102017,7 +103142,7 @@ In this Act, unless the context requires otherwise,—
 
 **share purchase agreement** is defined in [sections CE 7](#DLM1512798) (Meaning of share purchase agreement) and [CZ 1](#DLM1513492) (Share purchase agreement income before 19 July 1968) for the purposes of [sections CE 1 to CE 4](#DLM1512779) (which relate to employment income), [EX 38](#DLM1515537) (Exemption for employee share purchase scheme of grey list company), HC 27B(3B) (Who is a settlor?), and the definition of **profit distribution plan**
 
-**share purchase scheme** means a scheme approved for the time being by the Commissioner for the purposes of [section DC 12](#DLM1513788) (Loans to employees under share purchase schemes)
+**share purchase scheme**
 
 **share reorganisation**, in the FIF rules and for a person and an attributing interest in a FIF, means an action of the FIF that causes an increase or reduction, other than for consideration, of the attributing interests held by persons, including the person, who hold attributing interests in the FIF immediately before the action
 
@@ -102058,7 +103183,9 @@ In this Act, unless the context requires otherwise,—
 
 **shareholder-employee**,—
 
-- (a) in [sections EA 4](#DLM1514274) (Deferred payment of employment income) and [EI 9](#DLM1515082) (Matching rule for employment income of shareholder-employee), and in the FBT rules and [section 177A](../1994/166-tax-administration-act-1994.md#DLM358350) of the Tax Administration Act 1994, means a person who receives or is entitled to receive salary, wages, or other income to which [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies
+- (a) in [sections EA 4](#DLM1514274) (Deferred payment of employment income) and [EI 9](#DLM1515082) (Matching rule for employment income of shareholder-employee), and in the FBT rules and [section 177A](../1994/166-tax-administration-act-1994.md#DLM358350) of the Tax Administration Act 1994, means a person who receives or is entitled to receive—
+  - (i) salary or wages to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
+  - (ii) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 
@@ -102268,7 +103395,7 @@ In this Act, unless the context requires otherwise,—
 - (b) a marketing authority as defined in the [Primary Products Marketing Act 1953](../1953/10-primary-products-marketing-act-1953.md#DLM276319) that is established by regulations made under that Act:
 - (c) a primary producer board or marketing board established by an Act
 
-**statutory trustee company** is defined in [section 2](../1967/35-trustee-companies-act-1967.md#DLM381185) of the Trustee Companies Act 1967
+**statutory trustee company** means a trustee company defined in [section 2](../1967/35-trustee-companies-act-1967.md#DLM381185) of the Trustee Companies Act 1967
 
 **straight-line method**, for depreciation, is defined in [section EE 67](#DLM1514741) (Other definitions)
 
@@ -102407,7 +103534,7 @@ In this Act, unless the context requires otherwise,—
 
 **tax position** is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
-**tax situation** means, for the purposes of [sections HZ 4B](#DLM3683722) and [HZ 4D](#DLM3683724) (which relate to the transition of a qualifying company into a partnership or sole tradership), a status, right, obligation, liability, asset, or other thing authorised or arising under, required or imposed by, or necessary to comply with an Inland Revenue Act, and debts payable to the Commissioner
+**tax situation** means, for the purposes of [sections HZ 4B](#DLM3683722), [HZ 4D](#DLM3683724), and [HZ 4E](#DLM7284212) (which relate to the transitional provisions for look-through companies), a status, right, obligation, liability, asset, or other thing authorised or arising under, required or imposed by, or necessary to comply with an Inland Revenue Act, and debts payable to the Commissioner
 
 **tax withheld** means an amount of tax—
 
@@ -102551,7 +103678,7 @@ In this Act, unless the context requires otherwise,—
   - (vi) the definition of **right to take timber**:
   - (vii) the definition of **trading stock**, paragraph (b)(iv)
 
-**time bar** means the provisions of [sections 108](../1994/166-tax-administration-act-1994.md#DLM354691) and [108B](../1994/166-tax-administration-act-1994.md#DLM354915) of the Tax Administration Act 1994
+**time bar** means the provisions of [sections 108](../1994/166-tax-administration-act-1994.md#DLM354691), [108A](../1994/166-tax-administration-act-1994.md#DLM354908), and [108B](../1994/166-tax-administration-act-1994.md#DLM354915) of the Tax Administration Act 1994
 
 **time of emigration** for an emigrating company, is the time at which the emigrating company becomes a non-resident for the purposes of [subpart FL](#DLM1516617) (Emigration of resident companies)
 
@@ -102653,7 +103780,7 @@ In this Act, unless the context requires otherwise,—
 - (c) includes the Public Trust:
 - (d) includes the Maori Trustee:
 - (e) for a superannuation scheme that is a trust or that is treated by this Act as a trust, includes a person by whom the investments of the scheme, or a part of the scheme, are managed or controlled:
-- (f) is defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 15](#DLM1513788) (which relate to share purchase schemes)
+- (f) is defined in [section CW 26G](#LMS32500) (Meaning of trustee) for the purposes of [section CW 26C](#LMS32492) (Meaning of exempt ESS)
 
 **trustee income** is defined in [section HC 7](#DLM1517266) (Trustee income)
 
@@ -102850,12 +103977,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **ask**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **asset**: replaced, on 1 April 2014, by [section 127(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **asset** paragraph (c): inserted, on 29 March 2018 (with effect on 14 April 2014), by [section 243(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **asset base**: replaced (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 288(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **asset value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **associated, associated person, person associated**: substituted, on 1 April 2010, by [section 557(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **associated internal software developer**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **associated mining operations**: amended, on 1 April 2014, by [section 127(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **associated non-attributing active CFC**: replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **ASX-listed Australian company**: inserted, on 29 March 2018 (with effect on 1 April 2016), by [section 243(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **attributable CFC amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(16)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **attributable FIF income method**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **attributed PIE income**: inserted, on 1 April 2010, by [section 557(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -102887,6 +104016,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **branch equivalent tax account**: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **bribe**: amended, on 7 November 2015, by [section 5(2)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **bright-line date**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(2)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **bright-line date**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **bright-line date**: amended, on 1 July 2016, by [section 50(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **building**: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -102906,12 +104036,15 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by [section 550(7)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **charitable organisation** paragraph (ab): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years, and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that section 144(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 applies for the relevant income year), on 30 June 2014, by [section 144(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **charitable purpose** paragraph (b)(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **charitable purpose** paragraph (b)(ii): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 243(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **child**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **civil union partner**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(11)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **close company** paragraph (a)(i): replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **close company** paragraph (a)(ii): replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **close company** paragraph (b): repealed (with effect on 1 April 2008), on 30 March 2017, by [section 288(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **close relative**: replaced, on 1 April 2017, by [section 288(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **combined imputation and CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -102925,8 +104058,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **community housing entity**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(7)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **company** paragraph (ab): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **company** paragraph (abc): inserted, on 29 March 2018, by [section 243(6)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ad): inserted, on 1 April 2008, by [section 23(3)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **company** paragraph (c): amended, on 29 March 2018, by [section 243(6)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **company** paragraph (k): inserted, on 29 March 2018, by [section 243(6)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **compensation**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(3)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **complying fund calculation period**: repealed, on 1 April 2009, by [section 56(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **complying fund rules**: replaced, on 1 April 2012, by [section 13(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741021) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
@@ -102938,6 +104074,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated BETA group**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(12)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated FDP group**: repealed, on 1 April 2017, by [section 288(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **continuity provisions** paragraph (bb): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 243(9)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **continuity provisions** paragraph (fb): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **continuity provisions** paragraph (h): repealed, on 1 April 2017, by [section 288(16)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **continuity provisions** paragraph (i): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(13)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -102973,6 +104110,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **CTRA**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **current accounting year**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(38)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **date of acquisition**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(3)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **date of acquisition**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(11)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **date of acquisition**: amended, on 1 July 2016, by [section 50(6)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **day of final decision**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(8)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -102992,6 +104130,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **descended associate**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(14)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **design registration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **design registration application**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **detached tax credit**: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 243(13)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **development**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(10)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **development investments**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(15)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -103006,6 +104145,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **distant workplace**: amended (with effect on 1 April 2015), on 30 March 2017, by [section 288(21)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **distant workplace**: inserted (with effect on 4 September 2010), on 30 March 2017, by [section 288(19)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **distant workplace**: repealed (with effect on 1 April 2015), on 30 March 2017, by [section 288(20)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **distinctive work clothing**: amended, on 29 March 2018 (with effect on 1 July 2013), by [section 243(15)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **distinctive work clothing**: amended (with effect on 1 July 2013), on 24 February 2016, by [section 235(13)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **distinctive work clothing**: amended, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(10)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **district health board**: repealed, on 1 October 2009, by [section 20(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -103019,8 +104159,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dividend treated as interest** paragraph (d): replaced, on 1 April 2017, by [section 288(27)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dwelling**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(11)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **dwelling** paragraph (a): amended, on 29 March 2018 (with effect on 1 April 2011 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 243(16)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **dwelling** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **dwelling** paragraph (b)(vi): amended, on 29 March 2018 (with effect on 1 April 2011 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 243(16)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **dwelling** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **dwelling** paragraph (c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(16)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **early life regime application day**: inserted, on 1 July 2010, by [section 557(46)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **effective look-through interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(12)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **election commencement year**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -103033,7 +104176,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(48)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emissions unit shortfall year**: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 132(13)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **employee** paragraph (ab): inserted (with effect on 1 April 2008), on 29 August 2011, by [section 130(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **employee** paragraph (ab): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 243(17)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employee** paragraph (ac): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(11)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **employee** paragraph (b): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 243(17)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employee** paragraph (b): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(15)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **employee** paragraph (b): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(11)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **employee** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(49)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103042,6 +104187,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employee** paragraph (c)(i): amended, on 1 April 2008, by [section 550(12)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **employee** paragraph (c)(ii): amended, on 1 April 2017, by [section 98(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **employee** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(50)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employee** paragraph (d): replaced, on 29 March 2018, by [section 243(18)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employee** paragraph (db): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(14)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **employee's superannuation accumulation** paragraph (a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(51)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (b)(iib): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(15)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -103063,9 +104209,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer sponsored group policy**: repealed, on 1 July 2010, by [section 118(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer's superannuation contribution**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employer’s workplace**: inserted, on 29 March 2018 (with effect on 1 April 2015), by [section 243(21)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **employing company**: repealed, on 29 March 2018, by [section 243(22)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employment**: amended, on 23 November 2010, by [section 25](../2010/122-governor-general-act-2010.md#DLM2999148) of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 **employment** paragraph (b): amended, on 1 April 2008, by [section 550(13)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **employment income**: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 154(11)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **employment income**: replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 243(23)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **end date**: replaced, on 29 March 2018 (with effect on 14 April 2014), by [section 243(25)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **engaged in full-time work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(4)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **entering owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(16)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **entering partner**: inserted, on 1 April 2008, by [section 23(5)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -103082,6 +104231,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **excluded fixed rate security**: amended, on 1 April 2015 (not applying, for an income year, to a debenture that a person is party to, if the debenture is issued under an arrangement entered into before 22 November 2013; and a binding ruling on the application of section FA 2(5) was issued to the person in relation to the arrangement; and the binding ruling would continue to apply but for the repeal of the substituting debenture rule by the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (the **Act**); and for the whole of the income year, the total amount and the term of all debentures issued under the arrangement are not more than those disclosed in the application for the binding ruling; and the person makes an irrevocable election in writing, received by the Commissioner on or before 31 July 2014, that the repeal of the substituting debenture rule in the Act does not apply to their debenture), by [section 144(13)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **excluded fixed rate security**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(63)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **exempt ESS**: inserted, on 29 March 2018, by [section 243(28)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **exempt interest** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **existing privilege**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -103169,7 +104319,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **forest sink emissions unit**: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 117(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **forestry business**: replaced (with effect on 1 April 2008), on 2 November 2012, by [section 154(17)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **forestry company** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 **formation loss**: inserted, on 1 April 2010, by [section 557(83)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **formation loss**: replaced, on 29 March 2018, by [section 243(33)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **former Financial Reporting Act**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **former Financial Reporting Standard 34**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **former Financial Reporting Standard 35**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -103177,6 +104327,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(21)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **fully imputed** paragraph (a): amended, on 29 March 2018, by [section 243(34)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2017, by [section 288(47)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 30 March 2017, by [section 288(46)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2013, by [section 154(18)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -103188,10 +104339,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **generally accepted accounting practice with IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **goods**: amended, on 29 March 2018 (with effect on 1 April 2015), by [section 243(35)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **goods**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(22)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **goods**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(22)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 117(11)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **grandparented charity**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(49)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **grandparented charity**: amended, on 29 March 2018 (with effect on 1 April 2017), by [section 243(36)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **grandparented Maori authority**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(50)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **grandparenting income year**: inserted, on 1 April 2011, by [section 132(19)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -103204,6 +104357,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **guarantor**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(20)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **guarantor**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(19)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **hedge** and **hedging**: inserted, on 17 July 2013, by [section 98(19)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **high-priced livestock** paragraph (a): amended, on 29 March 2018 (with effect on 1 April 2015), by [section 243(37)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **high-priced livestock** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **high-priced livestock** paragraph (a)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **high-priced livestock** paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -103229,6 +104383,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **imputation additional tax**: amended (with effect on 1 October 2016), on 30 March 2017, by [section 288(51)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **income derived from New Zealand**: repealed, on 21 December 2010, by [section 132(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **income from employment** paragraph (b)(iv): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **income from employment** paragraph (c): replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 243(38)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **income from employment** paragraph (d): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(95)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income from mining**: repealed, on 1 April 2014, by [section 127(14)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103249,6 +104404,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 144(23)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **inform**: inserted, on 2 June 2016, by [section 71(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **initial provisional tax liability** paragraph (a): replaced, on 1 April 2017, by [section 98(6)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **initial provisional tax liability** paragraph (a): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **initial provisional tax liability** paragraph (b): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2017, by [section 98(6)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -103307,7 +104464,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **lessee** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(11)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessor** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessor** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 **liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(24)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **liabilities**: replaced, on 29 March 2018 (with effect on 14 April 2014), by [section 243(41)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **licensed non-bank deposit taker**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(42)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **licensed security holder**: inserted, on 1 July 2016, by [section 50(7)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **life financial reinsurance**: inserted, on 1 January 2010, by [section 557(110)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life fund PIE**: inserted, on 1 April 2010, by [section 557(111)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103326,13 +104484,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **listed PIE**: inserted, on 1 April 2010, by [section 557(116)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **listed research provider**: repealed, on 1 October 2009, by [section 20(4)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section YA 1 **Lloyd’s of London**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(44)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **loan** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(117)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **loan** paragraph (c): repealed, on 1 April 2014, by [section 127(18)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **local authority** paragraph (b)(x): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 154(22)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **look-through company**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(24)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section YA 1 **look-through company** paragraph (eb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through company** paragraph (eb): replaced, on 29 March 2018 (with effect on 1 April 2017), by [section 243(45)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **look-through company** paragraph (ec): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through company** paragraph (ed): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through company** paragraph (ee): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -103340,11 +104499,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **look-through company** paragraph (eg): inserted, on 1 April 2017 (applying for income years beginning on or after this date), by [section 288(60)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through company deduction**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(25)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **look-through counted owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(26)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **look-through counted owner** paragraph (a)(i): repealed, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **look-through counted owner** paragraph (bb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(61)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through counted owner** paragraph (c): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(62)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(27)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **look-through interest** paragraph (a): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(63)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through interest** paragraph (b): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(64)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through interest** paragraph (c): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **loss** paragraph (c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(24)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **loss-attributing qualifying company**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(28)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -103398,9 +104559,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **mortality profit formula**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **multi-rate PIE**: inserted, on 1 April 2010, by [section 557(121)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **multi-rate PIE** paragraph (e): repealed, on 1 July 2010, by [section 557(122)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **natural person**: replaced, on 29 March 2018, by [section 243(47)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **net asset balance**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(26)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **net asset balance**: amended, on 30 June 2014, by [section 144(28)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **net assets**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(29)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **net assets**: amended, on 29 March 2018 (with effect on 14 April 2014), by [section 243(48)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable FIF income**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(26)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -103453,6 +104616,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-resident mining operator**: repealed, on 1 April 2014, by [section 127(37)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **non-resident owning body**: replaced, on 30 March 2017, by [section 288(73)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **non-resident seasonal worker**: replaced, on 1 October 2014, by [section 144(32)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **normal retiring age**: replaced, on 29 March 2018, by [section 243(49)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **notified foreign investor**: inserted, on 29 August 2011, by [section 130(11)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **notified investor rate**: inserted, on 1 April 2010, by [section 557(136)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **notified investor rate**: amended, on 1 October 2010, by [section 30(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -103476,8 +104640,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **NZIAS 39**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 39**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 41**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **offered or was offered or entered into**: amended, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(50)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **offshore development**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(138)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **offshore RLWT person**: inserted, on 1 July 2016, by [section 50(8)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 **offshore RLWT person** paragraph (c): amended, on 29 March 2018 (with effect on 1 July 2016), by [section 243(51)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **offshore RLWT person** paragraph (c)(iv): amended (with effect on 1 July 2016), on 21 February 2017, by [section 98(7)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **offshore RLWT person** paragraph (c)(vi): amended (with effect on 1 July 2016), on 21 February 2017, by [section 98(7)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **old company tax rate**: inserted, on 1 April 2008, by [section 550(36)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -103527,6 +104693,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **period of continuous work** paragraph (a): amended (with effect on 1 April 2015), on 30 March 2017, by [section 288(85)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **period of continuous work**: inserted (with effect on 4 September 2010), on 30 March 2017, by [section 288(83)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **period of continuous work**: repealed (with effect on 1 April 2015), on 30 March 2017, by [section 288(84)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **period of restriction**: repealed, on 29 March 2018, by [section 243(56)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **permit area**: replaced, on 1 April 2014, by [section 127(42)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **permit area** paragraph (b): amended (with effect on 1 April 2014), on 24 February 2016, by [section 235(43)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **personal injury by accident**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(12)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -103617,6 +104784,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **present value (net)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **principal settlor**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(10)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **principal settlor**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(59)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **private use**: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(33)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 154(31)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **profit participation policy**: inserted, on 1 July 2010, by [section 557(169)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103735,6 +104903,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **salary or wages** paragraph (b): replaced, on 1 April 2012, by [section 13(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741021) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section YA 1 **savings component**: inserted, on 1 July 2010, by [section 557(189)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **savings product policy**: substituted, on 1 July 2010, by [section 118(28)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **savings product policy** paragraph (b): amended (with effect on 1 July 2010), on 29 March 2018, by [section 243(68)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **savings product policy** paragraph (b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 117(26)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **schedular income** paragraph (a): substituted, on 1 July 2010, by [section 557(190)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (b): repealed, on 1 April 2014, by [section 127(49)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -103742,26 +104911,32 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **schedular income** paragraph (db): inserted, on 1 April 2010, by [section 557(192)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(193)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (h): repealed, on 2 November 2012, by [section 154(36)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **schedular income** paragraph (j): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(69)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **schedular policyholder base income**: inserted, on 1 July 2010, by [section 557(194)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **scheduled overhaul period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(101)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **scientific or technological uncertainty**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(102)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **secured amounts**: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(40)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 288(103)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **self-remission** paragraph (b): repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(70)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **services** paragraph (a): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **services** paragraph (b): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **settlement**: amended (with effect on 4 September 2010), on 27 February 2014, by [section 127(50)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **settlement** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(12)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **settlement** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(12)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **settlement** paragraph (c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(71)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **settlement of relationship property** first definition: inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 24 February 2016, by [section 235(59)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 **settlement of relationship property** second definition: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(58)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **settlement of relationship property** second definition: repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(72)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **settlement of relationship property** third definition: repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(72)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **settlor**: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(41)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **settlor** paragraph (a): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(51)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **settlor** paragraph (c): added, on 1 April 2010, by [section 557(196)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **share** paragraph (bb): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(197)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **share** paragraph (g): replaced, on 29 March 2018, by [section 243(74)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **share purchase agreement**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(198)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **share purchase agreement**: amended (with effect on 1 October 2012), on 2 November 2012, by [section 154(37)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **share purchase agreement**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(29)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **share purchase scheme**: repealed, on 29 March 2018, by [section 243(76)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **share reorganisation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(199)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder** paragraph (c): amended, on 1 April 2017, by [section 288(105)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder** paragraph (c): amended, on 30 March 2017, by [section 288(104)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -103770,7 +104945,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **shareholder base**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder base allowable deductions**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder base income**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **shareholder-employee** paragraph (a): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 243(78)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **shareholder-employee** paragraph (a): amended, on 30 March 2017, by [section 288(106)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **shareholder-employee** paragraph (a)(i): inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 243(78)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **shareholder-employee** paragraph (a)(ii): inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 243(78)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **shareholder-employee** paragraph (b): repealed, on 30 March 2017, by [section 288(106)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder-employee** paragraph (c): repealed, on 30 March 2017, by [section 288(106)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder FDP ratio**: repealed, on 1 April 2017, by [section 288(107)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -103791,6 +104969,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **stapled debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **starting date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(203)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **State enterprise**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 **statutory trustee company**: amended, on 29 March 2018, by [section 243(81)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **subsidy claim form** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **subsidy claim form** paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **substituting debenture**: repealed, on 1 April 2015 (not applying, for an income year, to a debenture that a person is party to, if the debenture is issued under an arrangement entered into before 22 November 2013; and a binding ruling on the application of section FA 2(5) was issued to the person in relation to the arrangement; and the binding ruling would continue to apply but for the repeal of the substituting debenture rule by the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (the **Act**); and for the whole of the income year, the total amount and the term of all debentures issued under the arrangement are not more than those disclosed in the application for the binding ruling; and the person makes an irrevocable election in writing, received by the Commissioner on or before 31 July 2014, that the repeal of the substituting debenture rule in the Act does not apply to their debenture), by [section 144(43)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -103812,6 +104991,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **tax pooling account**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 557(209)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **tax position**: replaced, on 24 February 2016, by [section 235(61)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **tax situation**: inserted, on 24 February 2016, by [section 235(62)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **tax situation**: amended, on 29 March 2018, by [section 243(84)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **tax withheld**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(210)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **taxable bonus issue** paragraph (e): inserted (with effect on 1 October 2012), on 2 November 2012, by [section 154(39)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **taxable distribution**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(32)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -103829,6 +105009,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **tertiary education subsidiary**: inserted (with effect on 1 July 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(63)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **tertiary institution**: repealed, on 1 October 2009, by [section 20(7)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(33)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **time bar**: amended, on 29 March 2018, by [section 243(85)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **time of the disposal**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(64)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **time of the sale**: repealed (with effect on 1 April 2015), on 24 February 2016, by [section 235(65)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **Tokelau International Trust Fund**: inserted, on 1 April 2008, by [section 550(65)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -103850,6 +105031,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **trust rules** paragraph (a): repealed, on 1 April 2011, by [section 117(30)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trust rules** paragraph (gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(116)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trust rules** paragraph (h): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(15)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **trustee** paragraph (f): replaced, on 29 March 2018, by [section 243(86)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **turnover**: amended, on 1 April 2008, by [section 23(14)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103990,6 +105172,30 @@ apply, ask, inform, notify, request
 <details><summary>Amendment history</summary>
 
 - Section YA 4: inserted, on 2 June 2016, by [section 72](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516096) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="LMS36232"></a>
+
+#### YA 5 General rule: capacity of trustees
+
+**Trustees acting in separate capacity**
+
+(1) A person who is acting as a trustee of a trust is acting in a capacity that is separate from their other capacities.
+
+**Other capacities**
+
+(2) The other capacities of the person referred to in subsection (1) may include—
+
+- (a) their personal capacity:
+- (b) their capacity as a body corporate that is a legal person:
+- (c) their capacity as a trustee of another trust or as an agent.
+
+agent, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section YA 5: inserted, on 29 March 2018, by [section 244](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175589) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -104157,13 +105363,15 @@ associated person, company, Crown Research Institute, group of companies, group 
 
 **Person other than company**
 
-(5) In this section, a person other than a company includes a company acting in its capacity as a trustee of a trust.
+(5) *\[Repealed\]*
 
 associated person, company, land provisions, market value circumstance, market value interest, voting interest
 
 <details><summary>Amendment history</summary>
 
 - Section YB 3: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 3(5) heading: repealed, on 29 March 2018, pursuant to [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YB 3(5): repealed, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -104663,7 +105871,7 @@ company, market value, market value interest, option, share
 
 **When subsection (2) applies**
 
-(1) Subsection (2) applies if a company (the **shareholder company**) is or is treated as having, whether under subsection (2) or otherwise, a voting interest in another company (the **issuing company**).
+(1) Subsection (2) applies if a company (the **shareholder company**) has or is treated as having, whether under subsection (2) or otherwise, a voting interest in another company (the **issuing company**).
 
 **Voting interest attributed to shareholders**
 
@@ -104702,6 +105910,7 @@ company, direct market value circumstance, direct market value interest, direct 
 
 <details><summary>Amendment history</summary>
 
+- Section YC 4(1): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 245(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175592) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YC 4 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by [section 567](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178911) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -104864,6 +106073,10 @@ company, share, trustee
 - (c) any share in the trustee or option over a share in the trustee is disposed of, issued, or granted; and
 - (d) to the extent to which the disposal, issue, or grant changes the beneficial ownership of the share or option over a share in the first company, unless it can be shown not to have a purpose or effect of defeating the intent and application of any of the continuity provisions.
 
+**Company acting as trustee**
+
+(3B) A reference to company in subsection (3)(b) includes a company that is acting in the capacity of trustee.
+
 **Trustee treated as disposing of share or option**
 
 (4) The trustee is treated as having disposed of the share or option in the first company, at the time of the disposal, issue, or grant, to an unrelated person and having immediately reacquired the share or option.
@@ -104875,6 +106088,13 @@ company, share, trustee
 company, continuity provisions, market value interest, share, statutory trustee company, trustee, voting interest
 
 2004 No 35 s [OD 5(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section YC 9(3B) heading: inserted, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YC 9(3B): inserted, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1523087"></a>
 
@@ -105500,35 +106720,35 @@ credit account continuity provisions, excluded fixed rate security
 
 **What this section does**
 
-(1) This section contains the rules for determining when a person who is not a company is a New Zealand resident for the purposes of this Act.
+(1) This section contains the rules for determining when a natural person is a New Zealand resident for the purposes of this Act.
 
 **Permanent place of abode in New Zealand**
 
-(2) Despite anything else in this section, a person is a New Zealand resident if they have a permanent place of abode in New Zealand, even if they also have a permanent place of abode elsewhere.
+(2) Despite anything else in this section, a natural person is a New Zealand resident if they have a permanent place of abode in New Zealand, even if they also have a permanent place of abode elsewhere.
 
 **183 days in New Zealand**
 
-(3) A person is a New Zealand resident if they are personally present in New Zealand for more than 183 days in total in a 12-month period.
+(3) A natural person is a New Zealand resident if they are personally present in New Zealand for more than 183 days in total in a 12-month period.
 
 **Person treated as resident from first of 183 days**
 
-(4) If subsection (3) applies, the person is treated as resident from the first of the 183 days until the person is treated under subsection (5) as ceasing to be a New Zealand resident.
+(4) If subsection (3) applies, the natural person is treated as resident from the first of the 183 days until the natural person is treated under subsection (5) as ceasing to be a New Zealand resident.
 
 **Ending residence: 325 days outside New Zealand**
 
-(5) A person treated as a New Zealand resident only under subsection (3) stops being a New Zealand resident if they are personally absent from New Zealand for more than 325 days in total in a 12-month period.
+(5) A natural person treated as a New Zealand resident only under subsection (3) stops being a New Zealand resident if they are personally absent from New Zealand for more than 325 days in total in a 12-month period.
 
 **Person treated as non-resident from first of 325 days**
 
-(6) The person is treated as not resident from the first of the 325 days until they are treated again as resident under this section.
+(6) The natural person is treated as not resident from the first of the 325 days until they are treated again as resident under this section.
 
 **Government servants**
 
-(7) Despite subsection (5), a person who is personally absent from New Zealand in the service, in any capacity, of the New Zealand Government is treated as a New Zealand resident during the absence.
+(7) Despite subsection (5), a natural person who is personally absent from New Zealand in the service, in any capacity, of the New Zealand Government is treated as a New Zealand resident during the absence.
 
 **Presence for part-days**
 
-(8) For the purposes of this section, a person personally present in New Zealand for part of a day is treated as—
+(8) For the purposes of this section, a natural person personally present in New Zealand for part of a day is treated as—
 
 - (a) present in New Zealand for the whole day; and
 - (b) not absent from New Zealand for any part of the day.
@@ -105545,12 +106765,24 @@ credit account continuity provisions, excluded fixed rate security
 
 (11) Despite subsection (3), a non-resident seasonal worker is treated for the duration of their employment under the recognised seasonal employer (RSE) instructions as a non-resident.
 
-company, New Zealand resident, non-resident seasonal worker, recognised seasonal employer (RSE) instructions
+**Treatment of trustees**
+
+(12) In this section, a natural person includes a natural person who is acting in the capacity of trustee.
+
+natural person, New Zealand resident, non-resident seasonal worker, recognised seasonal employer (RSE) instructions, trustee
 
 2004 No 35 s [OE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section YD 1(1): amended, on 29 March 2018, by [section 246(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(2): amended, on 29 March 2018, by [section 246(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(3): amended, on 29 March 2018, by [section 246(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(4): amended, on 29 March 2018, by [section 246(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(5): amended, on 29 March 2018, by [section 246(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(6): amended, on 29 March 2018, by [section 246(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(7): amended, on 29 March 2018, by [section 246(7)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(8): amended, on 29 March 2018, by [section 246(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YD 1(9) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to [section 571(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(9): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 571(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(10) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to [section 571(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -105558,10 +106790,15 @@ company, New Zealand resident, non-resident seasonal worker, recognised seasonal
 - Section YD 1(11) heading: added (with effect on 1 April 2009), on 6 October 2009, by [section 571(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(11): added (with effect on 1 April 2009), on 6 October 2009, by [section 571(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(11): amended, on 1 October 2014, by [section 146(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145415) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YD 1(12) heading: inserted, on 29 March 2018, by [section 246(9)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1(12): inserted, on 29 March 2018, by [section 246(9)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1 list of defined terms **company**: repealed, on 29 March 2018, by [section 246(10)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 1 list of defined terms **natural person**: inserted, on 29 March 2018, by [section 246(10)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YD 1 list of defined terms **non-resident seasonal worker**: added (with effect on 1 April 2009), on 6 October 2009, by [section 571(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1 list of defined terms **recognised seasonal employer (RSE) instructions**: inserted, on 1 October 2014, by [section 146(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145415) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YD 1 list of defined terms **recognised seasonal employment scheme**: repealed, on 1 October 2014, by [section 146(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145415) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YD 1 list of defined terms **transitional resident**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 571(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1 list of defined terms **trustee**: inserted, on 29 March 2018, by [section 246(10)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175593) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -105578,6 +106815,10 @@ company, New Zealand resident, non-resident seasonal worker, recognised seasonal
 - (c) its centre of management is in New Zealand:
 - (d) its directors, in their capacity as directors, exercise control of the company in New Zealand, even if the directors’ decision-making also occurs outside New Zealand.
 
+**Treatment of trustees**
+
+(1B) In this section, a company includes a company that is acting in the capacity of trustee.
+
 **International tax rules**
 
 (2) Despite subsection (1), for the purpose of the international tax rules, a company is treated as remaining resident in New Zealand if it becomes a foreign company but is resident in New Zealand again within 183 days afterwards.
@@ -105586,9 +106827,17 @@ company, New Zealand resident, non-resident seasonal worker, recognised seasonal
 
 (3) Despite subsection (1), the trustee of the Cook Islands National Superannuation Fund, established by the Cook Islands National Superannuation Fund Deed under the Cook Islands National Superannuation Scheme Act 2000 (Cook Islands), is not a New Zealand resident.
 
-company, director, foreign company, New Zealand resident
+company, director, foreign company, New Zealand resident, trustee
 
 2004 No 35 ss [GC 9(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OE 2(1), (1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section YD 2(1B) heading: inserted, on 29 March 2018, by [section 247(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175594) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 2(1B): inserted, on 29 March 2018, by [section 247(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175594) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YD 2 list of defined terms **trustee**: inserted, on 29 March 2018, by [section 247(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175594) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1523139"></a>
 
@@ -105763,7 +107012,7 @@ New Zealand, resident in New Zealand
 
 accident compensation payment, amount, business, company, debenture, deduction, dispose, employer, fixed establishment, general insurance, income, interest, life insurer, local authority, money lent, New Zealand, New Zealand partnership, New Zealand resident, non-resident, partner, pay, pension, public authority, redemption payment, royalty, share, source in New Zealand, superannuation scheme
 
-2004 No 35 [ss FB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s FB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
@@ -105772,7 +107021,7 @@ accident compensation payment, amount, business, company, debenture, deduction, 
 - Section YD 4(17B): inserted, on 1 April 2008, by [section 26(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4 list of defined terms **New Zealand partnership**: inserted, on 1 April 2008, by [section 26(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4 list of defined terms **partner**: inserted, on 1 April 2008, by [section 26(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YD 4 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by [section 573](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401546) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 4 compare note: amended, on 29 March 2018 (with effect on 1 April 2008), by section 248 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -105905,7 +107154,7 @@ amount, business, gross, financial arrangement, fixed establishment, income, inc
 (3) Despite subsection (2), the Commissioner may reduce the amount that is treated as having a source in New Zealand to the extent to which the country in which the non-resident is resident would treat an amount derived by a New Zealand resident from sea transport from that country as—
 
 - (a) not having a source in that country:
-- (b) otherwise as exempt from income tax in that country.
+- (b) otherwise as exempt from, or not liable to, income tax in that country.
 
 **No deduction**
 
@@ -105921,6 +107170,7 @@ amount, Commissioner, income, income tax, New Zealand resident, non-resident
 
 <details><summary>Amendment history</summary>
 
+- Section YD 6(3)(b): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 249(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175596) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YD 6(4): amended, on 2 November 2012, by [section 159](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985951) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -105999,6 +107249,46 @@ business, fixed establishment, general insurance, insurance, insurance contract,
 <details><summary>Amendment history</summary>
 
 - Section YD 8(3)(a): amended, on 2 November 2012, by [section 161](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985953) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="LMS36389"></a>
+
+#### YD 8B Apportionment of life insurance premiums derived by Lloyd’s of London
+
+**What this section applies to**
+
+(1) This section applies when—
+
+- (a) a premium is paid under a life insurance policy; and
+- (b) the premium is derived by Lloyd’s of London; and
+- (c) the life insurance policy is described in subsection (4); and
+- (d) the life insurance policy is offered or was offered or entered into within New Zealand.
+
+**Ten percent of premium from source in New Zealand**
+
+(2) Ten percent of the gross premium is treated as having a source in New Zealand and the remainder of the gross premium is treated as not having a source in New Zealand.
+
+**Special rules**
+
+(3) The following provisions apply in relation to taxation of the 10% amount:
+
+- (a) Lloyd’s of London is denied a deduction for expenditure or loss incurred, under [section DW 3B](#LMS33475) (Lloyd’s of London: deductions for life insurance business):
+- (b) [sections HD 3](#DLM1517384) (Agents’ duties and liabilities), [HD 17B](#LMS34200) (Lloyd’s of London: agents for life insurance), and [HR 13](#LMS34648) (Lloyd’s of London: life insurance) impose certain obligations to provide a return of income and pay income tax on the income.
+
+**Types of life insurance policies**
+
+(4) The life insurance policy referred to in subsection (1) is a life insurance policy that—
+
+- (a) is made available to the general public; and
+- (b) is not a profit participation policy or a savings product policy or both; and
+- (c) does not provide for a benefit that is an annuity.
+
+deduction, income, income tax, life insurance policy, Lloyd’s of London, offered or was offered or entered into, pay, premium, profit participation policy, return of income, savings product policy, source in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Section YD 8B: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 250(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175597) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -106581,6 +107871,18 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 
 </details>
 
+<a id="LMS36633"></a>
+
+#### 11 Schedular taxable income: life insurance premiums derived by Lloyd’s of London
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income under [section CR 3B](#LMS32303) (Lloyd’s of London: income from life insurance premiums) is 0.28.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 part A clause 11: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 251(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1523208"></a>
 
 ### Part B Low income amount
@@ -106733,7 +108035,9 @@ If [clause 4](#DLM1523224) does not apply, the payment rate for a payment of res
 
 #### 4 Interest: most companies
 
-The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not a trustee or a Maori authority. However, this restriction does not apply if the trustee is a portfolio investment entity.
+(1) The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not a Maori authority.
+
+(2) For the purposes of subclause (1), a company includes a company that is acting in the capacity of trustee for a portfolio investment entity.
 
 |  |
 | --- |
@@ -106760,7 +108064,7 @@ The payment rate for a payment of resident passive income that consists of inter
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 part D clause 4: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 120(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 1 part D clause 4: replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 1 part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 120(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -106927,7 +108231,13 @@ If an employee has notified their employer that the employee’s tax code is “
 
 #### 3 “No notification” tax code
 
-If an employee’s tax code under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 is “no notification”, the basic tax rate amount for a payment of salary or wages is set by applying the rate of 0.45 for each dollar of the payment.
+If an employee’s tax code under [section 24B(3B)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 is “no notification”, the basic tax rate amount for a payment of salary or wages is set by applying the rate of 0.45 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 part A clause 3: amended, on 29 March 2018 (with effect on 2 June 2016), by [section 252(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1523242"></a>
 
@@ -106969,10 +108279,11 @@ If an employee has notified their employer that the employee’s tax code is “
 
 #### 7 “CAE” or “EDW” tax code
 
-If an employee has notified their employer that the employee’s tax code is “CAE” or “EDW” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is “CAE” or “EDW” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural employee or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 part A clause 7: amended, on 29 March 2018 (with effect on 1 April 2008), by [section 252(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 7: amended, on 1 October 2010, by [section 36(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981072) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
@@ -107012,9 +108323,11 @@ If an employee has notified their employer that the employee's tax code is “SB
 | **Row** | **Condition** | **Tax rate** |
 | --- | --- | --- |
 | 1 | [Section RD 17(2)(a)](#DLM1519976) applies and the sum is $14,000 or less. | 0.105 |
+| 1B | [Section RD 10(2C)](#DLM1519961) applies. | 0.105 |
 | 2 | [Section RD 10(2)(a)](#DLM1519961) or [RD 17(2)(b)](#DLM1519976) applies. | 0.175 |
 | 3 | [Section RD 10(2)(b)](#DLM1519961) or [RD 17(2)(c)](#DLM1519976) applies. | 0.300 |
 | 4 | [Section RD 10(2)(c)](#DLM1519961) or [RD 17(2)(d)](#DLM1519976) applies. | 0.330 |
+| 5 | [Section RD 10(2D)](#DLM1519961) applies. | 0.450 |
 
 |  |
 | --- |
@@ -107023,6 +108336,8 @@ If an employee has notified their employer that the employee's tax code is “SB
 <details><summary>Amendment history</summary>
 
 - Schedule 2 part B table 1: substituted, on 1 October 2010, by [section 37](../2010/27-taxation-budget-measures-act-2010.md#DLM2981073) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 2 part B table 1 row 1B: inserted, on 29 March 2018, by [section 252(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 part B table 1 row 5: inserted, on 29 March 2018, by [section 252(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -107849,7 +109164,7 @@ A foreign investment variable-rate PIE must apply the prescribed investor rates 
 | 6 | Interest derived under a financial arrangement, being an amount referred to in the definition of interest, paragraph (a) or (b), that has a source in New Zealand and is of an amount calculated under [subpart EW](#DLM1515229). | 0.0144 |
 | 7 | A fully imputed dividend derived from a company resident in New Zealand, other than a dividend in relation to which a supplementary dividend is paid. | 0.0000 |
 | 8 | A foreign-sourced amount. | 0.0000 |
-| 9 | An amount derived under a financial arrangement that has a source in New Zealand other than an amount of interest referred to in row 4. | 0.0000 |
+| 9 | An amount derived under a financial arrangement that has a source in New Zealand other than an amount of interest referred to in row 6. | 0.0000 |
 
 <details><summary>Amendment history</summary>
 
@@ -107857,6 +109172,7 @@ A foreign investment variable-rate PIE must apply the prescribed investor rates 
 - Schedule 6 table 1B: replaced, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 163(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985956) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 6 table 1B row 1: amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years but not applying for a dividend attributed to an investor by a PIE before 26 February 2015, if the PIE takes, before that date, a tax position for the dividend relying on the table amended by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 as it was immediately before the amendments made by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), on 24 February 2016, by [section 237(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391960) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 6 table 1B row 3: amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years but not applying for a dividend attributed to an investor by a PIE before 26 February 2015, if the PIE takes, before that date, a tax position for the dividend relying on the table amended by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 as it was immediately before the amendments made by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), on 24 February 2016, by [section 237(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391960) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Schedule 6 table 1B row 9: amended, on 29 March 2018 (with effect on 1 April 2012 and applying for the 2012–13 and later income years), by [section 253(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12362) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -108460,10 +109776,11 @@ expenditure related to the acquisition of land
 
 ## Schedule 25 Foreign investment funds
 
-[ss CQ 5](#DLM1512887), [DN 6](#DLM1513906), [EX 28](#DLM1515503), [EX 29](#DLM1515509), [EX 31](#DLM1515516), [EX 32](#DLM1515518), [EX 35–EX 39](#DLM1515530), [EX 46](#DLM1515559), [EZ 32](#DLM1516104)
+[ss CQ 5](#DLM1512887), [DN 6](#DLM1513906), [ED 2B](#LMS33554), [EX 28](#DLM1515503), [EX 29](#DLM1515509), [EX 31](#DLM1515516), [EX 32](#DLM1515518), [EX 35–EX 39](#DLM1515530), [EX 46](#DLM1515559), [EZ 32](#DLM1516104)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 25 heading: amended, on 29 March 2018 (with effect on 1 April 2016), by [section 254](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175605) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 25 heading: amended (with effect on 1 April 2008), on 6 October 2009, by [section 585(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178928) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -108748,6 +110065,8 @@ Adventist Development and Relief Agency
 
 African Enterprise (New Zealand) Aid and Development Fund
 
+Against Malaria Foundation (New Zealand)
+
 Akha Rescue Ministry Charitable Trust
 
 Alhay Buhay Foundation Trust
@@ -108760,6 +110079,8 @@ Bangladesh Flood Appeal Trust
 
 Books for Africa
 
+Byond Disaster Relief New Zealand
+
 Cambodia Trust (Aotearoa-New Zealand)
 
 Caritas Aotearoa-New Zealand
@@ -108767,6 +110088,8 @@ Caritas Aotearoa-New Zealand
 Channel 2 Cyclone Aid for Samoa
 
 Cheboche Area Trust Incorporated
+
+Child Rescue Charitable Trust
 
 Childfund New Zealand Limited
 
@@ -108788,8 +110111,6 @@ Cyclone Val Relief Fund
 
 Deepavali Charitable Trust
 
-Destiny Rescue Charitable Aid Trust
-
 DIPS’N Charitable Trust (International)
 
 Educational Aid for International Development Trust Board
@@ -108799,6 +110120,8 @@ Every Home Global Concern Incorporated
 Face Nepal Charitable Trust Board New Zealand
 
 First Steps Himalaya
+
+Flying for Life Charitable Trust
 
 Fountain of Peace Children’s Foundation New Zealand
 
@@ -108849,6 +110172,8 @@ Limbs 4 All Charitable Trust
 Marama Global – Education
 
 Marama Global – Health
+
+Médecins Sans Frontières New Zealand Charitable Trust
 
 Medicine Mondiale
 
@@ -108984,9 +110309,9 @@ The United Nations International Children’s Emergency Fund (UNICEF)
 
 The Winston Churchill Memorial Trust
 
-The World Swim for Malaria Foundation (New Zealand)
-
 Together for Uganda
+
+Tony McClean Nepal Trust
 
 Toraja Rural Development Charitable Trust
 
@@ -109004,27 +110329,33 @@ World Vision of New Zealand (Incorporated)
 
 Youth Education and Training Initiatives (YETI) Nepal Trust
 
+Zimbabwe Rural Schools Library Trust
+
 Zonta International District 16 (New Zealand) Charitable Trust
 
 <details><summary>Amendment history</summary>
 
 - Schedule 32 **ADC Incorporated (Aotearoa Development Cooperative)**: inserted (with effect on 20 June 2014), on 24 February 2016, by [section 240(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Adullam Humanitarian Aid Trust**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Schedule 32 **Against Malaria Foundation (New Zealand)**: inserted, on 29 March 2018 (with effect on 3 July 2008), by [section 256(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Aotearoa Development Cooperative**: repealed (with effect on 1 April 2015), on 24 February 2016, by [section 240(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Astha Childrens Home (Nepal/New Zealand)**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Bicycles for Humanity, Auckland**: repealed (with effect on 3 December 2015), on 30 March 2017, by [section 297(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Bright Hope International Trust**: repealed, on 6 October 2009, by [section 589(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 32 **Byond Disaster Relief New Zealand**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 256(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Cambodia Trust (Aotearoa-New Zealand)**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 32 **Child Rescue Charitable Trust**: inserted, on 29 March 2018 (with effect on 11 August 2017), by [section 256(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Childfund New Zealand Limited**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Children on the Edge (NZ) Trust**: repealed (with effect on 28 March 2011), on 24 February 2016, by [section 240(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Christian Children's Fund of New Zealand Limited (CCFNZ)**: repealed, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Cure Kids**: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 124(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546376) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 32 **Deepavali Charitable Trust**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Schedule 32 **Destiny Rescue Charitable Aid Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 32 **Destiny Rescue Charitable Aid Trust**: repealed, on 29 March 2018 (with effect on 11 August 2017), by [section 256(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Education Aid for International Development Trust Board**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Every Home Global Concern Incorporated**: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 149(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736223) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Schedule 32 **Face Nepal Charitable Trust Board New Zealand**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **First Steps Himalaya**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 32 **Flying for Life Charitable Trust**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 256(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Fountain of Peace Children’s Foundation New Zealand**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Fund for Timor**: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 105(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166097) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Schedule 32 **GC Aid**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -109044,6 +110375,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Limbs 4 All Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Marama Global – Education**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 32 **Marama Global – Health**: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 129(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198424) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 32 **Médecins Sans Frontières New Zealand Charitable Trust**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 256(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Mercy Mission of New Zealand Trust Board**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Mercy Ships New Zealand**: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 240(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391964) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 32 **Microdreams Foundation New Zealand Humanitarian Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -109081,11 +110413,13 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **The Red Cross Society Incorporated**: repealed (with effect on 14 December 1993), on 30 March 2017, by [section 297(1)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **The Unions Aotearoa International Development Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(g)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **The Volunteer Service Abroad (Incorporated)**: repealed, on 21 December 2010, by [section 139(1)(e)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Schedule 32 **The World Swim for Malaria Foundation (New Zealand)**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 32 **The World Swim for Malaria Foundation (New Zealand)**: repealed, on 29 March 2018 (with effect on 3 July 2008), by [section 256(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 32 **Tony McClean Nepal Trust**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 256(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 32 **Toraja Rural Development Charitable Trust**: inserted (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 297(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 32 **Triyog Himalaya Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **UNHCR (United Nations High Commissioner for Refugees)**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Youth Education and Training Initiatives (YETI) Nepal Trust**: inserted (with effect on 1 April 2013), on 30 March 2017, by [section 297(2)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832859) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 32 **Zimbabwe Rural Schools Library Trust**: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 256(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175606) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -109233,6 +110567,8 @@ Agriquality New Zealand Limited
 
 Airways Corporation of New Zealand Limited
 
+Animal Control Products Limited
+
 Asure New Zealand Limited
 
 Electricity Corporation of New Zealand Limited
@@ -109244,6 +110580,8 @@ Housing New Zealand Corporation
 Housing New Zealand Limited
 
 KiwiRail Holdings Limited
+
+Kordia Group Limited
 
 Landcorp Farming Limited
 
@@ -109267,6 +110605,7 @@ Works and Development Services Corporation (NZ)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 36 Part A: amended, on 29 March 2018, by [section 257](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175607) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 36 Part A: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 36 Part A: amended, on 1 December 2015, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 36 Part A: amended, on 1 December 2015, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
@@ -125798,6 +127137,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 2](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175213)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 53](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512407), [54](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512408)
 
