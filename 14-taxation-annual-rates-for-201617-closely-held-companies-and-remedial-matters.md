@@ -9,9 +9,9 @@ assent: "2017-03-30"
 
 # Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/14/en/2017-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/14/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2017
+**Version as at:** 29 March 2018
 
 **Assent:** 30 March 2017
 
@@ -43,9 +43,9 @@ This Act is the Taxation (Annual Rates for 2016–17, Closely Held Companies, an
 
 (4) [Section 297(1)](#DLM6832859) comes into force on 14 December 1993.
 
-(5) [Section 351(1)](#DLM6832909) comes into force on 1 August 2003.
+(5) *\[Repealed\]*
 
-(6) [Sections 365](#DLM6832922), [386(1) and (2)](#DLM6832951), [387](#DLM6832952), [388](#DLM6832953), [389](#DLM7030646), [390](#DLM6832956), [392](#DLM7030658), [393](#DLM7030659), and [394(5), (6), and (8)](#DLM6832964) come into force on 1 April 2005.
+(6) [Sections 365](#DLM6832922), [387](#DLM6832952), [388](#DLM6832953), [389](#DLM7030646), [390](#DLM6832956), [392](#DLM7030658), [393](#DLM7030659), and [394(5), (6), and (8)](#DLM6832964) come into force on 1 April 2005.
 
 (7) [Sections 385](#DLM6832950), [386(1) and (3)](#DLM6832951), [391](#DLM7030649), and [394(2), (3), (4), and (7)](#DLM6832964) come into force on 1 April 2006.
 
@@ -97,7 +97,7 @@ This Act is the Taxation (Annual Rates for 2016–17, Closely Held Companies, an
 
 (31) [Section 104](#DLM7030446) comes into force on 1 July 2016.
 
-(32) [Sections 194](#DLM6832562), [202](#DLM6832572), [207](#DLM6832579), [208](#DLM6832580), [209](#DLM6832581), [213](#DLM6832585), [214(4) and (7)](#DLM6832592), [215(4) and (6)](#DLM6832594), [288(51)](#DLM6832706), [349](#DLM7030633), [353(3) and (5)](#DLM6832911), [362](#DLM7030636), and [367](#DLM6832925) come into force on 1 October 2016.
+(32) [Sections 194](#DLM6832562), [202](#DLM6832572), [207](#DLM6832579), [208](#DLM6832580), [209](#DLM6832581), [213](#DLM6832585), [214(4) and (7)](#DLM6832592), [215(4) and (6)](#DLM6832594), [288(51)](#DLM6832706), [349](#DLM7030633), [353(3) and (5)](#DLM6832911), [362](#DLM7030636), and [367(1) and (2)](#DLM6832925) come into force on 1 October 2016.
 
 (33) [Sections 13](#DLM6832331), [14](#DLM6832332), [17](#DLM6832340), [18](#DLM6832341), [19](#DLM6832342), [21](#DLM6832344), [22(5), (6), (7), and (8)](#DLM6832345), [24](#DLM6832348), [28](#DLM6832352), [41](#DLM6832364), [44](#DLM6832365), [47](#DLM6832368), [52](#DLM6832371), [53](#DLM6832376), [54](#DLM7030422), [55](#DLM7030423), [59](#DLM6832384), [62](#DLM7030424), [63(3) and (4)](#DLM6832387), [65](#DLM7030425), [66](#DLM7030426), [67](#DLM7030427), [69](#DLM6832390), [77](#DLM6832410), [78](#DLM6832411), [91](#DLM6832432), [95](#DLM6832436), [96](#DLM6832437), [97](#DLM6832438), [106](#DLM6832456), [107](#DLM6832457), [109](#DLM6832458), [110](#DLM6832459), [111](#DLM6832460), [113](#DLM6832462), [115](#DLM7125836), [117](#DLM7125837), [119](#DLM6832466), [120](#DLM6832467), [121](#DLM6832472), [122](#DLM6832473), [123](#DLM6832474), [124](#DLM6832479), [126](#DLM6832481), [127](#DLM6832482), [129](#DLM6832484), [130](#DLM6832485), [131](#DLM6832486), [133](#DLM6832488), [141](#DLM6832496), [143](#DLM6832498), [144](#DLM6832499), [145](#DLM7030450), [146](#DLM6832500), [147(1), (2), (3), and (5)](#DLM6832503), [153(1)](#DLM6832512), [154](#DLM6832513), [155](#DLM6832514), [156](#DLM6832515), [157](#DLM6832516), [158](#DLM6832517), [161](#DLM6832521), [164](#DLM6832524), [176](#DLM6832544), [177(3) and (4)](#DLM6832545), [178(1) and (2)](#DLM6832546), [179(1) and (2)](#DLM6832547), [180](#DLM6832548), [181(1), (3), and (4)](#DLM6832549), [182](#DLM6832550), [184(2)](#DLM6832552), [185(1), (3), and (4)](#DLM6832553), [186](#DLM6832554), [188](#DLM6832556), [189(1), (3), and (4)](#DLM6832557), [192](#DLM6832560), [193](#DLM6832561), [195(1), (3), and (5)](#DLM6832565), [197](#DLM6832567), [198(2) and (4)](#DLM6832568), [199](#DLM6832569), [200](#DLM6832570), [201](#DLM6832571), [203(1), (3), and (5)](#DLM6832575), [204](#DLM6832576), [210](#DLM6832582), [211](#DLM6832583), [212](#DLM6832584), [214(2), (3), and (6)](#DLM6832592), [215(1), (2), (3), and (5)](#DLM6832594), [216](#DLM6832596), [219](#DLM6832601), [222](#DLM6832604), [223](#DLM6832605), [224(2) and (4)](#DLM6832606), [225(2)](#DLM6832607), [226](#DLM6832608), [227](#DLM6832609), [228(1) and (3)](#DLM6832610), [231](#DLM6832613), [232](#DLM6832614), [233](#DLM6832615), [235](#DLM6832617), [236(2) and (4)](#DLM6832618), [237](#DLM6832619), [238](#DLM6832620), [239(2), (3), and (4)](#DLM6832621), [240](#DLM6832622), [241](#DLM6832623), [243](#DLM6832625), [244](#DLM6832626), [246](#DLM6832628), [247](#DLM6832629), [249](#DLM6832631), [250](#DLM6832632), [251](#DLM6832633), [252](#DLM6832634), [253](#DLM6832635), [254](#DLM6832636), [257](#DLM6832639), [265](#DLM6832650), [266](#DLM6832651), [267](#DLM6832652), [268](#DLM6832653), [269](#DLM6832656), [270](#DLM6832657), [271](#DLM6832659), [275](#DLM6832671), [276](#DLM6832672), [277](#DLM6832673), [280](#DLM6832695), [282](#DLM6832697), [284](#DLM6832699), [288(2), (3), (4), (10), (11), (15), (16), (17), (18), (22), (24), (26), (27), (28), (29), (32), (33), (34), (35), (36), (37), (38), (39), (40), (41), (42), (44), (47), (48), (49), (50), (52), (59), (60), (61), (62), (63), (64), (65), (66), (67), (92), (93), (94), (98), (101), (105), (107), (109), (111), (116), (117), (118), and (121)](#DLM6832706), [289](#DLM6832847), [291](#DLM6832850), [292](#DLM6832851), [293](#DLM6832852), [296](#DLM6832858), [302](#DLM6832863), [306](#DLM6832864), [307](#DLM6832865), [308](#DLM6832866), [309](#DLM6832867), [314](#DLM6832873), [315](#DLM6832874), [317](#DLM6832876), [318](#DLM6832877), [319](#DLM6832878), [320](#DLM6832879), [321](#DLM6832880), [322](#DLM6832881), [334](#DLM6832884), [336](#DLM6832889), [337](#DLM6832890), [338](#DLM6832891), [339](#DLM6832892), [341](#DLM6832894), [342](#DLM6832895), [353(1) and (4)](#DLM6832911), [356(2)](#DLM6832914), [357](#DLM7030634), and [375(2)](#DLM6832940) come into force on 1 April 2017.
 
@@ -119,6 +119,9 @@ This Act is the Taxation (Annual Rates for 2016–17, Closely Held Companies, an
 
 <details><summary>Amendment history</summary>
 
+- Section 2(5): amended (with effect on 30 March 2017), on 29 March 2018, by [section 415(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12402) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2(6): amended (with effect on 30 March 2017), on 29 March 2018, by [section 415(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12402) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2(32): amended (with effect on 30 March 2017), on 29 March 2018, by [section 415(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12402) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 2(36): sections 299, 304, 305, 323, 324, 325(2) to (6), 327, 328, 329, 330, 331, 332, 333, 379, 383, 396, and 397 brought into force, on 31 August 2017, by the [Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/177-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7359339) (LI 2017/177).
 
 </details>
@@ -810,13 +813,13 @@ After [section CZ 33](../2007/97-income-tax-act-2007.md#DLM6764656), insert:
 
 #### 46 Section DB 11 amended (Negative base price adjustment)
 
-(1) After [section DB 11(1)](../2007/97-income-tax-act-2007.md#DLM1513586), insert:
+(1) After [section DB 11(1)](../2007/97-income-tax-act-2007.md#DLM1513598), insert:
 
 > **Deduction: self-remission**
 >
 > (1B) A person who has a negative base price adjustment under section EW 31(4) for a financial arrangement is allowed a deduction for an amount of the negative base price adjustment up to the maximum of their amount of self-remission for the financial arrangement.
 
-(2) In [section DB 11](../2007/97-income-tax-act-2007.md#DLM1513586), list of defined terms, insert “self-remission”.
+(2) In [section DB 11](../2007/97-income-tax-act-2007.md#DLM1513598), list of defined terms, insert “self-remission”.
 
 (3) Subsection (1) applies for income years beginning on or after 1 April 2011.
 
@@ -1639,7 +1642,7 @@ In [section EY 16(1)](../2007/97-income-tax-act-2007.md#DLM1515817), before para
 
 (1) In [section EY 21(2)(c)(i)](../2007/97-income-tax-act-2007.md#DLM1515843), replace “value of future transfers” with “value, net of tax and used in the life insurer’s financial accounts, of future transfers”.
 
-(2) In section EY 21(2)(c)(ii), replace “value of future transfers” with “value, net of tax and used in the life insurer’s financial accounts, of future transfers”.
+(2) In [section EY 21(2)(c)(ii)](../2007/97-income-tax-act-2007.md#DLM1515843), replace “value of future transfers” with “value, net of tax and used in the life insurer’s financial accounts, of future transfers”.
 
 (3) Subsections (1) and (2) apply for income years beginning after the day on which the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 receives the Royal assent.
 
@@ -4126,7 +4129,7 @@ Repeal [section OZ 18](../2007/97-income-tax-act-2007.md#DLM3067300).
 
 (1) Repeal [section RA 19(1)(b)](../2007/97-income-tax-act-2007.md#DLM1519771).
 
-(2) In [section RA 19](../2007/97-income-tax-act-2007.md#DLM1519745), list of defined terms, delete “FDP”.
+(2) In [section RA 19](../2007/97-income-tax-act-2007.md#DLM1519771), list of defined terms, delete “FDP”.
 
 <a id="DLM6832640"></a>
 
@@ -6627,7 +6630,7 @@ Refer section 2(36) — section 383 by OIC
 
 #### 388 New section CX 17B inserted (Transport in vehicle other than motor vehicle)
 
-(1) After [section CX 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), insert:
+(1) After [section CX 17](../2007/97-income-tax-act-2007.md#DLM1513367), insert:
 
 > #### CX 17B Transport in vehicle other than motor vehicle
 >
@@ -6859,5 +6862,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 415](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12402)
 
 [Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act Commencement Order 2017](../../../secondary-legislation/pco-drafted/2017/177-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7359339) (LI 2017/177)
