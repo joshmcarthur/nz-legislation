@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 29 March 2018
 
 **Assent:** 3 December 1985
 
@@ -435,7 +435,7 @@ where—
 - Section 2(1) **income year**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **inform**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **input tax**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2(1) **land**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **land**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **land**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 207(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **land** paragraph (b)(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by [section 207(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **late payment penalty**: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
@@ -462,14 +462,14 @@ where—
 - Section 2(1) **officer of the department**: inserted (with effect on 1 April 1995), on 2 September 1996, by [section 51(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 2(1) **partnership** and **partner**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **penal tax**: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(4)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) **percentage actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **percentage actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **percentage actual use**: amended, on 1 October 2016, by [section 52(6)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 2(1) **percentage difference**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **percentage difference**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **percentage difference**: amended, on 1 October 2016, by [section 52(7)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 2(1) **percentage intended use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **percentage intended use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **percentage intended use**: amended, on 1 October 2016, by [section 52(8)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 2(1) **previous actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) **principal place of residence**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123439) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **previous actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **principal place of residence**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **principal place of residence**: amended (with effect from 1 April 2011), on 29 August 2011, by [section 235(1)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819781) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 2(1) **prize competition**: inserted, on 17 July 2013, by [section 120(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -557,6 +557,11 @@ where—
 - (h) a trustee of a trust and a trustee of another trust if the same person is a settlor of both trusts, except if, in relation to a supply of goods and services,—
   - (i) either trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes; and
   - (ii) the supply is made in, or enables, the carrying out of the charitable, benevolent, philanthropic, or cultural purposes:
+- (hb) A trustee of a trust and a person who has a power of appointment or of removal of the trustee, except if the person—
+  - (i) holds the power as a provider of professional services; and
+  - (ii) is subject to a professional code of conduct, and disciplinary process intended to enforce compliance with the code, of an approved organisation as that term is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, for such providers of professional services; and
+  - (iii) has not benefited from the trust; and
+  - (iv) is not eligible to benefit from the trust:
 - (i) a person (person A) and another person (person B) if—
   - (i) person B is associated with a third person (person C) under any one of paragraphs (a) to (h); and
   - (ii) person C is associated with person A under any one of paragraphs (a) to (h).
@@ -593,6 +598,7 @@ where—
 - Section 2A(1)(f): substituted, on 8 December 2009, by [section 145(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by [section 61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 2A(1)(h): substituted, on 8 December 2009, by [section 145(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 2A(1)(hb): inserted, on 29 March 2018, by [section 398](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175863) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 2A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -663,7 +669,7 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 
 **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, [Part 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM2508269) of the Accident Compensation Act 2001 (which relates to entitlements arising from fatal injuries)
 
-**participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of section [YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); but does not include an equity security, a debt security, money, or a cheque
+**participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); but does not include an equity security, a debt security, money, or a cheque
 
 **retirement scheme** has the meaning given in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
@@ -1468,7 +1474,7 @@ This Act shall bind the Crown.
 - Section 9(3)(c)(ii): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 9(4): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(5): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(6): replaced, on 30 March 2017, by [section 350(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832908) (and see [section 350(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832905)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 9(6): replaced, on 30 March 2017, by [section 350(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832908) (and see [section 350(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832908)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 9(7): added (with effect on 1 July 1989), on 26 July 1989 (applying to supplies made on or after 1 July 1989), by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 9(8): added, on 10 October 2000 (applying on and after 10 October 2000), by [section 88(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70882) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -1837,18 +1843,18 @@ amounts received from residents − prizes paid to residents.
 
 (9) For the purpose of this section—
 
-**aircraft** has the meaning set out in section 2 of the Civil Aviation Act 1990
+**aircraft** has the meaning set out in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
 **consumable stores** means—
 
 - (a) goods that passengers and crew on board an aircraft or a ship have available to consume; and
 - (b) goods necessary to operate or maintain an aircraft or a ship, including fuel and lubricants but excluding spare parts and equipment
 
-**fishing ship** has the meaning set out in section 2 of the Maritime Transport Act 1994
+**fishing ship** has the meaning set out in [section 2](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship
 
-**New Zealand fisheries waters** has the meaning set out in section 2 of the Fisheries Act 1996
+**New Zealand fisheries waters** has the meaning set out in [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **pleasure craft** has the meaning set out in [section 2](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
@@ -1858,7 +1864,7 @@ amounts received from residents − prizes paid to residents.
 - (b) may, with the authorisation of the chief executive of the New Zealand Customs Service, and subject to any conditions that the chief executive may specify, supply goods in a sealed bag to individuals intending to travel overseas within 5 days beginning on the day of the time of supply; and
 - (c) must provide evidence that the goods have been exported from New Zealand within 5 days beginning on the day of the time of supply, and if conditions have been specified by the chief executive of the New Zealand Customs Service, in accordance with those conditions
 
-**ship** has the meaning set out in section 2 of the Maritime Transport Act 1994.
+**ship** has the meaning set out in [section 2](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994.
 
 <details><summary>Amendment history</summary>
 
@@ -1914,7 +1920,7 @@ amounts received from residents − prizes paid to residents.
   - (i) from a place outside New Zealand to another place outside New Zealand; or
   - (ii) from a place in New Zealand to a place outside New Zealand; or
   - (iii) from a place outside New Zealand to a place in New Zealand; or
-- (b) the services are the transport of passengers from a place in New Zealand to another place in New Zealand to the extent that the transport is by **aircraft**, as defined in section 2 of the Civil Aviation Act 1990, and is **international carriage** for the purpose of that Act; or
+- (b) the services are the transport of passengers from a place in New Zealand to another place in New Zealand to the extent that the transport is by **aircraft**, as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, and is **international carriage** for the purpose of that Act; or
 - (bb) the services are the transport of passengers from a place in New Zealand to another place in New Zealand by sea as part of an international cruise if either the first place of departure, or the final place of destination, of the cruise is outside New Zealand; or
 - (c) the services, including ancillary transport activities such as loading, unloading and handling, are the transport of goods from a place in New Zealand to another place in New Zealand to the extent that the services are supplied by the same supplier as part of the supply of services to which paragraph (a)(ii) or (a)(iii) applies; or
 - (cb) the services, including ancillary activities such as loading, unloading, handling and storing, are the transport of household goods from a place in New Zealand to another place in New Zealand, if—
@@ -2158,7 +2164,7 @@ by reference to the value of the goods as determined under subsection (2).
 
 (4) The following provisions shall apply to the collection, payment, and enforcement of goods and services tax levied under subsection (1):
 
-- (a) [sections 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 38)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [sections 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Parts 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
+- (a) [sections 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [sections 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Parts 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
 - (b) [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
 
   provided that this paragraph shall apply only in respect of goods that are imported by the same person as the person who exported them from New Zealand if, at the time of their export from New Zealand, those goods were not—
@@ -2177,7 +2183,7 @@ by reference to the value of the goods as determined under subsection (2).
     - (B) in the case of faulty goods, within 12 months after their importation; and
 - (e) reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988) if—
   - (i) the goods are entitled to be entered under any of these reference numbers; or
-  - (ii) the goods are entitled to be entered duty free under [Part 1](../1988/155-tariff-act-1988.md#DLM137538) of the Tariff (as so defined), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part 1 of the Tariff (as so defined).
+  - (ii) the goods are entitled to be entered duty free under Part 1 of the Tariff (as so defined), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part 1 of the Tariff (as so defined).
 - (f) *\[Repealed\]*
 
 (5) No liability to goods and services tax shall arise under any provision of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by virtue of the operation of subsection (3) or subsection (4).
@@ -3266,7 +3272,7 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 
 #### 20H Goods and services tax incurred in making financial services for raising funds
 
-(1) A registered person who principally makes taxable supplies and who makes supplies of financial services in the course of an activity of raising funds that are intended for use by the registered person for expenditure in a taxable activity has a deduction under [section 20(3)(hc)](#DLM83479) of input tax for the supplies of financial services, if the financial services—
+(1) A registered person who principally makes taxable supplies and who makes supplies of financial services in the course of an activity of raising funds that are intended for use by the registered person for expenditure in a taxable activity has a deduction under [section 20(3)(hd)](#DLM83479) of input tax for the supplies of financial services, if the financial services—
 
 - (a) are not referred to in [section 11A(1)(q) and (r)](#DLM83012); and
 - (b) do not give rise to a deduction under [section 20(3)](#DLM83479) for the registered person in the absence of this section; and
@@ -3277,7 +3283,8 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 
 <details><summary>Amendment history</summary>
 
-- Section 20G: inserted, on 1 April 2017, by [section 357](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 20H: inserted, on 1 April 2017, by [section 357](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 20H(1): amended (with effect on 1 April 2017), on 29 March 2018, by [section 399](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12392) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -3301,7 +3308,7 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 
 (4) For an adjustment to which [sections 21A to 21H](#DLM83924) apply, a registered person who principally makes supplies of financial services may choose to use a fair and reasonable method, as agreed with the Commissioner, for making adjustments in subsequent adjustment periods. For this purpose,—
 
-- (a) the method must have regard to the tenor of [sections 21A to 21H](#DLM83898):
+- (a) the method must have regard to the tenor of [sections 21A to 21H](#DLM83924):
 - (b) the person may include a group of companies.
 
 (4B) A registered person may choose to use, for making adjustments to which [sections 21A to 21H](#DLM83924) apply, a fair and reasonable method of calculating adjustments that—
@@ -4169,18 +4176,20 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 
 #### 25AB Consequences of change in contract for secondhand goods
 
-(1) This section applies to a supply of secondhand goods to a registered person if—
+(1) This section applies to a supply of secondhand goods to a registered person for which the registered person returns input tax determined under [section 3A(3)](#DLM81865) if—
 
 - (a) the supply is affected by an event referred to in [section 25(1)(a) to (c)](#DLM83995); and
 - (b) the registered person returns input tax on the supply as a deduction from the amount of output tax for a taxable period in the calculation of tax payable by the registered person for the taxable period; and
 - (c) as a result of the event referred to in paragraph (a), the amount of input tax on the supply returned by the registered person exceeds the correct amount of input tax for the supply; and
-- (d) the supplier does not provide a tax invoice or debit note in relation to the supply.
+- (d) the supplier does not provide a tax invoice or credit note in relation to the supply.
 
 (2) An amount equal to the amount of the excess referred to in subsection (1)(c) is treated as being tax charged in relation to a taxable supply made by the registered person for the taxable period in which the event referred to in subsection (1)(a) occurs.
 
 <details><summary>Amendment history</summary>
 
 - Section 25AB: inserted, on 30 March 2017, by [section 363](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832919) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 25AB(1): amended (with effect on 30 March 2017), on 29 March 2018, by [section 401(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12393) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25AB(1)(d): amended (with effect on 30 March 2017), on 29 March 2018, by [section 401(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12393) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -4991,7 +5000,7 @@ provided that the Commissioner shall not at any time cancel the registration of 
 - (a) any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
 - (b) any change of address from which, or the name in which, any taxable activity is carried on by that registered person:
 - (c) any change whereby that registered person ceases to satisfy the conditions of [section 15(2)](#DLM83096):
-- (ca) any change whereby that registered person now satisfies the conditions of either subparagraph (i) or subparagraph (ii) of subsection (4)(b) of [section 15](#DLM83096):
+- (ca) any change whereby that registered person now satisfies the conditions of [section 15(4)](#DLM83096):
 - (cb) any change whereby that registered person ceases to satisfy the conditions of [section 19A](#DLM83449), where the Commissioner has made a direction in respect of that registered person under that section:
 - (d) any change where that registered person, being a member of a group within the meaning of [section 55](#DLM84853), ceases to be eligible to be a member of that group:
 
@@ -5008,7 +5017,7 @@ provided that paragraphs (a) to (cb) shall not apply to the notification of any 
 - Section 53(1)(c): substituted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)(c): amended (with effect on 1 October 2007), on 17 July 2013, by [section 139](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256427) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 53(1)(c): amended, on 1 October 2007, by [section 294](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 53(1)(ca): inserted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 53(1)(ca): replaced, on 29 March 2018, by [section 402](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175871) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 53(1)(cb): inserted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)(cb): amended, on 1 April 1991, by section 5(6) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 53(1) proviso: amended (with effect on 17 March 1988), on 24 March 1988, by [section 2(5)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
@@ -5060,8 +5069,8 @@ The obligations and liabilities under this Act of any person in respect of anyth
 
 - Section 54B: inserted, on 1 April 2014, by [section 141](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166140) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 54B heading: replaced, on 1 October 2016, by [section 68](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656292) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 54B(1)(b): replaced, on 30 March 2017, by [section 367(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832925) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 54B(1)(c): amended, on 30 March 2017, by [section 367(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832925) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 54B(1)(b): replaced (with effect on 1 October 2016), on 30 March 2017, by [section 367(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832925) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 54B(1)(c): amended (with effect on 1 October 2016), on 30 March 2017, by [section 367(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832925) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 54B(1)(d): replaced (with effect on 1 April 2014), on 30 March 2017, by [section 367(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832925) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 54B(1)(e): inserted (with effect on 1 April 2014), on 30 March 2017, by [section 367(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832925) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 54B(4): inserted (with effect on 1 April 2014), on 30 March 2017, by [section 367(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832925) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -5999,7 +6008,7 @@ provided that where any such Act or regulation prescribes or determines either a
 
 provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required by virtue of that Act or regulation to be paid by any public authority to any person other than a public authority.
 
-(4) Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and [section 74A(1)](../2007/91-property-law-act-2007.md#DLM969230) of the Property Law Act 2007 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding [section 74A(2)](../2007/91-property-law-act-2007.md#DLM7140346) of the Property Law Act 2007.
+(4) Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and [section 74A(1)](../2007/91-property-law-act-2007.md#DLM7140346) of the Property Law Act 2007 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding [section 74A(2)](../2007/91-property-law-act-2007.md#DLM7140346) of the Property Law Act 2007.
 
 (5) Where any supply is or becomes charged with tax pursuant to this Act, the amount of any increase in consideration in respect of that supply attributable to the tax charged on that supply shall be recoverable by the supplier from the recipient of the taxable supply.
 
@@ -6015,7 +6024,7 @@ provided further that this subsection shall not apply to any fee, charge, or oth
 - Section 78(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) first proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) second proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 78(3) second proviso: amended (with effect on 1 October 2010), on 21 December 2010, by [section 22](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425502) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78(3) second proviso: amended (with effect on 1 October 2010), on 21 December 2010, by [section 22](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425501) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 78(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -6747,9 +6756,13 @@ provided that the time when that supply is made shall be determined solely by re
 
 28 June 1991
 
+<a id="LMS31416"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Goods and Services Tax Amendment Act (No 3) 1991](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229831), and shall be read together with and deemed part of the Goods and Services Tax Act 1985 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS31417"></a>
 
 #### 2 Meaning of term supply
 
@@ -6897,11 +6910,17 @@ had not been repealed or varied by this Act or the Tax Administration Amendment 
 
 2 September 1996
 
+<a id="LMS31418"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Taxation (Remedial Provisions) Act 1996](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407230).
 
+<a id="LMS31420"></a>
+
 ## Part 6 Amendments to Goods and Services Tax Act 1985
+
+<a id="LMS31419"></a>
 
 #### 52 Meaning of term supply
 
@@ -7097,9 +7116,13 @@ This Act is the [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provis
 
 see section 2
 
+<a id="LMS31421"></a>
+
 #### 1 Title
 
 This Act is the [Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368803).
+
+<a id="LMS31422"></a>
 
 #### 2 Commencement
 
@@ -7143,9 +7166,13 @@ This Act is the [Taxation (Depreciation, Payment Dates Alignment, FBT, and Misce
 
 (20) Sections 61 to 64, 101, 301, and 302 come into force on 1 August 2006.
 
+<a id="LMS31428"></a>
+
 ## Part 3 Amendments to other Acts
 
 ### Goods and Services Tax Act 1985
+
+<a id="LMS31424"></a>
 
 #### 283 Interpretation
 
@@ -7160,6 +7187,8 @@ This Act is the [Taxation (Depreciation, Payment Dates Alignment, FBT, and Misce
 - (a) a taxable period that begins on or after the beginning of the registered person's 2008–09 income year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
+<a id="LMS31425"></a>
+
 #### 291 Sections 15 to 15AB replaced
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -7169,6 +7198,8 @@ This Act is the [Taxation (Depreciation, Payment Dates Alignment, FBT, and Misce
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
+<a id="LMS31426"></a>
+
 #### 296 Branches and divisions
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -7177,6 +7208,8 @@ This Act is the [Taxation (Depreciation, Payment Dates Alignment, FBT, and Misce
 
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
+<a id="LMS31427"></a>
 
 #### 297 Returns to be furnished in 2 parts for taxable period in which change in rate of tax occurs
 
@@ -7195,9 +7228,13 @@ This Act is the [Taxation (Depreciation, Payment Dates Alignment, FBT, and Misce
 
 see section 2
 
+<a id="LMS31429"></a>
+
 #### 1 Title
 
 This Act is the [Taxation (Savings Investment and Miscellaneous Provisions) Act 2006](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398969).
+
+<a id="LMS31430"></a>
 
 #### 2 Commencement
 
@@ -7245,9 +7282,13 @@ This Act is the [Taxation (Savings Investment and Miscellaneous Provisions) Act 
 
 (22) Sections 4, 7, 10, 15, 18, 21, 28, 51, 97, 98, 100, 103(1), 112, 113, 114, 115, 116, 118, 120, 121, 122, 123, 124, 125, 126, 127, 128, 131(2), 133, 134, 147(3), 150, 152(2), 154, 155(20), (25), (30), (35), (37), (39), (43), and (47), 158(2)(b), 165, 176, 180, 182, 184, 185, 188, 196, 197, 198, 199, 214, 215, 219, 229, 230, 232, 233, 240, 241, 243, 244, 246, and 247 come into force on 1 October 2007.
 
+<a id="LMS31434"></a>
+
 ## Part 3 Amendments to other Acts and regulations
 
 ### Goods and Services Tax Act 1985
+
+<a id="LMS31432"></a>
 
 #### 214 Changes in taxable periods
 
@@ -7257,6 +7298,8 @@ This Act is the [Taxation (Savings Investment and Miscellaneous Provisions) Act 
 
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
+<a id="LMS31433"></a>
 
 #### 215 When change in taxable period takes effect
 
@@ -7273,9 +7316,13 @@ This Act is the [Taxation (Savings Investment and Miscellaneous Provisions) Act 
 
 see section 2
 
+<a id="LMS31435"></a>
+
 #### 1 Title
 
 This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802).
+
+<a id="LMS31436"></a>
 
 #### 2 Commencement
 
@@ -7323,13 +7370,19 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (22) Sections 21(2) and (4), 37(2), (4), and (6), and 44(2) and (4) come into force on 30 June 2013.
 
+<a id="LMS31442"></a>
+
 ## Part 3 Remedial matters and abolition of gift duty
 
 ### Amendments to Goods and Services Tax Act 1985
 
+<a id="LMS31438"></a>
+
 #### 234 Goods and Services Tax Act 1985
 
 Sections 235 to 244 amend the Goods and Services Tax Act 1985.
+
+<a id="LMS31441"></a>
 
 #### 235 Interpretation
 
@@ -7354,9 +7407,13 @@ Sections 235 to 244 amend the Goods and Services Tax Act 1985.
 
 see section 2
 
+<a id="LMS31443"></a>
+
 #### 1 Title
 
 This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802).
+
+<a id="LMS31444"></a>
 
 #### 2 Commencement
 
@@ -7438,17 +7495,25 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 (39) Section 168(2) and (4) come into force on 1 April 2014.
 
+<a id="LMS31449"></a>
+
 ## Part 4 Amendments to Goods and Services Tax Act 1985
+
+<a id="LMS31445"></a>
 
 #### 206 Goods and Services Tax Act 1985
 
 This Part amends the Goods and Services Tax Act 1985.
+
+<a id="LMS31446"></a>
 
 #### 209 Meaning of term supply
 
 (1), (2) *Amendments incorporated in the Act(s)*
 
 (3) Subsection (2) applies for taxable periods ending on or after 1 April 2003. However, subsection (2) does not apply for a person and an amount charged by them on or before 31 December 2012 if the person has, before the date of introduction of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill, adopted a regular practice of not charging GST on an amount charged for the late payment of an account, relying on the provisions of the Goods and Services Tax Act 1985 as they were before the amendment made by subsection (2).
+
+<a id="LMS31447"></a>
 
 #### 221 Transitional accounting rules
 
@@ -7459,6 +7524,8 @@ This Part amends the Goods and Services Tax Act 1985.
 - (a) in the period between 1 April 2011 and the date of introduction of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill; and
 - (b) relating to an adjustment made under either the old apportionment rules or the new apportionment rules; and
 - (c) relying on the provisions of the Goods and Services Tax Act 1985 as they were before the amendment made by subsection (2).
+
+<a id="LMS31448"></a>
 
 #### 224 Nominated recipients of supplies
 
@@ -7486,11 +7553,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 396–402](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175855)
+
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
-Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 345–371](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832898)
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 345–371](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832898) (as amended by [section 415](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12402) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
