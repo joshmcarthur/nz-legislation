@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 29 March 2018
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -232,13 +232,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 **employee** means a natural person who receives, or is entitled to receive,—
 
 - (a) any amount that is treated as income from employment, as defined in paragraph (a) of the definition of income from employment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; or
-- (b) any salary, wages, or other income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies
+- (b) any salary, wages, or other income to which [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies
 
 **employer**—
 
 - (a) means a person, other than a person acting for an employer as a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, who pays, or is liable to pay,—
   - (i) any amount that, in relation to any other person, is treated as income from employment, as defined in paragraph (a) of the definition of income from employment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
-  - (ii) any salary, wages, or other income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies; but
+  - (ii) any salary, wages, or other income to which [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies; but
 - (b) does not include, for the purpose of [Part 6](#DLM101861), a person who is an employer solely by reason of any of [section RD 5(1)(b)(iii), (6)(b), or (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007
 
 **employment**—
@@ -557,11 +557,13 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **earner** paragraph (b): amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 6(1) **Earners' Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **employee** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employee** paragraph (b): amended (with effect on 30 March 2017), on 29 March 2018, by [section 408(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 6(1) **employee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **employee** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **employer** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **employer** paragraph (a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 165(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187131) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 6(1) **employer** paragraph (a)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **employer** paragraph (a)(ii): amended (with effect on 30 March 2017), on 29 March 2018, by [section 408(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 6(1) **employer** paragraph (a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **employer** paragraph (a)(ii) amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **employer** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -819,7 +821,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 (2) The **subsection (2) amount** is—
 
 - (a) all PAYE income payments of the person for the tax year derived from a company of which the person is a shareholder-employee; and
-- (b) all income of the person that is deemed to be income derived otherwise than from PAYE income payments under [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007.
+- (b) all income of the person that is deemed to be income derived otherwise than from PAYE income payments under [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007.
 
 (3) The **subsection (3) amount** is an amount determined by the Corporation in the following way:
 
@@ -847,6 +849,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - Section 15(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 15(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 15(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(2)(b): amended (with effect on 30 March 2017), on 29 March 2018, by [section 409](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12397) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 15(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 15(3)(a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 15(3)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -4633,7 +4636,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 - (a) each employer must pay a Work Account levy on all earnings paid by the employer up to the specified maximum; but
 - (b) each employer may apply in writing to the Corporation for a pro rata refund of the excess levy paid, to be calculated according to the following formula:
 
-  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_bdy_pt.1_s.32_gph.38_v1.jpg)
+  (a ÷ b) × c
 
   where—
 
@@ -6326,18 +6329,18 @@ SR 1999/196 r 27
 
 #### 246 Information available to Corporation
 
-(1) The purpose of this section is to enable the Corporation to establish liability for levies under this Part effectively in relation to employers, self-employed persons, and private domestic workers, and to shareholder-employees to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies.
+(1) The purpose of this section is to enable the Corporation to establish liability for levies under this Part effectively in relation to employers, self-employed persons, and private domestic workers, and to shareholder-employees to whom [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies.
 
 (2) The Corporation may, for the purposes of this section, from time to time request the Commissioner to provide a list of all those employers, self-employed persons, private domestic workers, and shareholder-employees, or of any category of those employers, self-employed persons, private domestic workers, and shareholder-employees as the Corporation may specify.
 
-(3) The list is to include the names of the employers, self-employed persons, and private domestic workers, and shareholder-employees to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies, their addresses and ACC file numbers, and (if available) the time at which the employers, self-employed persons, private domestic workers, and shareholder-employees became or ceased to be employers, self-employed persons, private domestic workers, or shareholder-employees.
+(3) The list is to include the names of the employers, self-employed persons, and private domestic workers, and shareholder-employees to whom [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies, their addresses and ACC file numbers, and (if available) the time at which the employers, self-employed persons, private domestic workers, and shareholder-employees became or ceased to be employers, self-employed persons, private domestic workers, or shareholder-employees.
 
-(4) The Corporation may request the Commissioner to provide any information relating to an employer's, self-employed person's, or private domestic worker's industry classification and the total amount paid by an employer or a private domestic worker as earnings as an employee, or as earnings as a shareholder-employee to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies, or (in the case of a self-employed person) the earnings as a self-employed person that the Corporation may specify for the purposes of this section.
+(4) The Corporation may request the Commissioner to provide any information relating to an employer's, self-employed person's, or private domestic worker's industry classification and the total amount paid by an employer or a private domestic worker as earnings as an employee, or as earnings as a shareholder-employee to whom [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies, or (in the case of a self-employed person) the earnings as a self-employed person that the Corporation may specify for the purposes of this section.
 
 (4A) The Corporation may also request the Commissioner to provide any of the following information:
 
-- (a) whether an employer, self-employed person, private domestic worker, or shareholder-employee to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies has a tax agent and, if so, the tax agent's name and contact details:
-- (b) for an employer, self-employed person, private domestic worker, or shareholder-employee to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies who is an individual, whether the individual is deceased and, if so,—
+- (a) whether an employer, self-employed person, private domestic worker, or shareholder-employee to whom [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies has a tax agent and, if so, the tax agent's name and contact details:
+- (b) for an employer, self-employed person, private domestic worker, or shareholder-employee to whom [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies who is an individual, whether the individual is deceased and, if so,—
   - (i) the individual's date of death; and
   - (ii) the name and contact details of the administrator or executor of the individual's estate.
 
@@ -6353,10 +6356,15 @@ SR 1999/196 r 27
 
 <details><summary>Amendment history</summary>
 
+- Section 246(1): amended (with effect on 30 March 2017), on 29 March 2018, by [section 410(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 246(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(3): amended (with effect on 30 March 2017), on 29 March 2018, by [section 410(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 246(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 246(4): amended (with effect on 30 March 2017), on 29 March 2018, by [section 410(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 246(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 246(4A): inserted, on 3 March 2010, by [section 40](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417557) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 246(4A)(a): amended (with effect on 30 March 2017), on 29 March 2018, by [section 410(d)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 246(4A)(b): amended (with effect on 30 March 2017), on 29 March 2018, by [section 410(e)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 246(4B): inserted, on 3 March 2010, by [section 40](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417557) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
@@ -7565,7 +7573,7 @@ In making a determination under [section 296](#DLM103430), the District Court mu
 
 (3) The amount that the Corporation may recover is—
 
-![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2001_049_bdy_pt.9_sg.194_s.298_ss.3_eqn.195_gph.386_v1.jpg)
+(a ÷ b) × total costs
 
 where—
 
@@ -10626,10 +10634,7 @@ If the Corporation is determining earnings under this Part in relation to a self
 
 (1) This subclause applies to each of the 4 weeks after the first week of incapacity. The claimant's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -10638,10 +10643,7 @@ where—
 
 (2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause (1). The claimant's weekly earnings for any such weekly period are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -10688,10 +10690,7 @@ where—
 
 (1) This subclause applies to each of the 4 weeks after the first week of incapacity. The claimant's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -10701,10 +10700,7 @@ where—
 
 (2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause (1). The claimant's weekly earnings for any such weekly period are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -10775,10 +10771,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - (a) for claimants who first commenced receiving earnings as self-employed persons in the tax year in which the incapacity commenced, the amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a |
-  | b |
+  a ÷ b
 
   where—
 
@@ -10786,7 +10779,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (b) is the number of full or part weeks during which the claimant earned those earnings as an employee:
 - (b) for claimants for whom the relevant year was the first year during which they received earnings as a self-employed person, the amount calculated using the following formula:
 
-  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.40_v1.jpg)
+  (a + b) ÷ c
 
   where—
 
@@ -10795,7 +10788,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (c) is the combined number of full or part weeks during which the claimant earned those earnings as an employee and the number of weeks that the Corporation considers fairly and reasonably represents the number of weeks or part weeks during which the claimant earned those earnings as a self-employed person in the relevant year, up to a combined maximum of 52 weeks or the total number of weeks in the claimant's relevant year if the relevant year is more than 52 weeks:
 - (c) for all other claimants, the amount calculated using the following formula:
 
-  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.41_v1.jpg)
+  a ÷ c + b ÷ d
 
   where—
 
@@ -10868,10 +10861,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - (a) for claimants who first commenced receiving earnings as a shareholder-employee in the tax year in which the incapacity commenced, the amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a |
-  | b |
+  a ÷ b
 
   where—
 
@@ -10879,7 +10869,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (b) is the number of full or part weeks during which the claimant earned those earnings as an employee:
 - (b) for claimants for whom the relevant year was the first year during which they received earnings as a shareholder-employee, the amount calculated using the following formula:
 
-  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.43_v1.jpg)
+  (a + b) ÷ c
 
   where—
 
@@ -10888,7 +10878,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
   - (c) is the combined number of full or part weeks during which the claimant earned those earnings as an employee and the number of weeks that the Corporation considers fairly and reasonably represents the number of weeks or part weeks during which the claimant earned those earnings as a shareholder-employee in the relevant year, up to a combined maximum of 52 weeks or the total number of weeks in the claimant's relevant year if the relevant year is more than 52 weeks:
 - (c) for all other claimants, the amount calculated using the following formula:
 
-  ![This graphic contains a formula](49-injury-prevention-rehabilitation-and-compensation-act-2001/act_nzl_pub.2005_045_end_sch.1_parag.7_gph.44_v1.jpg)
+  a ÷ c + b ÷ d
 
   where—
 
@@ -13651,6 +13641,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 408–410](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
