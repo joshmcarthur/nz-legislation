@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2017
+**Version as at:** 29 March 2018
 
 **Assent:** 4 September 2015
 
@@ -3882,7 +3882,7 @@ If requested by a coroner, the regulator must give the coroner a written report 
 
 - (a) every employer, on the amount of earnings paid or deemed to have been paid by the employer to the employer's employees:
 - (b) every earner who has earnings as a self-employed person, on the amount of earnings as a self-employed person derived or deemed to have been derived by the earner:
-- (c) every shareholder-employee to whom [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies, on the amount of earnings derived or deemed to have been derived by the shareholder-employee.
+- (c) every shareholder-employee to whom [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007 applies, on the amount of earnings derived or deemed to have been derived by the shareholder-employee.
 
 (3) The funding levy must be added to, and is deemed to be part of, the Work Account levy, and—
 
@@ -3914,6 +3914,12 @@ If requested by a coroner, the regulator must give the coroner a written report 
 (8) To avoid doubt, this section does not require all of the Crown's costs referred to in the definition of certain Crown costs to be recovered by the funding levy.
 
 1992 No 96 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 201(2)(c): amended (with effect on 30 March 2017), on 29 March 2018, by [section 418](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12407) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM5977208"></a>
 
@@ -7035,6 +7041,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 418](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12407)
 
 Outer Space and High-altitude Activities Act 2017 (2017 No 29): [section 92](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966569)
 
