@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 29 March 2018
 
 **Assent:** 18 December 1991
 
@@ -1342,7 +1342,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 (2) The amount of a parent's dependent child allowance, in relation to each dependent child, is—
 
-c% × e ÷ n
+c% × (e ÷ n)
 
 where—
 
@@ -1427,7 +1427,7 @@ where—
 
 (3) If the liable parent is liable to pay child support in respect of 2 non-parent receiving carers, the amount of child support payable in respect of each carer is—
 
-f × c% ÷ g%
+f × (c% ÷ g%)
 
 where—
 
@@ -3057,7 +3057,9 @@ In this Part, unless the context otherwise requires,—
 
 (1) A liable person is eligible for an exemption from the payment of financial support for the whole, or part, of a long-term period of imprisonment of that person if—
 
-- (a) the person's income for that whole period, or that part, will be or was nil, or will be or was calculated only from income consisting solely of income from investments; and
+- (a) the person’s income for the whole period, or that part, will be or was nil or will include or included no income other than income from—
+  - (i) investments:
+  - (ii) employment under [section 66](../2004/50-corrections-act-2004.md#DLM295485) of the Corrections Act 2004; and
 - (b) the person's income from investments (if any) during that whole period, or that part, did not or will not—
   - (i) exceed an average amount per week in that whole period, or that part, that is equal to the relevant minimum annual rate of financial support, divided by 52; and
   - (ii) if that whole period, or that part, is 1 or more full child support years in duration, exceed, in a child support year in that whole period or that part, the relevant minimum annual rate of financial support; and
@@ -3070,6 +3072,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89D: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89D(1)(a): replaced (with effect on 1 April 2017), on 29 March 2018, by [section 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 89D(1A): inserted, on 1 April 2014, by [section 19](../2013/12-child-support-amendment-act-2013.md#DLM4837641) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -3118,7 +3121,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) at any time during the relevant period,—
   - (i) in the case of an exemption under [section 89C](#DLM254741), the person receives any income (subject to section 89C(1A)) other than from investments or a social security benefit payable at the rate specified in [Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-  - (ii) in the case of an exemption under [section 89D](#DLM254744) or [89E](#DLM254747), the person receives any income (subject to sections 89C(1A) and 89D(1A)) other than from investments; or
+  - (ii) in the case of an exemption under [section 89D](#DLM254744) or [89E](#DLM254747), the person receives any income (subject to [sections 89C(1A)](#DLM254741) and 89D(1A)) other than from investments, or employment under [section 66](../2004/50-corrections-act-2004.md#DLM295485) of the Corrections Act 2004; or
 - (b) the person receives income from investments during the relevant period that—
   - (i) exceeds, if the relevant period is less than a full child support year in duration, an average amount per week in the relevant period that is equal to the relevant minimum annual rate of financial support, divided by 52; or
   - (ii) exceeds, if the relevant period is a full child support year in duration, the relevant minimum annual rate of financial support.
@@ -3139,6 +3142,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 89F: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 89F(1)(a)(i): amended, on 1 April 2014, by [section 19A(1)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89F(1)(a)(ii): amended (with effect on 1 April 2017), on 29 March 2018, by [section 405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 89F(1)(a)(ii): amended, on 1 April 2014, by [section 19A(2)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -10660,6 +10664,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874), [405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
