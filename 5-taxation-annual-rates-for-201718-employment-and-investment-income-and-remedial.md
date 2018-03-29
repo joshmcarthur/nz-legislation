@@ -9,7 +9,7 @@ assent: "2018-03-29"
 
 # Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2018-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 March 2018
 
@@ -4260,7 +4260,7 @@ After [section RZ 13](../2007/97-income-tax-act-2007.md#DLM7228612), insert:
 
 (57) In the definition of **petroleum development expenditure**, after paragraph (b)(ii), insert:
 
-> - (iii) expenditure that relates to an amount for which a deduction is allowed under section DT 7B (Resuming commercial production: petroleum development expenditure), except as provided in that section
+> - (iib) expenditure that relates to an amount for which a deduction is allowed under section DT 7B (Resuming commercial production: petroleum development expenditure), except as provided in that section
 
 (58) Repeal the definition of **petroleum mining company**.
 
