@@ -10,9 +10,9 @@ gazetted: "1973-06-21"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2018-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 30 March 2018
 
 Denis Blundell, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Health.
 
-Pursuant to [section 37](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355498) of the Burial and Cremation Act 1964, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 37](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355498) of the [Burial and Cremation Act 1964](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355078), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -61,8 +61,6 @@ In these regulations, unless the context otherwise requires—
 
 **Medical Officer of Health** and **health protection officer** have the same meanings as in the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839)
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
-
 **Medical Referee** means a person for the time being holding office as a Medical Referee pursuant to [regulation 6](#DLM39804), and, subject to subclause (3) of that regulation, includes a Deputy Medical Referee and a Second Deputy Medical Referee
 
 **near relative**, in relation to a deceased person, means—
@@ -78,7 +76,7 @@ In these regulations, unless the context otherwise requires—
 - Regulation 2 **coroner**: inserted, on 20 November 2008, by [regulation 4](../2008/410-cremation-amendment-regulations-2008.md#DLM1689116) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Regulation 2 **coroner**: amended, on 21 July 2016, by [section 75](../../../act/public/2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 - Regulation 2 **Medical Officer of Health** and **health protection officer**: amended, on 26 July 1988, pursuant to [section 2(5)](../../../act/public/1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
-- Regulation 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2 **medical practitioner**: revoked, on 30 March 2018, by [regulation 4](../2018/47-cremation-amendment-regulations-2018.md#LMS14408) of the Cremation Amendment Regulations 2018 (LI 2018/47).
 - Regulation 2 **near relative**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -187,9 +185,9 @@ provided that it shall not be necessary for any such approval to be obtained in 
 
 #### 7 Duties of Medical Referee
 
-(1) A Medical Referee must not permit any cremation unless a certificate in [form AB](#DLM39822) of Schedule 1 has been given by a medical practitioner, and unless—
+(1) A Medical Referee must not permit any cremation unless a certificate in [form AB](#DLM39822) of Schedule 1 has been given by a medical practitioner or nurse practitioner, and unless—
 
-- (a) the death has not been, and is not required to be, reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form B](#DLM39825) of Schedule 1 has been given by a medical practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a certificate of cause of death (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death; or
+- (a) the death has not been, and is not required to be, reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form B](#DLM39825) of Schedule 1 has been given by a medical practitioner or nurse practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a certificate of cause of death (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death; or
 - (b) the death has been reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form C](#DLM39826) of Schedule 1 has been given by a coroner.
 
 (2) The Medical Referee shall, in every case where he considers it necessary, require to be delivered to him a statutory declaration or other evidence as to the identity of the deceased.
@@ -221,6 +219,8 @@ the Medical Referee is not satisfied that the cause of death has been definitely
 <details><summary>Amendment history</summary>
 
 - Regulation 7(1): replaced, on 20 November 2008, by [regulation 6(1)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 7(1): amended, on 30 March 2018, by [regulation 5](../2018/47-cremation-amendment-regulations-2018.md#LMS14409) of the Cremation Amendment Regulations 2018 (LI 2018/47).
+- Regulation 7(1)(a): amended, on 30 March 2018, by [regulation 5](../2018/47-cremation-amendment-regulations-2018.md#LMS14409) of the Cremation Amendment Regulations 2018 (LI 2018/47).
 - Regulation 7(1)(a): amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a): amended, on 25 January 2009, by [regulation 6(2)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Regulation 7(3): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -305,15 +305,23 @@ The regulations specified in [Schedule 2](#DLM39834) are hereby revoked.
 
 <a id="DLM39815"></a>
 
-## Schedule 1
+## Schedule 1 Forms
 
-[r 5(1), (4)](#DLM39803)
+[rr 4](#DLM39802), [5](#DLM39803), [7](#DLM39806), [9](#DLM39810), [11](#DLM39812)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 30 March 2018, by [regulation 6](../2018/47-cremation-amendment-regulations-2018.md#LMS14411) of the Cremation Amendment Regulations 2018 (LI 2018/47).
+
+</details>
 
 <a id="DLM39816"></a>
 
 ### A Application for cremation
 
-The Cremation Regulations 1973
+[r 5](#DLM39803)
+
+Cremation Regulations 1973
 
 ###### Consecutive number \[*to be inserted on receipt of application*\]
 
@@ -351,8 +359,8 @@ The true answers to the questions set out below are as follows:
   - (d) illegal operation? \[*specify*\]
 - (9) Do you know any reason whatever for supposing that an examination of the body of the deceased may be desirable? \[*specify*\]
 - (9A) Do you know or have you any reason to suspect that the body of the deceased contains a cardiac pacemaker or other biomechanical aid? \[*specify*\]
-- (10) Give the name and address of the ordinary medical attendant of the deceased:
-- (11) Give the names and addresses of all the medical practitioners who attended the deceased during his (*or* her) last illness:
+- (10) Give the name and address of the ordinary medical practitioner or nurse practitioner of the deceased:
+- (11) Give the names and addresses of all the medical practitioners or nurse practitioners who attended the deceased during his (*or* her) last illness:
 - (12) Who were the persons (if any) present at the time of death? \[*specify*\]
 - (13) Was the deceased a member of a religious denomination whose tenets require the burning of the body to be carried out as a religious rite elsewhere than in an approved crematorium? \[*specify*\]
 
@@ -378,6 +386,9 @@ Address:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form A heading: replaced, on 30 March 2018, by [regulation 7(1)](../2018/47-cremation-amendment-regulations-2018.md#LMS14413) of the Cremation Amendment Regulations 2018 (LI 2018/47).
+- Schedule 1 form A: amended, on 30 March 2018, by [regulation 7(2)](../2018/47-cremation-amendment-regulations-2018.md#LMS14413) of the Cremation Amendment Regulations 2018 (LI 2018/47).
+- Schedule 1 form A: amended, on 30 March 2018, by [regulation 7(3)](../2018/47-cremation-amendment-regulations-2018.md#LMS14413) of the Cremation Amendment Regulations 2018 (LI 2018/47).
 - Schedule 1 form A: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 1 form A: amended, on 1 November 1980, by regulation 5 of the Cremation Regulations 1973, Amendment No 1 (SR 1980/208).
 
@@ -418,15 +429,15 @@ Address:
 
 <a id="DLM39825"></a>
 
-### B Certificate of medical practitioner
+### B Certificate of medical practitioner or nurse practitioner
 
-[r 7(1)(a)](#DLM39806)
+[r 7](#DLM39806)
 
-The Cremation Regulations 1973
+Cremation Regulations 1973
 
 I am informed that application is about to be made for the cremation of the body of \[*full name of deceased*\], \[*address*\], \[*occupation*\].
 
-As a medical practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a certificate of cause of death (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death, and who has seen and identified the body after death, I give the following answers to the questions set out below:
+As a medical practitioner or nurse practitioner who is required or permitted by [section 46B](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806631) or [46C(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM1806636) of the Burial and Cremation Act 1964 to give a certificate of cause of death (as defined in [section 2(1)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355084) of that Act) for the death, and who has seen and identified the body after death, I give the following answers to the questions set out below:
 
 - (1) On what date and at what hour did he (*or* she) die? \[*specify*\]
 - (2) Where did the deceased die? \[*Give address and say whether own residence, lodgings, hotel, hospital, nursing-home, etc*\]
@@ -435,7 +446,7 @@ As a medical practitioner who is required or permitted by [section 46B](../../..
   If so, state the relationship:
 
 - (4) Have you, so far as you are aware, any pecuniary interest in the death of the deceased? \[*specify*\]
-- (5) Were you the ordinary medical attendant of the deceased? \[*specify*\]
+- (5) Were you the ordinary medical practitioner or nurse practitioner of the deceased? \[*specify*\]
 
   If so, for how long? \[*State how many weeks, months, or years.*\]
 
@@ -463,7 +474,7 @@ As a medical practitioner who is required or permitted by [section 46B](../../..
 
 - (11) Did the deceased undergo any operation during the final illness or within a year before death; if so, what was its nature, and who performed it? \[*specify*\]
 - (12) By whom was the deceased nursed during his (*or* her) last illness? \[*If the death occurred in a hospital, this question may be answered by referring generally to the nursing staff in a specified ward, but otherwise give names and say whether professional nurse, relative, etc. If the illness was a long one, this question should be answered with reference to the period of 4 weeks before death.*\]
-- (13) By what medical attendants (besides yourself, if applicable) was the deceased attended during his (*or* her) last illness? \[*specify*\]
+- (13) By what medical practitioners or nurse practitioners (besides yourself, if applicable) was the deceased attended during his (*or* her) last illness? \[*specify*\]
 - (14) In view of the knowledge of the deceased's habits and constitution, do you feel any doubt whatever as to the character of the disease or the cause of death? \[*specify*\]
 - (15) Do you know, or have you any reason to suspect, that the death of the deceased was due, directly or indirectly, to—
   - (a) violence:
@@ -485,10 +496,14 @@ Address:
 
 ###### Note
 
-This certificate must be handed or sent in a closed envelope by the medical practitioner who signs it to a Medical Referee.
+This certificate must be handed or sent in a closed envelope by the medical practitioner or nurse practitioner who signs it to a Medical Referee.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form B heading: replaced, on 30 March 2018, by [regulation 8(1)](../2018/47-cremation-amendment-regulations-2018.md#LMS14415) of the Cremation Amendment Regulations 2018 (LI 2018/47).
+- Schedule 1 form B: amended, on 30 March 2018, by [regulation 8(2)](../2018/47-cremation-amendment-regulations-2018.md#LMS14415) of the Cremation Amendment Regulations 2018 (LI 2018/47).
+- Schedule 1 form B: amended, on 30 March 2018, by [regulation 8(3)](../2018/47-cremation-amendment-regulations-2018.md#LMS14415) of the Cremation Amendment Regulations 2018 (LI 2018/47).
+- Schedule 1 form B: amended, on 30 March 2018, by [regulation 8(4)](../2018/47-cremation-amendment-regulations-2018.md#LMS14415) of the Cremation Amendment Regulations 2018 (LI 2018/47).
 - Schedule 1 form B: amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Schedule 1 form B: amended, on 25 January 2009, by [regulation 8(2)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Schedule 1 form B: amended, on 25 January 2009, by [regulation 8(2)(b)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
@@ -713,6 +728,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Cremation Amendment Regulations 2018](../2018/47-cremation-amendment-regulations-2018.md#LMS14401) (LI 2018/47)
+
 Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
 
 Coroners Amendment Act 2016 (2016 No 29): [section 75](../../../act/public/2016/29-coroners-amendment-act-2016.md#DLM6223542)
@@ -722,8 +739,6 @@ Coroners Amendment Act 2016 (2016 No 29): [section 75](../../../act/public/2016/
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
-
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
