@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-01-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 January 2018
+**Version as at:** 30 March 2018
 
 **Assent:** 29 September 1989
 
@@ -108,6 +108,8 @@ An Act to reform the administration of education
 **Chief Review Officer** means the chief executive of the Education Review Office
 
 **composite school** has the same meaning as in [section 145(1)](#DLM182064)
+
+**contract of enrolment**, in relation to an international student, means a written contract entered into between the student (or the student’s parent if the student is under the age of 18) and the board of a State school that entitles the student to receive tuition at the school
 
 **correspondence school** has the same meaning as in [section 145(1)](#DLM182064)
 
@@ -238,6 +240,7 @@ An Act to reform the administration of education
 
 - Section 2(1) **assisted student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **composite school**: inserted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **contract of enrolment**: inserted, on 30 March 2018, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 2(1) **correspondence school**: replaced, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **crime involving dishonesty**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **criteria for registration**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
@@ -340,7 +343,11 @@ Except as provided in this Act, every person who is not an international student
 - (a) shall not be enrolled at a State school without the board's consent; and
 - (b) shall not be enrolled in special education without the consent of the person or body administering the institution or service concerned.
 
-(2) Subject to [section 4B](#DLM177453) and to subsections (3) and (4) of this section, once enrolled at a State school or in special education an international student has the same rights to remain enrolled, and to tuition, at the school as a domestic student.
+(2) Subject to [sections 4B](#DLM177453) and [13A](#LMS28872) and to subsections (2A) to (4) of this section, once enrolled at a State school or in special education an international student has the same rights to remain enrolled, and to tuition, at the school as a domestic student.
+
+(2A) If an international student’s conduct is in breach of the contract of enrolment, the board of the school may take appropriate disciplinary action against the student.
+
+(2B) For the purposes of subsection (2A), disciplinary action, including suspension, exclusion, or the termination of the student’s enrolment, is appropriate disciplinary action if it is taken in accordance with the most recent code of practice published under [section 238F](#DLM185927) and the contract of enrolment.
 
 (3) Except as provided in subsection (5), no international student may be enrolled at a State school if the student's enrolment has the effect that a domestic student who is entitled to enrol there and has applied for enrolment is not able to be enrolled.
 
@@ -371,7 +378,10 @@ but in that case the student shall not be counted for the purpose of calculating
 - Section 4 heading: amended, on 30 August 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1)(b): amended, on 20 May 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 4(2): amended, on 30 March 2018, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 4(2): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(2A): inserted, on 30 March 2018, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 4(2B): inserted, on 30 March 2018, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 4(3): replaced, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(4): replaced, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(5): replaced, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -1423,11 +1433,12 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 *\[Repealed\]*
 
-### Standing-down, suspension, exclusion, and expulsion of students
+### Standing-down, suspension, exclusion, and expulsion of domestic students
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Heading: amended, on 30 March 2018, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -1435,7 +1446,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 #### 13 Purpose
 
-The purpose of the provisions of this Act concerning the standing-down, suspension, exclusion, or expulsion of a student from a State school is to—
+The purpose of the provisions of this Act concerning the standing-down, suspension, exclusion, or expulsion of a domestic student from a State school is to—
 
 - (a) provide a range of responses for cases of varying degrees of seriousness; and
 - (b) minimise the disruption to a student's attendance at school and facilitate the return of the student to school when that is appropriate; and
@@ -1444,6 +1455,19 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 13: amended, on 30 March 2018, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+</details>
+
+<a id="LMS28872"></a>
+
+#### 13A Application of sections 14 to 18AA
+
+[Sections 14 to 18AA](#DLM177885) (and any rules made under [section 18AA](#DLM178210)) apply only in relation to domestic students.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 30 March 2018, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -10390,6 +10414,8 @@ The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/
 
 **Commission** means the Tertiary Education Commission established under [section 159C](#DLM183168)
 
+**community tertiary education provider** means a registered establishment that has been recognised by the Minister under [section 232AA](#LMS29266)
+
 **constituents**, in relation to an institution, means the people who (by virtue of [section 163](#DLM183674)) constitute it
 
 **council**, in relation to an institution, means the body that governs the institution in accordance with [section 165](#DLM183687)
@@ -10404,6 +10430,12 @@ The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) a New Zealand citizen; or
 - (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
 - (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students
+
+**educational outcome** means a credit, grade, mark, or other measure of student achievement that contributes towards the student gaining—
+
+- (a) a qualification listed on the Qualifications Framework; or
+- (b) an award that recognises the successful completion of a training scheme; or
+- (c) recognition for successfully meeting the learning outcomes of a standard listed on the Directory of Assessment Standards
 
 **enrol** includes admit and **enrolment** and **enrolled** have corresponding meanings
 
@@ -10483,6 +10515,8 @@ The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) in relation to a polytechnic designated for the purposes of [Part 15A](#DLM2664522) by the Governor-General by Order in Council, means the day on which the order comes into force:
 - (b) in relation to any other polytechnic, means 1 May 2010
 
+**record of achievement** means a record of a student’s educational outcomes maintained by the Qualifications Authority, a tertiary education provider, or an industry training organisation
+
 **Regional Employment and Access Council** means a council of that name established under section 7 of the Access Training Scheme Act 1988
 
 **registered establishment** means a private training establishment that has been granted registration by the Qualifications Authority under [Part 18](#DLM185734), other than a registration that has been cancelled
@@ -10500,7 +10534,7 @@ The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) an institution:
 - (b) a registered establishment:
 - (c) a government training establishment:
-- (d) any other person or body that provides, or proposes to provide, tertiary education and that is funded through non-departmental output classes from Vote Education (for example, community education providers)
+- (d) any other person or body that provides, or proposes to provide, tertiary education and that is funded through non-departmental output classes from Vote Education
 
 **tertiary education strategy** means the latest strategy document issued under [section 159AA](#DLM183147)
 
@@ -10556,11 +10590,13 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **Chief Review Officer**: repealed, on 25 June 1993, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) **combined council**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **Commission**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) **community tertiary education provider**: inserted, on 30 March 2018, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) **constituents**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **course of study or training**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **designated polytechnic**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **domestic student**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 159(1) **domestic student**: amended, on 30 August 2011, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **educational outcome**: inserted, on 30 March 2018, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) **exempt student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **foreign student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **funding approval**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -10582,9 +10618,11 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **proposed plan**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **Qualifications Framework**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **reconstitution day**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) **record of achievement**: inserted, on 30 March 2018, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) **specialist college**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **statement of tertiary education priorities**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **tertiary education provider**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) **tertiary education provider** paragraph (d): amended, on 30 March 2018, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) **tertiary education strategy**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **tertiary education strategy**: amended, on 1 January 2008, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **training scheme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -10857,10 +10895,32 @@ The purpose of this Part is to establish—
 
 (2) However, the Commission may not charge a commercial rate for any other goods and services that it provides unless the Minister approves.
 
+(3) The Commission may charge an organisation a fee relating to the cost of the Commission investigating whether the organisation has breached or is breaching a condition subject to which the organisation was given funding approval under [section 159YA](#DLM1149687) or funding under [section 159ZC](#DLM183653) if the Commission finds that the organisation has breached or is breaching such a condition.
+
+(4) However, the Commission may charge a fee under subsection (3) only if the Commission has notified the affected organisation of the proposed investigation and the date on which the investigation will start.
+
+(5) In reaching a decision on whether to charge an organisation a fee under subsection (3) and on the amount of the fee (if one is to be charged), the Commission must have regard to—
+
+- (a) the nature and seriousness of the breach; and
+- (b) the effect that a fee would have on the operation, long-term viability, and performance of the organisation.
+
+(6) The Governor-General may, by Order in Council, on the recommendation of the Minister made in accordance with subsection (7), make regulations—
+
+- (a) prescribing the criteria against which the Commission must assess a breach to determine the nature and seriousness of the breach for the purposes of subsection (5); and
+- (b) prescribing the criteria against which the Commission must assess a proposed fee to determine, for the purposes of subsection (5), the effect that the fee would have on the operation, long-term viability, and performance of an organisation; and
+- (c) specifying the maximum percentage or proportion of the cost incurred by the Commission in its investigation that may be charged as a fee by the Commission under subsection (3).
+
+(7) Before making a recommendation under subsection (6), the Minister must consult all persons and organisations that the Minister considers ought to be consulted.
+
 <details><summary>Amendment history</summary>
 
 - Section 159E: replaced, on 1 July 2017, by [section 128(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 159E(1): replaced, on 1 January 2018, by [section 128(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159E(3): inserted, on 30 March 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159E(4): inserted, on 30 March 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159E(5): inserted, on 30 March 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159E(6): inserted, on 30 March 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159E(7): inserted, on 30 March 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -11291,7 +11351,7 @@ The chief executive of the Commission—
 
 #### 159M Restrictions on design of funding mechanisms
 
-In determining a design for a funding mechanism under [section 159L](#DLM183614), the Minister may not—
+In determining a design for a funding mechanism under [section 159L](#DLM183614) or in varying a determination under [section 159OA](#LMS28931), the Minister may not—
 
 - (a) identify a specified organisation or organisations to which funding is to be provided or denied under any funding mechanism; or
 - (b) specify conditions under [section 159L(3)(d)](#DLM183614) that set limits on the fees that organisations may charge domestic students until—
@@ -11305,6 +11365,7 @@ In determining a design for a funding mechanism under [section 159L](#DLM183614)
 <details><summary>Amendment history</summary>
 
 - Section 159M: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159M: amended, on 30 March 2018, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159M(b): replaced, on 29 October 2016, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
@@ -11333,6 +11394,46 @@ The Commission must—
 <details><summary>Amendment history</summary>
 
 - Section 159O: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+</details>
+
+<a id="LMS28931"></a>
+
+#### 159OA Variation of determination of design of funding mechanisms
+
+(1) After the Commission has implemented, or started to implement, the funding mechanisms under [section 159O](#DLM183621), the Minister may vary the determination of the design of the funding mechanisms.
+
+(2) The Minister may only vary a determination—
+
+- (a) if it is reasonably necessary to do so; and
+- (b) by making changes in relation to the matters mentioned in [section 159L(2) and (3)](#DLM183614).
+
+(3) Before deciding to vary a determination, the Minister must consult—
+
+- (a) all organisations that would be affected by a variation that the Minister proposes; and
+- (b) all other persons and organisations that the Minister considers ought to be consulted.
+
+(4) However, the Minister is not required to consult under subsection (3) in relation to a variation of the conditions under [section 159L(3)(d)](#DLM183614) that set limits on the fees that organisations may charge domestic students.
+
+(5) If the Minister varies a determination, an organisation affected by the variation must—
+
+- (a) consider whether any amendments are needed to its plan as a result of the variation; and
+- (b) if it considers that a significant amendment is needed to its plan, or that its plan needs to be replaced, ask the Commission to approve the significant amendment to, or the replacement of, its plan under [section 159YK](#DLM1150101).
+
+(6) If the Minister varies a determination and, as a result of the variation, the Commission must attach new conditions to funding under a funding mechanism,—
+
+- (a) the Commission must attach the new conditions to any funding approval that it has given under that funding mechanism; and
+- (b) the Commission must notify any affected organisation of the attachment of the new conditions to the organisation’s funding approval; and
+- (c) the new conditions take effect on the date on which the affected organisation is so notified.
+
+(7) If the Minister varies a determination, the variation takes effect on a date specified by the Minister that must be no earlier than whichever is the later of the following:
+
+- (a) the day that is 3 months after the date on which the Minister varies the determination:
+- (b) the beginning of the calendar year after the calendar year during which the Minister varies the determination.
+
+<details><summary>Amendment history</summary>
+
+- Section 159OA: inserted, on 30 March 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -11460,9 +11561,12 @@ The Commission may, by notice in writing, exempt an organisation from complying 
 
 (3) The Commission may exempt an organisation, a group of organisations, or a type of organisation under subsection (1) for a specified period that the Commission considers appropriate.
 
+(4) If the Commission exempts an organisation under subsection (1), the Commission may fund that organisation under [section 159ZC](#DLM183653) as if it were an organisation for which a funding mechanism provides for funding other than via plans.
+
 <details><summary>Amendment history</summary>
 
 - Section 159U: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159U(4): inserted, on 30 March 2018, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -11614,7 +11718,13 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 (2) The Commission may give funding approval subject to conditions, but only if the conditions are—
 
 - (a) conditions the Minister has determined the Commission must attach to funding under [section 159L(3)(d)](#DLM183614); or
-- (b) conditions that the Commission considers necessary to ensure that the specified outcomes in a plan that relate to tertiary education programmes and activities in relation to which funding is being given are being achieved or will be achieved.
+- (b) conditions that the Commission considers necessary to ensure that the specified outcomes in a plan that relate to tertiary education programmes and activities in relation to which funding is being given are being achieved or will be achieved; or
+- (c) conditions that the Commission considers reasonably necessary to enable the Commission to effectively monitor the performance of organisations and the tertiary education sector generally.
+
+(2A) If the Commission intends to give funding approval subject to a condition of the type described in subsection (2)(c), the Commission must, before giving funding approval,—
+
+- (a) give the affected organisation at least 21 days’ notice of the proposed condition; and
+- (b) consider any submissions on the proposed condition made by the organisation.
 
 (3) The Commission may at any time (including during a funding period) amend any condition imposed under subsection (2).
 
@@ -11623,6 +11733,9 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 <details><summary>Amendment history</summary>
 
 - Section 159YC: inserted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YC(2)(b): amended, on 30 March 2018, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YC(2)(c): inserted, on 30 March 2018, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YC(2A): inserted, on 30 March 2018, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -11630,7 +11743,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 #### 159YD Accountability for funding received under section 159YA
 
-(1) An organisation (other than an institution) that receives funding under [section 159YA](#DLM1149687) must ensure that—
+(1) An organisation that receives funding under [section 159YA](#DLM1149687) must ensure that—
 
 - (a) it keeps records, in a form consistent with that required by the Commission, for the period to which the funding relates, that fully and fairly show—
   - (i) the transactions, assets, liabilities, and funds of the organisation that are or were affected by the funding; and
@@ -11659,6 +11772,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 <details><summary>Amendment history</summary>
 
 - Section 159YD: inserted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YD(1): amended, on 30 March 2018, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159YD(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
@@ -11677,7 +11791,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 (1) Every plan that has funding approval must specify the date on which funding approval expires (the **expiry date**), which must be a date determined by the Commission that is no later than 3 years after the date on which the funding approval takes effect.
 
-(2) Funding approval expires on the expiry date, unless funding approval is earlier revoked under this Part.
+(2) Funding approval expires on the expiry date, unless funding approval is earlier revoked or withdrawn under this Part.
 
 (3) Despite subsection (2), if, on the expiry date, an organisation is discussing a proposed plan with the Commission or the proposed plan is awaiting funding approval under this Part, the funding approval for the existing plan continues in effect until the earlier of the following dates:
 
@@ -11687,6 +11801,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 <details><summary>Amendment history</summary>
 
 - Section 159YE: inserted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YE(2): amended, on 30 March 2018, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -11715,7 +11830,7 @@ The effect of the expiry of funding approval is that—
 
 <a id="DLM1149696"></a>
 
-#### 159YG Commission may suspend or revoke funding given under section 159YA
+#### 159YG Commission may suspend, revoke, or withdraw funding given under section 159YA
 
 (1) The Commission may suspend or revoke some or all funding given under [section 159YA](#DLM1149687) if it is satisfied on reasonable grounds that—
 
@@ -11740,9 +11855,16 @@ The effect of the expiry of funding approval is that—
 - (a) the specific matters referred to in subsection (2)(a); and
 - (b) the action referred to in subsection (4)(b).
 
+(6) The Commission may withdraw some or all funding given under [section 159YA](#DLM1149687) at the written request of the organisation to which the funding has been given.
+
+(7) If the Commission withdraws some or all funding under subsection (6), it must advise the organisation of the date on which the funding will be withdrawn.
+
 <details><summary>Amendment history</summary>
 
 - Section 159YG: inserted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YG heading: amended, on 30 March 2018, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YG(6): inserted, on 30 March 2018, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YG(7): inserted, on 30 March 2018, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -11770,18 +11892,21 @@ The effect of the expiry of funding approval is that—
 
 <a id="DLM1149698"></a>
 
-#### 159YI Effect of suspending or revoking funding given under section 159YA
+#### 159YI Effect of suspending, revoking, or withdrawing funding given under section 159YA
 
 (1) The effect of suspending funding given under [section 159YA](#DLM1149687) is that the Commission must cease payment, or cease any or all further payments, of funding given under section 159YA in respect of the plan or part of the plan in relation to which funding has been suspended.
 
-(2) The effect of revoking funding given under [section 159YA](#DLM1149687) is that—
+(2) The effect of revoking or withdrawing funding given under [section 159YA](#DLM1149687) is that—
 
 - (a) the plan or part of the plan to which the funding relates is revoked; and
-- (b) the Commission must cease payment, or cease any or all further payments, of funding under [section 159YA](#DLM1149687) in respect of the plan or part of the plan in relation to which funding has been revoked.
+- (b) the Commission must cease payment, or cease any or all further payments, of funding under [section 159YA](#DLM1149687) in respect of the plan or part of the plan in relation to which funding has been revoked or withdrawn.
 
 <details><summary>Amendment history</summary>
 
 - Section 159YI: inserted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YI heading: amended, on 30 March 2018, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YI(2): amended, on 30 March 2018, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YI(2)(b): amended, on 30 March 2018, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -11820,7 +11945,13 @@ The effect of the expiry of funding approval is that—
 - (a) a tertiary education programme or an activity in relation to which funding has been given under [section 159YA](#DLM1149687); or
 - (b) any of the performance indicators that an organisation uses to measure whether proposed outcomes for tertiary education programmes or activities in relation to which funding has been given under [section 159YA](#DLM1149687) are being or have been achieved.
 
-(2) An organisation may, at any time, ask the Commission to approve a significant amendment to, or the replacement of, a plan.
+(2) An organisation may, at any time, ask the Commission to approve a significant amendment to, or the replacement of, a plan if the organisation considers that the criteria for significant amendment to a plan or the criteria for replacement of a plan are satisfied.
+
+(2A) The Commission must—
+
+- (a) set the criteria for significant amendment to a plan; and
+- (b) set the criteria for replacement of a plan; and
+- (c) publish those criteria in the *Gazette*.
 
 (3) An organisation that proposes to make a significant amendment to, or to replace, a plan must consult with—
 
@@ -11839,13 +11970,16 @@ The effect of the expiry of funding approval is that—
 - (a) the extent of the significant amendment or replacement; and
 - (b) the impact of the significant amendment or replacement on the needs of the stakeholders and any other persons consulted by the organisation under subsection (3).
 
-(7) The Commission may, at any time, require an organisation to review a plan with a view to amending or replacing it.
+(7) The Commission may, at any time, require an organisation to review a plan with a view to amending or replacing it if the Commission considers that the criteria for significant amendment to a plan or the criteria for replacement of a plan are satisfied.
 
 (8) Nothing in this section prohibits an organisation from making an amendment to a plan that is not a significant amendment.
 
 <details><summary>Amendment history</summary>
 
 - Section 159YK: inserted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YK(2): amended, on 30 March 2018, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YK(2A): inserted, on 30 March 2018, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YK(7): amended, on 30 March 2018, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -12022,7 +12156,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 
 #### 159ZE Accountability for funding received under section 159ZC
 
-(1) An organisation (other than an institution) that receives funding under [section 159ZC](#DLM183653) must ensure that—
+(1) An organisation that receives funding under [section 159ZC](#DLM183653) must ensure that—
 
 - (a) it keeps records, in a form consistent with that required by the Commission, for the period to which the funding relates, that fully and fairly show—
   - (i) the transactions, assets, liabilities, and funds of the organisation that are or were affected by the funding; and
@@ -12051,13 +12185,14 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 <details><summary>Amendment history</summary>
 
 - Section 159ZE: replaced, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZE(1): amended, on 30 March 2018, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159ZE(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
 <a id="DLM183659"></a>
 
-#### 159ZF Commission may suspend or revoke funding given under section 159ZC
+#### 159ZF Commission may suspend, revoke, or withdraw funding given under section 159ZC
 
 (1) The Commission may suspend or revoke payment, or any or all further payments, of any funding given to an organisation under [section 159ZC](#DLM183653) if the Commission is satisfied on reasonable grounds that the organisation—
 
@@ -12076,9 +12211,16 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 - (a) the date on which the suspension will end and, as a consequence, the funding will be revoked; and
 - (b) what action the organisation must take in order to have the suspension lifted and avoid funding being revoked.
 
+(5) The Commission may, at the written request of an organisation, withdraw some or all payment, or any or all further payments, of any funding given to the organisation under [section 159ZC](#DLM183653).
+
+(6) If the Commission withdraws funding under subsection (5), it must advise the organisation of the date on which the funding will be withdrawn.
+
 <details><summary>Amendment history</summary>
 
 - Section 159ZF: replaced, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZF heading: amended, on 30 March 2018, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159ZF(5): inserted, on 30 March 2018, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159ZF(6): inserted, on 30 March 2018, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -12352,37 +12494,44 @@ In this Part, unless the context otherwise requires,—
 
 <a id="DLM183692"></a>
 
-#### 167 Affixing of council's common seal
+#### 167 Common seal
 
-(1) The council of an institution may, in writing under the institution's common seal, authorise any member or members of the council, or any member or members of the staff of the institution, to execute documents, or documents of a specified class or description, or specified documents, on behalf of the institution.
+(1) An institution may have a common seal if its council adopts one by statute.
 
-(2) Subject to subsection (6), an authority under subsection (1) may be given—
+(2) A council may, by statute,—
 
-- (a) unconditionally, or subject to any conditions the council thinks fit:
-- (b) to a specified member or members of the council or a specified member or members of the staff of the institution:
-- (c) to a member or members of the staff of the institution of a specified class or description:
-- (d) to the holder or holders for the time being of a specified office or offices of or in the institution:
-- (e) to the holder or holders for the time being of offices of a specified class or description of or in the institution.
+- (a) specify the type or class of documents that may be executed by affixing the common seal to them; and
+- (b) specify the type or class of documents that may be executed only by affixing the common seal to them; and
+- (c) specify any member or members of the council, and any member or members of the staff of the institution, who may countersign documents (or a specified type or class of documents) to which the common seal is affixed.
 
-(3) The institution's common seal shall not be affixed to any document except—
-
-- (a) pursuant to a resolution of the council; or
-- (b) by virtue of, and in accordance with, an authority under subsection (1).
-
-(4) The affixing of the institution's common seal pursuant to a resolution of the council shall be countersigned—
-
-- (a) in the case of the affixing of the common seal to an award, by 1 member; or
-- (b) in any other case, by at least 2 members.
-
-(5) The affixing of the institution's common seal by virtue of an authority under subsection (1) shall be countersigned in accordance with the authority.
-
-(6) An authority under subsection (1) shall provide for the affixing of the institution's common seal to be countersigned by at least 2 people.
-
-(7) The affixing of the institution's common seal on a document is conclusive proof of the authority of the people who affixed it to do so.
+(3) The common seal of an institution must be judicially noticed in all courts and for all purposes.
 
 <details><summary>Amendment history</summary>
 
-- Section 167: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 167: replaced, on 30 March 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+</details>
+
+<a id="LMS29047"></a>
+
+#### 167A Method of contracting
+
+(1) An institution may enter into a contract or other enforceable obligation as provided in this section.
+
+(2) An obligation that, if entered into by an individual, is required to be entered into by deed may be entered into by the council in writing, signed under the name of the institution by 2 or more members of the council.
+
+(3) An obligation that, if entered into by an individual, is required to be entered into in writing may be entered into by the council in writing, signed by 1 person or more than 1 person acting under the institution’s express or implied authority.
+
+(4) An obligation that, if entered into by an individual, is not required to be entered into in writing may be entered into by the council in writing or orally by a person acting under the institution’s express or implied authority.
+
+(5) This section applies to a contract or other enforceable obligation—
+
+- (a) whether or not that obligation was entered into in New Zealand; and
+- (b) whether or not the law governing that obligation is the law of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 167A: inserted, on 30 March 2018, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -12722,13 +12871,14 @@ A person who is a member of the council of an institution may be appointed as a 
   - (i) determine the appropriate procedure for appointment of another person; and
   - (ii) appoint another person using it.
 
-(2) If the office becomes vacant within 3 months before the end of the member's term of office, the Minister or council (as the case may be) may decide that the vacancy does not need to be filled under this section.
+(2) If the office becomes vacant within 6 months before the end of the member's term of office, the Minister or council (as the case may be) may decide that the vacancy does not need to be filled under this section.
 
 (3) [Sections 173](#DLM184113) and [174](#DLM184115) apply to an appointment under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 176: replaced, on 13 February 2015, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 176(2): amended, on 30 March 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -12918,6 +13068,13 @@ The Minister may remove a member of the council of an institution under [section
 
 (4) If there is no chairperson of a council or for any reason the chairperson is not available, the deputy chairperson of the council has the powers and duties of the chairperson under subsections (1) to (3) and references in those subsections to the chairperson shall be construed as references to the deputy chairperson.
 
+(4A) Meetings may be held by means of audio, audio and visual, or electronic communication if—
+
+- (a) each member who wishes to participate in the meeting has access to the technology needed to participate in the meeting; and
+- (b) a quorum of members can simultaneously communicate with each other throughout the meeting.
+
+(4B) If a meeting is held in accordance with subsection (4A), each member who participates in the meeting by means of audio, audio and visual, or electronic communication is present at the meeting for the purposes of subsections (5) to (9).
+
 (5) No business shall be transacted at a meeting unless a majority of the members then holding office are present.
 
 (6) The chairperson shall preside at all meetings at which he or she is present.
@@ -12936,6 +13093,8 @@ The Minister may remove a member of the council of an institution under [section
 
 - Section 178: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 178(3): amended, on 13 February 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 178(4A): inserted, on 30 March 2018, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 178(4B): inserted, on 30 March 2018, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -13708,6 +13867,87 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 </details>
 
+<a id="LMS29063"></a>
+
+#### 201C Council may establish common fund
+
+(1) This section and [sections 201D](#LMS29064) and [201E](#LMS29065) are for the avoidance of doubt.
+
+(2) The council of an institution may—
+
+- (a) establish a common fund; and
+- (b) subject to subsections (3) and (4), invest any trust funds in its possession, in whole or in part, in the common fund (whether the funds came into the council’s possession before or after this section came into force).
+
+(3) If the council has in its possession trust funds of a trust of which the council is a co-trustee, the council may only invest those trust funds in the common fund with the consent of all the other co-trustees.
+
+(4) The council may not invest trust funds in the common fund if this would be inconsistent with the terms of any trust instrument governing the investment of the trust funds.
+
+<details><summary>Amendment history</summary>
+
+- Section 201C: inserted, on 30 March 2018, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+</details>
+
+<a id="LMS29064"></a>
+
+#### 201D Investment of funds held in common fund
+
+(1) The council may invest funds that are held in a common fund only in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+
+(2) Investments of funds held in a common fund must not be made on account of, and do not belong to, any particular trust, but the council must, at all times, maintain an account showing the entitlement of each trust in the common fund.
+
+(3) If trust funds are invested in a type or class of investment in which the common fund may be invested, the council may transfer that investment to the common fund and, if it does so,—
+
+- (a) the investment ceases, at the time of transfer, to belong to the trust that held the investment; and
+- (b) the council must give credit in the common fund to the trust for the fair market value of the investment at the time of transfer.
+
+(4) Any profit or loss upon the realisation of any investment in a common fund is to be credited or debited to the common fund.
+
+<details><summary>Amendment history</summary>
+
+- Section 201D: inserted, on 30 March 2018, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+</details>
+
+<a id="LMS29065"></a>
+
+#### 201E Income and capital of common fund
+
+(1) Each financial year, the council must—
+
+- (a) pay or allocate the income from the common fund to the trusts entitled to the amounts invested in the common fund—
+  - (i) in proportion to the value of their respective interests in the common fund; and
+  - (ii) at a uniform rate determined by the council; and
+- (b) hold the capital of the common fund on behalf of the trusts entitled to the amounts invested in the common fund in proportion to the value of their respective interests in the common fund; and
+- (c) hold any income that is not paid or allocated to trusts, and any capital that is not held on behalf of trusts, in a reserve fund separate from other trust funds.
+
+(2) The council may apply funds held in the reserve fund, including any income derived from investments of the reserve fund, for any of the following purposes:
+
+- (a) augmenting the capital of the common fund:
+- (b) reinstating any losses of capital in the common fund:
+- (c) increasing or supplementing the income paid or allocated to trusts that have interests in the common fund.
+
+(3) The council may withdraw any amount from the common fund to the credit of a trust that has an interest in the common fund—
+
+- (a) for the purpose of investing the amount on a separate account for the trust; or
+- (b) for any other purpose relating to the exercise and discharge of its duties, powers, authorities, and functions.
+
+(4) If any amount is withdrawn from the common fund to the credit of a trust that has an interest in the common fund,—
+
+- (a) that amount may, at the discretion of the council, be paid or provided in cash or rateably in investments, or partly in cash and partly rateably in investments; and
+- (b) as from the date of its withdrawal, the trust has no claim on the fund in respect of the amount, whether for interest or otherwise.
+
+(5) The council—
+
+- (a) may charge a reasonable fee, payable out of the income received by the common fund, for services provided by the council in relation to the administration or management of the common fund; and
+- (b) must publish the amount of any such fee, and the method by which the fee is calculated or applied (and any change to that method), in the annual report.
+
+<details><summary>Amendment history</summary>
+
+- Section 201E: inserted, on 30 March 2018, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+</details>
+
 <a id="DLM184628"></a>
 
 #### 202 Application of money
@@ -14276,6 +14516,8 @@ shares held by a disestablished institution in any company (whether directly or 
 
 (2B) [Section 156](../2004/115-crown-entities-act-2004.md#DLM330558) of the Crown Entities Act 2004 applies to institutions and, for this purpose, is to be read as referring to a statement of service performance under subsection (2A)(f).
 
+(2C) A statement of service performance under subsection (2A)(f) must be prepared in accordance with generally accepted accounting practice, within the meaning of [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013.
+
 (3) The Minister must present the report to the House of Representatives within 5 working days after receiving the report or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
 (4) The first report by the council of an institution that is a body to which [section 162(1)](#DLM183668) applied shall extend to operations during the part of the academic year before the council became the governing body of the institution.
@@ -14291,6 +14533,7 @@ shares held by a disestablished institution in any company (whether directly or 
 - Section 220(2A)(e)(ii): amended, on 20 May 2010, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 220(2A)(f): replaced, on 1 January 2008, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 220(2B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 220(2C): inserted, on 30 March 2018, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 220(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(5): inserted, on 29 October 2016, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
@@ -15252,7 +15495,15 @@ The Registrar or other appropriate officer of an institution shall, if so requir
   - (iii) the maximum amount that students may be charged for the student services that are to be made available (the **student services fee**):
   - (iv) the procurement of student services:
   - (v) the method for authorising expenditure on student services:
-- (d) requires the institution or institutions to include in the institution’s annual report (under [section 220](#DLM184698)) a description of the services funded out of the student services fee and a statement of the fee income and expenditure for each type of student service.
+- (d) requires the institution or institutions to include the following information in the institution’s annual report (under [section 220](#DLM184698)):
+  - (i) a description of the services funded out of the student services fee:
+  - (ii) a statement of the fee income and expenditure for each type of student service:
+  - (iii) the student services fee expressed as an amount payable per student:
+  - (iv) a statement describing how the institution has complied with any requirement to hold fees in a manner specified in a direction given under paragraph (b):
+- (e) requires the institution or institutions to publish information about the following matters on an Internet site maintained by the institution:
+  - (i) the student services fee expressed as an amount payable per student:
+  - (ii) the arrangements that the institution has established for decisions to be made jointly or in consultation with students or their representatives in accordance with paragraph (c):
+  - (iii) how students can participate in the process of joint decision making or consultation mentioned in paragraph (c).
 
 (2) If the Minister lists under subsection (1)(a) categories of student services that may be made available to students (**listed categories**),—
 
@@ -15283,6 +15534,8 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 <details><summary>Amendment history</summary>
 
 - Section 227A: inserted, on 30 August 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 227A(1)(d): replaced, on 30 March 2018, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 227A(1)(e): inserted, on 30 March 2018, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -15605,6 +15858,28 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 232: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+
+</details>
+
+### Recognition of community tertiary education provider
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 March 2018, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+</details>
+
+<a id="LMS29266"></a>
+
+#### 232AA Minister may recognise community tertiary education provider
+
+(1) The Minister may, by notice in the *Gazette*, recognise a registered establishment as a community tertiary education provider.
+
+(2) The Minister must, by notice in the *Gazette*, specify the criteria for recognition of a registered establishment as a community tertiary education provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 232AA: inserted, on 30 March 2018, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -16120,6 +16395,11 @@ Every private training establishment must—
 
 (1) A domestic student who is enrolled at a private training establishment for all or part of a programme or training scheme that is of more than 3 months' duration and who withdraws from that programme or scheme within the refund period is entitled to a refund, without deduction, of so much of any payment, or of the sum of any payments, made by the student in respect of the programme or scheme, and, if withdrawal from the programme or scheme also constitutes complete withdrawal from the establishment, in respect of enrolment at the establishment, as exceeds $500 or 10% of the amount of that payment or of the sum of those payments, whichever is the lesser.
 
+(1A) A private training establishment must—
+
+- (a) allow every domestic student enrolled for a programme or training scheme that is of less than 3 months’ duration to withdraw from it within a period (being less than 7 days) specified by the Authority; and
+- (b) refund to every domestic student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the programme or training scheme.
+
 (2) If the student withdraws from a programme or training scheme within the refund period, the independent trustee must refund all payments made to it by the private training establishment in respect of the programme or scheme—
 
 - (a) to the trustee of the student's new education provider; or
@@ -16134,6 +16414,7 @@ Every private training establishment must—
 <details><summary>Amendment history</summary>
 
 - Section 235: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 235(1A): inserted, on 30 March 2018, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -16219,7 +16500,15 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
   - (iii) the maximum amount that students may be charged for the student services that are to be made available (the **student services fee**):
   - (iv) the procurement of student services:
   - (v) the method for authorising expenditure on student services:
-- (d) requires the establishment or establishments to provide each year to students a written report describing the services that have been funded out of the student services fee and a statement of the fee income and expenditure on each type of student service.
+- (d) requires the establishment or establishments to provide each year to students a written report including the following information:
+  - (i) a description of the services funded out of the student services fee:
+  - (ii) a statement of the fee income and expenditure for each type of student service:
+  - (iii) the student services fee expressed as an amount payable per student:
+  - (iv) a statement describing how the establishment has complied with any requirement to hold fees in a manner specified in a direction given under paragraph (b):
+- (e) requires the establishment or establishments to publish information about the following matters on an Internet site maintained by the establishment:
+  - (i) the student services fee expressed as an amount payable per student:
+  - (ii) the arrangements that the establishment has established for decisions to be made jointly or in consultation with students or their representatives in accordance with paragraph (c):
+  - (iii) how students can participate in the process of joint decision making or consultation mentioned in paragraph (c).
 
 (2) If the Minister lists under subsection (1)(a) categories of student services that may be made available to students (**listed categories**),—
 
@@ -16250,6 +16539,8 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 <details><summary>Amendment history</summary>
 
 - Section 235D: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 235D(1)(d): replaced, on 30 March 2018, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 235D(1)(e): inserted, on 30 March 2018, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -16795,21 +17086,21 @@ A provider must enrol a person as an international student if the person is not 
 
 (1A) Subsection (1B) applies if—
 
-- (a) an international student is or was enrolled with a private training establishment for a course of study or training; and
-- (b) at the time of the student's enrolment the private training establishment held a current registration under [Part 18](#DLM185734); and
-- (c) the private training establishment has not, cannot, or will not provide, in whole or in part, the course of study or training.
+- (a) an international student is or was enrolled with a private training establishment or a private school for a course of study or training; and
+- (b) at the time of the student's enrolment the private training establishment held a current registration under [Part 18](#DLM185734), or the private school held a current registration under [section 35A](#DLM178265); and
+- (c) the private training establishment or private school has not, cannot, or will not provide, in whole or in part, the course of study or training.
 
 (1B) If this subsection applies, the funds of the levy may be used for any of the following:
 
-- (a) to make payment to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment in respect of the student's course of study or training if, and to the extent that,—
-  - (i) the private training establishment has not refunded the tuition fees or other payment; and
+- (a) to make payment to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment or private school in respect of the student's course of study or training if, and to the extent that,—
+  - (i) the private training establishment or private school has not refunded the tuition fees or other payment; and
   - (ii) the agency responsible for the administration of the levy approves the reimbursement of the student as necessary and appropriate in the circumstances:
-- (b) with the approval of the Minister, to reimburse the Crown for any sum provided by the Crown and paid to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment in respect of the student's course of study or training if, and to the extent that,—
-  - (i) the private training establishment had not refunded the tuition fees or other payment; and
+- (b) with the approval of the Minister, to reimburse the Crown for any sum provided by the Crown and paid to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment or private school in respect of the student's course of study or training if, and to the extent that,—
+  - (i) the private training establishment or private school had not refunded the tuition fees or other payment; and
   - (ii) the agency responsible for the administration of the levy approved the reimbursement of the student as necessary and appropriate in the circumstances:
 - (c) with the approval of the Minister, to reimburse, in whole or in part, the agency responsible for the administration of the levy, or any Crown entity, for—
   - (i) costs incurred by that agency or Crown entity in placing the student with an alternative provider; or
-  - (ii) other costs incurred by that agency or Crown entity as a direct result of the private training establishment not providing the course of study or training.
+  - (ii) other costs incurred by that agency or Crown entity as a direct result of the private training establishment or private school not providing the course of study or training.
 
 (2) The funds of the levy must be kept in a separate bank account that is used only for the purposes of the levy.
 
@@ -16829,7 +17120,15 @@ A provider must enrol a person as an international student if the person is not 
 - Section 238I(1)(ab): inserted, on 31 August 2004, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
 - Section 238I(1)(ba): inserted, on 1 July 2016, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 238I(1A): inserted, on 31 August 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238I(1A)(a): amended, on 30 March 2018, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1A)(b): amended, on 30 March 2018, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1A)(c): amended, on 30 March 2018, by [section 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 238I(1B): inserted, on 31 August 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238I(1B)(a): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)(a)(i): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)(b): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)(b)(i): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)(c)(ii): amended, on 30 March 2018, by [section 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -17799,34 +18098,43 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
-### Use of certain terms in name of registered establishment
+### Use of certain terms in name or description of registered establishment or wananga
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Heading: replaced, on 30 March 2018, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
 <a id="DLM3983195"></a>
 
-#### 253C Minister may consent to registered establishments using certain terms in their names
+#### 253C Minister may consent to use of certain terms in name or description of registered establishment or wananga
 
-(1) In this section, **institution** means a college of education, a polytechnic, a specialist college, a university, or a wananga.
+(1) *\[Repealed\]*
 
-(2) A registered establishment may apply to the Minister for consent to use the term university, college of education, polytechnic, or institute of technology to describe a registered establishment that is not an institution.
+(2) A registered establishment may apply to the Minister for consent to describe itself using the term university, college of education, polytechnic, or institute of technology.
 
-(3) Before deciding whether to grant consent under subsection (2), the Minister must—
+(2A) A wananga may apply to the Minister for consent to describe itself using the term university, college of education, polytechnic, or institute of technology.
+
+(3) Before deciding whether to grant consent under subsection (2) or (2A), the Minister must—
 
 - (a) take into account the characteristics of institutions as described in [section 162(4)](#DLM183668); and
-- (b) receive advice on the application from the Authority; and
+- (b) receive advice on the application from the Authority and from the Commission; and
 - (c) be satisfied that consenting to the application is in the interests of the tertiary education system and the nation as a whole; and
-- (d) consult with the institutions, organisations representing institutions, and other relevant bodies that the Minister considers appropriate.
+- (d) consult with the institutions, organisations representing institutions, and other relevant bodies that the Minister considers appropriate; and
+- (e) in the case of a wananga, consult with such persons or bodies who are knowledgeable in āhuatanga Māori (Māori tradition) and tikanga Māori (Māori custom) within a kaupapa Māori pedagogy as the Minister considers appropriate.
 
-(4) In deciding whether to grant consent under subsection (2) to the use of the term “institute of technology”, the relevant characteristics that the Minister must take into account are the characteristics of a polytechnic.
+(4) In deciding whether to grant consent under subsection (2) or (2A) to the use of the term “institute of technology”, the relevant characteristics that the Minister must take into account are the characteristics of a polytechnic.
 
-(5) The Minister may audit any registered establishment that has been given consent to use one of the terms in subsection (2) for continuous compliance with the requirements for consent to use the term.
+(5) The Minister may grant consent under subsection (2) or (2A) subject to conditions that the Minister considers reasonably necessary to—
 
-(6) If the Minister is not satisfied that a registered establishment is continuing to comply with the requirements for consent to use the term for which consent has been given, the Minister may—
+- (a) ensure that students, employers, and members of the public are adequately informed of the legal status or characteristics of the registered establishment or wananga to which the consent is granted; and
+- (b) ensure adequate protection of the quality and reputation of the institutions that may use the term without applying to do so; and
+- (c) protect the interests of the tertiary education system and the nation as a whole.
+
+(5A) The Minister may, at any time, carry out a review of a registered establishment or wananga to assess whether it is continuing to comply with any conditions subject to which it was granted consent under subsection (2) or (2A).
+
+(6) If, having regard to a review carried out under subsection (5A), the Minister is not satisfied that a registered establishment or wananga is continuing to comply with the conditions subject to which it was granted consent under subsection (2) or (2A), the Minister may—
 
 - (a) withdraw the consent; or
 - (b) suspend the consent for a specified period, at the expiry of which the Minister must either lift the suspension or withdraw the consent.
@@ -17836,6 +18144,20 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 253C: inserted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 253C heading: replaced, on 30 March 2018, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(1): repealed, on 30 March 2018, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(2): replaced, on 30 March 2018, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(2A): inserted, on 30 March 2018, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(3): amended, on 30 March 2018, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(3)(b): amended, on 30 March 2018, by [section 34(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(3)(d): amended, on 30 March 2018, by [section 34(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(3)(e): inserted, on 30 March 2018, by [section 34(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(4): amended, on 30 March 2018, by [section 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(5): replaced, on 30 March 2018, by [section 34(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(5A): inserted, on 30 March 2018, by [section 34(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(6): amended, on 30 March 2018, by [section 34(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(6): amended, on 30 March 2018, by [section 34(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 253C(6): amended, on 30 March 2018, by [section 34(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -19166,19 +19488,19 @@ The chief executive is responsible for—
 
 - (a) uses the term university to describe an educational establishment or facility unless the educational establishment and facility—
   - (i) is a university; or
-  - (ii) is a registered establishment that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
+  - (ii) is a registered establishment or wananga that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
   - (iii) was a university but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a university as set out in [section 162(4)(a) and (b)(iii)](#DLM183668):
 - (b) uses the term college of education to describe an educational establishment or facility unless the educational establishment or facility—
   - (i) is a college of education; or
-  - (ii) is a registered establishment that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
+  - (ii) is a registered establishment or wananga that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
   - (iii) was a college of education but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a college of education as set out in [section 162(4)(b)(i)](#DLM183668):
 - (c) uses the term polytechnic to describe an educational establishment or facility unless the educational establishment or facility—
   - (i) is a polytechnic or institute of technology; or
-  - (ii) is a registered establishment that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
+  - (ii) is a registered establishment or wananga that has the Minister's consent under [section 253C](#DLM3983195) to use the term; or
   - (iii) was a polytechnic or institute of technology but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a polytechnic as set out in [section 162(4)(b)(ii)](#DLM183668):
 - (d) uses the term institute of technology to describe an educational establishment or facility unless the educational establishment or facility—
   - (i) is an institute of technology or a polytechnic; or
-  - (ii) is a registered establishment that has the Minister's permission under [section 253C](#DLM3983195) to use the term; or
+  - (ii) is a registered establishment or wananga that has the Minister's permission under [section 253C](#DLM3983195) to use the term; or
   - (iii) was an institute of technology or a polytechnic but, despite being incorporated under [section 164(4)](#DLM183677) into another institution, retains the characteristics of a polytechnic as set out in [section 162(4)(b)(ii)](#DLM183668).
 
 (2) A person (other than a university) commits an offence who grants or purports to grant an award that is described as a degree, or the description of which includes the word bachelor, master, doctor, or postgraduate, unless—
@@ -19195,6 +19517,10 @@ The chief executive is responsible for—
 <details><summary>Amendment history</summary>
 
 - Section 292: replaced, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292(1)(a)(ii): amended, on 30 March 2018, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 292(1)(b)(ii): amended, on 30 March 2018, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 292(1)(c)(ii): amended, on 30 March 2018, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 292(1)(d)(ii): amended, on 30 March 2018, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 292(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -19269,19 +19595,25 @@ is deemed to have been engaged in also by the body corporate.
 
 (2) A person commits an offence who receives an award knowing that the award falsely represents, expressly or by implication, that he or she has achieved a qualification listed on the Qualifications Framework.
 
-(3) A person commits an offence—
+(3) A person commits an offence if the person—
 
-- (a) who enters or changes results on a student's record of achievement, knowing that the results or changes have the effect of falsifying the student's record:
-- (b) who, without reasonable excuse or lawful authority, causes entries or changes to be made on a student's record that have the effect of falsifying the student's record.
+- (a) enters or changes an educational outcome on a student’s record of achievement, knowing that or being reckless as to whether the entry or change has the effect of falsifying the student’s record; or
+- (b) fails to enter an educational outcome on a student’s record of achievement, knowing that or being reckless as to whether the omission has the effect of falsifying the student’s record; or
+- (c) without reasonable excuse or lawful authority, causes an entry or a change to be made on a student’s record of achievement that has the effect of falsifying the student’s record.
 
-(4) A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
+(4) A person who commits an offence under subsection (2) is liable on conviction to a fine not exceeding $10,000.
+
+(5) A person who commits an offence under subsection (1) or (3) is liable on conviction to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 292C: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 292C(1): amended, on 13 February 2015, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 292C(2): amended, on 13 February 2015, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 292C(3): replaced, on 30 March 2018, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 292C(4): amended, on 30 March 2018, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 292C(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 292C(5): inserted, on 30 March 2018, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 </details>
 
@@ -25094,11 +25426,11 @@ Any existing use of an off-site location by a school to provide education to 1 o
 
 (5) All proceedings and matters relating to competence that involve the Education Council or the previous Competence Authority and that are yet to be determined or completed on the commencement of this clause are to be determined or completed as if this clause had not come into force.
 
-2018-05-19
+2019-05-19
 
 [Education Council Rules 2016](../../../secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md#DLM6851982)
 
-or earlier by replacement rules (see clause 2(4)(b))
+Checked with Michelle. Agreed that cl. 2(4)(b) takes effect 12 months after the establishment of new Competence Authority (see cl. 2(1)), which occurred on 19 May 2018.
 
 <details><summary>Amendment history</summary>
 
@@ -25241,6 +25573,58 @@ Careers New Zealand is dissolved.
 (2) The Minister may, before 1 August 2017, prescribe the mid-term dates for 2018.
 
 (3) This clause overrides [section 5B(3) and (4)](#DLM7364303).
+
+<a id="LMS30957"></a>
+
+## Part 5A Provisions relating to Education (Tertiary Education and Other Matters) Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5A: inserted, on 30 March 2018, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+</details>
+
+<a id="LMS30959"></a>
+
+#### 11A Interpretation
+
+In this Part, **commencement date** means the date on which the [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) comes into force.
+
+<a id="LMS31005"></a>
+
+#### 11B Variation of determination of design of funding mechanisms (section 159OA)
+
+A variation of a determination under [section 159OA](#LMS28931) may affect an organisation whose plan has been given funding approval, and may involve the attachment of new conditions to the funding approval, whether the funding approval was given before, on, or after the commencement date.
+
+<a id="LMS31006"></a>
+
+#### 11C Accountability for funding (sections 159YD and 159ZE)
+
+[Sections 159YD](#DLM1149690) and [159ZE](#DLM183657) as amended by the [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) apply in relation to funding received by an organisation after the commencement date.
+
+<a id="LMS31007"></a>
+
+#### 11D Casual vacancies (section 176)
+
+[Section 176](#DLM184120) as amended by the [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) applies in relation to any vacancy that arises after the commencement date.
+
+<a id="LMS31008"></a>
+
+#### 11E Annual report (section 220)
+
+The first statement of service performance to which [section 220(2C)](#DLM184698) applies is the statement of service performance for the first financial year that begins after the commencement date.
+
+<a id="LMS31009"></a>
+
+#### 11F Ministerial direction relating to compulsory student services fees (sections 227A and 235D)
+
+[Sections 227A](#DLM3988815) and [235D](#DLM3983132) as amended by the [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) apply in the first academic year that begins after the commencement date and all subsequent academic years.
+
+<a id="LMS31010"></a>
+
+#### 11G Refund entitlements of domestic students (section 235)
+
+[Section 235(1A)](#DLM185743) applies in relation to domestic students who enrol for a programme or training scheme on or after the date that is 6 months after the commencement date.
 
 <a id="DLM187629"></a>
 
@@ -28349,6 +28733,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) (2018 No 6)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
