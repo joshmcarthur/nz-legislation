@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2018-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 30 March 2018
 
 **Assent:** 13 September 2013
 
@@ -48,7 +48,7 @@ This Act is the Financial Markets Conduct Act 2013.
 - Section 2(2): Part 1, Part 2 (other than sections 23–27 and 34–37), those provisions of Part 6 not already in force (other than sections 388, 389, 422(a), 429(a) and (b), and subpart 6), Part 7, Part 8 (other than sections 470–473, 510 and 511), section 597 (but only for the purpose of the provisions of Schedule 4 that are coming into force under paragraph (h)), clauses 1, 2, 6, 8, 9, 10, 12–14, 15, 19, 21 (other than paragraph (b)), 25–29, 48 and 49 of Schedule 1, clauses 1–3, 13(2) and (3), 14, 51, 58, and 59 of Schedule 4 brought into force, on 1 April 2014, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
 - Section 2(2): sections 23 to 27 brought into force, on 17 June 2014, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
 - Section 2(2): the remaining provisions that have not earlier been brought into force, except section 310, section 597 in so far as it relates to clause 42(7) and (8) of Schedule 4, and clause 42(7) and (8) of Schedule 4, brought into force, on 1 December 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286005) of the Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325).
-- Section 2(2): section 310, section 597 in so far as it relates to clause 42(7) and (8) of Schedule 4, and clause 42(7) and (8) of Schedule 4 brought into force, on 1 December 2015, by the [Financial Markets Legislation (Phase 3) Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md#DLM6626527) (LI 2015/252).
+- Section 2(2): section 310, section 597 in so far as it relates to clause 42(7) and (8) of Schedule 4, and clause 42(7) and (8) of Schedule 4 brought into force, on 1 December 2015, by [section 2](../../../secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md#DLM6626532) of the Financial Markets Legislation (Phase 3) Commencement Order 2015 (LI 2015/252).
 
 </details>
 
@@ -2098,7 +2098,7 @@ A director is not liable under [section 85(5)](#DLM4091038) if he or she proves 
 (1) This section applies to money paid to an issuer or offeror of regulated products if the money is paid by a person (**A**)—
 
 - (a) to acquire the financial products or an increased interest in the financial products; or
-- (b) as a further contribution or investment or a further deposit as referred to in [section 11(2)(c)](#DLM4091091).
+- (b) as a further contribution or investment or a further deposit as referred to in [section 11(2)(c)](#DLM4090929).
 
 (2) The issuer or offeror must hold the money in trust for A until—
 
@@ -2810,7 +2810,7 @@ SR 2009/230 Schedule 15 [cl 3(3)](https://github.com/joshmcarthur/nz-legislation
 - (e) it must be a scheme under which contributions are allocated to scheme participants on an individual basis; and
 - (f) the benefits provided by the scheme must be fully funded as they accrue; and
 - (g) its manager must have at least 1 director who is a New Zealand resident for tax purposes; and
-- (h) its manager must be a party to a scheme provider agreement with the Commissioner of Inland Revenue (if required by regulations made under the[KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)); and
+- (h) its manager must be a party to a scheme provider agreement with the Commissioner of Inland Revenue (if required by regulations made under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)); and
 - (i) the FMA must be satisfied that the fees charged in accordance with any information provided in the application will comply with [clause 2](../2006/40-kiwisaver-act-2006.md#DLM379489) of the KiwiSaver scheme rules under the KiwiSaver Act 2006.
 
 (2) The New Zealand criteria are that the person, at the time of becoming a scheme participant,—
@@ -3678,7 +3678,7 @@ This section applies to—
 
 **Certain registered bank investments**
 
-- (c) investments made in the ordinary course of business in products referred to in [clause 21(a) to (c)](#DLM4092368) of Schedule 1:
+- (c) investments made in the ordinary course of business in products referred to in [clause 21(a) to (c)](#DLM4092423) of Schedule 1:
 
 **Other prescribed benefits or transactions**
 
@@ -7755,32 +7755,11 @@ The purpose of a disclosure statement under [section 423](#DLM4091612) is to pro
 
 (3) The disclosure statement must comply with all requirements of the regulations relating to the form and presentation of the statement.
 
-(4) Subsection (2) does not apply to the minimum prescribed disclosure statement referred to in [section 424(3)(a)](#DLM4091612).
+(4) Subsection (2) does not apply to the minimum prescribed disclosure statement referred to in [section 424(3)(a)](#DLM4091613).
 
-<a id="DLM4091616"></a>
+<a id="LMS28995"></a>
 
-#### 427 False or misleading statements and omissions
-
-(1) A person must not provide a disclosure statement to a person under [section 423](#DLM4091612), or provide the service to a person who was required to be provided, or has been provided, with the disclosure statement (until subsection (5) applies), if—
-
-- (a) there is—
-  - (i) a statement in the disclosure statement that is false or misleading or is likely to mislead; or
-  - (ii) an omission from the disclosure statement of information that is required to be contained in the disclosure statement by the regulations; and
-- (b) the statement or omission is materially adverse from the point of view of the retail investor.
-
-(2) For the purposes of this section, a statement about a future matter (including the doing of, or refusing to do, an act) must be taken to be misleading if the person making the statement does not have reasonable grounds for making it.
-
-(3) Subsection (2) does not limit the meaning of a reference to a misleading statement.
-
-(4) This section does not limit [sections 423 to 426](#DLM4091612).
-
-(5) The licensee or authorised body may provide the service to the person if a new disclosure statement is provided to the person that is not defective in terms of subsection (1)(a) and (b).
-
-(6) *See* section 511 (offence to knowingly or recklessly contravene this section).
-
-<a id="DLM4091617"></a>
-
-#### 428 Further prescribed information to be made available
+#### 426A Further prescribed information to be made available
 
 (1) A licensee or an authorised body that provides the service must,—
 
@@ -7788,6 +7767,65 @@ The purpose of a disclosure statement under [section 423](#DLM4091612) is to pro
 - (b) at the prescribed times or on the occurrence of the prescribed events, make publicly available the information that is required to be made publicly available by the regulations.
 
 (2) The information must be made available in the prescribed manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 426A: inserted, on 30 March 2018, by [section 75](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971745) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM4091616"></a>
+
+#### 427 False or misleading statements and omissions
+
+(1) Subsections (2) to (5) apply if—
+
+- (a) there is—
+  - (i) a statement in a disclosure statement that is false or misleading or is likely to mislead; or
+  - (ii) an omission from a disclosure statement of information that is required to be contained in the disclosure statement by the regulations; and
+- (b) the statement or omission is materially adverse from the point of view of a retail investor.
+
+(2) The licensee or authorised body must not provide the disclosure statement to a person under [section 423](#DLM4091612).
+
+(3) If the disclosure statement has already been provided to a person (**A**), the licensee or authorised body must not continue to provide the service to A—
+
+- (a) in the prescribed circumstances (if any); or
+- (b) if the licensee or authorised body fails to comply with any prescribed conditions.
+
+(4) If the licensee or authorised body continues to provide the service to A, the licensee or authorised body must provide to A a new disclosure statement that is not defective in terms of subsection (1)(a) and (b).
+
+(5) The new disclosure statement under subsection (4) must be provided in the prescribed manner (if any).
+
+(6) A person must not make available to any person or the public any information under [section 426A](#LMS28995) (the **further disclosure**) if—
+
+- (a) there is—
+  - (i) a statement in the further disclosure that is false or misleading or is likely to mislead; or
+  - (ii) an omission from the further disclosure of information that is required to be contained in the further disclosure by this Act or the regulations; and
+- (b) the statement or omission is materially adverse from the point of view of a retail investor.
+
+(7) *See* [section 511](#DLM4091741) (offence to knowingly or recklessly contravene subsection (2) or (6)).
+
+<details><summary>Amendment history</summary>
+
+- Section 427: replaced, on 30 March 2018, by [section 76](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971747) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM4091617"></a>
+
+#### 428 Miscellaneous provisions relating to false or misleading statements and omissions
+
+(1) For the purposes of [section 427](#DLM4091616), a statement about a future matter (including the doing of, or refusing to do, an act) must be taken to be misleading if the person making the statement does not have reasonable grounds for making it.
+
+(2) Subsection (1) does not limit the meaning of a reference to a misleading statement.
+
+(3) [Section 427](#DLM4091616) does not limit [sections 423 to 426A](#DLM4091612).
+
+<details><summary>Amendment history</summary>
+
+- Section 428: replaced, on 30 March 2018, by [section 77](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971751) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4091618"></a>
 
@@ -8094,7 +8132,7 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 
 #### 449 Part 6 services provisions
 
-(1) All of the provisions specified in subsections (3) and (4) are Part 6 services provisions.
+(1) All of the provisions specified in subsections (3) and (4) are [Part 6](#DLM4091561) services provisions.
 
 (2) A contravention of any of the provisions listed in subsection (3) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding the greatest of the consideration for the relevant transaction, 3 times the amount of the gain made or the loss avoided, and $1 million in the case of an individual or $5 million in any other case.
 
@@ -8102,7 +8140,7 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 
 - (a) [section 388](#DLM4091564) (when provider of market services needs to be licensed):
 - (b) [section 391](#DLM4091568) (prohibitions on holding out):
-- (c) [section 427](#DLM4091616) (false or misleading statements and omissions):
+- (c) [section 427(2), (3), and (6)](#DLM4091616) (false or misleading statements and omissions):
 - (d) [section 430](#DLM4702236) (need for client agreement):
 - (e) [section 431](#DLM4091620) (contents, form, and effect of client agreement):
 - (f) [section 445](#DLM4091654) (requirements for custodian):
@@ -8116,13 +8154,22 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 - (d) [section 418](#DLM4091605) (approval, amendment, or rejection of action plan):
 - (e) [section 420](#DLM4091608) (directions):
 - (f) [section 423](#DLM4091612) (disclosure must be made to retail investor):
-- (g) [section 428](#DLM4091617) (further prescribed information to be made available):
+- (g) [section 426A](#LMS28995) (further prescribed information to be made available):
+- (ga) [section 427(4) or (5)](#DLM4091616) (failure to provide a new disclosure statement):
 - (h) [sections 433 to 435](#DLM4091637) (duties of DIMS licensee and of directors and senior managers of DIMS licensee):
 - (i) [section 437](#DLM4091641) (requirement for agreed investment authority):
 - (j) [section 438](#DLM4091642) (action that must be taken on limit breaks):
 - (k) [section 440](#DLM4091647) (general prohibition on transactions giving related party benefits):
 - (l) those conditions imposed on a market services licence by the regulations that are stated by those regulations to be [Part 6](#DLM4091561) services provisions:
-- (m) those provisions of the regulations made under subpart 7 that are stated by those regulations to be [Part 6](#DLM4091561) services provisions.
+- (m) those provisions of the regulations made under [subpart 7](#DLM4091656) that are stated by those regulations to be [Part 6](#DLM4091561) services provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 449(3)(c): amended, on 30 March 2018, by [section 79(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(4)(g): amended, on 30 March 2018, by [section 79(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(4)(ga): inserted, on 30 March 2018, by [section 79(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4702238"></a>
 
@@ -9392,27 +9439,40 @@ A civil liability order under [section 497](#DLM4091725) may—
 
 (2) For the purposes of subsection (1)(a) and (b), **another person** does not include a director, an employee, or an agent of A.
 
-(3) Subsection (1)(b) does not apply to a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 (but *see* the defences in [sections 500](#DLM4702261) and [501](#DLM4702265)).
+(3) Subsection (1)(b) does not apply to a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 (but *see* the defences in [sections 500](#DLM4702261) and [501](#DLM4702265)).
 
 1986 No 121 [s 44(1) and (2)](../1986/121-fair-trading-act-1986.md#DLM97313)
+
+<details><summary>Amendment history</summary>
+
+- Section 499(3): amended, on 30 March 2018, by [section 84](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971759) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4702261"></a>
 
 #### 500 Disclosure defences for person in contravention
 
-(1) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 because of a statement that is false or misleading or that is likely to mislead, it is a defence if A proves that A—
+(1) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 because of a statement that is false or misleading or that is likely to mislead, it is a defence if A proves that A—
 
 - (a) made all inquiries (if any) that were reasonable in the circumstances; and
 - (b) after doing so, believed on reasonable grounds that the statement was not false or misleading.
 
-(2) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 because of an omission from a disclosure document or register entry in relation to a particular matter, it is a defence if A proves that A—
+(2) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 because of an omission from a disclosure document or register entry in relation to a particular matter, it is a defence if A proves that A—
 
 - (a) made all inquiries (if any) that were reasonable in the circumstances; and
 - (b) after doing so, believed on reasonable grounds that there was no omission from the disclosure document or register entry in relation to that matter.
 
-(3) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033) because of a circumstance referred to in [section 82(1)(a)(iii)](#DLM4702192), it is a defence if A proves that A was not aware of the matter.
+(3) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033) because of a circumstance referred to in [section 82(1)(a)(iii)](#DLM4091033), it is a defence if A proves that A was not aware of the matter.
 
 Corporations Act 2001 ss 731, 733(4) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 500(1): amended, on 30 March 2018, by [section 85](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971760) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 500(2): amended, on 30 March 2018, by [section 85](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971760) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4702265"></a>
 
@@ -9588,17 +9648,17 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 511 Offence of knowingly or recklessly contravening other provisions relating to defective disclosure
 
-(1) A person who contravenes [section 99](#DLM4091069) or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 commits an offence if the person—
+(1) A person who contravenes [section 99](#DLM4091069) or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 commits an offence if the person—
 
-- (a) knows that, or is reckless as to whether, the statement referred to in [section 99(1)(a)(i)](#DLM4091069) or [427(1)(a)(i)](#DLM4091616) or [clause 27(1)(a)(i)](#DLM4092438) of Schedule 1 (as the case may be) is false or misleading or is likely to mislead; or
-- (b) knows that, or is reckless as to whether, there is an omission as referred to in [section 99(1)(a)(ii)](#DLM4091069) or [427(1)(a)(ii)](#DLM4091616) or [clause 27(1)(a)(ii)](#DLM4092438) of Schedule 1 (as the case may be).
+- (a) knows that, or is reckless as to whether, the statement referred to in [section 99(1)(a)(i)](#DLM4091069) or [427(1)(a)(i) or (6)(a)(i)](#DLM4091616) or [clause 27(1)(a)(i)](#DLM4092438) of Schedule 1 (as the case may be) is false or misleading or is likely to mislead; or
+- (b) knows that, or is reckless as to whether, there is an omission as referred to in [section 99(1)(a)(ii)](#DLM4091069) or [427(1)(a)(ii) or (6)(a)(ii)](#DLM4091616) or [clause 27(1)(a)(ii)](#DLM4092438) of Schedule 1 (as the case may be).
 
-(2) If an entity contravenes [section 99](#DLM4091069) or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1, a director of the entity commits an offence if—
+(2) If an entity contravenes [section 99](#DLM4091069) or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1, a director of the entity commits an offence if—
 
 - (a) the relevant act takes place with the director's authority, permission, or consent; and
 - (b) the director—
-  - (i) knows that, or is reckless as to whether, the statement referred to in [section 99(1)(a)(i)](#DLM4091069) or [427(1)(a)(i)](#DLM4091616) or [clause 27(1)(a)(i)](#DLM4092438) of Schedule 1 (as the case may be) is false or misleading or is likely to mislead; or
-  - (ii) knows that, or is reckless as to whether, there is an omission as referred to in [section 99(1)(a)(ii)](#DLM4091069) or [427(1)(a)(ii)](#DLM4091616) or [clause 27(1)(a)(ii)](#DLM4092438) of Schedule 1 (as the case may be).
+  - (i) knows that, or is reckless as to whether, the statement referred to in [section 99(1)(a)(i)](#DLM4091069) or [427(1)(a)(i) or (6)(a)(i)](#DLM4091616) or [clause 27(1)(a)(i)](#DLM4092438) of Schedule 1 (as the case may be) is false or misleading or is likely to mislead; or
+  - (ii) knows that, or is reckless as to whether, there is an omission as referred to in [section 99(1)(a)(ii)](#DLM4091069) or [427(1)(a)(ii) or (6)(a)(ii)](#DLM4091616) or [clause 27(1)(a)(ii)](#DLM4092438) of Schedule 1 (as the case may be).
 
 (3) A person who commits an offence under subsection (1) or (2) is liable on conviction,—
 
@@ -9608,8 +9668,23 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 (4) In this section, **relevant act** means,—
 
 - (a) in relation to [section 99](#DLM4091069), the act of providing or making available the ongoing disclosure:
-- (b) in relation to [section 427](#DLM4091616), the act of providing the disclosure statement to a person or supplying the service to a person who was required to be provided, or has been provided, with the disclosure statement:
-- (c) in relation to [clause 27](#DLM4092438) of Schedule 1, the act of providing the disclosure document to a person.
+- (b) in relation to [section 427(2)](#DLM4091616), the act of providing the disclosure statement to a person:
+- (c) in relation to [section 427(6)](#DLM4091616), the act of providing or making available the further disclosure:
+- (d) in relation to [clause 27](#DLM4092438) of Schedule 1, the act of providing the limited disclosure document to a person.
+
+<details><summary>Amendment history</summary>
+
+- Section 511(1): amended, on 30 March 2018, by [section 88(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(1)(a): amended, on 30 March 2018, by [section 88(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(1)(b): amended, on 30 March 2018, by [section 88(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(2): amended, on 30 March 2018, by [section 88(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(2)(b)(i): amended, on 30 March 2018, by [section 88(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(2)(b)(ii): amended, on 30 March 2018, by [section 88(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(4)(b): replaced, on 30 March 2018, by [section 88(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(4)(c): replaced, on 30 March 2018, by [section 88(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(4)(d): inserted, on 30 March 2018, by [section 88(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM4702280"></a>
 
@@ -9701,7 +9776,7 @@ The FMA must pay all infringement fees received into a Crown Bank Account.
 - (e) A has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961 (where A is, or has been, a financial markets participant); or
 - (f) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 518](#DLM4091752) in connection with a contravention of any law relating to the offering or trading of financial products or the supply of financial services.
 
-(2) Subsection (1)(d)(iii) applies in respect of the Acts specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232238) of Schedule 1 of the Financial Markets Authority Act 2011 only if the entity is, or has been, a financial markets participant.
+(2) Subsection (1)(d)(iii) applies in respect of the Acts specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011 only if the entity is, or has been, a financial markets participant.
 
 (3) An **entitled person** is—
 
@@ -9783,14 +9858,14 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 - (a) an investigation is being carried out under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) in relation to an act or omission by a person that—
   - (i) constitutes or may constitute a contravention, or involvement in a contravention, of any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011; or
-  - (ii) constitutes or may constitute a contravention, or involvement in a contravention, of any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232238) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
+  - (ii) constitutes or may constitute a contravention, or involvement in a contravention, of any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
   - (iii) may result in a prosecution or civil proceedings of the kind referred to in any of paragraphs (b) to (d) being begun against the person; or
 - (b) a prosecution has begun against a person for an offence under—
   - (i) any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011; or
-  - (ii) any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232238) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
+  - (ii) any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
 - (c) civil proceedings have begun against a person under, or in respect of,—
   - (i) any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011; or
-  - (ii) any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232238) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
+  - (ii) any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011 (where the person is, or has been, a financial markets participant); or
 - (d) civil proceedings have begun against a person that, in connection with the offer, issue, transfer, supply, or use of financial products or financial services, seek damages or other relief for a contravention, involvement in a contravention, fraud, negligence, breach of duty, or other misconduct.
 
 (2) The court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in [section 523](#DLM4091768) if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
@@ -12876,7 +12951,7 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 (2) However, this Part does not apply to a security if, before the commencement of this clause, the security was cancelled, redeemed, or forfeited, or all of the obligations owing under the security had been discharged.
 
-(3) A security referred to in subclause (1) includes a security allotted under an offer to which the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) applies under [Part 1](#DLM4702346) of this schedule.
+(3) A security referred to in subclause (1) includes a security allotted under an offer to which the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) applies under [Part 1](#DLM4702350) of this schedule.
 
 <a id="DLM4702373"></a>
 
@@ -13163,7 +13238,7 @@ clause 28 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry 
 
 (5) The offence in this clause is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8 of this Act).
 
-(6) In this clause and [clause 31](#DLM4702411), **security holder** means,—
+(6) In this clause and [clause 31](#DLM4090964), **security holder** means,—
 
 - (a) in the case of a security to which [section 215(1)](#DLM4091239) does not apply, the holder of that security on the date that the notice is sent under subclause (1); or
 - (b) in the case of any other security, the person who is registered as the holder of the security in a register kept under [subpart 4](#DLM4091238) of Part 4 of this Act on the date that the notice is sent under subclause (1).
