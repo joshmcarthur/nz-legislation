@@ -9,9 +9,9 @@ assent: "1959-10-22"
 
 # Public Bodies Contracts Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2018-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 30 March 2018
 
 **Assent:** 23 October 1959
 
@@ -142,7 +142,6 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | Road boards | Counties Act 1956 (1956 No 64) (1957 Reprint, Vol 3, p 1) |
 | Secondary schools councils | [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135) |
 | Secondary schools governing bodies | Education Act 1914 (1914 No 56) (1931 Reprint, Vol 2, p 1007) and, in case of the secondary schools named in Schedule 9 of that Act, the several Acts constituting those schools |
-| Tertiary institutions | [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80) |
 | Town councils | Municipal Corporations Act 1954 (1954 No 76) |
 | United councils | Local Government Act 1974 (1974 No 66) |
 | Urban fire authorities | Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, p 179) |
@@ -176,7 +175,7 @@ but no oral contract shall be made for any sum exceeding $1,000.
 - Schedule 1 Part 1 River boards: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Part 1 Secondary schools councils: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 - Schedule 1 Part 1 Technical schools governing bodies or boards of managers: repealed, on 8 November 1974, by section 2(2)(b) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
-- Schedule 1 Part 1 Tertiary institutions: inserted, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 1 Part 1 Tertiary institutions: repealed, on 30 March 2018, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Schedule 1 Part 1 Underground water authorities: repealed, on 2 October 1973, by section 15(1) of the Water and Soil Conservation Amendment Act 1973 (1973 No 24).
 - Schedule 1 Part 1 United councils: inserted, on 1 December 1974, by [section 725](../1974/66-local-government-act-1974.md#DLM425411) of the Local Government Act 1974 (1974 No 66).
 
@@ -213,7 +212,7 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | New Zealand Maori Arts and Crafts Institute | [New Zealand Maori Arts and Crafts Institute Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) (1963 No 51) |
 | New Zealand Milk Board | Milk Act 1967 (1967 No 53) |
 | New Zealand Pork Industry Board | Pork Industry Board Act 1982 (1982 No 138) |
-| New Zealand Potato Board | [Potato Industry Act 1977](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1977 No 77) |
+| New Zealand Potato Board | Potato Industry Act 1977 (1977 No 77) |
 | New Zealand Trades Certification Board | Trades Certification Act 1966 (1966 No 6) |
 | Plumbers, Gasfitters, and Drainlayers Board | [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74) |
 | Queen Elizabeth the Second National Trust | [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800) (1977 No 102) |
@@ -577,6 +576,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md)
+
 Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
@@ -634,8 +635,6 @@ Energy Companies Act 1992 (1992 No 56): sections [79(2)](../1992/56-energy-compa
 Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18): section 4(4)
 
 New Zealand Planning Council Dissolution Act 1991 (1991 No 97): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md)
-
-Education Amendment Act 1990 (1990 No 60): [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)
 
 Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
