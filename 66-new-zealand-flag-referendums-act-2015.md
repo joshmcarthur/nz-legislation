@@ -9,9 +9,9 @@ assent: "2015-08-14"
 
 # New Zealand Flag Referendums Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/66/en/2015-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/66/en/2018-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2015
+**Version as at:** 31 March 2018
 
 **Assent:** 14 August 2015
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Flag Referendums Act 2015: repealed, on the close of 30 March 2018, by [section 4(1)](#DLM6404977).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2029,3 +2035,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 New Zealand Flag Referendums Amendment Act 2015 (2015 No 86): [Part 1](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601809)
+
+New Zealand Flag Referendums Act 2015 (2015 No 66): [section 4(1)](#DLM6404977)
