@@ -10,7 +10,9 @@ gazetted: "2016-12-22"
 
 # Hurunui/Kaikōura Earthquakes Recovery (Coastal Route and Other Matters) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/306-hurunui-kaikoura-earthquakes-recovery-coastal-route-and-other-matters-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/306-hurunui-kaikoura-earthquakes-recovery-coastal-route-and-other-matters-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/306-hurunui-kaikoura-earthquakes-recovery-coastal-route-and-other-matters-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/306/en/2016-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/306-hurunui-kaikoura-earthquakes-recovery-coastal-route-and-other-matters-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/306-hurunui-kaikoura-earthquakes-recovery-coastal-route-and-other-matters-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/306-hurunui-kaikoura-earthquakes-recovery-coastal-route-and-other-matters-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/306/en/2018-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 March 2018
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 20th day of December 2016
 
 Present:<br>Her Excellency the Governor-General in Council
 
-This order is made under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of the Hurunui/Kaikōura Earthquakes Recovery Act 2016—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Hurunui/Kaikōura Earthquakes Recovery (Coastal Route and Other Matters) Order 2016: revoked, on 31 March 2018, by [clause 4](#DLM7074936).
+
+</details>
+
+This order is made under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of the [Hurunui/Kaikōura Earthquakes Recovery Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the joint recommendation of the relevant Ministers made in accordance with [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of that Act.
@@ -82,7 +96,7 @@ This order comes into force on the day after the date on which the order is made
 **policy, management strategy, or management plan** means a policy, management strategy, or management plan made under or in accordance with any of the following:
 
 - (a) the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609):
-- (b) the [Marine Mammals Protection Act 1978](../../../act/public/1987/65-conservation-act-1987.md#DLM103609):
+- (b) the [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25110):
 - (c) the [Marine Reserves Act 1971](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM397837):
 - (d) the [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md#DLM444304):
 - (e) the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813)
@@ -156,7 +170,7 @@ This order is revoked on 31 March 2018.
 
 (3) The consent authority must grant a resource consent for the restoration work.
 
-(4) For the purposes of [section 87A(2)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) and [104A(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711), the consent authority’s power to impose conditions on the resource consent is restricted to the following matters:
+(4) For the purposes of [section 87A(2)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) and [104A(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234363), the consent authority’s power to impose conditions on the resource consent is restricted to the following matters:
 
 - (a) the management of the effects of the restoration work on—
   - (i) areas of significant indigenous vegetation and significant habitats of indigenous fauna:
@@ -659,7 +673,7 @@ An agency may do 1 or more of the following:
 
 (2) Heritage New Zealand Pouhere Taonga must—
 
-- (a) treat the application as if the circumstances described in [section 61(1)](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Act applied (whether or not a state of emergency or transition period is in force when the application is made); and
+- (a) treat the application as if the circumstances described in [section 61(1)](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Act applied (whether or not a state of emergency or transition period is in force when the application is made); and
 - (b) despite [section 62(1)(b)](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of the Act, grant the emergency authority, with or without conditions.
 
 (3) Despite [section 64(2)(b)](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005590) of the Act, a notice of appeal must be lodged not later than 5 working days after notice of the grant is given under [section 62(6)](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of the Act.
@@ -1886,4 +1900,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 22 December 2016.
 
-This order is administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Hurunui/Kaikōura Earthquakes Recovery (Coastal Route and Other Matters) Order 2016 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Hurunui/Kaikōura Earthquakes Recovery (Coastal Route and Other Matters) Order 2016 (LI 2016/306): [clause 4](#DLM7074936)
