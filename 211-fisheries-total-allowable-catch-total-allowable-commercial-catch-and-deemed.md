@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2018-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 31 March 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [sections 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507), [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514), [20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549), [75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539), [302A](../../../act/public/1996/88-fisheries-act-1996.md#DLM4711719), and [368A](../../../act/public/1996/88-fisheries-act-1996.md#DLM400740) of the Fisheries Act 1996, the Minister for Primary Industries gives the following notice after complying with the prerequisites for publication in [sections 11](../../../act/public/1996/88-fisheries-act-1996.md#DLM395397), [12](../../../act/public/1996/88-fisheries-act-1996.md#DLM395504), 13, 14, [21](../../../act/public/1996/88-fisheries-act-1996.md#DLM395551), and [75A](../../../act/public/1996/88-fisheries-act-1996.md#DLM396542) of that Act by virtue of section 302A(4) of that Act.
+Pursuant to [sections 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507), [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514), [20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549), [75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539), [302A](../../../act/public/1996/88-fisheries-act-1996.md#DLM4711719), and [368A](../../../act/public/1996/88-fisheries-act-1996.md#DLM400740) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Minister for Primary Industries gives the following notice after complying with the prerequisites for publication in [sections 11](../../../act/public/1996/88-fisheries-act-1996.md#DLM395397), [12](../../../act/public/1996/88-fisheries-act-1996.md#DLM395504), 13, 14, [21](../../../act/public/1996/88-fisheries-act-1996.md#DLM395551), and [75A](../../../act/public/1996/88-fisheries-act-1996.md#DLM396542) of that Act by virtue of section 302A(4) of that Act.
 
 **Notice**
 
@@ -275,13 +275,13 @@ See cl 9(2)
 | COC9 | 13 | 0 | 1.90 | 3.80 | Standard |
 | **Rock lobster—spiny (red)** |  |  |  |  |  |
 | CRA1 | 273.062 | 131.062 | 99.00 | 110.00 | Standard |
-| CRA2 | 416.500 | 200.000 | 99.00 | 110.00 | Standard |
+| CRA2 | 173.000 | 80.000 | 99.00 | 110.00 | Standard |
 | CRA3 | 366.860 | 237.860 | 99.00 | 110.00 | Standard |
-| CRA4 | 484.000 | 289.000 | 99.00 | 110.00 | Standard |
+| CRA4 | 513.800 | 318.800 | 99.00 | 110.00 | Standard |
 | CRA5 | 514.000 | 350.000 | 99.00 | 110.00 | Standard |
 | CRA6 | 370.000 | 360.000 | 99.00 | 110.00 | Standard |
-| CRA7 | 132.520 | 112.520 | 99.00 | 110.00 | Standard |
-| CRA8 | 1 053.000 | 962.000 | 99.00 | 110.00 | Standard |
+| CRA7 | 117.000 | 97.000 | 99.00 | 110.00 | Standard |
+| CRA8 | 1 161.700 | 1 070.700 | 99.00 | 110.00 | Standard |
 | CRA9 | 115.800 | 60.800 | 99.00 | 110.00 | Standard |
 | CRA10 |  | 0.086 | 40.00 | 80.00 | Standard |
 | **Surf clam—ringed dosinia** |  |  |  |  |  |
@@ -705,7 +705,7 @@ See cl 9(2)
 | **Southern blue whiting** |  |  |  |  |  |
 | SBW1 | 100 | 98 | 0.41 | 0.46 | Standard |
 | SBW6A | 1 640 | 1 640 | 0.41 | 0.46 | Special |
-| SBW6B | 2 426 | 2 377 | 0.41 | 0.46 | Special |
+| SBW6B | 3 209 | 3 145 | 0.41 | 0.46 | Special |
 | SBW6I | 40 000 | 39 200 | 0.41 | 0.46 | Special |
 | SBW6R | 5 500 | 5 500 | 0.41 | 0.46 | Special |
 | **Scallop** |  |  |  |  |  |
@@ -728,13 +728,13 @@ See cl 9(2)
 | SCC1B | 8 | 2 | 20.00 | 40.00 | Special |
 | SCC2A | 4 | 2 | 20.00 | 40.00 | Special |
 | SCC2B | 11 | 5 | 20.00 | 40.00 | Special |
-| SCC3 | 5 | 2 | 13.50 | 15.00 | Standard |
+| SCC3 | 54 | 48 | 13.50 | 15.00 | Standard |
 | SCC4 | 4 | 2 | 20.00 | 40.00 | Special |
 | SCC5A | 4 | 2 | 20.00 | 40.00 | Special |
 | SCC5B | 4 | 2 | 20.00 | 40.00 | Special |
 | SCC6 | 0 | 0 | 20.00 | 40.00 | Special |
 | SCC7A | 8 | 5 | 20.00 | 40.00 | Special |
-| SCC7B | 8 | 5 | 20.00 | 40.00 | Special |
+| SCC7B | 17 | 14 | 20.00 | 40.00 | Special |
 | SCC7D | 4 | 2 | 20.00 | 40.00 | Special |
 | SCC8 | 4 | 2 | 20.00 | 40.00 | Special |
 | SCC9 | 4 | 2 | 20.00 | 40.00 | Special |
@@ -934,6 +934,7 @@ See cl 9(2)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 March 2018 (applies on and from 1 April 2018), by [clause 5](../2018/44-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS25142) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2018 (LI 2018/44).
 - Schedule 1: amended, on 1 October 2017 (applies on and from 1 October 2017), by [clause 5](../2017/269-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM7424412) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2017 (LI 2017/269).
 - Schedule 1: amended, on 31 March 2017 (applies on and from 1 April 2017), by [clause 5](../2017/47-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM7156809) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2017 (LI 2017/47).
 - Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(1)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
@@ -1203,6 +1204,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2018](../2018/44-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS25134) (LI 2018/44)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2017](../2017/269-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM7424417) (LI 2017/269)
 
