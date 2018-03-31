@@ -10,9 +10,9 @@ gazetted: "2015-09-03"
 
 # New Zealand Flag Referendums (First Flag Referendum) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/206/en/2015-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/206/en/2018-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 October 2015
+**Version as at:** 31 March 2018
 
 Jerry Mateparae, Governor-General
 
@@ -22,13 +22,19 @@ At Wellington this 31st day of August 2015
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Justice.
 
-Pursuant to [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the New Zealand Flag Referendums Act 2015 and [section 21(2)](../../../act/public/2000/48-referenda-postal-voting-act-2000.md#DLM74591) of the Referenda (Postal Voting) Act 2000 as applied by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the New Zealand Flag Referendums Act 2015, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+<details><summary>Amendment history</summary>
+
+- New Zealand Flag Referendums (First Flag Referendum) Order 2015: revoked, on the close of 30 March 2018, pursuant to [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the New Zealand Flag Referendums Act 2015 (2015 No 66).
+
+</details>
+
+Pursuant to [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the [New Zealand Flag Referendums Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) and [section 21(2)](../../../act/public/2000/48-referenda-postal-voting-act-2000.md#DLM74591) of the [Referenda (Postal Voting) Act 2000](../../../act/public/2000/48-referenda-postal-voting-act-2000.md#DLM73880) as applied by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the [New Zealand Flag Referendums Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -224,24 +230,28 @@ The colours are white (Pantone SAFE) in the area marked “1”, black (Pantone 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 September 2015.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Flag Referendums (First Flag Referendum) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the New Zealand Flag Referendums (First Flag Referendum) Order 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+New Zealand Flag Referendums Act 2015 (2015 No 66): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md)
 
 [New Zealand Flag Referendums (First Flag Referendum) Amendment Order 2015](223-new-zealand-flag-referendums-first-flag-referendum-amendment-order-2015.md#DLM6608300) (LI 2015/223)
