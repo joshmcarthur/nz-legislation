@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 1 April 2018
 
 **Assent:** 20 December 1994
 
@@ -652,6 +652,17 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **standard-cost household service** means a service that is a standard-cost household service under a determination that is made by the Commissioner under [section 91AA](#DLM353614)
 
+**START tax type** means—
+
+- (a) GST:
+- (b) FBT:
+- (c) RWT:
+- (d) NRWT:
+- (e) approved issuer levy:
+- (f) RLWT:
+- (g) gaming-machine duty:
+- (h) income tax liability of portfolio investment entities to which [section HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) or [HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of the Income Tax Act 2007 applies
+
 **status ruling** means a ruling made under [section 91GA](#DLM354159)
 
 **student allowance** means an allowance paid under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
@@ -766,6 +777,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (i) the attaching of a credit of tax, or the receipt of or lack of entitlement to receive a credit of tax:
 - (j) the balance of a tax account or memorandum account of any type or description, or a debit or credit to such an account:
 - (k) the estimation of the provisional tax payable:
+- (kb) the use of the AIM method for provisional tax and the software product of an approved AIM provider:
 - (l) whether the taxpayer must request an income statement or respond to an income statement issued by the Commissioner:
 - (m) the application of [section 33AA](#DLM6803656):
 - (n) a right to a tax credit:
@@ -1127,6 +1139,7 @@ under the tax law
 - Section 3(1) **specified rate of additional tax**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(58)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **specified rate of interest**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(59)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **standard-cost household service**: inserted, on 25 November 2003, by [section 103(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(1) **START tax type**: inserted, on 1 April 2018, by [section 261(23)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **status ruling**: inserted, on 20 May 1999 (applying on or after 20 May 1999), by [section 62(1)(g)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **student allowance**: inserted, on 21 December 2004, by [section 88(9)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **tax**: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(60)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1189,6 +1202,7 @@ under the tax law
 - Section 3(1) **tax position** paragraph (h): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax position** paragraph (j): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax position** paragraph (k): inserted, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 68(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 3(1) **tax position** paragraph (kb): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 49(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912522) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **tax position** paragraph (l): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax position** paragraph (m): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax position** paragraph (m): amended, on 1 April 2016, by [section 170(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -2257,6 +2271,103 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 <details><summary>Amendment history</summary>
 
 - Section 15T: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+### AIM method
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38106"></a>
+
+#### 15U Approval of approved AIM providers
+
+The Commissioner may approve a person as an approved AIM provider in relation to 1 or more of the person’s AIM-capable accounting systems (the **products**), if approving the person would not negatively affect the integrity of the tax system and the person makes a statutory declaration of the following matters and gives it to the Commissioner, namely a declaration:
+
+- (a) specifying the name of the products; and
+- (b) declaring that the person’s policy is to update the product regularly, to reflect changes in tax law or Commissioner’s requirements (for example: the software is updated to reflect a change in a determination by the Commissioner under [section 91AAX](#LMS38235)); and
+- (c) declaring any other matters required by the Commissioner to be declared for the purposes of assuring the Commissioner that the person’s product accurately calculates and communicates, in accordance with the Commissioner’s requirements, tax liabilities that are reasonably accurate assessments of tax liabilities for the relevant accounting income and expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Section 15U: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38107"></a>
+
+#### 15V Revocation of approval of AIM providers: Commissioner
+
+(1) The Commissioner’s approval of a person as an approved AIM provider under [section 15U](#LMS38106) is revoked if—
+
+- (a) anything in their statutory declaration under [section 15U](#LMS38106) is not true, or does not continue to be true after it is made; or
+- (b) revoking the approval positively affects the integrity of the tax system.
+
+(2) A revocation under subsection (1) does not take effect until the tax year after the tax year in which the Commissioner has notified the approved AIM provider of the revocation.
+
+(3) The Commissioner must consult the approved AIM provider before the approval is revoked.
+
+(4) The Commissioner may reverse a revocation before it takes effect, if the circumstances that gave rise to the revocation have been remedied by the approved AIM provider and there are no other circumstances requiring revocation under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 15V: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38108"></a>
+
+#### 15W Revocation of approval of AIM providers: provider
+
+(1) The Commissioner’s approval of a person as an approved AIM provider under [section 15U](#LMS38106) is revoked if the person notifies the Commissioner of the person’s choice to revoke the Commissioner’s approval.
+
+(2) A revocation under subsection (1) does not take effect until the tax year after the tax year in which the Commissioner has received notification of the revocation.
+
+(3) A person who has given notice under subsection (1) must immediately give notice of their choice to revoke to all end-users of the person’s products that will be affected by the revocation.
+
+<details><summary>Amendment history</summary>
+
+- Section 15W: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38109"></a>
+
+#### 15X Publication of approval, revocation, etc
+
+The Commissioner may publish a notice in a publication chosen by the Commissioner in relation to any matter in [sections 15U](#LMS38106), [15V](#LMS38107), and [15W](#LMS38108).
+
+<details><summary>Amendment history</summary>
+
+- Section 15X: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38110"></a>
+
+#### 15Y AIM method: approval of large business AIM-capable system
+
+For the purposes of [section RC 5(5B)(c)(iii)](../2007/97-income-tax-act-2007.md#DLM1519810) and the definition of **large business AIM-capable system** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, the Commissioner may approve an AIM-capable accounting system for use by a class of taxpayers with annual gross income of more than $5,000,000, if the Commissioner decides that there is minimal risk that the approval will result in less net revenue collectable from the class of taxpayers over time.
+
+<details><summary>Amendment history</summary>
+
+- Section 15Y: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38111"></a>
+
+#### 15Z AIM method: approval of person over $5,000,000
+
+For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007, the Commissioner may approve a person’s continued use of an AIM-capable accounting system for tax years in which the person has annual gross income of more than $5,000,000, if the Commissioner decides that there is minimal risk that the approval will result in less net revenue collectable from the person over time.
+
+<details><summary>Amendment history</summary>
+
+- Section 15Z: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -4167,14 +4278,21 @@ A person who receives a payment of resident passive income, that is interest, mu
 
 <a id="DLM1261636"></a>
 
-#### 28B Notification of investors’ tax rates
+#### 28B Notification of investors’ tax file numbers
 
-A New Zealand resident who is an investor in a multi-rate PIE must notify the PIE of their tax file number within 1 month of the date of a request from the PIE for the number.
+(1) An investor in a multi-rate PIE must notify the PIE of their tax file number within 6 weeks of the date on which they become an investor in the PIE.
+
+(2) Subsection (1) does not apply to an investor who—
+
+- (a) is non-resident; and
+- (b) does not have a tax file number; and
+- (c) provides the equivalent of their tax file number for the country or territory where they reside for tax purposes, or a declaration if they are unable to provide this number.
+
+(3) Despite subsection (2), if an investor in a multi-rate PIE is a non-resident who becomes a resident, the investor must immediately notify the PIE that they have become resident. The 6-week period referred to in subsection (1) starts to run from the date of the notification of residency.
 
 <details><summary>Amendment history</summary>
 
-- Section 28B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 611(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 28B: amended, on 2 June 2016, by [section 97](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516145) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 28B: replaced, on 1 April 2018, by [section 290](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175734) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -6120,6 +6238,34 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 
 </details>
 
+<a id="LMS38047"></a>
+
+#### 45 AIM method information: taxpayers
+
+A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 must give to the Commissioner on or before an instalment date, information required by the Commissioner in relation to the instalment, the person’s use of the AIM method, and their use of an approved AIM provider’s AIM-capable accounting system, and any other information required by the Commissioner in the form prescribed by the Commissioner, even if the amount to pay for the instalment date is zero or a refund. The Commissioner may make a determination under [section 91AAZ](#LMS38237) setting out information and form required or prescribed under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 45: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 51(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912529) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38112"></a>
+
+#### 45B AIM method information: approved AIM providers
+
+(1) An approved AIM provider must give to the Commissioner information required by the Commissioner in relation to their AIM-capable accounting system products, end-user’s use of the products for a tax year, and any other matters relevant to the AIM method for the tax year, in the form prescribed by the Commissioner.
+
+(2) The Commissioner must not require taxpayer-specific information under this section.
+
+(3) The form must be given to the Commissioner within 6 months of the end of the tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 45B: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 51(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912529) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM351396"></a>
 
 #### 45 New Zealand superannuitant to estimate other income
@@ -6173,7 +6319,7 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 
 (6B) For the purposes of subsection (1), other emoluments—
 
-- (a) includes a benefit that an employee receives under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 in relation to which the employer has not made an election under section RD 7B of that Act to withhold an amount of income tax:
+- (a) includes a benefit that an employee receives under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 in relation to which the employer has not made an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold an amount of income tax:
 - (b) does not include—
   - (i) a benefit under a share purchase agreement received by a former employee:
   - (ii) a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in [sections DC 13](../2007/97-income-tax-act-2007.md#DLM1513791) and [DC 14](../2007/97-income-tax-act-2007.md#DLM1513793) of that Act.
@@ -6508,7 +6654,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 - (a) withholds, or is required by the NRWT rules to withhold, NRWT for non-resident passive income paid to or derived by any other person; or
 - (b) pays to, or is required to pay to, the Commissioner under [section RF 10](../2007/97-income-tax-act-2007.md#DLM1520345) of the Income Tax Act 2007 NRWT for non-resident passive income that is a dividend.
 
-(1B) The person must prepare and provide to the Commissioner, no later than 31 May in the following year, in the form approved by the Commissioner,—
+(1B) The person must prepare and provide to the Commissioner, no later than 15 May in the following year, in the form approved by the Commissioner,—
 
 - (a) an NRWT withholding certificate for all NRWT withheld or paid in relation to each recipient during the year; and
 - (b) an annual reconciliation statement for all NRWT withheld or paid during the year.
@@ -6541,9 +6687,11 @@ the person must furnish to the Commissioner any NRWT withholding certificates re
 
 (4C) A company must furnish to the Commissioner the withholding certificates and annual reconciliation statement required under this section for a year—
 
-- (a) by not later than 31 May in the year following the year to which the certificates and statement relate, if paragraphs (b) and (c) do not apply; or
+- (a) by not later than 15 May in the year following the year to which the certificates and statement relate, if paragraphs (b) and (c) do not apply; or
 - (b) before the date that is 40 working days after the end of the month referred to in subsection (4), if that subsection applies and paragraph (c) does not apply; or
 - (c) before the date that is 3 months after the time of emigration, if the company is an emigrating company.
+
+(4D) Despite subsections (1B) and (4C)(a), the information required to be provided for a royalty paid to a non-resident person must be provided by 31 May after the end of the tax year.
 
 (5) The Commissioner may vary any of the requirements of this section in relation to any person or class of persons in such cases and to such extent as the Commissioner thinks fit, and where the Commissioner does so this section shall apply as so varied.
 
@@ -6553,6 +6701,7 @@ the person must furnish to the Commissioner any NRWT withholding certificates re
 - Section 49 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(1B): amended, on 1 April 2018 (applying for the 2018–19 and 2019–20 tax years), by [section 317(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175763) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 49(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6567,7 +6716,9 @@ the person must furnish to the Commissioner any NRWT withholding certificates re
 - Section 49(4B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 49(4C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 219(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370293) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 49(4C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(4C)(a): amended, on 1 April 2018 (applying for the 2018–19 and 2019–20 tax years), by [section 317(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175763) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 49(4C)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 49(4D): inserted, on 1 April 2018, by [section 317(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175763) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -6598,7 +6749,7 @@ Every person who at any time is required to make a payment of RWT shall, at the 
 - (b) a dividend treated as interest; or
 - (c) a dividend to which [section RE 9(2)](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007 applies.
 
-(1B) The person must provide to the Commissioner, in the form prescribed by the Commissioner, the information that the Commissioner may require in relation to the RWT.
+(1B) The person must provide to the Commissioner, in the form prescribed by the Commissioner, the information that the Commissioner may require in relation to the RWT by 15 May after the end of the tax year in which the amount is withheld.
 
 (2) The Commissioner may require the following information in relation to RWT withheld:
 
@@ -6653,6 +6804,7 @@ that person shall provide to the Commissioner the information required to be pro
 - Section 51 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(1B): amended, on 1 April 2018, by [section 319](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175765) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 51(2): replaced, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 78(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149598) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 51(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6988,7 +7140,7 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 
 (7) For a tax year, the PIE must file a return in the prescribed form in relation to information prescribed by the Commissioner—
 
-- (a) by the 31 May after the end of the tax year if—
+- (a) by the 15 May after the end of the tax year if—
   - (i) the PIE has a corresponding income year that does not end after the end of the tax year; and
   - (ii) the PIE is not a superannuation fund or retirement savings scheme; and
   - (iii) the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
@@ -7006,6 +7158,7 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 - Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 626(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57(5B): inserted, on 2 November 2012, by [section 188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505218) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 57B(7)(a): replaced, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57B(7)(a): amended, on 1 April 2018 (applying for the 2018–19 and later tax years), by [section 325(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 57B(7)(ab): inserted, on 1 April 2011, by [section 149](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425827) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -11998,6 +12151,82 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 </details>
 
+### Determinations relating to AIM method
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38235"></a>
+
+#### 91AAX Accounting and rate determinations relating to AIM method
+
+(1) The Commissioner may determine, for the purposes of section RC 7B(3)(a) of the Income Tax Act 2007, tax adjustments for accounting income and expenditure under the AIM method and tax rates for the calculation of tax liabilities under the AIM method.
+
+(2) In making a determination the Commissioner must have regard to—
+
+- (a) the accuracy of assessments of tax liabilities that would result from the use of the tax adjustments and tax rates:
+- (b) the compliance costs incurred by taxpayers:
+- (c) the resources available to approved AIM providers.
+
+(3) A determination may set out the tax year or years for which it is to apply, or a date from which it is to apply (the **implementation date**).
+
+(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
+
+(5) All determinations under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner. The implementation date must not be retrospective.
+
+<details><summary>Amendment history</summary>
+
+- Section 91AAX: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38236"></a>
+
+#### 91AAY Class of taxpayers that must not use AIM method
+
+(1) The Commissioner may determine, for the purposes of [section RC 5(5B)(f)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007, that a class of taxpayers must not use the AIM method.
+
+(2) In making a determination the Commissioner must have regard to the risk that allowing the class of taxpayers to use the AIM method will result in less net revenue collectable from the class of taxpayers over time.
+
+(3) A determination may set out the tax year or years for which it is to apply, or a date from which it is to apply (the **implementation date**).
+
+(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
+
+(5) All determinations under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 91AAY: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="LMS38237"></a>
+
+#### 91AAZ AIM method information
+
+(1) The Commissioner may determine, for the purposes of [section 45](#LMS38047), information and form required or prescribed under that section.
+
+(2) In making a determination the Commissioner must have regard to—
+
+- (a) the Commissioner’s information needs in the context of the duties and obligations in [section 6A](#DLM350137):
+- (b) the compliance costs incurred by taxpayers:
+- (c) the resources available to approved AIM providers.
+
+(3) A determination may set out the tax year or years for which it is to apply, or a date from which it is to apply (the **implementation date**).
+
+(4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
+
+(5) All determinations under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner. The implementation date must not be retrospective.
+
+<details><summary>Amendment history</summary>
+
+- Section 91AAZ: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM353678"></a>
 
 ## Part 5A Binding rulings
@@ -14314,6 +14543,7 @@ An assessment made by the Commissioner is not invalidated—
 - (a) the person defaults in furnishing the annual return of income required to be furnished for the immediately preceding tax year; or
 - (b) the Commissioner is not satisfied with a return made by the person for any of the 2 immediately preceding tax years; or
 - (c) the Commissioner has reason to believe that the person, although the person has not furnished a return, is a provisional taxpayer; or
+- (cb) the taxpayer is using the AIM method and the approved AIM provider’s product that they are using calculates tax liabilities that are not reasonably accurate assessments of tax liabilities for the relevant income and expenditure; or
 - (d) the Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007 was not fair and reasonable—
   - (i) at the time the estimate was furnished; or
   - (ii) on any instalment date; or
@@ -14340,6 +14570,7 @@ An assessment made by the Commissioner is not invalidated—
 - Section 119(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 119(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 119(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(cb): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 53(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912538) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 119(1)(d): replaced, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 80(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 119(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 119(1)(d)(ii): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 241(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -14821,6 +15052,28 @@ The Governor-General may from time to time, by Order in Council,—
 
 </details>
 
+<a id="LMS38159"></a>
+
+#### 120KBC Interest for AIM method provisional taxpayers
+
+(1) This section applies if, for a tax year,—
+
+- (a) a person is liable to pay provisional tax for the tax year and uses the AIM method described in [section RC 5(5B)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007; and
+- (b) there is no provisional tax interest avoidance arrangement in relation to the person.
+
+(2) If the person pays the amount of all 6 or 12 instalments, as applicable, on the instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and RC 10B of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act,—
+
+- (a) the person’s residual income tax for the tax year is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007; and
+- (b) the amount of their residual income tax minus the total amount paid in relation to the instalments for the tax year is due and payable in 1 instalment on their terminal tax date.
+
+(3) If the person fails to pay the amount of an instalment on the relevant instalment date for the tax year (a **failed instalment**) in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and RC 10B of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act, the person’s residual income tax for the tax year is not due and payable as set out in section RC 9 of the Income Tax Act 2007 for the instalment date.
+
+<details><summary>Amendment history</summary>
+
+- Section 120KBC: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 54(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912539) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM355313"></a>
 
 #### 120KC Residual income tax of new provisional taxpayer
@@ -14833,7 +15086,7 @@ The Governor-General may from time to time, by Order in Council,—
   - (ii) C and F, if [section RC 9(9)(b)(ii)](../2007/97-income-tax-act-2007.md#DLM1519822) applies:
 - (c) in 1 instalment on the interest instalment date F for the taxpayer's corresponding income year, if [section RC 9(9)(c)](../2007/97-income-tax-act-2007.md#DLM1519822) of that Act applies.
 
-(2) In this section, a reference to an instalment classified by the letters A to F is a reference to an instalment date in the table in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+(2) In this section, a reference to an instalment classified by the alphanumeric designations A to F1 is a reference to an instalment date in the table in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
 **Example**
 
@@ -14868,6 +15121,7 @@ Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
 - Section 120KC(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KC(1)(b): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 236(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172212) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KC(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KC(2): amended, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 55(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912541) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KC(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KC example: replaced, on 1 October 2007 (applying for 2008–09 and later income years), by [section 196(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 120KC example heading: replaced (with effect on 1 October 2007), on 19 December 2007, by [section 237](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172213) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -14880,6 +15134,8 @@ Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
 #### 120KD Provisional tax instalments in transitional years
 
 (1) For a transitional year to which [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part B of the Income Tax Act 2007 applies, the residual income tax of a provisional taxpayer, other than a person to whom [section 120KE(1) or (3)](#DLM355315) applies, is due and payable as determined under [sections RC 21 to RC 24](../2007/97-income-tax-act-2007.md#DLM1519862) of the Income Tax Act 2007.
+
+(1B) This section does not apply to a person that [section 120KBB](#DLM7227374) applies to, unless the person is a new provisional taxpayer.
 
 (2) A provisional taxpayer in a transitional year is liable for use of money interest for unpaid tax in relation to the instalments of provisional tax payable in the months set out in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part B of the Income Tax Act 2007. The date interest starts is the day after the day on which payment of the instalment is due under [section RC 21](../2007/97-income-tax-act-2007.md#DLM1519862) of that Act.
 
@@ -14928,6 +15184,8 @@ Estimation instalments: interest calculated on unpaid tax of:
 - Section 120KD: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KD(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KD(1): amended (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 238(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KD(1B): inserted, on 1 April 2018 (applying for the 2017–18 and later income years), by [section 346(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12381) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 120KD(1B): amended, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 347(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12382) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 120KD(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KD(2): amended (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 238(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KD example: replaced, on 1 October 2007 (applying for 2008–09 and later income years), by [section 197(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -14944,6 +15202,7 @@ Estimation instalments: interest calculated on unpaid tax of:
 - (a) they have paid all instalments under 1 of the standard methods described in [section RC 5(2) or (3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 on or before the instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of that Act, or they have no obligation to pay provisional tax for the tax year under section RC 3(3) of that Act; and
 - (b) their residual income tax is less than $60,000 for the tax year; and
 - (c) they have not estimated their residual income tax under [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007 for the tax year; and
+- (cb) they have not used the AIM method under section RC 7B of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
 - (d) they have not used a GST ratio under [section RC 8](../2007/97-income-tax-act-2007.md#DLM1519816) of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
 - (e) there is no provisional tax interest avoidance arrangement in relation to the person.
 
@@ -14976,7 +15235,7 @@ Estimation instalments: interest calculated on unpaid tax of:
 - (a) for the period of the tax year in which they use the GST ratio, from the later of the dates set out in subsection (6):
 - (b) for the period of the tax year in which they estimate their provisional tax, from whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date.
 
-(8) In this section, a reference to an instalment classified by the letters A to F is a reference to a date in the table in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+(8) In this section, a reference to an instalment classified by the alphanumeric designations A to F1 is a reference to a date in the table in [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
 <details><summary>Amendment history</summary>
 
@@ -14984,12 +15243,14 @@ Estimation instalments: interest calculated on unpaid tax of:
 - Section 120KE(1)(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 116(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912658) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(1)(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 116(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912658) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)(cb): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 56(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912542) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)(e): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 116(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912658) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(6): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 240(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KE(6)(a)(i): amended, on 2 June 2016, by [section 160](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516214) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 120KE(8): amended, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 56(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912542) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -15011,6 +15272,29 @@ Estimation instalments: interest calculated on unpaid tax of:
 - Section 120L(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 120L(2): inserted, on 20 May 1999 (applying to 1998–99 and subsequent income years), by [section 103(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28999) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 120L(3): inserted, on 20 May 1999 (applying to 1998–99 and subsequent income years), by [section 103(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28999) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+
+</details>
+
+<a id="LMS38166"></a>
+
+#### 120LB Meaning of unpaid tax and overpaid tax for certain transferees under AIM method
+
+(1) This section applies for the purposes of section RC 35B of the Income Tax Act 2007 when a provisional taxpayer who uses the AIM method to calculate and pay a provisional tax liability asks the Commissioner to transfer an overpayment of provisional tax to a shareholder who is an employee of the taxpayer.
+
+(2) For the purposes of determining an amount of unpaid tax, overpaid tax, or interest under a provision of this Part—
+
+- (a) the total amount transferred to the person for the tax year under section RC 35B(2) is pro-rated against all their instalments for the tax year:
+- (b) for an amount of unpaid tax or overpaid tax for an instalment, the pro-rated amount referred to in paragraph (a) is subtracted from the underpaid amount or added to the overpaid amount, as applicable:
+- (c) to the extent to which paragraph (b) does not apply for the pro-rated amount, the amount is overpaid tax for the instalment.
+
+(3) Subsection (2) does not apply to a person to whom [section 120KBB(2)](#DLM7227374) applies. In these circumstances,—
+
+- (a) for an amount of unpaid tax or overpaid tax for the last instalment for the tax year, the total amount transferred to the person is subtracted from the underpaid amount or added to the overpaid amount, as applicable, under that section:
+- (b) to the extent to which paragraph (a) does not apply in relation to the total amount transferred, the amount is overpaid tax under [section 120KBB(2)](#DLM7227374) for the last instalment.
+
+<details><summary>Amendment history</summary>
+
+- Section 120LB: inserted, on 1 April 2018, by [section 348](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12384) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -15309,6 +15593,18 @@ If the Commissioner is required to make a refund of overpaid RWT under [section 
 
 </details>
 
+<a id="LMS38168"></a>
+
+#### 120VB Interest on overpaid AIM method provisional tax
+
+No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355139) on an amount of AIM method provisional tax described in section RM 6B(2) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 120VB: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 58(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912545) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM7227703"></a>
 
 #### 120VC Interest on some provisional tax
@@ -15339,13 +15635,13 @@ No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355
 
 #### 120X Petroleum miners’ tax losses
 
-If a taxpayer allocates an amount to an earlier tax year under [section EJ 14](../2007/97-income-tax-act-2007.md#DLM1515132) of the Income Tax Act 2007, the amount allocated does not reduce the taxpayer’s tax payable for that year for the purpose of this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 120X: inserted, on 29 March 2018, by [section 349(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175793) (see section 349(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 120X: repealed, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 350(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175795) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM355601"></a>
 
@@ -16989,7 +17285,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 (13) In this section, **tax** does not include a civil penalty.
 
-(14) For the purposes of determining the amount of a tax shortfall in relation to an instalment date and a provisional taxpayer, the tax shortfall shall be the difference between—
+(14) For the purposes of determining the amount of a tax shortfall in relation to an instalment date and a provisional taxpayer other than a date and taxpayer using the AIM method, the tax shortfall shall be the difference between—
 
 - (a) the lesser of—
   - (i) the amount of provisional tax payable on the instalment date if an estimate had not applied at that instalment date; and
@@ -17016,6 +17312,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - Section 141(12A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 141(12A): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by [section 123(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186765) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141(14): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 92(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(14): amended, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 59(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912547) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 141(14)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -17096,6 +17393,13 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 (1D) A taxpayer does not take an unacceptable tax position to the extent to which they have taken their position because they have relied on a Commissioner's official opinion.
 
+(1E) A taxpayer does not take an unacceptable tax position merely by using the AIM method and an approved AIM provider’s AIM-capable accounting system.
+
+(1F) Subsection (1E) does not apply for a taxpayer that—
+
+- (a) is approved under section 45D:
+- (b) uses a large business AIM-capable system.
+
 (2) A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, but ignoring the effect of [section RA 2](../2007/97-income-tax-act-2007.md#DLM1519728) of that Act, and the tax shortfall arising from the taxpayer's tax position is more than both—
 
 - (a) $50,000:
@@ -17146,6 +17450,8 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Section 141B(1B): amended, on 1 April 2008, by [section 252(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1C): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1D): inserted, on 7 September 2010 (applying if the relevant Commissioner's official opinion was given by the Commissioner on or after 7 September 2010), by [section 171(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546424) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 141B(1E): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 60(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912548) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 141B(1F): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 60(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912548) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 141B(2): replaced, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 252(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(2): amended (with effect on 1 April 2008 and applying for tax positions taken on or after 1 April 2008), on 30 June 2014, by [section 170(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736257) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 141B(3): amended (with effect on 1 April 1997), on 23 September 1997, by [section 94(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -17789,6 +18095,8 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 #### 142A New due date for payment of tax that is not a penalty
 
+(1A) This section applies for the transitional period described in subsection (10).
+
 (1) Subsection (2) applies for a transfer concession tax type if the Commissioner makes for a taxpayer, other than by an assessment (an **electronic default assessment**) made in the absence of a return and to which [section 106(2)](#DLM354673) applies,—
 
 - (a) an assessment (the **new assessment**) of tax for the taxpayer, if the taxpayer has not been assessed earlier for the tax, except by an electronic default assessment:
@@ -17848,9 +18156,14 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 - (a) **transfer concession tax type** means a tax type for which the Commissioner decides it is appropriate to allow a concession from subsection (4), and the concession is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue Department software platforms:
 - (b) **tax** does not include a civil penalty.
 
+(10) For the purposes of subsection (1), the transitional period is the period of co-existence of 2 Inland Revenue software platforms that starts on the date on which the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200) receives the Royal assent and ends on the date by which the last Order in Council made under [section 142AB(5)](#LMS38192) brings that section into force for a particular tax type.
+
+(11) [Section 142AB](#LMS38192) overrides this section, but this section continues to apply for an amount of tax in relation to which an incremental late payment penalty is payable under [section 139B](#DLM356138).
+
 <details><summary>Amendment history</summary>
 
 - Section 142A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142A(1A): inserted, on 1 April 2018, by [section 358(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175802) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 142A(1): replaced, on 1 April 2008, by [section 261(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(1): amended (with effect on 5 February 2017), on 21 February 2017, by [section 123(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912665) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142A(1): amended (with effect on 6 October 2009), on 30 June 2014, by [section 173(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736261) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -17867,6 +18180,45 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 - Section 142A(7): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 123(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912665) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142A(8): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 123(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912665) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142A(9): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 123(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912665) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 142A(10): inserted, on 1 April 2018, by [section 358(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175802) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142A(11): inserted, on 1 April 2018, by [section 358(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175802) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS38192"></a>
+
+#### 142AB New due date for new and increased assessments
+
+(1) This section applies, subject to the particular commencement dates for different tax types described in subsection (5), when the Commissioner makes either of the following assessments for a taxpayer, other than an assessment (a **default assessment**) made in the absence of a return and to which [section 106(1)](#DLM354673) applies:
+
+- (a) an assessment (the **new assessment**) of tax for the taxpayer, if they have not been assessed earlier for the tax:
+- (b) an amended assessment (the **increased assessment**)—
+  - (i) of an amount of tax that is more than the amount for which the taxpayer is liable immediately before the increased assessment; and
+  - (ii) made less than 30 days before, or on or after, the due date for the tax for which the taxpayer is liable immediately before the increased assessment; and
+  - (iii) that is not an increased assessment to a default assessment.
+
+(2) The Commissioner must—
+
+- (a) fix a date that is 30 or more days after the date of the notice of the assessment for the payment of—
+  - (i) the tax under a new assessment:
+  - (ii) the increase of tax under an increased assessment; and
+- (b) notify the taxpayer of the date in the notice of assessment.
+
+(3) Subsection (2) does not apply—
+
+- (a) to an amount of provisional tax that remains unpaid on an instalment date; or
+- (b) when the Commissioner has notified the taxpayer before the due date for the payment of the tax that subsection (2) will not apply to the tax as calculated by the taxpayer or to an amount of tax estimated by the taxpayer; or
+- (c) when the Commissioner considers that setting a new due date may prejudice the Commissioner’s ability to recover the tax or increased tax.
+
+(4) In this section, **tax** does not include a civil penalty.
+
+(5) This section comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different tax types and for different purposes. To the extent to which it is not previously brought into force, this section comes into force on 1 April 2023.
+
+(6) For a tax type in relation to which an order is made under subsection (5), this section applies to a new assessment for the tax type or an increased assessment for the tax type and [section 142A](#DLM356659) does not apply for that tax type.
+
+<details><summary>Amendment history</summary>
+
+- Section 142AB: inserted, on 1 April 2018 (not yet in force), by [section 359](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175803) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -20636,12 +20988,19 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
 
 (4B) Subsection (4C) applies, if—
 
-- (a) the Commissioner issues another statement of account (the **second statement**) to a taxpayer within 30 days of a statement described in subsection (4) (the **first statement**); and
-- (b) the first and second statements are for GST and penalties related to the GST; and
-- (c) the liability for GST is the same in the first and second statements; and
-- (d) the GST and related penalties in the second statement, together with any interest payable under [Part 7](#DLM354985) in relation to the period before the date of the first statement is paid to the Commissioner on or before the 30th day after the date on which the second statement of account is issued, or the due date of the tax, whichever occurs first.
+- (a) the Commissioner issues another statement of account (the **second statement**) to a taxpayer within 30 days of a statement of account described in subsection (4) (the **first statement**); and
+- (b) the first and second statements are for a START tax type and any penalties related to the START tax type; and
+- (c) the START tax type and any related penalties in the first statement, together with any interest payable under [Part 7](#DLM354985) in relation to the period before the date of the first statement is paid to the Commissioner on or before the 30th day after the date on which the first statement is issued, or the due date of the tax, whichever occurs first.
 
-(4C) The Commissioner shall cancel the taxpayer’s liability to pay interest under [Part 7](#DLM354985) in relation to the GST and related penalties for the period commencing on the day after the date on which the first statement is issued and ending with the day on which the payment described in subsection (4B)(d) is made.
+(4C) The Commissioner shall cancel the taxpayer’s liability to pay interest under [Part 7](#DLM354985) in relation to the START tax type and related penalties for the period commencing on the day after the date on which the first statement is issued and ending with the day on which the payment described in subsection (4B)(c) is made.
+
+(4D) Subsection (4E) applies, if—
+
+- (a) the Commissioner issues another notice of assessment (the **second assessment**) to a taxpayer within 30 days of a notice of assessment described in subsection (1) or (3) (the **first assessment**); and
+- (b) the first and second assessments are for a START tax type and any penalties related to the START tax type; and
+- (c) the START tax type and any related penalties in the second assessment, together with any interest payable under [Part 7](#DLM354985) in relation to the period before the date of the second assessment is paid to the Commissioner on or before the 30th day after the date on which the second assessment is issued, or the due date of the tax, whichever occurs first.
+
+(4E) The Commissioner shall cancel the taxpayer’s liability to pay interest under [Part 7](#DLM354985) in relation to the START tax type and related penalties for the period commencing on the day after the date on which the second assessment is issued and ending with the day on which the payment described in subsection (4D)(c) is made.
 
 (5) If the Commissioner issues both a notice of assessment and a statement of account to a taxpayer and the 30th day referred to in subsection (3) occurs on or before the 30th day referred to in subsection (4), the Commissioner must cancel a taxpayer's liability to pay interest under [Part 7](#DLM354985) for the period starting on the day after the date on which the notice of assessment is issued and ending on the date on which payment is made if payment is made on or before the 30th day referred to in subsection (3).
 
@@ -20652,8 +21011,10 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
 - Section 183C: replaced (with effect on 1 April 1997, except so far as it applies to subsection (4) and (5)), on 23 September 1997, by [section 104(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412940) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183C(2): repealed, on 1 April 2003, by [section 149](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187101) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 183C(4)(b): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by [section 79(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70845) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 183C(4B): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 128](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034433) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 183C(4C): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 128](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034433) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 183C(4B): replaced, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4C): replaced, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4D): inserted, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4E): inserted, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
 - Section 183C(5): replaced, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 183C(5): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by [section 79(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70845) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(6): inserted, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -22290,6 +22651,56 @@ This section and any unexpired regulations made under this section expire and ar
 
 </details>
 
+<a id="LMS38232"></a>
+
+#### 227C Transitional provision: voluntary application of employment income information provisions
+
+(1) This section applies for the purposes of this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), when an employer or PAYE intermediary, other than an employer who provides their employment income information by non-electronic means, is required to provide an employer monthly schedule and a PAYE income payment form in the period that starts on 1 April 2018 and ends on 31 March 2019 (the **transitional period**).
+
+(2) Despite the commencement provisions in the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200) (the **amendment Act**) relating to the provision of employment income information, the application of new thresholds, and the consequential amendments to the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), the employer may choose to apply the provisions in the amendment Act for the transitional period, or a part of it, in place of the provisions in this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) for the delivery of the employer monthly schedule and PAYE income payment form.
+
+(3) For the purposes of subsection (2), an employer who chooses to report their employment income information using the provisions of the amendment Act must also apply the other relevant provisions relating to the delivery of that information or to the interpretation of those provisions, whether or not the relevant provision is listed in subsection (8).
+
+(4) When an employer makes an election under subsection (2), they must include in their employment income information the required items relating to a benefit received by an employee or former employee under [section CE 1(1)(d)](../2007/97-income-tax-act-2007.md#DLM1512779) of the Income Tax Act 2007, applying the provisions of the amendment Act in relation to all benefits under employee share schemes, as defined in the amendment Act, received by employees or former employees on or after the date that is 20 days before the date of their election.
+
+(5) For the purposes of subsection (4), for an item relating to a benefit under an employee share scheme received by an employee in the part of the transitional period that falls before the date referred to in [section 2(34)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175210) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, the ESS deferral date referred to in [section CE 2(9)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 is the 20th day after the employee receives the benefit.
+
+(6) For the purposes of the application of a late filing penalty under [section 139A(6) to (8)](#DLM356114), the rules relating to further failures apply for the transitional period as if it were a continuation of the previous period or periods.
+
+(7) For the purposes of the correction of errors in employment income information that is provided in the transitional period, a regulation-making power is set out in [section 46(8) and (9)](#DLM351398).
+
+(8) For the purposes of subsections (2) and (4), and despite the relevant commencement provisions in [section 2](#DLM348351),—
+
+- (a) [sections 17(2) and (3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225), [20](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231), [153](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175404), [158](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175409), [159](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175410), [191](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440), [196](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444), [203](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175457), [207 to 209](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175461), [239](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175491), [240](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494), [243(20), (24), (26), (53), and (54)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498), [261(2), (5), (13), and (26)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611), [267](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175656), [272](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175661), [274 to 276](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175665), [279](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175693), [280](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175703), [303](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175751), [313](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175760), [315](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175761), [334](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175781), [352 to 357](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797), [360](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175806), [363 to 367](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175809), [372(1)(a) to (c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821), [374 to 380](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825), [383 to 388](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839), and [406](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12394) of the amendment Act are treated as having a commencement date of 1 April 2018 and as applying for, or in relation to, an employer from the date on which they choose to apply the relevant provisions:
+- (b) the due dates for employment income information under sections 23E to 23I do not apply in the transitional period for the purposes of determining a penalty under [section 139A(6) to (8)](#DLM356114) or [142](#DLM356638).
+
+(9) An employer who makes an election under subsection (2) may not revert to the provisions for the delivery of the employer monthly schedule and PAYE income payment form under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and must continue to apply the provisions of the amendment Act for the remainder of the transitional period unless the employer and Commissioner agree otherwise. As a consequence, the early commencement and application dates set out in subsection (8) no longer apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 227C: inserted, on 1 April 2018, by [section 370](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175814) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS38238"></a>
+
+#### 227D Transitional provision for certain filing requirements of employers
+
+(1) For the purposes of this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), when an employer or PAYE intermediary is required to provide an employer monthly schedule and a PAYE income payment form relating to the last month of the transitional period referred to in [section 227C(1)](#LMS38232), the usual rules apply for the delivery of the schedule and form despite the fact that the transitional period is expressed to end on 31 March 2019. This subsection does not apply in relation to an obligation referred to in subsection (3).
+
+(2) For the purposes of this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), when an employer chooses to apply the provisions in the amendment Act for the transitional period under [section 227C(2)](#LMS38232) in a month (the **month of the election**), they must provide an employer monthly schedule and a PAYE income payment form relating to the previous month by the due date in the month of the election.
+
+(3) For the purposes of this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), in relation to a benefit received by an employee or former employee under an employee share scheme for the period that starts on 16 March 2019 and ends on 31 March 2019, an employer to whom [section RD 4(1)(b)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 applies must—
+
+- (a) apply the provisions in the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200) in relation to the tax treatment of the benefit; and
+- (b) provide their employment income information in relation to the benefit under the provisions in subpart 3C rather than including the information in the employer monthly schedule and PAYE income payment form.
+
+<details><summary>Amendment history</summary>
+
+- Section 227D: inserted, on 1 April 2018, by [section 370](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175814) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM359328"></a>
 
 #### 228 Commissioner and department
@@ -23400,7 +23811,7 @@ Intelligence and Security Act 2017 (2017 No 10): [section 334](../2017/10-intell
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
-Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): Part 1 [subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912429), Part 3 [subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912621)
+Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): Part 1 [subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912429), Part 2 [subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912520), Part 3 [subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912621)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
