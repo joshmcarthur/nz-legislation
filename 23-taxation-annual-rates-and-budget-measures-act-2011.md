@@ -9,9 +9,9 @@ assent: "2011-05-24"
 
 # Taxation (Annual Rates and Budget Measures) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/23/en/2015-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/23/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2015
+**Version as at:** 1 April 2018
 
 **Assent:** 24 May 2011
 
@@ -39,11 +39,11 @@ This Act is the Taxation (Annual Rates and Budget Measures) Act 2011.
 
 (2) [Section 5(1)](#DLM3741011) comes into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) of the Income Tax Act 2007 for the first Order in Council under section MF 7(1)(a) and (2).
 
-(3) [Sections 5(2)](#DLM3741011) and [14B(1)](#DLM6694611) come into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the second Order in Council under section MF 7(1)(a) and (2).
+(3) *\[Repealed\]*
 
-(4) [Sections 5(3)](#DLM3741011) and [14B(2)](#DLM6694611) come into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the third Order in Council under section MF 7(1)(a) and (2).
+(4) *\[Repealed\]*
 
-(5) [Sections 5(4)](#DLM3741011) and [14B(3)](#DLM6694611) come into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the fourth Order in Council under section MF 7(1)(a) and (2).
+(5) *\[Repealed\]*
 
 (6) [Section 7](#DLM3741013) comes into force on 1 July 2011.
 
@@ -51,9 +51,9 @@ This Act is the Taxation (Annual Rates and Budget Measures) Act 2011.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(3): amended, on 10 December 2015, by [section 7(1)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
-- Section 2(4): amended, on 10 December 2015, by [section 7(2)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
-- Section 2(5): amended, on 10 December 2015, by [section 7(3)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+- Section 2(3): repealed, on 1 April 2018, by [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 2(4): repealed, on 1 April 2018, by [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 2(5): repealed, on 1 April 2018, by [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -136,26 +136,17 @@ Sections 8, 9, 10, 11, 12, 13 and 14
 - (a) in subparagraph (i), “\$36,827, 20 cents” is replaced by “\$36,350, 21.25 cents”:
 - (b) in subparagraph (ii), “\$36,827, 20 cents” is replaced by “\$36,350, 21.25 cents”.
 
-(2) In [section MD 13(3)(a)](../2007/97-income-tax-act-2007.md#DLM1518553),—
+(2) *\[Repealed\]*
 
-- (a) in subparagraph (i), replace “\$36,350, 22.5 cents” with “\$35,900, 23.75 cents”:
-- (b) in subparagraph (ii), replace “\$36,350, 22.5 cents” with “\$35,900, 23.75 cents”.
+(3) *\[Repealed\]*
 
-(3) In [section MD 13(3)(a)](../2007/97-income-tax-act-2007.md#DLM1518553),—
-
-- (a) in subparagraph (i), replace “\$35,900, 23.75 cents” with “\$35,450, 25 cents”:
-- (b) in subparagraph (ii), replace “\$35,900, 23.75 cents” with “\$35,450, 25 cents”.
-
-(4) In [section MD 13(3)(a)](../2007/97-income-tax-act-2007.md#DLM1518553),—
-
-- (a) in subparagraph (i), replace “\$35,450, 25 cents” with “\$35,000, 25 cents”:
-- (b) in subparagraph (ii), replace “\$35,450, 25 cents” with “\$35,000, 25 cents”.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 5(2): replaced, on 10 December 2015, by [section 9](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653416) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
-- Section 5(3): replaced, on 10 December 2015, by [section 9](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653416) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
-- Section 5(4): replaced, on 10 December 2015, by [section 9](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653416) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+- Section 5(2): repealed, on 1 April 2018, by [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 5(3): repealed, on 1 April 2018, by [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 5(4): repealed, on 1 April 2018, by [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -272,27 +263,13 @@ In [schedule 1, part D](../2007/97-income-tax-act-2007.md#DLM1523192),—
 
 #### 14B Schedule 31 amended
 
-(1) In [Schedule 31](../2007/97-income-tax-act-2007.md#DLM1523391), replace the first and second rows after the heading row with:
+<details><summary>Amendment history</summary>
 
-> |  |  |
-> | --- | --- |
-> | Amount does not exceed $35,900 | $35,900 |
-> | Amount exceeds $35,900 but does not exceed $36,500 | $36,500 |
-> | Amount exceeds $36,500 but does not exceed $38,000 | $38,000 |
+- Section 14B: repealed, on 1 April 2018, by [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
-(2) In [Schedule 31](../2007/97-income-tax-act-2007.md#DLM1523391), replace the first and second rows after the heading row with:
+</details>
 
-> |  |  |
-> | --- | --- |
-> | Amount does not exceed $35,450 | $35,450 |
-> | Amount exceeds $35,450 but does not exceed $36,500 | $36,500 |
-
-(3) In [Schedule 31](../2007/97-income-tax-act-2007.md#DLM1523391), replace the first and second rows after the heading row with:
-
-> |  |  |
-> | --- | --- |
-> | Amount does not exceed $35,000 | $35,000 |
-> | Amount exceeds $35,000 but does not exceed $36,500 | $36,500 |
+*\[Repealed\]*
 
 ### Amendment to KiwiSaver Act 2006
 
@@ -328,5 +305,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 58](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512421)
 
 Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): [sections 7–10](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414)
