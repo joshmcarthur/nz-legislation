@@ -10,7 +10,9 @@ gazetted: "2017-02-23"
 
 # Accident Compensation (Earners’ Levy) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/18/en/2017-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/18/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2018
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 20th day of February 2017
 
 Present:<br>The Right Hon Bill English presiding in Council
 
-These regulations are made under [sections 218](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102831), [219](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835), [244](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103106), and [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the Accident Compensation Act 2001—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [sections 218](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102831), [219](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835), [244](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103106), and [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for ACC made—
@@ -70,9 +78,15 @@ In these regulations, unless the context otherwise requires,—
 - (a) for self-employed persons, except those described in paragraphs (b) and (c), $1.21 per $100 of earnings derived, or treated as being derived, in the tax year that immediately precedes the applicable tax year:
 - (b) for self-employed persons to whom [regulation 6](#DLM7106119) applies (but [regulation 7](#DLM7106122) does not apply), the amount calculated in accordance with [regulation 6(2) or (4)](#DLM7106119):
 - (c) for self-employed persons to whom [regulation 7](#DLM7106122) applies, the amount calculated in accordance with regulation 7(2):
-- (d) for other earners, $1.21 per $100 of earnings for pay periods ending in the applicable tax year.
+- (d) for other earners, $1.21 per $100 of earnings paid, or treated as paid, in the applicable tax year.
 
 (2) Subclause (1) is subject to [regulation 5](#DLM7106118).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(d): amended, on 1 April 2018, by [section 422](../../../act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12410) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM7106118"></a>
 
@@ -157,39 +171,24 @@ The amounts of earners’ levies in these regulations are exclusive of any goods
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7106129"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 April 2017, prescribe the earners’ levy payable by people who engage in employment (whether self-employed or not) for the period comprising—
-
-- the tax year commencing on 1 April 2017 and ending with the close of 31 March 2018; and
-- the tax year commencing on 1 April 2018 and ending with the close of 31 March 2019; and
-- any tax year commencing on or after 1 April 2019.
-
-For self-employed people, the earners’ levy is calculated using earnings derived in the previous tax year. For all other earners, the levy is calculated using earnings in the applicable tax year.
-
-The regulations also prescribe—
-
-- maximum liable earnings for all earners; and
-- a specified amount on which the earners’ levy is payable by self-employed people who, in the previous tax year, worked full-time (ie, more than 30 hours a week) but earned less than the specified amount; and
-- the rate for the earners’ levy payable by self-employed people who have an agreement with ACC to purchase weekly compensation.
-
-The regulations revoke and replace the [Accident Compensation (Earners’ Levy) Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/28-accident-compensation-earners-levy-regulations-2016.md).
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 28 November 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/publications-research/publications/employment-and-skills/RIS%20ACC%20Levies%20for%202017-18%20and%202018-19.pdf/view?searchterm=2017%2F18
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 February 2017.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Accident Compensation (Earners’ Levy) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 422](../../../act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12410)
