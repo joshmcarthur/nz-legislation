@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 1 April 2018
 
 **Assent:** 3 December 1985
 
@@ -3744,7 +3744,7 @@ full input tax deduction − actual deduction.
 
 (4) If [sections DD 1 to DD 3](../2007/97-income-tax-act-2007.md#DLM1513809) of the Income Tax Act 2007 apply to limit the deduction under that Act for expenditure or loss (including depreciation loss) that a registered person is allowed in the course of or furtherance of a taxable activity with respect to entertainment, as described by [section DD 2](../2007/97-income-tax-act-2007.md#DLM1513812) of that Act,—
 
-- (a) the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by [sections DD 1](../2007/97-income-tax-act-2007.md#DLM1513809) and [DD 2](../2007/97-income-tax-act-2007.md#DLM1513812) of that Act; and
+- (a) the registered person is treated as having supplied entertainment with a value equal to the amount of the deduction prevented by [sections DD 1](../2007/97-income-tax-act-2007.md#DLM1513809) and [DD 2](../2007/97-income-tax-act-2007.md#DLM1513812) of that Act; and
 - (b) unless subsection (4B) applies, the time of the supply is treated as being the earlier of—
   - (i) the date on which the person furnishes a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for the tax year for which the deduction is allowed; and
   - (ii) the date by which the person must furnish a return of income under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994 for the tax year for which the deduction is allowed.
@@ -3764,6 +3764,7 @@ full input tax deduction − actual deduction.
 - Section 21I(3): substituted, on 27 March 2001, by [section 68(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86471) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 21I(4): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21I(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 21I(4)(a): amended, on 1 April 2018, by [section 361](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832918) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21I(4)(b): amended, on 20 May 2010, by [section 50(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(4B): inserted, on 20 May 2010, by [section 50(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981092) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(5): amended (with effect on 1 April 2005), on 6 October 2009, by [section 712](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178966) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
