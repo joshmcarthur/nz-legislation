@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/97/en/2017-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/97-hurunui-kaikoura-earthquakes-emergency-relief-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/97/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2017
+**Version as at:** 1 April 2018
 
 **Assent:** 5 December 2016
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016: repealed, on 1 April 2018, by [section 25](#DLM7048866).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -426,4 +432,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016 (2016 No 97): [section 14(1)](#DLM7048841)
+Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016 (2016 No 97): [sections 14(1)](#DLM7048841), [25](#DLM7048866)
