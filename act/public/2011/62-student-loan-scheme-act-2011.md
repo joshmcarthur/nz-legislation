@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 April 2018
 
 **Assent:** 29 August 2011
 
@@ -233,7 +233,7 @@ where—
 - (d) end-of-year repayment obligation:
 - (e) overseas-based repayment obligation
 
-**repayment percentage** means 10% or any other rate prescribed by regulations
+**repayment percentage** means 12% or any other rate prescribed by regulations
 
 **return of income** means a return of income required under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994
 
@@ -1143,7 +1143,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 #### 37 Deduction rates that apply to standard deductions from salary or wages
 
-(1) If the employer of a borrower has not been notified that a special deduction rate applies to the borrower, deductions must be made at the rate of 10 cents in each complete dollar from—
+(1) If the employer of a borrower has not been notified that a special deduction rate applies to the borrower, deductions must be made at the rate of 12 cents in each complete dollar from—
 
 - (a) so much of the primary employment earnings paid to the borrower as exceeds the pay period repayment threshold; and
 - (b) any secondary employment earnings paid to the borrower.
@@ -1154,6 +1154,8 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 - (b) any secondary employment earnings paid to the borrower.
 
 (3) If the repayment percentage is changed by regulations, the deduction rate in subsection (1) is changed accordingly.
+
+(3B) When a change occurs to a rate in this Act, or in regulations made under this Act, affecting the deduction from primary employment earnings paid to the borrower or secondary employment earnings paid to the borrower, the calculation of the amount of the deduction must be made at the rate applying on the day on which the employment earnings are paid to the borrower.
 
 (4) In this section, **pay period repayment threshold** means,—
 
@@ -1168,8 +1170,10 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 <details><summary>Amendment history</summary>
 
+- Section 37(1): 12 cents in each complete dollar set as the deduction rate, pursuant to the repayment percentage set on 1 April 2013, by [regulation 3](../../../secondary-legislation/pco-drafted/2012/192-student-loan-scheme-repayment-percentage-regulations-2012.md#DLM4594325) of the Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192)
 - Section 37(1): amended (with effect on 1 April 2012), on 12 April 2012, by [section 12(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337305) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 37(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 12(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337305) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 37(3B): inserted, on 1 April 2018, by [section 392](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175851) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -1583,7 +1587,7 @@ Upon receiving a declaration that complies with [section 55](#DLM3180140) from a
 (1) If a borrower's employer is notified in writing that an exemption from standard deductions has been granted to the borrower, then—
 
 - (a) the repayment codes “SL” or “STC”, as applicable, cease to apply to the borrower; and
-- (b) nothing in [sections 34 to 37](#DLM3180105) or [40](#DLM3180108) applies in relation to the borrower.
+- (b) nothing in [sections 34 to 37](#DLM3180101) or [40](#DLM3180108) applies in relation to the borrower.
 
 (2) Subsection (1)(a) and (b) apply from the later of—
 
@@ -2203,7 +2207,7 @@ where—
 
 (2) However,—
 
-- (a) if a borrower uses a GST ratio to determine his or her provisional tax for a tax year and that year is not a transitional year for the borrower, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date:
+- (a) if a borrower uses a GST ratio, or the AIM method provided in [section RC 5(5B)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007, to determine his or her provisional tax for a tax year and that year is not a transitional year for the borrower, the due dates for the payment of the borrower's interim payments are the dates in columns B, D, and F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date:
 - (b) if a borrower uses a GST ratio to determine his or her provisional tax for a tax year and that year is a transitional year for the borrower, the due dates for the payment of the borrower's interim payments are every second date in the table headed “**GST ratio provisional taxpayers**” in Part B of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that correspond to the month of the borrower's balance date, except that—
   - (i) if the borrower has only 1 payment date, the borrower has only 1 due date; and
   - (ii) if the borrower has an odd number of payment dates, then the last payment date does not apply to the borrower:
@@ -2215,6 +2219,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 84: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 84(2)(a): amended, on 1 April 2018, by [section 393](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12391) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 84(2)(d): amended, on 8 March 2014, by [section 5](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534921) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 
 </details>
@@ -2605,7 +2610,7 @@ In this subpart, **repayment holiday** means a period during which a borrower’
 (1) The Commissioner may grant a repayment holiday to a borrower who applies under [section 107](#DLM3180245) if satisfied that the borrower—
 
 - (a) has not reached the borrower's limit; and
-- (b) has complied with [section 107A](#DLM3180245).
+- (b) has complied with [section 107A](#DLM4427510).
 
 (2) A borrower who is granted a repayment holiday becomes entitled to that repayment holiday on the day on which the borrower becomes overseas-based.
 
@@ -2651,7 +2656,7 @@ In this subpart, **repayment holiday** means a period during which a borrower’
 
 (1) A New Zealand-based borrower who has had 1 or more repayment holidays under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, but who has not reached the borrower's limit (within the meaning of [section 107B(3)](#DLM4425737)), must apply under [section 107](#DLM3180245) if he or she wishes to have a repayment holiday under this Act.
 
-(2) An overseas-based borrower who, as at 31 March 2012, has a repayment holiday under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 that, but for the repeal of that Act, would have continued under that Act continues to have a repayment holiday under this [Act](#DLM3179903), but for no longer than the lesser of—
+(2) An overseas-based borrower who, as at 31 March 2012, has a repayment holiday under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 that, but for the repeal of that Act, would have continued under that Act continues to have a repayment holiday under this Act, but for no longer than the lesser of—
 
 - (a) 365 days; and
 - (b) the remainder of the period of the repayment holiday to which the borrower would have been entitled under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992 if that Act had not been repealed.
@@ -3556,7 +3561,7 @@ No interest is payable on—
 - (b) specifies the period for which the special deduction rate is to apply to the borrower; and
 - (c) requires the borrower's employer or PAYE intermediary to make deductions from the borrower's salary or wages at the special deduction rate.
 
-(3) The issue of a special deduction rate certificate may form part of or all of the means by which a borrower's repayment obligation is decreased under s[ection 147](#DLM2543900).
+(3) The issue of a special deduction rate certificate may form part of or all of the means by which a borrower's repayment obligation is decreased under [section 147](#DLM2543900).
 
 1992 No 141 [ss 20A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [55B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
@@ -4225,7 +4230,7 @@ A borrower who is prohibited under [section 69](#DLM3180158) from making an appl
 
 #### 182 Challenge to assessments
 
-A borrower whose repayment obligation has been assessed under [section 51](#DLM3180134), [76](#DLM3180170), [89](#DLM3180203), or [109](#DLM3180248) may, on the ground that the assessment is erroneous or excessive or has been issued in error, challenge the assessment.
+A borrower whose repayment obligation has been assessed under [section 51](#DLM3180134), [76](#DLM3180171), [89](#DLM3180203), or [109](#DLM3180248) may, on the ground that the assessment is erroneous or excessive or has been issued in error, challenge the assessment.
 
 1992 No 141 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
@@ -5386,9 +5391,15 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 - 2 However,—
   - (a) the following do not apply to salary or wage deductions:
-    - (i) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RC 2(1)](../2007/97-income-tax-act-2007.md#DLM1519802), [RC 6](../2007/97-income-tax-act-2007.md#DLM1519812), [RC 7](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 16](../2007/97-income-tax-act-2007.md#DLM1519846), [RC 17](../2007/97-income-tax-act-2007.md#DLM1519848), [RD 8 to RD 10](../2007/97-income-tax-act-2007.md#DLM1519955), [RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804), [RD 17(2)](../2007/97-income-tax-act-2007.md#DLM1519976) and (3), and [RD 18 to RD 20](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007:
+    - (i) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RC 2(1)](../2007/97-income-tax-act-2007.md#DLM1519802), [RC 6](../2007/97-income-tax-act-2007.md#DLM1519812), [RC 7](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 16](../2007/97-income-tax-act-2007.md#DLM1519846), [RC 17](../2007/97-income-tax-act-2007.md#DLM1519848), [RD 8 to RD 10](../2007/97-income-tax-act-2007.md#DLM1519955), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804), [RD 17(2) and (3)](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18 to RD 20](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007:
     - (ii) [sections 24K to 24M](../1994/166-tax-administration-act-1994.md#DLM1253927) and [24O](../1994/166-tax-administration-act-1994.md#DLM1253933) of the Tax Administration Act 1994; and
   - (b) a salary or wage deduction must not be treated as part of, or included in, an amount of tax for a PAYE income payment that is withheld and paid to the Commissioner under the PAYE rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(a)(i): amended, on 1 April 2018, by section 395(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 |  |
 | --- |
@@ -5789,7 +5800,7 @@ If, in the income year, a borrower derives a pension or an annuity that is exemp
 
 The provisions of this schedule apply despite—
 
-- (a) [sections 225](#DLM3180448) and [226(2)](#DLM3180449) and (3):
+- (a) [sections 225](#DLM3180448) and [226(2) and (3)](#DLM3180449):
 - (b) anything to the contrary in this Act.
 
 <a id="DLM3180478"></a>
@@ -5998,7 +6009,7 @@ If an employer or PAYE intermediary pays an amount to a borrower by way of salar
 
 #### 13 No refunds for deductions or payments made before 1 April 2006
 
-(1) No refund may be made under this Act or the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) for any amount that was deducted or paid in excess (as set out in [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) to (e) or [57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992) before 1 April 2006.
+(1) No refund may be made under this Act or the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) for any amount that was deducted or paid in excess (as set out in [section 56(1)(a) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) or [57(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992) before 1 April 2006.
 
 (2) Subclause (1) applies despite anything to the contrary.
 
@@ -6070,28 +6081,6 @@ In this Part,—
 
 #### 17 Regulations for transitional purposes
 
-(1) In this clause, **transition** means the transition to the changes made by the amendment Act.
-
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing transitional provisions for the purpose of facilitating or ensuring an orderly transition.
-
-(3) Regulations made under this clause may—
-
-- (a) provide that, subject to such conditions as may be specified in the regulations, 1 or more provisions (including definitions) of the amendment Act do not apply, or apply with modifications or additions:
-- (b) provide that, subject to such conditions as may be specified in the regulations, 1 or more provisions repealed, amended, or revoked by the amendment Act are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
-- (c) provide for any other matter necessary to facilitate or ensure an orderly transition.
-
-(4) The Minister must not recommend the making of regulations unless the Minister is satisfied that the regulations—
-
-- (a) are reasonably necessary for the purpose of facilitating or ensuring an orderly transition; and
-- (b) are consistent with the purposes of the principal Act.
-
-(5) Regulations made under this clause must include a date on which the regulations are revoked, and that date must be the earlier of—
-
-- (a) 3 years after the date on which they are made; and
-- (b) the close of 31 March 2018.
-
-(6) This clause is repealed on 1 April 2018.
-
 2018-04-01
 
 [Student Loan Scheme Act 2011](#DLM3179903)
@@ -6100,9 +6089,11 @@ Schedule 6 clause 17 is repealed on 1 April 2018 by subclause (6)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 17: inserted, on 30 March 2013, by [section 43(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683012) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Schedule 6 clause 17: repealed, on 1 April 2018, by clause 17(6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6845035"></a>
 
@@ -6187,7 +6178,7 @@ The following provisions of the Taxation (Residential Land Withholding Tax, GST 
 
 <a id="DLM3791143"></a>
 
-#### [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) (1992 No 141)
+#### Student Loan Scheme Act 1992 (1992 No 141)
 
 [Section 45F(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): repeal and substitute:
 
@@ -6347,7 +6338,7 @@ New sections 63B to 63N: insert after [section 63A](https://github.com/joshmcart
 
 <a id="DLM3791148"></a>
 
-#### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
+#### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 [Section 15(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753): insert after paragraph (c):
 
@@ -6361,7 +6352,7 @@ New sections 63B to 63N: insert after [section 63A](https://github.com/joshmcart
 
 <a id="DLM3180501"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 [Section 123(2)(i)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101801): repeal and substitute:
 
@@ -6369,25 +6360,25 @@ New sections 63B to 63N: insert after [section 63A](https://github.com/joshmcart
 
 <a id="DLM3180502"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 [Clause 1(2)(d) of Schedule 7](../1993/105-companies-act-1993.md#DLM323546): omit “section 25 of the Student Loan Scheme Act 1992” and substitute “section 70 of the Student Loan Scheme Act 2011”.
 
 <a id="DLM3180503"></a>
 
-#### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+#### Corrections Act 2004 (2004 No 50)
 
 Definition of **student loan** in [section 180C(2)](../2004/50-corrections-act-2004.md#DLM1275304): omit “section 2 of the Student Loan Scheme Act 1992” and substitute “section 4(1) of the Student Loan Scheme Act 2011”.
 
 <a id="DLM3180504"></a>
 
-#### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
+#### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 [Section 15(1)(ca)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212753): omit “section 2(1) of the Student Loan Scheme Act 1992” and substitute “section 4(1) of the Student Loan Scheme Act 2011”.
 
 <a id="DLM3180505"></a>
 
-#### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
+#### Customs and Excise Act 1996 (1996 No 27)
 
 Definition of **borrower** in [section 280G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit “section 2 of the Student Loan Scheme Act 1992” and substitute “section 4(1) of the Student Loan Scheme Act 2011”.
 
@@ -6410,13 +6401,13 @@ Heading to [section 280I](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM3180506"></a>
 
-#### [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (1947 No 16)
+#### District Courts Act 1947 (1947 No 16)
 
 [Section 84I(2)(c)(iiia)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md): omit “section 46 of the Student Loan Scheme Act 1992” and substitute “section 193 of the Student Loan Scheme Act 2011”.
 
 <a id="DLM3180507"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 Definition of **student loan** and **student loan scheme** in [section 226A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal and substitute:
 
@@ -6440,13 +6431,13 @@ Definition of **student loan information** in [section 302](https://github.com/j
 
 <a id="DLM3180518"></a>
 
-#### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
 [Section 263B(4)(a)(iii)](../1993/87-electoral-act-1993.md#DLM310479): omit “section 2 of the Student Loan Scheme Act 1992” and substitute “section 4(1) of the Student Loan Scheme Act 2011”.
 
 <a id="DLM3180519"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 [Section MB 13(2)(g)](../2007/97-income-tax-act-2007.md#DLM3661999): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
@@ -6462,7 +6453,7 @@ Paragraph (f) of the definition of **PAYE income payment form** in [section YA 1
 
 <a id="DLM3180520"></a>
 
-#### [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) (2006 No 55)
+#### Insolvency Act 2006 (2006 No 55)
 
 Definition of **student loan balance** in [section 3](../2006/55-insolvency-act-2006.md#DLM385805): repeal and substitute:
 
@@ -6472,13 +6463,13 @@ Definition of **student loan balance** in [section 3](../2006/55-insolvency-act-
 
 <a id="DLM3180523"></a>
 
-#### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
+#### Judicature Act 1908 (1908 No 89)
 
 Rule 17.35(1)(d) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): omit “section 46 of the Student Loan Scheme Act 1992” and substitute “section 193 of the Student Loan Scheme Act 2011”.
 
 <a id="DLM3180524"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 [Section 98(3)(c)](../2006/40-kiwisaver-act-2006.md#DLM379095): repeal and substitute:
 
@@ -6486,7 +6477,7 @@ Rule 17.35(1)(d) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/
 
 <a id="DLM3180525"></a>
 
-#### [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) (2005 No 74)
+#### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
 
 [Section 17(5)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351436): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
@@ -6494,7 +6485,7 @@ Rule 17.35(1)(d) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/
 
 <a id="DLM3180526"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 Item relating to the Student Loan Scheme Act 1992 in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit and substitute:
 
@@ -6504,13 +6495,13 @@ Item relating to the Student Loan Scheme Act 1992 in [Schedule 3](https://github
 
 <a id="DLM3180528"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 [Section 84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
 <a id="DLM3180529"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 Paragraph (a)(iii)(D) of the definition of **tax** in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353): repeal and substitute:
 
@@ -6601,13 +6592,13 @@ Item relating to the Student Loan Scheme Act 1992 in the [Schedule](../1994/166-
 
 <a id="DLM3180532"></a>
 
-#### [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (SR 2009/257)
+#### District Courts Rules 2009 (SR 2009/257)
 
 Note 2(b) of [form 67 in Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
 <a id="DLM3180533"></a>
 
-#### [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500) (SR 2008/204)
+#### Education (Early Childhood Services) Regulations 2008 (SR 2008/204)
 
 Regulation 7(c): omit “student loan within the meaning of section 2(1) of the Student Loan Scheme Act 1992” and substitute “student loan, as defined in section 4(1) of the Student Loan Scheme Act 2011”.
 
@@ -6615,13 +6606,13 @@ Regulation 7(c): omit “student loan within the meaning of section 2(1) of the 
 
 <a id="DLM3180534"></a>
 
-#### [Inland Revenue Department (Drafting) Order 1995](../../../secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md#DLM207334) (SR 1995/286)
+#### Inland Revenue Department (Drafting) Order 1995 (SR 1995/286)
 
 [Clause 2(2)(a)](../../../secondary-legislation/pco-drafted/1995/286-inland-revenue-department-drafting-order-1995.md#DLM207339): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
 <a id="DLM3180535"></a>
 
-#### [Sentencing (Orders of Reparation) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md) (SR 2006/263)
+#### Sentencing (Orders of Reparation) Order 2006 (SR 2006/263)
 
 Item relating to the Student Loan Scheme Act 1992 in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/263-sentencing-orders-of-reparation-order-2006.md): omit “**Student Loan Scheme Act 1992 (1992 No 141)**” and substitute “**Student Loan Scheme Act 2011 (2011 No 62)**”.
 
@@ -6629,7 +6620,7 @@ Item relating to the Student Loan Scheme Act 1992 in the [Schedule](https://gith
 
 <a id="DLM3180536"></a>
 
-#### [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
+#### Student Allowances Regulations 1998 (SR 1998/277)
 
 Paragraph (c)(vii) of the definition of **personal income** in [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355): omit “within the meaning of section 2 of the Student Loan Scheme Act 1992” and substitute “as defined in section 4(1) of the Student Loan Scheme Act 2011”.
 
@@ -6650,6 +6641,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 391–395](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175850)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 379–381](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030642)
 
@@ -6681,4 +6674,4 @@ Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192): [regu
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
-Student Loan Scheme Act 2011 (2011 No 62): [sections 216(3)(a)](#DLM3180438), [218(2)](#DLM3180441)
+Student Loan Scheme Act 2011 (2011 No 62): [sections 216(3)(a)](#DLM3180438), [218(2)](#DLM3180441), Schedule 6 [clause 17(6)](#DLM5136037)
