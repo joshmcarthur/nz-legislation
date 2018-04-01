@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-01-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 January 2018
+**Version as at:** 1 April 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the New Zealand Defence Force.
 
-Pursuant to [sections 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730), [20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333), [21](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639029), [22](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537944), [31](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639034), [47](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537950), [56](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537958), [66](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537976), [72](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537979), [76](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537980), [81](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537983), [145](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5643936), [148](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618935), [151](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209611), [153](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618938), [154](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618939), [169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031), [174](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538032), [229](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5559128), [247](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538070), [254](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538080), [265](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5551225), [266](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209617), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) of the Veterans’ Support Act 2014, His Excellency the Governor-General makes the following regulations, acting—
+Pursuant to [sections 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730), [20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333), [21](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639029), [22](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537944), [31](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639034), [47](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537950), [56](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537958), [66](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537976), [72](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537979), [76](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537980), [81](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537983), [145](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5643936), [148](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618935), [151](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209611), [153](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618938), [154](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618939), [169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031), [174](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538032), [229](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5559128), [247](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538070), [254](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538080), [265](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5551225), [266](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209617), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) of the [Veterans’ Support Act 2014](#DLM6316600), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) in relation to [regulations 9 to 15](#DLM6316616) and [17](#DLM6316632), on the recommendation of the Minister of Veterans’ Affairs given in accordance with [sections 20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333), [21](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639029), [22](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537944), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) of that Act.
@@ -931,23 +931,23 @@ For the purposes of [section 153(5)](../../../act/public/2014/56-veterans-suppor
 
 (1) This regulation specifies the rates of veteran’s pension payable under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Act (subject to any abatement under [section 171](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537722) of the Act).
 
-(2) The single living alone rate is $450.10 per week.
+(2) The single living alone rate is $463.04 per week.
 
-(3) The single sharing accommodation rate is $413.60 per week.
+(3) The single sharing accommodation rate is $425.55 per week.
 
-(4) The relationship rate is $340.80 per week.
+(4) The relationship rate is $350.76 per week.
 
-(5) The relationship (partner not receiving superannuation or pension) rate is $645.56 per week.
+(5) The relationship (partner not receiving superannuation or pension) rate is $664.68 per week.
 
-(6) The relationship (partner not receiving superannuation or pension) legacy rate is $681.60 per week.
+(6) The relationship (partner not receiving superannuation or pension) legacy rate is $701.52 per week.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 42(2): amended, on 1 April 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
-- Regulation 42(3): amended, on 1 April 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
-- Regulation 42(4): amended, on 1 April 2017, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
-- Regulation 42(5): amended, on 1 April 2017, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
-- Regulation 42(6): amended, on 1 April 2017, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
+- Regulation 42(2): amended, on 1 April 2018 (immediately after being amended by [regulation 4(1)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(6)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
+- Regulation 42(3): amended, on 1 April 2018 (immediately after being amended by [regulation 4(2)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(7)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
+- Regulation 42(4): amended, on 1 April 2018 (immediately after being amended by [regulation 4(3)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(8)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
+- Regulation 42(5): amended, on 1 April 2018 (immediately after being amended by [regulation 4(4)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(9)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
+- Regulation 42(6): amended, on 1 April 2018 (immediately after being amended by [regulation 4(5)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(10)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
 
 </details>
 
@@ -1511,11 +1511,12 @@ VANZ may require a veteran to return a treatment card if—
 
 #### 74 Allowance payable under Part 1 of Schedule 1 of Act
 
-The amount of the allowance payable under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [regulation 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956, and under [Part 1](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618940) of Schedule 1 of the Act, is $31.64 a week.
+The amount of the allowance payable under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [regulation 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956, and under [Part 1](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618940) of Schedule 1 of the Act, is $32.07 a week.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74: replaced, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
+- Regulation 74: amended, on 1 April 2018, by [regulation 5](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11645) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
 
 </details>
 
@@ -2341,6 +2342,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans' Support Amendment Regulations 2018](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11637) (LI 2018/28)
 
 [Veterans' Support Amendment Regulations (No 4) 2017](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510000) (LI 2017/310)
 
