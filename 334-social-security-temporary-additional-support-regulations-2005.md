@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2017-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 August 2017
+**Version as at:** 1 April 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Social Development.
 
-Pursuant to [section 132AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 132AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -776,7 +776,7 @@ If X is eligible for temporary additional support under regulations 6 to 8, and 
 
 #### 1
 
-For the purposes of these regulations and of [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, **chargeable income**, in relation to a person, includes the weekly total of all of the items in [clause 3](#DLM363282), after deducting the amount (if any) the chief executive estimates or determines is payable (where applicable) for income tax, for ACC earner levies, or for both, on any of those items.
+For the purposes of these regulations and of [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, **chargeable income**, in relation to a person, includes the weekly total of all of the items in [clause 3](#DLM1794702), after deducting the amount (if any) the chief executive estimates or determines is payable (where applicable) for income tax, for ACC earner levies, or for both, on any of those items.
 
 <a id="DLM1794701"></a>
 
@@ -788,7 +788,7 @@ A reference in this schedule to a person includes a reference to the person’s 
 
 #### 3
 
-The items referred to in [clause 1](#DLM363282) are—
+The items referred to in [clause 1](#DLM1794700) are—
 
 - (a) the net rate of any benefit payable to the person under the Act (other than an orphan’s benefit, an unsupported child’s benefit, or any childcare assistance payable under [section 61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
 - (b) the amount of any credit of tax under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 that is—
@@ -798,7 +798,7 @@ The items referred to in [clause 1](#DLM363282) are—
 - (d) any pension or allowance payable under the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772):
 - (e) the rate of any New Zealand superannuation payable to the person under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or any veteran’s pension payable to the person under the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772):
 - (f) income as defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
-- (g) the amount of any periodical payments (for example, those included by [clause 4(a)](#DLM363282))—
+- (g) the amount of any periodical payments (for example, those included by [clause 4(a)](#DLM1794703))—
   - (i) of special assistance payable to the person under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act under any welfare programme; and
   - (ii) that, in the opinion of the chief executive, are for the purpose of replacing lost income or maintaining or supplementing the person’s income and not for the purposes of paying or reimbursing specified costs of the person:
 - (h) the amount of any child support payments,—
@@ -820,12 +820,12 @@ The items referred to in [clause 1](#DLM363282) are—
 
 #### 4
 
-To avoid doubt, payments under [clause 3(g)](#DLM363282)—
+To avoid doubt, payments under [clause 3(g)](#DLM1794702)—
 
 - (a) include, without limitation, any payments payable to the person under either of the following programmes established and approved by the Minister under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
   - (i) the Telephone Costs Payment Programme:
   - (ii) the ReStart Transitional Relief Programme; but
-- (b) do not include any payments for childcare assistance or any payments made under any of the programmes specified in [clause 5](#DLM363282).
+- (b) do not include any payments for childcare assistance or any payments made under any of the programmes specified in [clause 5](#DLM1794704).
 
 <details><summary>Amendment history</summary>
 
@@ -837,7 +837,7 @@ To avoid doubt, payments under [clause 3(g)](#DLM363282)—
 
 #### 5
 
-The programmes referred to in [clause 4(b)](#DLM363282) are—
+The programmes referred to in [clause 4(b)](#DLM1794703) are—
 
 - (a) the Away from Home Allowance Programme:
 - (b) the Training Incentive Allowance Programme:
@@ -847,7 +847,8 @@ The programmes referred to in [clause 4(b)](#DLM363282) are—
 - (ea) the Canterbury Earthquake TAA Programme (as defined in [regulation 4](#DLM362490)):
 - (eb) the Individual Support Payments Programme (as defined in [regulation 4](#DLM362490)):
 - (f) the Temporary GST Assistance Programme:
-- (g) the Tax Transitional Supplement Programme.
+- (g) the Tax Transitional Supplement Programme:
+- (h) the Families Package (Transitional Assistance) Programme.
 
 <details><summary>Amendment history</summary>
 
@@ -856,6 +857,7 @@ The programmes referred to in [clause 4(b)](#DLM363282) are—
 - Schedule 1 clause 5(eb): inserted, on 19 April 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/100-social-security-temporary-additional-support-amendment-regulations-no-4-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2011 (SR 2011/100).
 - Schedule 1 clause 5(f): substituted, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/290-social-security-temporary-additional-support-amendment-regulations-no-2-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2010 (SR 2010/290).
 - Schedule 1 clause 5(g): added, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/290-social-security-temporary-additional-support-amendment-regulations-no-2-2010.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2010 (SR 2010/290).
+- Schedule 1 clause 5(h): inserted, on 1 April 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 
 </details>
 
@@ -908,7 +910,7 @@ In calculating the amount of a person’s chargeable income, the chief executive
 
 #### 7
 
-[Clause 6](#DLM363282) overrides [clauses 1 to 5](#DLM363282).
+[Clause 6](#DLM1794705) overrides [clauses 1 to 5](#DLM1794700).
 
 <a id="DLM363283"></a>
 
@@ -922,14 +924,14 @@ In calculating the amount of a person’s chargeable income, the chief executive
 
 For the purposes of these regulations and of [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, **allowable costs**—
 
-- (a) means the regular essential expenses (as defined in [clause 2](#DLM363283)) (if any) of the applicant and his or her family reckoned on a weekly basis; and therefore
+- (a) means the regular essential expenses (as defined in [clause 2](#DLM1794708)) (if any) of the applicant and his or her family reckoned on a weekly basis; and therefore
 - (b) does not include an expense that is not an essential expense (as so defined).
 
 <a id="DLM1794708"></a>
 
 #### 2
 
-In [clause 1](#DLM363283), **essential expense** means an expense of a kind, and within the relevant limits (if any), specified in [clause 3](#DLM363283), and that (unless the expense is one referred to in clause 3(b), (c), (e)(i), (h), or (i) and is in respect of an item acquired in accordance with [clause 4](#DLM363283)), in the chief executive’s opinion,—
+In [clause 1](#DLM1794707), **essential expense** means an expense of a kind, and within the relevant limits (if any), specified in [clause 3](#DLM1794709), and that (unless the expense is one referred to in clause 3(b), (c), (e)(i), (h), or (i) and is in respect of an item acquired in accordance with [clause 4](#DLM1794710)), in the chief executive’s opinion,—
 
 - (a) is essential for a person to pay or incur in order to meet the daily living needs of the person, of members of the person’s family, or of both; and
 - (b) could not, when the expense or the liability for the expense was incurred, readily be avoided or varied.
@@ -938,58 +940,58 @@ In [clause 1](#DLM363283), **essential expense** means an expense of a kind, and
 
 #### 3
 
-The kinds of expenses and limits referred to in [clause 2](#DLM363283) are as follows:
+The kinds of expenses and limits referred to in [clause 2](#DLM1794708) are as follows:
 
-- (a) the person’s accommodation costs (as defined in [clause 5](#DLM363283)) less $25.70:
-- (b) agreed period payments (as defined in [clause 6](#DLM363283)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
+- (a) the person’s accommodation costs (as defined in [clause 5](#DLM1794711)) less $26.05:
+- (b) agreed period payments (as defined in [clause 6](#DLM1794712)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
   **Payments for essential household items**
 
   | **Column 1**<br>**Essential household item** | **Column 2**<br>**Maximum number of items** | **Column 3**<br>**Maximum weekly amount** <br>**($)** |
   | --- | --- | --- |
-  | Beds (including mattresses) |  | 30.26 |
-  | Combined refrigerator-freezer | 1 | 23.94 |
+  | Beds (including mattresses) |  | 30.67 |
+  | Combined refrigerator-freezer | 1 | 24.27 |
   | *or* | *or* | *or* |
-  | Separate refrigerator and separate freezer | 1 of each if separate items | 23.94 in total if separate items |
-  | Dining suite | 1 | 30.26 |
-  | Lounge suite | 1 | 30.26 |
-  | Portable heaters |  | 16.38 |
-  | Washing machine | 1 | 23.94 |
-  | Stove | 1 | 23.94 |
-  | Television set | 1 | 22.68 |
+  | Separate refrigerator and separate freezer | 1 of each if separate items | 24.27 in total if separate items |
+  | Dining suite | 1 | 30.67 |
+  | Lounge suite | 1 | 30.67 |
+  | Portable heaters |  | 16.60 |
+  | Washing machine | 1 | 24.27 |
+  | Stove | 1 | 24.27 |
+  | Television set | 1 | 22.99 |
 
-- (c) revolving credit payments (as defined in [clause 7](#DLM363283)) for any of the items in column 1 of the table in paragraph (b) (being items acquired in accordance with [clause 4](#DLM363283) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363283)) and the maximum weekly payment in column 3 of that table:
-- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $23.94 per week:
+- (c) revolving credit payments (as defined in [clause 7](#DLM1794713)) for any of the items in column 1 of the table in paragraph (b) (being items acquired in accordance with [clause 4](#DLM1794710) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM1794714)) and the maximum weekly payment in column 3 of that table:
+- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $24.27 per week:
 - (e) disability costs (as defined in [regulation 4](#DLM362490)),—
-  - (i) including any disability costs that are payments to which [clause 9](#DLM363283) or [clause 10](#DLM363283) applies; but
+  - (i) including any disability costs that are payments to which [clause 9](#DLM1794715) or [clause 10](#DLM1794716) applies; but
   - (ii) excluding in all cases any costs of residential care services in respect of which temporary additional support must not be granted under [section 61G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
-- (f) for a person who is eligible for assistance under the Telephone Costs Payment Programme approved by the Minister under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, and if paragraph (m) of this clause does not apply, the weekly amount of telephone rental costs (as defined in [clause 11](#DLM363269)) that were, immediately before 1 April 1999,—
+- (f) for a person who is eligible for assistance under the Telephone Costs Payment Programme approved by the Minister under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, and if paragraph (m) of this clause does not apply, the weekly amount of telephone rental costs (as defined in [clause 11](#DLM1794717)) that were, immediately before 1 April 1999,—
   - (i) claimed by the person; and
   - (ii) treated by the chief executive as an additional expense under [section 69C(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
 - (g) running costs, at a per kilometre rate set by the chief executive, for a motor vehicle where no suitable public transport is available for the purpose of transporting the applicant and his or her spouse or partner to and from their places of employment and where the vehicle is essential for that purpose:
-- (h) agreed period payments (as defined in [clause 6](#DLM363283)) not exceeding $64.72 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
+- (h) agreed period payments (as defined in [clause 6](#DLM1794712)) not exceeding $65.60 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
   - (i) for the applicant and his or her spouse or partner (if any) (whether or not either or both of them are beneficiaries), where no suitable public transport is available for the relevant purpose and the vehicle is essential—
     - (A) for the purpose of transporting the applicant and his or her spouse or partner to and from their places of employment; or
     - (B) for the purpose of transporting the applicant or a member of his or her family who is chronically ill or has a disability; or
   - (ii) for an applicant who is a beneficiary where—
     - (A) there is no public transport reasonably available to the applicant; and
     - (B) the contract or arrangement to acquire the vehicle was entered into before the applicant became a beneficiary:
-- (i) revolving credit payments (as defined in [clause 7](#DLM363238)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with [clause 4](#DLM363283) and where paragraph (h)(i) or paragraph (h)(ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363283)) and $64.72 per week:
+- (i) revolving credit payments (as defined in [clause 7](#DLM1794713)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with [clause 4](#DLM1794710) and where paragraph (h)(i) or paragraph (h)(ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM1794714)) and $65.60 per week:
 - (j) the costs of public transport of the applicant and his or her spouse or partner to and from their places of employment:
-- (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in [clause 12](#DLM363283), minus any childcare assistance payable under [section 61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act or by way of special assistance under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
+- (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in [clause 12](#DLM1794718), minus any childcare assistance payable under [section 61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act or by way of special assistance under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
 - (l) essential expenses in respect of a child in the care of the applicant or his or her spouse or partner for whom an orphan’s benefit or an unsupported child’s benefit is paid that are not able to be met from the total of that benefit and any disability allowance payable in respect of the child:
-- (m) telephone rental costs (as defined in [clause 11](#DLM363283)) for an applicant for whom, in the opinion of the chief executive, a telephone is a necessity—
+- (m) telephone rental costs (as defined in [clause 11](#DLM1794717)) for an applicant for whom, in the opinion of the chief executive, a telephone is a necessity—
   - (i) because of his or her special family circumstances (for example, to enable an applicant living in a rural location to be contacted by the school that his or her children attend); or
   - (ii) to help to ensure his or her personal safety or security (for example, a frail person living on his or her own, or a separated person with a protection order against a spouse or partner); or
   - (iii) because of his or her employment conditions (for example, an electrical worker on call 24 hours per day).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3(a): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2017 (LI 2017/33).
-- Schedule 2 clause 3(b) table: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2017 (LI 2017/33).
-- Schedule 2 clause 3(d): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2017 (LI 2017/33).
-- Schedule 2 clause 3(h): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2017 (LI 2017/33).
-- Schedule 2 clause 3(i): amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2017 (LI 2017/33).
+- Schedule 2 clause 3(a): amended, on 1 April 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
+- Schedule 2 clause 3(b) table: amended, on 1 April 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
+- Schedule 2 clause 3(d): amended, on 1 April 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
+- Schedule 2 clause 3(h): amended, on 1 April 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
+- Schedule 2 clause 3(i): amended, on 1 April 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 
 </details>
 
@@ -997,7 +999,7 @@ The kinds of expenses and limits referred to in [clause 2](#DLM363283) are as fo
 
 #### 4
 
-An item is acquired in accordance with this clause for the purposes of [clauses 2](#DLM363283), [3(c) and (i)](#DLM363283), and [10](#DLM363283) if,—
+An item is acquired in accordance with this clause for the purposes of [clauses 2](#DLM1794708), [3(c) and (i)](#DLM1794709), and [10](#DLM1794716) if,—
 
 - (a) when the item was acquired, neither the applicant, nor his or her spouse or partner (if any), was a beneficiary (whether or not either of them was a beneficiary, or both of them were beneficiaries, at any time before the item was acquired); and
 - (b) at the time of the application for temporary additional support, the applicant or his or her spouse or partner (if any) is a beneficiary, or both of them are beneficiaries, or neither of them is a beneficiary at that time but one or both of them became a beneficiary after the item was acquired.
@@ -1006,7 +1008,7 @@ An item is acquired in accordance with this clause for the purposes of [clauses 
 
 #### 5
 
-For the purposes of [clause 3(a)](#DLM363283), a person’s **accommodation costs** are that person’s accommodation costs as defined in [regulation 4](#DLM362490) but—
+For the purposes of [clause 3(a)](#DLM1794709), a person’s **accommodation costs** are that person’s accommodation costs as defined in [regulation 4](#DLM362490) but—
 
 - (a) do not include the following costs:
   - (i) any costs of residential care services in respect of which temporary additional support must not be granted under [section 61G(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act; and
@@ -1028,7 +1030,7 @@ For the purposes of [clause 3(a)](#DLM363283), a person’s **accommodation cost
 
 #### 6
 
-**Agreed period payments**, in relation to an item referred to in any of [clauses 3(b) and (h)](#DLM363283) and [9](#DLM363283), means payments, during the agreed period, under a consumer credit contract or other arrangement that—
+**Agreed period payments**, in relation to an item referred to in any of [clauses 3(b) and (h)](#DLM1794709) and [9](#DLM1794715), means payments, during the agreed period, under a consumer credit contract or other arrangement that—
 
 - (a) is evidenced in writing to the satisfaction of the chief executive; and
 - (b) requires regular payments over an agreed period; and
@@ -1039,30 +1041,30 @@ For the purposes of [clause 3(a)](#DLM363283), a person’s **accommodation cost
 
 #### 7
 
-**Revolving credit payments**, in relation to an item referred to in any of [clauses 3(c) and (i)](#DLM363283) and [10](#DLM363283), means payments—
+**Revolving credit payments**, in relation to an item referred to in any of [clauses 3(c) and (i)](#DLM1794709) and [10](#DLM1794716), means payments—
 
 - (a) under a revolving credit contract (for example, a credit card contract) that requires regular payments and that was used to acquire the item; and
 - (b) not exceeding (in total) the lesser of the cash price of the item and the amount owing under the contract at the time of the application for temporary additional support; and
 - (c) for the period of 20 months after the acquisition of the item, if the amount owing under the contract at the time of the application for temporary additional support is equal to or greater than the cash price of the item; and
 - (d) for whichever of the following periods ends first, if the amount owing under the contract at the time of the application for temporary additional support is less than the cash price of the item:
   - (i) the period of 20 months after the acquisition of the item; and
-  - (ii) the period in whole months that the chief executive estimates is necessary for that amount owing to be repaid fully at a rate of payment that is the maximum monthly payment (as defined in [clause 8](#DLM363283)).
+  - (ii) the period in whole months that the chief executive estimates is necessary for that amount owing to be repaid fully at a rate of payment that is the maximum monthly payment (as defined in [clause 8](#DLM1794714)).
 
 <a id="DLM1794714"></a>
 
 #### 8
 
-The **maximum monthly payment**, in relation to an item to which [clause 3(c) or (i)](#DLM363283) or [clause 10](#DLM363283) applies, means 5% of the cash price of the item.
+The **maximum monthly payment**, in relation to an item to which [clause 3(c) or (i)](#DLM1794709) or [clause 10](#DLM1794716) applies, means 5% of the cash price of the item.
 
 <a id="DLM1794715"></a>
 
 #### 9
 
-The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause applies are agreed period payments (as defined in [clause 6](#DLM363283)) not exceeding $23.94 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
+The payments (referred to in [clause 3(e)(i)](#DLM1794709)) to which this clause applies are agreed period payments (as defined in [clause 6](#DLM1794712)) not exceeding $24.27 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 9: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2017 (LI 2017/33).
+- Schedule 2 clause 9: amended, on 1 April 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 
 </details>
 
@@ -1070,11 +1072,11 @@ The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause 
 
 #### 10
 
-The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause applies are revolving credit payments (as defined in [clause 7](#DLM363283)) for 1 clothes dryer, acquired in accordance with [clause 4](#DLM363283), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM363239)) and $23.94 per week.
+The payments (referred to in [clause 3(e)(i)](#DLM1794709)) to which this clause applies are revolving credit payments (as defined in [clause 7](#DLM1794713)) for 1 clothes dryer, acquired in accordance with [clause 4](#DLM1794710), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in [clause 8](#DLM1794714)) and $24.27 per week.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 10: amended, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2017 (LI 2017/33).
+- Schedule 2 clause 10: amended, on 1 April 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 
 </details>
 
@@ -1082,7 +1084,7 @@ The payments (referred to in [clause 3(e)(i)](#DLM363283)) to which this clause 
 
 #### 11
 
-In [clause 3(f) and (m)](#DLM363283), **telephone rental costs**—
+In [clause 3(f) and (m)](#DLM1794709), **telephone rental costs**—
 
 - (a) means the regular and ongoing costs of renting a basic telephone, or of telephone line rental, or of both, as well as any wiring maintenance charges paid; and therefore
 - (b) does not include toll charges.
@@ -1091,7 +1093,7 @@ In [clause 3(f) and (m)](#DLM363283), **telephone rental costs**—
 
 #### 12
 
-In [clause 3(k)](#DLM363283), **gross costs of essential childcare**, in relation to an applicant for temporary additional support, means the costs, up to a maximum of $6 per child per hour, of childcare—
+In [clause 3(k)](#DLM1794709), **gross costs of essential childcare**, in relation to an applicant for temporary additional support, means the costs, up to a maximum of $6 per child per hour, of childcare—
 
 - (a) that enables the applicant, or his or her spouse or partner, or both, to take part in employment; or
 - (b) that is required because the applicant is, or his or her spouse or partner is, or both of them are, seriously disabled or seriously ill.
@@ -1112,7 +1114,7 @@ In [clause 3(k)](#DLM363283), **gross costs of essential childcare**, in relatio
 | 1 | Person who is a beneficiary | 70% of the total before any abatement on account of income or other deduction of the amount per week of— |
 |  |  | - (a) the net rate of the 1 or more specified benefits payable to the person and his or her spouse or partner (if any); and |
 |  |  | - (b) any family tax credit payable to the person or the person’s spouse or partner under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 |
-| 2 | Person who is a non-beneficiary | The amount in [clause 1](#DLM362486), calculated as if jobseeker support were payable to the person and to his or her spouse or partner (if any) |
+| 2 | Person who is a non-beneficiary | The amount in [clause 1](#DLM363607), calculated as if jobseeker support were payable to the person and to his or her spouse or partner (if any) |
 
 <details><summary>Amendment history</summary>
 
@@ -1155,13 +1157,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) (LI 2017/225)
+[Social Security (Temporary Additional Support) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) (LI 2018/23)
 
-[Social Security (Temporary Additional Support) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/33-social-security-temporary-additional-support-amendment-regulations-2017.md) (LI 2017/33)
+[Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) (LI 2017/225)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) (LI 2016/233)
 
-[Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/385-social-security-temporary-additional-support-amendment-regulations-no-2-2014.md)(LI 2014/385)
+[Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/385-social-security-temporary-additional-support-amendment-regulations-no-2-2014.md) (LI 2014/385)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
@@ -1189,7 +1191,7 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../../../act/
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) (SR 2009/406)
 
-Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300)
+Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/449-social-security-temporary-additional-support-amendment-regulations-no-4-2008.md) (SR 2008/449)
 
